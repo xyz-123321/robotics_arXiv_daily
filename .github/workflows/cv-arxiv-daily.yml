@@ -52,7 +52,16 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Update daily arXiv papers
-        run: python daily_arxiv.py
+        env:
+          UPDATE_EVENT: ${{ github.event_name }}
+        run: |
+          # Source pushes validate and render the existing institution cache.
+          # Scheduled/manual runs also perform the bounded historical backfill.
+          if [ "$UPDATE_EVENT" = "push" ]; then
+            python daily_arxiv.py --affiliation_limit 0
+          else
+            python daily_arxiv.py
+          fi
 
       - name: Commit generated files
         run: |

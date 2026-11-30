@@ -139,6 +139,18 @@ class AffiliationTests(unittest.TestCase):
         self.assertNotIn('javascript:', rendered)
         self.assertIn('\\[X\\]', rendered)
 
+    def test_cached_byline_notes_and_project_teams_are_cleaned_for_display(self):
+        cases = {
+            'Noetix RoboticsCorresponding authorsProject Page:': 'Noetix Robotics',
+            'MicrosoftCorresponding author:': 'Microsoft',
+            '\\calmregularHorizon Robotics HoloBrain Team': 'Horizon Robotics',
+            'Robotics Foundation Model Team, XPENG': 'XPENG',
+        }
+        for raw, expected in cases.items():
+            with self.subTest(raw=raw):
+                self.assertEqual(affiliations.clean_institution(raw), expected)
+                self.assertEqual(affiliations.institution_cell('1', {'1': {'institutions': [raw]}}), expected)
+
     def test_enrichment_deduplicates_cross_topics_and_preserves_positive_cache(self):
         cache = {'2611.00002': {'institutions': ['Keep University'], 'source_url': 'https://arxiv.org/abs/2611.00002'}}
         archive = {'VLA': {'2611.00001': ROW, '2611.00002': ROW}, 'Agentic Robotics': {'2611.00001': ROW},

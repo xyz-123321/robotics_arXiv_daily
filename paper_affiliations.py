@@ -38,6 +38,8 @@ NON_AFFILIATION = re.compile(
 def clean_institution(value, explicit=False):
     """Clean a byline fragment; reject prose, URLs, email and author-only text."""
     value = re.sub(r'\s+', ' ', value).strip()
+    value = value.replace('\\calmregular', '')
+    value = re.sub(r'(?:Corresponding authors?|Project Page):?.*$', '', value, flags=re.I).strip()
     value = re.sub(r'^(?:Affiliation|Address):\s*', '', value, flags=re.I)
     value = re.sub(r'^.*?\b(?:is|are)\s+(?:also\s+)?with\s+(?:the\s+)?', '', value, flags=re.I)
     value = re.sub(r'\s*[†‡*]*\s*Corresponding authors?\.?$', '', value, flags=re.I)
@@ -47,6 +49,12 @@ def clean_institution(value, explicit=False):
     value = re.sub(r'^[\s\d¹²³⁴⁵⁶⁷⁸⁹⁰*,;:†‡§¶※✉]+', '', value).strip(' ,;')
     value = re.sub(r'^and\s+', '', value)
     value = re.sub(r'[\s†‡*]+$', '', value)
+    # Keep the explicitly named parent institution, not a named project team.
+    value = re.sub(r'^.*?\bTeam,\s*', '', value)
+    parent = re.match(r'^(.+?\b(?:Robotics|University|Institute|Research))\s+.+\s+Team$', value)
+    if parent:
+        value = parent.group(1)
+    value = re.sub(r'\s+Team$', '', value)
     if not 2 <= len(value) <= 220 or '@' in value or '://' in value or not re.search(r'[^\W\d_]', value):
         return None
     # Some broken HTML fuses the final author's name directly to an institution.
@@ -160,7 +168,9 @@ def extract_html_institutions(document, author_names=()):
 
 def institution_cell(paper_id, cache):
     entry = cache.get(re.sub(r'v\d+$', '', paper_id), {})
-    institutions = entry.get('institutions', [])
+    institutions = unique_institutions(filter(None, (
+        clean_institution(value, explicit=True) for value in entry.get('institutions', [])
+    )))
     if not institutions:
         return UNKNOWN
     # Escape Markdown/HTML metacharacters from externally supplied bylines.
