@@ -81,6 +81,8 @@ class UpdateTests(unittest.TestCase):
             self.assertEqual(workflow["permissions"]["contents"], "write")
             self.assertEqual(workflow["permissions"]["pages"], "write")
             self.assertEqual(workflow["concurrency"]["cancel-in-progress"], "false")
+            python_step = next(step for step in workflow["jobs"]["build"]["steps"] if step.get("uses", "").startswith("actions/setup-python@"))
+            self.assertEqual(python_step["with"]["python-version"], "3.13")
             groups.append(workflow["concurrency"]["group"])
             commands = [step.get("run", "") for step in workflow["jobs"]["build"]["steps"]]
             self.assertIn("python -m unittest discover -s tests -v", commands)

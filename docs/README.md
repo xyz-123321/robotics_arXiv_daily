@@ -54,6 +54,8 @@ Pages 发布源应为 **Deploy from a branch → main → /docs**。Fork 后请�
 
 ### Local commands
 
+使用 Python **3.11 或更新版本**（线上工作流与本地验证均使用 **3.13**），以支持 arxiv.py 的作者机构字段。
+
 ```bash
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
