@@ -10,6 +10,7 @@ on:
     paths:
       - config.yaml
       - daily_arxiv.py
+      - paper_affiliations.py
       - requirements.txt
       - tests/**
       - .github/workflows/cv-arxiv-daily.yml
@@ -62,6 +63,7 @@ jobs:
             docs/cv-arxiv-daily.json \
             docs/cv-arxiv-daily-web.json \
             docs/paper-metadata.json \
+            docs/paper-affiliations.json \
             docs/update-status.json \
             docs/index.md \
             docs/cv-arxiv-daily-wechat.json \

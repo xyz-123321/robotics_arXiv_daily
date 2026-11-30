@@ -1,3 +1,4 @@
 requests
-arxiv
+arxiv>=4.1.0,<5
 pyyaml
+beautifulsoup4>=4.12,<5

@@ -10,6 +10,7 @@ import requests
 import html
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from paper_affiliations import author_affiliations, enrich_affiliations, institution_cell, institution_row
 
 logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
                     datefmt='%m/%d/%Y %H:%M:%S',
@@ -37,6 +38,9 @@ def load_config(config_file:str) -> dict:
     for name in ('lookback_days', 'bootstrap_days', 'max_results'):
         if name in config and (not isinstance(config[name], int) or config[name] < 1):
             raise ValueError(f'{name} must be a positive integer')
+    for name in ('affiliations_per_run', 'affiliation_max_seconds'):
+        if name in config and (not isinstance(config[name], int) or config[name] < 0):
+            raise ValueError(f'{name} must be a non-negative integer')
     return config 
 
 
@@ -150,7 +154,7 @@ def extract_code_link(result):
     return None
   
 def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
-                     end_date=None, metadata=None, filters=None):
+                     end_date=None, metadata=None, filters=None, affiliations=None):
     """
     @param topic: str
     @param query: str
@@ -184,7 +188,6 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
         paper_abstract      = result.summary.replace("\n"," ")
         paper_authors       = get_authors(result.authors)
         paper_first_author  = get_authors(result.authors,first_author = True)
-        paper_last_author   = get_authors(result.authors,last_author = True)
         primary_category    = result.primary_category
         publish_time        = result.published.date()
         update_time         = result.updated.date()
@@ -199,6 +202,15 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
         else:
             paper_key = paper_id[0:ver_pos]    
         paper_url = arxiv_url + 'abs/' + paper_key
+        if affiliations is not None and not affiliations.get(paper_key, {}).get('institutions'):
+            institutions = author_affiliations(result.authors)
+            if institutions:
+                affiliations[paper_key] = {
+                    'institutions': institutions, 'source_url': paper_url,
+                    'method': 'arxiv_api_author_affiliation', 'status': 'found',
+                    'checked_at': datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                }
+        institutions_display = institution_cell(paper_key, affiliations or {})
         
         repo_url = extract_code_link(result)
         if metadata is not None:
@@ -227,15 +239,15 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
         
         # 根据是否有代码链接来生成 content
         if repo_url is not None:
-            content[paper_key] = "|**{}**|**{}**|{} Team|[{}]({})|**[link]({})**|\n".format(
-                   publish_time,paper_title,paper_last_author,paper_key,paper_url,repo_url)
-            content_to_web[paper_key] = "- {}, **{}**, {} Team, Paper: [{}]({}), Code: **[{}]({})**".format(
-                   publish_time,paper_title,paper_last_author,paper_url,paper_url,repo_url,repo_url)
+            content[paper_key] = "|**{}**|**{}**|{}|[{}]({})|**[link]({})**|\n".format(
+                   publish_time,paper_title,institutions_display,paper_key,paper_url,repo_url)
+            content_to_web[paper_key] = "- {}, **{}**, {}, Paper: [{}]({}), Code: **[{}]({})**".format(
+                   publish_time,paper_title,institutions_display,paper_url,paper_url,repo_url,repo_url)
         else:
-            content[paper_key] = "|**{}**|**{}**|{} Team|[{}]({})|null|\n".format(
-                   publish_time,paper_title,paper_last_author,paper_key,paper_url)
-            content_to_web[paper_key] = "- {}, **{}**, {} Team, Paper: [{}]({})".format(
-                   publish_time,paper_title,paper_last_author,paper_url,paper_url)
+            content[paper_key] = "|**{}**|**{}**|{}|[{}]({})|null|\n".format(
+                   publish_time,paper_title,institutions_display,paper_key,paper_url)
+            content_to_web[paper_key] = "- {}, **{}**, {}, Paper: [{}]({})".format(
+                   publish_time,paper_title,institutions_display,paper_url,paper_url)
 
         # TODO: select useful comments
         comments = None
@@ -321,7 +333,8 @@ def json_to_md(filename,md_filename,
                show_badge = True,
                use_b2t = True,
                topics = None,
-               fetch_status = None):
+               fetch_status = None,
+               affiliations = None):
     """
     @param filename: str
     @param md_filename: str
@@ -343,6 +356,7 @@ def json_to_md(filename,md_filename,
   
     configured_topics = topics is not None
     topics = topics or {}
+    affiliations = affiliations or {}
     fetch_status = fetch_status or {}
     timestamp = fetch_status.get('last_successful_fetch')
     fetched = datetime.datetime.fromisoformat(timestamp) if timestamp else datetime.datetime.now(datetime.timezone.utc)
@@ -393,6 +407,7 @@ def json_to_md(filename,md_filename,
         if topics:
             f.write('研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。\n\n')
             f.write('历史记录保留；新抓取按机器人相关范围筛选。标签基于标题和摘要关键词，供进一步阅读筛选。\n\n')
+            f.write('机构来自论文署名信息的自动提取，可能不全；可点击“来源”核对。无法提取的显示“机构待确认”，历史论文分批补齐，不根据作者姓名推断。\n\n')
         if timestamp:
             f.write(f"最近成功抓取：{fetched.astimezone(ZoneInfo('Asia/Shanghai')):%Y-%m-%d %H:%M}（北京时间）。\n\n")
 
@@ -420,17 +435,17 @@ def json_to_md(filename,md_filename,
 
             if use_title == True :
                 if to_web == False:
-                    f.write("|Publish Date|Title|Authors|PDF|Code|\n" + "|---|---|---|---|---|\n")
+                    f.write("|Publish Date|Title|Institutions / 机构|PDF|Code|\n" + "|---|---|---|---|---|\n")
                 else:
-                    f.write("| Publish Date | Title | Authors | PDF | Code |\n")
+                    f.write("| Publish Date | Title | Institutions / 机构 | PDF | Code |\n")
                     f.write("|:---------|:-----------------------|:---------|:------|:------|\n")
 
             # sort papers by date
             day_content = sort_papers(day_content)
         
-            for _,v in day_content.items():
+            for paper_id,v in day_content.items():
                 if v is not None:
-                    f.write(pretty_math(v)) # make latex pretty
+                    f.write(pretty_math(institution_row(v, paper_id, affiliations)))
 
             f.write(f"\n")
             
@@ -469,6 +484,9 @@ def demo(**config):
     status = read_json(config['status_path']) if config.get('status_path') else {}
     metadata = read_json(config['json_metadata_path']) if config.get('json_metadata_path') else {}
     archive = read_json(config['json_readme_path'])
+    affiliation_path = config.get('json_affiliations_path')
+    affiliations = read_json(affiliation_path) if affiliation_path else {}
+    affiliation_only = config.get('update_affiliations', False)
     now = datetime.datetime.now(datetime.timezone.utc)
     topic_status = {}
     
@@ -481,7 +499,7 @@ def demo(**config):
 
     b_update = config['update_paper_links']
     logging.info(f'Update Paper Link = {b_update}')
-    if not config['update_paper_links'] and not config.get('render_only'):
+    if not config['update_paper_links'] and not config.get('render_only') and not affiliation_only:
         logging.info(f"GET daily papers begin")
         for topic, keyword in keywords.items():
             logging.info(f"Keyword: {topic}")
@@ -491,6 +509,7 @@ def demo(**config):
                 topic, query=keyword, max_results=max_results,
                 start_date=start, end_date=now.date(), metadata=metadata,
                 filters=config['keywords'].get(topic, {}).get('filters'),
+                affiliations=affiliations,
             )
             data_collector.append(data)
             data_collector_web.append(data_web)
@@ -499,6 +518,19 @@ def demo(**config):
         logging.info(f"GET daily papers end")
         status = {'last_successful_fetch': now.isoformat(), 'topics': topic_status}
 
+    if affiliation_path and not config.get('render_only') and not config['update_paper_links']:
+        combined = {topic: dict(papers) for topic, papers in archive.items()}
+        for data in data_collector:
+            for topic, papers in data.items():
+                combined.setdefault(topic, {}).update(papers)
+        enrich_affiliations(
+            combined, affiliations, topics=config['keywords'],
+            limit=config.get('affiliations_per_run', 150),
+            max_seconds=config.get('affiliation_max_seconds', 600),
+            metadata=metadata,
+        )
+        write_json(affiliation_path, affiliations)
+
     # 1. update README.md file
     if publish_readme:
         json_file = config['json_readme_path']
@@ -506,12 +538,12 @@ def demo(**config):
         # update paper links
         if config['update_paper_links']:
             update_paper_links(json_file, link_cache)
-        elif not config.get('render_only'):
+        elif not config.get('render_only') and not affiliation_only:
             # update json data
             update_json_file(json_file,data_collector)
         # json data to markdown
         json_to_md(json_file,md_file, task ='Update Readme', \
-            show_badge = show_badge, topics=config['keywords'], fetch_status=status)
+            show_badge = show_badge, topics=config['keywords'], fetch_status=status, affiliations=affiliations)
 
     # 2. update docs/index.md file (to gitpage)
     if publish_gitpage:
@@ -520,11 +552,11 @@ def demo(**config):
         # TODO: duplicated update paper links!!!
         if config['update_paper_links']:
             update_paper_links(json_file, link_cache)
-        elif not config.get('render_only'):
+        elif not config.get('render_only') and not affiliation_only:
             update_json_file(json_file,data_collector)
         json_to_md(json_file, md_file, task ='Update GitPage', \
             to_web = True, show_badge = show_badge, \
-            use_tc=True, use_b2t=False, topics=config['keywords'], fetch_status=status)
+            use_tc=True, use_b2t=False, topics=config['keywords'], fetch_status=status, affiliations=affiliations)
 
     # 3. Update docs/wechat.md file
     if publish_wechat:
@@ -533,11 +565,11 @@ def demo(**config):
         # TODO: duplicated update paper links!!!
         if config['update_paper_links']:
             update_paper_links(json_file, link_cache)
-        elif not config.get('render_only'):
+        elif not config.get('render_only') and not affiliation_only:
             update_json_file(json_file, data_collector_web)
         json_to_md(json_file, md_file, task ='Update Wechat', \
             to_web=False, use_title= False, show_badge = show_badge,
-            topics=config['keywords'], fetch_status=status)
+            topics=config['keywords'], fetch_status=status, affiliations=affiliations)
 
     if topic_status:
         if config.get('json_metadata_path'):
@@ -553,9 +585,18 @@ if __name__ == "__main__":
                         action="store_true",help='whether to update paper links etc.')
     parser.add_argument('--lookback_days', type=int, help='override the rolling fetch window for a backfill')
     parser.add_argument('--render_only', action='store_true', help='render existing archives without network requests')
+    parser.add_argument('--update_affiliations', action='store_true', help='enrich institutions and render without fetching papers')
+    parser.add_argument('--affiliation_limit', type=int, help='maximum institution lookups in this run')
     args = parser.parse_args()
     config = load_config(args.config_path)
-    config = {**config, 'update_paper_links':args.update_paper_links, 'render_only':args.render_only}
+    if sum((args.update_paper_links, args.render_only, args.update_affiliations)) > 1:
+        parser.error('Choose only one of --update_paper_links, --render_only, --update_affiliations')
+    config = {**config, 'update_paper_links':args.update_paper_links, 'render_only':args.render_only,
+              'update_affiliations': args.update_affiliations}
+    if args.affiliation_limit is not None:
+        if args.affiliation_limit < 0:
+            parser.error('--affiliation_limit must be non-negative')
+        config['affiliations_per_run'] = args.affiliation_limit
     if args.lookback_days is not None:
         if args.lookback_days < 1:
             parser.error('--lookback_days must be a positive integer')

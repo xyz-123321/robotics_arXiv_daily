@@ -42,6 +42,16 @@ Pages 发布源应为 **Deploy from a branch → main → /docs**。Fork 后请�
 
 页面显示的是最近一次**成功抓取论文**的时间。每周补链接和离线重渲染不会将这个时间伪装成一次新的论文抓取。
 
+### Institutions / 机构
+
+论文表格使用机构栏，不再把最后一位作者显示为“某某 Team”。机构按论文署名原文展示；多个机构分行列出，并附上 arXiv 来源链接。这不是作者目前任职单位的推断，也不使用作者姓名、邮箱域名、代码仓库所有者或摘要中的机构名称猜测所属单位。
+
+优先使用 arXiv API 提供的作者 affiliation；缺失时，读取论文 HTML 的作者／机构区。自动抽取可能不全，机构缩写保留原文。没有 HTML、署名结构无法可靠识别、请求失败或尚未处理的论文显示“机构待确认”，不伪造机构，也不影响论文继续收录。PDF 中有而 HTML 中缺失的机构，当前不会自动补出。
+
+每日在论文抓取成功后补充机构，默认最多查询 150 篇、用时约 10 分钟以内；优先较新的未处理论文，按 arXiv ID 缓存，跨栏目不重复请求。历史页面立即改用机构栏，历史机构信息分批回填，而不是一次性下载整个历史库。请求间隔至少 3 秒，遇到 403／429 暂停本轮补充；查不到信息的结果缓存 30 天，网络失败至少间隔 1 天重试，已有机构信息不因请求失败丢失。
+
+机构补充不会改变 VLA 等专题的关键词、分类、回看窗口或论文集合。旧 JSON 归档中的作者列保留用于兼容，网页和 README 渲染时统一从机构缓存生成该列；新抓取论文的完整作者名单继续保存在元数据里。
+
 ### Local commands
 
 ```bash
@@ -51,6 +61,7 @@ python daily_arxiv.py
 python daily_arxiv.py --lookback_days 30
 python daily_arxiv.py --render_only
 python daily_arxiv.py --update_paper_links
+python daily_arxiv.py --update_affiliations --affiliation_limit 150
 ```
 
 `--lookback_days` 可以扩大回看范围以补抓。新专题的 `bootstrap_days` 和较早的成功时间仍会扩大实际窗口。若查询超过保护上限，请提高 `max_results`，或同时调整窗口、首次回看天数与状态后分批补抓。
@@ -59,8 +70,10 @@ python daily_arxiv.py --update_paper_links
 
 - `config.yaml`：`keywords` 的键是稳定专题 ID；`label` 控制显示名称，`group` 控制目录分组，`description` 解释收录范围，`filters` 设置检索词。Agentic Robotics 放在首位。仅抓取和展示配置中的专题；移除专题后保留其历史 JSON 归档，但不再显示栏目或为该专题检索新论文。
 - `daily_arxiv.py`：检索、归档和 Markdown 渲染。
+- `paper_affiliations.py`：机构署名提取、限速、缓存和机构列渲染。
 - `docs/cv-arxiv-daily.json`、`docs/cv-arxiv-daily-web.json`：保留原来的按专题归档格式，兼容历史记录。
 - `docs/paper-metadata.json`：以 arXiv ID 为键保存新抓取论文的标题、摘要、作者、提交／修订时间、官方学科分类、链接、多个本站专题标签和实际匹配词。
+- `docs/paper-affiliations.json`：论文署名机构、来源地址、提取方式、检查时间，以及未找到／网络失败状态。只补机构可运行 `--update_affiliations`，不会重新抓取论文或刷新论文成功时间。`--render_only` 不联网。
 - `docs/update-status.json`：最近成功抓取时间、各专题的回看起点和返回篇数。
 - `README.md`、`docs/index.md`：生成文件，请通过修改脚本／配置后重新生成。
 

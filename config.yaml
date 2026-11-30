@@ -23,6 +23,11 @@ json_readme_path: './docs/cv-arxiv-daily.json'
 json_gitpage_path: './docs/cv-arxiv-daily-web.json'
 json_wechat_path: './docs/cv-arxiv-daily-wechat.json'
 json_metadata_path: './docs/paper-metadata.json'
+json_affiliations_path: './docs/paper-affiliations.json'
+# Institution enrichment is separate from paper selection. Cache by arXiv ID,
+# prioritize recent papers, and gradually backfill the existing archive.
+affiliations_per_run: 150
+affiliation_max_seconds: 600
 status_path: './docs/update-status.json'
 
 md_readme_path: 'README.md'
