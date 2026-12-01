@@ -12,6 +12,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from paper_affiliations import author_affiliations, enrich_affiliations, institution_cell, institution_row
 import paper_pagination as pagination
+from paper_filters import driving_exclusion_reason, filter_driving_papers
 
 logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
                     datefmt='%m/%d/%Y %H:%M:%S',
@@ -43,6 +44,11 @@ def load_config(config_file:str) -> dict:
         if name in config and (not isinstance(config[name], int) or config[name] < 0):
             raise ValueError(f'{name} must be a non-negative integer')
     pagination.validate_page_size(config.get('web_page_size', 50))
+    if type(config.get('exclude_driving', False)) is not bool:
+        raise ValueError('exclude_driving must be a boolean')
+    excluded_ids = config.get('driving_excluded_ids', [])
+    if not isinstance(excluded_ids, list) or any(not isinstance(value, str) or not re.fullmatch(r'\d{4}\.\d{4,5}', value) for value in excluded_ids):
+        raise ValueError('driving_excluded_ids must be a list of unversioned arXiv IDs')
     return config 
 
 
@@ -156,7 +162,8 @@ def extract_code_link(result):
     return None
   
 def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
-                     end_date=None, metadata=None, filters=None, affiliations=None):
+                     end_date=None, metadata=None, filters=None, affiliations=None,
+                     exclude_driving=False, driving_excluded_ids=()):
     """
     @param topic: str
     @param query: str
@@ -182,6 +189,17 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
         matched = matching_terms(result, filters) if filters is not None else []
         if filters is not None and not matched:
             continue
+
+        if exclude_driving:
+            paper_key = re.sub(r'v\d+$', '', result.get_short_id())
+            reason = driving_exclusion_reason(result.title, result.summary, paper_key, driving_excluded_ids)
+            if reason:
+                logging.info('Excluded driving paper %s from %s: %s', paper_key, topic, reason)
+                if metadata is not None:
+                    metadata[paper_key] = {**metadata.get(paper_key, {}),
+                        'title': result.title, 'abstract': result.summary,
+                        'url': arxiv_url + 'abs/' + paper_key, 'content_exclusion': reason}
+                continue
 
         paper_id            = result.get_short_id()
         paper_title         = html.escape(result.title).replace('|', '&#124;').replace('\n', ' ')
@@ -337,7 +355,10 @@ def json_to_md(filename,md_filename,
                topics = None,
                fetch_status = None,
                affiliations = None,
-               page_size = 50):
+               page_size = 50,
+               exclude_driving = False,
+               driving_excluded_ids = (),
+               metadata = None):
     """
     @param filename: str
     @param md_filename: str
@@ -377,6 +398,12 @@ def json_to_md(filename,md_filename,
             data = {}
         else:
             data = json.loads(content)
+
+    if exclude_driving:
+        data, excluded = filter_driving_papers(data, metadata, driving_excluded_ids)
+        logging.info('Driving exclusions from rendered topics: %s',
+                     {topic: len(items) for topic, items in excluded.items()
+                      if items and (not configured_topics or topic in topics)})
 
     # Explicit configuration controls visibility; retired topics stay archived.
     ordered_topics = list(topics) if configured_topics else list(data)
@@ -521,6 +548,10 @@ def demo(**config):
     publish_gitpage = config['publish_gitpage']
     publish_wechat = config['publish_wechat']
     show_badge = config['show_badge']
+    content_filter = {
+        'exclude_driving': config.get('exclude_driving', False),
+        'driving_excluded_ids': config.get('driving_excluded_ids', []),
+    }
 
     b_update = config['update_paper_links']
     logging.info(f'Update Paper Link = {b_update}')
@@ -535,6 +566,7 @@ def demo(**config):
                 start_date=start, end_date=now.date(), metadata=metadata,
                 filters=config['keywords'].get(topic, {}).get('filters'),
                 affiliations=affiliations,
+                **content_filter,
             )
             data_collector.append(data)
             data_collector_web.append(data_web)
@@ -548,6 +580,8 @@ def demo(**config):
         for data in data_collector:
             for topic, papers in data.items():
                 combined.setdefault(topic, {}).update(papers)
+        if content_filter['exclude_driving']:
+            combined, _ = filter_driving_papers(combined, metadata, content_filter['driving_excluded_ids'])
         enrich_affiliations(
             combined, affiliations, topics=config['keywords'],
             limit=config.get('affiliations_per_run', 150),
@@ -568,7 +602,8 @@ def demo(**config):
             update_json_file(json_file,data_collector)
         # json data to markdown
         json_to_md(json_file,md_file, task ='Update Readme', \
-            show_badge = show_badge, topics=config['keywords'], fetch_status=status, affiliations=affiliations)
+            show_badge = show_badge, topics=config['keywords'], fetch_status=status, affiliations=affiliations,
+            metadata=metadata, **content_filter)
 
     # 2. update docs/index.md file (to gitpage)
     if publish_gitpage:
@@ -582,7 +617,7 @@ def demo(**config):
         json_to_md(json_file, md_file, task ='Update GitPage', \
             to_web = True, show_badge = show_badge, \
             use_tc=True, use_b2t=False, topics=config['keywords'], fetch_status=status, affiliations=affiliations,
-            page_size=config.get('web_page_size', 50))
+            page_size=config.get('web_page_size', 50), metadata=metadata, **content_filter)
 
     # 3. Update docs/wechat.md file
     if publish_wechat:
@@ -595,7 +630,8 @@ def demo(**config):
             update_json_file(json_file, data_collector_web)
         json_to_md(json_file, md_file, task ='Update Wechat', \
             to_web=False, use_title= False, show_badge = show_badge,
-            topics=config['keywords'], fetch_status=status, affiliations=affiliations)
+            topics=config['keywords'], fetch_status=status, affiliations=affiliations,
+            metadata=metadata, **content_filter)
 
     if topic_status:
         if config.get('json_metadata_path'):

@@ -13,6 +13,7 @@ on:
       - paper_affiliations.py
       - institution_display.py
       - paper_pagination.py
+      - paper_filters.py
       - requirements.txt
       - tests/**
       - .github/workflows/cv-arxiv-daily.yml

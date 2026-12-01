@@ -8,6 +8,18 @@ show_badge: False
 max_results: 2000
 lookback_days: 14
 bootstrap_days: 30
+# Apply to every topic, both incoming papers and rendered historical archives.
+# Original JSON archives remain recoverable; robot navigation/labs are retained.
+exclude_driving: true
+# Historical titles without clear driving wording, verified against their abstracts.
+# Source for each entry: https://arxiv.org/abs/<arXiv ID>
+driving_excluded_ids:
+    - "2602.21172" # NoRD: autonomous driving, evaluated on Waymo/NAVSIM.
+    - "2603.25741" # Vega: instruction-following autonomous driving.
+    - "2604.01765" # DriveDreamer-Policy: driving WAM, evaluated on NAVSIM.
+    - "2606.24051" # DriveStack-VLA: driving policies, NAVSIM/Bench2Drive.
+    - "2608.29583" # Drive the Thoughts: autonomous-vehicle trajectory monitoring.
+    - "2611.15360" # CARE-Drive: autonomous-driving trajectory refinement.
 # Cross-listed AI/CV/LG/MA papers must mention robotics or embodiment.
 search_scope: >-
     (cat:cs.RO OR ((cat:cs.AI OR cat:cs.CV OR cat:cs.LG OR cat:cs.MA)
