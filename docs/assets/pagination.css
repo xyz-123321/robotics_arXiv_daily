@@ -1,5 +1,5 @@
 .wrapper {
-  max-width: 1440px;
+  max-width: 1180px;
 }
 
 .paper-table {
@@ -37,7 +37,8 @@
   word-break: normal;
 }
 
-.paper-table th:nth-child(3) { width: 24%; }
+.paper-table th:nth-child(3),
+.paper-table td:nth-child(3) { width: 200px; }
 .paper-table td:nth-child(2),
 .paper-table td:nth-child(3) { overflow-wrap: anywhere; }
 .paper-table small { white-space: nowrap; }

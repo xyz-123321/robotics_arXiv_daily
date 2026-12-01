@@ -152,7 +152,7 @@ class AffiliationTests(unittest.TestCase):
         self.assertNotIn('<script>', rendered)
         self.assertNotIn('|', rendered)
         self.assertNotIn('javascript:', rendered)
-        self.assertIn('\\[X\\]', rendered)
+        self.assertEqual(rendered, affiliations.UNKNOWN)
 
     def test_cached_byline_notes_and_project_teams_are_cleaned_for_display(self):
         cases = {

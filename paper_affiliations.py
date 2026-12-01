@@ -13,6 +13,7 @@ import time
 
 import requests
 from bs4 import BeautifulSoup
+from institution_display import compact_institutions
 
 
 UNKNOWN = '机构待确认'
@@ -168,9 +169,11 @@ def extract_html_institutions(document, author_names=()):
 
 def institution_cell(paper_id, cache):
     entry = cache.get(re.sub(r'v\d+$', '', paper_id), {})
-    institutions = unique_institutions(filter(None, (
+    values = tuple(filter(None, (
         clean_institution(value, explicit=True) for value in entry.get('institutions', [])
     )))
+    catalog = tuple(value for item in cache.values() for value in item.get('institutions', []) if isinstance(value, str))
+    institutions = compact_institutions(values, catalog)
     if not institutions:
         return UNKNOWN
     # Escape Markdown/HTML metacharacters from externally supplied bylines.

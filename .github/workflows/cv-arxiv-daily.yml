@@ -11,6 +11,7 @@ on:
       - config.yaml
       - daily_arxiv.py
       - paper_affiliations.py
+      - institution_display.py
       - paper_pagination.py
       - requirements.txt
       - tests/**
