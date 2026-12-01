@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-01-07**|**Current Agents Fail to Leverage World Model as Tool for Foresight**|机构待确认|[2601.03905](http://arxiv.org/abs/2601.03905)|null|
-|**2026-01-07**|**RadDiff: Describing Differences in Radiology Image Sets with Natural Language**|机构待确认|[2601.03733](http://arxiv.org/abs/2601.03733)|null|
-|**2026-01-07**|**BREATH-VL: Vision-Language-Guided 6-DoF Bronchoscopy Localization via Semantic-Geometric Fusion**|机构待确认|[2601.03713](http://arxiv.org/abs/2601.03713)|null|
-|**2026-01-07**|**e5-omni: Explicit Cross-modal Alignment for Omni-modal Embeddings**|机构待确认|[2601.03666](http://arxiv.org/abs/2601.03666)|**[link](https://huggingface.co/Haon-Chen/e5-omni-7B)**|
-|**2026-01-07**|**Jailbreaking LLMs & VLMs: Mechanisms, Evaluation, and Unified Defense**|机构待确认|[2601.03594](http://arxiv.org/abs/2601.03594)|null|
-|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|机构待确认|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
-|**2026-01-07**|**Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach**|机构待确认|[2601.03534](http://arxiv.org/abs/2601.03534)|null|
-|**2026-01-07**|**SDCD: Structure-Disrupted Contrastive Decoding for Mitigating Hallucinations in Large Vision-Language Models**|机构待确认|[2601.03500](http://arxiv.org/abs/2601.03500)|null|
-|**2026-01-06**|**FROST-Drive: Scalable and Efficient End-to-End Driving with a Frozen Vision Encoder**|机构待确认|[2601.03460](http://arxiv.org/abs/2601.03460)|null|
-|**2026-01-06**|**FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin**|机构待确认|[2601.03449](http://arxiv.org/abs/2601.03449)|null|
-|**2026-01-06**|**Eye-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning**|机构待确认|[2601.03400](http://arxiv.org/abs/2601.03400)|null|
-|**2026-01-06**|**MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models**|机构待确认|[2601.03331](http://arxiv.org/abs/2601.03331)|null|
-|**2026-01-06**|**ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios**|机构待确认|[2601.03011](http://arxiv.org/abs/2601.03011)|null|
-|**2026-01-06**|**Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning**|机构待确认|[2601.02918](http://arxiv.org/abs/2601.02918)|**[link](https://ethanliang99.github.io/ZOOMIQA-Projectpage)**|
-|**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|机构待确认|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
-|**2026-01-05**|**WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks**|机构待确认|[2601.02439](http://arxiv.org/abs/2601.02439)|null|
-|**2026-01-05**|**VINO: A Unified Visual Generator with Interleaved OmniModal Context**|机构待确认|[2601.02358](http://arxiv.org/abs/2601.02358)|**[link](https://sotamak1r.github.io/VINO-web/)**|
-|**2026-01-05**|**DatBench: Discriminative, Faithful, and Efficient VLM Evaluations**|机构待确认|[2601.02316](http://arxiv.org/abs/2601.02316)|null|
-|**2026-01-05**|**BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models**|机构待确认|[2601.02147](http://arxiv.org/abs/2601.02147)|null|
-|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|机构待确认|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
-|**2026-01-05**|**Agentic Retoucher for Text-To-Image Generation**|机构待确认|[2601.02046](http://arxiv.org/abs/2601.02046)|null|
-|**2026-01-05**|**Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation**|机构待确认|[2601.01984](http://arxiv.org/abs/2601.01984)|null|
-|**2026-01-05**|**AFTER: Mitigating the Object Hallucination of LVLM via Adaptive Factual-Guided Activation Editing**|机构待确认|[2601.01957](http://arxiv.org/abs/2601.01957)|null|
-|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|机构待确认|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
-|**2026-01-05**|**MMP-A*: Multimodal Perception Enhanced Incremental Heuristic Search on Path Planning**|机构待确认|[2601.01910](http://arxiv.org/abs/2601.01910)|null|
-|**2026-01-05**|**A Hybrid Architecture for Multi-Stage Claim Document Understanding: Combining Vision-Language Models and Machine Learning for Real-Time Processing**|机构待确认|[2601.01897](http://arxiv.org/abs/2601.01897)|null|
-|**2026-01-05**|**Toward Auditable Neuro-Symbolic Reasoning in Pathology: SQL as an Explicit Trace of Evidence**|机构待确认|[2601.01875](http://arxiv.org/abs/2601.01875)|null|
-|**2026-01-05**|**Entity-Guided Multi-Task Learning for Infrared and Visible Image Fusion**|机构待确认|[2601.01870](http://arxiv.org/abs/2601.01870)|**[link](https://github.com/wyshao-01/EGMT)**|
-|**2026-01-05**|**VerLM: Explaining Face Verification Using Natural Language**|机构待确认|[2601.01798](http://arxiv.org/abs/2601.01798)|null|
-|**2026-01-05**|**Crafting Adversarial Inputs for Large Vision-Language Models Using Black-Box Optimization**|机构待确认|[2601.01747](http://arxiv.org/abs/2601.01747)|null|
-|**2026-01-04**|**FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation**|机构待确认|[2601.01513](http://arxiv.org/abs/2601.01513)|null|
-|**2026-01-04**|**Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization**|机构待确认|[2601.01483](http://arxiv.org/abs/2601.01483)|null|
-|**2026-01-04**|**AirSpatialBot: A Spatially-Aware Aerial Agent for Fine-Grained Vehicle Attribute Recognization and Retrieval**|机构待确认|[2601.01416](http://arxiv.org/abs/2601.01416)|**[link](https://github.com/VisionXLab/AirSpatialBot)**|
-|**2026-01-04**|**LinMU: Multimodal Understanding Made Linear**|机构待确认|[2601.01322](http://arxiv.org/abs/2601.01322)|null|
-|**2026-01-03**|**SPoRC-VIST: A Benchmark for Evaluating Generative Natural Narrative in Vision-Language Models**|机构待确认|[2601.01062](http://arxiv.org/abs/2601.01062)|null|
-|**2026-01-03**|**ITSELF: Attention Guided Fine-Grained Alignment for Vision-Language Retrieval**|机构待确认|[2601.01024](http://arxiv.org/abs/2601.01024)|null|
-|**2026-01-02**|**Investigating the Viability of Employing Multi-modal Large Language Models in the Context of Audio Deepfake Detection**|机构待确认|[2601.00777](http://arxiv.org/abs/2601.00777)|null|
-|**2026-01-02**|**Detecting Performance Degradation under Data Shift in Pathology Vision-Language Model**|机构待确认|[2601.00716](http://arxiv.org/abs/2601.00716)|null|
-|**2026-01-02**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|机构待确认|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
-|**2026-01-02**|**CRoPS: A Training-Free Hallucination Mitigation Framework for Vision-Language Models**|机构待确认|[2601.00659](http://arxiv.org/abs/2601.00659)|null|
-|**2026-01-02**|**DA-DPO: Cost-efficient Difficulty-aware Preference Optimization for Reducing MLLM Hallucinations**|机构待确认|[2601.00623](http://arxiv.org/abs/2601.00623)|null|
-|**2026-01-01**|**CPPO: Contrastive Perception for Vision Language Policy Optimization**|机构待确认|[2601.00501](http://arxiv.org/abs/2601.00501)|null|
-|**2026-01-01**|**Vision-Language Reasoning for Geolocalization: A Reinforcement Learning Approach**|机构待确认|[2601.00388](http://arxiv.org/abs/2601.00388)|**[link](https://github.com/aialt/geo-r)**|
-|**2026-01-01**|**FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering**|机构待确认|[2601.00269](http://arxiv.org/abs/2601.00269)|null|
-|**2026-01-01**|**TotalFM: An Organ-Separated Framework for 3D-CT Vision Foundation Models**|机构待确认|[2601.00260](http://arxiv.org/abs/2601.00260)|**[link](https://github.com/jichi-labo/TotalFM)**|
-|**2026-01-01**|**Focal-RegionFace: Generating Fine-Grained Multi-attribute Descriptions for Arbitrarily Selected Face Focal Regions**|机构待确认|[2601.00156](http://arxiv.org/abs/2601.00156)|null|
-|**2026-01-01**|**FCMBench: A Comprehensive Financial Credit Multimodal Benchmark for Real-world Applications**|机构待确认|[2601.00150](http://arxiv.org/abs/2601.00150)|null|
-|**2025-12-31**|**Explicit Abstention Knobs for Predictable Reliability in Video Question Answering**|机构待确认|[2601.00138](http://arxiv.org/abs/2601.00138)|null|
-|**2025-12-31**|**DarkEQA: Benchmarking Vision-Language Models for Embodied Question Answering in Low-Light Indoor Environments**|机构待确认|[2512.24985](http://arxiv.org/abs/2512.24985)|null|
-|**2025-12-31**|**CPJ: Explainable Agricultural Pest Diagnosis via Caption-Prompt-Judge with LLM-Judged Refinement**|机构待确认|[2512.24947](http://arxiv.org/abs/2512.24947)|**[link](https://github.com/CPJ-Agricultural/CPJ-Agricultural-Diagnosis)**|
+|**2026-01-07**|**Current Agents Fail to Leverage World Model as Tool for Foresight**|Unconfirmed|[2601.03905](http://arxiv.org/abs/2601.03905)|null|
+|**2026-01-07**|**RadDiff: Describing Differences in Radiology Image Sets with Natural Language**|Unconfirmed|[2601.03733](http://arxiv.org/abs/2601.03733)|null|
+|**2026-01-07**|**BREATH-VL: Vision-Language-Guided 6-DoF Bronchoscopy Localization via Semantic-Geometric Fusion**|Unconfirmed|[2601.03713](http://arxiv.org/abs/2601.03713)|null|
+|**2026-01-07**|**e5-omni: Explicit Cross-modal Alignment for Omni-modal Embeddings**|Unconfirmed|[2601.03666](http://arxiv.org/abs/2601.03666)|**[link](https://huggingface.co/Haon-Chen/e5-omni-7B)**|
+|**2026-01-07**|**Jailbreaking LLMs & VLMs: Mechanisms, Evaluation, and Unified Defense**|Unconfirmed|[2601.03594](http://arxiv.org/abs/2601.03594)|null|
+|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|Unconfirmed|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
+|**2026-01-07**|**Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach**|Unconfirmed|[2601.03534](http://arxiv.org/abs/2601.03534)|null|
+|**2026-01-07**|**SDCD: Structure-Disrupted Contrastive Decoding for Mitigating Hallucinations in Large Vision-Language Models**|Unconfirmed|[2601.03500](http://arxiv.org/abs/2601.03500)|null|
+|**2026-01-06**|**FROST-Drive: Scalable and Efficient End-to-End Driving with a Frozen Vision Encoder**|Unconfirmed|[2601.03460](http://arxiv.org/abs/2601.03460)|null|
+|**2026-01-06**|**FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin**|Unconfirmed|[2601.03449](http://arxiv.org/abs/2601.03449)|null|
+|**2026-01-06**|**Eye-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning**|Unconfirmed|[2601.03400](http://arxiv.org/abs/2601.03400)|null|
+|**2026-01-06**|**MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models**|Unconfirmed|[2601.03331](http://arxiv.org/abs/2601.03331)|null|
+|**2026-01-06**|**ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios**|Unconfirmed|[2601.03011](http://arxiv.org/abs/2601.03011)|null|
+|**2026-01-06**|**Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning**|Unconfirmed|[2601.02918](http://arxiv.org/abs/2601.02918)|**[link](https://ethanliang99.github.io/ZOOMIQA-Projectpage)**|
+|**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|Unconfirmed|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
+|**2026-01-05**|**WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks**|Unconfirmed|[2601.02439](http://arxiv.org/abs/2601.02439)|null|
+|**2026-01-05**|**VINO: A Unified Visual Generator with Interleaved OmniModal Context**|Unconfirmed|[2601.02358](http://arxiv.org/abs/2601.02358)|**[link](https://sotamak1r.github.io/VINO-web/)**|
+|**2026-01-05**|**DatBench: Discriminative, Faithful, and Efficient VLM Evaluations**|Unconfirmed|[2601.02316](http://arxiv.org/abs/2601.02316)|null|
+|**2026-01-05**|**BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models**|Unconfirmed|[2601.02147](http://arxiv.org/abs/2601.02147)|null|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2026-01-05**|**Agentic Retoucher for Text-To-Image Generation**|Unconfirmed|[2601.02046](http://arxiv.org/abs/2601.02046)|null|
+|**2026-01-05**|**Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation**|Unconfirmed|[2601.01984](http://arxiv.org/abs/2601.01984)|null|
+|**2026-01-05**|**AFTER: Mitigating the Object Hallucination of LVLM via Adaptive Factual-Guided Activation Editing**|Unconfirmed|[2601.01957](http://arxiv.org/abs/2601.01957)|null|
+|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|Unconfirmed|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
+|**2026-01-05**|**MMP-A*: Multimodal Perception Enhanced Incremental Heuristic Search on Path Planning**|Unconfirmed|[2601.01910](http://arxiv.org/abs/2601.01910)|null|
+|**2026-01-05**|**A Hybrid Architecture for Multi-Stage Claim Document Understanding: Combining Vision-Language Models and Machine Learning for Real-Time Processing**|Unconfirmed|[2601.01897](http://arxiv.org/abs/2601.01897)|null|
+|**2026-01-05**|**Toward Auditable Neuro-Symbolic Reasoning in Pathology: SQL as an Explicit Trace of Evidence**|Unconfirmed|[2601.01875](http://arxiv.org/abs/2601.01875)|null|
+|**2026-01-05**|**Entity-Guided Multi-Task Learning for Infrared and Visible Image Fusion**|Unconfirmed|[2601.01870](http://arxiv.org/abs/2601.01870)|**[link](https://github.com/wyshao-01/EGMT)**|
+|**2026-01-05**|**VerLM: Explaining Face Verification Using Natural Language**|Unconfirmed|[2601.01798](http://arxiv.org/abs/2601.01798)|null|
+|**2026-01-05**|**Crafting Adversarial Inputs for Large Vision-Language Models Using Black-Box Optimization**|Unconfirmed|[2601.01747](http://arxiv.org/abs/2601.01747)|null|
+|**2026-01-04**|**FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation**|Unconfirmed|[2601.01513](http://arxiv.org/abs/2601.01513)|null|
+|**2026-01-04**|**Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization**|Unconfirmed|[2601.01483](http://arxiv.org/abs/2601.01483)|null|
+|**2026-01-04**|**AirSpatialBot: A Spatially-Aware Aerial Agent for Fine-Grained Vehicle Attribute Recognization and Retrieval**|Unconfirmed|[2601.01416](http://arxiv.org/abs/2601.01416)|**[link](https://github.com/VisionXLab/AirSpatialBot)**|
+|**2026-01-04**|**LinMU: Multimodal Understanding Made Linear**|Unconfirmed|[2601.01322](http://arxiv.org/abs/2601.01322)|null|
+|**2026-01-03**|**SPoRC-VIST: A Benchmark for Evaluating Generative Natural Narrative in Vision-Language Models**|Unconfirmed|[2601.01062](http://arxiv.org/abs/2601.01062)|null|
+|**2026-01-03**|**ITSELF: Attention Guided Fine-Grained Alignment for Vision-Language Retrieval**|Unconfirmed|[2601.01024](http://arxiv.org/abs/2601.01024)|null|
+|**2026-01-02**|**Investigating the Viability of Employing Multi-modal Large Language Models in the Context of Audio Deepfake Detection**|Unconfirmed|[2601.00777](http://arxiv.org/abs/2601.00777)|null|
+|**2026-01-02**|**Detecting Performance Degradation under Data Shift in Pathology Vision-Language Model**|Unconfirmed|[2601.00716](http://arxiv.org/abs/2601.00716)|null|
+|**2026-01-02**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|Unconfirmed|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
+|**2026-01-02**|**CRoPS: A Training-Free Hallucination Mitigation Framework for Vision-Language Models**|Unconfirmed|[2601.00659](http://arxiv.org/abs/2601.00659)|null|
+|**2026-01-02**|**DA-DPO: Cost-efficient Difficulty-aware Preference Optimization for Reducing MLLM Hallucinations**|Unconfirmed|[2601.00623](http://arxiv.org/abs/2601.00623)|null|
+|**2026-01-01**|**CPPO: Contrastive Perception for Vision Language Policy Optimization**|Unconfirmed|[2601.00501](http://arxiv.org/abs/2601.00501)|null|
+|**2026-01-01**|**Vision-Language Reasoning for Geolocalization: A Reinforcement Learning Approach**|Unconfirmed|[2601.00388](http://arxiv.org/abs/2601.00388)|**[link](https://github.com/aialt/geo-r)**|
+|**2026-01-01**|**FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering**|Unconfirmed|[2601.00269](http://arxiv.org/abs/2601.00269)|null|
+|**2026-01-01**|**TotalFM: An Organ-Separated Framework for 3D-CT Vision Foundation Models**|Unconfirmed|[2601.00260](http://arxiv.org/abs/2601.00260)|**[link](https://github.com/jichi-labo/TotalFM)**|
+|**2026-01-01**|**Focal-RegionFace: Generating Fine-Grained Multi-attribute Descriptions for Arbitrarily Selected Face Focal Regions**|Unconfirmed|[2601.00156](http://arxiv.org/abs/2601.00156)|null|
+|**2026-01-01**|**FCMBench: A Comprehensive Financial Credit Multimodal Benchmark for Real-world Applications**|Unconfirmed|[2601.00150](http://arxiv.org/abs/2601.00150)|null|
+|**2025-12-31**|**Explicit Abstention Knobs for Predictable Reliability in Video Question Answering**|Unconfirmed|[2601.00138](http://arxiv.org/abs/2601.00138)|null|
+|**2025-12-31**|**DarkEQA: Benchmarking Vision-Language Models for Embodied Question Answering in Low-Light Indoor Environments**|Unconfirmed|[2512.24985](http://arxiv.org/abs/2512.24985)|null|
+|**2025-12-31**|**CPJ: Explainable Agricultural Pest Diagnosis via Caption-Prompt-Judge with LLM-Judged Refinement**|Unconfirmed|[2512.24947](http://arxiv.org/abs/2512.24947)|**[link](https://github.com/CPJ-Agricultural/CPJ-Agricultural-Diagnosis)**|
 
 </div>
 

@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 4193 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|机构待确认|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
-|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|机构待确认|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
-|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|机构待确认|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
-|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|机构待确认|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
-|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|机构待确认|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
-|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|机构待确认|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
-|**2026-03-13**|**Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies**|机构待确认|[2603.12868](http://arxiv.org/abs/2603.12868)|null|
-|**2026-03-13**|**Easy-IIL: Reducing Human Operational Burden in Interactive Imitation Learning via Assistant Experts**|机构待确认|[2603.12769](http://arxiv.org/abs/2603.12769)|null|
-|**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
-|**2026-03-13**|**Altered Thoughts, Altered Actions: Probing Chain-of-Thought Vulnerabilities in VLA Robotic Manipulation**|机构待确认|[2603.12717](http://arxiv.org/abs/2603.12717)|null|
-|**2026-03-13**|**TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation**|机构待确认|[2603.12665](http://arxiv.org/abs/2603.12665)|null|
-|**2026-03-13**|**CarPLAN: Context-Adaptive and Robust Planning with Dynamic Scene Awareness for Autonomous Driving**|机构待确认|[2603.12607](http://arxiv.org/abs/2603.12607)|null|
-|**2026-03-13**|**Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation**|机构待确认|[2603.12553](http://arxiv.org/abs/2603.12553)|null|
-|**2026-03-12**|**COAD: Constant-Time Planning for Continuous Goal Manipulation with Compressed Library and Online Adaptation**|机构待确认|[2603.12488](http://arxiv.org/abs/2603.12488)|**[link](https://github.com/elpis-lab/CoAd)**|
-|**2026-03-12**|**Beyond Motion Imitation: Is Human Motion Data Alone Sufficient to Explain Gait Control and Biomechanics?**|机构待确认|[2603.12408](http://arxiv.org/abs/2603.12408)|null|
-|**2026-03-12**|**OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams**|机构待确认|[2603.12265](http://arxiv.org/abs/2603.12265)|**[link](https://go2heart.github.io/omnistream/)**|
-|**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|机构待确认|[2603.12260](http://arxiv.org/abs/2603.12260)|**[link](https://github.com/physical-superintelligence-lab/humdex)**|
-|**2026-03-12**|**EgoIntent: An Egocentric Step-level Benchmark for Understanding What, Why, and Next**|机构待确认|[2603.12147](http://arxiv.org/abs/2603.12147)|null|
-|**2026-03-12**|**Ada3Drift: Adaptive Training-Time Drifting for One-Step 3D Visuomotor Robotic Manipulation**|机构待确认|[2603.11984](http://arxiv.org/abs/2603.11984)|null|
-|**2026-03-12**|**RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset**|机构待确认|[2603.11811](http://arxiv.org/abs/2603.11811)|**[link](https://radar-iros.netlify.app/)**|
-|**2026-03-12**|**Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks**|机构待确认|[2603.11655](http://arxiv.org/abs/2603.11655)|null|
-|**2026-03-12**|**Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets**|机构待确认|[2603.11634](http://arxiv.org/abs/2603.11634)|null|
-|**2026-03-12**|**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**|机构待确认|[2603.11558](http://arxiv.org/abs/2603.11558)|**[link](https://github.com/RoboClaw-Robotics/RoboClaw)**|
-|**2026-03-12**|**NFPO: Stabilized Policy Optimization of Normalizing Flow for Robotic Policy Learning**|机构待确认|[2603.11470](http://arxiv.org/abs/2603.11470)|null|
-|**2026-03-12**|**Grounding Robot Generalization in Training Data via Retrieval-Augmented VLMs**|机构待确认|[2603.11426](http://arxiv.org/abs/2603.11426)|null|
-|**2026-03-12**|**Seeing Isn't Orienting: A Cognitively Grounded Benchmark Reveals Systematic Orientation Failures in MLLMs Supplementary**|机构待确认|[2603.11410](http://arxiv.org/abs/2603.11410)|null|
-|**2026-03-12**|**Deployment-Time Reliability of Learned Robot Policies**|机构待确认|[2603.11400](http://arxiv.org/abs/2603.11400)|null|
-|**2026-03-11**|**Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics**|机构待确认|[2603.11383](http://arxiv.org/abs/2603.11383)|null|
-|**2026-03-11**|**RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation**|机构待确认|[2603.11106](http://arxiv.org/abs/2603.11106)|null|
-|**2026-03-11**|**PPGuide: Steering Diffusion Policies with Performance Predictive Guidance**|机构待确认|[2603.10980](http://arxiv.org/abs/2603.10980)|null|
-|**2026-03-11**|**Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials**|机构待确认|[2603.10979](http://arxiv.org/abs/2603.10979)|null|
-|**2026-03-12**|**Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment**|机构待确认|[2603.10929](http://arxiv.org/abs/2603.10929)|**[link](https://github.com/yfqi/lifelong_mlr_ifa)**|
-|**2026-03-11**|**FG-CLTP: Fine-Grained Contrastive Language Tactile Pretraining for Robotic Manipulation**|机构待确认|[2603.10871](http://arxiv.org/abs/2603.10871)|null|
-|**2026-03-11**|**Splat2Real: Novel-view Scaling for Physical AI with 3D Gaussian Splatting**|机构待确认|[2603.10638](http://arxiv.org/abs/2603.10638)|null|
-|**2026-03-11**|**TacLoc: Global Tactile Localization on Objects from a Registration Perspective**|机构待确认|[2603.10565](http://arxiv.org/abs/2603.10565)|null|
-|**2026-03-11**|**DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference**|机构待确认|[2603.10469](http://arxiv.org/abs/2603.10469)|null|
-|**2026-03-11**|**DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control**|机构待确认|[2603.10448](http://arxiv.org/abs/2603.10448)|**[link](https://dit4dit.github.io/)**|
-|**2026-03-11**|**ScanDP: Generalizable 3D Scanning with Diffusion Policy**|机构待确认|[2603.10390](http://arxiv.org/abs/2603.10390)|**[link](https://treeitsuki.github.io/ScanDP/)**|
-|**2026-03-11**|**Overcoming Visual Clutter in Vision Language Action Models via Concept-Gated Visual Distillation**|机构待确认|[2603.10340](http://arxiv.org/abs/2603.10340)|null|
-|**2026-03-10**|**AR-VLA: True Autoregressive Action Expert for Vision-Language-Action Models**|机构待确认|[2603.10126](http://arxiv.org/abs/2603.10126)|null|
-|**2026-03-10**|**TiPToP: A Modular Open-Vocabulary Planning System for Robotic Manipulation**|机构待确认|[2603.09971](http://arxiv.org/abs/2603.09971)|**[link](https://tiptop-robot.github.io)**|
-|**2026-03-10**|**Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization**|机构待确认|[2603.09956](http://arxiv.org/abs/2603.09956)|null|
-|**2026-03-10**|**MuxGel: Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction**|机构待确认|[2603.09761](http://arxiv.org/abs/2603.09761)|null|
-|**2026-03-10**|**ReTac-ACT: A State-Gated Vision-Tactile Fusion Transformer for Precision Assembly**|机构待确认|[2603.09565](http://arxiv.org/abs/2603.09565)|null|
-|**2026-03-10**|**NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models**|机构待确认|[2603.09542](http://arxiv.org/abs/2603.09542)|**[link](https://zuzuzzy.github.io/NS-VLA/)**|
-|**2026-03-10**|**From Flow to One Step: Real-Time Multi-Modal Trajectory Policies via Implicit Maximum Likelihood Estimation-based Distribution Distillation**|机构待确认|[2603.09415](http://arxiv.org/abs/2603.09415)|**[link](https://sites.google.com/view/flow2one)**|
-|**2026-03-10**|**CORAL: Scalable Multi-Task Robot Learning via LoRA Experts**|机构待确认|[2603.09298](http://arxiv.org/abs/2603.09298)|null|
-|**2026-03-10**|**See, Plan, Rewind: Progress-Aware Vision-Language-Action Models for Robust Robotic Manipulation**|机构待确认|[2603.09292](http://arxiv.org/abs/2603.09292)|**[link](https://tingjundai.github.io/SPRVLA/)**|
-|**2026-03-10**|**TRIP-Bag: A Portable Teleoperation System for Plug-and-Play Robotic Arms and Leaders**|机构待确认|[2603.09226](http://arxiv.org/abs/2603.09226)|null|
-|**2026-03-10**|**DexHiL: A Human-in-the-Loop Framework for Vision-Language-Action Model Post-Training in Dexterous Manipulation**|机构待确认|[2603.09121](http://arxiv.org/abs/2603.09121)|null|
+|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|Unconfirmed|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
+|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|Unconfirmed|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
+|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|Unconfirmed|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
+|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|Unconfirmed|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
+|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|Unconfirmed|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
+|**2026-03-13**|**Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies**|Unconfirmed|[2603.12868](http://arxiv.org/abs/2603.12868)|null|
+|**2026-03-13**|**Easy-IIL: Reducing Human Operational Burden in Interactive Imitation Learning via Assistant Experts**|Unconfirmed|[2603.12769](http://arxiv.org/abs/2603.12769)|null|
+|**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
+|**2026-03-13**|**Altered Thoughts, Altered Actions: Probing Chain-of-Thought Vulnerabilities in VLA Robotic Manipulation**|Unconfirmed|[2603.12717](http://arxiv.org/abs/2603.12717)|null|
+|**2026-03-13**|**TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation**|Unconfirmed|[2603.12665](http://arxiv.org/abs/2603.12665)|null|
+|**2026-03-13**|**CarPLAN: Context-Adaptive and Robust Planning with Dynamic Scene Awareness for Autonomous Driving**|Unconfirmed|[2603.12607](http://arxiv.org/abs/2603.12607)|null|
+|**2026-03-13**|**Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation**|Unconfirmed|[2603.12553](http://arxiv.org/abs/2603.12553)|null|
+|**2026-03-12**|**COAD: Constant-Time Planning for Continuous Goal Manipulation with Compressed Library and Online Adaptation**|Unconfirmed|[2603.12488](http://arxiv.org/abs/2603.12488)|**[link](https://github.com/elpis-lab/CoAd)**|
+|**2026-03-12**|**Beyond Motion Imitation: Is Human Motion Data Alone Sufficient to Explain Gait Control and Biomechanics?**|Unconfirmed|[2603.12408](http://arxiv.org/abs/2603.12408)|null|
+|**2026-03-12**|**OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams**|Unconfirmed|[2603.12265](http://arxiv.org/abs/2603.12265)|**[link](https://go2heart.github.io/omnistream/)**|
+|**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|Unconfirmed|[2603.12260](http://arxiv.org/abs/2603.12260)|**[link](https://github.com/physical-superintelligence-lab/humdex)**|
+|**2026-03-12**|**EgoIntent: An Egocentric Step-level Benchmark for Understanding What, Why, and Next**|Unconfirmed|[2603.12147](http://arxiv.org/abs/2603.12147)|null|
+|**2026-03-12**|**Ada3Drift: Adaptive Training-Time Drifting for One-Step 3D Visuomotor Robotic Manipulation**|Unconfirmed|[2603.11984](http://arxiv.org/abs/2603.11984)|null|
+|**2026-03-12**|**RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset**|Unconfirmed|[2603.11811](http://arxiv.org/abs/2603.11811)|**[link](https://radar-iros.netlify.app/)**|
+|**2026-03-12**|**Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks**|Unconfirmed|[2603.11655](http://arxiv.org/abs/2603.11655)|null|
+|**2026-03-12**|**Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets**|Unconfirmed|[2603.11634](http://arxiv.org/abs/2603.11634)|null|
+|**2026-03-12**|**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**|Unconfirmed|[2603.11558](http://arxiv.org/abs/2603.11558)|**[link](https://github.com/RoboClaw-Robotics/RoboClaw)**|
+|**2026-03-12**|**NFPO: Stabilized Policy Optimization of Normalizing Flow for Robotic Policy Learning**|Unconfirmed|[2603.11470](http://arxiv.org/abs/2603.11470)|null|
+|**2026-03-12**|**Grounding Robot Generalization in Training Data via Retrieval-Augmented VLMs**|Unconfirmed|[2603.11426](http://arxiv.org/abs/2603.11426)|null|
+|**2026-03-12**|**Seeing Isn't Orienting: A Cognitively Grounded Benchmark Reveals Systematic Orientation Failures in MLLMs Supplementary**|Unconfirmed|[2603.11410](http://arxiv.org/abs/2603.11410)|null|
+|**2026-03-12**|**Deployment-Time Reliability of Learned Robot Policies**|Unconfirmed|[2603.11400](http://arxiv.org/abs/2603.11400)|null|
+|**2026-03-11**|**Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics**|Unconfirmed|[2603.11383](http://arxiv.org/abs/2603.11383)|null|
+|**2026-03-11**|**RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation**|Unconfirmed|[2603.11106](http://arxiv.org/abs/2603.11106)|null|
+|**2026-03-11**|**PPGuide: Steering Diffusion Policies with Performance Predictive Guidance**|Unconfirmed|[2603.10980](http://arxiv.org/abs/2603.10980)|null|
+|**2026-03-11**|**Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials**|Unconfirmed|[2603.10979](http://arxiv.org/abs/2603.10979)|null|
+|**2026-03-12**|**Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment**|Unconfirmed|[2603.10929](http://arxiv.org/abs/2603.10929)|**[link](https://github.com/yfqi/lifelong_mlr_ifa)**|
+|**2026-03-11**|**FG-CLTP: Fine-Grained Contrastive Language Tactile Pretraining for Robotic Manipulation**|Unconfirmed|[2603.10871](http://arxiv.org/abs/2603.10871)|null|
+|**2026-03-11**|**Splat2Real: Novel-view Scaling for Physical AI with 3D Gaussian Splatting**|Unconfirmed|[2603.10638](http://arxiv.org/abs/2603.10638)|null|
+|**2026-03-11**|**TacLoc: Global Tactile Localization on Objects from a Registration Perspective**|Unconfirmed|[2603.10565](http://arxiv.org/abs/2603.10565)|null|
+|**2026-03-11**|**DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference**|Unconfirmed|[2603.10469](http://arxiv.org/abs/2603.10469)|null|
+|**2026-03-11**|**DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control**|Unconfirmed|[2603.10448](http://arxiv.org/abs/2603.10448)|**[link](https://dit4dit.github.io/)**|
+|**2026-03-11**|**ScanDP: Generalizable 3D Scanning with Diffusion Policy**|Unconfirmed|[2603.10390](http://arxiv.org/abs/2603.10390)|**[link](https://treeitsuki.github.io/ScanDP/)**|
+|**2026-03-11**|**Overcoming Visual Clutter in Vision Language Action Models via Concept-Gated Visual Distillation**|Unconfirmed|[2603.10340](http://arxiv.org/abs/2603.10340)|null|
+|**2026-03-10**|**AR-VLA: True Autoregressive Action Expert for Vision-Language-Action Models**|Unconfirmed|[2603.10126](http://arxiv.org/abs/2603.10126)|null|
+|**2026-03-10**|**TiPToP: A Modular Open-Vocabulary Planning System for Robotic Manipulation**|Unconfirmed|[2603.09971](http://arxiv.org/abs/2603.09971)|**[link](https://tiptop-robot.github.io)**|
+|**2026-03-10**|**Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization**|Unconfirmed|[2603.09956](http://arxiv.org/abs/2603.09956)|null|
+|**2026-03-10**|**MuxGel: Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction**|Unconfirmed|[2603.09761](http://arxiv.org/abs/2603.09761)|null|
+|**2026-03-10**|**ReTac-ACT: A State-Gated Vision-Tactile Fusion Transformer for Precision Assembly**|Unconfirmed|[2603.09565](http://arxiv.org/abs/2603.09565)|null|
+|**2026-03-10**|**NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models**|Unconfirmed|[2603.09542](http://arxiv.org/abs/2603.09542)|**[link](https://zuzuzzy.github.io/NS-VLA/)**|
+|**2026-03-10**|**From Flow to One Step: Real-Time Multi-Modal Trajectory Policies via Implicit Maximum Likelihood Estimation-based Distribution Distillation**|Unconfirmed|[2603.09415](http://arxiv.org/abs/2603.09415)|**[link](https://sites.google.com/view/flow2one)**|
+|**2026-03-10**|**CORAL: Scalable Multi-Task Robot Learning via LoRA Experts**|Unconfirmed|[2603.09298](http://arxiv.org/abs/2603.09298)|null|
+|**2026-03-10**|**See, Plan, Rewind: Progress-Aware Vision-Language-Action Models for Robust Robotic Manipulation**|Unconfirmed|[2603.09292](http://arxiv.org/abs/2603.09292)|**[link](https://tingjundai.github.io/SPRVLA/)**|
+|**2026-03-10**|**TRIP-Bag: A Portable Teleoperation System for Plug-and-Play Robotic Arms and Leaders**|Unconfirmed|[2603.09226](http://arxiv.org/abs/2603.09226)|null|
+|**2026-03-10**|**DexHiL: A Human-in-the-Loop Framework for Vision-Language-Action Model Post-Training in Dexterous Manipulation**|Unconfirmed|[2603.09121](http://arxiv.org/abs/2603.09121)|null|
 
 </div>
 

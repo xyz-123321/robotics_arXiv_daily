@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 2547 篇 · 第 13 / 51 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|机构待确认|[2610.06235](http://arxiv.org/abs/2610.06235)|null|
-|**2026-10-05**|**Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models**|机构待确认|[2610.06184](http://arxiv.org/abs/2610.06184)|null|
-|**2026-10-05**|**How (and How Not) to Use Data Augmentation in VLA Post-Training**|机构待确认|[2610.05994](http://arxiv.org/abs/2610.05994)|**[link](https://bramgrooten.nl/vla-augm/)**|
-|**2026-10-05**|**OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies**|机构待确认|[2610.05878](http://arxiv.org/abs/2610.05878)|null|
-|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|机构待确认|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
-|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|机构待确认|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-04**|**When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models**|机构待确认|[2610.05492](http://arxiv.org/abs/2610.05492)|null|
-|**2026-10-04**|**EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation**|机构待确认|[2610.05418](http://arxiv.org/abs/2610.05418)|null|
-|**2026-10-04**|**When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA**|机构待确认|[2610.05273](http://arxiv.org/abs/2610.05273)|null|
-|**2026-10-04**|**Vela: Scaling Vision-Language-Action Models with Adaptive Action Curve Parametrization**|机构待确认|[2610.05230](http://arxiv.org/abs/2610.05230)|null|
-|**2026-10-04**|**A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies**|机构待确认|[2610.05166](http://arxiv.org/abs/2610.05166)|null|
-|**2026-10-04**|**Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design**|机构待确认|[2610.05062](http://arxiv.org/abs/2610.05062)|null|
-|**2026-10-04**|**GeoBridge-VLA: Geometry-Aware Residual Adaptation for Vision-Language-Action Models**|机构待确认|[2610.05026](http://arxiv.org/abs/2610.05026)|null|
-|**2026-10-04**|**Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA**|机构待确认|[2610.05025](http://arxiv.org/abs/2610.05025)|null|
-|**2026-10-04**|**DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling**|机构待确认|[2610.04933](http://arxiv.org/abs/2610.04933)|null|
-|**2026-10-02**|**Detect and Suppress: A Mechanistic Defense against Adversarial Patches in VLA Models**|机构待确认|[2610.03498](http://arxiv.org/abs/2610.03498)|null|
-|**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|机构待确认|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|
-|**2026-10-02**|**MixVLA: Adaptive Mixing of Non-Invariant Information for Generalizable Vision-Language-Action Models**|机构待确认|[2610.02898](http://arxiv.org/abs/2610.02898)|null|
-|**2026-10-02**|**FastOPD: On-Policy Distillation for Lightweight VLA Deployment**|机构待确认|[2610.02832](http://arxiv.org/abs/2610.02832)|**[link](https://fastopd.github.io/)**|
-|**2026-10-02**|**SARI: Phase-Split Sim-Real Co-Training for Contact-Rich Manipulation**|机构待确认|[2610.02804](http://arxiv.org/abs/2610.02804)|null|
-|**2026-10-02**|**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**|机构待确认|[2610.02802](http://arxiv.org/abs/2610.02802)|null|
-|**2026-10-02**|**SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?**|机构待确认|[2610.02784](http://arxiv.org/abs/2610.02784)|null|
-|**2026-10-02**|**RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer**|机构待确认|[2610.02717](http://arxiv.org/abs/2610.02717)|null|
-|**2026-10-02**|**CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation**|机构待确认|[2610.02666](http://arxiv.org/abs/2610.02666)|null|
-|**2026-10-02**|**Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination**|机构待确认|[2610.02626](http://arxiv.org/abs/2610.02626)|null|
-|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|机构待确认|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
-|**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|机构待确认|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
-|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|机构待确认|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
-|**2026-10-01**|**UniWAM: Unified World-Action Model**|机构待确认|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
-|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|机构待确认|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
-|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|机构待确认|[2610.01856](http://arxiv.org/abs/2610.01856)|null|
-|**2026-10-01**|**Continuous Conditioning of VLAs with Augmenting EMG and Visual Task Descriptors**|机构待确认|[2610.01794](http://arxiv.org/abs/2610.01794)|null|
-|**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|机构待确认|[2610.01741](http://arxiv.org/abs/2610.01741)|**[link](https://jiutian-vl.github.io/ATI-VLA-page/)**|
-|**2026-10-01**|**Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks**|机构待确认|[2610.01351](http://arxiv.org/abs/2610.01351)|null|
-|**2026-10-01**|**WBAG: A Whole-Body and Attached-Geometry Safety Framework for Vision-Language-Action Manipulation**|机构待确认|[2610.01083](http://arxiv.org/abs/2610.01083)|**[link](https://samuelzhen.com/projects/wbag)**|
-|**2026-10-01**|**Divide-and-Remember: Recursive Action-Relevant Memory for Long-Horizon VLA Policies**|机构待确认|[2610.00982](http://arxiv.org/abs/2610.00982)|null|
-|**2026-10-01**|**NarrativeFlow: Flow-Based Vision-Language-Action Model Using Robot Velocity Fields**|机构待确认|[2610.00981](http://arxiv.org/abs/2610.00981)|null|
-|**2026-10-01**|**eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing**|机构待确认|[2610.00913](http://arxiv.org/abs/2610.00913)|null|
-|**2026-10-01**|**TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models**|机构待确认|[2610.00899](http://arxiv.org/abs/2610.00899)|**[link](https://kskshr.github.io/toast/)**|
-|**2026-09-30**|**ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control**|机构待确认|[2610.00801](http://arxiv.org/abs/2610.00801)|**[link](https://ecomem.github.io/)**|
-|**2026-09-30**|**MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation**|机构待确认|[2610.00604](http://arxiv.org/abs/2610.00604)|null|
-|**2026-09-30**|**When Reasoning Helps Action: Monitoring and Steering Chain-of-Thought in Vision-Language-Action Policies**|机构待确认|[2610.00601](http://arxiv.org/abs/2610.00601)|null|
-|**2026-09-30**|**Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation**|机构待确认|[2610.00575](http://arxiv.org/abs/2610.00575)|null|
-|**2026-09-30**|**Same Scene, Different Task: Skill Alignment for Compositional Generalization in VLAs**|机构待确认|[2610.00524](http://arxiv.org/abs/2610.00524)|**[link](https://taegeunyang.github.io/craft/)**|
-|**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|机构待确认|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
-|**2026-09-30**|**WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents**|机构待确认|[2609.40325](http://arxiv.org/abs/2609.40325)|null|
-|**2026-09-30**|**Tactile Curiosity Drives Robot Interaction**|机构待确认|[2609.40134](http://arxiv.org/abs/2609.40134)|**[link](https://go.klem.nz/tacex)**|
-|**2026-09-30**|**Multi-Link Safety Filtering for VLA Policies Around Moving Hazards**|机构待确认|[2609.40007](http://arxiv.org/abs/2609.40007)|**[link](https://yathag.github.io/multilink-safety-filter/)**|
-|**2026-09-30**|**EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action**|机构待确认|[2609.39973](http://arxiv.org/abs/2609.39973)|null|
-|**2026-09-30**|**When Instructions Retrieve Trajectories: Diagnosing and Mitigating Generalization Failures in VLA Models**|机构待确认|[2609.39971](http://arxiv.org/abs/2609.39971)|null|
+|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|Unconfirmed|[2610.06235](http://arxiv.org/abs/2610.06235)|null|
+|**2026-10-05**|**Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models**|Unconfirmed|[2610.06184](http://arxiv.org/abs/2610.06184)|null|
+|**2026-10-05**|**How (and How Not) to Use Data Augmentation in VLA Post-Training**|Unconfirmed|[2610.05994](http://arxiv.org/abs/2610.05994)|**[link](https://bramgrooten.nl/vla-augm/)**|
+|**2026-10-05**|**OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies**|Unconfirmed|[2610.05878](http://arxiv.org/abs/2610.05878)|null|
+|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Unconfirmed|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
+|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|Unconfirmed|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
+|**2026-10-04**|**When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models**|Unconfirmed|[2610.05492](http://arxiv.org/abs/2610.05492)|null|
+|**2026-10-04**|**EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation**|Unconfirmed|[2610.05418](http://arxiv.org/abs/2610.05418)|null|
+|**2026-10-04**|**When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA**|Unconfirmed|[2610.05273](http://arxiv.org/abs/2610.05273)|null|
+|**2026-10-04**|**Vela: Scaling Vision-Language-Action Models with Adaptive Action Curve Parametrization**|Unconfirmed|[2610.05230](http://arxiv.org/abs/2610.05230)|null|
+|**2026-10-04**|**A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies**|Unconfirmed|[2610.05166](http://arxiv.org/abs/2610.05166)|null|
+|**2026-10-04**|**Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design**|Unconfirmed|[2610.05062](http://arxiv.org/abs/2610.05062)|null|
+|**2026-10-04**|**GeoBridge-VLA: Geometry-Aware Residual Adaptation for Vision-Language-Action Models**|Unconfirmed|[2610.05026](http://arxiv.org/abs/2610.05026)|null|
+|**2026-10-04**|**Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA**|Unconfirmed|[2610.05025](http://arxiv.org/abs/2610.05025)|null|
+|**2026-10-04**|**DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling**|Unconfirmed|[2610.04933](http://arxiv.org/abs/2610.04933)|null|
+|**2026-10-02**|**Detect and Suppress: A Mechanistic Defense against Adversarial Patches in VLA Models**|Unconfirmed|[2610.03498](http://arxiv.org/abs/2610.03498)|null|
+|**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|Unconfirmed|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|
+|**2026-10-02**|**MixVLA: Adaptive Mixing of Non-Invariant Information for Generalizable Vision-Language-Action Models**|Unconfirmed|[2610.02898](http://arxiv.org/abs/2610.02898)|null|
+|**2026-10-02**|**FastOPD: On-Policy Distillation for Lightweight VLA Deployment**|Unconfirmed|[2610.02832](http://arxiv.org/abs/2610.02832)|**[link](https://fastopd.github.io/)**|
+|**2026-10-02**|**SARI: Phase-Split Sim-Real Co-Training for Contact-Rich Manipulation**|Unconfirmed|[2610.02804](http://arxiv.org/abs/2610.02804)|null|
+|**2026-10-02**|**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**|Unconfirmed|[2610.02802](http://arxiv.org/abs/2610.02802)|null|
+|**2026-10-02**|**SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?**|Unconfirmed|[2610.02784](http://arxiv.org/abs/2610.02784)|null|
+|**2026-10-02**|**RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer**|Unconfirmed|[2610.02717](http://arxiv.org/abs/2610.02717)|null|
+|**2026-10-02**|**CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation**|Unconfirmed|[2610.02666](http://arxiv.org/abs/2610.02666)|null|
+|**2026-10-02**|**Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination**|Unconfirmed|[2610.02626](http://arxiv.org/abs/2610.02626)|null|
+|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Unconfirmed|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
+|**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|Unconfirmed|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
+|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
+|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|Unconfirmed|[2610.01856](http://arxiv.org/abs/2610.01856)|null|
+|**2026-10-01**|**Continuous Conditioning of VLAs with Augmenting EMG and Visual Task Descriptors**|Unconfirmed|[2610.01794](http://arxiv.org/abs/2610.01794)|null|
+|**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|Unconfirmed|[2610.01741](http://arxiv.org/abs/2610.01741)|**[link](https://jiutian-vl.github.io/ATI-VLA-page/)**|
+|**2026-10-01**|**Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks**|Unconfirmed|[2610.01351](http://arxiv.org/abs/2610.01351)|null|
+|**2026-10-01**|**WBAG: A Whole-Body and Attached-Geometry Safety Framework for Vision-Language-Action Manipulation**|Unconfirmed|[2610.01083](http://arxiv.org/abs/2610.01083)|**[link](https://samuelzhen.com/projects/wbag)**|
+|**2026-10-01**|**Divide-and-Remember: Recursive Action-Relevant Memory for Long-Horizon VLA Policies**|Unconfirmed|[2610.00982](http://arxiv.org/abs/2610.00982)|null|
+|**2026-10-01**|**NarrativeFlow: Flow-Based Vision-Language-Action Model Using Robot Velocity Fields**|Unconfirmed|[2610.00981](http://arxiv.org/abs/2610.00981)|null|
+|**2026-10-01**|**eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing**|Unconfirmed|[2610.00913](http://arxiv.org/abs/2610.00913)|null|
+|**2026-10-01**|**TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models**|Unconfirmed|[2610.00899](http://arxiv.org/abs/2610.00899)|**[link](https://kskshr.github.io/toast/)**|
+|**2026-09-30**|**ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control**|Unconfirmed|[2610.00801](http://arxiv.org/abs/2610.00801)|**[link](https://ecomem.github.io/)**|
+|**2026-09-30**|**MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation**|Unconfirmed|[2610.00604](http://arxiv.org/abs/2610.00604)|null|
+|**2026-09-30**|**When Reasoning Helps Action: Monitoring and Steering Chain-of-Thought in Vision-Language-Action Policies**|Unconfirmed|[2610.00601](http://arxiv.org/abs/2610.00601)|null|
+|**2026-09-30**|**Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation**|Unconfirmed|[2610.00575](http://arxiv.org/abs/2610.00575)|null|
+|**2026-09-30**|**Same Scene, Different Task: Skill Alignment for Compositional Generalization in VLAs**|Unconfirmed|[2610.00524](http://arxiv.org/abs/2610.00524)|**[link](https://taegeunyang.github.io/craft/)**|
+|**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|Unconfirmed|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
+|**2026-09-30**|**WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents**|Unconfirmed|[2609.40325](http://arxiv.org/abs/2609.40325)|null|
+|**2026-09-30**|**Tactile Curiosity Drives Robot Interaction**|Unconfirmed|[2609.40134](http://arxiv.org/abs/2609.40134)|**[link](https://go.klem.nz/tacex)**|
+|**2026-09-30**|**Multi-Link Safety Filtering for VLA Policies Around Moving Hazards**|Unconfirmed|[2609.40007](http://arxiv.org/abs/2609.40007)|**[link](https://yathag.github.io/multilink-safety-filter/)**|
+|**2026-09-30**|**EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action**|Unconfirmed|[2609.39973](http://arxiv.org/abs/2609.39973)|null|
+|**2026-09-30**|**When Instructions Retrieve Trajectories: Diagnosing and Mitigating Generalization Failures in VLA Models**|Unconfirmed|[2609.39971](http://arxiv.org/abs/2609.39971)|null|
 
 </div>
 

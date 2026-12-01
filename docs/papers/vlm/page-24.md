@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 24 / 131 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|机构待确认|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
-|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|机构待确认|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
-|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|机构待确认|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
-|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|机构待确认|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
-|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|机构待确认|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
-|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|机构待确认|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
-|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|机构待确认|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
-|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|机构待确认|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
-|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|机构待确认|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
-|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|机构待确认|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
-|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|机构待确认|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
-|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|机构待确认|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
-|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|机构待确认|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
-|**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|机构待确认|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
-|**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|机构待确认|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
-|**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|机构待确认|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
-|**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|机构待确认|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
-|**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|机构待确认|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
-|**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|机构待确认|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
-|**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|机构待确认|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
-|**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|机构待确认|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
-|**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|机构待确认|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
-|**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|机构待确认|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
-|**2026-08-26**|**Not All Attention Heads Contribute to Critical Visual Token Selection: Head-Aware Pruning Matters More**|机构待确认|[2608.25332](http://arxiv.org/abs/2608.25332)|null|
-|**2026-08-26**|**PointRL: Learning Point-Level Vision-Language Grounding from Verifiable Annotation Evidence**|机构待确认|[2608.25299](http://arxiv.org/abs/2608.25299)|null|
-|**2026-08-25**|**X-MULTI: VLM-based Imaging Factor Disentanglement for Factor-Aware Image Synthesis**|机构待确认|[2608.24563](http://arxiv.org/abs/2608.24563)|null|
-|**2026-08-25**|**DoublesEval: Diagnosing Multi-Agent Tactical Reasoning in Vision-Language Models via Professional Doubles Badminton**|机构待确认|[2608.24439](http://arxiv.org/abs/2608.24439)|**[link](https://github.com/Chengjt1999/DoublesEval}{)**|
-|**2026-08-25**|**Vision Language Model Fusion for Explainable Face Recognition**|机构待确认|[2608.24430](http://arxiv.org/abs/2608.24430)|null|
-|**2026-08-25**|**VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models**|机构待确认|[2608.24302](http://arxiv.org/abs/2608.24302)|null|
-|**2026-08-25**|**Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing**|机构待确认|[2608.24263](http://arxiv.org/abs/2608.24263)|null|
-|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|机构待确认|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
-|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|机构待确认|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
-|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|机构待确认|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
-|**2026-08-25**|**PlaceSeek: Human-Centered Geospatial Retrieval of Urban Outdoor Places via Semantic Grounding and Affective Alignment**|机构待确认|[2608.24133](http://arxiv.org/abs/2608.24133)|null|
-|**2026-08-25**|**MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models**|机构待确认|[2608.24118](http://arxiv.org/abs/2608.24118)|null|
-|**2026-08-25**|**SIREN-Bench: Behavior-Driven Generation and Evaluation of Emergency-Vehicle Interactions**|机构待确认|[2608.24094](http://arxiv.org/abs/2608.24094)|null|
-|**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|机构待确认|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
-|**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|机构待确认|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
-|**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|机构待确认|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
-|**2026-08-25**|**When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs**|机构待确认|[2608.23978](http://arxiv.org/abs/2608.23978)|null|
-|**2026-08-25**|**RefineRank: Joint Box Refinement and Ranking for Surgical Spatio-Temporal Grounding**|机构待确认|[2608.23928](http://arxiv.org/abs/2608.23928)|**[link](https://github.com/linzhe001/RefineRank](https://github.com/linzhe001/RefineRank)**|
-|**2026-08-24**|**HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment**|机构待确认|[2608.23921](http://arxiv.org/abs/2608.23921)|**[link](https://github.com/baokou-fw2/HAP)**|
-|**2026-08-24**|**LG-GER: Language-Guided Group Emotion Recognition via Multimodal Evidence Distillation**|机构待确认|[2608.23880](http://arxiv.org/abs/2608.23880)|null|
-|**2026-08-24**|**Gen2Physics: Grounding Generated 3D Meshes in Physics via Multi-View Material Decomposition**|机构待确认|[2608.23869](http://arxiv.org/abs/2608.23869)|null|
-|**2026-08-24**|**LUX: A Lesion-Aware Graph-Conditioned Visual - Language Architecture for Explainable Endoscopic Captioning**|机构待确认|[2608.23853](http://arxiv.org/abs/2608.23853)|null|
-|**2026-08-24**|**EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings**|机构待确认|[2608.23563](http://arxiv.org/abs/2608.23563)|null|
-|**2026-08-24**|**Investigating Relational Reasoning in VLMs**|机构待确认|[2608.23518](http://arxiv.org/abs/2608.23518)|null|
-|**2026-08-24**|**Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search**|机构待确认|[2608.23503](http://arxiv.org/abs/2608.23503)|null|
-|**2026-08-24**|**What's the Catch? Evaluating Temporal Consistency in Vision-Language Models**|机构待确认|[2608.23474](http://arxiv.org/abs/2608.23474)|null|
-|**2026-08-24**|**OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation**|机构待确认|[2608.23354](http://arxiv.org/abs/2608.23354)|**[link](https://github.com/avanalperen/OptiSight-Python-Multimodal-CoT-for-Visual-Reasoning)**|
+|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|Unconfirmed|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
+|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|Unconfirmed|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
+|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|Unconfirmed|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
+|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|Unconfirmed|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
+|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|Unconfirmed|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
+|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|Unconfirmed|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
+|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|Unconfirmed|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
+|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|Unconfirmed|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
+|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|Unconfirmed|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
+|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|Unconfirmed|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
+|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|Unconfirmed|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
+|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
+|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|Unconfirmed|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
+|**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|Unconfirmed|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
+|**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|Unconfirmed|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
+|**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|Unconfirmed|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
+|**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|Unconfirmed|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
+|**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|Unconfirmed|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
+|**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|Unconfirmed|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
+|**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|Unconfirmed|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
+|**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|Unconfirmed|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
+|**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|Unconfirmed|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
+|**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|Unconfirmed|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
+|**2026-08-26**|**Not All Attention Heads Contribute to Critical Visual Token Selection: Head-Aware Pruning Matters More**|Unconfirmed|[2608.25332](http://arxiv.org/abs/2608.25332)|null|
+|**2026-08-26**|**PointRL: Learning Point-Level Vision-Language Grounding from Verifiable Annotation Evidence**|Unconfirmed|[2608.25299](http://arxiv.org/abs/2608.25299)|null|
+|**2026-08-25**|**X-MULTI: VLM-based Imaging Factor Disentanglement for Factor-Aware Image Synthesis**|Unconfirmed|[2608.24563](http://arxiv.org/abs/2608.24563)|null|
+|**2026-08-25**|**DoublesEval: Diagnosing Multi-Agent Tactical Reasoning in Vision-Language Models via Professional Doubles Badminton**|Unconfirmed|[2608.24439](http://arxiv.org/abs/2608.24439)|**[link](https://github.com/Chengjt1999/DoublesEval}{)**|
+|**2026-08-25**|**Vision Language Model Fusion for Explainable Face Recognition**|Unconfirmed|[2608.24430](http://arxiv.org/abs/2608.24430)|null|
+|**2026-08-25**|**VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models**|Unconfirmed|[2608.24302](http://arxiv.org/abs/2608.24302)|null|
+|**2026-08-25**|**Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing**|Unconfirmed|[2608.24263](http://arxiv.org/abs/2608.24263)|null|
+|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|Unconfirmed|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
+|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|Unconfirmed|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
+|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|Unconfirmed|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
+|**2026-08-25**|**PlaceSeek: Human-Centered Geospatial Retrieval of Urban Outdoor Places via Semantic Grounding and Affective Alignment**|Unconfirmed|[2608.24133](http://arxiv.org/abs/2608.24133)|null|
+|**2026-08-25**|**MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models**|Unconfirmed|[2608.24118](http://arxiv.org/abs/2608.24118)|null|
+|**2026-08-25**|**SIREN-Bench: Behavior-Driven Generation and Evaluation of Emergency-Vehicle Interactions**|Unconfirmed|[2608.24094](http://arxiv.org/abs/2608.24094)|null|
+|**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|Unconfirmed|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
+|**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|Unconfirmed|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
+|**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|Unconfirmed|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
+|**2026-08-25**|**When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs**|Unconfirmed|[2608.23978](http://arxiv.org/abs/2608.23978)|null|
+|**2026-08-25**|**RefineRank: Joint Box Refinement and Ranking for Surgical Spatio-Temporal Grounding**|Unconfirmed|[2608.23928](http://arxiv.org/abs/2608.23928)|**[link](https://github.com/linzhe001/RefineRank](https://github.com/linzhe001/RefineRank)**|
+|**2026-08-24**|**HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment**|Unconfirmed|[2608.23921](http://arxiv.org/abs/2608.23921)|**[link](https://github.com/baokou-fw2/HAP)**|
+|**2026-08-24**|**LG-GER: Language-Guided Group Emotion Recognition via Multimodal Evidence Distillation**|Unconfirmed|[2608.23880](http://arxiv.org/abs/2608.23880)|null|
+|**2026-08-24**|**Gen2Physics: Grounding Generated 3D Meshes in Physics via Multi-View Material Decomposition**|Unconfirmed|[2608.23869](http://arxiv.org/abs/2608.23869)|null|
+|**2026-08-24**|**LUX: A Lesion-Aware Graph-Conditioned Visual - Language Architecture for Explainable Endoscopic Captioning**|Unconfirmed|[2608.23853](http://arxiv.org/abs/2608.23853)|null|
+|**2026-08-24**|**EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings**|Unconfirmed|[2608.23563](http://arxiv.org/abs/2608.23563)|null|
+|**2026-08-24**|**Investigating Relational Reasoning in VLMs**|Unconfirmed|[2608.23518](http://arxiv.org/abs/2608.23518)|null|
+|**2026-08-24**|**Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search**|Unconfirmed|[2608.23503](http://arxiv.org/abs/2608.23503)|null|
+|**2026-08-24**|**What's the Catch? Evaluating Temporal Consistency in Vision-Language Models**|Unconfirmed|[2608.23474](http://arxiv.org/abs/2608.23474)|null|
+|**2026-08-24**|**OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation**|Unconfirmed|[2608.23354](http://arxiv.org/abs/2608.23354)|**[link](https://github.com/avanalperen/OptiSight-Python-Multimodal-CoT-for-Visual-Reasoning)**|
 
 </div>
 

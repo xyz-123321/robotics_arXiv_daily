@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 77 / 131 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-01-15**|**Can Vision-Language Models Understand Construction Workers? An Exploratory Study**|机构待确认|[2601.10835](http://arxiv.org/abs/2601.10835)|null|
-|**2026-01-15**|**Future Optical Flow Prediction Improves Robot Control & Video Generation**|机构待确认|[2601.10781](http://arxiv.org/abs/2601.10781)|**[link](https://fofpred.github.io)**|
-|**2026-01-15**|**Alterbute: Editing Intrinsic Attributes of Objects in Images**|机构待确认|[2601.10714](http://arxiv.org/abs/2601.10714)|**[link](https://talreiss.github.io/alterbute/)**|
-|**2026-01-15**|**From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion**|机构待确认|[2601.10710](http://arxiv.org/abs/2601.10710)|null|
-|**2026-01-15**|**Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding**|机构待确认|[2601.10611](http://arxiv.org/abs/2601.10611)|null|
-|**2026-01-15**|**Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure**|机构待确认|[2601.10551](http://arxiv.org/abs/2601.10551)|null|
-|**2026-01-15**|**SVII-3D: Advancing Roadside Infrastructure Inventory with Decimeter-level 3D Localization and Comprehension from Sparse Street Imagery**|机构待确认|[2601.10535](http://arxiv.org/abs/2601.10535)|null|
-|**2026-01-16**|**MERGETUNE: Continued fine-tuning of vision-language models**|机构待确认|[2601.10497](http://arxiv.org/abs/2601.10497)|**[link](https://github.com/Surrey-UP-Lab/MERGETUNE)**|
-|**2026-01-15**|**Urban Socio-Semantic Segmentation with Vision-Language Reasoning**|机构待确认|[2601.10477](http://arxiv.org/abs/2601.10477)|**[link](https://github.com/AMAP-ML/SocioReasoner)**|
-|**2026-01-15**|**SurgGoal: Rethinking Surgical Planning Evaluation via Goal-Satisfiability**|机构待确认|[2601.10455](http://arxiv.org/abs/2601.10455)|null|
-|**2026-01-15**|**Global Context Compression with Interleaved Vision-Text Transformation**|机构待确认|[2601.10378](http://arxiv.org/abs/2601.10378)|null|
-|**2026-01-15**|**Hierarchical Refinement of Universal Multimodal Attacks on Vision-Language Models**|机构待确认|[2601.10313](http://arxiv.org/abs/2601.10313)|null|
-|**2026-01-15**|**V-Zero: Self-Improving Multimodal Reasoning with Zero Annotation**|机构待确认|[2601.10094](http://arxiv.org/abs/2601.10094)|**[link](https://github.com/SatonoDia/V-Zero)**|
-|**2026-01-15**|**The Spatial Blindspot of Vision-Language Models**|机构待确认|[2601.09954](http://arxiv.org/abs/2601.09954)|null|
-|**2026-01-14**|**MedVL-SAM2: A unified 3D medical vision-language model for multimodal reasoning and prompt-driven segmentation**|机构待确认|[2601.09879](http://arxiv.org/abs/2601.09879)|null|
-|**2026-01-14**|**Bears, all bears, and some bears. Language Constraints on Language Models' Inductive Inferences**|机构待确认|[2601.09852](http://arxiv.org/abs/2601.09852)|null|
-|**2026-01-14**|**ViSIL: Unified Evaluation of Information Loss in Multimodal Video Captioning**|机构待确认|[2601.09851](http://arxiv.org/abs/2601.09851)|null|
-|**2026-01-14**|**GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents**|机构待确认|[2601.09770](http://arxiv.org/abs/2601.09770)|null|
-|**2026-01-14**|**Self-Supervised Animal Identification for Long Videos**|机构待确认|[2601.09663](http://arxiv.org/abs/2601.09663)|null|
-|**2026-01-14**|**LiteEmbed: Adapting CLIP to Rare Classes**|机构待确认|[2601.09661](http://arxiv.org/abs/2601.09661)|null|
-|**2026-01-14**|**Image2Garment: Simulation-ready Garment Generation from a Single Image**|机构待确认|[2601.09658](http://arxiv.org/abs/2601.09658)|**[link](https://image2garment.github.io/)**|
-|**2026-01-14**|**OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding**|机构待确认|[2601.09575](http://arxiv.org/abs/2601.09575)|**[link](https://peterjohnsonhuang.github.io/openvoxel-pages/)**|
-|**2026-01-14**|**PrivLEX: Detecting legal concepts in images through Vision-Language Models**|机构待确认|[2601.09449](http://arxiv.org/abs/2601.09449)|null|
-|**2026-01-14**|**SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection**|机构待确认|[2601.09147](http://arxiv.org/abs/2601.09147)|null|
-|**2026-01-14**|**SkinFlow: Efficient Information Transmission for Open Dermatological Diagnosis via Dynamic Visual Encoding and Staged RL**|机构待确认|[2601.09136](http://arxiv.org/abs/2601.09136)|null|
-|**2026-01-14**|**LP-LLM: End-to-End Real-World Degraded License Plate Text Recognition via Large Multimodal Models**|机构待确认|[2601.09116](http://arxiv.org/abs/2601.09116)|null|
-|**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|机构待确认|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
-|**2026-01-13**|**SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning**|机构待确认|[2601.08617](http://arxiv.org/abs/2601.08617)|null|
-|**2026-01-13**|**VideoHEDGE: Entropy-Based Hallucination Detection for Video-VLMs via Semantic Clustering and Spatiotemporal Perturbations**|机构待确认|[2601.08557](http://arxiv.org/abs/2601.08557)|**[link](https://github.com/Simula/HEDGE#videohedge)**|
-|**2026-01-13**|**Sketch-Based Facade Renovation With Generative AI: A Streamlined Framework for Bypassing As-Built Modelling in Industrial Adaptive Reuse**|机构待确认|[2601.08531](http://arxiv.org/abs/2601.08531)|null|
-|**2026-01-13**|**Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models**|机构待确认|[2601.08476](http://arxiv.org/abs/2601.08476)|null|
-|**2026-01-13**|**Towards Safer Mobile Agents: Scalable Generation and Evaluation of Diverse Scenarios for VLMs**|机构待确认|[2601.08470](http://arxiv.org/abs/2601.08470)|null|
-|**2026-01-13**|**Zero-Shot Distracted Driver Detection via Vision Language Models with Double Decoupling**|机构待确认|[2601.08467](http://arxiv.org/abs/2601.08467)|**[link](https://github.com/mtakamichi/ZVL-DDD)**|
-|**2026-01-13**|**CoMa: Contextual Massing Generation with Vision-Language Models**|机构待确认|[2601.08464](http://arxiv.org/abs/2601.08464)|null|
-|**2026-01-13**|**Real2Sim based on Active Perception with automatically VLM-generated Behavior Trees**|机构待确认|[2601.08454](http://arxiv.org/abs/2601.08454)|null|
-|**2026-01-13**|**MMLGNet: Cross-Modal Alignment of Remote Sensing Data using CLIP**|机构待确认|[2601.08420](http://arxiv.org/abs/2601.08420)|**[link](https://github.com/AdityaChaudhary2913/CLIP_HSI)**|
-|**2026-01-13**|**Edge-Optimized Multimodal Learning for UAV Video Understanding via BLIP-2**|机构待确认|[2601.08408](http://arxiv.org/abs/2601.08408)|null|
-|**2026-01-13**|**Semantic Misalignment in Vision-Language Models under Perceptual Degradation**|机构待确认|[2601.08355](http://arxiv.org/abs/2601.08355)|null|
-|**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|机构待确认|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
-|**2026-01-13**|**Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**|机构待确认|[2601.08192](http://arxiv.org/abs/2601.08192)|**[link](https://github.com/faiyazabdullah/MultimodalMedAgent)**|
-|**2026-01-13**|**Subspace Alignment for Vision-Language Model Test-time Adaptation**|机构待确认|[2601.08139](http://arxiv.org/abs/2601.08139)|**[link](https://github.com/zhichenz98/SubTTA_EMNLP26)**|
-|**2026-01-12**|**Rescind: Countering Image Misconduct in Biomedical Publications with Vision-Language and State-Space Modeling**|机构待确认|[2601.08040](http://arxiv.org/abs/2601.08040)|null|
-|**2026-01-12**|**A Highly Efficient Diversity-based Input Selection for DNN Improvement Using VLMs**|机构待确认|[2601.08024](http://arxiv.org/abs/2601.08024)|null|
-|**2026-01-12**|**Representations of Text and Images Align From Layer One**|机构待确认|[2601.08017](http://arxiv.org/abs/2601.08017)|null|
-|**2026-01-12**|**CASHEW: Stabilizing Multimodal Reasoning via Iterative Trajectory Aggregation**|机构待确认|[2601.08010](http://arxiv.org/abs/2601.08010)|null|
-|**2026-01-12**|**VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding**|机构待确认|[2601.07986](http://arxiv.org/abs/2601.07986)|**[link](https://github.com/yha9806/VULCA-Bench)**|
-|**2026-01-12**|**Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models**|机构待确认|[2601.07984](http://arxiv.org/abs/2601.07984)|**[link](https://github.com/yha9806/VULCA-Framework)**|
-|**2026-01-12**|**Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests**|机构待确认|[2601.07820](http://arxiv.org/abs/2601.07820)|null|
-|**2026-01-12**|**More Images, More Problems? A Controlled Analysis of VLM Failure Modes**|机构待确认|[2601.07812](http://arxiv.org/abs/2601.07812)|**[link](https://github.com/anurag-198/MIMIC)**|
-|**2026-01-12**|**Vision-Language Model for Accurate Crater Detection**|机构待确认|[2601.07795](http://arxiv.org/abs/2601.07795)|null|
+|**2026-01-15**|**Can Vision-Language Models Understand Construction Workers? An Exploratory Study**|Unconfirmed|[2601.10835](http://arxiv.org/abs/2601.10835)|null|
+|**2026-01-15**|**Future Optical Flow Prediction Improves Robot Control & Video Generation**|Unconfirmed|[2601.10781](http://arxiv.org/abs/2601.10781)|**[link](https://fofpred.github.io)**|
+|**2026-01-15**|**Alterbute: Editing Intrinsic Attributes of Objects in Images**|Unconfirmed|[2601.10714](http://arxiv.org/abs/2601.10714)|**[link](https://talreiss.github.io/alterbute/)**|
+|**2026-01-15**|**From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion**|Unconfirmed|[2601.10710](http://arxiv.org/abs/2601.10710)|null|
+|**2026-01-15**|**Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding**|Unconfirmed|[2601.10611](http://arxiv.org/abs/2601.10611)|null|
+|**2026-01-15**|**Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure**|Unconfirmed|[2601.10551](http://arxiv.org/abs/2601.10551)|null|
+|**2026-01-15**|**SVII-3D: Advancing Roadside Infrastructure Inventory with Decimeter-level 3D Localization and Comprehension from Sparse Street Imagery**|Unconfirmed|[2601.10535](http://arxiv.org/abs/2601.10535)|null|
+|**2026-01-16**|**MERGETUNE: Continued fine-tuning of vision-language models**|Unconfirmed|[2601.10497](http://arxiv.org/abs/2601.10497)|**[link](https://github.com/Surrey-UP-Lab/MERGETUNE)**|
+|**2026-01-15**|**Urban Socio-Semantic Segmentation with Vision-Language Reasoning**|Unconfirmed|[2601.10477](http://arxiv.org/abs/2601.10477)|**[link](https://github.com/AMAP-ML/SocioReasoner)**|
+|**2026-01-15**|**SurgGoal: Rethinking Surgical Planning Evaluation via Goal-Satisfiability**|Unconfirmed|[2601.10455](http://arxiv.org/abs/2601.10455)|null|
+|**2026-01-15**|**Global Context Compression with Interleaved Vision-Text Transformation**|Unconfirmed|[2601.10378](http://arxiv.org/abs/2601.10378)|null|
+|**2026-01-15**|**Hierarchical Refinement of Universal Multimodal Attacks on Vision-Language Models**|Unconfirmed|[2601.10313](http://arxiv.org/abs/2601.10313)|null|
+|**2026-01-15**|**V-Zero: Self-Improving Multimodal Reasoning with Zero Annotation**|Unconfirmed|[2601.10094](http://arxiv.org/abs/2601.10094)|**[link](https://github.com/SatonoDia/V-Zero)**|
+|**2026-01-15**|**The Spatial Blindspot of Vision-Language Models**|Unconfirmed|[2601.09954](http://arxiv.org/abs/2601.09954)|null|
+|**2026-01-14**|**MedVL-SAM2: A unified 3D medical vision-language model for multimodal reasoning and prompt-driven segmentation**|Unconfirmed|[2601.09879](http://arxiv.org/abs/2601.09879)|null|
+|**2026-01-14**|**Bears, all bears, and some bears. Language Constraints on Language Models' Inductive Inferences**|Unconfirmed|[2601.09852](http://arxiv.org/abs/2601.09852)|null|
+|**2026-01-14**|**ViSIL: Unified Evaluation of Information Loss in Multimodal Video Captioning**|Unconfirmed|[2601.09851](http://arxiv.org/abs/2601.09851)|null|
+|**2026-01-14**|**GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents**|Unconfirmed|[2601.09770](http://arxiv.org/abs/2601.09770)|null|
+|**2026-01-14**|**Self-Supervised Animal Identification for Long Videos**|Unconfirmed|[2601.09663](http://arxiv.org/abs/2601.09663)|null|
+|**2026-01-14**|**LiteEmbed: Adapting CLIP to Rare Classes**|Unconfirmed|[2601.09661](http://arxiv.org/abs/2601.09661)|null|
+|**2026-01-14**|**Image2Garment: Simulation-ready Garment Generation from a Single Image**|Unconfirmed|[2601.09658](http://arxiv.org/abs/2601.09658)|**[link](https://image2garment.github.io/)**|
+|**2026-01-14**|**OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding**|Unconfirmed|[2601.09575](http://arxiv.org/abs/2601.09575)|**[link](https://peterjohnsonhuang.github.io/openvoxel-pages/)**|
+|**2026-01-14**|**PrivLEX: Detecting legal concepts in images through Vision-Language Models**|Unconfirmed|[2601.09449](http://arxiv.org/abs/2601.09449)|null|
+|**2026-01-14**|**SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection**|Unconfirmed|[2601.09147](http://arxiv.org/abs/2601.09147)|null|
+|**2026-01-14**|**SkinFlow: Efficient Information Transmission for Open Dermatological Diagnosis via Dynamic Visual Encoding and Staged RL**|Unconfirmed|[2601.09136](http://arxiv.org/abs/2601.09136)|null|
+|**2026-01-14**|**LP-LLM: End-to-End Real-World Degraded License Plate Text Recognition via Large Multimodal Models**|Unconfirmed|[2601.09116](http://arxiv.org/abs/2601.09116)|null|
+|**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|Unconfirmed|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
+|**2026-01-13**|**SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning**|Unconfirmed|[2601.08617](http://arxiv.org/abs/2601.08617)|null|
+|**2026-01-13**|**VideoHEDGE: Entropy-Based Hallucination Detection for Video-VLMs via Semantic Clustering and Spatiotemporal Perturbations**|Unconfirmed|[2601.08557](http://arxiv.org/abs/2601.08557)|**[link](https://github.com/Simula/HEDGE#videohedge)**|
+|**2026-01-13**|**Sketch-Based Facade Renovation With Generative AI: A Streamlined Framework for Bypassing As-Built Modelling in Industrial Adaptive Reuse**|Unconfirmed|[2601.08531](http://arxiv.org/abs/2601.08531)|null|
+|**2026-01-13**|**Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models**|Unconfirmed|[2601.08476](http://arxiv.org/abs/2601.08476)|null|
+|**2026-01-13**|**Towards Safer Mobile Agents: Scalable Generation and Evaluation of Diverse Scenarios for VLMs**|Unconfirmed|[2601.08470](http://arxiv.org/abs/2601.08470)|null|
+|**2026-01-13**|**Zero-Shot Distracted Driver Detection via Vision Language Models with Double Decoupling**|Unconfirmed|[2601.08467](http://arxiv.org/abs/2601.08467)|**[link](https://github.com/mtakamichi/ZVL-DDD)**|
+|**2026-01-13**|**CoMa: Contextual Massing Generation with Vision-Language Models**|Unconfirmed|[2601.08464](http://arxiv.org/abs/2601.08464)|null|
+|**2026-01-13**|**Real2Sim based on Active Perception with automatically VLM-generated Behavior Trees**|Unconfirmed|[2601.08454](http://arxiv.org/abs/2601.08454)|null|
+|**2026-01-13**|**MMLGNet: Cross-Modal Alignment of Remote Sensing Data using CLIP**|Unconfirmed|[2601.08420](http://arxiv.org/abs/2601.08420)|**[link](https://github.com/AdityaChaudhary2913/CLIP_HSI)**|
+|**2026-01-13**|**Edge-Optimized Multimodal Learning for UAV Video Understanding via BLIP-2**|Unconfirmed|[2601.08408](http://arxiv.org/abs/2601.08408)|null|
+|**2026-01-13**|**Semantic Misalignment in Vision-Language Models under Perceptual Degradation**|Unconfirmed|[2601.08355](http://arxiv.org/abs/2601.08355)|null|
+|**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|Unconfirmed|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
+|**2026-01-13**|**Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**|Unconfirmed|[2601.08192](http://arxiv.org/abs/2601.08192)|**[link](https://github.com/faiyazabdullah/MultimodalMedAgent)**|
+|**2026-01-13**|**Subspace Alignment for Vision-Language Model Test-time Adaptation**|Unconfirmed|[2601.08139](http://arxiv.org/abs/2601.08139)|**[link](https://github.com/zhichenz98/SubTTA_EMNLP26)**|
+|**2026-01-12**|**Rescind: Countering Image Misconduct in Biomedical Publications with Vision-Language and State-Space Modeling**|Unconfirmed|[2601.08040](http://arxiv.org/abs/2601.08040)|null|
+|**2026-01-12**|**A Highly Efficient Diversity-based Input Selection for DNN Improvement Using VLMs**|Unconfirmed|[2601.08024](http://arxiv.org/abs/2601.08024)|null|
+|**2026-01-12**|**Representations of Text and Images Align From Layer One**|Unconfirmed|[2601.08017](http://arxiv.org/abs/2601.08017)|null|
+|**2026-01-12**|**CASHEW: Stabilizing Multimodal Reasoning via Iterative Trajectory Aggregation**|Unconfirmed|[2601.08010](http://arxiv.org/abs/2601.08010)|null|
+|**2026-01-12**|**VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding**|Unconfirmed|[2601.07986](http://arxiv.org/abs/2601.07986)|**[link](https://github.com/yha9806/VULCA-Bench)**|
+|**2026-01-12**|**Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models**|Unconfirmed|[2601.07984](http://arxiv.org/abs/2601.07984)|**[link](https://github.com/yha9806/VULCA-Framework)**|
+|**2026-01-12**|**Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests**|Unconfirmed|[2601.07820](http://arxiv.org/abs/2601.07820)|null|
+|**2026-01-12**|**More Images, More Problems? A Controlled Analysis of VLM Failure Modes**|Unconfirmed|[2601.07812](http://arxiv.org/abs/2601.07812)|**[link](https://github.com/anurag-198/MIMIC)**|
+|**2026-01-12**|**Vision-Language Model for Accurate Crater Detection**|Unconfirmed|[2601.07795](http://arxiv.org/abs/2601.07795)|null|
 
 </div>
 

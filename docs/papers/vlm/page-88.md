@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|机构待确认|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
-|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|机构待确认|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
-|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|机构待确认|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
-|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|机构待确认|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
-|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|机构待确认|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
-|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|机构待确认|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
-|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|机构待确认|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
-|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
-|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|机构待确认|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
-|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|机构待确认|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
-|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|机构待确认|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
-|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|机构待确认|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
-|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|机构待确认|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
-|**2025-11-25**|**DesignPref: Capturing Personal Preferences in Visual Design Generation**|机构待确认|[2511.20513](http://arxiv.org/abs/2511.20513)|null|
-|**2025-11-25**|**NVIDIA Nemotron Parse 1.1**|机构待确认|[2511.20478](http://arxiv.org/abs/2511.20478)|null|
-|**2025-11-25**|**Object-Centric Vision Token Pruning for Vision Language Models**|机构待确认|[2511.20439](http://arxiv.org/abs/2511.20439)|**[link](https://github.com/GarryLarry010131/OC-VTP)**|
-|**2025-11-25**|**VibraVerse: A Large-Scale Geometry-Acoustics Alignment Dataset for Physically-Consistent Multimodal Learning**|机构待确认|[2511.20422](http://arxiv.org/abs/2511.20422)|null|
-|**2025-11-25**|**NNGPT: Rethinking AutoML with Large Language Models**|机构待确认|[2511.20333](http://arxiv.org/abs/2511.20333)|null|
-|**2025-11-25**|**Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement**|机构待确认|[2511.20280](http://arxiv.org/abs/2511.20280)|null|
-|**2025-11-25**|**ScenarioCLIP: Pretrained Transferable Visual Language Models and Action-Genome Dataset for Natural Scene Analysis**|机构待确认|[2511.20274](http://arxiv.org/abs/2511.20274)|**[link](https://github.com/scenario-clip/SCLARO-ScenarioCLIP)**|
-|**2025-11-25**|**VKnowU: Evaluating Visual Knowledge Understanding in Multimodal LLMs**|机构待确认|[2511.20272](http://arxiv.org/abs/2511.20272)|**[link](https://github.com/OpenGVLab/VKnowU)**|
-|**2025-11-25**|**Rectified Flow for Vision-Aided mmWave V2I Beam Prediction**|机构待确认|[2511.20265](http://arxiv.org/abs/2511.20265)|null|
-|**2025-11-25**|**V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs**|机构待确认|[2511.20223](http://arxiv.org/abs/2511.20223)|**[link](https://github.com/Summu77/V-Attack)**|
-|**2025-11-24**|**Mixture of Horizons in Action Chunking**|机构待确认|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
-|**2025-11-24**|**Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution**|机构待确认|[2511.19430](http://arxiv.org/abs/2511.19430)|**[link](https://github.com/H-EmbodVis/GRANT})**|
-|**2025-11-24**|**Chain-of-Visual-Thought: Teaching VLMs to See and Think Better with Continuous Visual Tokens**|机构待确认|[2511.19418](http://arxiv.org/abs/2511.19418)|**[link](https://wakalsprojectpage.github.io/comt-website/)**|
-|**2025-11-24**|**Be My Eyes: Extending Large Language Models to New Modalities Through Multi-Agent Collaboration**|机构待确认|[2511.19417](http://arxiv.org/abs/2511.19417)|null|
-|**2025-11-24**|**UISearch: Graph-Based Embeddings for Multimodal Enterprise UI Screenshots Retrieval**|机构待确认|[2511.19380](http://arxiv.org/abs/2511.19380)|null|
-|**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|机构待确认|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
-|**2025-11-24**|**LAST: LeArning to Think in Space and Time for Generalist Vision-Language Models**|机构待确认|[2511.19261](http://arxiv.org/abs/2511.19261)|null|
-|**2025-11-24**|**Medusa: Cross-Modal Transferable Adversarial Attacks on Multimodal Medical Retrieval-Augmented Generation**|机构待确认|[2511.19257](http://arxiv.org/abs/2511.19257)|null|
-|**2025-11-24**|**Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving**|机构待确认|[2511.19221](http://arxiv.org/abs/2511.19221)|null|
-|**2025-11-24**|**Are Large Vision Language Models Truly Grounded in Medical Images? Evidence from Italian Clinical Visual Question Answering**|机构待确认|[2511.19220](http://arxiv.org/abs/2511.19220)|null|
-|**2025-11-24**|**Can Modern Vision Models Understand the Difference Between an Object and a Look-alike?**|机构待确认|[2511.19200](http://arxiv.org/abs/2511.19200)|null|
-|**2025-11-24**|**EEG-VLM: A Hierarchical Vision-Language Model with Multi-Level Feature Alignment and Visually Enhanced Language-Guided Reasoning for EEG Image-Based Sleep Stage Prediction**|机构待确认|[2511.19155](http://arxiv.org/abs/2511.19155)|null|
-|**2025-11-24**|**From Pixels to Posts: Retrieval-Augmented Fashion Captioning and Hashtag Generation**|机构待确认|[2511.19149](http://arxiv.org/abs/2511.19149)|null|
-|**2025-11-24**|**ABM-LoRA: Activation Boundary Matching for Fast Convergence in Low-Rank Adaptation**|机构待确认|[2511.19145](http://arxiv.org/abs/2511.19145)|null|
-|**2025-11-24**|**MonoSR: Open-Vocabulary Spatial Reasoning from Monocular Images**|机构待确认|[2511.19119](http://arxiv.org/abs/2511.19119)|null|
-|**2025-11-24**|**DiffSeg30k: A Multi-Turn Diffusion Editing Benchmark for Localized AIGC Detection**|机构待确认|[2511.19111](http://arxiv.org/abs/2511.19111)|null|
-|**2025-11-24**|**LLMAID: Identifying AI Capabilities in Android Apps with LLMs**|机构待确认|[2511.19059](http://arxiv.org/abs/2511.19059)|null|
-|**2025-11-24**|**MedSAM3: Delving into Segment Anything with Medical Concepts**|机构待确认|[2511.19046](http://arxiv.org/abs/2511.19046)|**[link](https://github.com/Joey-S-Liu/MedSAM3)**|
-|**2025-11-24**|**Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric**|机构待确认|[2511.19032](http://arxiv.org/abs/2511.19032)|**[link](https://github.com/xiangjieSui/Bench-C)**|
-|**2025-11-24**|**Rethinking Plant Disease Diagnosis: Bridging the Academic-Practical Gap with Vision Transformers and Zero-Shot Learning**|机构待确认|[2511.18989](http://arxiv.org/abs/2511.18989)|null|
-|**2025-11-21**|**RynnVLA-002: A Unified Vision-Language-Action and World Model**|机构待确认|[2511.17502](http://arxiv.org/abs/2511.17502)|null|
-|**2025-11-21**|**Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small Multimodal Models**|机构待确认|[2511.17487](http://arxiv.org/abs/2511.17487)|**[link](https://web.stanford.edu/~markendo/projects/downscaling_intelligence)**|
-|**2025-11-21**|**Counterfactual World Models via Digital Twin-conditioned Video Diffusion**|机构待确认|[2511.17481](http://arxiv.org/abs/2511.17481)|null|
-|**2025-11-21**|**MMT-ARD: Multimodal Multi-Teacher Adversarial Distillation for Robust Vision-Language Models**|机构待确认|[2511.17448](http://arxiv.org/abs/2511.17448)|**[link](https://github.com/itsnotacie/MMT-ARD)**|
-|**2025-11-21**|**REMSA: An LLM Agent for Foundation Model Selection in Remote Sensing**|机构待确认|[2511.17442](http://arxiv.org/abs/2511.17442)|**[link](https://github.com/be-chen/REMSA)**|
-|**2025-11-21**|**SMILE: A Composite Lexical-Semantic Metric for Question-Answering Evaluation**|机构待确认|[2511.17432](http://arxiv.org/abs/2511.17432)|null|
-|**2025-11-21**|**SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding**|机构待确认|[2511.17411](http://arxiv.org/abs/2511.17411)|null|
+|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|Unconfirmed|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
+|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|Unconfirmed|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
+|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
+|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|Unconfirmed|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
+|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|Unconfirmed|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
+|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|Unconfirmed|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
+|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|Unconfirmed|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
+|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|Unconfirmed|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
+|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|Unconfirmed|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
+|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|Unconfirmed|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
+|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|Unconfirmed|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
+|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|Unconfirmed|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
+|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|Unconfirmed|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
+|**2025-11-25**|**DesignPref: Capturing Personal Preferences in Visual Design Generation**|Unconfirmed|[2511.20513](http://arxiv.org/abs/2511.20513)|null|
+|**2025-11-25**|**NVIDIA Nemotron Parse 1.1**|Unconfirmed|[2511.20478](http://arxiv.org/abs/2511.20478)|null|
+|**2025-11-25**|**Object-Centric Vision Token Pruning for Vision Language Models**|Unconfirmed|[2511.20439](http://arxiv.org/abs/2511.20439)|**[link](https://github.com/GarryLarry010131/OC-VTP)**|
+|**2025-11-25**|**VibraVerse: A Large-Scale Geometry-Acoustics Alignment Dataset for Physically-Consistent Multimodal Learning**|Unconfirmed|[2511.20422](http://arxiv.org/abs/2511.20422)|null|
+|**2025-11-25**|**NNGPT: Rethinking AutoML with Large Language Models**|Unconfirmed|[2511.20333](http://arxiv.org/abs/2511.20333)|null|
+|**2025-11-25**|**Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement**|Unconfirmed|[2511.20280](http://arxiv.org/abs/2511.20280)|null|
+|**2025-11-25**|**ScenarioCLIP: Pretrained Transferable Visual Language Models and Action-Genome Dataset for Natural Scene Analysis**|Unconfirmed|[2511.20274](http://arxiv.org/abs/2511.20274)|**[link](https://github.com/scenario-clip/SCLARO-ScenarioCLIP)**|
+|**2025-11-25**|**VKnowU: Evaluating Visual Knowledge Understanding in Multimodal LLMs**|Unconfirmed|[2511.20272](http://arxiv.org/abs/2511.20272)|**[link](https://github.com/OpenGVLab/VKnowU)**|
+|**2025-11-25**|**Rectified Flow for Vision-Aided mmWave V2I Beam Prediction**|Unconfirmed|[2511.20265](http://arxiv.org/abs/2511.20265)|null|
+|**2025-11-25**|**V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs**|Unconfirmed|[2511.20223](http://arxiv.org/abs/2511.20223)|**[link](https://github.com/Summu77/V-Attack)**|
+|**2025-11-24**|**Mixture of Horizons in Action Chunking**|Unconfirmed|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
+|**2025-11-24**|**Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution**|Unconfirmed|[2511.19430](http://arxiv.org/abs/2511.19430)|**[link](https://github.com/H-EmbodVis/GRANT})**|
+|**2025-11-24**|**Chain-of-Visual-Thought: Teaching VLMs to See and Think Better with Continuous Visual Tokens**|Unconfirmed|[2511.19418](http://arxiv.org/abs/2511.19418)|**[link](https://wakalsprojectpage.github.io/comt-website/)**|
+|**2025-11-24**|**Be My Eyes: Extending Large Language Models to New Modalities Through Multi-Agent Collaboration**|Unconfirmed|[2511.19417](http://arxiv.org/abs/2511.19417)|null|
+|**2025-11-24**|**UISearch: Graph-Based Embeddings for Multimodal Enterprise UI Screenshots Retrieval**|Unconfirmed|[2511.19380](http://arxiv.org/abs/2511.19380)|null|
+|**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|Unconfirmed|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
+|**2025-11-24**|**LAST: LeArning to Think in Space and Time for Generalist Vision-Language Models**|Unconfirmed|[2511.19261](http://arxiv.org/abs/2511.19261)|null|
+|**2025-11-24**|**Medusa: Cross-Modal Transferable Adversarial Attacks on Multimodal Medical Retrieval-Augmented Generation**|Unconfirmed|[2511.19257](http://arxiv.org/abs/2511.19257)|null|
+|**2025-11-24**|**Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving**|Unconfirmed|[2511.19221](http://arxiv.org/abs/2511.19221)|null|
+|**2025-11-24**|**Are Large Vision Language Models Truly Grounded in Medical Images? Evidence from Italian Clinical Visual Question Answering**|Unconfirmed|[2511.19220](http://arxiv.org/abs/2511.19220)|null|
+|**2025-11-24**|**Can Modern Vision Models Understand the Difference Between an Object and a Look-alike?**|Unconfirmed|[2511.19200](http://arxiv.org/abs/2511.19200)|null|
+|**2025-11-24**|**EEG-VLM: A Hierarchical Vision-Language Model with Multi-Level Feature Alignment and Visually Enhanced Language-Guided Reasoning for EEG Image-Based Sleep Stage Prediction**|Unconfirmed|[2511.19155](http://arxiv.org/abs/2511.19155)|null|
+|**2025-11-24**|**From Pixels to Posts: Retrieval-Augmented Fashion Captioning and Hashtag Generation**|Unconfirmed|[2511.19149](http://arxiv.org/abs/2511.19149)|null|
+|**2025-11-24**|**ABM-LoRA: Activation Boundary Matching for Fast Convergence in Low-Rank Adaptation**|Unconfirmed|[2511.19145](http://arxiv.org/abs/2511.19145)|null|
+|**2025-11-24**|**MonoSR: Open-Vocabulary Spatial Reasoning from Monocular Images**|Unconfirmed|[2511.19119](http://arxiv.org/abs/2511.19119)|null|
+|**2025-11-24**|**DiffSeg30k: A Multi-Turn Diffusion Editing Benchmark for Localized AIGC Detection**|Unconfirmed|[2511.19111](http://arxiv.org/abs/2511.19111)|null|
+|**2025-11-24**|**LLMAID: Identifying AI Capabilities in Android Apps with LLMs**|Unconfirmed|[2511.19059](http://arxiv.org/abs/2511.19059)|null|
+|**2025-11-24**|**MedSAM3: Delving into Segment Anything with Medical Concepts**|Unconfirmed|[2511.19046](http://arxiv.org/abs/2511.19046)|**[link](https://github.com/Joey-S-Liu/MedSAM3)**|
+|**2025-11-24**|**Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric**|Unconfirmed|[2511.19032](http://arxiv.org/abs/2511.19032)|**[link](https://github.com/xiangjieSui/Bench-C)**|
+|**2025-11-24**|**Rethinking Plant Disease Diagnosis: Bridging the Academic-Practical Gap with Vision Transformers and Zero-Shot Learning**|Unconfirmed|[2511.18989](http://arxiv.org/abs/2511.18989)|null|
+|**2025-11-21**|**RynnVLA-002: A Unified Vision-Language-Action and World Model**|Unconfirmed|[2511.17502](http://arxiv.org/abs/2511.17502)|null|
+|**2025-11-21**|**Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small Multimodal Models**|Unconfirmed|[2511.17487](http://arxiv.org/abs/2511.17487)|**[link](https://web.stanford.edu/~markendo/projects/downscaling_intelligence)**|
+|**2025-11-21**|**Counterfactual World Models via Digital Twin-conditioned Video Diffusion**|Unconfirmed|[2511.17481](http://arxiv.org/abs/2511.17481)|null|
+|**2025-11-21**|**MMT-ARD: Multimodal Multi-Teacher Adversarial Distillation for Robust Vision-Language Models**|Unconfirmed|[2511.17448](http://arxiv.org/abs/2511.17448)|**[link](https://github.com/itsnotacie/MMT-ARD)**|
+|**2025-11-21**|**REMSA: An LLM Agent for Foundation Model Selection in Remote Sensing**|Unconfirmed|[2511.17442](http://arxiv.org/abs/2511.17442)|**[link](https://github.com/be-chen/REMSA)**|
+|**2025-11-21**|**SMILE: A Composite Lexical-Semantic Metric for Question-Answering Evaluation**|Unconfirmed|[2511.17432](http://arxiv.org/abs/2511.17432)|null|
+|**2025-11-21**|**SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding**|Unconfirmed|[2511.17411](http://arxiv.org/abs/2511.17411)|null|
 
 </div>
 

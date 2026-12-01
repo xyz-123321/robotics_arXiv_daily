@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 92 / 131 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|机构待确认|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
-|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|机构待确认|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
-|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|机构待确认|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
-|**2025-11-07**|**Visual Spatial Tuning**|机构待确认|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
-|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|机构待确认|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
-|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|机构待确认|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
-|**2025-11-07**|**iFlyBot-VLM Technical Report**|机构待确认|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
-|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|机构待确认|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
-|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|机构待确认|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
-|**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|机构待确认|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
-|**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|机构待确认|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
-|**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|机构待确认|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
-|**2025-11-06**|**Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm**|机构待确认|[2511.04570](http://arxiv.org/abs/2511.04570)|null|
-|**2025-11-06**|**Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment**|机构待确认|[2511.04555](http://arxiv.org/abs/2511.04555)|**[link](https://github.com/MINT-SJTU/Evo-1)**|
-|**2025-11-07**|**ThaiOCRBench: A Task-Diverse Benchmark for Vision-Language Understanding in Thai**|机构待确认|[2511.04479](http://arxiv.org/abs/2511.04479)|null|
-|**2025-11-06**|**GUI-360: A Comprehensive Dataset and Benchmark for Computer-Using Agents**|机构待确认|[2511.04307](http://arxiv.org/abs/2511.04307)|null|
-|**2025-11-07**|**On the Brittleness of CLIP Text Encoders**|机构待确认|[2511.04247](http://arxiv.org/abs/2511.04247)|**[link](https://github.com/allie-tran/clip-brittleness)**|
-|**2025-11-06**|**Text to Sketch Generation with Multi-Styles**|机构待确认|[2511.04123](http://arxiv.org/abs/2511.04123)|**[link](https://github.com/CMACH508/M3S)**|
-|**2025-11-05**|**Context informs pragmatic interpretation in vision-language models**|机构待确认|[2511.03908](http://arxiv.org/abs/2511.03908)|null|
-|**2025-11-05**|**Contamination Detection for VLMs using Multi-Modal Semantic Perturbation**|机构待确认|[2511.03774](http://arxiv.org/abs/2511.03774)|**[link](https://github.com/jadenpark0/mm-perturb)**|
-|**2025-11-05**|**GUIDES: Guidance Using Instructor-Distilled Embeddings for Pre-trained Robot Policy Enhancement**|机构待确认|[2511.03400](http://arxiv.org/abs/2511.03400)|null|
-|**2025-11-05**|**Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models**|机构待确认|[2511.03367](http://arxiv.org/abs/2511.03367)|**[link](https://github.com/Gahyeonkim09/AAPL)**|
-|**2025-11-04**|**LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied Environments with Tool Augmentation**|机构待确认|[2511.03001](http://arxiv.org/abs/2511.03001)|null|
-|**2025-11-04**|**SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics**|机构待确认|[2511.02996](http://arxiv.org/abs/2511.02996)|null|
-|**2025-11-04**|**XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations**|机构待确认|[2511.02776](http://arxiv.org/abs/2511.02776)|null|
-|**2025-11-04**|**Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes**|机构待确认|[2511.02503](http://arxiv.org/abs/2511.02503)|null|
-|**2025-11-04**|**RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning**|机构待确认|[2511.02384](http://arxiv.org/abs/2511.02384)|null|
-|**2025-11-04**|**The Pervasive Blind Spot: Benchmarking VLM Inference Risks on Everyday Personal Videos**|机构待确认|[2511.02367](http://arxiv.org/abs/2511.02367)|null|
-|**2025-11-04**|**CoCoVa: Chain of Continuous Vision-Language Thought for Latent Space Reasoning**|机构待确认|[2511.02360](http://arxiv.org/abs/2511.02360)|null|
-|**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|机构待确认|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
-|**2025-11-04**|**Text to Robotic Assembly of Multi Component Objects using 3D Generative AI and Vision Language Models**|机构待确认|[2511.02162](http://arxiv.org/abs/2511.02162)|null|
-|**2025-11-03**|**Enhancing Multimodal Recommendations with Vision-Language Models and Information-Aware Fusion**|机构待确认|[2511.02113](http://arxiv.org/abs/2511.02113)|null|
-|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|机构待确认|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
-|**2025-11-03**|**Black-Box Membership Inference Attack for LVLMs via Prior Knowledge-Calibrated Memory Probing**|机构待确认|[2511.01952](http://arxiv.org/abs/2511.01952)|**[link](https://github.com/spmede/KCMP)**|
-|**2025-11-04**|**Dynamic Routing Between Experts: A Data-Efficient Approach to Continual Learning in Vision-Language Models**|机构待确认|[2511.01831](http://arxiv.org/abs/2511.01831)|null|
-|**2025-11-03**|**SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art**|机构待确认|[2511.01817](http://arxiv.org/abs/2511.01817)|null|
-|**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|机构待确认|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
-|**2025-11-03**|**3EED: Ground Everything Everywhere in 3D**|机构待确认|[2511.01755](http://arxiv.org/abs/2511.01755)|**[link](https://project-3eed.github.io/)**|
-|**2025-11-03**|**UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback**|机构待确认|[2511.01678](http://arxiv.org/abs/2511.01678)|**[link](https://github.com/alibaba-damo-academy/Lumos-Custom)**|
-|**2025-11-03**|**Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers**|机构待确认|[2511.01617](http://arxiv.org/abs/2511.01617)|**[link](https://github.com/mohammad2012191/ViC)**|
-|**2025-11-03**|**Analyzing Sustainability Messaging in Large-Scale Corporate Social Media**|机构待确认|[2511.01550](http://arxiv.org/abs/2511.01550)|null|
-|**2025-11-03**|**AERMANI-VLM: Structured Prompting and Reasoning for Aerial Manipulation with Vision Language Models**|机构待确认|[2511.01472](http://arxiv.org/abs/2511.01472)|null|
-|**2025-11-03**|**HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA**|机构待确认|[2511.01463](http://arxiv.org/abs/2511.01463)|null|
-|**2025-11-03**|**When to Trust the Answer: Question-Aligned Semantic Nearest Neighbor Entropy for Safer Surgical VQA**|机构待确认|[2511.01458](http://arxiv.org/abs/2511.01458)|null|
-|**2025-10-31**|**PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting**|机构待确认|[2510.27680](http://arxiv.org/abs/2510.27680)|null|
-|**2025-10-31**|**Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning**|机构待确认|[2510.27606](http://arxiv.org/abs/2510.27606)|null|
-|**2025-10-31**|**From Pixels to Paths: A Multi-Agent Framework for Editable Scientific Illustration**|机构待确认|[2510.27452](http://arxiv.org/abs/2510.27452)|null|
-|**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|机构待确认|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
-|**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|机构待确认|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
-|**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|机构待确认|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
+|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|Unconfirmed|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
+|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|Unconfirmed|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
+|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|Unconfirmed|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
+|**2025-11-07**|**Visual Spatial Tuning**|Unconfirmed|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
+|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|Unconfirmed|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
+|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|Unconfirmed|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
+|**2025-11-07**|**iFlyBot-VLM Technical Report**|Unconfirmed|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
+|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|Unconfirmed|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
+|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|Unconfirmed|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
+|**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|Unconfirmed|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
+|**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|Unconfirmed|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
+|**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|Unconfirmed|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
+|**2025-11-06**|**Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm**|Unconfirmed|[2511.04570](http://arxiv.org/abs/2511.04570)|null|
+|**2025-11-06**|**Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment**|Unconfirmed|[2511.04555](http://arxiv.org/abs/2511.04555)|**[link](https://github.com/MINT-SJTU/Evo-1)**|
+|**2025-11-07**|**ThaiOCRBench: A Task-Diverse Benchmark for Vision-Language Understanding in Thai**|Unconfirmed|[2511.04479](http://arxiv.org/abs/2511.04479)|null|
+|**2025-11-06**|**GUI-360: A Comprehensive Dataset and Benchmark for Computer-Using Agents**|Unconfirmed|[2511.04307](http://arxiv.org/abs/2511.04307)|null|
+|**2025-11-07**|**On the Brittleness of CLIP Text Encoders**|Unconfirmed|[2511.04247](http://arxiv.org/abs/2511.04247)|**[link](https://github.com/allie-tran/clip-brittleness)**|
+|**2025-11-06**|**Text to Sketch Generation with Multi-Styles**|Unconfirmed|[2511.04123](http://arxiv.org/abs/2511.04123)|**[link](https://github.com/CMACH508/M3S)**|
+|**2025-11-05**|**Context informs pragmatic interpretation in vision-language models**|Unconfirmed|[2511.03908](http://arxiv.org/abs/2511.03908)|null|
+|**2025-11-05**|**Contamination Detection for VLMs using Multi-Modal Semantic Perturbation**|Unconfirmed|[2511.03774](http://arxiv.org/abs/2511.03774)|**[link](https://github.com/jadenpark0/mm-perturb)**|
+|**2025-11-05**|**GUIDES: Guidance Using Instructor-Distilled Embeddings for Pre-trained Robot Policy Enhancement**|Unconfirmed|[2511.03400](http://arxiv.org/abs/2511.03400)|null|
+|**2025-11-05**|**Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models**|Unconfirmed|[2511.03367](http://arxiv.org/abs/2511.03367)|**[link](https://github.com/Gahyeonkim09/AAPL)**|
+|**2025-11-04**|**LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied Environments with Tool Augmentation**|Unconfirmed|[2511.03001](http://arxiv.org/abs/2511.03001)|null|
+|**2025-11-04**|**SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics**|Unconfirmed|[2511.02996](http://arxiv.org/abs/2511.02996)|null|
+|**2025-11-04**|**XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations**|Unconfirmed|[2511.02776](http://arxiv.org/abs/2511.02776)|null|
+|**2025-11-04**|**Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes**|Unconfirmed|[2511.02503](http://arxiv.org/abs/2511.02503)|null|
+|**2025-11-04**|**RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning**|Unconfirmed|[2511.02384](http://arxiv.org/abs/2511.02384)|null|
+|**2025-11-04**|**The Pervasive Blind Spot: Benchmarking VLM Inference Risks on Everyday Personal Videos**|Unconfirmed|[2511.02367](http://arxiv.org/abs/2511.02367)|null|
+|**2025-11-04**|**CoCoVa: Chain of Continuous Vision-Language Thought for Latent Space Reasoning**|Unconfirmed|[2511.02360](http://arxiv.org/abs/2511.02360)|null|
+|**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|Unconfirmed|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
+|**2025-11-04**|**Text to Robotic Assembly of Multi Component Objects using 3D Generative AI and Vision Language Models**|Unconfirmed|[2511.02162](http://arxiv.org/abs/2511.02162)|null|
+|**2025-11-03**|**Enhancing Multimodal Recommendations with Vision-Language Models and Information-Aware Fusion**|Unconfirmed|[2511.02113](http://arxiv.org/abs/2511.02113)|null|
+|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|Unconfirmed|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
+|**2025-11-03**|**Black-Box Membership Inference Attack for LVLMs via Prior Knowledge-Calibrated Memory Probing**|Unconfirmed|[2511.01952](http://arxiv.org/abs/2511.01952)|**[link](https://github.com/spmede/KCMP)**|
+|**2025-11-04**|**Dynamic Routing Between Experts: A Data-Efficient Approach to Continual Learning in Vision-Language Models**|Unconfirmed|[2511.01831](http://arxiv.org/abs/2511.01831)|null|
+|**2025-11-03**|**SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art**|Unconfirmed|[2511.01817](http://arxiv.org/abs/2511.01817)|null|
+|**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|Unconfirmed|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
+|**2025-11-03**|**3EED: Ground Everything Everywhere in 3D**|Unconfirmed|[2511.01755](http://arxiv.org/abs/2511.01755)|**[link](https://project-3eed.github.io/)**|
+|**2025-11-03**|**UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback**|Unconfirmed|[2511.01678](http://arxiv.org/abs/2511.01678)|**[link](https://github.com/alibaba-damo-academy/Lumos-Custom)**|
+|**2025-11-03**|**Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers**|Unconfirmed|[2511.01617](http://arxiv.org/abs/2511.01617)|**[link](https://github.com/mohammad2012191/ViC)**|
+|**2025-11-03**|**Analyzing Sustainability Messaging in Large-Scale Corporate Social Media**|Unconfirmed|[2511.01550](http://arxiv.org/abs/2511.01550)|null|
+|**2025-11-03**|**AERMANI-VLM: Structured Prompting and Reasoning for Aerial Manipulation with Vision Language Models**|Unconfirmed|[2511.01472](http://arxiv.org/abs/2511.01472)|null|
+|**2025-11-03**|**HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA**|Unconfirmed|[2511.01463](http://arxiv.org/abs/2511.01463)|null|
+|**2025-11-03**|**When to Trust the Answer: Question-Aligned Semantic Nearest Neighbor Entropy for Safer Surgical VQA**|Unconfirmed|[2511.01458](http://arxiv.org/abs/2511.01458)|null|
+|**2025-10-31**|**PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting**|Unconfirmed|[2510.27680](http://arxiv.org/abs/2510.27680)|null|
+|**2025-10-31**|**Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning**|Unconfirmed|[2510.27606](http://arxiv.org/abs/2510.27606)|null|
+|**2025-10-31**|**From Pixels to Paths: A Multi-Agent Framework for Editable Scientific Illustration**|Unconfirmed|[2510.27452](http://arxiv.org/abs/2510.27452)|null|
+|**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|Unconfirmed|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
+|**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|Unconfirmed|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
+|**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|Unconfirmed|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
 
 </div>
 

@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-08-04**|**MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification**|机构待确认|[2608.03474](http://arxiv.org/abs/2608.03474)|null|
-|**2026-08-04**|**Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding**|机构待确认|[2608.03471](http://arxiv.org/abs/2608.03471)|null|
-|**2026-08-04**|**OliveGemma: A 3 Billion Visual Language Model for Recognising the Mediterranean & European Diet**|机构待确认|[2608.03428](http://arxiv.org/abs/2608.03428)|**[link](https://github.com/tsiokris/OliveGemma)**|
-|**2026-08-04**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|机构待确认|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
-|**2026-08-04**|**GUI-Lens: Coarse-to-Fine Cropping for GUI Grounding with General-Purpose VLMs**|机构待确认|[2608.03270](http://arxiv.org/abs/2608.03270)|**[link](https://github.com/Fzkuji/GUI-Agent-Harness)**|
-|**2026-08-04**|**Open-Linguistic Concept Unified Learning for Cross-Site Interpretable Dermatology Image Diagnosis**|机构待确认|[2608.03225](http://arxiv.org/abs/2608.03225)|**[link](https://github.com/wuchengyu123/UniCon)**|
-|**2026-08-04**|**Aligning Large Vision-Language Models at Test Time: A Trajectory-Guided Structured Sampling Approach**|机构待确认|[2608.03204](http://arxiv.org/abs/2608.03204)|null|
-|**2026-08-04**|**Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning**|机构待确认|[2608.03161](http://arxiv.org/abs/2608.03161)|null|
-|**2026-08-04**|**Adaptive Two-Stage Visual Token Pruning for Efficient Inference in Video-Language Models**|机构待确认|[2608.03112](http://arxiv.org/abs/2608.03112)|null|
-|**2026-08-04**|**Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation**|机构待确认|[2608.03064](http://arxiv.org/abs/2608.03064)|null|
-|**2026-08-04**|**Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding**|机构待确认|[2608.02980](http://arxiv.org/abs/2608.02980)|**[link](https://qwen-3d.github.io/)**|
-|**2026-08-03**|**SABRE: A Multi-Agent Approach for Selecting Out-of-Distribution Detectors Under a Budget**|机构待确认|[2608.02959](http://arxiv.org/abs/2608.02959)|null|
-|**2026-08-03**|**In-Context Collapse in Vision-Language Models and How to Mitigate it?**|机构待确认|[2608.02830](http://arxiv.org/abs/2608.02830)|null|
-|**2026-08-03**|**SAGE: Semantic Explainability of Attention-Based Survival Models in Computational Pathology**|机构待确认|[2608.02803](http://arxiv.org/abs/2608.02803)|null|
-|**2026-08-03**|**Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI**|机构待确认|[2608.02790](http://arxiv.org/abs/2608.02790)|null|
-|**2026-08-03**|**Grounding Agentic VLMs with Dedicated Segmentation for Fine-Grained Vehicle Damage Assessment**|机构待确认|[2608.02470](http://arxiv.org/abs/2608.02470)|null|
-|**2026-08-03**|**MoRAL: Sensor-Grounded BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving**|机构待确认|[2608.02449](http://arxiv.org/abs/2608.02449)|null|
-|**2026-08-03**|**Advancing Relevance Measurement with Vision-Language Models for Web-Scale Search**|机构待确认|[2608.02446](http://arxiv.org/abs/2608.02446)|null|
-|**2026-08-03**|**HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts**|机构待确认|[2608.02252](http://arxiv.org/abs/2608.02252)|**[link](https://github.com/Roypic/harmoe)**|
-|**2026-08-03**|**PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs**|机构待确认|[2608.02218](http://arxiv.org/abs/2608.02218)|**[link](https://github.com/Shannon4Science/PosterMELD)**|
-|**2026-08-03**|**Local Margin Restoration for Test-Time Adaptation of Vision-Language Models**|机构待确认|[2608.02216](http://arxiv.org/abs/2608.02216)|**[link](https://github.com/DennisHuangYan/LMR)**|
-|**2026-08-03**|**Two Sides of the Same Coin: Co-Evolving Search for Cross-Task Attacks on Vision-Language Models**|机构待确认|[2608.02137](http://arxiv.org/abs/2608.02137)|null|
-|**2026-08-03**|**Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression**|机构待确认|[2608.02134](http://arxiv.org/abs/2608.02134)|null|
-|**2026-08-03**|**HAFI-VLM: A Frequency Perspective for Diagnosing and Enhancing Visual Perception in Vision-Language Models**|机构待确认|[2608.02124](http://arxiv.org/abs/2608.02124)|null|
-|**2026-08-03**|**CAVE: Competence-Aware Visual Boundary Evidence Alignment for Video Temporal Grounding**|机构待确认|[2608.02078](http://arxiv.org/abs/2608.02078)|null|
-|**2026-08-03**|**RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?**|机构待确认|[2608.02039](http://arxiv.org/abs/2608.02039)|**[link](https://github.com/HongjieZhou0329/RSVideo)**|
-|**2026-08-03**|**TALSC: Timeliness-Aware Large-Small VLM Collaboration for Infrastructure-Assisted Autonomous Driving**|机构待确认|[2608.01998](http://arxiv.org/abs/2608.01998)|null|
-|**2026-08-03**|**DiffPrune: differentiable information throttling for token pruning in vision-language models**|机构待确认|[2608.01985](http://arxiv.org/abs/2608.01985)|null|
-|**2026-08-03**|**Roomer: Reflective Object-Grounded Model Editing and Repair for 3D Indoor Layout Synthesis**|机构待确认|[2608.01973](http://arxiv.org/abs/2608.01973)|null|
-|**2026-08-03**|**Recompute or Reuse? Diagnosing and Mitigating Textual Shortcuts in VLM Self-Reflection**|机构待确认|[2608.01930](http://arxiv.org/abs/2608.01930)|null|
-|**2026-08-03**|**Assessing the Benefits of Combining Advanced Deep Learning Techniques for Post-Disaster Building Damage Assessment from UAV Imagery**|机构待确认|[2608.01906](http://arxiv.org/abs/2608.01906)|**[link](https://github.com/ungquanghuy-kddi/VLM_GDINO.git)**|
-|**2026-08-03**|**PhotoHOI: Synthesizing 3D Hand-Object Interactions from a Single RGB Photograph**|机构待确认|[2608.01905](http://arxiv.org/abs/2608.01905)|null|
-|**2026-08-03**|**SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models**|机构待确认|[2608.01899](http://arxiv.org/abs/2608.01899)|**[link](https://github.com/xiaomi-research/spatio-lm}{)**|
-|**2026-08-03**|**DAVET: Denoising-Aware Visual Evidence Trajectory Allocation for Diffusion Vision-Language Models**|机构待确认|[2608.01821](http://arxiv.org/abs/2608.01821)|null|
-|**2026-08-03**|**Can You Trust the Confidence? ConfBench for Vision-Language Models on Document Extraction**|机构待确认|[2608.01792](http://arxiv.org/abs/2608.01792)|null|
-|**2026-08-02**|**ReACT-CLIP: Response-Aware Test-Time Defense for Vision--Language Models**|机构待确认|[2608.01067](http://arxiv.org/abs/2608.01067)|null|
-|**2026-08-02**|**Decoy Images Amplify Caption-Mediated Defenses Against Encoded Jailbreaks**|机构待确认|[2608.01043](http://arxiv.org/abs/2608.01043)|null|
-|**2026-08-02**|**Inverting the Hidden: Unveiling Multimodal Privacy Leakage in Collaborative LVLM Inference**|机构待确认|[2608.01020](http://arxiv.org/abs/2608.01020)|null|
-|**2026-08-02**|**Location-Aware Fine-Grained Representation Learning for Medical Vision Foundation Models**|机构待确认|[2608.00976](http://arxiv.org/abs/2608.00976)|**[link](https://github.com/myeongkyunkang/lofi-medg)**|
-|**2026-08-02**|**MonitorVLM-v2: A Deployed Vision-Language Framework for Real-Time Safety Violation Detection**|机构待确认|[2608.00975](http://arxiv.org/abs/2608.00975)|null|
-|**2026-08-01**|**MIDAL: Math Image Descriptions for Accessible Learning**|机构待确认|[2608.00868](http://arxiv.org/abs/2608.00868)|null|
-|**2026-08-01**|**ORCESTRA: VLM-driven Visual Robot programming in Mixed Reality**|机构待确认|[2608.00775](http://arxiv.org/abs/2608.00775)|null|
-|**2026-08-01**|**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**|机构待确认|[2608.00736](http://arxiv.org/abs/2608.00736)|null|
-|**2026-08-01**|**Coverage-Driven Adaptive Keyframe Selection for Video Understanding**|机构待确认|[2608.00714](http://arxiv.org/abs/2608.00714)|null|
-|**2026-08-01**|**Element-Aware Group Learning for E-Commerce Image Generation**|机构待确认|[2608.00584](http://arxiv.org/abs/2608.00584)|null|
-|**2026-08-01**|**Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations**|机构待确认|[2608.00561](http://arxiv.org/abs/2608.00561)|null|
-|**2026-08-01**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|机构待确认|[2608.00518](http://arxiv.org/abs/2608.00518)|null|
-|**2026-08-01**|**SpatialAfford: Teaching Compact VLMs Where to Look and Where to Ground for Affordance**|机构待确认|[2608.00502](http://arxiv.org/abs/2608.00502)|null|
-|**2026-08-01**|**CrossProjection: Geometric Grounding Beyond Viewpoint Change in Architectural Drawings**|机构待确认|[2608.00473](http://arxiv.org/abs/2608.00473)|null|
-|**2026-08-01**|**Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds**|机构待确认|[2608.00463](http://arxiv.org/abs/2608.00463)|**[link](https://masaki-lmd.github.io/scene2sound/)**|
+|**2026-08-04**|**MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification**|Unconfirmed|[2608.03474](http://arxiv.org/abs/2608.03474)|null|
+|**2026-08-04**|**Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding**|Unconfirmed|[2608.03471](http://arxiv.org/abs/2608.03471)|null|
+|**2026-08-04**|**OliveGemma: A 3 Billion Visual Language Model for Recognising the Mediterranean & European Diet**|Unconfirmed|[2608.03428](http://arxiv.org/abs/2608.03428)|**[link](https://github.com/tsiokris/OliveGemma)**|
+|**2026-08-04**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
+|**2026-08-04**|**GUI-Lens: Coarse-to-Fine Cropping for GUI Grounding with General-Purpose VLMs**|Unconfirmed|[2608.03270](http://arxiv.org/abs/2608.03270)|**[link](https://github.com/Fzkuji/GUI-Agent-Harness)**|
+|**2026-08-04**|**Open-Linguistic Concept Unified Learning for Cross-Site Interpretable Dermatology Image Diagnosis**|Unconfirmed|[2608.03225](http://arxiv.org/abs/2608.03225)|**[link](https://github.com/wuchengyu123/UniCon)**|
+|**2026-08-04**|**Aligning Large Vision-Language Models at Test Time: A Trajectory-Guided Structured Sampling Approach**|Unconfirmed|[2608.03204](http://arxiv.org/abs/2608.03204)|null|
+|**2026-08-04**|**Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning**|Unconfirmed|[2608.03161](http://arxiv.org/abs/2608.03161)|null|
+|**2026-08-04**|**Adaptive Two-Stage Visual Token Pruning for Efficient Inference in Video-Language Models**|Unconfirmed|[2608.03112](http://arxiv.org/abs/2608.03112)|null|
+|**2026-08-04**|**Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation**|Unconfirmed|[2608.03064](http://arxiv.org/abs/2608.03064)|null|
+|**2026-08-04**|**Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding**|Unconfirmed|[2608.02980](http://arxiv.org/abs/2608.02980)|**[link](https://qwen-3d.github.io/)**|
+|**2026-08-03**|**SABRE: A Multi-Agent Approach for Selecting Out-of-Distribution Detectors Under a Budget**|Unconfirmed|[2608.02959](http://arxiv.org/abs/2608.02959)|null|
+|**2026-08-03**|**In-Context Collapse in Vision-Language Models and How to Mitigate it?**|Unconfirmed|[2608.02830](http://arxiv.org/abs/2608.02830)|null|
+|**2026-08-03**|**SAGE: Semantic Explainability of Attention-Based Survival Models in Computational Pathology**|Unconfirmed|[2608.02803](http://arxiv.org/abs/2608.02803)|null|
+|**2026-08-03**|**Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI**|Unconfirmed|[2608.02790](http://arxiv.org/abs/2608.02790)|null|
+|**2026-08-03**|**Grounding Agentic VLMs with Dedicated Segmentation for Fine-Grained Vehicle Damage Assessment**|Unconfirmed|[2608.02470](http://arxiv.org/abs/2608.02470)|null|
+|**2026-08-03**|**MoRAL: Sensor-Grounded BEV Reasoning for Compact VLMs toward Edge-Oriented Autonomous Driving**|Unconfirmed|[2608.02449](http://arxiv.org/abs/2608.02449)|null|
+|**2026-08-03**|**Advancing Relevance Measurement with Vision-Language Models for Web-Scale Search**|Unconfirmed|[2608.02446](http://arxiv.org/abs/2608.02446)|null|
+|**2026-08-03**|**HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts**|Unconfirmed|[2608.02252](http://arxiv.org/abs/2608.02252)|**[link](https://github.com/Roypic/harmoe)**|
+|**2026-08-03**|**PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs**|Unconfirmed|[2608.02218](http://arxiv.org/abs/2608.02218)|**[link](https://github.com/Shannon4Science/PosterMELD)**|
+|**2026-08-03**|**Local Margin Restoration for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.02216](http://arxiv.org/abs/2608.02216)|**[link](https://github.com/DennisHuangYan/LMR)**|
+|**2026-08-03**|**Two Sides of the Same Coin: Co-Evolving Search for Cross-Task Attacks on Vision-Language Models**|Unconfirmed|[2608.02137](http://arxiv.org/abs/2608.02137)|null|
+|**2026-08-03**|**Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression**|Unconfirmed|[2608.02134](http://arxiv.org/abs/2608.02134)|null|
+|**2026-08-03**|**HAFI-VLM: A Frequency Perspective for Diagnosing and Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2608.02124](http://arxiv.org/abs/2608.02124)|null|
+|**2026-08-03**|**CAVE: Competence-Aware Visual Boundary Evidence Alignment for Video Temporal Grounding**|Unconfirmed|[2608.02078](http://arxiv.org/abs/2608.02078)|null|
+|**2026-08-03**|**RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?**|Unconfirmed|[2608.02039](http://arxiv.org/abs/2608.02039)|**[link](https://github.com/HongjieZhou0329/RSVideo)**|
+|**2026-08-03**|**TALSC: Timeliness-Aware Large-Small VLM Collaboration for Infrastructure-Assisted Autonomous Driving**|Unconfirmed|[2608.01998](http://arxiv.org/abs/2608.01998)|null|
+|**2026-08-03**|**DiffPrune: differentiable information throttling for token pruning in vision-language models**|Unconfirmed|[2608.01985](http://arxiv.org/abs/2608.01985)|null|
+|**2026-08-03**|**Roomer: Reflective Object-Grounded Model Editing and Repair for 3D Indoor Layout Synthesis**|Unconfirmed|[2608.01973](http://arxiv.org/abs/2608.01973)|null|
+|**2026-08-03**|**Recompute or Reuse? Diagnosing and Mitigating Textual Shortcuts in VLM Self-Reflection**|Unconfirmed|[2608.01930](http://arxiv.org/abs/2608.01930)|null|
+|**2026-08-03**|**Assessing the Benefits of Combining Advanced Deep Learning Techniques for Post-Disaster Building Damage Assessment from UAV Imagery**|Unconfirmed|[2608.01906](http://arxiv.org/abs/2608.01906)|**[link](https://github.com/ungquanghuy-kddi/VLM_GDINO.git)**|
+|**2026-08-03**|**PhotoHOI: Synthesizing 3D Hand-Object Interactions from a Single RGB Photograph**|Unconfirmed|[2608.01905](http://arxiv.org/abs/2608.01905)|null|
+|**2026-08-03**|**SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models**|Unconfirmed|[2608.01899](http://arxiv.org/abs/2608.01899)|**[link](https://github.com/xiaomi-research/spatio-lm}{)**|
+|**2026-08-03**|**DAVET: Denoising-Aware Visual Evidence Trajectory Allocation for Diffusion Vision-Language Models**|Unconfirmed|[2608.01821](http://arxiv.org/abs/2608.01821)|null|
+|**2026-08-03**|**Can You Trust the Confidence? ConfBench for Vision-Language Models on Document Extraction**|Unconfirmed|[2608.01792](http://arxiv.org/abs/2608.01792)|null|
+|**2026-08-02**|**ReACT-CLIP: Response-Aware Test-Time Defense for Vision--Language Models**|Unconfirmed|[2608.01067](http://arxiv.org/abs/2608.01067)|null|
+|**2026-08-02**|**Decoy Images Amplify Caption-Mediated Defenses Against Encoded Jailbreaks**|Unconfirmed|[2608.01043](http://arxiv.org/abs/2608.01043)|null|
+|**2026-08-02**|**Inverting the Hidden: Unveiling Multimodal Privacy Leakage in Collaborative LVLM Inference**|Unconfirmed|[2608.01020](http://arxiv.org/abs/2608.01020)|null|
+|**2026-08-02**|**Location-Aware Fine-Grained Representation Learning for Medical Vision Foundation Models**|Unconfirmed|[2608.00976](http://arxiv.org/abs/2608.00976)|**[link](https://github.com/myeongkyunkang/lofi-medg)**|
+|**2026-08-02**|**MonitorVLM-v2: A Deployed Vision-Language Framework for Real-Time Safety Violation Detection**|Unconfirmed|[2608.00975](http://arxiv.org/abs/2608.00975)|null|
+|**2026-08-01**|**MIDAL: Math Image Descriptions for Accessible Learning**|Unconfirmed|[2608.00868](http://arxiv.org/abs/2608.00868)|null|
+|**2026-08-01**|**ORCESTRA: VLM-driven Visual Robot programming in Mixed Reality**|Unconfirmed|[2608.00775](http://arxiv.org/abs/2608.00775)|null|
+|**2026-08-01**|**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**|Unconfirmed|[2608.00736](http://arxiv.org/abs/2608.00736)|null|
+|**2026-08-01**|**Coverage-Driven Adaptive Keyframe Selection for Video Understanding**|Unconfirmed|[2608.00714](http://arxiv.org/abs/2608.00714)|null|
+|**2026-08-01**|**Element-Aware Group Learning for E-Commerce Image Generation**|Unconfirmed|[2608.00584](http://arxiv.org/abs/2608.00584)|null|
+|**2026-08-01**|**Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations**|Unconfirmed|[2608.00561](http://arxiv.org/abs/2608.00561)|null|
+|**2026-08-01**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|Unconfirmed|[2608.00518](http://arxiv.org/abs/2608.00518)|null|
+|**2026-08-01**|**SpatialAfford: Teaching Compact VLMs Where to Look and Where to Ground for Affordance**|Unconfirmed|[2608.00502](http://arxiv.org/abs/2608.00502)|null|
+|**2026-08-01**|**CrossProjection: Geometric Grounding Beyond Viewpoint Change in Architectural Drawings**|Unconfirmed|[2608.00473](http://arxiv.org/abs/2608.00473)|null|
+|**2026-08-01**|**Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds**|Unconfirmed|[2608.00463](http://arxiv.org/abs/2608.00463)|**[link](https://masaki-lmd.github.io/scene2sound/)**|
 
 </div>
 

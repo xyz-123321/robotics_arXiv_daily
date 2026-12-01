@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 131 / 131 页 · 显示 6501–6522 篇 · 每页 50 篇</p>
 
@@ -28,30 +28,30 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-04-02**|**Is Temporal Prompting All We Need For Limited Labeled Action Recognition?**|机构待确认|[2504.01890](http://arxiv.org/abs/2504.01890)|null|
-|**2025-04-02**|**Prompting Medical Vision-Language Models to Mitigate Diagnosis Bias by Generating Realistic Dermoscopic Images**|机构待确认|[2504.01838](http://arxiv.org/abs/2504.01838)|**[link](https://github.com/munia03/dermdit)**|
-|**2025-04-02**|**BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing**|机构待确认|[2504.01786](http://arxiv.org/abs/2504.01786)|null|
-|**2025-04-02**|**AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization**|机构待确认|[2504.01735](http://arxiv.org/abs/2504.01735)|null|
-|**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|机构待确认|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
-|**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|机构待确认|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
-|**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|机构待确认|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
-|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|机构待确认|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
-|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|机构待确认|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
-|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|机构待确认|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
-|**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|机构待确认|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
-|**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|机构待确认|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
-|**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|机构待确认|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
-|**2024-08-01**|**Vision-Language Model Based Handwriting Verification**|机构待确认|[2407.21788](http://arxiv.org/abs/2407.21788)|null|
-|**2025-10-15**|**Exploring the Frontier of Vision-Language Models: A Survey of Current Methodologies and Future Directions**|机构待确认|[2404.07214](http://arxiv.org/abs/2404.07214)|null|
-|**2024-05-10**|**Multi-Frame, Lightweight & Efficient Vision-Language Models for Question Answering in Autonomous Driving**|机构待确认|[2403.19838](http://arxiv.org/abs/2403.19838)|**[link](https://github.com/akshaygopalkr/EM-VLM4AD)**|
-|**2024-01-17**|**Evaluation and Enhancement of Semantic Grounding in Large Vision-Language Models**|机构待确认|[2309.04041](http://arxiv.org/abs/2309.04041)|null|
-|**2023-10-13**|**Distilling Large Vision-Language Model with Out-of-Distribution Generalizability**|机构待确认|[2307.03135](http://arxiv.org/abs/2307.03135)|**[link](https://xuanlinli17.github.io/pdfs/iccv23_large_vlm_distillation_poster.pdf)**|
-|**2023-06-16**|**LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models**|机构待确认|[2306.09265](http://arxiv.org/abs/2306.09265)|**[link](https://github.com/OpenGVLab/Multi-Modality-Arena)**|
-|**2023-11-08**|**Investigating the Role of Attribute Context in Vision-Language Models for Object Recognition and Detection**|机构待确认|[2303.10093](http://arxiv.org/abs/2303.10093)|null|
-|**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|机构待确认|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
-|**2022-10-07**|**Learning to Prompt for Vision-Language Models**|机构待确认|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
+|**2025-04-02**|**Is Temporal Prompting All We Need For Limited Labeled Action Recognition?**|Unconfirmed|[2504.01890](http://arxiv.org/abs/2504.01890)|null|
+|**2025-04-02**|**Prompting Medical Vision-Language Models to Mitigate Diagnosis Bias by Generating Realistic Dermoscopic Images**|Unconfirmed|[2504.01838](http://arxiv.org/abs/2504.01838)|**[link](https://github.com/munia03/dermdit)**|
+|**2025-04-02**|**BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing**|Unconfirmed|[2504.01786](http://arxiv.org/abs/2504.01786)|null|
+|**2025-04-02**|**AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization**|Unconfirmed|[2504.01735](http://arxiv.org/abs/2504.01735)|null|
+|**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|Unconfirmed|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
+|**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|Unconfirmed|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
+|**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|Unconfirmed|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
+|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|Unconfirmed|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
+|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|Unconfirmed|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
+|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|Unconfirmed|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
+|**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|Unconfirmed|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
+|**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|Unconfirmed|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
+|**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|Unconfirmed|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
+|**2024-08-01**|**Vision-Language Model Based Handwriting Verification**|Unconfirmed|[2407.21788](http://arxiv.org/abs/2407.21788)|null|
+|**2025-10-15**|**Exploring the Frontier of Vision-Language Models: A Survey of Current Methodologies and Future Directions**|Unconfirmed|[2404.07214](http://arxiv.org/abs/2404.07214)|null|
+|**2024-05-10**|**Multi-Frame, Lightweight & Efficient Vision-Language Models for Question Answering in Autonomous Driving**|Unconfirmed|[2403.19838](http://arxiv.org/abs/2403.19838)|**[link](https://github.com/akshaygopalkr/EM-VLM4AD)**|
+|**2024-01-17**|**Evaluation and Enhancement of Semantic Grounding in Large Vision-Language Models**|Unconfirmed|[2309.04041](http://arxiv.org/abs/2309.04041)|null|
+|**2023-10-13**|**Distilling Large Vision-Language Model with Out-of-Distribution Generalizability**|Unconfirmed|[2307.03135](http://arxiv.org/abs/2307.03135)|**[link](https://xuanlinli17.github.io/pdfs/iccv23_large_vlm_distillation_poster.pdf)**|
+|**2023-06-16**|**LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models**|Unconfirmed|[2306.09265](http://arxiv.org/abs/2306.09265)|**[link](https://github.com/OpenGVLab/Multi-Modality-Arena)**|
+|**2023-11-08**|**Investigating the Role of Attribute Context in Vision-Language Models for Object Recognition and Detection**|Unconfirmed|[2303.10093](http://arxiv.org/abs/2303.10093)|null|
+|**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|Unconfirmed|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
+|**2022-10-07**|**Learning to Prompt for Vision-Language Models**|Unconfirmed|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
 
 </div>
 

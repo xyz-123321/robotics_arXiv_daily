@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 48 / 131 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-05-03**|**TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation**|机构待确认|[2605.01700](http://arxiv.org/abs/2605.01700)|null|
-|**2026-05-03**|**Video Active Perception: Effective Inference-Time Long-Form Video Understanding with Vision-Language Models**|机构待确认|[2605.01662](http://arxiv.org/abs/2605.01662)|null|
-|**2026-05-03**|**Act2See: Emergent Active Visual Perception for Video Reasoning**|机构待确认|[2605.01657](http://arxiv.org/abs/2605.01657)|null|
-|**2026-05-02**|**MIRL: Mutual Information-Guided Reinforcement Learning for Vision-Language Models**|机构待确认|[2605.01520](http://arxiv.org/abs/2605.01520)|null|
-|**2026-05-02**|**Two-Pass Zero-Shot Temporal-Spatial Grounding of Rare Traffic Events in Surveillance Video**|机构待确认|[2605.01512](http://arxiv.org/abs/2605.01512)|null|
-|**2026-05-02**|**VisInject: Disruption != Injection -- A Dual-Dimension Evaluation of Universal Adversarial Attacks on Vision-Language Models**|机构待确认|[2605.01449](http://arxiv.org/abs/2605.01449)|null|
-|**2026-05-02**|**VISTA: Video Interaction Spatio-Temporal Analysis Benchmark**|机构待确认|[2605.01391](http://arxiv.org/abs/2605.01391)|null|
-|**2026-05-02**|**Active Reasoning Vision-Language Models via Sequential Experimental Design**|机构待确认|[2605.01345](http://arxiv.org/abs/2605.01345)|null|
-|**2026-05-02**|**Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance**|机构待确认|[2605.01325](http://arxiv.org/abs/2605.01325)|null|
-|**2026-05-02**|**Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation**|机构待确认|[2605.01284](http://arxiv.org/abs/2605.01284)|**[link](https://github.com/PeiYangLiu/CoE.git)**|
-|**2026-05-02**|**Valley3: Scaling Omni Foundation Models for E-commerce**|机构待确认|[2605.01278](http://arxiv.org/abs/2605.01278)|**[link](https://github.com/bytedance/Valley)**|
-|**2026-05-02**|**GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment**|机构待确认|[2605.01272](http://arxiv.org/abs/2605.01272)|null|
-|**2026-05-02**|**Exploring Prompt Alignment with Clinical Factors in Zero-Shot Segmentation VLMs for NSCLC Tumor Segmentation**|机构待确认|[2605.01266](http://arxiv.org/abs/2605.01266)|null|
-|**2026-05-02**|**Faithful Mobile GUI Agents with Guided Advantage Estimator**|机构待确认|[2605.01208](http://arxiv.org/abs/2605.01208)|null|
-|**2026-05-01**|**A Knowledge-Driven LLM-Based Decision-Support System for Explainable Defect Analysis and Mitigation Guidance in Laser Powder Bed Fusion**|机构待确认|[2605.01100](http://arxiv.org/abs/2605.01100)|null|
-|**2026-05-01**|**Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs**|机构待确认|[2605.00814](http://arxiv.org/abs/2605.00814)|null|
-|**2026-05-01**|**Make Your LVLM KV Cache More Lightweight**|机构待确认|[2605.00789](http://arxiv.org/abs/2605.00789)|null|
-|**2026-05-01**|**STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack**|机构待确认|[2605.00699](http://arxiv.org/abs/2605.00699)|null|
-|**2026-04-30**|**PhyCo: Learning Controllable Physical Priors for Generative Motion**|机构待确认|[2604.28169](http://arxiv.org/abs/2604.28169)|**[link](https://phyco-video.github.io/)**|
-|**2026-04-30**|**FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction**|机构待确认|[2604.28115](http://arxiv.org/abs/2604.28115)|null|
-|**2026-04-30**|**TransVLM: A Vision-Language Framework and Benchmark for Detecting Any Shot Transitions**|机构待确认|[2604.27975](http://arxiv.org/abs/2604.27975)|**[link](https://www.heygen.com/research))**|
-|**2026-04-30**|**FineState-Bench: Benchmarking State-Conditioned Grounding for Fine-grained GUI State Setting**|机构待确认|[2604.27974](http://arxiv.org/abs/2604.27974)|**[link](https://github.com/FengxianJi/FineState-Bench}{Github)**|
-|**2026-04-30**|**The Effects of Visual Priming on Cooperative Behavior in Vision-Language Models**|机构待确认|[2604.27953](http://arxiv.org/abs/2604.27953)|null|
-|**2026-04-30**|**Dynamic Cluster Data Sampling for Efficient and Long-Tail-Aware Vision-Language Pre-training**|机构待确认|[2604.27932](http://arxiv.org/abs/2604.27932)|**[link](https://github.com/MingliangLiang3/DynamiCS)**|
-|**2026-04-30**|**Iterative Multimodal Retrieval-Augmented Generation for Medical Question Answering**|机构待确认|[2604.27724](http://arxiv.org/abs/2604.27724)|null|
-|**2026-04-30**|**Auditing Frontier Vision-Language Models for Trustworthy Medical VQA: Grounding Failures, Format Collapse, and Domain Adaptation**|机构待确认|[2604.27720](http://arxiv.org/abs/2604.27720)|null|
-|**2026-04-30**|**Improving Calibration in Test-Time Prompt Tuning for Vision-Language Models via Data-Free Flatness-Aware Prompt Pretraining**|机构待确认|[2604.27715](http://arxiv.org/abs/2604.27715)|**[link](https://github.com/YonseiML/fpp)**|
-|**2026-04-30**|**WaferSAGE: Large Language Model-Powered Wafer Defect Analysis via Synthetic Data Generation and Rubric-Guided Reinforcement Learning**|机构待确认|[2604.27629](http://arxiv.org/abs/2604.27629)|null|
-|**2026-04-30**|**EdgeFM: Efficient Edge Inference for Vision-Language Models**|机构待确认|[2604.27476](http://arxiv.org/abs/2604.27476)|null|
-|**2026-04-30**|**Understanding Adversarial Transferability in Vision-Language Models for Autonomous Driving: A Cross-Architecture Analysis**|机构待确认|[2604.27414](http://arxiv.org/abs/2604.27414)|null|
-|**2026-04-30**|**VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching**|机构待确认|[2604.27375](http://arxiv.org/abs/2604.27375)|**[link](https://github.com/OpenVeraTeam/VeraRetouch)**|
-|**2026-04-30**|**CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling**|机构待确认|[2604.27361](http://arxiv.org/abs/2604.27361)|**[link](https://github.com/YingruiWoo/CasLayout)**|
-|**2026-04-29**|**InterPartAbility: Text-Guided Part Matching for Interpretable Person Re-Identification**|机构待确认|[2604.27122](http://arxiv.org/abs/2604.27122)|null|
-|**2026-04-29**|**World2VLM: Distilling World Model Imagination into VLMs for Dynamic Spatial Reasoning**|机构待确认|[2604.26934](http://arxiv.org/abs/2604.26934)|**[link](https://github.com/WanyueZhang-ai/World2VLM.)**|
-|**2026-04-29**|**Walk With Me: Long-Horizon Social Navigation for Human-Centric Outdoor Assistance**|机构待确认|[2604.26839](http://arxiv.org/abs/2604.26839)|null|
-|**2026-04-29**|**SynSur: An end-to-end generative pipeline for synthetic industrial surface defect generation and detection**|机构待确认|[2604.26633](http://arxiv.org/abs/2604.26633)|null|
-|**2026-04-29**|**Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models**|机构待确认|[2604.26508](http://arxiv.org/abs/2604.26508)|**[link](https://github.com/open-ep/ProSemComVLM)**|
-|**2026-04-29**|**A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows**|机构待确认|[2604.26462](http://arxiv.org/abs/2604.26462)|null|
-|**2026-04-29**|**Delineating Knowledge Boundaries for Honest Large Vision-Language Models**|机构待确认|[2604.26419](http://arxiv.org/abs/2604.26419)|null|
-|**2026-04-29**|**Topology-Aware Representation Alignment for Semi-Supervised Vision-Language Learning**|机构待确认|[2604.26370](http://arxiv.org/abs/2604.26370)|null|
-|**2026-04-29**|**UIGaze: How Closely Can VLMs Approximate Human Visual Attention on User Interfaces?**|机构待确认|[2604.26352](http://arxiv.org/abs/2604.26352)|null|
-|**2026-04-29**|**Efficient, VRAM-Constrained xLM Inference on Clients**|机构待确认|[2604.26334](http://arxiv.org/abs/2604.26334)|**[link](https://github.com/deepshnv/pipeshard-mlsys26-ae)**|
-|**2026-04-29**|**CheXthought: A global multimodal dataset of clinical chain-of-thought reasoning and visual attention for chest X-ray interpretation**|机构待确认|[2604.26288](http://arxiv.org/abs/2604.26288)|null|
-|**2026-04-29**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|机构待确认|[2604.26261](http://arxiv.org/abs/2604.26261)|null|
-|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|机构待确认|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
-|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|机构待确认|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
-|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|机构待确认|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
-|**2026-04-28**|**Instruction-Evidence Contrastive Dual-Stream Decoding for Grounded Vision-Language Reasoning**|机构待确认|[2604.25809](http://arxiv.org/abs/2604.25809)|null|
-|**2026-04-28**|**Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models**|机构待确认|[2604.25642](http://arxiv.org/abs/2604.25642)|**[link](https://github.com/huaiyi66/PTI)**|
-|**2026-04-28**|**SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents**|机构待确认|[2604.25562](http://arxiv.org/abs/2604.25562)|null|
+|**2026-05-03**|**TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation**|Unconfirmed|[2605.01700](http://arxiv.org/abs/2605.01700)|null|
+|**2026-05-03**|**Video Active Perception: Effective Inference-Time Long-Form Video Understanding with Vision-Language Models**|Unconfirmed|[2605.01662](http://arxiv.org/abs/2605.01662)|null|
+|**2026-05-03**|**Act2See: Emergent Active Visual Perception for Video Reasoning**|Unconfirmed|[2605.01657](http://arxiv.org/abs/2605.01657)|null|
+|**2026-05-02**|**MIRL: Mutual Information-Guided Reinforcement Learning for Vision-Language Models**|Unconfirmed|[2605.01520](http://arxiv.org/abs/2605.01520)|null|
+|**2026-05-02**|**Two-Pass Zero-Shot Temporal-Spatial Grounding of Rare Traffic Events in Surveillance Video**|Unconfirmed|[2605.01512](http://arxiv.org/abs/2605.01512)|null|
+|**2026-05-02**|**VisInject: Disruption != Injection -- A Dual-Dimension Evaluation of Universal Adversarial Attacks on Vision-Language Models**|Unconfirmed|[2605.01449](http://arxiv.org/abs/2605.01449)|null|
+|**2026-05-02**|**VISTA: Video Interaction Spatio-Temporal Analysis Benchmark**|Unconfirmed|[2605.01391](http://arxiv.org/abs/2605.01391)|null|
+|**2026-05-02**|**Active Reasoning Vision-Language Models via Sequential Experimental Design**|Unconfirmed|[2605.01345](http://arxiv.org/abs/2605.01345)|null|
+|**2026-05-02**|**Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance**|Unconfirmed|[2605.01325](http://arxiv.org/abs/2605.01325)|null|
+|**2026-05-02**|**Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation**|Unconfirmed|[2605.01284](http://arxiv.org/abs/2605.01284)|**[link](https://github.com/PeiYangLiu/CoE.git)**|
+|**2026-05-02**|**Valley3: Scaling Omni Foundation Models for E-commerce**|Unconfirmed|[2605.01278](http://arxiv.org/abs/2605.01278)|**[link](https://github.com/bytedance/Valley)**|
+|**2026-05-02**|**GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment**|Unconfirmed|[2605.01272](http://arxiv.org/abs/2605.01272)|null|
+|**2026-05-02**|**Exploring Prompt Alignment with Clinical Factors in Zero-Shot Segmentation VLMs for NSCLC Tumor Segmentation**|Unconfirmed|[2605.01266](http://arxiv.org/abs/2605.01266)|null|
+|**2026-05-02**|**Faithful Mobile GUI Agents with Guided Advantage Estimator**|Unconfirmed|[2605.01208](http://arxiv.org/abs/2605.01208)|null|
+|**2026-05-01**|**A Knowledge-Driven LLM-Based Decision-Support System for Explainable Defect Analysis and Mitigation Guidance in Laser Powder Bed Fusion**|Unconfirmed|[2605.01100](http://arxiv.org/abs/2605.01100)|null|
+|**2026-05-01**|**Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs**|Unconfirmed|[2605.00814](http://arxiv.org/abs/2605.00814)|null|
+|**2026-05-01**|**Make Your LVLM KV Cache More Lightweight**|Unconfirmed|[2605.00789](http://arxiv.org/abs/2605.00789)|null|
+|**2026-05-01**|**STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack**|Unconfirmed|[2605.00699](http://arxiv.org/abs/2605.00699)|null|
+|**2026-04-30**|**PhyCo: Learning Controllable Physical Priors for Generative Motion**|Unconfirmed|[2604.28169](http://arxiv.org/abs/2604.28169)|**[link](https://phyco-video.github.io/)**|
+|**2026-04-30**|**FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction**|Unconfirmed|[2604.28115](http://arxiv.org/abs/2604.28115)|null|
+|**2026-04-30**|**TransVLM: A Vision-Language Framework and Benchmark for Detecting Any Shot Transitions**|Unconfirmed|[2604.27975](http://arxiv.org/abs/2604.27975)|**[link](https://www.heygen.com/research))**|
+|**2026-04-30**|**FineState-Bench: Benchmarking State-Conditioned Grounding for Fine-grained GUI State Setting**|Unconfirmed|[2604.27974](http://arxiv.org/abs/2604.27974)|**[link](https://github.com/FengxianJi/FineState-Bench}{Github)**|
+|**2026-04-30**|**The Effects of Visual Priming on Cooperative Behavior in Vision-Language Models**|Unconfirmed|[2604.27953](http://arxiv.org/abs/2604.27953)|null|
+|**2026-04-30**|**Dynamic Cluster Data Sampling for Efficient and Long-Tail-Aware Vision-Language Pre-training**|Unconfirmed|[2604.27932](http://arxiv.org/abs/2604.27932)|**[link](https://github.com/MingliangLiang3/DynamiCS)**|
+|**2026-04-30**|**Iterative Multimodal Retrieval-Augmented Generation for Medical Question Answering**|Unconfirmed|[2604.27724](http://arxiv.org/abs/2604.27724)|null|
+|**2026-04-30**|**Auditing Frontier Vision-Language Models for Trustworthy Medical VQA: Grounding Failures, Format Collapse, and Domain Adaptation**|Unconfirmed|[2604.27720](http://arxiv.org/abs/2604.27720)|null|
+|**2026-04-30**|**Improving Calibration in Test-Time Prompt Tuning for Vision-Language Models via Data-Free Flatness-Aware Prompt Pretraining**|Unconfirmed|[2604.27715](http://arxiv.org/abs/2604.27715)|**[link](https://github.com/YonseiML/fpp)**|
+|**2026-04-30**|**WaferSAGE: Large Language Model-Powered Wafer Defect Analysis via Synthetic Data Generation and Rubric-Guided Reinforcement Learning**|Unconfirmed|[2604.27629](http://arxiv.org/abs/2604.27629)|null|
+|**2026-04-30**|**EdgeFM: Efficient Edge Inference for Vision-Language Models**|Unconfirmed|[2604.27476](http://arxiv.org/abs/2604.27476)|null|
+|**2026-04-30**|**Understanding Adversarial Transferability in Vision-Language Models for Autonomous Driving: A Cross-Architecture Analysis**|Unconfirmed|[2604.27414](http://arxiv.org/abs/2604.27414)|null|
+|**2026-04-30**|**VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching**|Unconfirmed|[2604.27375](http://arxiv.org/abs/2604.27375)|**[link](https://github.com/OpenVeraTeam/VeraRetouch)**|
+|**2026-04-30**|**CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling**|Unconfirmed|[2604.27361](http://arxiv.org/abs/2604.27361)|**[link](https://github.com/YingruiWoo/CasLayout)**|
+|**2026-04-29**|**InterPartAbility: Text-Guided Part Matching for Interpretable Person Re-Identification**|Unconfirmed|[2604.27122](http://arxiv.org/abs/2604.27122)|null|
+|**2026-04-29**|**World2VLM: Distilling World Model Imagination into VLMs for Dynamic Spatial Reasoning**|Unconfirmed|[2604.26934](http://arxiv.org/abs/2604.26934)|**[link](https://github.com/WanyueZhang-ai/World2VLM.)**|
+|**2026-04-29**|**Walk With Me: Long-Horizon Social Navigation for Human-Centric Outdoor Assistance**|Unconfirmed|[2604.26839](http://arxiv.org/abs/2604.26839)|null|
+|**2026-04-29**|**SynSur: An end-to-end generative pipeline for synthetic industrial surface defect generation and detection**|Unconfirmed|[2604.26633](http://arxiv.org/abs/2604.26633)|null|
+|**2026-04-29**|**Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models**|Unconfirmed|[2604.26508](http://arxiv.org/abs/2604.26508)|**[link](https://github.com/open-ep/ProSemComVLM)**|
+|**2026-04-29**|**A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows**|Unconfirmed|[2604.26462](http://arxiv.org/abs/2604.26462)|null|
+|**2026-04-29**|**Delineating Knowledge Boundaries for Honest Large Vision-Language Models**|Unconfirmed|[2604.26419](http://arxiv.org/abs/2604.26419)|null|
+|**2026-04-29**|**Topology-Aware Representation Alignment for Semi-Supervised Vision-Language Learning**|Unconfirmed|[2604.26370](http://arxiv.org/abs/2604.26370)|null|
+|**2026-04-29**|**UIGaze: How Closely Can VLMs Approximate Human Visual Attention on User Interfaces?**|Unconfirmed|[2604.26352](http://arxiv.org/abs/2604.26352)|null|
+|**2026-04-29**|**Efficient, VRAM-Constrained xLM Inference on Clients**|Unconfirmed|[2604.26334](http://arxiv.org/abs/2604.26334)|**[link](https://github.com/deepshnv/pipeshard-mlsys26-ae)**|
+|**2026-04-29**|**CheXthought: A global multimodal dataset of clinical chain-of-thought reasoning and visual attention for chest X-ray interpretation**|Unconfirmed|[2604.26288](http://arxiv.org/abs/2604.26288)|null|
+|**2026-04-29**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|Unconfirmed|[2604.26261](http://arxiv.org/abs/2604.26261)|null|
+|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
+|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
+|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
+|**2026-04-28**|**Instruction-Evidence Contrastive Dual-Stream Decoding for Grounded Vision-Language Reasoning**|Unconfirmed|[2604.25809](http://arxiv.org/abs/2604.25809)|null|
+|**2026-04-28**|**Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.25642](http://arxiv.org/abs/2604.25642)|**[link](https://github.com/huaiyi66/PTI)**|
+|**2026-04-28**|**SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents**|Unconfirmed|[2604.25562](http://arxiv.org/abs/2604.25562)|null|
 
 </div>
 

@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 13 / 131 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-08**|**Instruction-Conditioned Electromagnetic Spectrum Understanding via Budget-Adaptive Signal Tokenization**|机构待确认|[2610.12142](http://arxiv.org/abs/2610.12142)|null|
-|**2026-10-08**|**FearCaut-Qwen: Affective Steering in a Vision-Language Model Shifts the Decision Criterion for Hazard Assessment**|机构待确认|[2610.11986](http://arxiv.org/abs/2610.11986)|null|
-|**2026-10-08**|**Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion**|机构待确认|[2610.11954](http://arxiv.org/abs/2610.11954)|null|
-|**2026-10-08**|**Does Target Alignment Mean Target Recovery? An Evidence-Ladder Study of Adversarial Claims on Contrastive Encoders**|机构待确认|[2610.11938](http://arxiv.org/abs/2610.11938)|null|
-|**2026-10-08**|**Beyond Visual Enhancement: Adaptive Multi-Context Steering to Mitigate LVLM Hallucinations**|机构待确认|[2610.11907](http://arxiv.org/abs/2610.11907)|null|
-|**2026-10-08**|**From Suppression to Repair: Mitigating Object Hallucination in Large Vision-Language Models via Localized Distribution Alignment**|机构待确认|[2610.11826](http://arxiv.org/abs/2610.11826)|null|
-|**2026-10-08**|**From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction**|机构待确认|[2610.11818](http://arxiv.org/abs/2610.11818)|**[link](https://github.com/uddipan77/Analysis-of-Lightweight-Vision-Language-Models-for-Document-OCR-and-Structured-Output-Generation)**|
-|**2026-10-08**|**Seek-and-View Reasoning for Multi-View Spatial Understanding**|机构待确认|[2610.11810](http://arxiv.org/abs/2610.11810)|**[link](https://seekandview2026.github.io)**|
-|**2026-10-08**|**VESSI - VLM-Enhanced Support for Surveillance and Investigations**|机构待确认|[2610.11674](http://arxiv.org/abs/2610.11674)|null|
-|**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|机构待确认|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
-|**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|机构待确认|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
-|**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|机构待确认|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
-|**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|机构待确认|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
-|**2026-10-08**|**Rethinking Contrastive Loss in CLIP Post-training: A Complementary Framework with Frozen Text Encoder**|机构待确认|[2610.11374](http://arxiv.org/abs/2610.11374)|**[link](https://github.com/showstarpro/ComCLIP.git)**|
-|**2026-10-07**|**Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models**|机构待确认|[2610.10526](http://arxiv.org/abs/2610.10526)|**[link](https://sttawm.github.io/rephrase-before-you-act)**|
-|**2026-10-07**|**Detecting Adversarial Images through Response Profiles of Vision-Language Models**|机构待确认|[2610.10436](http://arxiv.org/abs/2610.10436)|null|
-|**2026-10-07**|**$Δ$ Representation: Geometry Supervised Representation Learning of Phenotypes via Counterfactual Reasoning for Medical VLMs**|机构待确认|[2610.10286](http://arxiv.org/abs/2610.10286)|null|
-|**2026-10-07**|**Geometry-Supervised Visual Representation Learning for Multi-Phenotype Lesion Interpretation in Medical VLMs**|机构待确认|[2610.10238](http://arxiv.org/abs/2610.10238)|null|
-|**2026-10-07**|**Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding**|机构待确认|[2610.10178](http://arxiv.org/abs/2610.10178)|null|
-|**2026-10-07**|**Beyond Anonymous Captions: Grounding Character Identity in Video Captioning and Question Answering**|机构待确认|[2610.10163](http://arxiv.org/abs/2610.10163)|**[link](https://github.com/momentslab/beyond-anonymous-captions)**|
-|**2026-10-07**|**HeiCo-FOCUS: A Clinically Grounded Dataset for Long-Context Video Understanding**|机构待确认|[2610.10156](http://arxiv.org/abs/2610.10156)|**[link](https://github.com/IMSY-DKFZ/orena-focus)**|
-|**2026-10-07**|**Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions**|机构待确认|[2610.09941](http://arxiv.org/abs/2610.09941)|**[link](https://github.com/womeimingzi/OrthoPurify)**|
-|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|机构待确认|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
-|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|机构待确认|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
-|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|机构待确认|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
-|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|机构待确认|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
-|**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|机构待确认|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
-|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|机构待确认|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
-|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|机构待确认|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
-|**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|机构待确认|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
-|**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|机构待确认|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
-|**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|机构待确认|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
-|**2026-10-07**|**Not All Uncertainty Matters: Simulation-in-the-Loop Fast-Slow Reasoning for Decision-Critical Autonomous Driving System**|机构待确认|[2610.09520](http://arxiv.org/abs/2610.09520)|null|
-|**2026-10-07**|**It Is Not Seeing the Hazard: A Frozen Vision-Language Safety Score Measures Its Caption Bank**|机构待确认|[2610.09517](http://arxiv.org/abs/2610.09517)|null|
-|**2026-10-06**|**World Models' Last Exam in Physics**|机构待确认|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
-|**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|机构待确认|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
-|**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|机构待确认|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
-|**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|机构待确认|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
-|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|机构待确认|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
-|**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|机构待确认|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
-|**2026-10-06**|**Image Bitstream Fine-grained Understanding for Privacy-Friendly AIoT**|机构待确认|[2610.08414](http://arxiv.org/abs/2610.08414)|null|
-|**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|机构待确认|[2610.08407](http://arxiv.org/abs/2610.08407)|null|
-|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|机构待确认|[2610.08401](http://arxiv.org/abs/2610.08401)|null|
-|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|机构待确认|[2610.08344](http://arxiv.org/abs/2610.08344)|null|
-|**2026-10-06**|**Transferable Spatial Temporal Coherence Adversarial Attack on Black-Box Vision Language Models for Autonomous Driving**|机构待确认|[2610.08331](http://arxiv.org/abs/2610.08331)|null|
-|**2026-10-06**|**Compact Robot Policies Need Fine-Grained Visual Representations**|机构待确认|[2610.08183](http://arxiv.org/abs/2610.08183)|null|
-|**2026-10-06**|**The Failure Is in the Readout: Fine-Grained Emotion Recognition Benchmarks Measure Elicitation, Not Perception**|机构待确认|[2610.08162](http://arxiv.org/abs/2610.08162)|null|
-|**2026-10-06**|**PhysTacGen: Physics-Aware Visual-Tactile Sensor Image Generation**|机构待确认|[2610.08068](http://arxiv.org/abs/2610.08068)|**[link](https://github.com/VDIGPKU/PhysTacGen)**|
-|**2026-10-06**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|机构待确认|[2610.07982](http://arxiv.org/abs/2610.07982)|null|
-|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|机构待确认|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
+|**2026-10-08**|**Instruction-Conditioned Electromagnetic Spectrum Understanding via Budget-Adaptive Signal Tokenization**|Unconfirmed|[2610.12142](http://arxiv.org/abs/2610.12142)|null|
+|**2026-10-08**|**FearCaut-Qwen: Affective Steering in a Vision-Language Model Shifts the Decision Criterion for Hazard Assessment**|Unconfirmed|[2610.11986](http://arxiv.org/abs/2610.11986)|null|
+|**2026-10-08**|**Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion**|Unconfirmed|[2610.11954](http://arxiv.org/abs/2610.11954)|null|
+|**2026-10-08**|**Does Target Alignment Mean Target Recovery? An Evidence-Ladder Study of Adversarial Claims on Contrastive Encoders**|Unconfirmed|[2610.11938](http://arxiv.org/abs/2610.11938)|null|
+|**2026-10-08**|**Beyond Visual Enhancement: Adaptive Multi-Context Steering to Mitigate LVLM Hallucinations**|Unconfirmed|[2610.11907](http://arxiv.org/abs/2610.11907)|null|
+|**2026-10-08**|**From Suppression to Repair: Mitigating Object Hallucination in Large Vision-Language Models via Localized Distribution Alignment**|Unconfirmed|[2610.11826](http://arxiv.org/abs/2610.11826)|null|
+|**2026-10-08**|**From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction**|Unconfirmed|[2610.11818](http://arxiv.org/abs/2610.11818)|**[link](https://github.com/uddipan77/Analysis-of-Lightweight-Vision-Language-Models-for-Document-OCR-and-Structured-Output-Generation)**|
+|**2026-10-08**|**Seek-and-View Reasoning for Multi-View Spatial Understanding**|Unconfirmed|[2610.11810](http://arxiv.org/abs/2610.11810)|**[link](https://seekandview2026.github.io)**|
+|**2026-10-08**|**VESSI - VLM-Enhanced Support for Surveillance and Investigations**|Unconfirmed|[2610.11674](http://arxiv.org/abs/2610.11674)|null|
+|**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|Unconfirmed|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
+|**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|Unconfirmed|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
+|**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|Unconfirmed|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
+|**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|Unconfirmed|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
+|**2026-10-08**|**Rethinking Contrastive Loss in CLIP Post-training: A Complementary Framework with Frozen Text Encoder**|Unconfirmed|[2610.11374](http://arxiv.org/abs/2610.11374)|**[link](https://github.com/showstarpro/ComCLIP.git)**|
+|**2026-10-07**|**Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models**|Unconfirmed|[2610.10526](http://arxiv.org/abs/2610.10526)|**[link](https://sttawm.github.io/rephrase-before-you-act)**|
+|**2026-10-07**|**Detecting Adversarial Images through Response Profiles of Vision-Language Models**|Unconfirmed|[2610.10436](http://arxiv.org/abs/2610.10436)|null|
+|**2026-10-07**|**$Δ$ Representation: Geometry Supervised Representation Learning of Phenotypes via Counterfactual Reasoning for Medical VLMs**|Unconfirmed|[2610.10286](http://arxiv.org/abs/2610.10286)|null|
+|**2026-10-07**|**Geometry-Supervised Visual Representation Learning for Multi-Phenotype Lesion Interpretation in Medical VLMs**|Unconfirmed|[2610.10238](http://arxiv.org/abs/2610.10238)|null|
+|**2026-10-07**|**Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding**|Unconfirmed|[2610.10178](http://arxiv.org/abs/2610.10178)|null|
+|**2026-10-07**|**Beyond Anonymous Captions: Grounding Character Identity in Video Captioning and Question Answering**|Unconfirmed|[2610.10163](http://arxiv.org/abs/2610.10163)|**[link](https://github.com/momentslab/beyond-anonymous-captions)**|
+|**2026-10-07**|**HeiCo-FOCUS: A Clinically Grounded Dataset for Long-Context Video Understanding**|Unconfirmed|[2610.10156](http://arxiv.org/abs/2610.10156)|**[link](https://github.com/IMSY-DKFZ/orena-focus)**|
+|**2026-10-07**|**Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions**|Unconfirmed|[2610.09941](http://arxiv.org/abs/2610.09941)|**[link](https://github.com/womeimingzi/OrthoPurify)**|
+|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|Unconfirmed|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
+|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Unconfirmed|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
+|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|Unconfirmed|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
+|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|Unconfirmed|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
+|**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
+|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|Unconfirmed|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
+|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|Unconfirmed|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
+|**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|Unconfirmed|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
+|**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Unconfirmed|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
+|**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|Unconfirmed|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
+|**2026-10-07**|**Not All Uncertainty Matters: Simulation-in-the-Loop Fast-Slow Reasoning for Decision-Critical Autonomous Driving System**|Unconfirmed|[2610.09520](http://arxiv.org/abs/2610.09520)|null|
+|**2026-10-07**|**It Is Not Seeing the Hazard: A Frozen Vision-Language Safety Score Measures Its Caption Bank**|Unconfirmed|[2610.09517](http://arxiv.org/abs/2610.09517)|null|
+|**2026-10-06**|**World Models' Last Exam in Physics**|Unconfirmed|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
+|**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|Unconfirmed|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
+|**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|Unconfirmed|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
+|**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Unconfirmed|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
+|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|Unconfirmed|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
+|**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|Unconfirmed|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
+|**2026-10-06**|**Image Bitstream Fine-grained Understanding for Privacy-Friendly AIoT**|Unconfirmed|[2610.08414](http://arxiv.org/abs/2610.08414)|null|
+|**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|Unconfirmed|[2610.08407](http://arxiv.org/abs/2610.08407)|null|
+|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|Unconfirmed|[2610.08401](http://arxiv.org/abs/2610.08401)|null|
+|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|Unconfirmed|[2610.08344](http://arxiv.org/abs/2610.08344)|null|
+|**2026-10-06**|**Transferable Spatial Temporal Coherence Adversarial Attack on Black-Box Vision Language Models for Autonomous Driving**|Unconfirmed|[2610.08331](http://arxiv.org/abs/2610.08331)|null|
+|**2026-10-06**|**Compact Robot Policies Need Fine-Grained Visual Representations**|Unconfirmed|[2610.08183](http://arxiv.org/abs/2610.08183)|null|
+|**2026-10-06**|**The Failure Is in the Readout: Fine-Grained Emotion Recognition Benchmarks Measure Elicitation, Not Perception**|Unconfirmed|[2610.08162](http://arxiv.org/abs/2610.08162)|null|
+|**2026-10-06**|**PhysTacGen: Physics-Aware Visual-Tactile Sensor Image Generation**|Unconfirmed|[2610.08068](http://arxiv.org/abs/2610.08068)|**[link](https://github.com/VDIGPKU/PhysTacGen)**|
+|**2026-10-06**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Unconfirmed|[2610.07982](http://arxiv.org/abs/2610.07982)|null|
+|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|Unconfirmed|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
 
 </div>
 

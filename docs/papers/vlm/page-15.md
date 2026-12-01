@@ -11,9 +11,9 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:08（北京时间）。
+最近成功抓取：2026-12-01 11:40（北京时间）。
 
-机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
 <p class="page-summary">共 6522 篇 · 第 15 / 131 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
@@ -33,58 +33,58 @@ generated_by: robotics-arxiv-pagination
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
-| Publish Date | Title | Institutions / 机构 | PDF | Code |
+| Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|机构待确认|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
-|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|机构待确认|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
-|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|机构待确认|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
-|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|机构待确认|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
-|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|机构待确认|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
-|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|机构待确认|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
-|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|机构待确认|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
-|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|机构待确认|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
-|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|机构待确认|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
-|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|机构待确认|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
-|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|机构待确认|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
-|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|机构待确认|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|机构待确认|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
-|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|机构待确认|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
-|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|机构待确认|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
-|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|机构待确认|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
-|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|机构待确认|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
-|**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|机构待确认|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
-|**2026-09-29**|**It's Not What the Image Shows: Irrelevant Context Destabilises VLM Judges Without Informing Them**|机构待确认|[2609.37863](http://arxiv.org/abs/2609.37863)|null|
-|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|机构待确认|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
-|**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|机构待确认|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
-|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|机构待确认|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
-|**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|机构待确认|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
-|**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|机构待确认|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
-|**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|机构待确认|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
-|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|机构待确认|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
-|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|机构待确认|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
-|**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|机构待确认|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
-|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|机构待确认|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
-|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|机构待确认|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
-|**2026-09-29**|**LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension**|机构待确认|[2609.37426](http://arxiv.org/abs/2609.37426)|null|
-|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|机构待确认|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
-|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|机构待确认|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
-|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|机构待确认|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
-|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|机构待确认|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
-|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|机构待确认|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
-|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|机构待确认|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
-|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|机构待确认|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
-|**2026-09-28**|**From internal representations to model improvement through prediction errors**|机构待确认|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
-|**2026-09-28**|**Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models**|机构待确认|[2609.35294](http://arxiv.org/abs/2609.35294)|null|
-|**2026-09-28**|**Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment**|机构待确认|[2609.35291](http://arxiv.org/abs/2609.35291)|null|
-|**2026-09-28**|**When Words Speak Louder than Images: Towards Understanding Language Bias in Vision-Language Models**|机构待确认|[2609.35272](http://arxiv.org/abs/2609.35272)|null|
-|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|机构待确认|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
-|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|机构待确认|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
-|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|机构待确认|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
-|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|机构待确认|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
-|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|机构待确认|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
-|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|机构待确认|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
-|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|机构待确认|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
-|**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|机构待确认|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
+|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|Unconfirmed|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
+|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|Unconfirmed|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
+|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|Unconfirmed|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
+|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|Unconfirmed|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
+|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|Unconfirmed|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
+|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|Unconfirmed|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
+|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|Unconfirmed|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
+|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|Unconfirmed|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
+|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|Unconfirmed|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
+|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
+|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
+|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
+|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
+|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
+|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
+|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|Unconfirmed|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
+|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
+|**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
+|**2026-09-29**|**It's Not What the Image Shows: Irrelevant Context Destabilises VLM Judges Without Informing Them**|Unconfirmed|[2609.37863](http://arxiv.org/abs/2609.37863)|null|
+|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|Unconfirmed|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
+|**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|Unconfirmed|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
+|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Unconfirmed|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
+|**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Unconfirmed|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
+|**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Unconfirmed|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
+|**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|Unconfirmed|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
+|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
+|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
+|**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|Unconfirmed|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
+|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|Unconfirmed|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
+|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|Unconfirmed|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
+|**2026-09-29**|**LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension**|Unconfirmed|[2609.37426](http://arxiv.org/abs/2609.37426)|null|
+|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|Unconfirmed|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
+|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|Unconfirmed|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
+|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|Unconfirmed|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
+|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|Unconfirmed|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
+|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|Unconfirmed|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
+|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|Unconfirmed|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
+|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|Unconfirmed|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
+|**2026-09-28**|**From internal representations to model improvement through prediction errors**|Unconfirmed|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
+|**2026-09-28**|**Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models**|Unconfirmed|[2609.35294](http://arxiv.org/abs/2609.35294)|null|
+|**2026-09-28**|**Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment**|Unconfirmed|[2609.35291](http://arxiv.org/abs/2609.35291)|null|
+|**2026-09-28**|**When Words Speak Louder than Images: Towards Understanding Language Bias in Vision-Language Models**|Unconfirmed|[2609.35272](http://arxiv.org/abs/2609.35272)|null|
+|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|Unconfirmed|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
+|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|Unconfirmed|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
+|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|Unconfirmed|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
+|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|Unconfirmed|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
+|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|Unconfirmed|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
+|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
+|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|Unconfirmed|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
+|**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|Unconfirmed|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
 
 </div>
 
