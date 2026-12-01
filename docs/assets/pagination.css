@@ -1,3 +1,7 @@
+.wrapper {
+  max-width: 1440px;
+}
+
 .paper-table {
   max-width: 100%;
   overflow-x: auto;
@@ -5,13 +9,37 @@
 }
 
 .paper-table table {
-  min-width: 720px;
+  width: 100%;
+  min-width: 1040px;
   margin-bottom: 0;
 }
 
-.paper-table th:nth-child(2) { width: 43%; }
+.paper-table th:nth-child(1),
+.paper-table td:nth-child(1),
+.paper-table th:nth-child(4),
+.paper-table td:nth-child(4) {
+  width: 140px;
+  min-width: 140px;
+}
+
+.paper-table th:nth-child(5),
+.paper-table td:nth-child(5) { width: 80px; }
+
+/* Dates, arXiv IDs and short code labels must remain intact at every width. */
+.paper-table th:nth-child(1),
+.paper-table td:nth-child(1),
+.paper-table th:nth-child(4),
+.paper-table td:nth-child(4),
+.paper-table th:nth-child(5),
+.paper-table td:nth-child(5) {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
 .paper-table th:nth-child(3) { width: 24%; }
-.paper-table td { overflow-wrap: anywhere; }
+.paper-table td:nth-child(2),
+.paper-table td:nth-child(3) { overflow-wrap: anywhere; }
 .paper-table small { white-space: nowrap; }
 
 .paper-pagination {
