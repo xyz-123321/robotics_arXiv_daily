@@ -416,7 +416,7 @@ def json_to_md(filename,md_filename,
         if topics:
             f.write('研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。\n\n')
             f.write('历史记录保留；新抓取按机器人相关范围筛选。标签基于标题和摘要关键词，供进一步阅读筛选。\n\n')
-            f.write('机构来自论文署名信息的自动提取，按署名顺序去重后最多显示前两个；完整署名可点击“来源”核对。无法提取的显示“机构待确认”，历史论文分批补齐，不根据作者姓名推断。\n\n')
+            f.write('Institutions are extracted from paper affiliations. Up to two distinct institutions are shown in affiliation order; see "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed". Historical records are enriched gradually, without inferring affiliations from author names.\n\n')
         if to_web:
             f.write(f'各栏目每页 {page_size} 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。\n\n')
         if timestamp:
@@ -453,9 +453,9 @@ def json_to_md(filename,md_filename,
 
             if use_title == True :
                 if to_web == False:
-                    f.write("|Publish Date|Title|Institutions / 机构|PDF|Code|\n" + "|---|---|---|---|---|\n")
+                    f.write("|Publish Date|Title|Institutions|PDF|Code|\n" + "|---|---|---|---|---|\n")
                 else:
-                    f.write("| Publish Date | Title | Institutions / 机构 | PDF | Code |\n")
+                    f.write("| Publish Date | Title | Institutions | PDF | Code |\n")
                     f.write("|:---------|:-----------------------|:---------|:------|:------|\n")
 
             for row in rows[:page_size] if to_web else rows:

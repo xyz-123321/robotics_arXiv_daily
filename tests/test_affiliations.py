@@ -24,7 +24,7 @@ class AffiliationTests(unittest.TestCase):
         }}
         before = json.dumps(cache)
         cell = affiliations.institution_cell('2611.00001v2', cache)
-        self.assertEqual(cell, 'First University<br>Second Labs <small>[来源](https://arxiv.org/html/2611.00001v1)</small>')
+        self.assertEqual(cell, 'First University<br>Second Labs <small>[Source](https://arxiv.org/html/2611.00001v1)</small>')
         self.assertNotIn('Third Institute', cell)
         self.assertEqual(json.dumps(cache), before)
 
@@ -86,7 +86,7 @@ class AffiliationTests(unittest.TestCase):
         </div><p>Stanford University</p></article>'''
         self.assertEqual(affiliations.extract_html_institutions(document), [])
         self.assertEqual(affiliations.extract_html_institutions('<p>University unavailable</p>'), [])
-        self.assertEqual(affiliations.institution_cell('2611.00001', {}), '机构待确认')
+        self.assertEqual(affiliations.institution_cell('2611.00001', {}), 'Unconfirmed')
 
     def test_institution_metadata_is_supported(self):
         self.assertEqual(affiliations.extract_html_institutions(
@@ -139,11 +139,11 @@ class AffiliationTests(unittest.TestCase):
         rendered = affiliations.institution_row(ROW, '2611.37948', cache)
         expected = ROW.replace('Example | title', 'Example &#124; title')
         self.assertEqual(rendered, expected.replace('Someone Team', affiliations.institution_cell('2611.37948', cache)))
-        self.assertEqual(affiliations.institution_row(ROW, '2611.37948', {}), expected.replace('Someone Team', '机构待确认'))
+        self.assertEqual(affiliations.institution_row(ROW, '2611.37948', {}), expected.replace('Someone Team', 'Unconfirmed'))
 
     def test_historical_row_without_code_column_does_not_shift_the_title(self):
         row = '|**2025-10-22**|**[De|Re]constructing VLMs**|Author Team|[2510.19555](http://arxiv.org/abs/2510.19555)|\n'
-        expected = row.replace('[De|Re]', '[De&#124;Re]').replace('Author Team', '机构待确认')
+        expected = row.replace('[De|Re]', '[De&#124;Re]').replace('Author Team', 'Unconfirmed')
         self.assertEqual(affiliations.institution_row(row, '2510.19555', {}), expected)
 
     def test_untrusted_institution_text_is_escaped_and_source_is_restricted(self):
@@ -237,7 +237,7 @@ class AffiliationTests(unittest.TestCase):
             self.assertEqual(protected, {path: Path(path).read_bytes() for path in protected})
             for key in ('md_readme_path', 'md_gitpage_path'):
                 rendered = Path(config[key]).read_text()
-                self.assertIn('Institutions / 机构', rendered)
+                self.assertIn('|Institutions|', rendered.replace(' ', ''))
                 self.assertIn('Example University', rendered)
                 self.assertNotIn('Someone Team', rendered)
             with patch.object(daily_arxiv, 'enrich_affiliations', side_effect=AssertionError('offline network')):

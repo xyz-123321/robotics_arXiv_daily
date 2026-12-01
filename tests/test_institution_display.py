@@ -16,7 +16,7 @@ class InstitutionDisplayTests(unittest.TestCase):
         cache = {'2611.37053': {'institutions': raw, 'source_url': 'https://arxiv.org/html/2611.37053'}}
         before = copy.deepcopy(cache)
         self.assertEqual(compact_institutions(raw), ['BIGAI', 'Peking University'])
-        self.assertEqual(institution_cell('2611.37053', cache), 'BIGAI<br>Peking University <small>[来源](https://arxiv.org/html/2611.37053)</small>')
+        self.assertEqual(institution_cell('2611.37053', cache), 'BIGAI<br>Peking University <small>[Source](https://arxiv.org/html/2611.37053)</small>')
         self.assertEqual(cache, before)
 
     def test_deduplicates_departments_before_selecting_two_parents(self):

@@ -8,7 +8,7 @@ from pathlib import Path
 GENERATED_HEADER = '---\nlayout: default\ngenerated_by: robotics-arxiv-pagination\n---\n\n'
 TABLE_START = '<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">\n\n'
 TABLE_END = '\n</div>\n\n'
-TABLE_HEADER = '| Publish Date | Title | Institutions / 机构 | PDF | Code |\n|:---|:---|:---|:---|:---|\n'
+TABLE_HEADER = '| Publish Date | Title | Institutions | PDF | Code |\n|:---|:---|:---|:---|:---|\n'
 
 
 def validate_page_size(page_size):
@@ -80,7 +80,7 @@ def write_topic_pages(root, slug, label, description, rows, page_size, updated):
         if description:
             content += description + '\n\n'
         content += updated + '\n\n'
-        content += '机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。\n\n'
+        content += 'Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".\n\n'
         content += nav
         chunk = rows[(page - 1) * page_size:page * page_size]
         if chunk:

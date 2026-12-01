@@ -131,9 +131,27 @@ class PaginationTests(unittest.TestCase):
                 text = path.read_text()
                 self.assertIn('First University<br>Second Labs', text)
                 self.assertNotIn('Third Institute', text)
-                self.assertIn('[来源](https://arxiv.org/html/', text)
+                self.assertIn('[Source](https://arxiv.org/html/', text)
             self.assertEqual(len(paper_ids(readme.read_text())), 3)
             self.assertEqual(json.dumps(cache), before)
+
+    def test_institution_labels_are_english_in_home_pages_and_readme(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            data = {'VLA': rows(3)}
+            first_id = next(iter(data['VLA']))
+            cache = {first_id: {'institutions': ['Example University'],
+                                'source_url': f'https://arxiv.org/html/{first_id}'}}
+            source, target = self.render(root, data, page_size=2, affiliations=cache)
+            readme = root / 'README.md'
+            daily_arxiv.json_to_md(source, readme, show_badge=False, affiliations=cache)
+            for path in [target, readme, *root.glob('papers/*/page-*.md')]:
+                text = path.read_text()
+                self.assertIn('|Institutions|', text.replace(' ', ''))
+                self.assertIn('Unconfirmed', text)
+                for old_label in ('Institutions / 机构', '机构待确认', '[来源]'):
+                    self.assertNotIn(old_label, text)
+            self.assertIn('[Source]', readme.read_text())
 
     def test_generator_refuses_to_overwrite_unmanaged_page(self):
         with tempfile.TemporaryDirectory() as directory:

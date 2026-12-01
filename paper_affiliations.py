@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 from institution_display import compact_institutions
 
 
-UNKNOWN = '机构待确认'
+UNKNOWN = 'Unconfirmed'
 PARSER_VERSION = 1
 PAPER_ID = re.compile(r'(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[A-Z]{2})?/\d{7})(?:v\d+)?$')
 # These words only recognize text already printed in an author block; they do
@@ -185,7 +185,7 @@ def institution_cell(paper_id, cache):
     label = '<br>'.join(escape(value) for value in institutions[:2])
     source = entry.get('source_url', '')
     if re.fullmatch(r'https://arxiv\.org/(?:html|abs)/[A-Za-z0-9./-]+', source):
-        label += f' <small>[来源]({source})</small>'
+        label += f' <small>[Source]({source})</small>'
     return label
 
 
