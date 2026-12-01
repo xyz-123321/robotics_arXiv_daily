@@ -44,7 +44,7 @@ Pages 发布源应为 **Deploy from a branch → main → /docs**。Fork 后请�
 
 ### Institutions / 机构
 
-论文表格使用机构栏，不再把最后一位作者显示为“某某 Team”。机构按论文署名原文展示；多个机构分行列出，并附上 arXiv 来源链接。这不是作者目前任职单位的推断，也不使用作者姓名、邮箱域名、代码仓库所有者或摘要中的机构名称猜测所属单位。
+论文表格使用机构栏，不再把最后一位作者显示为“某某 Team”。机构按论文署名顺序去重后，**最多展示前两个**，分行列出并附上 arXiv 来源链接；不是按知名度挑选，也不代表贡献排名。完整提取结果仍保存在机构缓存中，完整署名请查看来源。这不是作者目前任职单位的推断，也不使用作者姓名、邮箱域名、代码仓库所有者或摘要中的机构名称猜测所属单位。
 
 优先使用 arXiv API 提供的作者 affiliation；缺失时，读取论文 HTML 的作者／机构区。自动抽取可能不全，机构缩写保留原文。没有 HTML、署名结构无法可靠识别、请求失败或尚未处理的论文显示“机构待确认”，不伪造机构，也不影响论文继续收录。PDF 中有而 HTML 中缺失的机构，当前不会自动补出。
 
@@ -53,6 +53,14 @@ Pages 发布源应为 **Deploy from a branch → main → /docs**。Fork 后请�
 代码推送触发的运行仍抓取论文，但复用机构缓存、不额外执行 HTML 历史回填；定时和手动运行执行完整的限额机构补充。
 
 机构补充不会改变 VLA 等专题的关键词、分类、回看窗口或论文集合。旧 JSON 归档中的作者列保留用于兼容，网页和 README 渲染时统一从机构缓存生成该列；新抓取论文的完整作者名单继续保存在元数据里。
+
+### Website pagination
+
+网页每个栏目默认每页 **50 篇**。首页展示各栏目的第 1 页，并保留 `#vla` 等旧锚点；点击“进入栏目”、页码、上一页或下一页即可浏览完整历史列表。页码包含第一页和末页入口。
+
+分页是独立的静态 HTML 页面，不需要 JavaScript，也不会先下载全部论文再隐藏。所有历史论文仍保存在原 JSON 归档中，README 仍展示完整列表。机构显示上限同时应用于首页、各分页和 README。
+
+`web_page_size` 控制每页条数。日常抓取、每周补链接以及 `--render_only` 都会重新生成 `docs/papers/<topic>/page-N.md`。只清理带生成器标记的过期分页，不删除论文归档或手写文档。
 
 ### Local commands
 
@@ -75,11 +83,12 @@ python daily_arxiv.py --update_affiliations --affiliation_limit 150
 - `config.yaml`：`keywords` 的键是稳定专题 ID；`label` 控制显示名称，`group` 控制目录分组，`description` 解释收录范围，`filters` 设置检索词。Agentic Robotics 放在首位。仅抓取和展示配置中的专题；移除专题后保留其历史 JSON 归档，但不再显示栏目或为该专题检索新论文。
 - `daily_arxiv.py`：检索、归档和 Markdown 渲染。
 - `paper_affiliations.py`：机构署名提取、限速、缓存和机构列渲染。
+- `paper_pagination.py`：静态分页、页码导航和过期生成页面清理。
 - `docs/cv-arxiv-daily.json`、`docs/cv-arxiv-daily-web.json`：保留原来的按专题归档格式，兼容历史记录。
 - `docs/paper-metadata.json`：以 arXiv ID 为键保存新抓取论文的标题、摘要、作者、提交／修订时间、官方学科分类、链接、多个本站专题标签和实际匹配词。
 - `docs/paper-affiliations.json`：论文署名机构、来源地址、提取方式、检查时间，以及未找到／网络失败状态。只补机构可运行 `--update_affiliations`，不会重新抓取论文或刷新论文成功时间。`--render_only` 不联网。
 - `docs/update-status.json`：最近成功抓取时间、各专题的回看起点和返回篇数。
-- `README.md`、`docs/index.md`：生成文件，请通过修改脚本／配置后重新生成。
+- `README.md`、`docs/index.md`、`docs/papers/*/page-*.md`：生成文件，请通过修改脚本／配置后重新生成。
 
 每周链接更新仅使用论文作者在 arXiv 摘要或评论中公开的地址，优先保留 GitHub 仓库链接，再使用项目页；不会克隆或修改论文代码仓库。
 

@@ -17,6 +17,8 @@ search_scope: >-
 publish_readme: True
 publish_gitpage: True
 publish_wechat: False
+# Real static pagination; the homepage shows the first page of each topic.
+web_page_size: 50
 
 # file paths
 json_readme_path: './docs/cv-arxiv-daily.json'

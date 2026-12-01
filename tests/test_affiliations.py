@@ -17,6 +17,21 @@ ROW = '|**2026-11-27**|**Example | title**|Someone Team|[2611.37948](https://arx
 
 
 class AffiliationTests(unittest.TestCase):
+    def test_display_keeps_only_first_two_distinct_institutions_without_mutating_evidence(self):
+        cache = {'2611.00001': {
+            'institutions': ['First University', 'First University', 'Second Labs', 'Third Institute'],
+            'source_url': 'https://arxiv.org/html/2611.00001v1',
+        }}
+        before = json.dumps(cache)
+        cell = affiliations.institution_cell('2611.00001v2', cache)
+        self.assertEqual(cell, 'First University<br>Second Labs <small>[来源](https://arxiv.org/html/2611.00001v1)</small>')
+        self.assertNotIn('Third Institute', cell)
+        self.assertEqual(json.dumps(cache), before)
+
+    def test_display_limit_applies_after_cleanup_and_ignores_empty_entries(self):
+        cache = {'1': {'institutions': ['', 'MicrosoftCorresponding author:', 'Microsoft', 'Example University', 'Third Labs']}}
+        self.assertEqual(affiliations.institution_cell('1', cache), 'Microsoft<br>Example University')
+
     def test_optional_api_affiliations_do_not_infer_from_author_names(self):
         authors = [SimpleNamespace(name='Jane Stanford'),
                    SimpleNamespace(affiliation=['Example University', 'Example University']),

@@ -177,7 +177,9 @@ def institution_cell(paper_id, cache):
     def escape(value):
         text = html.escape(value).replace('|', '&#124;').replace('\n', ' ')
         return re.sub(r'([\\\[\]*_`])', r'\\\1', text)
-    label = '<br>'.join(escape(value) for value in institutions)
+    # Keep the full evidence in the cache; only shorten the displayed column.
+    # Source order is stable and does not imply a ranking of contributions.
+    label = '<br>'.join(escape(value) for value in institutions[:2])
     source = entry.get('source_url', '')
     if re.fullmatch(r'https://arxiv\.org/(?:html|abs)/[A-Za-z0-9./-]+', source):
         label += f' <small>[来源]({source})</small>'

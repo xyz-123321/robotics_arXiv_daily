@@ -54,6 +54,7 @@ jobs:
             docs/cv-arxiv-daily.json \
             docs/cv-arxiv-daily-web.json \
             docs/index.md \
+            docs/papers \
             docs/cv-arxiv-daily-wechat.json \
             docs/wechat.md
           if git diff --cached --quiet; then

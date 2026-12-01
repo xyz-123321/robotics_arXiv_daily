@@ -87,6 +87,10 @@ class UpdateTests(unittest.TestCase):
             commands = [step.get("run", "") for step in workflow["jobs"]["build"]["steps"]]
             self.assertIn("python -m unittest discover -s tests -v", commands)
             self.assertIn('gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"', commands)
+            commit = next(command for command in commands if 'git add --' in command)
+            self.assertIn('docs/papers', commit)
+            if name == 'cv-arxiv-daily.yml':
+                self.assertIn('paper_pagination.py', workflow['on']['push']['paths'])
         self.assertEqual(groups[0], groups[1])
 
 

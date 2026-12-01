@@ -11,6 +11,7 @@ on:
       - config.yaml
       - daily_arxiv.py
       - paper_affiliations.py
+      - paper_pagination.py
       - requirements.txt
       - tests/**
       - .github/workflows/cv-arxiv-daily.yml
@@ -75,6 +76,7 @@ jobs:
             docs/paper-affiliations.json \
             docs/update-status.json \
             docs/index.md \
+            docs/papers \
             docs/cv-arxiv-daily-wechat.json \
             docs/wechat.md
           if git diff --cached --quiet; then

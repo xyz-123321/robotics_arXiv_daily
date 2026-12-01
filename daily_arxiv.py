@@ -11,6 +11,7 @@ import html
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from paper_affiliations import author_affiliations, enrich_affiliations, institution_cell, institution_row
+import paper_pagination as pagination
 
 logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
                     datefmt='%m/%d/%Y %H:%M:%S',
@@ -41,6 +42,7 @@ def load_config(config_file:str) -> dict:
     for name in ('affiliations_per_run', 'affiliation_max_seconds'):
         if name in config and (not isinstance(config[name], int) or config[name] < 0):
             raise ValueError(f'{name} must be a non-negative integer')
+    pagination.validate_page_size(config.get('web_page_size', 50))
     return config 
 
 
@@ -334,7 +336,8 @@ def json_to_md(filename,md_filename,
                use_b2t = True,
                topics = None,
                fetch_status = None,
-               affiliations = None):
+               affiliations = None,
+               page_size = 50):
     """
     @param filename: str
     @param md_filename: str
@@ -358,6 +361,10 @@ def json_to_md(filename,md_filename,
     topics = topics or {}
     affiliations = affiliations or {}
     fetch_status = fetch_status or {}
+    if to_web:
+        pagination.validate_page_size(page_size)
+    page_root = Path(md_filename).parent / 'papers'
+    generated_pages = set()
     timestamp = fetch_status.get('last_successful_fetch')
     fetched = datetime.datetime.fromisoformat(timestamp) if timestamp else datetime.datetime.now(datetime.timezone.utc)
     DateNow = fetched.astimezone(ZoneInfo('Asia/Shanghai')).date()
@@ -388,6 +395,8 @@ def json_to_md(filename,md_filename,
 
         if (use_title == True) and (to_web == True):
             f.write("---\n" + "layout: default\n" + "---\n\n")
+        if to_web:
+            f.write(pagination.stylesheet())
         
         if show_badge == True:
             f.write(f"[![Contributors][contributors-shield]][contributors-url]\n")
@@ -407,7 +416,9 @@ def json_to_md(filename,md_filename,
         if topics:
             f.write('研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。\n\n')
             f.write('历史记录保留；新抓取按机器人相关范围筛选。标签基于标题和摘要关键词，供进一步阅读筛选。\n\n')
-            f.write('机构来自论文署名信息的自动提取，可能不全；可点击“来源”核对。无法提取的显示“机构待确认”，历史论文分批补齐，不根据作者姓名推断。\n\n')
+            f.write('机构来自论文署名信息的自动提取，按署名顺序去重后最多显示前两个；完整署名可点击“来源”核对。无法提取的显示“机构待确认”，历史论文分批补齐，不根据作者姓名推断。\n\n')
+        if to_web:
+            f.write(f'各栏目每页 {page_size} 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。\n\n')
         if timestamp:
             f.write(f"最近成功抓取：{fetched.astimezone(ZoneInfo('Asia/Shanghai')):%Y-%m-%d %H:%M}（北京时间）。\n\n")
 
@@ -417,12 +428,12 @@ def json_to_md(filename,md_filename,
                 f.write(f'**{group}**\n\n')
                 for keyword in members:
                     label = topics.get(keyword, {}).get('label', keyword)
-                    count = len(data.get(keyword, {}))
+                    count = sum(value is not None for value in data.get(keyword, {}).values())
                     f.write(f'- [{label}](#{topic_slug(keyword)}) ({count})\n')
                 f.write('\n')
         
         for keyword in ordered_topics:
-            day_content = data.get(keyword, {})
+            day_content = {key: value for key, value in data.get(keyword, {}).items() if value is not None}
             definition = topics.get(keyword, {})
             # the head of each part
             label = html.escape(definition.get('label', keyword))
@@ -433,6 +444,13 @@ def json_to_md(filename,md_filename,
                 f.write('当前抓取范围内暂无匹配论文。\n\n')
                 continue
 
+            rows = [pretty_math(institution_row(value, paper_id, affiliations)).rstrip('\n') + '\n'
+                    for paper_id, value in sort_papers(day_content).items()]
+            if to_web:
+                nav = pagination.navigation(topic_slug(keyword), 1, len(rows), page_size, from_home=True)
+                f.write(nav)
+                f.write(pagination.TABLE_START)
+
             if use_title == True :
                 if to_web == False:
                     f.write("|Publish Date|Title|Institutions / 机构|PDF|Code|\n" + "|---|---|---|---|---|\n")
@@ -440,14 +458,19 @@ def json_to_md(filename,md_filename,
                     f.write("| Publish Date | Title | Institutions / 机构 | PDF | Code |\n")
                     f.write("|:---------|:-----------------------|:---------|:------|:------|\n")
 
-            # sort papers by date
-            day_content = sort_papers(day_content)
-        
-            for paper_id,v in day_content.items():
-                if v is not None:
-                    f.write(pretty_math(institution_row(v, paper_id, affiliations)))
+            for row in rows[:page_size] if to_web else rows:
+                f.write(row)
 
             f.write(f"\n")
+            if to_web:
+                f.write(pagination.TABLE_END)
+                f.write(nav)
+                updated = (f"最近成功抓取：{fetched.astimezone(ZoneInfo('Asia/Shanghai')):%Y-%m-%d %H:%M}（北京时间）。"
+                           if timestamp else '最近成功抓取时间尚未记录。')
+                generated_pages.update(pagination.write_topic_pages(
+                    page_root, topic_slug(keyword), definition.get('label', keyword),
+                    definition.get('description', ''), rows, page_size, updated,
+                ))
             
             #Add: back to top
             if use_b2t:
@@ -474,7 +497,9 @@ def json_to_md(filename,md_filename,
             f.write((f"[issues-url]: https://github.com/Vincentqyw/"
                      f"cv-arxiv-daily/issues\n\n"))
                 
-    logging.info(f"{task} finished")        
+    if to_web:
+        pagination.prune_generated_pages(page_root, generated_pages)
+    logging.info(f"{task} finished")
 
 def demo(**config):
     # TODO: use config
@@ -556,7 +581,8 @@ def demo(**config):
             update_json_file(json_file,data_collector)
         json_to_md(json_file, md_file, task ='Update GitPage', \
             to_web = True, show_badge = show_badge, \
-            use_tc=True, use_b2t=False, topics=config['keywords'], fetch_status=status, affiliations=affiliations)
+            use_tc=True, use_b2t=False, topics=config['keywords'], fetch_status=status, affiliations=affiliations,
+            page_size=config.get('web_page_size', 50))
 
     # 3. Update docs/wechat.md file
     if publish_wechat:
