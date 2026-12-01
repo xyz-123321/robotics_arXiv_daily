@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-14**|**Deployable Human Preference Alignment in Robotics: Learning Representative Rewards from Diverse Human Preferences**|机构待确认|[2607.12466](http://arxiv.org/abs/2607.12466)|null|
+|**2026-07-14**|**VistaVLA: Geometry- and Semantic-Aware 3D Gaussian-Grounded VLA for Robotic Manipulation**|机构待确认|[2607.12356](http://arxiv.org/abs/2607.12356)|null|
+|**2026-07-14**|**Reducing Temporal Redundancy for Efficient Vision-Language-Action Inference**|机构待确认|[2607.12287](http://arxiv.org/abs/2607.12287)|null|
+|**2026-07-13**|**More than a Manipulator: Planning Propellant-Free Attitude Maneuvers for Free-Floating Spacecraft**|机构待确认|[2607.12130](http://arxiv.org/abs/2607.12130)|null|
+|**2026-07-13**|**Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation**|机构待确认|[2607.11884](http://arxiv.org/abs/2607.11884)|null|
+|**2026-07-13**|**Trajectory Planning and Certification for 3-DOF Robot Manipulators Using Real Quantifier Elimination Based on Comprehensive Gröbner Systems**|机构待确认|[2607.11657](http://arxiv.org/abs/2607.11657)|null|
 |**2026-07-13**|**EDAR: Learning Environment-Dependent Action Representations for Robotic Manipulation**|机构待确认|[2607.11427](http://arxiv.org/abs/2607.11427)|null|
 |**2026-07-13**|**Towards Predictive, Aligned, and Scalable Robot Learning**|机构待确认|[2607.11270](http://arxiv.org/abs/2607.11270)|null|
 |**2026-07-13**|**Pix2Act: Image-Space Manipulation Policies with Equivariant Augmentation**|机构待确认|[2607.11167](http://arxiv.org/abs/2607.11167)|**[link](https://haojhuang.github.io/pix2act_page/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-07-07**|**SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models**|机构待确认|[2607.06442](http://arxiv.org/abs/2607.06442)|**[link](https://github.com/ChangtiWu/SIEVE}{SIEVE})**|
 |**2026-07-07**|**Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement**|机构待确认|[2607.06370](http://arxiv.org/abs/2607.06370)|null|
 |**2026-07-07**|**OrchardBench: A Physically-Grounded, GPU-Parallel Apple-Orchard Simulation Benchmark for Agricultural Robotics**|机构待确认|[2607.06337](http://arxiv.org/abs/2607.06337)|null|
-|**2026-07-07**|**LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation**|机构待确认|[2607.06323](http://arxiv.org/abs/2607.06323)|null|
-|**2026-07-06**|**Dynamic Evaluation of Classical and Control-Aware Optimal Trajectory Planning in Robot Manipulators**|机构待确认|[2607.05544](http://arxiv.org/abs/2607.05544)|null|
-|**2026-07-06**|**Learning 4D Geometric Priors for Inference-Efficient World Action Models**|机构待确认|[2607.05468](http://arxiv.org/abs/2607.05468)|null|
-|**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|机构待确认|[2607.05390](http://arxiv.org/abs/2607.05390)|null|
-|**2026-07-06**|**InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization**|机构待确认|[2607.04988](http://arxiv.org/abs/2607.04988)|**[link](https://internrobotics.github.io/internvla-a15.github.io/)**|
-|**2026-07-06**|**DSWAM: A Dual-System World Action Foundation Model for Fine-Grained Robot Manipulation**|机构待确认|[2607.04927](http://arxiv.org/abs/2607.04927)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>

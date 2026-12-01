@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 66 / 84 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 66 / 84 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-26**|**Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation**|机构待确认|[2509.22093](http://arxiv.org/abs/2509.22093)|null|
+|**2025-09-26**|**Teaching Transformers to Solve Combinatorial Problems through Efficient Trial & Error**|机构待确认|[2509.22023](http://arxiv.org/abs/2509.22023)|null|
+|**2025-09-26**|**WAVE: Worm Gear-based Adaptive Variable Elasticity for Decoupling Actuators from External Forces**|机构待确认|[2509.21878](http://arxiv.org/abs/2509.21878)|null|
+|**2025-09-26**|**Learning Multi-Skill Legged Locomotion Using Conditional Adversarial Motion Priors**|机构待确认|[2509.21810](http://arxiv.org/abs/2509.21810)|null|
+|**2025-09-26**|**The Turkish Ice Cream Robot: Examining Playful Deception in Social Human-Robot Interactions**|机构待确认|[2509.21776](http://arxiv.org/abs/2509.21776)|**[link](https://hyeonseong-kim98.github.io/turkish-ice-cream-robot/)**|
+|**2025-09-25**|**Generating Stable Placements via Physics-guided Diffusion Models**|机构待确认|[2509.21664](http://arxiv.org/abs/2509.21664)|null|
 |**2025-09-25**|**Inverse Reinforcement Learning Using Just Classification and a Few Regressions**|机构待确认|[2509.21172](http://arxiv.org/abs/2509.21172)|null|
 |**2025-09-25**|**ImaginationPolicy: Towards Generalizable, Precise and Reliable End-to-End Policy for Robotic Manipulation**|机构待确认|[2509.20841](http://arxiv.org/abs/2509.20841)|**[link](https://sites.google.com/view/imaginationpolicy)**|
 |**2025-09-25**|**Joint Flow Trajectory Optimization For Feasible Robot Motion Generation from Video Demonstrations**|机构待确认|[2509.20703](http://arxiv.org/abs/2509.20703)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-22**|**ComposableNav: Instruction-Following Navigation in Dynamic Environments via Composable Diffusion**|机构待确认|[2509.17941](http://arxiv.org/abs/2509.17941)|**[link](https://amrl.cs.utexas.edu/ComposableNav/)**|
 |**2025-09-22**|**DriveDPO: Policy Learning via Safety DPO For End-to-End Autonomous Driving**|机构待确认|[2509.17940](http://arxiv.org/abs/2509.17940)|null|
 |**2025-09-23**|**RoboSeek: You Need to Interact with Your Objects**|机构待确认|[2509.17783](http://arxiv.org/abs/2509.17783)|null|
-|**2025-09-22**|**MotionTrans: Human VR Data Enable Motion-Level Learning for Robotic Manipulation Policies**|机构待确认|[2509.17759](http://arxiv.org/abs/2509.17759)|null|
-|**2025-09-22**|**EigenSafe: A Spectral Framework for Learning-Based Stochastic Safety Filtering**|机构待确认|[2509.17750](http://arxiv.org/abs/2509.17750)|**[link](https://eigen-safe.github.io/)**|
-|**2025-09-22**|**DINOv3-Diffusion Policy: Self-Supervised Large Visual Model for Visuomotor Diffusion Policy Learning**|机构待确认|[2509.17684](http://arxiv.org/abs/2509.17684)|null|
-|**2025-09-22**|**Learning Dexterous Manipulation with Quantized Hand State**|机构待确认|[2509.17450](http://arxiv.org/abs/2509.17450)|null|
-|**2025-09-22**|**Fast Trajectory Planner with a Reinforcement Learning-based Controller for Robotic Manipulators**|机构待确认|[2509.17381](http://arxiv.org/abs/2509.17381)|**[link](https://sites.google.com/view/ftp4rm/home)**|
-|**2025-09-21**|**Scalable Multi Agent Diffusion Policies for Coverage Control**|机构待确认|[2509.17244](http://arxiv.org/abs/2509.17244)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 66 / 84 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 66 / 84 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>

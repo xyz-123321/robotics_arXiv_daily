@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 67 / 84 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 67 / 84 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-22**|**MotionTrans: Human VR Data Enable Motion-Level Learning for Robotic Manipulation Policies**|机构待确认|[2509.17759](http://arxiv.org/abs/2509.17759)|null|
+|**2025-09-22**|**EigenSafe: A Spectral Framework for Learning-Based Stochastic Safety Filtering**|机构待确认|[2509.17750](http://arxiv.org/abs/2509.17750)|**[link](https://eigen-safe.github.io/)**|
+|**2025-09-22**|**DINOv3-Diffusion Policy: Self-Supervised Large Visual Model for Visuomotor Diffusion Policy Learning**|机构待确认|[2509.17684](http://arxiv.org/abs/2509.17684)|null|
+|**2025-09-22**|**Learning Dexterous Manipulation with Quantized Hand State**|机构待确认|[2509.17450](http://arxiv.org/abs/2509.17450)|null|
+|**2025-09-22**|**Fast Trajectory Planner with a Reinforcement Learning-based Controller for Robotic Manipulators**|机构待确认|[2509.17381](http://arxiv.org/abs/2509.17381)|**[link](https://sites.google.com/view/ftp4rm/home)**|
+|**2025-09-21**|**Scalable Multi Agent Diffusion Policies for Coverage Control**|机构待确认|[2509.17244](http://arxiv.org/abs/2509.17244)|null|
 |**2025-09-21**|**Ratatouille: Imitation Learning Ingredients for Real-world Social Robot Navigation**|机构待确认|[2509.17204](http://arxiv.org/abs/2509.17204)|null|
 |**2025-09-21**|**MAST: Multi-Agent Spatial Transformer for Learning to Collaborate**|机构待确认|[2509.17195](http://arxiv.org/abs/2509.17195)|null|
 |**2025-09-21**|**Imagine2Act: Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation**|机构待确认|[2509.17125](http://arxiv.org/abs/2509.17125)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-16**|**Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling**|机构待确认|[2509.12562](http://arxiv.org/abs/2509.12562)|null|
 |**2025-09-16**|**Pre-trained Visual Representations Generalize Where it Matters in Model-Based Reinforcement Learning**|机构待确认|[2509.12531](http://arxiv.org/abs/2509.12531)|null|
 |**2025-09-15**|**Geometric Red-Teaming for Robotic Manipulation**|机构待确认|[2509.12379](http://arxiv.org/abs/2509.12379)|null|
-|**2025-09-15**|**Deceptive Risk Minimization: Out-of-Distribution Generalization by Deceiving Distribution Shift Detectors**|机构待确认|[2509.12081](http://arxiv.org/abs/2509.12081)|null|
-|**2025-09-15**|**Imitation Learning as Return Distribution Matching**|机构待确认|[2509.12026](http://arxiv.org/abs/2509.12026)|null|
-|**2025-09-15**|**Gesture-Based Robot Control Integrating Mm-wave Radar and Behavior Trees**|机构待确认|[2509.12008](http://arxiv.org/abs/2509.12008)|null|
-|**2025-09-15**|**Learning to Generate 4D LiDAR Sequences**|机构待确认|[2509.11959](http://arxiv.org/abs/2509.11959)|**[link](https://lidarcrafter.github.io/)**|
-|**2025-09-15**|**Learning Representations in Video Game Agents with Supervised Contrastive Imitation Learning**|机构待确认|[2509.11880](http://arxiv.org/abs/2509.11880)|null|
-|**2025-09-15**|**Tenma: Robust Cross-Embodiment Robot Manipulation with Diffusion Transformer**|机构待确认|[2509.11865](http://arxiv.org/abs/2509.11865)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 67 / 84 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 67 / 84 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation**|机构待确认|[2611.25400](https://arxiv.org/abs/2611.25400)|null|
+|**2026-11-19**|**RefreshGrad: An Online Adaptive Data-sampling Method for Diffusion-based Visuomotor Learning**|机构待确认|[2611.25398](https://arxiv.org/abs/2611.25398)|null|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|机构待确认|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
+|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|机构待确认|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
+|**2026-11-18**|**MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation**|机构待确认|[2611.25105](https://arxiv.org/abs/2611.25105)|null|
+|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|机构待确认|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
+|**2026-11-18**|**NereidVLA: Learning to Understand and Navigate the Underwater World**|机构待确认|[2611.24864](https://arxiv.org/abs/2611.24864)|null|
 |**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|机构待确认|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
 |**2026-11-18**|**RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction**|机构待确认|[2611.24816](https://arxiv.org/abs/2611.24816)|**[link](https://robomorpher.github.io/)**|
 |**2026-11-18**|**SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data**|机构待确认|[2611.24585](https://arxiv.org/abs/2611.24585)|**[link](https://li-yaping.github.io/SHAPE/)**|
@@ -70,7 +77,7 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-16**|**MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space**|机构待确认|[2611.21060](http://arxiv.org/abs/2611.21060)|null|
 |**2026-11-16**|**WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation**|机构待确认|[2611.21057](https://arxiv.org/abs/2611.21057)|null|
 |**2026-11-16**|**POKE: Probe Offline, Keep Efficiently for Vision-Language-Action Models**|机构待确认|[2611.21033](http://arxiv.org/abs/2611.21033)|null|
-|**2026-11-16**|**FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies**|School of Artificial Intelligence, Beihang University, Beijing, China<br>School of Software, Beihang University, Beijing, China <small>[来源](https://arxiv.org/abs/2611.20971)</small>|[2611.20971](https://arxiv.org/abs/2611.20971)|null|
+|**2026-11-16**|**FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies**|Beihang University<br>Communication University of China <small>[来源](https://arxiv.org/abs/2611.20971)</small>|[2611.20971](https://arxiv.org/abs/2611.20971)|null|
 |**2026-11-16**|**ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers**|机构待确认|[2611.20719](https://arxiv.org/abs/2611.20719)|null|
 |**2026-11-16**|**Competent Autonomous Driving Through Fine Tuning Vision Language Action Models with Symbolic Traffic Rules**|机构待确认|[2611.20648](http://arxiv.org/abs/2611.20648)|null|
 |**2026-11-16**|**Instructions Before Actions: Prospective and Retrospective Language Supervision for Driving Vision-Language-Action Data**|机构待确认|[2611.20631](https://arxiv.org/abs/2611.20631)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-16**|**Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models**|机构待确认|[2611.20460](https://arxiv.org/abs/2611.20460)|null|
 |**2026-11-15**|**NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning**|机构待确认|[2611.20314](https://arxiv.org/abs/2611.20314)|null|
 |**2026-11-15**|**Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift**|机构待确认|[2611.20244](https://arxiv.org/abs/2611.20244)|null|
-|**2026-11-15**|**ReactBench-AD: Do Driving VLAs and World-Action Models React to Imminent Hazards in Their Path?**|机构待确认|[2611.20011](https://arxiv.org/abs/2611.20011)|null|
-|**2026-11-15**|**PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models**|机构待确认|[2611.20010](https://arxiv.org/abs/2611.20010)|null|
-|**2026-11-15**|**VoiceGuard: An Audio-Native LLM-VLA Pipeline for Wheelchair-Mounted Assistive Manipulation**|机构待确认|[2611.19984](http://arxiv.org/abs/2611.19984)|null|
-|**2026-11-15**|**When Backdoors Can Be Switched Off: Suppression-Aware Backdoor Attacks on Vision-Language-Action Models**|机构待确认|[2611.19774](https://arxiv.org/abs/2611.19774)|null|
-|**2026-11-14**|**ResWAM: Learning What Changes, Not What Stays, for World-Action Models**|机构待确认|[2611.19559](https://arxiv.org/abs/2611.19559)|null|
-|**2026-11-14**|**MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation**|机构待确认|[2611.19324](https://arxiv.org/abs/2611.19324)|null|
-|**2026-11-14**|**Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning**|机构待确认|[2611.19198](https://arxiv.org/abs/2611.19198)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

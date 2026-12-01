@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 19 / 84 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 19 / 84 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-11**|**Before the Tipping Point: Force-Guided Active Perception for Shape-Agnostic Estimation of 3D Centers of Mass**|机构待确认|[2609.12894](http://arxiv.org/abs/2609.12894)|**[link](https://stevenmhyland.com/assets/videos/IROS2026.mp4)**|
+|**2026-09-11**|**SCQ: Stabilizing Conservative Q-Learning with Sigmoid-Bounded Entropy**|机构待确认|[2609.12749](http://arxiv.org/abs/2609.12749)|null|
+|**2026-09-11**|**Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining**|机构待确认|[2609.12721](http://arxiv.org/abs/2609.12721)|null|
+|**2026-09-11**|**Online Material Estimation for Conditioned Diffusion Policy in Shaping Deformable Linear Objects**|机构待确认|[2609.12634](http://arxiv.org/abs/2609.12634)|null|
+|**2026-09-14**|**Agent as Policy for Robotic Manipulation**|机构待确认|[2609.12541](http://arxiv.org/abs/2609.12541)|null|
+|**2026-09-10**|**DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization**|机构待确认|[2609.12245](http://arxiv.org/abs/2609.12245)|null|
 |**2026-09-10**|**GLARE: Generative Learning via Adversarial Reward Estimation For Social Dynamics Forecasting**|机构待确认|[2609.12165](http://arxiv.org/abs/2609.12165)|null|
 |**2026-09-10**|**Efficient Vision-Language-Action Management and Serving for Robot Factories**|机构待确认|[2609.12075](http://arxiv.org/abs/2609.12075)|null|
 |**2026-09-10**|**UniMPA: A Unified Memory-Prediction-Action Model via Action-Grounded Transition Modeling**|机构待确认|[2609.11875](http://arxiv.org/abs/2609.11875)|**[link](https://JiuTian-VL.github.io/UniMPA-page/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-05**|**IM-ENGINE: Image Editing for Embodied Data Generation**|机构待确认|[2609.06279](http://arxiv.org/abs/2609.06279)|null|
 |**2026-09-05**|**GloVLA: Let Geometry Move and Local VLA Interact for Robust Object-Centric Manipulation in Unstructured Environments**|机构待确认|[2609.06256](http://arxiv.org/abs/2609.06256)|null|
 |**2026-09-05**|**RefGuard: Identity-Aware Language-Guided Robot Manipulation via Joint Target-Anchor-Frame Grounding**|机构待确认|[2609.06221](http://arxiv.org/abs/2609.06221)|null|
-|**2026-09-05**|**Where Success Breaks: Failure-Boundary Learning for Robust Vision-Language-Action Models**|机构待确认|[2609.06114](http://arxiv.org/abs/2609.06114)|null|
-|**2026-09-05**|**FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite**|机构待确认|[2609.06046](http://arxiv.org/abs/2609.06046)|null|
-|**2026-09-05**|**GIF: Agentic Generation of Interactive and Functional Object Compositions for Robot Learning**|机构待确认|[2609.05927](http://arxiv.org/abs/2609.05927)|null|
-|**2026-09-05**|**CR-VLA-Force: Learning Control-aware Compliance VLA Model for Robust Contact-rich Robotic Manipulation**|机构待确认|[2609.05832](http://arxiv.org/abs/2609.05832)|null|
-|**2026-09-04**|**GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation**|机构待确认|[2609.05588](http://arxiv.org/abs/2609.05588)|**[link](https://ge-act-v2.github.io/)**|
-|**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|机构待确认|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 19 / 84 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 19 / 84 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

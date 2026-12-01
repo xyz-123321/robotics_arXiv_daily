@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 58 / 131 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 58 / 131 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-29**|**RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition**|机构待确认|[2603.27571](http://arxiv.org/abs/2603.27571)|null|
+|**2026-03-29**|**Hidden Ads: Behavior Triggered Semantic Backdoors for Advertisement Injection in Vision Language Models**|机构待确认|[2603.27522](http://arxiv.org/abs/2603.27522)|null|
+|**2026-03-29**|**Streamlined Open-Vocabulary Human-Object Interaction Detection**|机构待确认|[2603.27500](http://arxiv.org/abs/2603.27500)|**[link](https://github.com/MPI-Lab/SL-HOI)**|
+|**2026-03-29**|**Difference Feedback: Generating Multimodal Process-Level Supervision for VLM Reinforcement Learning**|机构待确认|[2603.27482](http://arxiv.org/abs/2603.27482)|null|
+|**2026-03-29**|**On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models**|机构待确认|[2603.27481](http://arxiv.org/abs/2603.27481)|null|
+|**2026-03-28**|**SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning**|机构待确认|[2603.27437](http://arxiv.org/abs/2603.27437)|**[link](https://spatial-stack.github.io/)**|
+|**2026-03-28**|**Grounding Social Perception in Intuitive Physics**|机构待确认|[2603.27410](http://arxiv.org/abs/2603.27410)|null|
+|**2026-03-28**|**Bridging Visual Representation and Reinforcement Learning from Verifiable Rewards in Large Vision-Language Models**|机构待确认|[2603.27375](http://arxiv.org/abs/2603.27375)|**[link](https://kawhiiiileo.github.io/KAWHI_PAGE/})**|
+|**2026-03-28**|**Inference-Time Structural Reasoning for Compositional Vision-Language Understanding**|机构待确认|[2603.27349](http://arxiv.org/abs/2603.27349)|**[link](https://github.com/amartyacodes/Inference-Time-Structural-Reasoning-for-Compositional-Vision-Language-Understanding)**|
+|**2026-03-28**|**A Comparative Study in Surgical AI: Datasets, Foundation Models, and Barriers to Med-AGI**|机构待确认|[2603.27341](http://arxiv.org/abs/2603.27341)|null|
+|**2026-03-28**|**Seeing the Scene Matters: Revealing Forgetting in Video Understanding Models with a Scene-Aware Long-Video Benchmark**|机构待确认|[2603.27259](http://arxiv.org/abs/2603.27259)|null|
+|**2026-03-28**|**Zero-shot Vision-Language Reranking for Cross-View Geolocalization**|机构待确认|[2603.27251](http://arxiv.org/abs/2603.27251)|null|
+|**2026-03-28**|**Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection**|机构待确认|[2603.27240](http://arxiv.org/abs/2603.27240)|null|
 |**2026-03-28**|**EuraGovExam: A Multilingual Multimodal Benchmark from Real-World Civil Service Exams**|机构待确认|[2603.27223](http://arxiv.org/abs/2603.27223)|null|
 |**2026-03-28**|**Understanding and Mitigating Hallucinations in Multimodal Chain-of-Thought Models**|机构待确认|[2603.27201](http://arxiv.org/abs/2603.27201)|**[link](https://github.com/ASGO-MM/MCoT-hallucination)**|
 |**2026-03-28**|**MEDIC-AD: Towards Medical Vision-Language Model's Clinical Intelligence**|机构待确认|[2603.27176](http://arxiv.org/abs/2603.27176)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-25**|**Memory-Augmented Vision-Language Agents for Persistent and Semantically Consistent Object Captioning**|机构待确认|[2603.24257](http://arxiv.org/abs/2603.24257)|null|
 |**2026-03-25**|**RVLM: Recursive Vision-Language Models with Adaptive Depth**|机构待确认|[2603.24224](http://arxiv.org/abs/2603.24224)|**[link](https://github.com/nican2018/rvlm)**|
 |**2026-03-25**|**Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection**|机构待确认|[2603.24181](http://arxiv.org/abs/2603.24181)|null|
-|**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|机构待确认|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
-|**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|机构待确认|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
-|**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|机构待确认|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
-|**2026-03-25**|**ELITE: Experiential Learning and Intent-Aware Transfer for Self-improving Embodied Agents**|机构待确认|[2603.24018](http://arxiv.org/abs/2603.24018)|null|
-|**2026-03-25**|**Revealing Multi-View Hallucination in Large Vision-Language Models**|机构待确认|[2603.23934](http://arxiv.org/abs/2603.23934)|null|
-|**2026-03-25**|**DP^2-VL: Private Photo Dataset Protection by Data Poisoning for Vision-Language Models**|机构待确认|[2603.23925](http://arxiv.org/abs/2603.23925)|null|
-|**2026-03-25**|**Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding**|机构待确认|[2603.23914](http://arxiv.org/abs/2603.23914)|null|
-|**2026-03-25**|**Can VLMs Reason Robustly? A Neuro-Symbolic Investigation**|机构待确认|[2603.23867](http://arxiv.org/abs/2603.23867)|**[link](https://github.com/uiuctml/VLC)**|
-|**2026-03-25**|**SCoOP: Semantic Consistent Opinion Pooling for Uncertainty Quantification in Multiple Vision-Language Model Systems**|机构待确认|[2603.23853](http://arxiv.org/abs/2603.23853)|**[link](https://github.com/chungenyu6/SCoOP)**|
-|**2026-03-24**|**Grounding Vision and Language to 3D Masks for Long-Horizon Box Rearrangement**|机构待确认|[2603.23676](http://arxiv.org/abs/2603.23676)|null|
-|**2026-03-24**|**MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage**|机构待确认|[2603.23501](http://arxiv.org/abs/2603.23501)|null|
-|**2026-03-24**|**VISion On Request: Enhanced VLLM efficiency with sparse, dynamically selected, vision-language interactions**|机构待确认|[2603.23495](http://arxiv.org/abs/2603.23495)|null|
-|**2026-03-24**|**ARGENT: Adaptive Hierarchical Image-Text Representations**|机构待确认|[2603.23311](http://arxiv.org/abs/2603.23311)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 58 / 131 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 58 / 131 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>

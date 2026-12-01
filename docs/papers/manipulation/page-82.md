@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -33,6 +33,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-30**|**Provably-Safe, Online System Identification**|机构待确认|[2504.21486](http://arxiv.org/abs/2504.21486)|null|
+|**2025-04-29**|**TesserAct: Learning 4D Embodied World Models**|机构待确认|[2504.20995](http://arxiv.org/abs/2504.20995)|**[link](https://tesseractworld.github.io/)**|
+|**2025-04-29**|**XPG-RL: Reinforcement Learning with Explainable Priority Guidance for Efficiency-Boosted Mechanical Search**|机构待确认|[2504.20969](http://arxiv.org/abs/2504.20969)|null|
+|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|机构待确认|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
+|**2025-04-29**|**SPARK Hand: Scooping-Pinching Adaptive Robotic Hand with Kempe Mechanism for Vertical Passive Grasp in Environmental Constraints**|机构待确认|[2504.20506](http://arxiv.org/abs/2504.20506)|null|
+|**2025-04-28**|**UTTG_ A Universal Teleoperation Approach via Online Trajectory Generation**|机构待确认|[2504.19736](http://arxiv.org/abs/2504.19736)|**[link](https://github.com/IRMV-Manipulation-Group/UTTG)**|
 |**2025-04-28**|**GPA-RAM: Grasp-Pretraining Augmented Robotic Attention Mamba for Spatial Task Learning**|机构待确认|[2504.19683](http://arxiv.org/abs/2504.19683)|null|
 |**2025-04-27**|**PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies**|机构待确认|[2504.19341](http://arxiv.org/abs/2504.19341)|null|
 |**2025-04-29**|**Learned Perceptive Forward Dynamics Model for Safe and Platform-aware Robotic Navigation**|机构待确认|[2504.19322](http://arxiv.org/abs/2504.19322)|**[link](https://github.com/leggedrobotics/fdm)**|
@@ -77,16 +83,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-04-18**|**Imitation Learning with Precisely Labeled Human Demonstrations**|机构待确认|[2504.13803](http://arxiv.org/abs/2504.13803)|null|
 |**2025-04-21**|**SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM**|机构待确认|[2504.13713](http://arxiv.org/abs/2504.13713)|**[link](https://github.com/samuel-cerezo/SLAM-Render)**|
 |**2025-04-18**|**Self-Mixing Laser Interferometry: In Search of an Ambient Noise-Resilient Alternative to Acoustic Sensing**|机构待确认|[2504.13711](http://arxiv.org/abs/2504.13711)|**[link](https://github.com/RemkoPr/icra2025-SMI-tactile-sensing)**|
-|**2025-04-18**|**On the Importance of Tactile Sensing for Imitation Learning: A Case Study on Robotic Match Lighting**|机构待确认|[2504.13618](http://arxiv.org/abs/2504.13618)|null|
-|**2025-04-18**|**A Model-Based Approach to Imitation Learning through Multi-Step Predictions**|机构待确认|[2504.13413](http://arxiv.org/abs/2504.13413)|null|
-|**2025-04-17**|**RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins**|机构待确认|[2504.13059](http://arxiv.org/abs/2504.13059)|**[link](https://robotwin-benchmark.github.io/)**|
-|**2025-04-17**|**Adaptive Task Space Non-Singular Terminal Super-Twisting Sliding Mode Control of a 7-DOF Robotic Manipulator**|机构待确认|[2504.13056](http://arxiv.org/abs/2504.13056)|null|
-|**2025-04-17**|**Krysalis Hand: A Lightweight, High-Payload, 18-DoF Anthropomorphic End-Effector for Robotic Learning and Dexterous Manipulation**|机构待确认|[2504.12967](http://arxiv.org/abs/2504.12967)|**[link](https://github.com/Soltanilara/Krysalis_Hand)**|
-|**2025-04-17**|**TSGS: Improving Gaussian Splatting for Transparent Surface Reconstruction via Normal and De-lighting Priors**|机构待确认|[2504.12799](http://arxiv.org/abs/2504.12799)|**[link](https://longxiang-ai.github.io/TSGS/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

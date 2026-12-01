@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 70 / 131 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 70 / 131 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-15**|**Moving Beyond Sparse Grounding with Complete Screen Parsing Supervision**|机构待确认|[2602.14276](http://arxiv.org/abs/2602.14276)|null|
+|**2026-02-15**|**Dual-Signal Adaptive KV-Cache Optimization for Long-Form Video Understanding in Vision-Language Models**|机构待确认|[2602.14236](http://arxiv.org/abs/2602.14236)|null|
+|**2026-02-15**|**Index Light, Reason Deep: Deferred Visual Ingestion for Visual-Dense Document Question Answering**|机构待确认|[2602.14162](http://arxiv.org/abs/2602.14162)|null|
+|**2026-02-15**|**Annotation-Efficient Vision-Language Model Adaptation to the Polish Language Using the LLaVA Framework**|机构待确认|[2602.14073](http://arxiv.org/abs/2602.14073)|null|
+|**2026-02-15**|**MarsRetrieval: Benchmarking Vision-Language Models for Planetary-Scale Geospatial Retrieval on Mars**|机构待确认|[2602.13961](http://arxiv.org/abs/2602.13961)|**[link](https://github.com/ml-stat-Sustech/MarsRetrieval)**|
+|**2026-02-14**|**RMPL: Relation-aware Multi-task Progressive Learning with Stage-wise Training for Multimedia Event Extraction**|机构待确认|[2602.13748](http://arxiv.org/abs/2602.13748)|null|
+|**2026-02-14**|**Fine-tuned Vision Language Model for Localization of Parasitic Eggs in Microscopic Images**|机构待确认|[2602.13712](http://arxiv.org/abs/2602.13712)|null|
+|**2026-02-14**|**LeafNet: A Large-Scale Dataset and Comprehensive Benchmark for Foundational Vision-Language Understanding of Plant Diseases**|机构待确认|[2602.13662](http://arxiv.org/abs/2602.13662)|**[link](https://github.com/EnalisUs/LeafBench)**|
+|**2026-02-14**|**KorMedMCQA-V: A Multimodal Benchmark for Evaluating Vision-Language Models on the Korean Medical Licensing Examination**|机构待确认|[2602.13650](http://arxiv.org/abs/2602.13650)|null|
+|**2026-02-14**|**Towards Sparse Video Understanding and Reasoning**|机构待确认|[2602.13602](http://arxiv.org/abs/2602.13602)|**[link](https://sparsevideounderstanding.github.io)**|
+|**2026-02-14**|**AdaVBoost: Mitigating Hallucinations in LVLMs via Token-Level Adaptive Visual Attention Boosting**|机构待确认|[2602.13600](http://arxiv.org/abs/2602.13600)|**[link](https://github.com/JiachengZ01/SAVVA)**|
+|**2026-02-14**|**OpAgent: Operator Agent for Web Navigation**|机构待确认|[2602.13559](http://arxiv.org/abs/2602.13559)|null|
+|**2026-02-13**|**Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control**|机构待确认|[2602.13193](http://arxiv.org/abs/2602.13193)|null|
 |**2026-02-13**|**Implicit-Scale 3D Reconstruction for Multi-Food Volume Estimation from Monocular Images**|机构待确认|[2602.13041](http://arxiv.org/abs/2602.13041)|**[link](https://www.kaggle.com/competitions/3d-reconstruction-from-monocular-multi-food-images/data)**|
 |**2026-02-13**|**Training-Free Acceleration for Document Parsing Vision-Language Model with Hierarchical Speculative Decoding**|机构待确认|[2602.12957](http://arxiv.org/abs/2602.12957)|**[link](https://github.com/whlscut/HSD)**|
 |**2026-02-13**|**HoRAMA: Holistic Reconstruction with Automated Material Assignment for Ray Tracing using NYURay**|机构待确认|[2602.12942](http://arxiv.org/abs/2602.12942)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-12**|**Chatting with Images for Introspective Visual Thinking**|机构待确认|[2602.11073](http://arxiv.org/abs/2602.11073)|null|
 |**2026-02-11**|**Safe mobility support system using crowd mapping and avoidance route planning using VLM**|机构待确认|[2602.10910](http://arxiv.org/abs/2602.10910)|null|
 |**2026-02-11**|**Chart Specification: Structural Representations for Incentivizing VLM Reasoning in Chart-to-Code Generation**|机构待确认|[2602.10880](http://arxiv.org/abs/2602.10880)|**[link](https://github.com/Mighten/chart-specification-paper)**|
-|**2026-02-11**|**SimuScene: Training and Benchmarking Code Generation to Simulate Physical Scenarios**|机构待确认|[2602.10840](http://arxiv.org/abs/2602.10840)|null|
-|**2026-02-11**|**Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training**|机构待确认|[2602.10815](http://arxiv.org/abs/2602.10815)|**[link](https://github.com/byyx666/DC-SFT)**|
-|**2026-02-11**|**DeepImageSearch: Benchmarking Multimodal Agents for Context-Aware Image Retrieval in Visual Histories**|机构待确认|[2602.10809](http://arxiv.org/abs/2602.10809)|null|
-|**2026-02-11**|**From Steering to Pedalling: Do Autonomous Driving VLMs Generalize to Cyclist-Assistive Spatial Perception and Planning?**|机构待确认|[2602.10771](http://arxiv.org/abs/2602.10771)|null|
-|**2026-02-11**|**Reinforced Curriculum Pre-Alignment for Domain-Adaptive VLMs**|机构待确认|[2602.10740](http://arxiv.org/abs/2602.10740)|null|
-|**2026-02-11**|**Say, Dream, and Act: Learning Video World Models for Instruction-Driven Robot Manipulation**|机构待确认|[2602.10717](http://arxiv.org/abs/2602.10717)|null|
-|**2026-02-11**|**Assessing Vision-Language Models for Perception in Autonomous Underwater Robotic Software**|机构待确认|[2602.10655](http://arxiv.org/abs/2602.10655)|null|
-|**2026-02-11**|**LAP: Language-Action Pre-Training Enables Zero-shot Cross-Embodiment Transfer**|机构待确认|[2602.10556](http://arxiv.org/abs/2602.10556)|**[link](https://lap-vla.github.io)**|
-|**2026-02-11**|**MapVerse: A Benchmark for Geospatial Question Answering on Diverse Real-World Maps**|机构待确认|[2602.10518](http://arxiv.org/abs/2602.10518)|null|
-|**2026-02-11**|**Found-RL: foundation model-enhanced reinforcement learning for autonomous driving**|机构待确认|[2602.10458](http://arxiv.org/abs/2602.10458)|**[link](https://github.com/ys-qu/found-rl)**|
-|**2026-02-11**|**HII-DPO: Eliminate Hallucination via Accurate Hallucination-Inducing Counterfactual Images**|机构待确认|[2602.10425](http://arxiv.org/abs/2602.10425)|null|
-|**2026-02-11**|**LocoVLM: Grounding Vision and Language for Adapting Versatile Legged Locomotion Policies**|机构待确认|[2602.10399](http://arxiv.org/abs/2602.10399)|**[link](https://locovlm.github.io)**|
-|**2026-02-11**|**When Tables Go Crazy: Evaluating Multimodal Models on French Financial Documents**|机构待确认|[2602.10384](http://arxiv.org/abs/2602.10384)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 70 / 131 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 70 / 131 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>

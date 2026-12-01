@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 26 / 51 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 26 / 51 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-24**|**WOLF-VLA: Whole-Body Humanoid Optimal Locomotion Framework for Vision-Language-Action Learning**|机构待确认|[2606.25591](http://arxiv.org/abs/2606.25591)|null|
+|**2026-06-24**|**Decoupling Semantics and Geometric Grounding: Spatial Visual Prompts for Language-Conditioned Imitation Learning**|机构待确认|[2606.25360](http://arxiv.org/abs/2606.25360)|null|
+|**2026-06-23**|**Reflective VLA: In-Context Action Consequences Make VLAs Generalize**|机构待确认|[2606.25215](http://arxiv.org/abs/2606.25215)|null|
+|**2026-06-23**|**InSight: Self-Guided Skill Acquisition via Steerable VLAs**|机构待确认|[2606.24884](http://arxiv.org/abs/2606.24884)|**[link](https://insight-vla.github.io)**|
+|**2026-06-23**|**MANGO: Automated Multi-Agent Test Oracle Generation for Vision-Language-Action Models**|机构待确认|[2606.24815](http://arxiv.org/abs/2606.24815)|null|
+|**2026-06-23**|**G $^3$ VLA: Geometric inductive bias for Vision-Language-Action Models**|机构待确认|[2606.24472](http://arxiv.org/abs/2606.24472)|null|
+|**2026-06-23**|**Supervise What Survives: Geometry-Guided VLA Adaptation from Synthetic Robot Videos**|机构待确认|[2606.24448](http://arxiv.org/abs/2606.24448)|null|
 |**2026-06-23**|**DriveStack-VLA: Render-Teacher Alignment for BEV-Based DeepStack Vision-Language-Action Model**|机构待确认|[2606.24051](http://arxiv.org/abs/2606.24051)|null|
 |**2026-06-22**|**Verifiable Foundation Models for Robot Safety**|机构待确认|[2606.23754](http://arxiv.org/abs/2606.23754)|null|
 |**2026-06-22**|**LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models**|机构待确认|[2606.23686](http://arxiv.org/abs/2606.23686)|**[link](https://libero-safety.github.io/)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-18**|**EquiVLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models**|机构待确认|[2606.19784](http://arxiv.org/abs/2606.19784)|**[link](https://equivla.github.io/)**|
 |**2026-06-17**|**Mix-QVLA: Task-Evidence-Aware Mixed-Precision Quantization of Vision-Language-Action Models**|机构待确认|[2606.19565](http://arxiv.org/abs/2606.19565)|null|
 |**2026-06-17**|**Does VLA Even Know the Basics? Measuring Commonsense and World Knowledge Retention in Vision-Language-Action Models**|机构待确认|[2606.19297](http://arxiv.org/abs/2606.19297)|**[link](https://tttonyalpha.github.io/act2answer/)**|
-|**2026-06-17**|**Invertible Neural Network Adapter for One-Step Flow Matching in Robot Manipulation**|机构待确认|[2606.19194](http://arxiv.org/abs/2606.19194)|null|
-|**2026-06-17**|**Motion-Focused Latent Action Enables Cross-Embodiment VLA Training from Human EgoVideos**|机构待确认|[2606.18955](http://arxiv.org/abs/2606.18955)|null|
-|**2026-06-17**|**Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement**|机构待确认|[2606.18953](http://arxiv.org/abs/2606.18953)|null|
-|**2026-06-17**|**SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation**|机构待确认|[2606.18610](http://arxiv.org/abs/2606.18610)|null|
-|**2026-06-17**|**DREAM-Chunk: Reactive Action Chunking with Latent World Model**|机构待确认|[2606.18589](http://arxiv.org/abs/2606.18589)|null|
-|**2026-06-16**|**Guava: An Effective and Universal Harness for Embodied Manipulation**|机构待确认|[2606.18363](http://arxiv.org/abs/2606.18363)|null|
-|**2026-06-16**|**WireCraft: A Simulation Benchmark for Industrial DLO Manipulation**|机构待确认|[2606.18097](http://arxiv.org/abs/2606.18097)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 26 / 51 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 26 / 51 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>

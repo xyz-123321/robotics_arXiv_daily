@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 7 / 84 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 7 / 84 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|机构待确认|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
+|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|机构待确认|[2611.05738](http://arxiv.org/abs/2611.05738)|null|
+|**2026-11-03**|**ELA: End-to-End Latent Action Policy Learning from Video Demonstrations**|机构待确认|[2611.05571](http://arxiv.org/abs/2611.05571)|null|
+|**2026-11-03**|**MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics**|机构待确认|[2611.05567](http://arxiv.org/abs/2611.05567)|**[link](https://pairlab.github.io/MESA)**|
+|**2026-11-03**|**GUILD: Guided Iterative Data Collection for Imitation Learning**|机构待确认|[2611.05368](http://arxiv.org/abs/2611.05368)|null|
+|**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|机构待确认|[2611.05295](http://arxiv.org/abs/2611.05295)|null|
 |**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|机构待确认|[2611.05275](http://arxiv.org/abs/2611.05275)|null|
 |**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|机构待确认|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
 |**2026-11-03**|**Asynchronous Robot Policies**|机构待确认|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-30**|**Flexibility-Aware Robotic Manipulation: Deformation Estimation, Kinematics, and Control via Distributed Inertial Measurement**|机构待确认|[2610.41702](http://arxiv.org/abs/2610.41702)|null|
 |**2026-10-30**|**RTPolicy: Real-Time (32.9 Hz) Multi-View Visuomotor Policy for Robotic Manipulation on Edge Devices**|机构待确认|[2610.41625](http://arxiv.org/abs/2610.41625)|null|
 |**2026-10-30**|**FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations**|机构待确认|[2610.41540](http://arxiv.org/abs/2610.41540)|null|
-|**2026-10-30**|**MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies**|机构待确认|[2610.41377](http://arxiv.org/abs/2610.41377)|**[link](https://github.com/allenai/molmospaces)**|
-|**2026-10-30**|**Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics**|机构待确认|[2610.41330](http://arxiv.org/abs/2610.41330)|null|
-|**2026-10-30**|**Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation**|机构待确认|[2610.41320](http://arxiv.org/abs/2610.41320)|null|
-|**2026-10-30**|**Mechanistic Interpretability for End-to-End Self-Driving**|机构待确认|[2610.41185](http://arxiv.org/abs/2610.41185)|**[link](https://mgagvani.github.io/mechanistic-interpretability-for-e2e-driving/)**|
-|**2026-10-29**|**CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control**|机构待确认|[2610.41021](http://arxiv.org/abs/2610.41021)|null|
-|**2026-10-29**|**STAR: Steering Action Representations during Inference**|机构待确认|[2610.41009](http://arxiv.org/abs/2610.41009)|**[link](https://github.com/PKU-VaLuE-Lab/STAR)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 7 / 84 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 7 / 84 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

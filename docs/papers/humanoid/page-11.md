@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-23**|**Humanoid Hanoi: Investigating Shared Whole-Body Control for Skill-Based Box Rearrangement**|机构待确认|[2602.13850](http://arxiv.org/abs/2602.13850)|**[link](https://osudrl.github.io/Humanoid_Hanoi/)**|
+|**2026-02-22**|**Impact-Robust Posture Optimization for Aerial Manipulation**|机构待确认|[2602.13762](http://arxiv.org/abs/2602.13762)|null|
+|**2026-02-14**|**A Kung Fu Athlete Bot That Can Do It All Day: Highly Dynamic, Balance-Challenging Motion Dataset and Autonomous Fall-Resilient Tracking**|机构待确认|[2602.13656](http://arxiv.org/abs/2602.13656)|null|
 |**2026-02-12**|**General Humanoid Whole-Body Control via Pretraining and Fast Adaptation**|机构待确认|[2602.11929](http://arxiv.org/abs/2602.11929)|null|
 |**2026-02-12**|**HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model**|机构待确认|[2602.11758](http://arxiv.org/abs/2602.11758)|**[link](https://haic-humanoid.github.io/)**|
 |**2026-02-11**|**APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots**|机构待确认|[2602.11143](http://arxiv.org/abs/2602.11143)|**[link](https://apex-humanoid.github.io/)**|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-12**|**AdaMorph: Unified Motion Retargeting via Embodiment-Aware Adaptive Transformers**|机构待确认|[2601.07284](http://arxiv.org/abs/2601.07284)|null|
 |**2026-01-11**|**RSLCPP -- Deterministic Simulations Using ROS 2**|机构待确认|[2601.07052](http://arxiv.org/abs/2601.07052)|**[link](https://github.com/TUMFTM/rslcpp)**|
 |**2026-01-09**|**Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds**|机构待确认|[2601.06286](http://arxiv.org/abs/2601.06286)|null|
-|**2026-01-08**|**SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot via Roller Skate Swizzles**|机构待确认|[2601.04948](http://arxiv.org/abs/2601.04948)|null|
-|**2026-01-07**|**Locomotion Beyond Feet**|机构待确认|[2601.03607](http://arxiv.org/abs/2601.03607)|**[link](https://locomotion-beyond-feet.github.io/)**|
-|**2026-01-06**|**Soft Responsive Materials Enhance Humanoid Safety**|机构待确认|[2601.02857](http://arxiv.org/abs/2601.02857)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

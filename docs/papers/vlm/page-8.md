@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-02**|**DR Pixel: Page-Native Deep Research with Vision-Language Models**|机构待确认|[2611.03097](http://arxiv.org/abs/2611.03097)|null|
+|**2026-11-02**|**VL-Dedup: Graded Multimodal Entity Resolution for Image-Text Data Deduplication**|机构待确认|[2611.03080](http://arxiv.org/abs/2611.03080)|null|
+|**2026-11-02**|**VLM-as-a-Judge for Person Re-Identification**|机构待确认|[2611.03027](http://arxiv.org/abs/2611.03027)|**[link](https://github.com/bdager/JudgeReID)**|
+|**2026-11-02**|**VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision**|机构待确认|[2611.03023](http://arxiv.org/abs/2611.03023)|null|
+|**2026-11-02**|**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**|机构待确认|[2611.02896](http://arxiv.org/abs/2611.02896)|null|
+|**2026-11-02**|**Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences**|机构待确认|[2611.02759](http://arxiv.org/abs/2611.02759)|**[link](https://cvlab-kaist.github.io/Trace4D)**|
+|**2026-11-02**|**GeoGuesser Bench: Benchmarking Vision-Language Agents on Interactive Geolocation**|机构待确认|[2611.02698](http://arxiv.org/abs/2611.02698)|null|
+|**2026-11-02**|**PriCBMs: Multi-granular Concept Bottleneck Vision-Language Models for Visual Privacy Recognition**|机构待确认|[2611.02661](http://arxiv.org/abs/2611.02661)|**[link](https://github.com/sun2293674491-dotcom/PriCBMs)**|
+|**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|机构待确认|[2611.02581](http://arxiv.org/abs/2611.02581)|**[link](https://github.com/CMME-Lab/SMILE}{here)**|
+|**2026-11-02**|**Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence**|机构待确认|[2611.02433](http://arxiv.org/abs/2611.02433)|null|
+|**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|机构待确认|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
+|**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|机构待确认|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
+|**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|机构待确认|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
 |**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|机构待确认|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
 |**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|机构待确认|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
 |**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|机构待确认|[2611.02056](http://arxiv.org/abs/2611.02056)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-29**|**Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction**|机构待确认|[2610.39416](http://arxiv.org/abs/2610.39416)|null|
 |**2026-10-29**|**Telling Is Not Seeing: Textual Personas Rarely Make Vision-Language Models Answer Like the People They Describe**|机构待确认|[2610.39331](http://arxiv.org/abs/2610.39331)|null|
 |**2026-10-29**|**MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents**|机构待确认|[2610.39324](http://arxiv.org/abs/2610.39324)|null|
-|**2026-10-29**|**What Does "Now" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click**|机构待确认|[2610.39282](http://arxiv.org/abs/2610.39282)|**[link](https://github.com/multimodal-ai-engineering/preflight-bench)**|
-|**2026-10-27**|**Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video**|机构待确认|[2610.37619](http://arxiv.org/abs/2610.37619)|**[link](https://tennis-vision.csail.mit.edu/)**|
-|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|机构待确认|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
-|**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|机构待确认|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
-|**2026-10-27**|**TimeLineXR: An Interactive Exploration of Time in Vision-Language Models**|机构待确认|[2610.37349](http://arxiv.org/abs/2610.37349)|**[link](https://github.com/sterngefeuert/timeline-xr)**|
-|**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|机构待确认|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
-|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|机构待确认|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
-|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|机构待确认|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
-|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|机构待确认|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
-|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|机构待确认|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
-|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|机构待确认|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
-|**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|机构待确认|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
-|**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|机构待确认|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

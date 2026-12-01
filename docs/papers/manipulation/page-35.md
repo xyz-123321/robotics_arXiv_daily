@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 35 / 84 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 35 / 84 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-03**|**Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation**|机构待确认|[2606.03784](http://arxiv.org/abs/2606.03784)|null|
+|**2026-06-03**|**PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models**|机构待确认|[2606.03598](http://arxiv.org/abs/2606.03598)|null|
+|**2026-06-02**|**NVIDIA Isaac Sim: Enabling Scalable, GPU-Accelerated Simulation for Robotics**|机构待确认|[2606.03551](http://arxiv.org/abs/2606.03551)|null|
+|**2026-06-02**|**Static and Dynamic Representations for Tactile Contact-Angle Estimation with Event-Based Sensors**|机构待确认|[2606.03545](http://arxiv.org/abs/2606.03545)|null|
+|**2026-06-02**|**SPADE: Sketch-guided Path Planning Augmented with Diffusion Experts**|机构待确认|[2606.03512](http://arxiv.org/abs/2606.03512)|null|
+|**2026-05-14**|**Hand-in-the-Loop: Improving Dexterous VLA via Seamless Interventional Correction**|机构待确认|[2605.15157](http://arxiv.org/abs/2605.15157)|null|
 |**2026-05-14**|**Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model**|机构待确认|[2605.14950](http://arxiv.org/abs/2605.14950)|null|
 |**2026-05-14**|**Slot-MPC: Goal-Conditioned Model Predictive Control with Object-Centric Representations**|机构待确认|[2605.14937](http://arxiv.org/abs/2605.14937)|null|
 |**2026-05-14**|**IntentVLA: Short-Horizon Intent Modeling for Aliased Robot Manipulation**|机构待确认|[2605.14712](http://arxiv.org/abs/2605.14712)|**[link](https://github.com/ZGC-EmbodyAI/IntentVLA)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-11**|**StereoPolicy: Improving Robotic Manipulation Policies via Stereo Perception**|机构待确认|[2605.09989](http://arxiv.org/abs/2605.09989)|null|
 |**2026-05-11**|**LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models**|机构待确认|[2605.09948](http://arxiv.org/abs/2605.09948)|null|
 |**2026-05-10**|**Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching**|机构待确认|[2605.09789](http://arxiv.org/abs/2605.09789)|null|
-|**2026-05-09**|**Learning When to Stop: Selective Imitation Learning Under Arbitrary Dynamics Shift**|机构待确认|[2605.09183](http://arxiv.org/abs/2605.09183)|null|
-|**2026-05-09**|**FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models**|机构待确认|[2605.09081](http://arxiv.org/abs/2605.09081)|**[link](https://github.com/Forgis-Labs/FactoryNet)**|
-|**2026-05-09**|**Few-Click-Driven Interactive 3D Segmentation with Semantic Embedding**|机构待确认|[2605.08925](http://arxiv.org/abs/2605.08925)|null|
-|**2026-05-09**|**Constraint-Aware Diffusion Priors for High-Fidelity and Versatile Quadruped Locomotion**|机构待确认|[2605.08804](http://arxiv.org/abs/2605.08804)|null|
-|**2026-05-09**|**ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation**|机构待确认|[2605.08774](http://arxiv.org/abs/2605.08774)|null|
-|**2026-05-09**|**A Visuo-Tactile Data Collection System with Haptic Feedback for Coarse-to-Fine Imitation Learning**|机构待确认|[2605.08757](http://arxiv.org/abs/2605.08757)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 35 / 84 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 35 / 84 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

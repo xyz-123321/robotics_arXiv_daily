@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-16**|**Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models**|机构待确认|[2512.14661](http://arxiv.org/abs/2512.14661)|**[link](https://github.com/dubcyfor3/Focus)**|
+|**2025-12-16**|**A4-Agent: An Agentic Framework for Zero-Shot Affordance Reasoning**|机构待确认|[2512.14442](http://arxiv.org/abs/2512.14442)|null|
+|**2025-12-16**|**DISCODE: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning**|机构待确认|[2512.14420](http://arxiv.org/abs/2512.14420)|null|
+|**2025-12-16**|**Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure**|机构待确认|[2512.14336](http://arxiv.org/abs/2512.14336)|null|
+|**2025-12-16**|**From YOLO to VLMs: Advancing Zero-Shot and Few-Shot Detection of Wastewater Treatment Plants Using Satellite Imagery in MENA Region**|机构待确认|[2512.14312](http://arxiv.org/abs/2512.14312)|null|
+|**2025-12-16**|**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**|机构待确认|[2512.14177](http://arxiv.org/abs/2512.14177)|null|
+|**2025-12-16**|**UIXPOSE: Mobile Malware Detection via Intention-Behaviour Discrepancy Analysis**|机构待确认|[2512.14130](http://arxiv.org/abs/2512.14130)|null|
+|**2025-12-16**|**Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries**|机构待确认|[2512.14102](http://arxiv.org/abs/2512.14102)|null|
+|**2025-12-16**|**SDAR-VL: Stable and Efficient Block-wise Diffusion for Vision-Language Understanding**|机构待确认|[2512.14068](http://arxiv.org/abs/2512.14068)|null|
+|**2025-12-16**|**OmniDrive-R1: Reinforcement-driven Interleaved Multi-modal Chain-of-Thought for Trustworthy Vision-Language Autonomous Driving**|机构待确认|[2512.14044](http://arxiv.org/abs/2512.14044)|null|
+|**2025-12-16**|**MobileWorldBench: Towards Semantic World Modeling For Mobile Agents**|机构待确认|[2512.14014](http://arxiv.org/abs/2512.14014)|**[link](https://github.com/jacklishufan/MobileWorld)**|
+|**2025-12-16**|**Autonomous Construction-Site Safety Inspection Using Mobile Robots: A Multilayer VLM-LLM Pipeline**|机构待确认|[2512.13974](http://arxiv.org/abs/2512.13974)|null|
+|**2025-12-15**|**From Unlearning to UNBRANDING: A Benchmark for Trademark-Safe Text-to-Image Generation**|机构待确认|[2512.13953](http://arxiv.org/abs/2512.13953)|null|
 |**2025-12-15**|**Improvise, Adapt, Overcome -- Telescopic Adapters for Efficient Fine-tuning of Vision Language Models in Medical Imaging**|机构待确认|[2512.13855](http://arxiv.org/abs/2512.13855)|**[link](https://github.com/Ujjwal238/Telescopic_adapters)**|
 |**2025-12-15**|**AgentIAD: Tool-Augmented Single-Agent for Industrial Anomaly Detection**|机构待确认|[2512.13671](http://arxiv.org/abs/2512.13671)|null|
 |**2025-12-15**|**RoboTracer: Mastering Spatial Trace with Reasoning in Vision-Language Models for Robotics**|机构待确认|[2512.13660](http://arxiv.org/abs/2512.13660)|**[link](https://zhoues.github.io/RoboTracer)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-11**|**VL-JEPA: Joint Embedding Predictive Architecture for Vision-language**|机构待确认|[2512.10942](http://arxiv.org/abs/2512.10942)|null|
 |**2025-12-11**|**BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models**|机构待确认|[2512.10932](http://arxiv.org/abs/2512.10932)|null|
 |**2025-12-11**|**DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance**|机构待确认|[2512.10894](http://arxiv.org/abs/2512.10894)|**[link](https://intchous.github.io/DuetSVG-site)**|
-|**2025-12-11**|**PubTables-v2: A new large-scale dataset for full-page and multi-page table extraction**|机构待确认|[2512.10888](http://arxiv.org/abs/2512.10888)|null|
-|**2025-12-12**|**From Macro to Micro: Benchmarking Microscopic Spatial Intelligence on Molecules via Vision-Language Models**|机构待确认|[2512.10867](http://arxiv.org/abs/2512.10867)|null|
-|**2025-12-11**|**SpaceDrive: Infusing Spatial Awareness into VLM-based Autonomous Driving**|机构待确认|[2512.10719](http://arxiv.org/abs/2512.10719)|**[link](https://github.com/zhenghao2519/SpaceDrive)**|
-|**2025-12-11**|**Enhancing Radiology Report Generation and Visual Grounding using Reinforcement Learning**|机构待确认|[2512.10691](http://arxiv.org/abs/2512.10691)|null|
-|**2025-12-11**|**DOCR-Inspector: Fine-Grained and Automated Evaluation of Document Parsing with VLM**|机构待确认|[2512.10619](http://arxiv.org/abs/2512.10619)|**[link](https://github.com/ZZZZZQT/DOCR-Inspector)**|
-|**2025-12-11**|**Beyond Pixels: A Training-Free, Text-to-Text Framework for Remote Sensing Image Retrieval**|机构待确认|[2512.10596](http://arxiv.org/abs/2512.10596)|null|
-|**2025-12-11**|**Boosting RL-Based Visual Reasoning with Selective Adversarial Entropy Intervention**|机构待确认|[2512.10414](http://arxiv.org/abs/2512.10414)|null|
-|**2025-12-11**|**Towards Fine-Grained Recognition with Large Visual Language Models: Benchmark and Optimization Strategies**|机构待确认|[2512.10384](http://arxiv.org/abs/2512.10384)|**[link](https://github.com/pc-inno/FROW)**|
-|**2025-12-11**|**CoSPlan: Corrective Sequential Planning via Scene Graph Incremental Updates**|机构待确认|[2512.10342](http://arxiv.org/abs/2512.10342)|null|
-|**2025-12-11**|**Multilingual VLM Training: Adapting an English-Trained VLM to French**|机构待确认|[2512.10336](http://arxiv.org/abs/2512.10336)|null|
-|**2025-12-11**|**ConStruct: Structural Distillation of Foundation Models for Prototype-Based Weakly Supervised Histopathology Segmentation**|机构待确认|[2512.10316](http://arxiv.org/abs/2512.10316)|null|
-|**2025-12-11**|**Investigating The Functional Roles of Attention Heads in Vision Language Models: Evidence for Reasoning Modules**|机构待确认|[2512.10300](http://arxiv.org/abs/2512.10300)|null|
-|**2025-12-11**|**Solving Semi-Supervised Few-Shot Learning from an Auto-Annotation Perspective**|机构待确认|[2512.10244](http://arxiv.org/abs/2512.10244)|**[link](https://tian1327.github.io/SWIFT)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>

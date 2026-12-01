@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>
@@ -32,6 +32,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-18**|**On the Importance of Tactile Sensing for Imitation Learning: A Case Study on Robotic Match Lighting**|机构待确认|[2504.13618](http://arxiv.org/abs/2504.13618)|null|
+|**2025-04-18**|**A Model-Based Approach to Imitation Learning through Multi-Step Predictions**|机构待确认|[2504.13413](http://arxiv.org/abs/2504.13413)|null|
+|**2025-04-17**|**RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins**|机构待确认|[2504.13059](http://arxiv.org/abs/2504.13059)|**[link](https://robotwin-benchmark.github.io/)**|
+|**2025-04-17**|**Adaptive Task Space Non-Singular Terminal Super-Twisting Sliding Mode Control of a 7-DOF Robotic Manipulator**|机构待确认|[2504.13056](http://arxiv.org/abs/2504.13056)|null|
+|**2025-04-17**|**Krysalis Hand: A Lightweight, High-Payload, 18-DoF Anthropomorphic End-Effector for Robotic Learning and Dexterous Manipulation**|机构待确认|[2504.12967](http://arxiv.org/abs/2504.12967)|**[link](https://github.com/Soltanilara/Krysalis_Hand)**|
+|**2025-04-17**|**TSGS: Improving Gaussian Splatting for Transparent Surface Reconstruction via Normal and De-lighting Priors**|机构待确认|[2504.12799](http://arxiv.org/abs/2504.12799)|**[link](https://longxiang-ai.github.io/TSGS/)**|
 |**2025-04-17**|**Trajectory Adaptation using Large Language Models**|机构待确认|[2504.12755](http://arxiv.org/abs/2504.12755)|null|
 |**2025-04-17**|**Embodied Neuromorphic Control Applied on a 7-DOF Robotic Manipulator**|机构待确认|[2504.12702](http://arxiv.org/abs/2504.12702)|**[link](https://bitbucket.org/icubdataset/inverse-dynamic)**|
 |**2025-04-21**|**A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation**|机构待确认|[2504.12636](http://arxiv.org/abs/2504.12636)|null|
@@ -76,16 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-04-06**|**DexTOG: Learning Task-Oriented Dexterous Grasp with Language**|机构待确认|[2504.04573](http://arxiv.org/abs/2504.04573)|null|
 |**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|机构待确认|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
 |**2025-04-06**|**Human-Level Competitive Pokémon via Scalable Offline Reinforcement Learning with Transformers**|机构待确认|[2504.04395](http://arxiv.org/abs/2504.04395)|null|
-|**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|机构待确认|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
-|**2025-04-09**|**Digital Gene: Learning about the Physical World through Analytic Concepts**|机构待确认|[2504.04170](http://arxiv.org/abs/2504.04170)|null|
-|**2025-04-04**|**Dexterous Manipulation through Imitation Learning: A Survey**|机构待确认|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
-|**2025-04-04**|**GraphSeg: Segmented 3D Representations via Graph Edge Addition and Contraction**|机构待确认|[2504.03129](http://arxiv.org/abs/2504.03129)|**[link](https://github.com/tomtang502/graphseg.git)**|
-|**2025-04-03**|**Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets**|机构待确认|[2504.02792](http://arxiv.org/abs/2504.02792)|null|
-|**2025-04-03**|**Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision**|机构待确认|[2504.02477](http://arxiv.org/abs/2504.02477)|**[link](https://github.com/Xiaofeng-Han-Res/MF-RV)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>

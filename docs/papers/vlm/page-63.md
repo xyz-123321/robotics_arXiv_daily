@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**Evaluating VLMs' Spatial Reasoning Over Robot Motion: A Step Towards Robot Planning with Motion Preferences**|机构待确认|[2603.13100](http://arxiv.org/abs/2603.13100)|null|
+|**2026-03-13**|**Topo-R1: Detecting Topological Anomalies via Vision-Language Models**|机构待确认|[2603.13054](http://arxiv.org/abs/2603.13054)|null|
+|**2026-03-13**|**ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models**|机构待确认|[2603.13033](http://arxiv.org/abs/2603.13033)|null|
+|**2026-03-13**|**A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks**|机构待确认|[2603.12998](http://arxiv.org/abs/2603.12998)|null|
+|**2026-03-13**|**Test-Time Attention Purification for Backdoored Large Vision Language Models**|机构待确认|[2603.12989](http://arxiv.org/abs/2603.12989)|null|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|机构待确认|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
+|**2026-03-13**|**MotionAnymesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins**|机构待确认|[2603.12936](http://arxiv.org/abs/2603.12936)|null|
+|**2026-03-13**|**Rethinking VLMs for Image Forgery Detection and Localization**|机构待确认|[2603.12930](http://arxiv.org/abs/2603.12930)|**[link](https://github.com/sha0fengGuo/IFDL-VLM)**|
+|**2026-03-13**|**Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models**|机构待确认|[2603.12893](http://arxiv.org/abs/2603.12893)|**[link](https://github.com/NVlabs/finite-difference-flow-optimization)**|
+|**2026-03-13**|**NanoVDR: Distilling a 2B Vision-Language Retriever into a 70M Text-Only Encoder for Visual Document Retrieval**|机构待确认|[2603.12824](http://arxiv.org/abs/2603.12824)|null|
+|**2026-03-13**|**Adaptive Vision-Language Model Routing for Computer Use Agents**|机构待确认|[2603.12823](http://arxiv.org/abs/2603.12823)|**[link](https://github.com/vllm-project/semantic-router)**|
+|**2026-03-13**|**What Makes VLMs Robust? Towards Reconciling Robustness and Accuracy in Vision-Language Models**|机构待确认|[2603.12799](http://arxiv.org/abs/2603.12799)|null|
+|**2026-03-13**|**Generalized Recognition of Basic Surgical Actions Enables Skill Assessment and Vision-Language-Model-based Surgical Planning**|机构待确认|[2603.12787](http://arxiv.org/abs/2603.12787)|null|
 |**2026-03-13**|**Empowering Semantic-Sensitive Underwater Image Enhancement with VLM**|机构待确认|[2603.12773](http://arxiv.org/abs/2603.12773)|null|
 |**2026-03-13**|**Vision Verification Enhanced Fusion of VLMs for Efficient Visual Reasoning**|机构待确认|[2603.12669](http://arxiv.org/abs/2603.12669)|**[link](https://github.com/sftekin/v3fusion)**|
 |**2026-03-13**|**AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network**|机构待确认|[2603.12659](http://arxiv.org/abs/2603.12659)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-11**|**Are Video Reasoning Models Ready to Go Outside?**|机构待确认|[2603.10652](http://arxiv.org/abs/2603.10652)|**[link](https://robust-video-reason.github.io/)**|
 |**2026-03-11**|**AdaClearGrasp: Learning Adaptive Clearing for Zero-Shot Robust Dexterous Grasping in Densely Cluttered Environments**|机构待确认|[2603.10616](http://arxiv.org/abs/2603.10616)|null|
 |**2026-03-11**|**R4-CGQA: Retrieval-based Vision Language Models for Computer Graphics Image Quality Assessment**|机构待确认|[2603.10578](http://arxiv.org/abs/2603.10578)|null|
-|**2026-03-11**|**CUAAudit: Meta-Evaluation of Vision-Language Models as Auditors of Autonomous Computer-Use Agents**|机构待确认|[2603.10577](http://arxiv.org/abs/2603.10577)|null|
-|**2026-03-11**|**Towards Cognitive Defect Analysis in Active Infrared Thermography with Vision-Text Cues**|机构待确认|[2603.10549](http://arxiv.org/abs/2603.10549)|null|
-|**2026-03-11**|**Fighting Hallucinations with Counterfactuals: Diffusion-Guided Perturbations for LVLM Hallucination Suppression**|机构待确认|[2603.10470](http://arxiv.org/abs/2603.10470)|null|
-|**2026-03-11**|**COHORT: Hybrid RL for Collaborative Large DNN Inference on Multi-Robot Systems Under Real-Time Constraints**|机构待确认|[2603.10436](http://arxiv.org/abs/2603.10436)|null|
-|**2026-03-11**|**From Imitation to Intuition: Intrinsic Reasoning for Open-Instance Video Classification**|机构待确认|[2603.10300](http://arxiv.org/abs/2603.10300)|null|
-|**2026-03-11**|**Hybrid Self-evolving Structured Memory for GUI Agents**|机构待确认|[2603.10291](http://arxiv.org/abs/2603.10291)|null|
-|**2026-03-10**|**Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation**|机构待确认|[2603.10210](http://arxiv.org/abs/2603.10210)|null|
-|**2026-03-10**|**BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion**|机构待确认|[2603.09961](http://arxiv.org/abs/2603.09961)|**[link](https://xin-yu-gao.github.io/beacon)**|
-|**2026-03-10**|**MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems**|机构待确认|[2603.09909](http://arxiv.org/abs/2603.09909)|**[link](https://github.com/NUS-Project/MedMASLab/)**|
-|**2026-03-10**|**Stepping VLMs onto the Court: Benchmarking Spatial Intelligence in Sports**|机构待确认|[2603.09896](http://arxiv.org/abs/2603.09896)|null|
-|**2026-03-10**|**VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models**|机构待确认|[2603.09826](http://arxiv.org/abs/2603.09826)|**[link](https://github.com/MCG-NKU/nku-3d-vision}{repository)**|
-|**2026-03-11**|**Ego: Embedding-Guided Personalization of Vision-Language Models**|机构待确认|[2603.09771](http://arxiv.org/abs/2603.09771)|null|
-|**2026-03-10**|**X-GS: An Extensible Open Framework Unifying 3DGS Architectures with Downstream Multimodal Models**|机构待确认|[2603.09632](http://arxiv.org/abs/2603.09632)|**[link](https://github.com/yueen-ma/X-GS)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>

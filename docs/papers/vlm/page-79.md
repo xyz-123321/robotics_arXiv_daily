@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-07**|**Current Agents Fail to Leverage World Model as Tool for Foresight**|机构待确认|[2601.03905](http://arxiv.org/abs/2601.03905)|null|
+|**2026-01-07**|**RadDiff: Describing Differences in Radiology Image Sets with Natural Language**|机构待确认|[2601.03733](http://arxiv.org/abs/2601.03733)|null|
+|**2026-01-07**|**BREATH-VL: Vision-Language-Guided 6-DoF Bronchoscopy Localization via Semantic-Geometric Fusion**|机构待确认|[2601.03713](http://arxiv.org/abs/2601.03713)|null|
+|**2026-01-07**|**e5-omni: Explicit Cross-modal Alignment for Omni-modal Embeddings**|机构待确认|[2601.03666](http://arxiv.org/abs/2601.03666)|**[link](https://huggingface.co/Haon-Chen/e5-omni-7B)**|
+|**2026-01-07**|**Jailbreaking LLMs & VLMs: Mechanisms, Evaluation, and Unified Defense**|机构待确认|[2601.03594](http://arxiv.org/abs/2601.03594)|null|
+|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|机构待确认|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
+|**2026-01-07**|**Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach**|机构待确认|[2601.03534](http://arxiv.org/abs/2601.03534)|null|
+|**2026-01-07**|**SDCD: Structure-Disrupted Contrastive Decoding for Mitigating Hallucinations in Large Vision-Language Models**|机构待确认|[2601.03500](http://arxiv.org/abs/2601.03500)|null|
+|**2026-01-06**|**FROST-Drive: Scalable and Efficient End-to-End Driving with a Frozen Vision Encoder**|机构待确认|[2601.03460](http://arxiv.org/abs/2601.03460)|null|
+|**2026-01-06**|**FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin**|机构待确认|[2601.03449](http://arxiv.org/abs/2601.03449)|null|
+|**2026-01-06**|**Eye-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning**|机构待确认|[2601.03400](http://arxiv.org/abs/2601.03400)|null|
+|**2026-01-06**|**MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models**|机构待确认|[2601.03331](http://arxiv.org/abs/2601.03331)|null|
+|**2026-01-06**|**ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios**|机构待确认|[2601.03011](http://arxiv.org/abs/2601.03011)|null|
 |**2026-01-06**|**Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning**|机构待确认|[2601.02918](http://arxiv.org/abs/2601.02918)|**[link](https://ethanliang99.github.io/ZOOMIQA-Projectpage)**|
 |**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|机构待确认|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
 |**2026-01-05**|**WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks**|机构待确认|[2601.02439](http://arxiv.org/abs/2601.02439)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-31**|**Explicit Abstention Knobs for Predictable Reliability in Video Question Answering**|机构待确认|[2601.00138](http://arxiv.org/abs/2601.00138)|null|
 |**2025-12-31**|**DarkEQA: Benchmarking Vision-Language Models for Embodied Question Answering in Low-Light Indoor Environments**|机构待确认|[2512.24985](http://arxiv.org/abs/2512.24985)|null|
 |**2025-12-31**|**CPJ: Explainable Agricultural Pest Diagnosis via Caption-Prompt-Judge with LLM-Judged Refinement**|机构待确认|[2512.24947](http://arxiv.org/abs/2512.24947)|**[link](https://github.com/CPJ-Agricultural/CPJ-Agricultural-Diagnosis)**|
-|**2025-12-31**|**Video and Language Alignment in 2D Systems for 3D Multi-object Scenes with Multi-Information Derivative-Free Control**|机构待确认|[2512.24826](http://arxiv.org/abs/2512.24826)|null|
-|**2025-12-31**|**LSRE: Latent Semantic Rule Encoding for Real-Time Semantic Risk Detection in Autonomous Driving**|机构待确认|[2512.24712](http://arxiv.org/abs/2512.24712)|null|
-|**2025-12-31**|**Improving Few-Shot Change Detection Visual Question Answering via Decision-Ambiguity-guided Reinforcement Fine-Tuning**|机构待确认|[2512.24591](http://arxiv.org/abs/2512.24591)|null|
-|**2025-12-31**|**PhyGDPO: Physics-Aware Groupwise Direct Preference Optimization for Physically Consistent Text-to-Video Generation**|机构待确认|[2512.24551](http://arxiv.org/abs/2512.24551)|**[link](https://github.com/caiyuanhao1998/Open-PhyGDPO)**|
-|**2025-12-30**|**Foundation models on the bridge: Semantic hazard detection and safety maneuvers for maritime autonomy with vision-language models**|机构待确认|[2512.24470](http://arxiv.org/abs/2512.24470)|**[link](https://kimachristensen.github.io/bridge_policy/)**|
-|**2025-12-30**|**DermaVQA-DAS: Dermatology Assessment Schema (DAS) & Datasets for Closed-Ended Question Answering & Segmentation in Patient-Generated Dermatology Images**|机构待确认|[2512.24340](http://arxiv.org/abs/2512.24340)|null|
-|**2025-12-30**|**Spatial-aware Vision Language Model for Autonomous Driving**|机构待确认|[2512.24331](http://arxiv.org/abs/2512.24331)|null|
-|**2025-12-30**|**SenseNova-MARS: Empowering Multimodal Agentic Reasoning and Search via Reinforcement Learning**|机构待确认|[2512.24330](http://arxiv.org/abs/2512.24330)|null|
-|**2025-12-30**|**RANGER: A Monocular Zero-Shot Semantic Navigation Framework through Contextual Adaptation**|机构待确认|[2512.24212](http://arxiv.org/abs/2512.24212)|null|
-|**2025-12-30**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|机构待确认|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
-|**2025-12-30**|**GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation**|机构待确认|[2512.24119](http://arxiv.org/abs/2512.24119)|null|
-|**2025-12-30**|**FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing**|机构待确认|[2512.24022](http://arxiv.org/abs/2512.24022)|**[link](https://github.com/Yunkaidang/RSVLM)**|
-|**2025-12-29**|**Same or Not? Enhancing Visual Perception in Vision-Language Models**|机构待确认|[2512.23592](http://arxiv.org/abs/2512.23592)|**[link](https://glab-caltech.github.io/twin/)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

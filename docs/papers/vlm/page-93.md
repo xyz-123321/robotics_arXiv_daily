@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 93 / 131 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 93 / 131 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-31**|**ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models**|机构待确认|[2510.27256](http://arxiv.org/abs/2510.27256)|null|
+|**2025-11-03**|**Enhancing Spatio-Temporal Zero-shot Action Recognition with Language-driven Description Attributes**|机构待确认|[2510.27255](http://arxiv.org/abs/2510.27255)|null|
+|**2025-10-31**|**Generating Accurate and Detailed Captions for High-Resolution Images**|机构待确认|[2510.27164](http://arxiv.org/abs/2510.27164)|null|
+|**2025-10-30**|**MoME: Mixture of Visual Language Medical Experts for Medical Imaging Segmentation**|机构待确认|[2510.26996](http://arxiv.org/abs/2510.26996)|null|
+|**2025-10-30**|**MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models**|机构待确认|[2510.26937](http://arxiv.org/abs/2510.26937)|**[link](https://github.com/MM-OPERA-Bench/MM-OPERA)**|
+|**2025-10-30**|**NaviTrace: Evaluating Embodied Navigation of Vision-Language Models**|机构待确认|[2510.26909](http://arxiv.org/abs/2510.26909)|null|
+|**2025-10-30**|**Cognition Envelopes for Bounded AI Reasoning in Autonomous UAS Operations**|机构待确认|[2510.26905](http://arxiv.org/abs/2510.26905)|null|
+|**2025-10-30**|**Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench**|机构待确认|[2510.26865](http://arxiv.org/abs/2510.26865)|**[link](https://flageval-baai.github.io/MeasureBenchPage/)**|
+|**2025-11-03**|**ChartAB: A Benchmark for Chart Grounding & Dense Alignment**|机构待确认|[2510.26781](http://arxiv.org/abs/2510.26781)|null|
+|**2025-10-30**|**SteerVLM: Robust Model Control through Lightweight Activation Steering for Vision Language Models**|机构待确认|[2510.26769](http://arxiv.org/abs/2510.26769)|null|
+|**2025-10-30**|**All You Need for Object Detection: From Pixels, Points, and Prompts to Next-Gen Fusion and Multimodal LLMs/VLMs in Autonomous Vehicles**|机构待确认|[2510.26641](http://arxiv.org/abs/2510.26641)|null|
+|**2025-10-30**|**Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing**|机构待确认|[2510.26474](http://arxiv.org/abs/2510.26474)|null|
+|**2025-11-03**|**Representation-Level Counterfactual Calibration for Debiased Zero-Shot Recognition**|机构待确认|[2510.26466](http://arxiv.org/abs/2510.26466)|null|
 |**2025-10-30**|**Towards Fine-Grained Vision-Language Alignment for Few-Shot Anomaly Detection**|机构待确认|[2510.26464](http://arxiv.org/abs/2510.26464)|null|
 |**2025-10-30**|**A-TPT: Angular Diversity Calibration Properties for Test-Time Prompt Tuning of Vision-Language Models**|机构待确认|[2510.26441](http://arxiv.org/abs/2510.26441)|null|
 |**2025-10-30**|**MedSAE: Dissecting MedCLIP Representations with Sparse Autoencoders**|机构待确认|[2510.26411](http://arxiv.org/abs/2510.26411)|**[link](https://github.com/EIDOSLAB/MedSAE)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-28**|**Enhancing CLIP Robustness via Cross-Modality Alignment**|机构待确认|[2510.24038](http://arxiv.org/abs/2510.24038)|null|
 |**2025-10-28**|**Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks**|机构待确认|[2510.24010](http://arxiv.org/abs/2510.24010)|null|
 |**2025-10-28**|**Reasoning Visual Language Model for Chest X-Ray Analysis**|机构待确认|[2510.23968](http://arxiv.org/abs/2510.23968)|null|
-|**2025-10-27**|**Latent Chain-of-Thought for Visual Reasoning**|机构待确认|[2510.23925](http://arxiv.org/abs/2510.23925)|null|
-|**2025-10-27**|**Explainable Detection of AI-Generated Images with Artifact Localization Using Faster-Than-Lies and Vision-Language Models for Edge Devices**|机构待确认|[2510.23775](http://arxiv.org/abs/2510.23775)|null|
-|**2025-10-27**|**RobotArena $\infty$ : Scalable Robot Benchmarking via Real-to-Sim Translation**|机构待确认|[2510.23571](http://arxiv.org/abs/2510.23571)|**[link](https://robotarenainf.github.io)**|
-|**2025-10-28**|**VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation**|机构待确认|[2510.23497](http://arxiv.org/abs/2510.23497)|null|
-|**2025-10-27**|**On the Faithfulness of Visual Thinking: Measurement and Enhancement**|机构待确认|[2510.23482](http://arxiv.org/abs/2510.23482)|**[link](https://github.com/EugeneLiu01/Faithful_Thinking_with_Image)**|
-|**2025-10-27**|**A Video Is Not Worth a Thousand Words**|机构待确认|[2510.23253](http://arxiv.org/abs/2510.23253)|**[link](https://github.com/sjpollard/a-video-is-not-worth-a-thousand-words)**|
-|**2025-10-27**|**Process Reward Models for Sentence-Level Verification of LVLM Radiology Reports**|机构待确认|[2510.23217](http://arxiv.org/abs/2510.23217)|null|
-|**2025-10-27**|**DecoDINO: 3D Human-Scene Contact Prediction with Semantic Classification**|机构待确认|[2510.23203](http://arxiv.org/abs/2510.23203)|**[link](https://github.com/DavidePasero/deco/tree/main)**|
-|**2025-10-27**|**Evaluation of Vision-LLMs in Surveillance Video**|机构待确认|[2510.23190](http://arxiv.org/abs/2510.23190)|**[link](https://github.com/pascalbenschopTU/VLLM_AnomalyRecognition)**|
-|**2025-10-27**|**Finding 3D Scene Analogies with Multimodal Foundation Models**|机构待确认|[2510.23184](http://arxiv.org/abs/2510.23184)|null|
-|**2025-10-27**|**Revisiting Multimodal Positional Encoding in Vision-Language Models**|机构待确认|[2510.23095](http://arxiv.org/abs/2510.23095)|**[link](https://github.com/JJJYmmm/Multimodal-RoPEs)**|
-|**2025-10-27**|**Multi-Stage Field Extraction of Financial Documents with OCR and Compact Vision-Language Models**|机构待确认|[2510.23066](http://arxiv.org/abs/2510.23066)|null|
-|**2025-10-27**|**VoMP: Predicting Volumetric Mechanical Property Fields**|机构待确认|[2510.22975](http://arxiv.org/abs/2510.22975)|**[link](https://research.nvidia.com/labs/sil/projects/vomp)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 93 / 131 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 93 / 131 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>

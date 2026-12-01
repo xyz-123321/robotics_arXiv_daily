@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 70 / 84 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 70 / 84 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-26**|**Inference of Human-derived Specifications of Object Placement via Demonstration**|机构待确认|[2508.19367](http://arxiv.org/abs/2508.19367)|null|
+|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
+|**2025-08-26**|**LSD-3D: Large-Scale 3D Driving Scene Generation with Geometry Grounding**|机构待确认|[2508.19204](http://arxiv.org/abs/2508.19204)|**[link](https://light.princeton.edu/LSD-3D)**|
+|**2025-08-27**|**AutoRing: Imitation Learning--based Autonomous Intraocular Foreign Body Removal Manipulation with Eye Surgical Robot**|机构待确认|[2508.19191](http://arxiv.org/abs/2508.19191)|null|
+|**2025-08-28**|**From Tabula Rasa to Emergent Abilities: Discovering Robot Skills via Real-World Unsupervised Quality-Diversity**|机构待确认|[2508.19172](http://arxiv.org/abs/2508.19172)|null|
+|**2025-08-26**|**Playstyle and Artificial Intelligence: An Initial Blueprint Through the Lens of Video Games**|机构待确认|[2508.19152](http://arxiv.org/abs/2508.19152)|null|
 |**2025-08-26**|**AS2FM: Enabling Statistical Model Checking of ROS 2 Systems for Robust Autonomy**|机构待确认|[2508.18820](http://arxiv.org/abs/2508.18820)|null|
 |**2025-08-26**|**HyperTASR: Hypernetwork-Driven Task-Aware Scene Representations for Robust Manipulation**|机构待确认|[2508.18802](http://arxiv.org/abs/2508.18802)|null|
 |**2025-08-26**|**Deep Sensorimotor Control by Imitating Predictive Models of Human Motion**|机构待确认|[2508.18691](http://arxiv.org/abs/2508.18691)|**[link](https://hgaurav2k.github.io/trackr/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-15**|**MultiPark: Multimodal Parking Transformer with Next-Segment Prediction**|机构待确认|[2508.11537](http://arxiv.org/abs/2508.11537)|null|
 |**2025-08-15**|**Learning Differentiable Reachability Maps for Optimization-based Humanoid Motion Generation**|机构待确认|[2508.11275](http://arxiv.org/abs/2508.11275)|null|
 |**2025-08-15**|**Multi-Group Equivariant Augmentation for Reinforcement Learning in Robot Manipulation**|机构待确认|[2508.11204](http://arxiv.org/abs/2508.11204)|null|
-|**2025-08-15**|**Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward**|机构待确认|[2508.11143](http://arxiv.org/abs/2508.11143)|null|
-|**2025-08-14**|**Robot Policy Evaluation for Sim-to-Real Transfer: A Benchmarking Perspective**|机构待确认|[2508.11117](http://arxiv.org/abs/2508.11117)|null|
-|**2025-08-14**|**GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning**|机构待确认|[2508.11049](http://arxiv.org/abs/2508.11049)|null|
-|**2025-08-14**|**3D FlowMatch Actor: Unified 3D Policy for Single- and Dual-Arm Manipulation**|机构待确认|[2508.11002](http://arxiv.org/abs/2508.11002)|**[link](https://3d-flowmatch-actor.github.io/)**|
-|**2025-08-15**|**KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection**|机构待确认|[2508.10511](http://arxiv.org/abs/2508.10511)|null|
-|**2025-08-14**|**Large Model Empowered Embodied AI: A Survey on Decision-Making and Embodied Learning**|机构待确认|[2508.10399](http://arxiv.org/abs/2508.10399)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 70 / 84 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 70 / 84 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>

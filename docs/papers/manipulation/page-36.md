@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 36 / 84 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 36 / 84 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-09**|**Learning When to Stop: Selective Imitation Learning Under Arbitrary Dynamics Shift**|机构待确认|[2605.09183](http://arxiv.org/abs/2605.09183)|null|
+|**2026-05-09**|**FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models**|机构待确认|[2605.09081](http://arxiv.org/abs/2605.09081)|**[link](https://github.com/Forgis-Labs/FactoryNet)**|
+|**2026-05-09**|**Few-Click-Driven Interactive 3D Segmentation with Semantic Embedding**|机构待确认|[2605.08925](http://arxiv.org/abs/2605.08925)|null|
+|**2026-05-09**|**Constraint-Aware Diffusion Priors for High-Fidelity and Versatile Quadruped Locomotion**|机构待确认|[2605.08804](http://arxiv.org/abs/2605.08804)|null|
+|**2026-05-09**|**ProcVLM: Learning Procedure-Grounded Progress Rewards for Robotic Manipulation**|机构待确认|[2605.08774](http://arxiv.org/abs/2605.08774)|null|
+|**2026-05-09**|**A Visuo-Tactile Data Collection System with Haptic Feedback for Coarse-to-Fine Imitation Learning**|机构待确认|[2605.08757](http://arxiv.org/abs/2605.08757)|null|
 |**2026-05-08**|**Trajectory-Consistent Flow Matching for Robust Visuomotor Policy Learning**|机构待确认|[2605.08511](http://arxiv.org/abs/2605.08511)|null|
 |**2026-05-08**|**Zero-shot Imitation Learning by Latent Topology Mapping**|机构待确认|[2605.08450](http://arxiv.org/abs/2605.08450)|null|
 |**2026-05-08**|**Failing Forward: Adaptive Failure-Informed Learning for Vision-Language-Action Models**|机构待确认|[2605.08434](http://arxiv.org/abs/2605.08434)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-02**|**A Principled Approach for Creating High-fidelity Synthetic Demonstrations for Imitation Learning**|机构待确认|[2605.01232](http://arxiv.org/abs/2605.01232)|null|
 |**2026-05-02**|**To Do or Not to Do: Ensuring the Safety of Visuomotor Policies Learned from Demonstrations**|机构待确认|[2605.01201](http://arxiv.org/abs/2605.01201)|null|
 |**2026-05-02**|**TAIL-Safe: Task-Agnostic Safety Monitoring for Imitation Learning Policies**|机构待确认|[2605.01195](http://arxiv.org/abs/2605.01195)|null|
-|**2026-05-01**|**Learning to Race in Minutes: Infoprop Dyna on the Mini Wheelbot**|机构待确认|[2605.01096](http://arxiv.org/abs/2605.01096)|null|
-|**2026-05-01**|**Online Safety Filter for Deformable Object Manipulation with Horizon Agnostic Neural Operators**|机构待确认|[2605.01069](http://arxiv.org/abs/2605.01069)|null|
-|**2026-05-01**|**Stereo Multistage Spatial Attention for Real-Time Mobile Manipulation Under Visual Scale Variation and Disturbances**|机构待确认|[2605.00471](http://arxiv.org/abs/2605.00471)|null|
-|**2026-05-01**|**Thinking in Text and Images: Interleaved Vision--Language Reasoning Traces for Long-Horizon Robot Manipulation**|机构待确认|[2605.00438](http://arxiv.org/abs/2605.00438)|null|
-|**2026-05-01**|**Borrowed Geometry: Computational Reuse of Frozen Text-Pretrained Transformer Weights Across Modalities**|机构待确认|[2605.00333](http://arxiv.org/abs/2605.00333)|null|
-|**2026-04-30**|**Lucid-XR: An Extended-Reality Data Engine for Robotic Manipulation**|机构待确认|[2605.00244](http://arxiv.org/abs/2605.00244)|**[link](https://lucidxr.github.io)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 36 / 84 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 36 / 84 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>

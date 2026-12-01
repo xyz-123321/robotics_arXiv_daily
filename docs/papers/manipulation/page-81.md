@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 81 / 84 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 81 / 84 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -34,6 +34,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-12**|**Imagine, Verify, Execute: Memory-Guided Agentic Exploration with Vision-Language Models**|机构待确认|[2505.07815](http://arxiv.org/abs/2505.07815)|**[link](https://ive-robot.github.io/)**|
+|**2025-05-12**|**Improving Trajectory Stitching with Flow Models**|机构待确认|[2505.07802](http://arxiv.org/abs/2505.07802)|null|
+|**2025-05-12**|**Guiding Data Collection via Factored Scaling Curves**|机构待确认|[2505.07728](http://arxiv.org/abs/2505.07728)|**[link](https://factored-data-scaling.github.io)**|
+|**2025-05-12**|**GelFusion: Enhancing Robotic Manipulation under Visual Constraints via Visuotactile Fusion**|机构待确认|[2505.07455](http://arxiv.org/abs/2505.07455)|null|
+|**2025-05-12**|**ReinboT: Amplifying Robot Visual-Language Manipulation with Reinforcement Learning**|机构待确认|[2505.07395](http://arxiv.org/abs/2505.07395)|null|
+|**2025-05-11**|**X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real**|机构待确认|[2505.07096](http://arxiv.org/abs/2505.07096)|null|
 |**2025-05-11**|**YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework from Perception to Action**|机构待确认|[2505.06923](http://arxiv.org/abs/2505.06923)|null|
 |**2025-05-10**|**JaxRobotarium: Training and Deploying Multi-Robot Policies in 10 Minutes**|机构待确认|[2505.06771](http://arxiv.org/abs/2505.06771)|**[link](https://github.com/GT-STAR-Lab/JaxRobotarium)**|
 |**2025-05-10**|**Learned IMU Bias Prediction for Invariant Visual Inertial Odometry**|机构待确认|[2505.06748](http://arxiv.org/abs/2505.06748)|null|
@@ -78,16 +84,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-01**|**Optimal Interactive Learning on the Job via Facility Location Planning**|机构待确认|[2505.00490](http://arxiv.org/abs/2505.00490)|null|
 |**2025-04-30**|**LLM-based Interactive Imitation Learning for Robotic Manipulation**|机构待确认|[2504.21769](http://arxiv.org/abs/2504.21769)|**[link](https://github.com/Tubicor/LLM-iTeach)**|
 |**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|机构待确认|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
-|**2025-04-30**|**Provably-Safe, Online System Identification**|机构待确认|[2504.21486](http://arxiv.org/abs/2504.21486)|null|
-|**2025-04-29**|**TesserAct: Learning 4D Embodied World Models**|机构待确认|[2504.20995](http://arxiv.org/abs/2504.20995)|**[link](https://tesseractworld.github.io/)**|
-|**2025-04-29**|**XPG-RL: Reinforcement Learning with Explainable Priority Guidance for Efficiency-Boosted Mechanical Search**|机构待确认|[2504.20969](http://arxiv.org/abs/2504.20969)|null|
-|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|机构待确认|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
-|**2025-04-29**|**SPARK Hand: Scooping-Pinching Adaptive Robotic Hand with Kempe Mechanism for Vertical Passive Grasp in Environmental Constraints**|机构待确认|[2504.20506](http://arxiv.org/abs/2504.20506)|null|
-|**2025-04-28**|**UTTG_ A Universal Teleoperation Approach via Online Trajectory Generation**|机构待确认|[2504.19736](http://arxiv.org/abs/2504.19736)|**[link](https://github.com/IRMV-Manipulation-Group/UTTG)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 81 / 84 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 81 / 84 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>

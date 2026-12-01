@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-07**|**Unified modality separation: A vision-language framework for unsupervised domain adaptation**|机构待确认|[2508.04987](http://arxiv.org/abs/2508.04987)|null|
+|**2025-08-07**|**Accelerating Conditional Prompt Learning via Masked Image Modeling for Vision-Language Models**|机构待确认|[2508.04942](http://arxiv.org/abs/2508.04942)|null|
+|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|机构待确认|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
+|**2025-08-06**|**Automated Bug Frame Retrieval from Gameplay Videos Using Vision-Language Models**|机构待确认|[2508.04895](http://arxiv.org/abs/2508.04895)|null|
+|**2025-08-06**|**Dual-Stream Attention with Multi-Modal Queries for Object Detection in Transportation Applications**|机构待确认|[2508.04868](http://arxiv.org/abs/2508.04868)|**[link](https://github.com/DET-LIP/DAMM}{GitHub)**|
+|**2025-08-01**|**MMRAG-DocQA: A Multi-Modal Retrieval-Augmented Generation Method for Document Question-Answering with Hierarchical Index and Multi-Granularity Retrieval**|机构待确认|[2508.00579](http://arxiv.org/abs/2508.00579)|null|
+|**2025-08-01**|**Training-Free Class Purification for Open-Vocabulary Semantic Segmentation**|机构待确认|[2508.00557](http://arxiv.org/abs/2508.00557)|null|
+|**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|机构待确认|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
+|**2025-08-01**|**Your other Left! Vision-Language Models Fail to Identify Relative Positions in Medical Images**|机构待确认|[2508.00549](http://arxiv.org/abs/2508.00549)|null|
+|**2025-08-01**|**EFlat-LoRA: Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond**|机构待确认|[2508.00522](http://arxiv.org/abs/2508.00522)|null|
+|**2025-08-01**|**When Vision-Language Model (VLM) Meets Beam Prediction: A Multimodal Contrastive Learning Framework**|机构待确认|[2508.00456](http://arxiv.org/abs/2508.00456)|null|
+|**2025-08-01**|**CLIPTime: Time-Aware Multimodal Representation Learning from Images and Text**|机构待确认|[2508.00447](http://arxiv.org/abs/2508.00447)|null|
+|**2025-08-01**|**AutoDebias: Automated Framework for Debiasing Text-to-Image Models**|机构待确认|[2508.00445](http://arxiv.org/abs/2508.00445)|null|
 |**2025-08-01**|**Sari Sandbox: A Virtual Retail Store Environment for Embodied AI Agents**|机构待确认|[2508.00400](http://arxiv.org/abs/2508.00400)|**[link](https://github.com/upeee/sari-sandbox-env)**|
 |**2025-08-01**|**iSafetyBench: A video-language benchmark for safety in industrial environment**|机构待确认|[2508.00399](http://arxiv.org/abs/2508.00399)|**[link](https://github.com/iSafetyBench/data)**|
 |**2025-08-01**|**Decouple before Align: Visual Disentanglement Enhances Prompt Tuning**|机构待确认|[2508.00395](http://arxiv.org/abs/2508.00395)|**[link](https://github.com/Ferenas/DAPT)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-07-21**|**HOLa: Zero-Shot HOI Detection with Low-Rank Decomposed VLM Feature Adaptation**|机构待确认|[2507.15542](http://arxiv.org/abs/2507.15542)|**[link](https://github.com/ChelsieLei/HOLa)**|
 |**2025-07-21**|**Chart-R1: Chain-of-Thought Supervision and Reinforcement for Advanced Chart Reasoner**|机构待确认|[2507.15509](http://arxiv.org/abs/2507.15509)|null|
 |**2025-07-21**|**One Last Attention for Your Vision-Language Model**|机构待确认|[2507.15480](http://arxiv.org/abs/2507.15480)|**[link](https://github.com/khufia/RAda/tree/main}{github.com/khufia/RAda)**|
-|**2025-07-21**|**EgoPrune: Efficient Token Pruning for Egomotion Video Reasoning in Embodied Agent**|机构待确认|[2507.15428](http://arxiv.org/abs/2507.15428)|null|
-|**2025-07-21**|**In-context Learning of Vision Language Models for Detection of Physical and Digital Attacks against Face Recognition Systems**|机构待确认|[2507.15285](http://arxiv.org/abs/2507.15285)|null|
-|**2025-07-21**|**VLM-UDMC: VLM-Enhanced Unified Decision-Making and Motion Control for Urban Autonomous Driving**|机构待确认|[2507.15266](http://arxiv.org/abs/2507.15266)|**[link](https://github.com/henryhcliu/vlmudmc.git)**|
-|**2025-07-20**|**Survey of GenAI for Automotive Software Development: From Requirements to Executable Code**|机构待确认|[2507.15025](http://arxiv.org/abs/2507.15025)|null|
-|**2025-07-20**|**Hierarchical Cross-modal Prompt Learning for Vision-Language Models**|机构待确认|[2507.14976](http://arxiv.org/abs/2507.14976)|**[link](https://github.com/zzeoZheng/HiCroPL)**|
-|**2025-07-20**|**FinChart-Bench: Benchmarking Financial Chart Comprehension in Vision-Language Models**|机构待确认|[2507.14823](http://arxiv.org/abs/2507.14823)|null|
-|**2025-07-19**|**IRGPT: Understanding Real-world Infrared Image with Bi-cross-modal Curriculum on Large-scale Benchmark**|机构待确认|[2507.14449](http://arxiv.org/abs/2507.14449)|null|
-|**2025-07-18**|**CLIPTTA: Robust Contrastive Vision-Language Test-Time Adaptation**|机构待确认|[2507.14312](http://arxiv.org/abs/2507.14312)|null|
-|**2025-07-18**|**In-Depth and In-Breadth: Pre-training Multimodal Language Models Customized for Comprehensive Chart Understanding**|机构待确认|[2507.14298](http://arxiv.org/abs/2507.14298)|null|
-|**2025-07-18**|**VLA-Mark: A cross modal watermark for large vision-language alignment model**|机构待确认|[2507.14067](http://arxiv.org/abs/2507.14067)|null|
-|**2025-07-18**|**EdgeVLA: Efficient Vision-Language-Action Models**|机构待确认|[2507.14049](http://arxiv.org/abs/2507.14049)|**[link](https://github.com/kscalelabs/evla)**|
-|**2025-07-18**|**Moodifier: MLLM-Enhanced Emotion-Driven Image Editing**|机构待确认|[2507.14024](http://arxiv.org/abs/2507.14024)|null|
-|**2025-07-18**|**When Seeing Overrides Knowing: Disentangling Knowledge Conflicts in Vision-Language Models**|机构待确认|[2507.13868](http://arxiv.org/abs/2507.13868)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>

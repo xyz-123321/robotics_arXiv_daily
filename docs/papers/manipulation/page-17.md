@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 17 / 84 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 17 / 84 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-20**|**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**|机构待确认|[2609.23614](http://arxiv.org/abs/2609.23614)|null|
+|**2026-09-20**|**AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation**|机构待确认|[2609.23578](http://arxiv.org/abs/2609.23578)|null|
+|**2026-09-20**|**G6D: Geometric Learning-Free RGB-D 6D Pose Solver for Robotic Manipulation**|机构待确认|[2609.23566](http://arxiv.org/abs/2609.23566)|**[link](https://ai4control.github.io/G6D-Project-Page)**|
+|**2026-09-20**|**Stability-Aware Imitation Learning from Model Predictive Control for Autonomous Vehicle Lateral Control: Exact Q-Loss and a Novel Training Procedure**|机构待确认|[2609.23506](http://arxiv.org/abs/2609.23506)|null|
+|**2026-09-20**|**Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations**|机构待确认|[2609.23486](http://arxiv.org/abs/2609.23486)|null|
+|**2026-09-20**|**BiRoAD: Learning Shared and Role-Adaptive Representations for Bimanual Manipulation**|机构待确认|[2609.23445](http://arxiv.org/abs/2609.23445)|null|
 |**2026-09-20**|**HEARTH: An Object-Centric RGB-Thermal-3D Dataset for Temperature-Aware Robot Manipulation**|机构待确认|[2609.23418](http://arxiv.org/abs/2609.23418)|null|
 |**2026-09-19**|**Robot World Models Are Not Invariant to How the Actions Are Written**|机构待确认|[2609.23252](http://arxiv.org/abs/2609.23252)|null|
 |**2026-09-18**|**SeeQ: Training Generalist Value Functions for Long-Horizon Robotic Manipulation**|机构待确认|[2609.22085](http://arxiv.org/abs/2609.22085)|**[link](https://saksham002.github.io/seeq/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-17**|**Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation**|机构待确认|[2609.19137](http://arxiv.org/abs/2609.19137)|null|
 |**2026-09-16**|**Track, Articulate, Act: Generating Articulation from Casual Human Videos**|机构待确认|[2609.19119](http://arxiv.org/abs/2609.19119)|null|
 |**2026-09-16**|**Asymptotically Optimal Multi-Robot Task and Motion Planning**|机构待确认|[2609.18813](http://arxiv.org/abs/2609.18813)|null|
-|**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|机构待确认|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
-|**2026-09-16**|**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**|机构待确认|[2609.18620](http://arxiv.org/abs/2609.18620)|**[link](https://can-lee.github.io/deformsmith-web/)**|
-|**2026-09-16**|**Nonlinear parameter-varying embeddings for nonlinear state estimation with application to a two-link robot manipulator**|机构待确认|[2609.18603](http://arxiv.org/abs/2609.18603)|null|
-|**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|机构待确认|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
-|**2026-09-16**|**InterMASH: A Unified Geometric Representation for Grasp Synthesis**|机构待确认|[2609.18504](http://arxiv.org/abs/2609.18504)|**[link](https://inter-mash.github.io/)**|
-|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|机构待确认|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 17 / 84 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 17 / 84 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

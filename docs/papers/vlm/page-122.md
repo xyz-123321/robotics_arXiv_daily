@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 122 / 131 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 122 / 131 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-121.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-26**|**Seeing is Believing, but How Much? A Comprehensive Analysis of Verbalized Calibration in Vision-Language Models**|机构待确认|[2505.20236](http://arxiv.org/abs/2505.20236)|null|
+|**2025-05-26**|**Agentic 3D Scene Generation with Spatially Contextualized VLMs**|机构待确认|[2505.20129](http://arxiv.org/abs/2505.20129)|**[link](https://spatctxvlm.github.io/project_page/)**|
+|**2025-05-26**|**MEBench: A Novel Benchmark for Understanding Mutual Exclusivity Bias in Vision-Language Models**|机构待确认|[2505.20122](http://arxiv.org/abs/2505.20122)|null|
+|**2025-05-27**|**EmoNet-Face: An Expert-Annotated Benchmark for Synthetic Emotion Recognition**|机构待确认|[2505.20033](http://arxiv.org/abs/2505.20033)|null|
+|**2025-05-26**|**ViTaPEs: Visuotactile Position Encodings for Cross-Modal Alignment in Multimodal Transformers**|机构待确认|[2505.20032](http://arxiv.org/abs/2505.20032)|null|
+|**2025-05-26**|**Decomposing Complex Visual Comprehension into Atomic Visual Skills for Vision Language Models**|机构待确认|[2505.20021](http://arxiv.org/abs/2505.20021)|null|
+|**2025-05-26**|**Can Visual Encoder Learn to See Arrows?**|机构待确认|[2505.19944](http://arxiv.org/abs/2505.19944)|null|
+|**2025-05-26**|**Attention! You Vision Language Model Could Be Maliciously Manipulated**|机构待确认|[2505.19911](http://arxiv.org/abs/2505.19911)|**[link](https://github.com/Trustworthy-AI-Group/VMA)**|
+|**2025-05-26**|**Underwater Diffusion Attention Network with Contrastive Language-Image Joint Learning for Underwater Image Enhancement**|机构待确认|[2505.19895](http://arxiv.org/abs/2505.19895)|null|
+|**2025-05-26**|**One Surrogate to Fool Them All: Universal, Transferable, and Targeted Adversarial Attacks with CLIP**|机构待确认|[2505.19840](http://arxiv.org/abs/2505.19840)|null|
+|**2025-05-26**|**TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning**|机构待确认|[2505.19769](http://arxiv.org/abs/2505.19769)|null|
+|**2025-05-26**|**Modeling Beyond MOS: Quality Assessment Models Must Integrate Context, Reasoning, and Multimodality**|机构待确认|[2505.19696](http://arxiv.org/abs/2505.19696)|null|
+|**2025-05-26**|**Grounding Language with Vision: A Conditional Mutual Information Calibrated Decoding Strategy for Reducing Hallucinations in LVLMs**|机构待确认|[2505.19678](http://arxiv.org/abs/2505.19678)|null|
 |**2025-05-26**|**JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models**|机构待确认|[2505.19610](http://arxiv.org/abs/2505.19610)|null|
 |**2025-05-26**|**What You Perceive Is What You Conceive: A Cognition-Inspired Framework for Open Vocabulary Image Segmentation**|机构待确认|[2505.19569](http://arxiv.org/abs/2505.19569)|null|
 |**2025-05-26**|**FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models**|机构待确认|[2505.19536](http://arxiv.org/abs/2505.19536)|**[link](https://github.com/TungChintao/FlowCut)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-22**|**Single Domain Generalization for Few-Shot Counting via Universal Representation Matching**|机构待确认|[2505.16778](http://arxiv.org/abs/2505.16778)|**[link](https://github.com/jbr97/urm)**|
 |**2025-05-22**|**IFEval-Audio: Benchmarking Instruction-Following Capability in Audio-based Large Language Models**|机构待确认|[2505.16774](http://arxiv.org/abs/2505.16774)|**[link](https://github.com/audiollms/audiobench)**|
 |**2025-05-22**|**Self-Rewarding Large Vision-Language Models for Optimizing Prompts in Text-to-Image Generation**|机构待确认|[2505.16763](http://arxiv.org/abs/2505.16763)|null|
-|**2025-05-22**|**SD-MAD: Sign-Driven Few-shot Multi-Anomaly Detection in Medical Images**|机构待确认|[2505.16659](http://arxiv.org/abs/2505.16659)|null|
-|**2025-05-22**|**Point, Detect, Count: Multi-Task Medical Image Understanding with Instruction-Tuned Vision-Language Models**|机构待确认|[2505.16647](http://arxiv.org/abs/2505.16647)|**[link](https://github.com/simula/PointDetectCount)**|
-|**2025-05-22**|**MEgoHand: Multimodal Egocentric Hand-Object Interaction Motion Generation**|机构待确认|[2505.16602](http://arxiv.org/abs/2505.16602)|null|
-|**2025-05-22**|**ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models**|机构待确认|[2505.16517](http://arxiv.org/abs/2505.16517)|null|
-|**2025-05-22**|**Implicit Jailbreak Attacks via Cross-Modal Information Concealment on Vision-Language Models**|机构待确认|[2505.16446](http://arxiv.org/abs/2505.16446)|null|
-|**2025-05-22**|**Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Large Vision-Language Models**|机构待确认|[2505.16416](http://arxiv.org/abs/2505.16416)|**[link](https://github.com/lose4578/circlerope)**|
-|**2025-05-22**|**Mitigating Hallucinations in Vision-Language Models through Image-Guided Head Suppression**|机构待确认|[2505.16411](http://arxiv.org/abs/2505.16411)|**[link](https://github.com/yueche77/spin)**|
-|**2025-05-22**|**VL-SAFE: Vision-Language Guided Safety-Aware Reinforcement Learning with World Models for Autonomous Driving**|机构待确认|[2505.16377](http://arxiv.org/abs/2505.16377)|null|
-|**2025-05-22**|**MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing**|机构待确认|[2505.16279](http://arxiv.org/abs/2505.16279)|null|
-|**2025-05-22**|**When VLMs Meet Image Classification: Test Sets Renovation via Missing Label Identification**|机构待确认|[2505.16149](http://arxiv.org/abs/2505.16149)|null|
-|**2025-05-22**|**Steering LVLMs via Sparse Autoencoder for Hallucination Mitigation**|机构待确认|[2505.16146](http://arxiv.org/abs/2505.16146)|**[link](https://github.com/huazhenglin2003/SSL)**|
-|**2025-05-21**|**InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition**|机构待确认|[2505.15818](http://arxiv.org/abs/2505.15818)|null|
-|**2025-05-21**|**From Grounding to Manipulation: Case Studies of Foundation Model Integration in Embodied Robotic Systems**|机构待确认|[2505.15685](http://arxiv.org/abs/2505.15685)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 122 / 131 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 122 / 131 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-121.html" rel="prev">上一页</a>

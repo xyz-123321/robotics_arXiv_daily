@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 49 / 51 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 49 / 51 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -33,6 +33,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-23**|**LaViPlan : Language-Guided Visual Path Planning with RLVR**|机构待确认|[2507.12911](http://arxiv.org/abs/2507.12911)|null|
+|**2025-07-17**|**AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation**|机构待确认|[2507.12768](http://arxiv.org/abs/2507.12768)|null|
+|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|机构待确认|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
+|**2025-07-14**|**Vision Language Action Models in Robotic Manipulation: A Systematic Review**|机构待确认|[2507.10672](http://arxiv.org/abs/2507.10672)|null|
+|**2025-07-12**|**Tactile-VLA: Unlocking Vision-Language-Action Model's Physical Knowledge for Tactile Generalization**|机构待确认|[2507.09160](http://arxiv.org/abs/2507.09160)|null|
+|**2025-07-09**|**3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds**|机构待确认|[2507.06484](http://arxiv.org/abs/2507.06484)|**[link](https://ai.stanford.edu/~sunfanyun/3d-generalist/)**|
+|**2025-07-07**|**NavigScene: Bridging Local Perception and Global Navigation for Beyond-Visual-Range Autonomous Driving**|机构待确认|[2507.05227](http://arxiv.org/abs/2507.05227)|null|
 |**2025-10-06**|**VOTE: Vision-Language-Action Optimization with Trajectory Ensemble Voting**|机构待确认|[2507.05116](http://arxiv.org/abs/2507.05116)|**[link](https://github.com/LukeLIN-web/VOTE)**|
 |**2025-07-17**|**DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge**|机构待确认|[2507.04447](http://arxiv.org/abs/2507.04447)|null|
 |**2025-07-06**|**Hijacking JARVIS: Benchmarking Mobile GUI Agents against Unprivileged Third Parties**|机构待确认|[2507.04227](http://arxiv.org/abs/2507.04227)|null|
@@ -76,17 +83,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-14**|**Agentic Surgical AI: Surgeon Style Fingerprinting and Privacy Risk Quantification via Discrete Diffusion in a Vision-Language-Action Framework**|机构待确认|[2506.08185](http://arxiv.org/abs/2506.08185)|**[link](https://github.com/huixin-zhan-ai/surgeon_style_fingerprinting)**|
 |**2025-06-09**|**BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models**|机构待确认|[2506.07961](http://arxiv.org/abs/2506.07961)|null|
 |**2025-06-09**|**Fast ECoT: Efficient Embodied Chain-of-Thought via Thoughts Reuse**|机构待确认|[2506.07639](http://arxiv.org/abs/2506.07639)|null|
-|**2025-06-09**|**BitVLA: 1-bit Vision-Language-Action Models for Robotics Manipulation**|机构待确认|[2506.07530](http://arxiv.org/abs/2506.07530)|**[link](https://github.com/ustcwhy/bitvla)**|
-|**2025-06-09**|**Real-Time Execution of Action Chunking Flow Policies**|机构待确认|[2506.07339](http://arxiv.org/abs/2506.07339)|null|
-|**2025-06-12**|**Robotic Policy Learning via Human-assisted Action Preference Optimization**|机构待确认|[2506.07127](http://arxiv.org/abs/2506.07127)|**[link](https://github.com/GeWu-Lab/Action-Preference-Optimization)**|
-|**2025-06-07**|**RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation**|机构待确认|[2506.06677](http://arxiv.org/abs/2506.06677)|null|
-|**2025-06-06**|**MapleGrasp: Mask-guided Feature Pooling for Language-driven Efficient Robotic Grasping**|机构待确认|[2506.06535](http://arxiv.org/abs/2506.06535)|null|
-|**2025-06-06**|**DriveAction: A Benchmark for Exploring Human-like Driving Decisions in VLA Models**|机构待确认|[2506.05667](http://arxiv.org/abs/2506.05667)|**[link](https://huggingface.co/datasets/LiAuto-DriveAction/drive-action)**|
-|**2025-06-04**|**SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models**|机构待确认|[2506.03574](http://arxiv.org/abs/2506.03574)|**[link](https://switchvla.github.io)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 49 / 51 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 49 / 51 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>

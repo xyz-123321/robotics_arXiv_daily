@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 721 篇 · 第 4 / 15 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 4 / 15 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-11**|**Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics**|机构待确认|[2610.15769](http://arxiv.org/abs/2610.15769)|**[link](https://hand2robot.github.io/)**|
+|**2026-10-10**|**DexCast: Learning Real-World Dexterous Control from Human Videos**|机构待确认|[2610.14691](http://arxiv.org/abs/2610.14691)|null|
 |**2026-10-09**|**OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting**|机构待确认|[2610.14379](http://arxiv.org/abs/2610.14379)|**[link](https://multiplylabs.github.io/oath/)**|
 |**2026-10-12**|**AutoBio+: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories**|机构待确认|[2610.13643](http://arxiv.org/abs/2610.13643)|null|
 |**2026-10-12**|**Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models**|机构待确认|[2610.13212](http://arxiv.org/abs/2610.13212)|null|
@@ -82,12 +84,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-29**|**FINGR: Learning Dexterous Hand Control for Real-World Rubik's Cube Solving**|机构待确认|[2609.33973](http://arxiv.org/abs/2609.33973)|null|
 |**2026-09-27**|**DexTaG: Tactile-as-Guidance in Reinforcement Learning for Dexterous Manipulation**|机构待确认|[2609.33882](http://arxiv.org/abs/2609.33882)|null|
 |**2026-09-27**|**FoLD: Force-Informed Learning for Dexterous Articulated Object Manipulation**|机构待确认|[2609.33551](http://arxiv.org/abs/2609.33551)|**[link](https://gghgghgghgg.github.io/FoLD-project-page/)**|
-|**2026-09-27**|**Evolving Dexterous Robots from Scratch**|机构待确认|[2609.33101](http://arxiv.org/abs/2609.33101)|null|
-|**2026-09-25**|**Grasp2Twist: Learning Bimanual Dexterous Jar Opening by Reinforcement Learning**|机构待确认|[2609.32064](http://arxiv.org/abs/2609.32064)|null|
 
 </div>
 
-<p class="page-summary">共 721 篇 · 第 4 / 15 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 4 / 15 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

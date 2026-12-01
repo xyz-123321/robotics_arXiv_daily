@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-125.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-08**|**Split Matching for Inductive Zero-shot Semantic Segmentation**|机构待确认|[2505.05023](http://arxiv.org/abs/2505.05023)|null|
+|**2025-05-08**|**LVLM-MPC Collaboration for Autonomous Driving: A Safety-Aware and Task-Scalable Control Architecture**|机构待确认|[2505.04980](http://arxiv.org/abs/2505.04980)|null|
+|**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|机构待确认|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
+|**2025-05-07**|**"I Can See Forever!": Evaluating Real-time VideoLLMs for Assisting Individuals with Visual Impairments**|机构待确认|[2505.04488](http://arxiv.org/abs/2505.04488)|null|
+|**2025-05-07**|**DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception**|机构待确认|[2505.04410](http://arxiv.org/abs/2505.04410)|**[link](https://github.com/xiaomoguhz/declip)**|
+|**2025-05-07**|**CM1 -- A Dataset for Evaluating Few-Shot Information Extraction with Large Vision Language Models**|机构待确认|[2505.04214](http://arxiv.org/abs/2505.04214)|null|
+|**2025-05-07**|**R^3-VQA: "Read the Room" by Video Social Reasoning**|机构待确认|[2505.04147](http://arxiv.org/abs/2505.04147)|null|
+|**2025-05-06**|**X-Reasoner: Towards Generalizable Reasoning Across Modalities and Domains**|机构待确认|[2505.03981](http://arxiv.org/abs/2505.03981)|null|
+|**2025-05-06**|**Fill the Gap: Quantifying and Reducing the Modality Gap in Image-Text Representation Learning**|机构待确认|[2505.03703](http://arxiv.org/abs/2505.03703)|null|
+|**2025-05-06**|**Distribution-Conditional Generation: From Class Distribution to Creative Generation**|机构待确认|[2505.03667](http://arxiv.org/abs/2505.03667)|null|
+|**2025-05-06**|**Learning Unknown Spoof Prompts for Generalized Face Anti-Spoofing Using Only Real Face Images**|机构待确认|[2505.03611](http://arxiv.org/abs/2505.03611)|null|
+|**2025-05-06**|**Learning Knowledge-based Prompts for Robust 3D Mask Presentation Attack Detection**|机构待确认|[2505.03610](http://arxiv.org/abs/2505.03610)|null|
+|**2025-05-06**|**Mitigating Image Captioning Hallucinations in Vision-Language Models**|机构待确认|[2505.03420](http://arxiv.org/abs/2505.03420)|null|
 |**2025-05-07**|**Enhancing Target-unspecific Tasks through a Features Matrix**|机构待确认|[2505.03414](http://arxiv.org/abs/2505.03414)|null|
 |**2025-05-06**|**Reducing Annotation Burden in Physical Activity Research Using Vision-Language Models**|机构待确认|[2505.03374](http://arxiv.org/abs/2505.03374)|null|
 |**2025-05-06**|**A Vision-Language Model for Focal Liver Lesion Classification**|机构待确认|[2505.03350](http://arxiv.org/abs/2505.03350)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-01**|**AdCare-VLM: Leveraging Large Vision Language Model (LVLM) to Monitor Long-Term Medication Adherence and Care**|机构待确认|[2505.00275](http://arxiv.org/abs/2505.00275)|null|
 |**2025-04-30**|**V3LMA: Visual 3D-enhanced Language Model for Autonomous Driving**|机构待确认|[2505.00156](http://arxiv.org/abs/2505.00156)|null|
 |**2025-04-30**|**Detecting and Mitigating Hateful Content in Multimodal Memes with Vision-Language Models**|机构待确认|[2505.00150](http://arxiv.org/abs/2505.00150)|null|
-|**2025-04-30**|**Investigating Zero-Shot Diagnostic Pathology in Vision-Language Models with Efficient Prompt Design**|机构待确认|[2505.00134](http://arxiv.org/abs/2505.00134)|null|
-|**2025-04-30**|**Early Exit and Multi Stage Knowledge Distillation in VLMs for Video Summarization**|机构待确认|[2504.21831](http://arxiv.org/abs/2504.21831)|null|
-|**2025-04-30**|**Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models**|机构待确认|[2504.21559](http://arxiv.org/abs/2504.21559)|null|
-|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|机构待确认|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
-|**2025-04-30**|**Vision-Language Model-Based Semantic-Guided Imaging Biomarker for Early Lung Cancer Detection**|机构待确认|[2504.21344](http://arxiv.org/abs/2504.21344)|**[link](https://github.com/luotingzhuang/CLIP_nodule)**|
-|**2025-04-29**|**MemeBLIP2: A novel lightweight multimodal system to detect harmful memes**|机构待确认|[2504.21226](http://arxiv.org/abs/2504.21226)|null|
-|**2025-04-29**|**GLIP-OOD: Zero-Shot Graph OOD Detection with Foundation Model**|机构待确认|[2504.21186](http://arxiv.org/abs/2504.21186)|null|
-|**2025-04-29**|**Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization**|机构待确认|[2504.21063](http://arxiv.org/abs/2504.21063)|**[link](https://github.com/GongShuai8210/TRIP)**|
-|**2025-04-29**|**Real-Time Wayfinding Assistant for Blind and Low-Vision Users**|机构待确认|[2504.20976](http://arxiv.org/abs/2504.20976)|null|
-|**2025-04-29**|**FedMVP: Federated Multi-modal Visual Prompt Tuning for Vision-Language Models**|机构待确认|[2504.20860](http://arxiv.org/abs/2504.20860)|**[link](https://github.com/mainaksingha01/FedMVP)**|
-|**2025-04-29**|**In-Context Edit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer**|机构待确认|[2504.20690](http://arxiv.org/abs/2504.20690)|**[link](https://github.com/River-Zhang/ICEdit)**|
-|**2025-04-29**|**SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data**|机构待确认|[2504.20648](http://arxiv.org/abs/2504.20648)|null|
-|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|机构待确认|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-125.html" rel="prev">上一页</a>

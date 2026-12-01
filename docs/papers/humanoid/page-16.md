@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 16 / 18 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 16 / 18 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -33,6 +33,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-30**|**Mechanical Intelligence-Aware Curriculum Reinforcement Learning for Humanoids with Parallel Actuation**|机构待确认|[2507.00273](http://arxiv.org/abs/2507.00273)|**[link](https://github.com/alvister88/og_bruce)**|
+|**2025-07-02**|**DexH2R: A Benchmark for Dynamic Dexterous Grasping in Human-to-Robot Handover**|机构待确认|[2506.23152](http://arxiv.org/abs/2506.23152)|**[link](https://dexh2r.github.io/)**|
+|**2025-06-29**|**Learning Motion Skills with Adaptive Assistive Curriculum Force in Humanoid Robots**|机构待确认|[2506.23125](http://arxiv.org/abs/2506.23125)|null|
 |**2025-07-10**|**Hierarchical Vision-Language Planning for Multi-Step Humanoid Manipulation**|机构待确认|[2506.22827](http://arxiv.org/abs/2506.22827)|null|
 |**2025-06-20**|**Unsupervised Discovery of Behavioral Primitives from Sensorimotor Dynamic Functional Connectivity**|机构待确认|[2506.22473](http://arxiv.org/abs/2506.22473)|null|
 |**2025-07-14**|**Ark: An Open-source Python-based Framework for Robot Learning**|机构待确认|[2506.21628](http://arxiv.org/abs/2506.21628)|null|
@@ -80,13 +83,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-25**|**Towards Humanoid Robot Autonomy: A Dynamic Architecture Integrating Continuous thought Machines (CTM) and Model Context Protocol (MCP)**|机构待确认|[2505.19339](http://arxiv.org/abs/2505.19339)|**[link](https://github.com/brucewang123456789/GeniusTrail)**|
 |**2025-05-25**|**Staircase Recognition and Location Based on Polarization Vision**|机构待确认|[2505.19026](http://arxiv.org/abs/2505.19026)|null|
 |**2025-05-23**|**DanceTogether! Identity-Preserving Multi-Person Interactive Video Generation**|机构待确认|[2505.18078](http://arxiv.org/abs/2505.18078)|**[link](https://DanceTog.github.io/)**|
-|**2025-08-11**|**Unified Multi-Rate Model Predictive Control for a Jet-Powered Humanoid Robot**|机构待确认|[2505.16478](http://arxiv.org/abs/2505.16478)|null|
-|**2025-05-19**|**TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion**|机构待确认|[2505.13549](http://arxiv.org/abs/2505.13549)|null|
-|**2025-05-19**|**DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories**|机构待确认|[2505.12705](http://arxiv.org/abs/2505.12705)|**[link](https://github.com/NVIDIA/GR00T-Dreams)**|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 16 / 18 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 16 / 18 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

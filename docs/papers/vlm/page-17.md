@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-23**|**MEVL-STP: Multi-Encoder and Vision Language Model for Arbitrarily Shaped Scene Text Spotting**|机构待确认|[2609.28857](http://arxiv.org/abs/2609.28857)|**[link](https://github.com/doubleblind-afk/MEVL-STP)**|
+|**2026-09-23**|**Looks the Same, Answers Differently: Flip-Direction Steering for Robust Vision-Language Reasoning**|机构待确认|[2609.28851](http://arxiv.org/abs/2609.28851)|null|
+|**2026-09-23**|**CinematicVQA: Benchmarking Film-Grammar Reasoning in Large Vision-Language Models**|机构待确认|[2609.28813](http://arxiv.org/abs/2609.28813)|null|
+|**2026-09-23**|**AnchorReasoning: A Visual Grounding and Causal Reasoning Dataset in Long-Tail Autonomous Driving Scenarios**|机构待确认|[2609.28366](http://arxiv.org/abs/2609.28366)|null|
+|**2026-09-23**|**TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning**|机构待确认|[2609.28314](http://arxiv.org/abs/2609.28314)|**[link](https://prpl-group.com/tandem/.)**|
+|**2026-09-23**|**A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing**|机构待确认|[2609.28230](http://arxiv.org/abs/2609.28230)|**[link](https://github.com/wokaikaixinxin/ai4rs)**|
+|**2026-09-23**|**VLMs Can Describe, But Not Measure: Object-Centric Scene Understanding for Robotic Manipulation**|机构待确认|[2609.28184](http://arxiv.org/abs/2609.28184)|null|
+|**2026-09-23**|**Prompt, Probe, Train, or Annotate? Single-camera sports video understanding in amateur settings**|机构待确认|[2609.28049](http://arxiv.org/abs/2609.28049)|null|
+|**2026-09-23**|**FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology**|机构待确认|[2609.27710](http://arxiv.org/abs/2609.27710)|null|
+|**2026-09-23**|**Gender Bias in Vision-Language In-Context Learning**|机构待确认|[2609.27682](http://arxiv.org/abs/2609.27682)|null|
+|**2026-09-23**|**NV-Reason-CT: 3D Visual Language Model for CT Analysis**|机构待确认|[2609.27511](http://arxiv.org/abs/2609.27511)|null|
+|**2026-09-23**|**Beyond Balanced Accuracy: A Resolution and Parity-Controlled Benchmark for Vision-Language and Vision-Only Defect Assessment in UAV Power-Line Inspection**|机构待确认|[2609.27457](http://arxiv.org/abs/2609.27457)|null|
+|**2026-09-23**|**What Looks Like a Capability Limit in Vision-Language Models Is a Readout Limit**|机构待确认|[2609.27408](http://arxiv.org/abs/2609.27408)|null|
 |**2026-09-23**|**PRISM-VLM: A Multi-Axis Discriminative Benchmark for Compact Vision-Language Models**|机构待确认|[2609.27395](http://arxiv.org/abs/2609.27395)|null|
 |**2026-09-23**|**Can Vision-Language Models Analyze Human-Centered Video? Mapping Model Capabilities and Human-AI Collaborative Workflows**|机构待确认|[2609.27327](http://arxiv.org/abs/2609.27327)|null|
 |**2026-09-23**|**What Converges in the Platonic Representation Hypothesis? Structure over Geometry**|机构待确认|[2609.27252](http://arxiv.org/abs/2609.27252)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-21**|**WidgetVA: A Widget-Centric Framework and Benchmark for Agentic Visual Analytics**|机构待确认|[2609.24094](http://arxiv.org/abs/2609.24094)|**[link](https://github.com/Hiverwin/widgetva)**|
 |**2026-09-21**|**DocMIDE: Learning Multi-Hop Implicit Derivation in Visually Rich Documents**|机构待确认|[2609.24092](http://arxiv.org/abs/2609.24092)|null|
 |**2026-09-21**|**A paired synthetic construction-site image dataset for robust computer vision under adverse conditions**|机构待确认|[2609.24075](http://arxiv.org/abs/2609.24075)|null|
-|**2026-09-21**|**All-in-One Multilingual Scene Text Recognition with Script-aware Mixture-of-Experts**|机构待确认|[2609.24058](http://arxiv.org/abs/2609.24058)|**[link](https://github.com/YesianRohn/ScriptMoE)**|
-|**2026-09-21**|**RoboTalk: Learning Multi-Robot Communication and Coordination from Multimodal Demonstrations**|机构待确认|[2609.23997](http://arxiv.org/abs/2609.23997)|null|
-|**2026-09-20**|**Topology-Informed Visual Prompting For Vision Language Action Policies**|机构待确认|[2609.23944](http://arxiv.org/abs/2609.23944)|null|
-|**2026-09-20**|**Which Terrain Is Better? Preference Learning with VLM Prototypes for Off-Road Traversability Ranking**|机构待确认|[2609.23673](http://arxiv.org/abs/2609.23673)|null|
-|**2026-09-20**|**Reassessing Global Gradient-Norm Imbalance in BLIP Fine-Tuning Across Physical Domains**|机构待确认|[2609.23655](http://arxiv.org/abs/2609.23655)|null|
-|**2026-09-20**|**PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding**|机构待确认|[2609.23601](http://arxiv.org/abs/2609.23601)|null|
-|**2026-09-20**|**PETR: Prompt Ensembling with Training-free Routing for Vision-Language Models**|机构待确认|[2609.23600](http://arxiv.org/abs/2609.23600)|null|
-|**2026-09-20**|**Elevator-VIGS: Separating Elevator Motion from Robot Motion in Visual-Inertial Gaussian Splatting SLAM**|机构待确认|[2609.23491](http://arxiv.org/abs/2609.23491)|null|
-|**2026-09-18**|**MintAct: A Unified Visual Agent for Digital Environments**|机构待确认|[2609.22083](http://arxiv.org/abs/2609.22083)|null|
-|**2026-09-18**|**DiaVLo: Diagnosing Behaviours of Vision-Language Models**|机构待确认|[2609.22008](http://arxiv.org/abs/2609.22008)|null|
-|**2026-09-18**|**When Should a Failing Robot Ask? Initiating Corrective Human-Robot Dialogue from Audited Sensor Evidence**|机构待确认|[2609.21942](http://arxiv.org/abs/2609.21942)|null|
-|**2026-09-18**|**Benchmarking the Explanatory Quality of Open-Weight Vision-Language Models in Face Recognition**|机构待确认|[2609.21879](http://arxiv.org/abs/2609.21879)|null|
-|**2026-09-18**|**Touvigation: Embodied Adaptive Object Acquisition for Blind and Low-Vision Users in Unfamiliar Indoor Environments**|机构待确认|[2609.21828](http://arxiv.org/abs/2609.21828)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

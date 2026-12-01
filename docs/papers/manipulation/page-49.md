@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 49 / 84 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 49 / 84 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-06**|**Beyond the Majority: Long-tail Imitation Learning for Robotic Manipulation**|机构待确认|[2602.06512](http://arxiv.org/abs/2602.06512)|null|
+|**2026-02-06**|**World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy**|机构待确认|[2602.06508](http://arxiv.org/abs/2602.06508)|null|
+|**2026-02-06**|**Nipping the Drift in the Bud: Retrospective Rectification for Robust Vision-Language Navigation**|机构待确认|[2602.06356](http://arxiv.org/abs/2602.06356)|null|
+|**2026-02-06**|**A High-Fidelity Robotic Manipulator Teleoperation Framework for Human-Centered Augmented Reality Evaluation**|机构待确认|[2602.06273](http://arxiv.org/abs/2602.06273)|null|
+|**2026-02-05**|**TaSA: Two-Phased Deep Predictive Learning of Tactile Sensory Attenuation for Improving In-Grasp Manipulation**|机构待确认|[2602.05468](http://arxiv.org/abs/2602.05468)|null|
+|**2026-02-05**|**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**|机构待确认|[2602.05233](http://arxiv.org/abs/2602.05233)|null|
 |**2026-02-04**|**VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models**|机构待确认|[2602.05049](http://arxiv.org/abs/2602.05049)|**[link](https://vista-vla.github.io/)**|
 |**2026-02-04**|**CoWTracker: Tracking by Warping instead of Correlation**|机构待确认|[2602.04877](http://arxiv.org/abs/2602.04877)|null|
 |**2026-02-04**|**A Unified Complementarity-based Approach for Rigid-Body Manipulation and Motion Prediction**|机构待确认|[2602.04522](http://arxiv.org/abs/2602.04522)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-29**|**mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning**|机构待确认|[2601.22074](http://arxiv.org/abs/2601.22074)|**[link](https://github.com/mujocolab/mjlab)**|
 |**2026-01-30**|**PocketDP3: Efficient Pocket-Scale 3D Visuomotor Policy**|机构待确认|[2601.22018](http://arxiv.org/abs/2601.22018)|null|
 |**2026-01-29**|**Causal World Modeling for Robot Control**|机构待确认|[2601.21998](http://arxiv.org/abs/2601.21998)|**[link](https://technology.robbyant.com/lingbot-va)**|
-|**2026-01-29**|**MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts**|机构待确认|[2601.21971](http://arxiv.org/abs/2601.21971)|null|
-|**2026-01-29**|**Information Filtering via Variational Regularization for Robot Manipulation**|机构待确认|[2601.21926](http://arxiv.org/abs/2601.21926)|null|
-|**2026-01-29**|**When does predictive inverse dynamics outperform behavior cloning?**|机构待确认|[2601.21718](http://arxiv.org/abs/2601.21718)|null|
-|**2026-01-29**|**Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation**|机构待确认|[2601.21416](http://arxiv.org/abs/2601.21416)|null|
-|**2026-01-29**|**Towards Space-Based Environmentally-Adaptive Grasping**|机构待确认|[2601.21394](http://arxiv.org/abs/2601.21394)|null|
-|**2026-01-29**|**Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies**|机构待确认|[2601.21251](http://arxiv.org/abs/2601.21251)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 49 / 84 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 49 / 84 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>

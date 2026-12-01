@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 67 / 131 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 67 / 131 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-27**|**Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization**|机构待确认|[2602.24059](http://arxiv.org/abs/2602.24059)|null|
+|**2026-02-27**|**GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models**|机构待确认|[2602.24027](http://arxiv.org/abs/2602.24027)|null|
+|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|机构待确认|[2602.24014](http://arxiv.org/abs/2602.24014)|null|
+|**2026-02-27**|**CC-VQA: Conflict- and Correlation-Aware Method for Mitigating Knowledge Conflict in Knowledge-Based Visual Question Answering**|机构待确认|[2602.23952](http://arxiv.org/abs/2602.23952)|**[link](https://github.com/cqu-student/CC-VQA)**|
+|**2026-02-27**|**Open-Vocabulary Semantic Segmentation in Remote Sensing via Hierarchical Attention Masking and Model Composition**|机构待确认|[2602.23869](http://arxiv.org/abs/2602.23869)|null|
+|**2026-02-27**|**Human-Centered Multimodal Fusion for Sexism Detection in Memes with Eye-Tracking, Heart Rate, and EEG Signals**|机构待确认|[2602.23862](http://arxiv.org/abs/2602.23862)|null|
+|**2026-02-27**|**Footprint-Guided Exemplar-Free Continual Histopathology Report Generation**|机构待确认|[2602.23817](http://arxiv.org/abs/2602.23817)|null|
+|**2026-02-27**|**See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent**|机构待确认|[2602.23806](http://arxiv.org/abs/2602.23806)|null|
+|**2026-02-27**|**Shape vs. Context: Examining Human--AI Gaps in Ambiguous Japanese Character Recognition**|机构待确认|[2602.23746](http://arxiv.org/abs/2602.23746)|null|
+|**2026-02-27**|**Suppressing Prior-Comparison Hallucinations in Radiology Report Generation via Semantically Decoupled Latent Steering**|机构待确认|[2602.23676](http://arxiv.org/abs/2602.23676)|null|
+|**2026-02-27**|**ProtoDCS: Towards Robust and Efficient Open-Set Test-Time Adaptation for Vision-Language Models**|机构待确认|[2602.23653](http://arxiv.org/abs/2602.23653)|**[link](https://github.com/O-YangF/ProtoDCS)**|
+|**2026-02-27**|**3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection**|机构待确认|[2602.23652](http://arxiv.org/abs/2602.23652)|**[link](https://github.com/RomantiDr/MedMAP)**|
+|**2026-02-27**|**Pseudo Contrastive Learning for Diagram Comprehension in Multimodal Models**|机构待确认|[2602.23589](http://arxiv.org/abs/2602.23589)|null|
 |**2026-02-26**|**DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation**|机构待确认|[2602.23438](http://arxiv.org/abs/2602.23438)|null|
 |**2026-02-26**|**Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning**|机构待确认|[2602.23351](http://arxiv.org/abs/2602.23351)|null|
 |**2026-02-26**|**Retrieve and Segment: Are a Few Examples Enough to Bridge the Supervision Gap in Open-Vocabulary Segmentation?**|机构待确认|[2602.23339](http://arxiv.org/abs/2602.23339)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-25**|**When More Is Less: A Systematic Analysis of Spatial and Commonsense Information for Visual Spatial Reasoning**|机构待确认|[2602.21619](http://arxiv.org/abs/2602.21619)|null|
 |**2026-02-25**|**Virtual Biopsy for Intracranial Tumors Diagnosis on MRI**|机构待确认|[2602.21613](http://arxiv.org/abs/2602.21613)|null|
 |**2026-02-25**|**See It, Say It, Sorted: An Iterative Training-Free Framework for Visually-Grounded Multimodal Reasoning in LVLMs**|机构待确认|[2602.21497](http://arxiv.org/abs/2602.21497)|null|
-|**2026-02-24**|**Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking**|机构待确认|[2602.21435](http://arxiv.org/abs/2602.21435)|null|
-|**2026-02-24**|**PSF-Med: Measuring and Explaining Paraphrase Sensitivity in Medical Vision Language Models**|机构待确认|[2602.21428](http://arxiv.org/abs/2602.21428)|null|
-|**2026-02-24**|**Exploring Vision-Language Models for Open-Vocabulary Zero-Shot Action Segmentation**|机构待确认|[2602.21406](http://arxiv.org/abs/2602.21406)|null|
-|**2026-02-24**|**MMLoP: Multi-Modal Low-Rank Prompting for Efficient Vision-Language Adaptation**|机构待确认|[2602.21397](http://arxiv.org/abs/2602.21397)|**[link](https://github.com/sajjad-ucsb/MMLoP)**|
-|**2026-02-24**|**Spa3R: Predictive Spatial Field Modeling for 3D Visual Reasoning**|机构待确认|[2602.21186](http://arxiv.org/abs/2602.21186)|null|
-|**2026-02-24**|**Seeing Through Words: Controlling Visual Retrieval Quality with Language Models**|机构待确认|[2602.21175](http://arxiv.org/abs/2602.21175)|**[link](https://github.com/Jianglin954/QCQC)**|
-|**2026-02-24**|**LUMEN: Longitudinal Multi-Modal Radiology Model for Prognosis and Diagnosis**|机构待确认|[2602.21142](http://arxiv.org/abs/2602.21142)|null|
-|**2026-02-24**|**VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation**|机构待确认|[2602.21054](http://arxiv.org/abs/2602.21054)|null|
-|**2026-02-24**|**OCR-Agent: Agentic OCR with Capability and Memory Reflection**|机构待确认|[2602.21053](http://arxiv.org/abs/2602.21053)|**[link](https://github.com/AIGeeksGroup/OCR-Agent)**|
-|**2026-02-24**|**Not Just What's There: Enabling CLIP to Comprehend Negated Visual Descriptions Without Fine-tuning**|机构待确认|[2602.21035](http://arxiv.org/abs/2602.21035)|null|
-|**2026-02-24**|**From Perception to Action: An Interactive Benchmark for Vision Reasoning**|机构待确认|[2602.21015](http://arxiv.org/abs/2602.21015)|**[link](https://social-ai-studio.github.io/CHAIN/)**|
-|**2026-02-24**|**SpatiaLQA: A Benchmark for Evaluating Spatial Logical Reasoning in Vision-Language Models**|机构待确认|[2602.20901](http://arxiv.org/abs/2602.20901)|**[link](https://github.com/xieyc99/SpatiaLQA)**|
-|**2026-02-24**|**Diagnosing Causal Reasoning in Vision-Language Models via Structured Relevance Graphs**|机构待确认|[2602.20878](http://arxiv.org/abs/2602.20878)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 67 / 131 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 67 / 131 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

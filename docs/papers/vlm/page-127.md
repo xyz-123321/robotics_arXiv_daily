@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-126.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-30**|**Investigating Zero-Shot Diagnostic Pathology in Vision-Language Models with Efficient Prompt Design**|机构待确认|[2505.00134](http://arxiv.org/abs/2505.00134)|null|
+|**2025-04-30**|**Early Exit and Multi Stage Knowledge Distillation in VLMs for Video Summarization**|机构待确认|[2504.21831](http://arxiv.org/abs/2504.21831)|null|
+|**2025-04-30**|**Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models**|机构待确认|[2504.21559](http://arxiv.org/abs/2504.21559)|null|
+|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|机构待确认|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
+|**2025-04-30**|**Vision-Language Model-Based Semantic-Guided Imaging Biomarker for Early Lung Cancer Detection**|机构待确认|[2504.21344](http://arxiv.org/abs/2504.21344)|**[link](https://github.com/luotingzhuang/CLIP_nodule)**|
+|**2025-04-29**|**MemeBLIP2: A novel lightweight multimodal system to detect harmful memes**|机构待确认|[2504.21226](http://arxiv.org/abs/2504.21226)|null|
+|**2025-04-29**|**GLIP-OOD: Zero-Shot Graph OOD Detection with Foundation Model**|机构待确认|[2504.21186](http://arxiv.org/abs/2504.21186)|null|
+|**2025-04-29**|**Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization**|机构待确认|[2504.21063](http://arxiv.org/abs/2504.21063)|**[link](https://github.com/GongShuai8210/TRIP)**|
+|**2025-04-29**|**Real-Time Wayfinding Assistant for Blind and Low-Vision Users**|机构待确认|[2504.20976](http://arxiv.org/abs/2504.20976)|null|
+|**2025-04-29**|**FedMVP: Federated Multi-modal Visual Prompt Tuning for Vision-Language Models**|机构待确认|[2504.20860](http://arxiv.org/abs/2504.20860)|**[link](https://github.com/mainaksingha01/FedMVP)**|
+|**2025-04-29**|**In-Context Edit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer**|机构待确认|[2504.20690](http://arxiv.org/abs/2504.20690)|**[link](https://github.com/River-Zhang/ICEdit)**|
+|**2025-04-29**|**SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data**|机构待确认|[2504.20648](http://arxiv.org/abs/2504.20648)|null|
+|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|机构待确认|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
 |**2025-04-29**|**Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception**|机构待确认|[2504.20468](http://arxiv.org/abs/2504.20468)|null|
 |**2025-04-29**|**Plant Disease Detection through Multimodal Large Language Models and Convolutional Neural Networks**|机构待确认|[2504.20419](http://arxiv.org/abs/2504.20419)|null|
 |**2025-04-29**|**FiLA-Video: Spatio-Temporal Compression for Fine-Grained Long Video Understanding**|机构待确认|[2504.20384](http://arxiv.org/abs/2504.20384)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-04-23**|**FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing**|机构待确认|[2504.16433](http://arxiv.org/abs/2504.16433)|**[link](https://github.com/HariseetharamG/FrogDogNet)**|
 |**2025-04-22**|**CLIP-IT: CLIP-based Pairing for Histology Images Classification**|机构待确认|[2504.16181](http://arxiv.org/abs/2504.16181)|null|
 |**2025-04-22**|**MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention**|机构待确认|[2504.16083](http://arxiv.org/abs/2504.16083)|null|
-|**2025-04-22**|**MR. Video: "MapReduce" is the Principle for Long Video Understanding**|机构待确认|[2504.16082](http://arxiv.org/abs/2504.16082)|**[link](https://github.com/ziqipang/MR-Video)**|
-|**2025-04-22**|**Describe Anything: Detailed Localized Image and Video Captioning**|机构待确认|[2504.16072](http://arxiv.org/abs/2504.16072)|**[link](https://describe-anything.github.io/)**|
-|**2025-04-22**|**Vision language models are unreliable at trivial spatial cognition**|机构待确认|[2504.16061](http://arxiv.org/abs/2504.16061)|null|
-|**2025-04-22**|**Vision-Language Models Are Not Pragmatically Competent in Referring Expression Generation**|机构待确认|[2504.16060](http://arxiv.org/abs/2504.16060)|**[link](https://vlm-reg.github.io/)**|
-|**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|机构待确认|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
-|**2025-04-22**|**LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale**|机构待确认|[2504.16030](http://arxiv.org/abs/2504.16030)|null|
-|**2025-04-24**|**Meta-Entity Driven Triplet Mining for Aligning Medical Vision-Language Models**|机构待确认|[2504.15929](http://arxiv.org/abs/2504.15929)|null|
-|**2025-04-21**|**CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting**|机构待确认|[2504.15485](http://arxiv.org/abs/2504.15485)|**[link](https://github.com/atinpothiraj/CAPTURe)**|
-|**2025-04-21**|**Eagle 2.5: Boosting Long-Context Post-Training for Frontier Vision-Language Models**|机构待确认|[2504.15271](http://arxiv.org/abs/2504.15271)|null|
-|**2025-04-21**|**KGMEL: Knowledge Graph-Enhanced Multimodal Entity Linking**|机构待确认|[2504.15135](http://arxiv.org/abs/2504.15135)|**[link](https://github.com/juyeonnn/kgmel)**|
-|**2025-04-21**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation**|机构待确认|[2504.14988](http://arxiv.org/abs/2504.14988)|**[link](https://github.com/seu-vipgroup/fg-bmk)**|
-|**2025-04-21**|**VLM as Policy: Common-Law Content Moderation Framework for Short Video Platform**|机构待确认|[2504.14904](http://arxiv.org/abs/2504.14904)|null|
-|**2025-04-21**|**Object-Level Verbalized Confidence Calibration in Vision-Language Models via Semantic Perturbation**|机构待确认|[2504.14848](http://arxiv.org/abs/2504.14848)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-126.html" rel="prev">上一页</a>

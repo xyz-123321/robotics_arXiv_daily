@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|机构待确认|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
+|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|机构待确认|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
+|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|机构待确认|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
+|**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|机构待确认|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
+|**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|机构待确认|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
+|**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|机构待确认|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
+|**2026-09-07**|**Parser-Free VLM Verification for Federated Weakly Supervised Video Anomaly Detection**|机构待确认|[2609.07455](http://arxiv.org/abs/2609.07455)|null|
+|**2026-09-07**|**Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification**|机构待确认|[2609.07403](http://arxiv.org/abs/2609.07403)|null|
+|**2026-09-07**|**Social Intuition vs. Machine Reasoning: Anticipating Human-Robot Interaction from multiple modalities**|机构待确认|[2609.07394](http://arxiv.org/abs/2609.07394)|null|
+|**2026-09-07**|**Can Agents Win the Video Browser Showdown?**|机构待确认|[2609.07311](http://arxiv.org/abs/2609.07311)|null|
+|**2026-09-07**|**Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection**|机构待确认|[2609.07229](http://arxiv.org/abs/2609.07229)|null|
+|**2026-09-07**|**Phase-and-First-Arrival VLM Feedback for Sparse-Reward Reinforcement Learning in Surgical Manipulation**|机构待确认|[2609.07211](http://arxiv.org/abs/2609.07211)|**[link](https://surgphase.verloge.space)**|
+|**2026-09-07**|**PhysMAS: Physics-Grounded Multi-Agent Synthesis of Compositional 4D Gaussians**|机构待确认|[2609.07174](http://arxiv.org/abs/2609.07174)|null|
 |**2026-09-07**|**Ambient @ EgoLongQA 2026: Distilling Long-Video perception into a Sub-2B Model**|机构待确认|[2609.07154](http://arxiv.org/abs/2609.07154)|null|
 |**2026-09-07**|**NutriBench-Kitchen: Benchmarking Embodied AI for Nutrition Management**|机构待确认|[2609.07135](http://arxiv.org/abs/2609.07135)|**[link](https://github.com/V1ol1n/NutriBench-Kitchen)**|
 |**2026-09-07**|**SpatialBlock: Enhancing Spatial Intelligence in LVLMs via Synthetic Block-Stacking Problem**|机构待确认|[2609.07064](http://arxiv.org/abs/2609.07064)|**[link](https://github.com/rsoohyun/SpatialBlock)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-03**|**SafeRI: Recognition and Intervention for Token-Level Safety Intervention in Large Vision Language Models**|机构待确认|[2609.03544](http://arxiv.org/abs/2609.03544)|null|
 |**2026-09-03**|**Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models**|机构待确认|[2609.03493](http://arxiv.org/abs/2609.03493)|null|
 |**2026-09-03**|**Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations**|机构待确认|[2609.03426](http://arxiv.org/abs/2609.03426)|null|
-|**2026-09-03**|**Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data**|机构待确认|[2609.03391](http://arxiv.org/abs/2609.03391)|null|
-|**2026-09-03**|**FPCO-Dialog: A Multi-Turn False-Premise Benchmark for Correction and Cooperation in Vision-Language Models**|机构待确认|[2609.03331](http://arxiv.org/abs/2609.03331)|**[link](https://github.com/lab-klc/FPCO-Dialog)**|
-|**2026-09-03**|**R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models**|机构待确认|[2609.03276](http://arxiv.org/abs/2609.03276)|null|
-|**2026-09-02**|**Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization**|机构待确认|[2609.03158](http://arxiv.org/abs/2609.03158)|null|
-|**2026-09-02**|**Solving the Needle-in-a-Haystack Problem in Mammography Vision-Language Model with Differentiable Subset Sampling**|机构待确认|[2609.03085](http://arxiv.org/abs/2609.03085)|**[link](https://github.com/Youngseok0001/TopKSigLIP)**|
-|**2026-09-02**|**Sparse concept attribution for histomorphological hypothesis generation from whole-slide classifiers**|机构待确认|[2609.02985](http://arxiv.org/abs/2609.02985)|null|
-|**2026-09-02**|**RVSD: Retrieval Vision Sparse Decoding for Mitigating Visual Hallucinations in Large Vision-Language Models**|机构待确认|[2609.02731](http://arxiv.org/abs/2609.02731)|**[link](https://github.com/canjie-liu/RVSD)**|
-|**2026-09-02**|**Characterizing Text Branch Sensitivity in Medical Vision-Language Segmentation via Evidence Decoupling**|机构待确认|[2609.02663](http://arxiv.org/abs/2609.02663)|null|
-|**2026-09-03**|**ViSAR: Training-Free Adaptive- $k$ Retrieval for Visual Document Question Answering**|机构待确认|[2609.02486](http://arxiv.org/abs/2609.02486)|null|
-|**2026-09-02**|**CA-OPD: Confidence-Aware On-Policy Distillation for Structured Visual Prediction**|机构待确认|[2609.02401](http://arxiv.org/abs/2609.02401)|null|
-|**2026-09-02**|**CAPTCHAs in the Agentic Era: Solvers That Learn from Every Encounter**|机构待确认|[2609.02393](http://arxiv.org/abs/2609.02393)|null|
-|**2026-09-02**|**TempoGround: State-Aware Streaming Visual Grounding with Vision-Language Models**|机构待确认|[2609.02359](http://arxiv.org/abs/2609.02359)|null|
-|**2026-09-02**|**InfraPatch: Cross-Task Targeted Grayscale Patch Attacks on Infrared-Adapted Vision-Language Models**|机构待确认|[2609.02233](http://arxiv.org/abs/2609.02233)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

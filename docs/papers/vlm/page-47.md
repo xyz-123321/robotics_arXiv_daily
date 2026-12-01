@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-07**|**AffectSeek: Agentic Affective Understanding in Long Videos under Vague User Queries**|机构待确认|[2605.05640](http://arxiv.org/abs/2605.05640)|null|
+|**2026-05-07**|**Leveraging Image Generators to Address Training Data Scarcity: The Gen4Regen Dataset for Forest Regeneration Mapping**|机构待确认|[2605.05627](http://arxiv.org/abs/2605.05627)|null|
+|**2026-05-07**|**SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs**|机构待确认|[2605.05546](http://arxiv.org/abs/2605.05546)|null|
+|**2026-05-06**|**FoodCHA: Multi-Modal LLM Agent for Fine-Grained Food Analysis**|机构待确认|[2605.05499](http://arxiv.org/abs/2605.05499)|null|
+|**2026-05-06**|**PRISM: Perception Reasoning Interleaved for Sequential Decision Making**|机构待确认|[2605.05407](http://arxiv.org/abs/2605.05407)|null|
+|**2026-05-06**|**Open-SAT: LLM-Guided Query Embedding Refinement for Open-Vocabulary Object Retrieval in Satellite Imagery**|机构待确认|[2605.05344](http://arxiv.org/abs/2605.05344)|null|
+|**2026-05-06**|**Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging**|机构待确认|[2605.05161](http://arxiv.org/abs/2605.05161)|**[link](https://github.com/bkainz/WALDO_MICCAI26_demo)**|
+|**2026-05-06**|**Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation**|机构待确认|[2605.05054](http://arxiv.org/abs/2605.05054)|null|
+|**2026-05-06**|**When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise**|机构待确认|[2605.05045](http://arxiv.org/abs/2605.05045)|null|
+|**2026-05-06**|**Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification**|机构待确认|[2605.05027](http://arxiv.org/abs/2605.05027)|**[link](https://github.com/zu-zi/PAD)**|
+|**2026-05-06**|**FairEnc: A Fair Vision-Language Model with Fair Vision and Text Encoders for Glaucoma Detection**|机构待确认|[2605.04882](http://arxiv.org/abs/2605.04882)|**[link](https://github.com/Mohamed-Elhabebe/FairEnc)**|
+|**2026-05-06**|**Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing**|机构待确认|[2605.04733](http://arxiv.org/abs/2605.04733)|null|
+|**2026-05-06**|**RF-Analyzer: Can Vision-Language Models Learn RF Understanding from Synthetic Data?**|机构待确认|[2605.04676](http://arxiv.org/abs/2605.04676)|null|
 |**2026-05-06**|**CAST: Mitigating Object Hallucination in Large Vision-Language Models via Caption-Guided Visual Attention Steering**|机构待确认|[2605.04641](http://arxiv.org/abs/2605.04641)|null|
 |**2026-05-06**|**Advancing Aesthetic Image Generation via Composition Transfer**|机构待确认|[2605.04609](http://arxiv.org/abs/2605.04609)|null|
 |**2026-05-06**|**Reward-Guided Semantic Evolution for Test-time Adaptive Object Detection**|机构待确认|[2605.04531](http://arxiv.org/abs/2605.04531)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-03**|**Do Large Language Models Plan Answer Positions? Position Bias in Multiple-Choice Question Generation**|机构待确认|[2605.01846](http://arxiv.org/abs/2605.01846)|null|
 |**2026-05-03**|**MedScribe: Clinically Grounded CT Reporting through Agentic Workflows**|机构待确认|[2605.01779](http://arxiv.org/abs/2605.01779)|null|
 |**2026-05-03**|**GEASS: Training-Free Caption Steering for Hallucination Mitigation in Vision-Language Models**|机构待确认|[2605.01733](http://arxiv.org/abs/2605.01733)|null|
-|**2026-05-03**|**TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation**|机构待确认|[2605.01700](http://arxiv.org/abs/2605.01700)|null|
-|**2026-05-03**|**Video Active Perception: Effective Inference-Time Long-Form Video Understanding with Vision-Language Models**|机构待确认|[2605.01662](http://arxiv.org/abs/2605.01662)|null|
-|**2026-05-03**|**Act2See: Emergent Active Visual Perception for Video Reasoning**|机构待确认|[2605.01657](http://arxiv.org/abs/2605.01657)|null|
-|**2026-05-02**|**MIRL: Mutual Information-Guided Reinforcement Learning for Vision-Language Models**|机构待确认|[2605.01520](http://arxiv.org/abs/2605.01520)|null|
-|**2026-05-02**|**Two-Pass Zero-Shot Temporal-Spatial Grounding of Rare Traffic Events in Surveillance Video**|机构待确认|[2605.01512](http://arxiv.org/abs/2605.01512)|null|
-|**2026-05-02**|**VisInject: Disruption != Injection -- A Dual-Dimension Evaluation of Universal Adversarial Attacks on Vision-Language Models**|机构待确认|[2605.01449](http://arxiv.org/abs/2605.01449)|null|
-|**2026-05-02**|**VISTA: Video Interaction Spatio-Temporal Analysis Benchmark**|机构待确认|[2605.01391](http://arxiv.org/abs/2605.01391)|null|
-|**2026-05-02**|**Active Reasoning Vision-Language Models via Sequential Experimental Design**|机构待确认|[2605.01345](http://arxiv.org/abs/2605.01345)|null|
-|**2026-05-02**|**Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance**|机构待确认|[2605.01325](http://arxiv.org/abs/2605.01325)|null|
-|**2026-05-02**|**Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation**|机构待确认|[2605.01284](http://arxiv.org/abs/2605.01284)|**[link](https://github.com/PeiYangLiu/CoE.git)**|
-|**2026-05-02**|**Valley3: Scaling Omni Foundation Models for E-commerce**|机构待确认|[2605.01278](http://arxiv.org/abs/2605.01278)|**[link](https://github.com/bytedance/Valley)**|
-|**2026-05-02**|**GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment**|机构待确认|[2605.01272](http://arxiv.org/abs/2605.01272)|null|
-|**2026-05-02**|**Exploring Prompt Alignment with Clinical Factors in Zero-Shot Segmentation VLMs for NSCLC Tumor Segmentation**|机构待确认|[2605.01266](http://arxiv.org/abs/2605.01266)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>

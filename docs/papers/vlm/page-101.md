@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-25**|**Decoding the Surgical Scene: A Scoping Review of Scene Graphs in Surgery**|机构待确认|[2509.20941](http://arxiv.org/abs/2509.20941)|null|
+|**2025-09-25**|**MTRDrive: Memory-Tool Synergistic Reasoning for Robust Autonomous Driving in Corner Cases**|机构待确认|[2509.20843](http://arxiv.org/abs/2509.20843)|null|
+|**2025-09-25**|**DAC-LoRA: Dynamic Adversarial Curriculum for Efficient and Robust Few-Shot Adaptation**|机构待确认|[2509.20792](http://arxiv.org/abs/2509.20792)|null|
+|**2025-09-25**|**Provenance Analysis of Archaeological Artifacts via Multimodal RAG Systems**|机构待确认|[2509.20769](http://arxiv.org/abs/2509.20769)|null|
+|**2025-09-25**|**Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models**|机构待确认|[2509.20751](http://arxiv.org/abs/2509.20751)|null|
+|**2025-09-25**|**Recov-Vision: Linking Street View Imagery and Vision-Language Models for Post-Disaster Recovery**|机构待确认|[2509.20628](http://arxiv.org/abs/2509.20628)|null|
+|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|机构待确认|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
+|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|机构待确认|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
+|**2025-09-24**|**Universal Camouflage Attack on Vision-Language Models for Autonomous Driving**|机构待确认|[2509.20196](http://arxiv.org/abs/2509.20196)|null|
+|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|机构待确认|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
+|**2025-09-24**|**A Simple Data Augmentation Strategy for Text-in-Image Scientific VQA**|机构待确认|[2509.20119](http://arxiv.org/abs/2509.20119)|null|
+|**2025-09-24**|**Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving**|机构待确认|[2509.20109](http://arxiv.org/abs/2509.20109)|null|
+|**2025-09-24**|**Queryable 3D Scene Representation: A Multi-Modal Framework for Semantic Reasoning and Robotic Task Planning**|机构待确认|[2509.20077](http://arxiv.org/abs/2509.20077)|null|
 |**2025-09-25**|**OmniScene: Attention-Augmented Multimodal 4D Scene Understanding for Autonomous Driving**|机构待确认|[2509.19973](http://arxiv.org/abs/2509.19973)|null|
 |**2025-09-24**|**Generalist Robot Manipulation beyond Action Labeled Data**|机构待确认|[2509.19958](http://arxiv.org/abs/2509.19958)|null|
 |**2025-09-24**|**Benchmarking Gaslighting Attacks Against Speech Large Language Models**|机构待确认|[2509.19858](http://arxiv.org/abs/2509.19858)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-22**|**COLA: Context-aware Language-driven Test-time Adaptation**|机构待确认|[2509.17598](http://arxiv.org/abs/2509.17598)|**[link](https://github.com/NUDT-Bai-Group/COLA-TTA)**|
 |**2025-09-22**|**Interpreting Attention Heads for Image-to-Text Information Flow in Large Vision-Language Models**|机构待确认|[2509.17588](http://arxiv.org/abs/2509.17588)|null|
 |**2025-09-23**|**Visual Instruction Pretraining for Domain-Specific Foundation Models**|机构待确认|[2509.17562](http://arxiv.org/abs/2509.17562)|**[link](https://github.com/zcablii/ViTP)**|
-|**2025-09-22**|**ChartHal: A Fine-grained Framework Evaluating Hallucination of Large Vision Language Models in Chart Understanding**|机构待确认|[2509.17481](http://arxiv.org/abs/2509.17481)|**[link](https://github.com/ymcui/ChartHal)**|
-|**2025-09-22**|**Training-Free Label Space Alignment for Universal Domain Adaptation**|机构待确认|[2509.17452](http://arxiv.org/abs/2509.17452)|null|
-|**2025-09-23**|**Multi-scale Temporal Prediction via Incremental Generation and Multi-agent Collaboration**|机构待确认|[2509.17429](http://arxiv.org/abs/2509.17429)|null|
-|**2025-09-22**|**Vision Language Models Are Not (Yet) Spelling Correctors**|机构待确认|[2509.17418](http://arxiv.org/abs/2509.17418)|null|
-|**2025-09-22**|**Mano Report**|机构待确认|[2509.17336](http://arxiv.org/abs/2509.17336)|null|
-|**2025-09-22**|**UIPro: Unleashing Superior Interaction Capability For GUI Agents**|机构待确认|[2509.17328](http://arxiv.org/abs/2509.17328)|null|
-|**2025-09-22**|**OpenGVL - Benchmarking Visual Temporal Progress for Data Curation**|机构待确认|[2509.17321](http://arxiv.org/abs/2509.17321)|null|
-|**2025-09-21**|**FlagEval Findings Report: A Preliminary Evaluation of Large Reasoning Models on Automatically Verifiable Textual and Visual Questions**|机构待确认|[2509.17177](http://arxiv.org/abs/2509.17177)|**[link](https://flageval-baai.github.io/LRM-Eval/)**|
-|**2025-09-21**|**MoCLIP-Lite: Efficient Video Recognition by Fusing CLIP with Motion Vectors**|机构待确认|[2509.17084](http://arxiv.org/abs/2509.17084)|**[link](https://github.com/microa/MoCLIP-Lite)**|
-|**2025-09-21**|**CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner**|机构待确认|[2509.17065](http://arxiv.org/abs/2509.17065)|**[link](https://github.com/xmed-lab/CardiacCLIP)**|
-|**2025-09-21**|**AgriDoctor: A Multimodal Intelligent Assistant for Agriculture**|机构待确认|[2509.17044](http://arxiv.org/abs/2509.17044)|null|
-|**2025-09-21**|**Orchestrate, Generate, Reflect: A VLM-Based Multi-Agent Collaboration Framework for Automated Driving Policy Learning**|机构待确认|[2509.17042](http://arxiv.org/abs/2509.17042)|null|
-|**2025-09-21**|**When Color-Space Decoupling Meets Diffusion for Adverse-Weather Image Restoration**|机构待确认|[2509.17024](http://arxiv.org/abs/2509.17024)|**[link](https://github.com/fiwy0527/LCDiff)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>

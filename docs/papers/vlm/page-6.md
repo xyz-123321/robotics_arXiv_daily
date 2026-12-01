@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-10**|**Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics**|机构待确认|[2611.13596](http://arxiv.org/abs/2611.13596)|**[link](https://github.com/xinyuw922-pixel/Towards-Reliable-VLM-Judge)**|
+|**2026-11-10**|**How Hyperbolic Are Hyperbolic Vision-Language Models?**|机构待确认|[2611.13384](http://arxiv.org/abs/2611.13384)|**[link](https://github.com/fbyrman/hyperbolic-vlms)**|
+|**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|机构待确认|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
+|**2026-11-09**|**STAR: Semantic-Criticality Tiered Allocation of Radio Resources via Zero-Shot Learning**|机构待确认|[2611.13238](http://arxiv.org/abs/2611.13238)|null|
+|**2026-11-09**|**Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood**|机构待确认|[2611.13213](http://arxiv.org/abs/2611.13213)|**[link](https://laubravo.github.io/nest_website/}{this)**|
+|**2026-11-09**|**Image Quality and the Reliability of Fabric-Density Measurement: Counting Threads from Smartphone Photos Through a Pick Glass**|机构待确认|[2611.13200](http://arxiv.org/abs/2611.13200)|null|
+|**2026-11-09**|**Multimodal Road Closure Mapping via Cross-Modal Graph Attention**|机构待确认|[2611.13192](http://arxiv.org/abs/2611.13192)|null|
+|**2026-11-09**|**Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis**|机构待确认|[2611.12869](http://arxiv.org/abs/2611.12869)|**[link](https://github.com/ExplainableML/prh-closer-look)**|
+|**2026-11-09**|**OptiCover: A Scalable and Multi-Surface Framework for Cold-Start Visual Optimization under Semantic Constraints**|机构待确认|[2611.12727](http://arxiv.org/abs/2611.12727)|null|
+|**2026-11-09**|**GeoScope: Training-Free Program Execution beyond the Counting Horizon for Ultra-High-Resolution Remote Sensing Question Answering**|机构待确认|[2611.12699](http://arxiv.org/abs/2611.12699)|**[link](https://avalon-s.github.io/GeoScope/)**|
+|**2026-11-09**|**Evaluating Cross-Signal Coherence in Mammography Vision-Language Models**|机构待确认|[2611.12574](http://arxiv.org/abs/2611.12574)|null|
+|**2026-11-09**|**GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery**|机构待确认|[2611.12564](http://arxiv.org/abs/2611.12564)|null|
+|**2026-11-09**|**EditJudge-Bench: Auditing VLM Image-Edit Judges with Synthetic Ground Truth**|机构待确认|[2611.12524](http://arxiv.org/abs/2611.12524)|**[link](https://jenspars.github.io/EditJudge-Bench/)**|
 |**2026-11-09**|**TMT: Adapting CLIP to Infrared Imagery via Text-Derived Modality Knowledge Transfer**|机构待确认|[2611.12345](http://arxiv.org/abs/2611.12345)|null|
 |**2026-11-09**|**Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition**|机构待确认|[2611.12187](http://arxiv.org/abs/2611.12187)|null|
 |**2026-11-09**|**Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models**|机构待确认|[2611.12085](http://arxiv.org/abs/2611.12085)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-05**|**WAM-Sim0.1: World Anchored Memory Meets Online RL for Consistent and Realistic Driving Simulation**|机构待确认|[2611.07939](http://arxiv.org/abs/2611.07939)|null|
 |**2026-11-05**|**PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion**|机构待确认|[2611.07679](http://arxiv.org/abs/2611.07679)|null|
 |**2026-11-05**|**Egocentric Action Recognition with Objects and Vision-Language Affordances**|机构待确认|[2611.07673](http://arxiv.org/abs/2611.07673)|null|
-|**2026-11-05**|**TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs**|机构待确认|[2611.07593](http://arxiv.org/abs/2611.07593)|null|
-|**2026-11-05**|**Action-Conditioned VLM Monitoring for Autonomous Vehicle Semantic Anomalies**|机构待确认|[2611.07540](http://arxiv.org/abs/2611.07540)|null|
-|**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|机构待确认|[2611.07532](http://arxiv.org/abs/2611.07532)|null|
-|**2026-11-05**|**Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model**|机构待确认|[2611.07513](http://arxiv.org/abs/2611.07513)|**[link](https://github.com/lose4578/Concertina)**|
-|**2026-11-05**|**MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments**|机构待确认|[2611.07417](http://arxiv.org/abs/2611.07417)|null|
-|**2026-11-05**|**Where Do Reported Long-Video QA Gains Come From? A Controlled Audit of Frame Selection, Evidence Injection, and Expert Routing**|机构待确认|[2611.07329](http://arxiv.org/abs/2611.07329)|**[link](https://github.com/mikeslin-ir/long-video-qa-audit)**|
-|**2026-11-04**|**Compositional Unalignment: Auditing Safety in Large Vision-Language Models**|机构待确认|[2611.07216](http://arxiv.org/abs/2611.07216)|null|
-|**2026-11-04**|**SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation**|机构待确认|[2611.07063](http://arxiv.org/abs/2611.07063)|**[link](https://github.com/MR-Sherif/SD-LoRA.git)**|
-|**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|机构待确认|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
-|**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|机构待确认|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
-|**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|机构待确认|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
-|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|机构待确认|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
-|**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|机构待确认|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 61 / 84 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 61 / 84 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|机构待确认|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
+|**2025-11-01**|**iFlyBot-VLA Technical Report**|机构待确认|[2511.01914](http://arxiv.org/abs/2511.01914)|null|
+|**2025-11-03**|**SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation**|机构待确认|[2511.01501](http://arxiv.org/abs/2511.01501)|null|
+|**2025-11-03**|**RobustVLA: Robustness-Aware Reinforcement Post-Training for Vision-Language-Action Models**|机构待确认|[2511.01331](http://arxiv.org/abs/2511.01331)|null|
+|**2025-11-03**|**Improving Needle Penetration via Precise Rotational Insertion Using Iterative Learning Control**|机构待确认|[2511.01256](http://arxiv.org/abs/2511.01256)|null|
+|**2025-11-03**|**Embodiment Transfer Learning for Vision-Language-Action Models**|机构待确认|[2511.01224](http://arxiv.org/abs/2511.01224)|null|
 |**2025-11-02**|**Deployable Vision-driven UAV River Navigation via Human-in-the-loop Preference Alignment**|机构待确认|[2511.01083](http://arxiv.org/abs/2511.01083)|null|
 |**2025-11-02**|**GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies**|机构待确认|[2511.00998](http://arxiv.org/abs/2511.00998)|**[link](https://ziyeeee.github.io/gaudp.io/)**|
 |**2025-11-01**|**Improving Robustness to Out-of-Distribution States in Imitation Learning via Deep Koopman-Boosted Diffusion Policy**|机构待确认|[2511.00555](http://arxiv.org/abs/2511.00555)|**[link](https://github.com/dianyeHuang/D3P)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-25**|**RaycastGrasp: Eye-Gaze Interaction with Wearable Devices for Robotic Manipulation**|机构待确认|[2510.22113](http://arxiv.org/abs/2510.22113)|null|
 |**2025-10-24**|**Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising**|机构待确认|[2510.21991](http://arxiv.org/abs/2510.21991)|null|
 |**2025-10-27**|**On Uncertainty Calibration for Equivariant Functions**|机构待确认|[2510.21691](http://arxiv.org/abs/2510.21691)|**[link](https://github.com/EdwardBerman/EquiUQ)**|
-|**2025-10-24**|**Enhancing Tactile-based Reinforcement Learning for Robotic Control**|机构待确认|[2510.21609](http://arxiv.org/abs/2510.21609)|null|
-|**2025-10-24**|**Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos**|机构待确认|[2510.21571](http://arxiv.org/abs/2510.21571)|**[link](https://microsoft.github.io/VITRA/)**|
-|**2025-10-24**|**Learning Neural Control Barrier Functions from Expert Demonstrations using Inverse Constraint Learning**|机构待确认|[2510.21560](http://arxiv.org/abs/2510.21560)|null|
-|**2025-10-24**|**Generalizable Hierarchical Skill Learning via Object-Centric Representation**|机构待确认|[2510.21121](http://arxiv.org/abs/2510.21121)|null|
-|**2025-10-23**|**BioDet: Boosting Industrial Object Detection with Image Preprocessing Strategies**|机构待确认|[2510.21000](http://arxiv.org/abs/2510.21000)|null|
-|**2025-10-23**|**SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing**|机构待确认|[2510.20965](http://arxiv.org/abs/2510.20965)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 61 / 84 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 61 / 84 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>

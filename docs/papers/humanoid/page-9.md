@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-05**|**BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|机构待确认|[2605.03452](http://arxiv.org/abs/2605.03452)|null|
+|**2026-05-06**|**RLDX-1 Technical Report**|机构待确认|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
+|**2026-05-04**|**Natural Gradient Bayesian Filtering: Geometry-Aware Filter for Dynamical Systems**|机构待确认|[2605.02306](http://arxiv.org/abs/2605.02306)|null|
 |**2026-05-06**|**Stability of Control Lyapunov Function Guided Reinforcement Learning**|机构待确认|[2605.01978](http://arxiv.org/abs/2605.01978)|null|
 |**2026-05-06**|**VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids**|机构待确认|[2605.01518](http://arxiv.org/abs/2605.01518)|**[link](https://amrl.cs.utexas.edu/VOFA)**|
 |**2026-05-02**|**SixthSense: Task-Agnostic Proprioception-Only Whole-Body Wrench Estimation for Humanoids**|机构待确认|[2605.01427](http://arxiv.org/abs/2605.01427)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-24**|**Learning Safe-Stoppability Monitors for Humanoid Robots**|机构待确认|[2603.22703](http://arxiv.org/abs/2603.22703)|null|
 |**2026-03-23**|**Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control**|机构待确认|[2603.22201](http://arxiv.org/abs/2603.22201)|**[link](https://nju3dv-humanoidgroup.github.io/nmr.github.io)**|
 |**2026-03-27**|**Can a Robot Walk the Robotic Dog: Triple-Zero Collaborative Navigation for Heterogeneous Multi-Agent Systems**|机构待确认|[2603.21723](http://arxiv.org/abs/2603.21723)|**[link](https://github.com/triple-zeropp/Triple-zero-robot-agent)**|
-|**2026-03-24**|**Morphology-Consistent Humanoid Interaction through Robot-Centric Video Synthesis**|机构待确认|[2603.19709](http://arxiv.org/abs/2603.19709)|null|
-|**2026-03-13**|**PhyGile: Physics-Prefix Guided Motion Generation for Agile General Humanoid Motion Tracking**|机构待确认|[2603.19305](http://arxiv.org/abs/2603.19305)|null|
-|**2026-03-19**|**Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture**|机构待确认|[2603.18771](http://arxiv.org/abs/2603.18771)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

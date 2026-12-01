@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-14**|**Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training**|机构待确认|[2608.14498](http://arxiv.org/abs/2608.14498)|null|
+|**2026-08-14**|**Seeing Red, Thinking Bad: Color Bias in Vision Language Models**|机构待确认|[2608.14286](http://arxiv.org/abs/2608.14286)|**[link](https://github.com/KohsukeIde/color-bias-vlm)**|
+|**2026-08-14**|**On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos**|机构待确认|[2608.14262](http://arxiv.org/abs/2608.14262)|null|
+|**2026-08-14**|**Personalized Digital Semantic Communication for Image Transmission with Vision-Language Models**|机构待确认|[2608.14260](http://arxiv.org/abs/2608.14260)|null|
+|**2026-08-14**|**RankT2I: A Submodular Framework for Discovering Interpretable and Diverse Semantics in Text-to-Image Models**|机构待确认|[2608.14226](http://arxiv.org/abs/2608.14226)|null|
+|**2026-08-14**|**Can Language Models Understand mmWave Data? Benchmarking Large Language Models for mmWave Radar-Based Human Understanding**|机构待确认|[2608.14179](http://arxiv.org/abs/2608.14179)|null|
+|**2026-08-14**|**Content Based Video Narration of Gameplay with Vision Language Models**|机构待确认|[2608.14016](http://arxiv.org/abs/2608.14016)|**[link](https://mathewvarghese.space/ai-powered-game-commentary-auto-narrating-gameplay-videos-with-gpt-4o/)**|
+|**2026-08-14**|**MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning**|机构待确认|[2608.14015](http://arxiv.org/abs/2608.14015)|null|
+|**2026-08-14**|**PPOM: Marginalizing Patch-Grid Phase for CLIP-Based Generalizable Vision-Language Prompt Tuning**|机构待确认|[2608.13969](http://arxiv.org/abs/2608.13969)|null|
+|**2026-08-13**|**VLM- and LLM-Driven Multi-Agent System for PET Image Denoising**|机构待确认|[2608.13791](http://arxiv.org/abs/2608.13791)|null|
+|**2026-08-13**|**ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning**|机构待确认|[2608.13766](http://arxiv.org/abs/2608.13766)|null|
+|**2026-08-13**|**MedPlex: Deep Vision-Language Co-Adaptation for Clinically Grounded Medical Segmentation**|机构待确认|[2608.13690](http://arxiv.org/abs/2608.13690)|**[link](https://github.com/rafiibnsultan/MedPlex)**|
+|**2026-08-13**|**MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification**|机构待确认|[2608.13463](http://arxiv.org/abs/2608.13463)|null|
 |**2026-08-13**|**LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning**|机构待确认|[2608.13344](http://arxiv.org/abs/2608.13344)|null|
 |**2026-08-13**|**AmalthAI: An Open-Source Computer Vision Platform for Cultural Heritage**|机构待确认|[2608.13343](http://arxiv.org/abs/2608.13343)|**[link](https://github.com/TEXTaiLES/AmalthAI)**|
 |**2026-08-13**|**How Good are Foundation Models in Longitudinal MRI Disease Progression Reasoning?**|机构待确认|[2608.13309](http://arxiv.org/abs/2608.13309)|**[link](https://github.com/wafaAlghallabi/Time-Aware-MRI)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-11**|**NullEdit: Stealthy Image Protection via VLM Condition Redirection**|机构待确认|[2608.10870](http://arxiv.org/abs/2608.10870)|null|
 |**2026-08-11**|**Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models**|机构待确认|[2608.10864](http://arxiv.org/abs/2608.10864)|**[link](https://github.com/kietngt00/MVRD)**|
 |**2026-08-11**|**PolyLayout: Hierarchical VLM-Guided Layout Generation Beyond Rectangular Rooms**|机构待确认|[2608.10838](http://arxiv.org/abs/2608.10838)|null|
-|**2026-08-11**|**UniProbe: A Learnable Token-Level Hallucination Detector for Large VLMs using Multi-Structural Internal Representations**|机构待确认|[2608.10835](http://arxiv.org/abs/2608.10835)|**[link](https://research.nvidia.com/labs/par/uniprobe/)**|
-|**2026-08-11**|**Where To Look? : Causal Tracing of Vision Encoders in VLM**|机构待确认|[2608.10758](http://arxiv.org/abs/2608.10758)|null|
-|**2026-08-11**|**MMArt A Multi-Perspective Multimodal Dataset for Visual Art Understanding**|机构待确认|[2608.10706](http://arxiv.org/abs/2608.10706)|null|
-|**2026-08-11**|**MedUP: Awakening Unified Understanding and Perception in Medical Vision-Language Models**|机构待确认|[2608.10635](http://arxiv.org/abs/2608.10635)|null|
-|**2026-08-11**|**Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models**|机构待确认|[2608.10525](http://arxiv.org/abs/2608.10525)|null|
-|**2026-08-11**|**Unlocking the Power of Medical Tabular Data via Semantic-Aware Multimodal Pre-training**|机构待确认|[2608.10522](http://arxiv.org/abs/2608.10522)|null|
-|**2026-08-11**|**SafeCap: Improving LVLM Safety with Image Captioning Reinforcement Learning**|机构待确认|[2608.10513](http://arxiv.org/abs/2608.10513)|**[link](https://safe-vlm.github.io/SafeCap/)**|
-|**2026-08-11**|**When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs**|机构待确认|[2608.10489](http://arxiv.org/abs/2608.10489)|null|
-|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|机构待确认|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
-|**2026-08-11**|**VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?**|机构待确认|[2608.10408](http://arxiv.org/abs/2608.10408)|**[link](https://github.com/vis-nlp/VisEditBench)**|
-|**2026-08-10**|**From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning**|机构待确认|[2608.10317](http://arxiv.org/abs/2608.10317)|null|
-|**2026-08-10**|**MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation**|机构待确认|[2608.09818](http://arxiv.org/abs/2608.09818)|**[link](https://github.com/yhy-whu/Medpixel)**|
-|**2026-08-10**|**Hierarchical Fast--Slow ReAct Agent for Zero-Shot Object-Goal Navigation**|机构待确认|[2608.09816](http://arxiv.org/abs/2608.09816)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>

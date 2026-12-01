@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-22**|**PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance**|机构待确认|[2604.20834](http://arxiv.org/abs/2604.20834)|null|
+|**2026-04-22**|**OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Model**|机构待确认|[2604.20806](http://arxiv.org/abs/2604.20806)|null|
+|**2026-04-22**|**R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs**|机构待确认|[2604.20696](http://arxiv.org/abs/2604.20696)|**[link](https://github.com/Jiahao000/R-CoV)**|
+|**2026-04-22**|**The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm**|机构待确认|[2604.20665](http://arxiv.org/abs/2604.20665)|null|
+|**2026-04-22**|**Evian: Towards Explainable Visual Instruction-tuning Data Auditing**|机构待确认|[2604.20544](http://arxiv.org/abs/2604.20544)|null|
+|**2026-04-22**|**Fast-then-Fine: A Two-Stage Framework with Multi-Granular Representation for Cross-Modal Retrieval in Remote Sensing**|机构待确认|[2604.20429](http://arxiv.org/abs/2604.20429)|null|
+|**2026-04-22**|**Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation**|机构待确认|[2604.20366](http://arxiv.org/abs/2604.20366)|null|
+|**2026-04-22**|**Object Referring-Guided Scanpath Prediction with Perception-Enhanced Vision-Language Models**|机构待确认|[2604.20361](http://arxiv.org/abs/2604.20361)|null|
+|**2026-04-22**|**From Scene to Object: Text-Guided Dual-Gaze Prediction**|机构待确认|[2604.20191](http://arxiv.org/abs/2604.20191)|null|
+|**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|机构待确认|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
+|**2026-04-21**|**DistortBench: Benchmarking Vision Language Models on Image Distortion Identification**|机构待确认|[2604.19966](http://arxiv.org/abs/2604.19966)|null|
+|**2026-04-21**|**Infection-Reasoner: A Compact Vision-Language Model for Wound Infection Classification with Evidence-Grounded Clinical Reasoning**|机构待确认|[2604.19937](http://arxiv.org/abs/2604.19937)|null|
+|**2026-04-21**|**ViBR: Automated Bug Replay from Video-based Reports using Vision-Language Models**|机构待确认|[2604.19905](http://arxiv.org/abs/2604.19905)|null|
 |**2026-04-21**|**MMCORE: MultiModal COnnection with Representation Aligned Latent Embeddings**|机构待确认|[2604.19902](http://arxiv.org/abs/2604.19902)|null|
 |**2026-04-21**|**Rethinking Reinforcement Fine-Tuning in LVLM: Convergence, Reward Decomposition, and Generalization**|机构待确认|[2604.19857](http://arxiv.org/abs/2604.19857)|null|
 |**2026-04-21**|**InHabit: Leveraging Image Foundation Models for Scalable 3D Human Placement**|机构待确认|[2604.19673](http://arxiv.org/abs/2604.19673)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-19**|**BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs**|机构待确认|[2604.17629](http://arxiv.org/abs/2604.17629)|**[link](https://github.com/mainaksingha01/BioVLM)**|
 |**2026-04-19**|**PBSBench: A Multi-Level Vision-Language Framework and Benchmark for Hematopathology Whole Slide Image Interpretation**|机构待确认|[2604.17570](http://arxiv.org/abs/2604.17570)|null|
 |**2026-04-19**|**RS-HyRe-R1: A Hybrid Reward Mechanism to Overcome Perceptual Inertia for Remote Sensing Images Understanding**|机构待确认|[2604.17504](http://arxiv.org/abs/2604.17504)|**[link](https://github.com/geox-lab/RS-HyRe-R1)**|
-|**2026-04-19**|**SkillGraph: Self-Evolving Multi-Agent Collaboration with Multimodal Graph Topology**|机构待确认|[2604.17503](http://arxiv.org/abs/2604.17503)|**[link](https://github.com/niez233/skillgraph)**|
-|**2026-04-19**|**AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation**|机构待确认|[2604.17488](http://arxiv.org/abs/2604.17488)|**[link](https://github.com/rohnson1999/AutoVQA-G)**|
-|**2026-04-19**|**Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories for Grounded Visual Perception**|机构待确认|[2604.17475](http://arxiv.org/abs/2604.17475)|null|
-|**2026-04-19**|**Think before Go: Hierarchical Reasoning for Image-goal Navigation**|机构待确认|[2604.17407](http://arxiv.org/abs/2604.17407)|null|
-|**2026-04-19**|**When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models**|机构待确认|[2604.17375](http://arxiv.org/abs/2604.17375)|null|
-|**2026-04-19**|**GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning**|机构待确认|[2604.17241](http://arxiv.org/abs/2604.17241)|null|
-|**2026-04-19**|**Cross-Modal Attention Analysis and Optimization in Vision-Language Models: A Study on Visual Reliability**|机构待确认|[2604.17217](http://arxiv.org/abs/2604.17217)|null|
-|**2026-04-19**|**DREAM: Dynamic Retinal Enhancement with Adaptive Multi-modal Fusion for Expert Precision Medical Report Generation**|机构待确认|[2604.17209](http://arxiv.org/abs/2604.17209)|null|
-|**2026-04-19**|**RosettaSearch: Multi-Objective Inference-Time Search for Protein Sequence Design**|机构待确认|[2604.17175](http://arxiv.org/abs/2604.17175)|null|
-|**2026-04-18**|**Prompt Sensitivity in Vision-Language Grounding: How Small Changes in Wording Affect Object Detection**|机构待确认|[2604.17126](http://arxiv.org/abs/2604.17126)|null|
-|**2026-04-18**|**SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models**|机构待确认|[2604.17041](http://arxiv.org/abs/2604.17041)|**[link](https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint)**|
-|**2026-04-18**|**DOSE: Data Selection for Multi-Modal LLMs via Off-the-Shelf Models**|机构待确认|[2604.16979](http://arxiv.org/abs/2604.16979)|null|
-|**2026-04-18**|**Freshness-Aware Prioritized Experience Replay for LLM/VLM Reinforcement Learning**|机构待确认|[2604.16918](http://arxiv.org/abs/2604.16918)|**[link](https://github.com/Vision-CAIR/Freshness-Aware-PER)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

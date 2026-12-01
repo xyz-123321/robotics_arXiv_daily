@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 64 / 131 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 64 / 131 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-11**|**CUAAudit: Meta-Evaluation of Vision-Language Models as Auditors of Autonomous Computer-Use Agents**|机构待确认|[2603.10577](http://arxiv.org/abs/2603.10577)|null|
+|**2026-03-11**|**Towards Cognitive Defect Analysis in Active Infrared Thermography with Vision-Text Cues**|机构待确认|[2603.10549](http://arxiv.org/abs/2603.10549)|null|
+|**2026-03-11**|**Fighting Hallucinations with Counterfactuals: Diffusion-Guided Perturbations for LVLM Hallucination Suppression**|机构待确认|[2603.10470](http://arxiv.org/abs/2603.10470)|null|
+|**2026-03-11**|**COHORT: Hybrid RL for Collaborative Large DNN Inference on Multi-Robot Systems Under Real-Time Constraints**|机构待确认|[2603.10436](http://arxiv.org/abs/2603.10436)|null|
+|**2026-03-11**|**From Imitation to Intuition: Intrinsic Reasoning for Open-Instance Video Classification**|机构待确认|[2603.10300](http://arxiv.org/abs/2603.10300)|null|
+|**2026-03-11**|**Hybrid Self-evolving Structured Memory for GUI Agents**|机构待确认|[2603.10291](http://arxiv.org/abs/2603.10291)|null|
+|**2026-03-10**|**Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation**|机构待确认|[2603.10210](http://arxiv.org/abs/2603.10210)|null|
+|**2026-03-10**|**BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion**|机构待确认|[2603.09961](http://arxiv.org/abs/2603.09961)|**[link](https://xin-yu-gao.github.io/beacon)**|
+|**2026-03-10**|**MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems**|机构待确认|[2603.09909](http://arxiv.org/abs/2603.09909)|**[link](https://github.com/NUS-Project/MedMASLab/)**|
+|**2026-03-10**|**Stepping VLMs onto the Court: Benchmarking Spatial Intelligence in Sports**|机构待确认|[2603.09896](http://arxiv.org/abs/2603.09896)|null|
+|**2026-03-10**|**VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models**|机构待确认|[2603.09826](http://arxiv.org/abs/2603.09826)|**[link](https://github.com/MCG-NKU/nku-3d-vision}{repository)**|
+|**2026-03-11**|**Ego: Embedding-Guided Personalization of Vision-Language Models**|机构待确认|[2603.09771](http://arxiv.org/abs/2603.09771)|null|
+|**2026-03-10**|**X-GS: An Extensible Open Framework Unifying 3DGS Architectures with Downstream Multimodal Models**|机构待确认|[2603.09632](http://arxiv.org/abs/2603.09632)|**[link](https://github.com/yueen-ma/X-GS)**|
 |**2026-03-10**|**Speech-Omni-Lite: Portable Speech Interfaces for Vision-Language Models**|机构待确认|[2603.09627](http://arxiv.org/abs/2603.09627)|null|
 |**2026-03-10**|**More than the Sum: Panorama-Language Models for Adverse Omni-Scenes**|机构待确认|[2603.09573](http://arxiv.org/abs/2603.09573)|**[link](https://github.com/InSAI-Lab/PanoVQA)**|
 |**2026-03-10**|**GeoSolver: Scaling Test-Time Reasoning in Remote Sensing with Fine-Grained Process Supervision**|机构待确认|[2603.09551](http://arxiv.org/abs/2603.09551)|**[link](https://github.com/yourname/GeoSolver)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-09**|**Seed2Scale: A Self-Evolving Data Engine for Embodied AI via Small to Large Model Synergy and Multimodal Evaluation**|机构待确认|[2603.08260](http://arxiv.org/abs/2603.08260)|null|
 |**2026-03-09**|**ALOOD: Exploiting Language Representations for LiDAR-based Out-of-Distribution Object Detection**|机构待确认|[2603.08180](http://arxiv.org/abs/2603.08180)|**[link](https://github.com/uulm-mrm/mmood3d)**|
 |**2026-03-09**|**Enhancing Cross-View UAV Geolocalization via LVLM-Driven Relational Modeling**|机构待确认|[2603.08063](http://arxiv.org/abs/2603.08063)|null|
-|**2026-03-09**|**It's Time to Get It Right: Improving Analog Clock Reading and Clock-Hand Spatial Reasoning in Vision-Language Models**|机构待确认|[2603.08011](http://arxiv.org/abs/2603.08011)|null|
-|**2026-03-09**|**ViSA-Enhanced Aerial VLN: A Visual-Spatial Reasoning Enhanced Framework for Aerial Vision-Language Navigation**|机构待确认|[2603.08007](http://arxiv.org/abs/2603.08007)|null|
-|**2026-03-08**|**AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions**|机构待确认|[2603.07394](http://arxiv.org/abs/2603.07394)|**[link](https://aqua-iclr2026.github.io/)**|
-|**2026-03-07**|**VisualScratchpad: Inference-time Visual Concepts Analysis in Vision Language Models**|机构待确认|[2603.07335](http://arxiv.org/abs/2603.07335)|null|
-|**2026-03-07**|**The Model Knows Which Tokens Matter: Automatic Token Selection via Noise Gating**|机构待确认|[2603.07135](http://arxiv.org/abs/2603.07135)|**[link](https://github.com/MedHK23/AutoSelect)**|
-|**2026-03-07**|**Deep Expert Injection for Anchoring Retinal VLMs with Domain-Specific Knowledge**|机构待确认|[2603.07131](http://arxiv.org/abs/2603.07131)|null|
-|**2026-03-07**|**Vision Language Models Cannot Reason About Physical Transformation**|机构待确认|[2603.07109](http://arxiv.org/abs/2603.07109)|null|
-|**2026-03-07**|**VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness**|机构待确认|[2603.07080](http://arxiv.org/abs/2603.07080)|null|
-|**2026-03-07**|**Physics-Guided VLM Priors for All-Cloud Removal**|机构待确认|[2603.07074](http://arxiv.org/abs/2603.07074)|null|
-|**2026-03-07**|**VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding**|机构待确认|[2603.07071](http://arxiv.org/abs/2603.07071)|null|
-|**2026-03-07**|**Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation**|机构待确认|[2603.07048](http://arxiv.org/abs/2603.07048)|null|
-|**2026-03-07**|**Self-Supervised Multi-Modal World Model with 4D Space-Time Embedding**|机构待确认|[2603.07039](http://arxiv.org/abs/2603.07039)|**[link](https://github.com/legel/deepearth)**|
-|**2026-03-07**|**OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation**|机构待确认|[2603.07022](http://arxiv.org/abs/2603.07022)|**[link](https://github.com/wleilei/OV-DEIM)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 64 / 131 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 64 / 131 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

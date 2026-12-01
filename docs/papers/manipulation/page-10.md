@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 10 / 84 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 10 / 84 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-21**|**Joint-Angle Invariance of Jacobian-Based Performance Indices for Serial Robotic Manipulators**|机构待确认|[2610.29570](http://arxiv.org/abs/2610.29570)|null|
+|**2026-10-21**|**Mixture of Flow Matching and Particle Filter for Proprioception-Based Online Contact Estimation**|机构待确认|[2610.29568](http://arxiv.org/abs/2610.29568)|null|
+|**2026-10-21**|**From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation**|机构待确认|[2610.29560](http://arxiv.org/abs/2610.29560)|null|
+|**2026-10-21**|**Distance Field Driven Reinforcement Learning for Reactive and Robust Collision Avoidance**|机构待确认|[2610.29452](http://arxiv.org/abs/2610.29452)|null|
+|**2026-10-21**|**LiveAct: Towards Real-Time Multi-Agent World Models with Heterogeneous Action Interfaces**|机构待确认|[2610.29408](http://arxiv.org/abs/2610.29408)|**[link](https://liveact-ai.github.io)**|
+|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|机构待确认|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
 |**2026-10-21**|**Relational Geometry Forcing for World Action Models**|机构待确认|[2610.29282](http://arxiv.org/abs/2610.29282)|null|
 |**2026-10-21**|**Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation**|机构待确认|[2610.29264](http://arxiv.org/abs/2610.29264)|**[link](https://logosroboticsgroup.github.io/TIDE/)**|
 |**2026-10-21**|**DepState-JEPA: Learning Depth-Grounded State Representation for Visual Perception and Manipulation**|机构待确认|[2610.29246](http://arxiv.org/abs/2610.29246)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-15**|**LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation**|机构待确认|[2610.22372](http://arxiv.org/abs/2610.22372)|**[link](https://libero-perm.github.io/)**|
 |**2026-10-15**|**Dexterity from Supervised Play**|机构待确认|[2610.22340](http://arxiv.org/abs/2610.22340)|**[link](https://play-policy.github.io/)**|
 |**2026-10-15**|**Sim-to-Real Reinforcement Learning for Path-Safe Target Reaching in Robotic Harvesting of Hydroponic Lettuce**|机构待确认|[2610.22337](http://arxiv.org/abs/2610.22337)|null|
-|**2026-10-13**|**Contact Trajectory Prompting: In-Context Transfer of Contact-Rich Behaviors from a Single Demonstration**|机构待确认|[2610.18848](http://arxiv.org/abs/2610.18848)|null|
-|**2026-10-13**|**RoboSimStudio: An Interactive Toolkit for Rapid Real2Sim of Robot Manipulation Tasks**|机构待确认|[2610.18835](http://arxiv.org/abs/2610.18835)|**[link](https://robosimstudio.github.io)**|
-|**2026-10-13**|**EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning**|机构待确认|[2610.18790](http://arxiv.org/abs/2610.18790)|null|
-|**2026-10-13**|**Steertuning Policies from a Few Human Videos**|机构待确认|[2610.18711](http://arxiv.org/abs/2610.18711)|null|
-|**2026-10-13**|**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**|机构待确认|[2610.18568](http://arxiv.org/abs/2610.18568)|null|
-|**2026-10-13**|**PACT: Posture-Aligned Co-Design Technique for Hand Configuration and Retargeting in Multi-Finger Imitation Learning**|机构待确认|[2610.18443](http://arxiv.org/abs/2610.18443)|**[link](https://pact-hand-2027.github.io)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 10 / 84 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 10 / 84 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

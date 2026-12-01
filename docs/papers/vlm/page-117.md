@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 117 / 131 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 117 / 131 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-17**|**Interpreting Biomedical VLMs on High-Imbalance Out-of-Distributions: An Insight into BiomedCLIP on Radiology**|机构待确认|[2506.14136](http://arxiv.org/abs/2506.14136)|**[link](https://github.com/Nafiz95/BioVLM_Eval_CXR)**|
+|**2025-06-17**|**A Hierarchical Test Platform for Vision Language Model (VLM)-Integrated Real-World Autonomous Driving**|机构待确认|[2506.14100](http://arxiv.org/abs/2506.14100)|null|
+|**2025-06-16**|**Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation**|机构待确认|[2506.14015](http://arxiv.org/abs/2506.14015)|null|
+|**2025-06-16**|**GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics**|机构待确认|[2506.14009](http://arxiv.org/abs/2506.14009)|null|
+|**2025-06-16**|**Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography**|机构待确认|[2506.13964](http://arxiv.org/abs/2506.13964)|null|
+|**2025-06-16**|**HierVL: Semi-Supervised Segmentation leveraging Hierarchical Vision-Language Synergy with Dynamic Text-Spatial Query Alignment**|机构待确认|[2506.13925](http://arxiv.org/abs/2506.13925)|null|
+|**2025-06-16**|**Touch begins where vision ends: Generalizable policies for contact-rich manipulation**|机构待确认|[2506.13762](http://arxiv.org/abs/2506.13762)|null|
+|**2025-06-16**|**Prompting with the Future: Open-World Model Predictive Control with Interactive Digital Twins**|机构待确认|[2506.13761](http://arxiv.org/abs/2506.13761)|null|
+|**2025-06-16**|**OTFusion: Bridging Vision-only and Vision-Language Models via Optimal Transport for Transductive Zero-Shot Learning**|机构待确认|[2506.13723](http://arxiv.org/abs/2506.13723)|**[link](https://github.com/Afleve/self-adaptive-Optimal-Transport)**|
+|**2025-06-16**|**ROSA: Harnessing Robot States for Vision-Language and Action Alignment**|机构待确认|[2506.13679](http://arxiv.org/abs/2506.13679)|null|
+|**2025-06-16**|**DualEdit: Dual Editing for Knowledge Updating in Vision-Language Models**|机构待确认|[2506.13638](http://arxiv.org/abs/2506.13638)|**[link](https://github.com/zhiyiscs/DualEdit)**|
+|**2025-06-16**|**VLM-SFD: VLM-Assisted Siamese Flow Diffusion Framework for Dual-Arm Cooperative Manipulation**|机构待确认|[2506.13428](http://arxiv.org/abs/2506.13428)|null|
+|**2025-06-16**|**Uncertainty-Informed Active Perception for Open Vocabulary Object Goal Navigation**|机构待确认|[2506.13367](http://arxiv.org/abs/2506.13367)|null|
 |**2025-06-16**|**Anomaly Object Segmentation with Vision-Language Models for Steel Scrap Recycling**|机构待确认|[2506.13282](http://arxiv.org/abs/2506.13282)|null|
 |**2025-06-16**|**Screen Hijack: Visual Poisoning of VLM Agents in Mobile Environments**|机构待确认|[2506.13205](http://arxiv.org/abs/2506.13205)|null|
 |**2025-06-16**|**Dynamic Context-oriented Decomposition for Task-aware Low-rank Adaptation with Less Forgetting and Faster Convergence**|机构待确认|[2506.13187](http://arxiv.org/abs/2506.13187)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-11**|**Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval**|机构待确认|[2506.10202](http://arxiv.org/abs/2506.10202)|null|
 |**2025-06-11**|**Improving Personalized Search with Regularized Low-Rank Parameter Updates**|机构待确认|[2506.10182](http://arxiv.org/abs/2506.10182)|**[link](http://github.com/adobe-research/polar-vl)**|
 |**2025-06-11**|**A Navigation Framework Utilizing Vision-Language Models**|机构待确认|[2506.10172](http://arxiv.org/abs/2506.10172)|null|
-|**2025-06-11**|**One Patient, Many Contexts: Scaling Medical AI Through Contextual Intelligence**|机构待确认|[2506.10157](http://arxiv.org/abs/2506.10157)|null|
-|**2025-06-11**|**ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual Perception in VLMs**|机构待确认|[2506.10128](http://arxiv.org/abs/2506.10128)|null|
-|**2025-06-11**|**Test-Time Adaptation for Generalizable Task Progress Estimation**|机构待确认|[2506.10085](http://arxiv.org/abs/2506.10085)|null|
-|**2025-06-11**|**Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing**|机构待确认|[2506.09965](http://arxiv.org/abs/2506.09965)|**[link](https://github.com/antresearchnlp/vilasr)**|
-|**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|机构待确认|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
-|**2025-06-11**|**3D-Aware Vision-Language Models Fine-Tuning with Geometric Distillation**|机构待确认|[2506.09883](http://arxiv.org/abs/2506.09883)|**[link](https://github.com/kaist-cvml/3d-vlm-gd)**|
-|**2025-06-11**|**Adding simple structure at inference improves Vision-Language Compositionality**|机构待确认|[2506.09691](http://arxiv.org/abs/2506.09691)|**[link](https://github.com/imirandam/structure-inference-compositionality)**|
-|**2025-06-11**|**FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models**|机构待确认|[2506.09638](http://arxiv.org/abs/2506.09638)|null|
-|**2025-06-11**|**Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs**|机构待确认|[2506.09522](http://arxiv.org/abs/2506.09522)|**[link](https://github.com/bscho333/ReVisiT)**|
-|**2025-06-11**|**Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning**|机构待确认|[2506.09473](http://arxiv.org/abs/2506.09473)|null|
-|**2025-06-11**|**TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision**|机构待确认|[2506.09445](http://arxiv.org/abs/2506.09445)|null|
-|**2025-06-11**|**DAVSP: Safety Alignment for Large Vision-Language Models via Deep Aligned Visual Safety Prompt**|机构待确认|[2506.09353](http://arxiv.org/abs/2506.09353)|**[link](https://github.com/zhangyitonggg/DAVSP)**|
-|**2025-06-10**|**UAD: Unsupervised Affordance Distillation for Generalization in Robotic Manipulation**|机构待确认|[2506.09284](http://arxiv.org/abs/2506.09284)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 117 / 131 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 117 / 131 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>

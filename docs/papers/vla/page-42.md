@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 42 / 51 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 42 / 51 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|机构待确认|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
+|**2025-12-02**|**Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos**|机构待确认|[2512.01803](http://arxiv.org/abs/2512.01803)|null|
+|**2025-12-02**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|机构待确认|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
+|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|机构待确认|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
+|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|机构待确认|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
+|**2025-12-01**|**NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction**|机构待确认|[2512.01550](http://arxiv.org/abs/2512.01550)|null|
+|**2025-11-30**|**VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference**|机构待确认|[2512.01031](http://arxiv.org/abs/2512.01031)|**[link](https://github.com/mit-han-lab/vlash)**|
 |**2025-11-30**|**CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding**|机构待确认|[2512.01022](http://arxiv.org/abs/2512.01022)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
 |**2025-11-30**|**MM-ACT: Learn from Multimodal Parallel Generation to Act**|机构待确认|[2512.00975](http://arxiv.org/abs/2512.00975)|**[link](https://github.com/HHYHRHY/MM-ACT)**|
 |**2025-11-30**|**SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead**|机构待确认|[2512.00903](http://arxiv.org/abs/2512.00903)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-24**|**Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories**|机构待确认|[2511.19528](http://arxiv.org/abs/2511.19528)|null|
 |**2025-11-24**|**Mixture of Horizons in Action Chunking**|机构待确认|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
 |**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|机构待确认|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
-|**2025-11-24**|**Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving**|机构待确认|[2511.19221](http://arxiv.org/abs/2511.19221)|null|
-|**2025-11-24**|**AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention**|机构待确认|[2511.18960](http://arxiv.org/abs/2511.18960)|null|
-|**2025-11-24**|**Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation**|机构待确认|[2511.18950](http://arxiv.org/abs/2511.18950)|null|
-|**2025-11-24**|**UNeMo: Collaborative Visual-Language Reasoning and Navigation via a Multimodal World Model**|机构待确认|[2511.18845](http://arxiv.org/abs/2511.18845)|null|
-|**2025-11-24**|**VideoPerceiver: Enhancing Fine-Grained Temporal Perception in Video Multimodal Large Language Models**|机构待确认|[2511.18823](http://arxiv.org/abs/2511.18823)|null|
-|**2025-11-24**|**MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent**|机构待确认|[2511.18810](http://arxiv.org/abs/2511.18810)|null|
-|**2025-11-24**|**Understanding Task Transfer in Vision-Language Models**|机构待确认|[2511.18787](http://arxiv.org/abs/2511.18787)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 42 / 51 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 42 / 51 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>

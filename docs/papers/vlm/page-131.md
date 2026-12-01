@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 131 / 131 页 · 显示 6501–6509 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 131 / 131 页 · 显示 6501–6522 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-130.html" rel="prev">上一页</a>
@@ -30,6 +30,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-02**|**Is Temporal Prompting All We Need For Limited Labeled Action Recognition?**|机构待确认|[2504.01890](http://arxiv.org/abs/2504.01890)|null|
+|**2025-04-02**|**Prompting Medical Vision-Language Models to Mitigate Diagnosis Bias by Generating Realistic Dermoscopic Images**|机构待确认|[2504.01838](http://arxiv.org/abs/2504.01838)|**[link](https://github.com/munia03/dermdit)**|
+|**2025-04-02**|**BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing**|机构待确认|[2504.01786](http://arxiv.org/abs/2504.01786)|null|
+|**2025-04-02**|**AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization**|机构待确认|[2504.01735](http://arxiv.org/abs/2504.01735)|null|
+|**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|机构待确认|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
+|**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|机构待确认|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
+|**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|机构待确认|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
+|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|机构待确认|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
+|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|机构待确认|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
+|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|机构待确认|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
+|**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|机构待确认|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
+|**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|机构待确认|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
+|**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|机构待确认|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
 |**2024-08-01**|**Vision-Language Model Based Handwriting Verification**|机构待确认|[2407.21788](http://arxiv.org/abs/2407.21788)|null|
 |**2025-10-15**|**Exploring the Frontier of Vision-Language Models: A Survey of Current Methodologies and Future Directions**|机构待确认|[2404.07214](http://arxiv.org/abs/2404.07214)|null|
 |**2024-05-10**|**Multi-Frame, Lightweight & Efficient Vision-Language Models for Question Answering in Autonomous Driving**|机构待确认|[2403.19838](http://arxiv.org/abs/2403.19838)|**[link](https://github.com/akshaygopalkr/EM-VLM4AD)**|
@@ -42,7 +55,7 @@ generated_by: robotics-arxiv-pagination
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 131 / 131 页 · 显示 6501–6509 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 131 / 131 页 · 显示 6501–6522 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-130.html" rel="prev">上一页</a>

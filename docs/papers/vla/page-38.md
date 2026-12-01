@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 38 / 51 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 38 / 51 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-10**|**NavDreamer: Video Models as Zero-Shot 3D Navigators**|机构待确认|[2602.09765](http://arxiv.org/abs/2602.09765)|null|
+|**2026-02-10**|**Rethinking Visual-Language-Action Model Scaling: Alignment, Mixture, and Regularization**|机构待确认|[2602.09722](http://arxiv.org/abs/2602.09722)|null|
+|**2026-02-10**|**AutoFly: Vision-Language-Action Model for UAV Autonomous Navigation in the Wild**|机构待确认|[2602.09657](http://arxiv.org/abs/2602.09657)|null|
+|**2026-02-10**|**Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments**|机构待确认|[2602.09430](http://arxiv.org/abs/2602.09430)|null|
+|**2026-02-10**|**CAPER: Constrained and Procedural Reasoning for Robotic Scientific Experiments**|机构待确认|[2602.09367](http://arxiv.org/abs/2602.09367)|null|
+|**2026-02-09**|**TwinRL-VLA: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation**|机构待确认|[2602.09023](http://arxiv.org/abs/2602.09023)|null|
+|**2026-02-09**|**Mimic Intent, Not Just Trajectories**|机构待确认|[2602.08602](http://arxiv.org/abs/2602.08602)|null|
 |**2026-02-09**|**SteerVLA: Steering Vision-Language-Action Models in Long-Tail Driving Scenarios**|机构待确认|[2602.08440](http://arxiv.org/abs/2602.08440)|null|
 |**2026-02-09**|**Self-Supervised Bootstrapping of Action-Predictive Embodied Reasoning**|机构待确认|[2602.08167](http://arxiv.org/abs/2602.08167)|null|
 |**2026-02-08**|**Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning**|机构待确认|[2602.07845](http://arxiv.org/abs/2602.07845)|**[link](https://rd-vla.github.io/)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-31**|**Green-VLA: Staged Vision-Language-Action Model for Generalist Robots**|机构待确认|[2602.00919](http://arxiv.org/abs/2602.00919)|null|
 |**2026-01-31**|**Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds**|机构待确认|[2602.00807](http://arxiv.org/abs/2602.00807)|null|
 |**2026-01-31**|**Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models**|机构待确认|[2602.00780](http://arxiv.org/abs/2602.00780)|null|
-|**2026-01-31**|**SA-VLA: Spatially-Aware Flow-Matching for Vision-Language-Action Reinforcement Learning**|机构待确认|[2602.00743](http://arxiv.org/abs/2602.00743)|null|
-|**2026-01-31**|**Learning to Accelerate Vision-Language-Action Models through Adaptive Visual Token Caching**|机构待确认|[2602.00686](http://arxiv.org/abs/2602.00686)|null|
-|**2026-01-31**|**ConLA: Contrastive Latent Action Learning from Human Videos for Robotic Manipulation**|机构待确认|[2602.00557](http://arxiv.org/abs/2602.00557)|null|
-|**2026-01-31**|**Inject Once Survive Later: Backdooring Vision-Language-Action Models to Persist Through Downstream Fine-tuning**|机构待确认|[2602.00500](http://arxiv.org/abs/2602.00500)|null|
-|**2026-01-30**|**Vision-Language Models Unlock Task-Centric Latent Actions**|机构待确认|[2601.22714](http://arxiv.org/abs/2601.22714)|null|
-|**2026-01-30**|**CARE: Multi-Task Pretraining for Latent Continuous Action Representation in Robot Control**|机构待确认|[2601.22467](http://arxiv.org/abs/2601.22467)|null|
-|**2026-01-29**|**DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation**|机构待确认|[2601.22153](http://arxiv.org/abs/2601.22153)|**[link](https://www.infinitescript.com/project/dynamic-vla/)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 38 / 51 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 38 / 51 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

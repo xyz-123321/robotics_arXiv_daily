@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 33 / 84 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 33 / 84 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-11**|**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**|机构待确认|[2606.13040](http://arxiv.org/abs/2606.13040)|null|
+|**2026-06-11**|**EmbodiSteer: Steering Embodiment-Agnostic Visuomotor Policies with Joint-Space Guidance for Zero-Shot Cross-Embodiment Deployment**|机构待确认|[2606.12965](http://arxiv.org/abs/2606.12965)|null|
+|**2026-06-11**|**Towards Reliable Sequential Object Picking in Clutter: The Runner-up Solution to RGMC 2025**|机构待确认|[2606.12954](http://arxiv.org/abs/2606.12954)|null|
+|**2026-06-11**|**An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics**|机构待确认|[2606.12936](http://arxiv.org/abs/2606.12936)|null|
+|**2026-06-10**|**Sparse2Act: Learning Action-Aligned Sparse 3D Representations for Cross-Domain Robot Manipulation**|机构待确认|[2606.12759](http://arxiv.org/abs/2606.12759)|null|
+|**2026-06-10**|**EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations**|机构待确认|[2606.12604](http://arxiv.org/abs/2606.12604)|null|
 |**2026-06-10**|**From Imitation to Alignment: Human-Preference Flow Policies for Long-Horizon Sidewalk Navigation**|机构待确认|[2606.12603](http://arxiv.org/abs/2606.12603)|null|
 |**2026-06-10**|**Action-Effect Memory Pretraining for Robot Manipulation**|机构待确认|[2606.12499](http://arxiv.org/abs/2606.12499)|null|
 |**2026-06-10**|**UniIntervene: Agentic Intervention for Efficient Real-World Reinforcement Learning**|机构待确认|[2606.12372](http://arxiv.org/abs/2606.12372)|**[link](https://denghaoyuan123.github.io/UniIntervene-project/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-08**|**Goal Sets, Not Goal States: Queryable Robot Goals through Goal-Set Hindsight Relabeling**|机构待确认|[2606.09476](http://arxiv.org/abs/2606.09476)|null|
 |**2026-06-08**|**ReGIL: Retrieval-Guided Imitation Learning from a Single Demonstration**|机构待确认|[2606.09381](http://arxiv.org/abs/2606.09381)|null|
 |**2026-06-08**|**TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation**|机构待确认|[2606.09337](http://arxiv.org/abs/2606.09337)|**[link](https://torl-vla.github.io/)**|
-|**2026-06-08**|**EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video**|机构待确认|[2606.09243](http://arxiv.org/abs/2606.09243)|null|
-|**2026-06-08**|**EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation**|机构待确认|[2606.08980](http://arxiv.org/abs/2606.08980)|**[link](https://github.com/Runsong123/EPS3D}{https://github.com/Runsong123/EPS3D})**|
-|**2026-06-07**|**Benchmarking Vision-Language-Action Models on SO-101: Failure and Recovery Analysis**|机构待确认|[2606.08881](http://arxiv.org/abs/2606.08881)|null|
-|**2026-06-07**|**Video2Sim2Real: Full-Stack Autonomous Dexterous Skill Acquisition from a Single Human Video**|机构待确认|[2606.08828](http://arxiv.org/abs/2606.08828)|**[link](https://video2sim2real.github.io/)**|
-|**2026-06-07**|**Unifying Object-Centric World Models and Diffusion Policy: A Hierarchical Framework for Multi-Stage Robotic Tasks**|机构待确认|[2606.08775](http://arxiv.org/abs/2606.08775)|null|
-|**2026-06-07**|**Dream-Tac: A Unified Tactile World Action Model for Contact-Rich Robot Manipulation**|机构待确认|[2606.08737](http://arxiv.org/abs/2606.08737)|**[link](https://github.com/LYFCLOUDFAN/Dream-Tac)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 33 / 84 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 33 / 84 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>

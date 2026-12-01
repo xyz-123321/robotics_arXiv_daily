@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 49 / 131 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 49 / 131 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-28**|**HuM-Eval: A Coarse-to-Fine Framework for Human-Centric Video Evaluation**|机构待确认|[2604.25361](http://arxiv.org/abs/2604.25361)|null|
+|**2026-04-29**|**VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation**|机构待确认|[2604.25235](http://arxiv.org/abs/2604.25235)|**[link](https://github.com/divake/VLM-Judge-Uncertainty)**|
+|**2026-04-28**|**DRAGON: A Benchmark for Evidence-Grounded Visual Reasoning over Diagrams**|机构待确认|[2604.25231](http://arxiv.org/abs/2604.25231)|null|
+|**2026-04-28**|**One Perturbation, Two Failure Modes: Probing VLM Safety via Embedding-Guided Typographic Perturbations**|机构待确认|[2604.25102](http://arxiv.org/abs/2604.25102)|null|
+|**2026-04-27**|**Dynamic Decision Learning: Test-Time Evolution for Abnormality Grounding in Rare Diseases**|机构待确认|[2604.24972](http://arxiv.org/abs/2604.24972)|null|
+|**2026-04-27**|**Agentic AI for Remote Sensing: Technical Challenges and Research Directions**|机构待确认|[2604.24919](http://arxiv.org/abs/2604.24919)|null|
+|**2026-04-27**|**Interactive Episodic Memory with User Feedback**|机构待确认|[2604.24893](http://arxiv.org/abs/2604.24893)|**[link](https://nsubedi11.github.io/refocus)**|
+|**2026-04-27**|**World-R1: Reinforcing 3D Constraints for Text-to-Video Generation**|机构待确认|[2604.24764](http://arxiv.org/abs/2604.24764)|**[link](https://aka.ms/world-r1)**|
+|**2026-04-27**|**Majorization-Guided Test-Time Adaptation for Vision-Language Models under Modality-Specific Shift**|机构待确认|[2604.24602](http://arxiv.org/abs/2604.24602)|null|
+|**2026-04-27**|**A systematic evaluation of vision-language models for observational astronomical reasoning tasks**|机构待确认|[2604.24589](http://arxiv.org/abs/2604.24589)|null|
+|**2026-04-27**|**Improving Vision-language Models with Perception-centric Process Reward Models**|机构待确认|[2604.24583](http://arxiv.org/abs/2604.24583)|**[link](https://github.com/RUCAIBox/Perceval)**|
+|**2026-04-27**|**Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data**|机构待确认|[2604.24479](http://arxiv.org/abs/2604.24479)|null|
+|**2026-04-27**|**PhysNote: Self-Knowledge Notes for Evolvable Physical Reasoning in Vision-Language Model**|机构待确认|[2604.24443](http://arxiv.org/abs/2604.24443)|null|
 |**2026-04-27**|**AutoGUI-v2: A Comprehensive Multi-Modal GUI Functionality Understanding Benchmark**|机构待确认|[2604.24441](http://arxiv.org/abs/2604.24441)|null|
 |**2026-04-27**|**Global Context or Local Detail? Adaptive Visual Grounding for Hallucination Mitigation**|机构待确认|[2604.24396](http://arxiv.org/abs/2604.24396)|null|
 |**2026-04-27**|**Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs**|机构待确认|[2604.24395](http://arxiv.org/abs/2604.24395)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-22**|**Foveated Reasoning: Stateful, Action-based Visual Focusing for Vision-Language Models**|机构待确认|[2604.21079](http://arxiv.org/abs/2604.21079)|null|
 |**2026-04-22**|**InVitroVision: a Multi-Modal AI Model for Automated Description of Embryo Development using Natural Language**|机构待确认|[2604.21061](http://arxiv.org/abs/2604.21061)|null|
 |**2026-04-22**|**Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry**|机构待确认|[2604.20983](http://arxiv.org/abs/2604.20983)|null|
-|**2026-04-22**|**PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance**|机构待确认|[2604.20834](http://arxiv.org/abs/2604.20834)|null|
-|**2026-04-22**|**OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Model**|机构待确认|[2604.20806](http://arxiv.org/abs/2604.20806)|null|
-|**2026-04-22**|**R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs**|机构待确认|[2604.20696](http://arxiv.org/abs/2604.20696)|**[link](https://github.com/Jiahao000/R-CoV)**|
-|**2026-04-22**|**The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm**|机构待确认|[2604.20665](http://arxiv.org/abs/2604.20665)|null|
-|**2026-04-22**|**Evian: Towards Explainable Visual Instruction-tuning Data Auditing**|机构待确认|[2604.20544](http://arxiv.org/abs/2604.20544)|null|
-|**2026-04-22**|**Fast-then-Fine: A Two-Stage Framework with Multi-Granular Representation for Cross-Modal Retrieval in Remote Sensing**|机构待确认|[2604.20429](http://arxiv.org/abs/2604.20429)|null|
-|**2026-04-22**|**Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation**|机构待确认|[2604.20366](http://arxiv.org/abs/2604.20366)|null|
-|**2026-04-22**|**Object Referring-Guided Scanpath Prediction with Perception-Enhanced Vision-Language Models**|机构待确认|[2604.20361](http://arxiv.org/abs/2604.20361)|null|
-|**2026-04-22**|**From Scene to Object: Text-Guided Dual-Gaze Prediction**|机构待确认|[2604.20191](http://arxiv.org/abs/2604.20191)|null|
-|**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|机构待确认|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
-|**2026-04-21**|**DistortBench: Benchmarking Vision Language Models on Image Distortion Identification**|机构待确认|[2604.19966](http://arxiv.org/abs/2604.19966)|null|
-|**2026-04-21**|**Infection-Reasoner: A Compact Vision-Language Model for Wound Infection Classification with Evidence-Grounded Clinical Reasoning**|机构待确认|[2604.19937](http://arxiv.org/abs/2604.19937)|null|
-|**2026-04-21**|**ViBR: Automated Bug Replay from Video-based Reports using Vision-Language Models**|机构待确认|[2604.19905](http://arxiv.org/abs/2604.19905)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 49 / 131 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 49 / 131 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>

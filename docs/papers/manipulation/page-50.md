@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 50 / 84 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 50 / 84 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-29**|**MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts**|机构待确认|[2601.21971](http://arxiv.org/abs/2601.21971)|null|
+|**2026-01-29**|**Information Filtering via Variational Regularization for Robot Manipulation**|机构待确认|[2601.21926](http://arxiv.org/abs/2601.21926)|null|
+|**2026-01-29**|**When does predictive inverse dynamics outperform behavior cloning?**|机构待确认|[2601.21718](http://arxiv.org/abs/2601.21718)|null|
+|**2026-01-29**|**Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation**|机构待确认|[2601.21416](http://arxiv.org/abs/2601.21416)|null|
+|**2026-01-29**|**Towards Space-Based Environmentally-Adaptive Grasping**|机构待确认|[2601.21394](http://arxiv.org/abs/2601.21394)|null|
+|**2026-01-29**|**Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies**|机构待确认|[2601.21251](http://arxiv.org/abs/2601.21251)|null|
 |**2026-01-28**|**Learning From a Steady Hand: A Weakly Supervised Agent for Robot Assistance under Microscopy**|机构待确认|[2601.20776](http://arxiv.org/abs/2601.20776)|null|
 |**2026-01-28**|**Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands**|机构待确认|[2601.20555](http://arxiv.org/abs/2601.20555)|null|
 |**2026-01-28**|**Advancing Open-source World Models**|机构待确认|[2601.20540](http://arxiv.org/abs/2601.20540)|**[link](https://technology.robbyant.com/lingbot-world)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-19**|**Static Is Not Enough: A Comparative Study of VR and SpaceMouse in Static and Dynamic Teleoperation Tasks**|机构待确认|[2601.13042](http://arxiv.org/abs/2601.13042)|null|
 |**2026-01-19**|**Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization**|机构待确认|[2601.12993](http://arxiv.org/abs/2601.12993)|null|
 |**2026-01-19**|**Imitation learning-based spacecraft rendezvous and docking method with Expert Demonstration**|机构待确认|[2601.12952](http://arxiv.org/abs/2601.12952)|**[link](https://github.com/Dongzhou-1996/IL-SRD)**|
-|**2026-01-19**|**ForeDiffusion: Foresight-Conditioned Diffusion Policy via Future View Construction for Robot Manipulation**|机构待确认|[2601.12925](http://arxiv.org/abs/2601.12925)|null|
-|**2026-01-19**|**Dynamic Hand Gesture Recognition for Robot Manipulator Tasks**|机构待确认|[2601.12918](http://arxiv.org/abs/2601.12918)|null|
-|**2026-01-19**|**Contact-Aware Neural Dynamics**|机构待确认|[2601.12796](http://arxiv.org/abs/2601.12796)|null|
-|**2026-01-18**|**ReWorld: Multi-Dimensional Reward Modeling for Embodied World Models**|机构待确认|[2601.12428](http://arxiv.org/abs/2601.12428)|null|
-|**2026-01-18**|**Learning Diverse Skills for Behavior Models with Mixture of Experts**|机构待确认|[2601.12397](http://arxiv.org/abs/2601.12397)|**[link](https://github.com/robotnav-bot/Di-BM)**|
-|**2026-01-17**|**BiKC+: Bimanual Hierarchical Imitation with Keypose-Conditioned Coordination-Aware Consistency Policies**|机构待确认|[2601.12116](http://arxiv.org/abs/2601.12116)|**[link](https://github.com/JoanaHXU/BiKC-plus)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 50 / 84 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 50 / 84 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

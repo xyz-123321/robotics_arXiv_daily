@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 74 / 84 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 74 / 84 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-73.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-08**|**Hybrid Diffusion Policies with Projective Geometric Algebra for Efficient Robot Manipulation Learning**|机构待确认|[2507.05695](http://arxiv.org/abs/2507.05695)|null|
+|**2025-07-08**|**Integrating Diffusion-based Multi-task Learning with Online Reinforcement Learning for Robust Quadruped Robot Control**|机构待确认|[2507.05674](http://arxiv.org/abs/2507.05674)|null|
+|**2025-07-08**|**Stable Tracking-in-the-Loop Control of Cable-Driven Surgical Manipulators under Erroneous Kinematic Chains**|机构待确认|[2507.05663](http://arxiv.org/abs/2507.05663)|null|
+|**2025-07-08**|**DreamGrasp: Zero-Shot 3D Multi-Object Reconstruction from Partial-View Images for Robotic Manipulation**|机构待确认|[2507.05627](http://arxiv.org/abs/2507.05627)|null|
+|**2025-07-07**|**Gaussian Process-Based Active Exploration Strategies in Vision and Touch**|机构待确认|[2507.05522](http://arxiv.org/abs/2507.05522)|**[link](https://events.seas.upenn.edu/event/meam-masters-thesis-defense-gaussian-process-based-active-exploration-strategies-in-vision-and-touch/)**|
+|**2025-07-07**|**A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulation**|机构待确认|[2507.05331](http://arxiv.org/abs/2507.05331)|null|
 |**2025-07-07**|**VOTE: Vision-Language-Action Optimization with Trajectory Ensemble Voting**|机构待确认|[2507.05116](http://arxiv.org/abs/2507.05116)|**[link](https://github.com/LukeLIN-web/VOTE)**|
 |**2025-07-07**|**When Imitation Learning Outperforms Reinforcement Learning in Surgical Action Planning**|机构待确认|[2507.05011](http://arxiv.org/abs/2507.05011)|null|
 |**2025-07-07**|**Training-free Generation of Temporally Consistent Rewards from VLMs**|机构待确认|[2507.04789](http://arxiv.org/abs/2507.04789)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-24**|**Ark: An Open-source Python-based Framework for Robot Learning**|机构待确认|[2506.21628](http://arxiv.org/abs/2506.21628)|null|
 |**2025-06-24**|**FrankenBot: Brain-Morphic Modular Orchestration for Robotic Manipulation with Vision-Language Models**|机构待确认|[2506.21627](http://arxiv.org/abs/2506.21627)|null|
 |**2025-06-26**|**ACTLLM: Action Consistency Tuned Large Language Model**|机构待确认|[2506.21250](http://arxiv.org/abs/2506.21250)|null|
-|**2025-07-02**|**World-aware Planning Narratives Enhance Large Vision-Language Model Planner**|机构待确认|[2506.21230](http://arxiv.org/abs/2506.21230)|null|
-|**2025-06-26**|**UAIbot: Beginner-friendly web-based simulator for interactive robotics learning and research**|机构待确认|[2506.21178](http://arxiv.org/abs/2506.21178)|null|
-|**2025-06-26**|**Knowledge-Driven Imitation Learning: Enabling Generalization Across Diverse Conditions**|机构待确认|[2506.21057](http://arxiv.org/abs/2506.21057)|null|
-|**2025-06-26**|**Parallels Between VLA Model Post-Training and Human Motor Learning: Progress, Challenges, and Trends**|机构待确认|[2506.20966](http://arxiv.org/abs/2506.20966)|**[link](https://github.com/AoqunJin/Awesome-VLA-Post-Training)**|
-|**2025-06-25**|**Learning-Based Distance Estimation for 360° Single-Sensor Setups**|机构待确认|[2506.20586](http://arxiv.org/abs/2506.20586)|null|
-|**2025-06-25**|**Learn to Position -- A Novel Meta Method for Robotic Positioning**|机构待确认|[2506.20445](http://arxiv.org/abs/2506.20445)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 74 / 84 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 74 / 84 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-73.html" rel="prev">上一页</a>

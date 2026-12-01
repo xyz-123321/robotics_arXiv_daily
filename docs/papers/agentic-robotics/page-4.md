@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 194 篇 · 第 4 / 4 页 · 显示 151–194 篇 · 每页 50 篇</p>
+<p class="page-summary">共 198 篇 · 第 4 / 4 页 · 显示 151–198 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -29,6 +29,10 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-03**|**LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation**|机构待确认|[2611.04974](https://arxiv.org/abs/2611.04974)|null|
+|**2026-11-03**|**HTCE: Homeomorphism-inspired Topological Cross-Scene Experience Canonicalization and Reuse for Object Navigation**|机构待确认|[2611.04836](https://arxiv.org/abs/2611.04836)|**[link](https://github.com/startracker0/htce.git)**|
+|**2026-11-03**|**LLM-Assisted Planning with Distributed Onboard Behaviour Tree Execution for Multi-AUV Missions**|机构待确认|[2611.04518](https://arxiv.org/abs/2611.04518)|null|
+|**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|机构待确认|[2611.04255](https://arxiv.org/abs/2611.04255)|null|
 |**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|机构待确认|[2611.04226](https://arxiv.org/abs/2611.04226)|null|
 |**2026-11-02**|**Physical Experience Builds Continual Spatial World Models**|机构待确认|[2611.04016](https://arxiv.org/abs/2611.04016)|null|
 |**2026-11-02**|**VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions**|机构待确认|[2611.03765](https://arxiv.org/abs/2611.03765)|null|
@@ -76,7 +80,7 @@ generated_by: robotics-arxiv-pagination
 
 </div>
 
-<p class="page-summary">共 194 篇 · 第 4 / 4 页 · 显示 151–194 篇 · 每页 50 篇</p>
+<p class="page-summary">共 198 篇 · 第 4 / 4 页 · 显示 151–198 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

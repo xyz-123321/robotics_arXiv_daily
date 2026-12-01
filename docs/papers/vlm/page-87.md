@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-01**|**Med-VCD: Mitigating Hallucination for Medical Large Vision Language Models through Visual Contrastive Decoding**|机构待确认|[2512.01922](http://arxiv.org/abs/2512.01922)|null|
+|**2025-12-01**|**PhyDetEx: Detecting and Explaining the Physical Plausibility of T2V Models**|机构待确认|[2512.01843](http://arxiv.org/abs/2512.01843)|**[link](https://github.com/Zeqing-Wang/PhyDetEx}{https://github.com/Zeqing-Wang/PhyDetEx)**|
+|**2025-12-01**|**OpenREAD: Reinforced Open-Ended Reasoing for End-to-End Autonomous Driving with LLM-as-Critic**|机构待确认|[2512.01830](http://arxiv.org/abs/2512.01830)|null|
+|**2025-12-01**|**CauSight: Learning to Supersense for Visual Causal Discovery**|机构待确认|[2512.01827](http://arxiv.org/abs/2512.01827)|**[link](https://github.com/OpenCausaLab/CauSight)**|
+|**2025-12-01**|**Seeing through Imagination: Learning Scene Geometry via Implicit Spatial World Modeling**|机构待确认|[2512.01821](http://arxiv.org/abs/2512.01821)|null|
+|**2025-12-01**|**Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos**|机构待确认|[2512.01803](http://arxiv.org/abs/2512.01803)|null|
+|**2025-12-01**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|机构待确认|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
+|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|机构待确认|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
+|**2025-12-01**|**VideoScoop: A Non-Traditional Domain-Independent Framework For Video Analysis**|机构待确认|[2512.01769](http://arxiv.org/abs/2512.01769)|null|
+|**2025-12-01**|**FreqEdit: Preserving High-Frequency Features for Robust Multi-Turn Image Editing**|机构待确认|[2512.01755](http://arxiv.org/abs/2512.01755)|null|
+|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|机构待确认|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
+|**2025-12-01**|**StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos**|机构待确认|[2512.01707](http://arxiv.org/abs/2512.01707)|**[link](https://streamgaze.github.io/)**|
+|**2025-12-01**|**DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models**|机构待确认|[2512.01686](http://arxiv.org/abs/2512.01686)|null|
 |**2025-11-28**|**Video-R2: Reinforcing Consistent and Grounded Reasoning in Multimodal Language Models**|机构待确认|[2511.23478](http://arxiv.org/abs/2511.23478)|**[link](https://github.com/mbzuai-oryx/Video-R2)**|
 |**2025-11-28**|**Video-CoM: Interactive Video Reasoning via Chain of Manipulations**|机构待确认|[2511.23477](http://arxiv.org/abs/2511.23477)|**[link](https://github.com/mbzuai-oryx/Video-CoM)**|
 |**2025-11-28**|**Visual Generation Tuning**|机构待确认|[2511.23469](http://arxiv.org/abs/2511.23469)|**[link](https://github.com/hustvl/VGT)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-26**|**SurgMLLMBench: A Multimodal Large Language Model Benchmark Dataset for Surgical Scene Understanding**|机构待确认|[2511.21339](http://arxiv.org/abs/2511.21339)|null|
 |**2025-11-26**|**Co-Training Vision Language Models for Remote Sensing Multi-task Learning**|机构待确认|[2511.21272](http://arxiv.org/abs/2511.21272)|null|
 |**2025-11-26**|**Multi-Reward GRPO for Stable and Prosodic Single-Codebook TTS LLMs at Scale**|机构待确认|[2511.21270](http://arxiv.org/abs/2511.21270)|null|
-|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|机构待确认|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
-|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|机构待确认|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
-|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|机构待确认|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
-|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|机构待确认|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
-|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|机构待确认|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
-|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|机构待确认|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
-|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|机构待确认|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
-|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
-|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|机构待确认|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
-|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|机构待确认|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
-|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|机构待确认|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
-|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|机构待确认|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
-|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|机构待确认|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>

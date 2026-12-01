@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 43 / 51 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 43 / 51 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-24**|**Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving**|机构待确认|[2511.19221](http://arxiv.org/abs/2511.19221)|null|
+|**2025-11-24**|**AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention**|机构待确认|[2511.18960](http://arxiv.org/abs/2511.18960)|null|
+|**2025-11-24**|**Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation**|机构待确认|[2511.18950](http://arxiv.org/abs/2511.18950)|null|
+|**2025-11-24**|**UNeMo: Collaborative Visual-Language Reasoning and Navigation via a Multimodal World Model**|机构待确认|[2511.18845](http://arxiv.org/abs/2511.18845)|null|
+|**2025-11-24**|**VideoPerceiver: Enhancing Fine-Grained Temporal Perception in Video Multimodal Large Language Models**|机构待确认|[2511.18823](http://arxiv.org/abs/2511.18823)|null|
+|**2025-11-24**|**MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent**|机构待确认|[2511.18810](http://arxiv.org/abs/2511.18810)|null|
+|**2025-11-24**|**Understanding Task Transfer in Vision-Language Models**|机构待确认|[2511.18787](http://arxiv.org/abs/2511.18787)|null|
 |**2025-11-24**|**Any4D: Open-Prompt 4D Generation from Natural Language and Images**|机构待确认|[2511.18746](http://arxiv.org/abs/2511.18746)|null|
 |**2025-11-24**|**Beyond Description: Cognitively Benchmarking Fine-Grained Action for Embodied Agents**|机构待确认|[2511.18685](http://arxiv.org/abs/2511.18685)|null|
 |**2025-11-23**|**TRANSPORTER: Transferring Visual Semantics from VLM Manifolds**|机构待确认|[2511.18359](http://arxiv.org/abs/2511.18359)|**[link](https://alexandrosstergiou.github.io/TRANSPORTER)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-18**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|机构待确认|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
 |**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|机构待确认|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
 |**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
-|**2025-11-14**|**AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation**|机构待确认|[2511.11052](http://arxiv.org/abs/2511.11052)|null|
-|**2025-11-14**|**DEFT-LLM: Disentangled Expert Feature Tuning for Micro-Expression Recognition**|机构待确认|[2511.10948](http://arxiv.org/abs/2511.10948)|null|
-|**2025-11-13**|**Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals**|机构待确认|[2511.10615](http://arxiv.org/abs/2511.10615)|null|
-|**2025-11-14**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded Transformer**|机构待确认|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-official/)**|
-|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|机构待确认|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
-|**2025-11-13**|**Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis**|机构待确认|[2511.10254](http://arxiv.org/abs/2511.10254)|null|
-|**2025-11-13**|**SUGAR: Learning Skeleton Representation with Visual-Motion Knowledge for Action Recognition**|机构待确认|[2511.10091](http://arxiv.org/abs/2511.10091)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 43 / 51 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 43 / 51 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

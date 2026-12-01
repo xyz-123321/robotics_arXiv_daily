@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 18 / 84 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 18 / 84 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|机构待确认|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
+|**2026-09-16**|**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**|机构待确认|[2609.18620](http://arxiv.org/abs/2609.18620)|**[link](https://can-lee.github.io/deformsmith-web/)**|
+|**2026-09-16**|**Nonlinear parameter-varying embeddings for nonlinear state estimation with application to a two-link robot manipulator**|机构待确认|[2609.18603](http://arxiv.org/abs/2609.18603)|null|
+|**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|机构待确认|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
+|**2026-09-16**|**InterMASH: A Unified Geometric Representation for Grasp Synthesis**|机构待确认|[2609.18504](http://arxiv.org/abs/2609.18504)|**[link](https://inter-mash.github.io/)**|
+|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|机构待确认|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
 |**2026-09-16**|**ForwardDLO: Model-Based Bimanual Shape Matching of Unconstrained Deformable Linear Objects**|机构待确认|[2609.18455](http://arxiv.org/abs/2609.18455)|null|
 |**2026-09-16**|**DetAug: Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance**|机构待确认|[2609.18395](http://arxiv.org/abs/2609.18395)|null|
 |**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|机构待确认|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-12**|**How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026**|机构待确认|[2609.13679](http://arxiv.org/abs/2609.13679)|null|
 |**2026-09-11**|**Runtime-Incremental Transformer for Reinforcement-Learning-Based Adaptive Control**|机构待确认|[2609.13545](http://arxiv.org/abs/2609.13545)|null|
 |**2026-09-11**|**UniPart: Towards Zero-shot Language-Grounded 3D Part Segmentation for Embodied Interaction**|机构待确认|[2609.12898](http://arxiv.org/abs/2609.12898)|null|
-|**2026-09-11**|**Before the Tipping Point: Force-Guided Active Perception for Shape-Agnostic Estimation of 3D Centers of Mass**|机构待确认|[2609.12894](http://arxiv.org/abs/2609.12894)|**[link](https://stevenmhyland.com/assets/videos/IROS2026.mp4)**|
-|**2026-09-11**|**SCQ: Stabilizing Conservative Q-Learning with Sigmoid-Bounded Entropy**|机构待确认|[2609.12749](http://arxiv.org/abs/2609.12749)|null|
-|**2026-09-11**|**Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining**|机构待确认|[2609.12721](http://arxiv.org/abs/2609.12721)|null|
-|**2026-09-11**|**Online Material Estimation for Conditioned Diffusion Policy in Shaping Deformable Linear Objects**|机构待确认|[2609.12634](http://arxiv.org/abs/2609.12634)|null|
-|**2026-09-14**|**Agent as Policy for Robotic Manipulation**|机构待确认|[2609.12541](http://arxiv.org/abs/2609.12541)|null|
-|**2026-09-10**|**DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization**|机构待确认|[2609.12245](http://arxiv.org/abs/2609.12245)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 18 / 84 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 18 / 84 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

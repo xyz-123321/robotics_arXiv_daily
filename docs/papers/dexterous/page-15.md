@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 721 篇 · 第 15 / 15 页 · 显示 701–721 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 15 / 15 页 · 显示 701–723 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -30,6 +30,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-03-06**|**Dexterous Hand Manipulation via Efficient Imitation-Bootstrapped Online Reinforcement Learning**|机构待确认|[2503.04014](http://arxiv.org/abs/2503.04014)|null|
+|**2025-03-05**|**LensDFF: Language-enhanced Sparse Feature Distillation for Efficient Few-Shot Dexterous Manipulation**|机构待确认|[2503.03890](http://arxiv.org/abs/2503.03890)|null|
 |**2025-03-05**|**Selective Tweezing and Immobilization of Colloids for Dexterous Manipulation of Biological Materials**|机构待确认|[2503.03102](http://arxiv.org/abs/2503.03102)|null|
 |**2025-03-03**|**TacCap: A Wearable FBG-Based Tactile Sensor for Seamless Human-to-Robot Skill Transfer**|机构待确认|[2503.01789](http://arxiv.org/abs/2503.01789)|null|
 |**2025-03-03**|**RoboDexVLM: Visual Language Model-Enabled Task Planning and Motion Control for Dexterous Robot Manipulation**|机构待确认|[2503.01616](http://arxiv.org/abs/2503.01616)|null|
@@ -54,7 +56,7 @@ generated_by: robotics-arxiv-pagination
 
 </div>
 
-<p class="page-summary">共 721 篇 · 第 15 / 15 页 · 显示 701–721 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 15 / 15 页 · 显示 701–723 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

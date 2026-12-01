@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-05**|**TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs**|机构待确认|[2611.07593](http://arxiv.org/abs/2611.07593)|null|
+|**2026-11-05**|**Action-Conditioned VLM Monitoring for Autonomous Vehicle Semantic Anomalies**|机构待确认|[2611.07540](http://arxiv.org/abs/2611.07540)|null|
+|**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|机构待确认|[2611.07532](http://arxiv.org/abs/2611.07532)|null|
+|**2026-11-05**|**Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model**|机构待确认|[2611.07513](http://arxiv.org/abs/2611.07513)|**[link](https://github.com/lose4578/Concertina)**|
+|**2026-11-05**|**MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments**|机构待确认|[2611.07417](http://arxiv.org/abs/2611.07417)|null|
+|**2026-11-05**|**Where Do Reported Long-Video QA Gains Come From? A Controlled Audit of Frame Selection, Evidence Injection, and Expert Routing**|机构待确认|[2611.07329](http://arxiv.org/abs/2611.07329)|**[link](https://github.com/mikeslin-ir/long-video-qa-audit)**|
+|**2026-11-04**|**Compositional Unalignment: Auditing Safety in Large Vision-Language Models**|机构待确认|[2611.07216](http://arxiv.org/abs/2611.07216)|null|
+|**2026-11-04**|**SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation**|机构待确认|[2611.07063](http://arxiv.org/abs/2611.07063)|**[link](https://github.com/MR-Sherif/SD-LoRA.git)**|
+|**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|机构待确认|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
+|**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|机构待确认|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
+|**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|机构待确认|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
+|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|机构待确认|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
+|**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|机构待确认|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
 |**2026-11-04**|**Traffic-VL: Reinforced Vision-Language Models for Generalizable End-to-End Traffic Signal Control**|机构待确认|[2611.06353](http://arxiv.org/abs/2611.06353)|null|
 |**2026-11-04**|**Beyond Scene Shortcuts: Action-Centric Video-Text Alignment for Fine-Grained Action Understanding**|机构待确认|[2611.06302](http://arxiv.org/abs/2611.06302)|null|
 |**2026-11-04**|**MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection**|机构待确认|[2611.06282](http://arxiv.org/abs/2611.06282)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|机构待确认|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
 |**2026-11-02**|**Behavioral Affinity Transduction for Zero-Shot Vision-Language Classification**|机构待确认|[2611.03132](http://arxiv.org/abs/2611.03132)|null|
 |**2026-11-02**|**SurgPace: Complexity-Aware Progressive Distillation for Surgical Multimodal Large Language Models**|机构待确认|[2611.03125](http://arxiv.org/abs/2611.03125)|**[link](https://github.com/hezhicheng2002/SurgPace)**|
-|**2026-11-02**|**DR Pixel: Page-Native Deep Research with Vision-Language Models**|机构待确认|[2611.03097](http://arxiv.org/abs/2611.03097)|null|
-|**2026-11-02**|**VL-Dedup: Graded Multimodal Entity Resolution for Image-Text Data Deduplication**|机构待确认|[2611.03080](http://arxiv.org/abs/2611.03080)|null|
-|**2026-11-02**|**VLM-as-a-Judge for Person Re-Identification**|机构待确认|[2611.03027](http://arxiv.org/abs/2611.03027)|**[link](https://github.com/bdager/JudgeReID)**|
-|**2026-11-02**|**VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision**|机构待确认|[2611.03023](http://arxiv.org/abs/2611.03023)|null|
-|**2026-11-02**|**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**|机构待确认|[2611.02896](http://arxiv.org/abs/2611.02896)|null|
-|**2026-11-02**|**Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences**|机构待确认|[2611.02759](http://arxiv.org/abs/2611.02759)|**[link](https://cvlab-kaist.github.io/Trace4D)**|
-|**2026-11-02**|**GeoGuesser Bench: Benchmarking Vision-Language Agents on Interactive Geolocation**|机构待确认|[2611.02698](http://arxiv.org/abs/2611.02698)|null|
-|**2026-11-02**|**PriCBMs: Multi-granular Concept Bottleneck Vision-Language Models for Visual Privacy Recognition**|机构待确认|[2611.02661](http://arxiv.org/abs/2611.02661)|**[link](https://github.com/sun2293674491-dotcom/PriCBMs)**|
-|**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|机构待确认|[2611.02581](http://arxiv.org/abs/2611.02581)|**[link](https://github.com/CMME-Lab/SMILE}{here)**|
-|**2026-11-02**|**Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence**|机构待确认|[2611.02433](http://arxiv.org/abs/2611.02433)|null|
-|**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|机构待确认|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
-|**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|机构待确认|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
-|**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|机构待确认|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

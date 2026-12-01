@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 71 / 131 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 71 / 131 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-11**|**SimuScene: Training and Benchmarking Code Generation to Simulate Physical Scenarios**|机构待确认|[2602.10840](http://arxiv.org/abs/2602.10840)|null|
+|**2026-02-11**|**Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training**|机构待确认|[2602.10815](http://arxiv.org/abs/2602.10815)|**[link](https://github.com/byyx666/DC-SFT)**|
+|**2026-02-11**|**DeepImageSearch: Benchmarking Multimodal Agents for Context-Aware Image Retrieval in Visual Histories**|机构待确认|[2602.10809](http://arxiv.org/abs/2602.10809)|null|
+|**2026-02-11**|**From Steering to Pedalling: Do Autonomous Driving VLMs Generalize to Cyclist-Assistive Spatial Perception and Planning?**|机构待确认|[2602.10771](http://arxiv.org/abs/2602.10771)|null|
+|**2026-02-11**|**Reinforced Curriculum Pre-Alignment for Domain-Adaptive VLMs**|机构待确认|[2602.10740](http://arxiv.org/abs/2602.10740)|null|
+|**2026-02-11**|**Say, Dream, and Act: Learning Video World Models for Instruction-Driven Robot Manipulation**|机构待确认|[2602.10717](http://arxiv.org/abs/2602.10717)|null|
+|**2026-02-11**|**Assessing Vision-Language Models for Perception in Autonomous Underwater Robotic Software**|机构待确认|[2602.10655](http://arxiv.org/abs/2602.10655)|null|
+|**2026-02-11**|**LAP: Language-Action Pre-Training Enables Zero-shot Cross-Embodiment Transfer**|机构待确认|[2602.10556](http://arxiv.org/abs/2602.10556)|**[link](https://lap-vla.github.io)**|
+|**2026-02-11**|**MapVerse: A Benchmark for Geospatial Question Answering on Diverse Real-World Maps**|机构待确认|[2602.10518](http://arxiv.org/abs/2602.10518)|null|
+|**2026-02-11**|**Found-RL: foundation model-enhanced reinforcement learning for autonomous driving**|机构待确认|[2602.10458](http://arxiv.org/abs/2602.10458)|**[link](https://github.com/ys-qu/found-rl)**|
+|**2026-02-11**|**HII-DPO: Eliminate Hallucination via Accurate Hallucination-Inducing Counterfactual Images**|机构待确认|[2602.10425](http://arxiv.org/abs/2602.10425)|null|
+|**2026-02-11**|**LocoVLM: Grounding Vision and Language for Adapting Versatile Legged Locomotion Policies**|机构待确认|[2602.10399](http://arxiv.org/abs/2602.10399)|**[link](https://locovlm.github.io)**|
+|**2026-02-11**|**When Tables Go Crazy: Evaluating Multimodal Models on French Financial Documents**|机构待确认|[2602.10384](http://arxiv.org/abs/2602.10384)|null|
 |**2026-02-10**|**ST4VLA: Spatially Guided Training for Vision-Language-Action Models**|机构待确认|[2602.10109](http://arxiv.org/abs/2602.10109)|null|
 |**2026-02-11**|**Fake-HR1: Rethinking Reasoning of Vision Language Model for Synthetic Image Detection**|机构待确认|[2602.10042](http://arxiv.org/abs/2602.10042)|null|
 |**2026-02-10**|**RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation**|机构待确认|[2602.09973](http://arxiv.org/abs/2602.09973)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-07**|**From Dead Pixels to Editable Slides: Infographic Reconstruction into Native Google Slides via Vision-Language Region Understanding**|机构待确认|[2602.07645](http://arxiv.org/abs/2602.07645)|null|
 |**2026-02-07**|**LCLA: Language-Conditioned Latent Alignment for Vision-Language Navigation**|机构待确认|[2602.07629](http://arxiv.org/abs/2602.07629)|null|
 |**2026-02-07**|**HistoMet: A Pan-Cancer Deep Learning Framework for Prognostic Prediction of Metastatic Progression and Site Tropism from Primary Tumor Histopathology**|机构待确认|[2602.07608](http://arxiv.org/abs/2602.07608)|null|
-|**2026-02-07**|**From Native Memes to Global Moderation: Cros-Cultural Evaluation of Vision-Language Models for Hateful Meme Detection**|机构待确认|[2602.07497](http://arxiv.org/abs/2602.07497)|null|
-|**2026-02-07**|**Toward Vision-Language Assistants for Radio Astronomical Source Analysis**|机构待确认|[2602.07469](http://arxiv.org/abs/2602.07469)|null|
-|**2026-02-07**|**Bridging Speech, Emotion, and Motion: a VLM-based Multimodal Edge-deployable Framework for Humanoid Robots**|机构待确认|[2602.07434](http://arxiv.org/abs/2602.07434)|null|
-|**2026-02-06**|**POP: Online Structural Pruning Enables Efficient Inference of Large Foundation Models**|机构待确认|[2602.06822](http://arxiv.org/abs/2602.06822)|null|
-|**2026-02-06**|**Same Answer, Different Representations: Hidden instability in VLMs**|机构待确认|[2602.06652](http://arxiv.org/abs/2602.06652)|null|
-|**2026-02-06**|**CauCLIP: Bridging the Sim-to-Real Gap in Surgical Video Understanding via Causality-Inspired Vision-Language Modeling**|机构待确认|[2602.06619](http://arxiv.org/abs/2602.06619)|null|
-|**2026-02-06**|**SPARC: Separating Perception And Reasoning Circuits for Test-time Scaling of VLMs**|机构待确认|[2602.06566](http://arxiv.org/abs/2602.06566)|null|
-|**2026-02-06**|**Universal Anti-forensics Attack against Image Forgery Detection via Multi-modal Guidance**|机构待确认|[2602.06530](http://arxiv.org/abs/2602.06530)|null|
-|**2026-02-06**|**FloorplanVLM: A Vision-Language Model for Floorplan Vectorization**|机构待确认|[2602.06507](http://arxiv.org/abs/2602.06507)|null|
-|**2026-02-06**|**MeDocVL: A Visual Language Model for Medical Document Understanding and Parsing**|机构待确认|[2602.06402](http://arxiv.org/abs/2602.06402)|null|
-|**2026-02-06**|**POINTS-GUI-G: GUI-Grounding Journey**|机构待确认|[2602.06391](http://arxiv.org/abs/2602.06391)|null|
-|**2026-02-05**|**Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings**|机构待确认|[2602.06218](http://arxiv.org/abs/2602.06218)|null|
-|**2026-02-05**|**DeDPO: Debiased Direct Preference Optimization for Diffusion Models**|机构待确认|[2602.06195](http://arxiv.org/abs/2602.06195)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 71 / 131 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 71 / 131 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>

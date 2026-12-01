@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-08**|**Dropout Prompt Learning: Towards Robust and Adaptive Vision-Language Models**|机构待确认|[2512.07234](http://arxiv.org/abs/2512.07234)|null|
+|**2025-12-08**|**Pay Less Attention to Function Words for Free Robustness of Vision-Language Models**|机构待确认|[2512.07222](http://arxiv.org/abs/2512.07222)|**[link](https://github.com/michaeltian108/FDA)**|
+|**2025-12-08**|**VFM-VLM: Vision Foundation Model and Vision Language Model based Visual Comparison for 3D Pose Estimation**|机构待确认|[2512.07215](http://arxiv.org/abs/2512.07215)|null|
+|**2025-12-08**|**MMRPT: MultiModal Reinforcement Pre-Training via Masked Vision-Dependent Reasoning**|机构待确认|[2512.07203](http://arxiv.org/abs/2512.07203)|null|
+|**2025-12-08**|**Using Vision-Language Models as Proxies for Social Intelligence in Human-Robot Interaction**|机构待确认|[2512.07177](http://arxiv.org/abs/2512.07177)|null|
+|**2025-12-08**|**CHIMERA: Adaptive Cache Injection and Semantic Anchor Prompting for Zero-shot Image Morphing with Morphing-oriented Metrics**|机构待确认|[2512.07155](http://arxiv.org/abs/2512.07155)|**[link](https://cmlab-korea.github.io/CHIMERA/)**|
+|**2025-12-08**|**Think-Reflect-Revise: A Policy-Guided Reflective Framework for Safety Alignment in Large Vision Language Models**|机构待确认|[2512.07141](http://arxiv.org/abs/2512.07141)|null|
+|**2025-12-08**|**A Large-Scale Multimodal Dataset and Benchmarks for Human Activity Scene Understanding and Reasoning**|机构待确认|[2512.07136](http://arxiv.org/abs/2512.07136)|**[link](https://github.com/openaiotlab/CUHK-X)**|
+|**2025-12-08**|**DART: Leveraging Multi-Agent Disagreement for Tool Recruitment in Multimodal Reasoning**|机构待确认|[2512.07132](http://arxiv.org/abs/2512.07132)|**[link](https://github.com/nsivaku/dart)**|
+|**2025-12-08**|**MulCLIP: A Multi-level Alignment Framework for Enhancing Fine-grained Long-context CLIP**|机构待确认|[2512.07128](http://arxiv.org/abs/2512.07128)|null|
+|**2025-12-07**|**Structural and Disentangled Adaptation of Large Vision Language Models for Multimodal Recommendation**|机构待确认|[2512.06883](http://arxiv.org/abs/2512.06883)|**[link](https://github.com/RaoZhongtao/SDA)**|
+|**2025-12-05**|**Training-Time Action Conditioning for Efficient Real-Time Chunking**|机构待确认|[2512.05964](http://arxiv.org/abs/2512.05964)|null|
+|**2025-12-05**|**M4-RAG: A Massive-Scale Multilingual Multi-Cultural Multimodal RAG**|机构待确认|[2512.05959](http://arxiv.org/abs/2512.05959)|**[link](https://github.com/davidanugraha/M4-RAG)**|
 |**2025-12-05**|**SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models**|机构待确认|[2512.05955](http://arxiv.org/abs/2512.05955)|null|
 |**2025-12-05**|**TRACE: A Framework for Analyzing and Enhancing Stepwise Reasoning in Vision-Language Models**|机构待确认|[2512.05943](http://arxiv.org/abs/2512.05943)|null|
 |**2025-12-05**|**Zoom in, Click out: Unlocking and Evaluating the Potential of Zooming for GUI Grounding**|机构待确认|[2512.05941](http://arxiv.org/abs/2512.05941)|**[link](https://github.com/Princeton-AI2-Lab/ZoomClick)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-04**|**SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding**|机构待确认|[2512.04643](http://arxiv.org/abs/2512.04643)|null|
 |**2025-12-04**|**Turbo-Muon: Accelerating Orthogonality-Based Optimization with Pre-Conditioning**|机构待确认|[2512.04632](http://arxiv.org/abs/2512.04632)|null|
 |**2025-12-04**|**Neural Decoding of Overt Speech from ECoG Using Vision Transformers and Contrastive Representation Learning**|机构待确认|[2512.04618](http://arxiv.org/abs/2512.04618)|null|
-|**2025-12-04**|**Malicious Image Analysis via Vision-Language Segmentation Fusion: Detection, Element, and Location in One-shot**|机构待确认|[2512.04599](http://arxiv.org/abs/2512.04599)|null|
-|**2025-12-04**|**When Robots Should Say "I Don't Know": Benchmarking Abstention in Embodied Question Answering**|机构待确认|[2512.04597](http://arxiv.org/abs/2512.04597)|null|
-|**2025-12-04**|**SAM3-I: Segment Anything with Instructions**|机构待确认|[2512.04585](http://arxiv.org/abs/2512.04585)|**[link](https://github.com/debby-0527/SAM3-I)**|
-|**2025-12-03**|**SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL**|机构待确认|[2512.04069](http://arxiv.org/abs/2512.04069)|null|
-|**2025-12-03**|**Stable Signer: Hierarchical Sign Language Generative Model**|机构待确认|[2512.04048](http://arxiv.org/abs/2512.04048)|**[link](https://stablesigner.github.io)**|
-|**2025-12-03**|**Jina-VLM: Small Multilingual Vision Language Model**|机构待确认|[2512.04032](http://arxiv.org/abs/2512.04032)|null|
-|**2025-12-03**|**DIQ-H: Evaluating Hallucination Persistence in VLMs Under Temporal Visual Degradation**|机构待确认|[2512.03992](http://arxiv.org/abs/2512.03992)|null|
-|**2025-12-03**|**TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning**|机构待确认|[2512.03963](http://arxiv.org/abs/2512.03963)|null|
-|**2025-12-03**|**Hierarchical Vision Language Action Model Using Success and Failure Demonstrations**|机构待确认|[2512.03913](http://arxiv.org/abs/2512.03913)|**[link](https://vine-vla.github.io/)**|
-|**2025-12-03**|**OmniDexVLG: Learning Dexterous Grasp Generation from Vision Language Model-Guided Grasp Semantics, Taxonomy and Functional Affordance**|机构待确认|[2512.03874](http://arxiv.org/abs/2512.03874)|**[link](https://sites.google.com/view/omnidexvlg)**|
-|**2025-12-03**|**PULSE: A Unified Multi-Task Architecture for Cardiac Segmentation, Diagnosis, and Few-Shot Cross-Modality Clinical Adaptation**|机构待确认|[2512.03848](http://arxiv.org/abs/2512.03848)|null|
-|**2025-12-03**|**AdaptVision: Efficient Vision-Language Models via Adaptive Visual Acquisition**|机构待确认|[2512.03794](http://arxiv.org/abs/2512.03794)|**[link](https://github.com/AdaptVision/AdaptVision)**|
-|**2025-12-03**|**Universally Converging Representations of Matter Across Scientific Foundation Models**|机构待确认|[2512.03750](http://arxiv.org/abs/2512.03750)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 29 / 51 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 29 / 51 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-05**|**ActionMap: Robot Policy Learning via Voxel Action Heatmap**|机构待确认|[2606.06904](http://arxiv.org/abs/2606.06904)|null|
+|**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|机构待确认|[2606.06836](http://arxiv.org/abs/2606.06836)|null|
+|**2026-06-04**|**Robots Need More than VLA and World Models**|机构待确认|[2606.06556](http://arxiv.org/abs/2606.06556)|null|
+|**2026-06-04**|**TempoVLA: Learning Speed-Controllable Vision-Language-Action Policies**|机构待确认|[2606.06491](http://arxiv.org/abs/2606.06491)|null|
+|**2026-06-04**|**MPCoT: Reward-Guided Multi-Path Latent Reasoning for Test-Time Scalable Vision-Language-Action**|机构待确认|[2606.06245](http://arxiv.org/abs/2606.06245)|null|
+|**2026-06-04**|**AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding**|机构待确认|[2606.06155](http://arxiv.org/abs/2606.06155)|**[link](https://github.com/Skywalker-yqz/AffordanceVLA)**|
+|**2026-06-04**|**WorldFly: A World-Model-Based Vision-Language-Action Model for UAV Navigation**|机构待确认|[2606.06147](http://arxiv.org/abs/2606.06147)|null|
 |**2026-06-04**|**World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis**|机构待确认|[2606.05979](http://arxiv.org/abs/2606.05979)|null|
 |**2026-06-04**|**PiL-World: A Chunk-Wise World Model for VLA Policy-in-the-Loop Evaluation**|机构待确认|[2606.05773](http://arxiv.org/abs/2606.05773)|null|
 |**2026-06-04**|**Let It Be Simple: One-Step Action Generation for Vision-Language-Action Models**|机构待确认|[2606.05737](http://arxiv.org/abs/2606.05737)|**[link](https://github.com/bondtesty/let-it-be-simple)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-12**|**Beyond World-Frame Action Heads: Motion-Centric Action Frames for Vision-Language-Action Models**|机构待确认|[2605.11809](http://arxiv.org/abs/2605.11809)|null|
 |**2026-05-12**|**DreamAvoid: Critical-Phase Test-Time Dreaming to Avoid Failures in VLA Policies**|机构待确认|[2605.11750](http://arxiv.org/abs/2605.11750)|**[link](https://github.com/XianzheFan/DreamAvoid)**|
 |**2026-05-12**|**OOM-Free Alpamayo via CPU-GPU Memory Swapping for Vision-Language-Action Models**|机构待确认|[2605.11678](http://arxiv.org/abs/2605.11678)|null|
-|**2026-05-12**|**Dynamic Execution Commitment of Vision-Language-Action Models**|机构待确认|[2605.11567](http://arxiv.org/abs/2605.11567)|**[link](https://inceptionwang.github.io/A3/)**|
-|**2026-05-12**|**RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning**|机构待确认|[2605.11564](http://arxiv.org/abs/2605.11564)|null|
-|**2026-05-12**|**Offline Policy Evaluation for Manipulation Policies via Discounted Liveness Formulation**|机构待确认|[2605.11479](http://arxiv.org/abs/2605.11479)|null|
-|**2026-05-12**|**Overcoming Dynamics-Blindness: Training-Free Pace-and-Path Correction for VLA Models**|机构待确认|[2605.11459](http://arxiv.org/abs/2605.11459)|null|
-|**2026-05-11**|**Do Vision-Language-Models show human-like logical problem-solving capability in point and click puzzle games?**|机构待确认|[2605.11223](http://arxiv.org/abs/2605.11223)|null|
-|**2026-05-11**|**RankQ: Offline-to-Online Reinforcement Learning via Self-Supervised Action Ranking**|机构待确认|[2605.11151](http://arxiv.org/abs/2605.11151)|**[link](https://horizonrobotics.github.io/gail/rankq)**|
-|**2026-05-11**|**SEVO: Semantic-Enhanced Virtual Observation for Robust VLA Manipulation via Active Illumination and Data-Centric Collection**|机构待确认|[2605.11114](http://arxiv.org/abs/2605.11114)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 29 / 51 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 29 / 51 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>

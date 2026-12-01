@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 59 / 131 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 59 / 131 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|机构待确认|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
+|**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|机构待确认|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
+|**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|机构待确认|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
+|**2026-03-25**|**ELITE: Experiential Learning and Intent-Aware Transfer for Self-improving Embodied Agents**|机构待确认|[2603.24018](http://arxiv.org/abs/2603.24018)|null|
+|**2026-03-25**|**Revealing Multi-View Hallucination in Large Vision-Language Models**|机构待确认|[2603.23934](http://arxiv.org/abs/2603.23934)|null|
+|**2026-03-25**|**DP^2-VL: Private Photo Dataset Protection by Data Poisoning for Vision-Language Models**|机构待确认|[2603.23925](http://arxiv.org/abs/2603.23925)|null|
+|**2026-03-25**|**Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding**|机构待确认|[2603.23914](http://arxiv.org/abs/2603.23914)|null|
+|**2026-03-25**|**Can VLMs Reason Robustly? A Neuro-Symbolic Investigation**|机构待确认|[2603.23867](http://arxiv.org/abs/2603.23867)|**[link](https://github.com/uiuctml/VLC)**|
+|**2026-03-25**|**SCoOP: Semantic Consistent Opinion Pooling for Uncertainty Quantification in Multiple Vision-Language Model Systems**|机构待确认|[2603.23853](http://arxiv.org/abs/2603.23853)|**[link](https://github.com/chungenyu6/SCoOP)**|
+|**2026-03-24**|**Grounding Vision and Language to 3D Masks for Long-Horizon Box Rearrangement**|机构待确认|[2603.23676](http://arxiv.org/abs/2603.23676)|null|
+|**2026-03-24**|**MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage**|机构待确认|[2603.23501](http://arxiv.org/abs/2603.23501)|null|
+|**2026-03-24**|**VISion On Request: Enhanced VLLM efficiency with sparse, dynamically selected, vision-language interactions**|机构待确认|[2603.23495](http://arxiv.org/abs/2603.23495)|null|
+|**2026-03-24**|**ARGENT: Adaptive Hierarchical Image-Text Representations**|机构待确认|[2603.23311](http://arxiv.org/abs/2603.23311)|null|
 |**2026-03-24**|**Gaze-Regularized VLMs for Ego-Centric Behavior Understanding**|机构待确认|[2603.23190](http://arxiv.org/abs/2603.23190)|null|
 |**2026-03-24**|**Conformal Cross-Modal Active Learning**|机构待确认|[2603.23159](http://arxiv.org/abs/2603.23159)|null|
 |**2026-03-24**|**Describe-Then-Act: Proactive Agent Steering via Distilled Language-Action World Models**|机构待确认|[2603.23149](http://arxiv.org/abs/2603.23149)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-23**|**IGV-RRT: Prior-Real-Time Observation Fusion for Active Object Search in Changing Environments**|机构待确认|[2603.21887](http://arxiv.org/abs/2603.21887)|null|
 |**2026-03-23**|**Getting to the Point: Why Pointing Improves LVLMs**|机构待确认|[2603.21746](http://arxiv.org/abs/2603.21746)|null|
 |**2026-03-23**|**Rethinking Token Reduction for Large Vision-Language Models**|机构待确认|[2603.21701](http://arxiv.org/abs/2603.21701)|**[link](https://github.com/MArSha1147/MetaCompress)**|
-|**2026-03-23**|**Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection**|机构待确认|[2603.21511](http://arxiv.org/abs/2603.21511)|**[link](https://github.com/wistful-8029/BTP-3DAD}{https://github.com/wistful-8029/BTP-3DAD)**|
-|**2026-03-23**|**Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification**|机构待确认|[2603.21504](http://arxiv.org/abs/2603.21504)|**[link](https://github.com/Jayanie/HIPSS)**|
-|**2026-03-23**|**Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models**|机构待确认|[2603.21484](http://arxiv.org/abs/2603.21484)|null|
-|**2026-03-23**|**ALADIN:Attribute-Language Distillation Network for Person Re-Identification**|机构待确认|[2603.21482](http://arxiv.org/abs/2603.21482)|null|
-|**2026-03-22**|**ResPrune: Text-Conditioned Subspace Reconstruction for Visual Token Pruning in Large Vision-Language Models**|机构待确认|[2603.21105](http://arxiv.org/abs/2603.21105)|null|
-|**2026-03-22**|**NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection**|机构待确认|[2603.21069](http://arxiv.org/abs/2603.21069)|null|
-|**2026-03-22**|**When Minor Edits Matter: LLM-Driven Prompt Attack for Medical VLM Robustness in Ultrasound**|机构待确认|[2603.21047](http://arxiv.org/abs/2603.21047)|null|
-|**2026-03-22**|**SkinCLIP-VL: Consistency-Aware Vision-Language Learning for Multimodal Skin Cancer Diagnosis**|机构待确认|[2603.21010](http://arxiv.org/abs/2603.21010)|null|
-|**2026-03-22**|**Consistent but Dangerous: Per-Sample Safety Classification Reveals False Reliability in Medical Vision-Language Models**|机构待确认|[2603.20985](http://arxiv.org/abs/2603.20985)|null|
-|**2026-03-21**|**Swim2Real: VLM-Guided System Identification for Sim-to-Real Transfer**|机构待确认|[2603.20827](http://arxiv.org/abs/2603.20827)|**[link](https://swim2real.github.io)**|
-|**2026-03-21**|**ME-IQA: Memory-Enhanced Image Quality Assessment via Re-Ranking**|机构待确认|[2603.20785](http://arxiv.org/abs/2603.20785)|null|
-|**2026-03-21**|**VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation**|机构待确认|[2603.20731](http://arxiv.org/abs/2603.20731)|null|
-|**2026-03-21**|**Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models**|机构待确认|[2603.20697](http://arxiv.org/abs/2603.20697)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 59 / 131 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 59 / 131 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>

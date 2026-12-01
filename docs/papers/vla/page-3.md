@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**|机构待确认|[2611.32233](https://arxiv.org/abs/2611.32233)|null|
+|**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|机构待确认|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
+|**2026-11-24**|**KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation**|机构待确认|[2611.32081](https://arxiv.org/abs/2611.32081)|null|
+|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|机构待确认|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
+|**2026-11-24**|**Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models**|机构待确认|[2611.31954](https://arxiv.org/abs/2611.31954)|**[link](https://lin0e0.github.io/TauPrune-VLA/)**|
+|**2026-11-24**|**Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning**|机构待确认|[2611.31903](https://arxiv.org/abs/2611.31903)|null|
+|**2026-11-24**|**RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments**|机构待确认|[2611.31894](https://arxiv.org/abs/2611.31894)|null|
 |**2026-11-24**|**LeanWAM: Learning Latent World Action Models from Frozen Video Models**|机构待确认|[2611.31740](https://arxiv.org/abs/2611.31740)|**[link](https://shaolonl-16.github.io/leanwam/)**|
 |**2026-11-24**|**Weight-Space Programming for Targeted Repair of Robot Foundation Models**|机构待确认|[2611.31715](https://arxiv.org/abs/2611.31715)|null|
 |**2026-11-23**|**FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator**|机构待确认|[2611.31577](https://arxiv.org/abs/2611.31577)|null|
@@ -43,7 +50,7 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-23**|**Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action**|机构待确认|[2611.31240](https://arxiv.org/abs/2611.31240)|**[link](https://cvlab-kaist.github.io/MoOP)**|
 |**2026-11-23**|**FATCAT: Fault Injection Attacks Targeting Chip-level Alignment**|机构待确认|[2611.31129](https://arxiv.org/abs/2611.31129)|null|
 |**2026-11-23**|**WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models**|机构待确认|[2611.31126](https://arxiv.org/abs/2611.31126)|null|
-|**2026-11-23**|**NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly**|机构待确认|[2611.31099](https://arxiv.org/abs/2611.31099)|null|
+|**2026-11-23**|**NoveltyGate: Robots Should Compute What They Haven&#x27;t Seen**|机构待确认|[2611.31099](https://arxiv.org/abs/2611.31099)|null|
 |**2026-11-23**|**Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine**|机构待确认|[2611.31038](https://arxiv.org/abs/2611.31038)|null|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|机构待确认|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
 |**2026-11-23**|**World Models as Native Latent Action Models**|机构待确认|[2611.30898](https://arxiv.org/abs/2611.30898)|**[link](https://pawteam-eai.github.io/native-lam/)**|
@@ -76,17 +83,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|机构待确认|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
 |**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|机构待确认|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
 |**2026-11-22**|**A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration**|机构待确认|[2611.29279](https://arxiv.org/abs/2611.29279)|null|
-|**2026-11-22**|**$ζ_0$ : A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control**|机构待确认|[2611.29277](https://arxiv.org/abs/2611.29277)|**[link](https://github.com/chenyizhi123/Zeta0)**|
-|**2026-11-22**|**InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning**|机构待确认|[2611.29230](https://arxiv.org/abs/2611.29230)|null|
-|**2026-11-21**|**JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models**|机构待确认|[2611.29096](https://arxiv.org/abs/2611.29096)|null|
-|**2026-11-21**|**NAT: Scaling Causal Neural Action Tokenizers Across Embodiments**|机构待确认|[2611.28873](https://arxiv.org/abs/2611.28873)|null|
-|**2026-11-21**|**KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics**|机构待确认|[2611.28871](https://arxiv.org/abs/2611.28871)|null|
-|**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|机构待确认|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
-|**2026-11-21**|**Spatially Grounded Latent Lookahead for Vision-Language-Action Models**|机构待确认|[2611.28839](https://arxiv.org/abs/2611.28839)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

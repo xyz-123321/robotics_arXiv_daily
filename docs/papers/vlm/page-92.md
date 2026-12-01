@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 92 / 131 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 92 / 131 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|机构待确认|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
+|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|机构待确认|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
+|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|机构待确认|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
+|**2025-11-07**|**Visual Spatial Tuning**|机构待确认|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
+|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|机构待确认|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
+|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|机构待确认|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
+|**2025-11-07**|**iFlyBot-VLM Technical Report**|机构待确认|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
+|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|机构待确认|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
+|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|机构待确认|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
+|**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|机构待确认|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
+|**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|机构待确认|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
+|**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|机构待确认|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
+|**2025-11-06**|**Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm**|机构待确认|[2511.04570](http://arxiv.org/abs/2511.04570)|null|
 |**2025-11-06**|**Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment**|机构待确认|[2511.04555](http://arxiv.org/abs/2511.04555)|**[link](https://github.com/MINT-SJTU/Evo-1)**|
 |**2025-11-07**|**ThaiOCRBench: A Task-Diverse Benchmark for Vision-Language Understanding in Thai**|机构待确认|[2511.04479](http://arxiv.org/abs/2511.04479)|null|
 |**2025-11-06**|**GUI-360: A Comprehensive Dataset and Benchmark for Computer-Using Agents**|机构待确认|[2511.04307](http://arxiv.org/abs/2511.04307)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|机构待确认|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
 |**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|机构待确认|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
 |**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|机构待确认|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
-|**2025-10-31**|**ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models**|机构待确认|[2510.27256](http://arxiv.org/abs/2510.27256)|null|
-|**2025-11-03**|**Enhancing Spatio-Temporal Zero-shot Action Recognition with Language-driven Description Attributes**|机构待确认|[2510.27255](http://arxiv.org/abs/2510.27255)|null|
-|**2025-10-31**|**Generating Accurate and Detailed Captions for High-Resolution Images**|机构待确认|[2510.27164](http://arxiv.org/abs/2510.27164)|null|
-|**2025-10-30**|**MoME: Mixture of Visual Language Medical Experts for Medical Imaging Segmentation**|机构待确认|[2510.26996](http://arxiv.org/abs/2510.26996)|null|
-|**2025-10-30**|**MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models**|机构待确认|[2510.26937](http://arxiv.org/abs/2510.26937)|**[link](https://github.com/MM-OPERA-Bench/MM-OPERA)**|
-|**2025-10-30**|**NaviTrace: Evaluating Embodied Navigation of Vision-Language Models**|机构待确认|[2510.26909](http://arxiv.org/abs/2510.26909)|null|
-|**2025-10-30**|**Cognition Envelopes for Bounded AI Reasoning in Autonomous UAS Operations**|机构待确认|[2510.26905](http://arxiv.org/abs/2510.26905)|null|
-|**2025-10-30**|**Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench**|机构待确认|[2510.26865](http://arxiv.org/abs/2510.26865)|**[link](https://flageval-baai.github.io/MeasureBenchPage/)**|
-|**2025-11-03**|**ChartAB: A Benchmark for Chart Grounding & Dense Alignment**|机构待确认|[2510.26781](http://arxiv.org/abs/2510.26781)|null|
-|**2025-10-30**|**SteerVLM: Robust Model Control through Lightweight Activation Steering for Vision Language Models**|机构待确认|[2510.26769](http://arxiv.org/abs/2510.26769)|null|
-|**2025-10-30**|**All You Need for Object Detection: From Pixels, Points, and Prompts to Next-Gen Fusion and Multimodal LLMs/VLMs in Autonomous Vehicles**|机构待确认|[2510.26641](http://arxiv.org/abs/2510.26641)|null|
-|**2025-10-30**|**Counteracting Matthew Effect in Self-Improvement of LVLMs through Head-Tail Re-balancing**|机构待确认|[2510.26474](http://arxiv.org/abs/2510.26474)|null|
-|**2025-11-03**|**Representation-Level Counterfactual Calibration for Debiased Zero-Shot Recognition**|机构待确认|[2510.26466](http://arxiv.org/abs/2510.26466)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 92 / 131 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 92 / 131 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>

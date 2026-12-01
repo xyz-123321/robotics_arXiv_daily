@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-23**|**Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints**|机构待确认|[2606.24353](http://arxiv.org/abs/2606.24353)|null|
+|**2026-06-23**|**Ill-Posed by Design: Probing Evidence Use in VLMs**|机构待确认|[2606.24335](http://arxiv.org/abs/2606.24335)|null|
+|**2026-06-23**|**A Benchmark for Hallucination Detection in VLMs for Gastrointestinal Endoscopy**|机构待确认|[2606.24115](http://arxiv.org/abs/2606.24115)|null|
+|**2026-06-23**|**DriveStack-VLA: Render-Teacher Alignment for BEV-Based DeepStack Vision-Language-Action Model**|机构待确认|[2606.24051](http://arxiv.org/abs/2606.24051)|null|
+|**2026-06-22**|**Trustworthy Image Authentication using Forensic Knowledge Graphs**|机构待确认|[2606.23917](http://arxiv.org/abs/2606.23917)|null|
+|**2026-06-22**|**The Professor: Multi-Teacher Unsupervised Prompt Distillation for Vision-Language Models**|机构待确认|[2606.23897](http://arxiv.org/abs/2606.23897)|null|
+|**2026-06-22**|**REALM: A Unified Red-Teaming Benchmark for Physical-World VLMs**|机构待确认|[2606.23892](http://arxiv.org/abs/2606.23892)|**[link](https://github.com/UCF-ML-Research/REALM)**|
+|**2026-06-22**|**E-MRL: Cross-view Aligned Evidence-driven Multimodal Reinforcement Learning for Reliable 3D Tumor Analysis**|机构待确认|[2606.23888](http://arxiv.org/abs/2606.23888)|null|
+|**2026-06-22**|**HANCLIP: A Family of Hyperbolic Angular Negation Vision Language Models**|机构待确认|[2606.23843](http://arxiv.org/abs/2606.23843)|null|
+|**2026-06-22**|**Semantic Browsing: Controllable Diversity for Image Generation**|机构待确认|[2606.23679](http://arxiv.org/abs/2606.23679)|**[link](https://saradorfman1.github.io/SemanticBrowsing-webpage/)**|
+|**2026-06-22**|**Data Selection Through Iterative Self-Filtering for Vision-Language Settings**|机构待确认|[2606.23611](http://arxiv.org/abs/2606.23611)|null|
+|**2026-06-22**|**Brain-Adapter: A Dual-Stream Vision-Language MIL Framework for Comprehensive 3D CT Diagnosis of Acute Intracranial Pathologies**|机构待确认|[2606.23494](http://arxiv.org/abs/2606.23494)|null|
+|**2026-06-22**|**CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift**|机构待确认|[2606.23487](http://arxiv.org/abs/2606.23487)|null|
 |**2026-06-22**|**CFPO: Counterfactual Policy Optimization for Multimodal Reasoning**|机构待确认|[2606.23206](http://arxiv.org/abs/2606.23206)|**[link](https://github.com/Raven-July/CFPO)**|
 |**2026-06-22**|**Bridging Semantics and Kinematics: A Modular Framework for Zero-Shot Robotic Manipulation**|机构待确认|[2606.23157](http://arxiv.org/abs/2606.23157)|null|
 |**2026-06-22**|**T-VSS: Test-Time Visual Subspace Steering for Adversarial Robustness of Vision-Language Models**|机构待确认|[2606.23132](http://arxiv.org/abs/2606.23132)|**[link](https://github.com/jhyukjang/T-VSS}{here)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-18**|**Spectral Query-Key Product Weight Steering for Training-Free VLM Hallucination Mitigation**|机构待确认|[2606.20419](http://arxiv.org/abs/2606.20419)|null|
 |**2026-06-18**|**Lagrange: An Open-Vocabulary, Energy-Based Sparse Framework for Generalized End-to-End Driving**|机构待确认|[2606.20274](http://arxiv.org/abs/2606.20274)|null|
 |**2026-06-18**|**SPOT-E: Test-Time Entropy Shaping with Visual Spotlights for Frozen VLMs**|机构待确认|[2606.20244](http://arxiv.org/abs/2606.20244)|**[link](https://github.com/YinBo0927/SPOT-E)**|
-|**2026-06-18**|**WeGenBench: A Multidimensional Diagnostic Benchmark towards Text-to-Image Model Optimization**|机构待确认|[2606.20100](http://arxiv.org/abs/2606.20100)|null|
-|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|机构待确认|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
-|**2026-06-18**|**Timage: A Generative Text-in-Image Paradigm for Fine-Tuning Vision-Language Models**|机构待确认|[2606.19944](http://arxiv.org/abs/2606.19944)|null|
-|**2026-06-18**|**Occ-VLM: Occupancy Grounded Vision Language Model for Indoor Scene Understanding**|机构待确认|[2606.19776](http://arxiv.org/abs/2606.19776)|null|
-|**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|机构待确认|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
-|**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|机构待确认|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
-|**2026-06-17**|**SAFE-Cascade: Cost-Adaptive Vision-Language Routing for Chart Question Answering**|机构待确认|[2606.19646](http://arxiv.org/abs/2606.19646)|null|
-|**2026-06-17**|**VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions**|机构待确认|[2606.19627](http://arxiv.org/abs/2606.19627)|null|
-|**2026-06-17**|**Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification**|机构待确认|[2606.19598](http://arxiv.org/abs/2606.19598)|null|
-|**2026-06-17**|**Language-Instructed Vision Embeddings for Controllable and Generalizable Perception**|机构待确认|[2606.19584](http://arxiv.org/abs/2606.19584)|null|
-|**2026-06-17**|**Concept Flow Models: Anchoring Concept-Based Reasoning with Hierarchical Bottlenecks**|机构待确认|[2606.19489](http://arxiv.org/abs/2606.19489)|null|
-|**2026-06-17**|**Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|机构待确认|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
-|**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|机构待确认|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>

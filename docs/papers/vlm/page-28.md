@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 28 / 131 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 28 / 131 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-11**|**UniProbe: A Learnable Token-Level Hallucination Detector for Large VLMs using Multi-Structural Internal Representations**|机构待确认|[2608.10835](http://arxiv.org/abs/2608.10835)|**[link](https://research.nvidia.com/labs/par/uniprobe/)**|
+|**2026-08-11**|**Where To Look? : Causal Tracing of Vision Encoders in VLM**|机构待确认|[2608.10758](http://arxiv.org/abs/2608.10758)|null|
+|**2026-08-11**|**MMArt A Multi-Perspective Multimodal Dataset for Visual Art Understanding**|机构待确认|[2608.10706](http://arxiv.org/abs/2608.10706)|null|
+|**2026-08-11**|**MedUP: Awakening Unified Understanding and Perception in Medical Vision-Language Models**|机构待确认|[2608.10635](http://arxiv.org/abs/2608.10635)|null|
+|**2026-08-11**|**Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models**|机构待确认|[2608.10525](http://arxiv.org/abs/2608.10525)|null|
+|**2026-08-11**|**Unlocking the Power of Medical Tabular Data via Semantic-Aware Multimodal Pre-training**|机构待确认|[2608.10522](http://arxiv.org/abs/2608.10522)|null|
+|**2026-08-11**|**SafeCap: Improving LVLM Safety with Image Captioning Reinforcement Learning**|机构待确认|[2608.10513](http://arxiv.org/abs/2608.10513)|**[link](https://safe-vlm.github.io/SafeCap/)**|
+|**2026-08-11**|**When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs**|机构待确认|[2608.10489](http://arxiv.org/abs/2608.10489)|null|
+|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|机构待确认|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
+|**2026-08-11**|**VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?**|机构待确认|[2608.10408](http://arxiv.org/abs/2608.10408)|**[link](https://github.com/vis-nlp/VisEditBench)**|
+|**2026-08-10**|**From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning**|机构待确认|[2608.10317](http://arxiv.org/abs/2608.10317)|null|
+|**2026-08-10**|**MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation**|机构待确认|[2608.09818](http://arxiv.org/abs/2608.09818)|**[link](https://github.com/yhy-whu/Medpixel)**|
+|**2026-08-10**|**Hierarchical Fast--Slow ReAct Agent for Zero-Shot Object-Goal Navigation**|机构待确认|[2608.09816](http://arxiv.org/abs/2608.09816)|null|
 |**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|机构待确认|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
 |**2026-08-10**|**PragMatch: Separating Pragmatic Incongruity from Cross-Modal Mismatch in Large Vision-Language Models**|机构待确认|[2608.09772](http://arxiv.org/abs/2608.09772)|null|
 |**2026-08-10**|**Diffuse the object, keep its label: curating detector training data from a few unlabeled photographs via VLM-built 3D vegetation scenes**|机构待确认|[2608.09691](http://arxiv.org/abs/2608.09691)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-06**|**Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition**|机构待确认|[2608.06467](http://arxiv.org/abs/2608.06467)|**[link](https://github.com/MasoumehSharafi/EB-CaP)**|
 |**2026-08-06**|**DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation**|机构待确认|[2608.06374](http://arxiv.org/abs/2608.06374)|null|
 |**2026-08-06**|**Visual Grounding in Zero-Shot Vision-Language Control**|机构待确认|[2608.06154](http://arxiv.org/abs/2608.06154)|null|
-|**2026-08-06**|**Domain-Grounded Candidate Selection for Agentic Image Editing: A Shadow Removal Case**|机构待确认|[2608.06075](http://arxiv.org/abs/2608.06075)|null|
-|**2026-08-06**|**The Next Screenshot Knows: Gated Hindsight Distillation for Mobile GUI Agents**|机构待确认|[2608.06065](http://arxiv.org/abs/2608.06065)|null|
-|**2026-08-06**|**Learning from Failures: Retrieval-Centric CoT via Hard Negatives for Unified Multimodal Retrieval**|机构待确认|[2608.06060](http://arxiv.org/abs/2608.06060)|null|
-|**2026-08-06**|**Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation**|机构待确认|[2608.05999](http://arxiv.org/abs/2608.05999)|null|
-|**2026-08-06**|**Training a Conditioned Video Game Agent on a VLM Annotated Dataset**|机构待确认|[2608.05954](http://arxiv.org/abs/2608.05954)|null|
-|**2026-08-06**|**VLMs for Videogame Data Annotation**|机构待确认|[2608.05949](http://arxiv.org/abs/2608.05949)|null|
-|**2026-08-06**|**Respect Your Zero-Shot Uncertainty: Conservative Calibration for Test-Time-Adapted Vision-Language Models**|机构待确认|[2608.05945](http://arxiv.org/abs/2608.05945)|null|
-|**2026-08-06**|**Mapping Armenian Paris: Extracting and Geocoding Commercial Advertisements from the 20th-Century Diaspora Press**|机构待确认|[2608.05911](http://arxiv.org/abs/2608.05911)|null|
-|**2026-08-06**|**ViSR-KGC: Visual Subgraph Reasoning with Vision-Language Models for Multimodal Knowledge Graph Completion**|机构待确认|[2608.05833](http://arxiv.org/abs/2608.05833)|null|
-|**2026-08-06**|**Vorch-Omni: Multi-Task Orchestration of Sight and Sound**|机构待确认|[2608.05803](http://arxiv.org/abs/2608.05803)|**[link](https://vorch-project.github.io/Vorch-Omni-project/)**|
-|**2026-08-06**|**In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use**|机构待确认|[2608.05738](http://arxiv.org/abs/2608.05738)|null|
-|**2026-08-06**|**Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots**|机构待确认|[2608.05715](http://arxiv.org/abs/2608.05715)|null|
-|**2026-08-06**|**TAU-Bench: From Anomaly Instance Tracking to Fine-Grained Video Anomaly Understanding**|机构待确认|[2608.05699](http://arxiv.org/abs/2608.05699)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 28 / 131 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 28 / 131 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 12 / 131 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 12 / 131 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-13**|**Learning How to Remember: Memory Modality Selection for GUI Agents**|机构待确认|[2610.17928](http://arxiv.org/abs/2610.17928)|null|
+|**2026-10-13**|**Text-Only vs. Image-Aware VLM Judges for Manga Translation Evaluation**|机构待确认|[2610.17908](http://arxiv.org/abs/2610.17908)|null|
+|**2026-10-13**|**DriveWLA: Unifying Future Dynamics and Scene Semantics through World-Language-Action Modeling for Autonomous Driving**|机构待确认|[2610.17903](http://arxiv.org/abs/2610.17903)|null|
+|**2026-10-13**|**Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP**|机构待确认|[2610.17902](http://arxiv.org/abs/2610.17902)|null|
+|**2026-10-12**|**Geometric Parrots: Rule Absence vs. Rule Fragility in Spatial and Physical Reasoning for Vision-Language Models**|机构待确认|[2610.16170](http://arxiv.org/abs/2610.16170)|null|
+|**2026-10-12**|**Unravel: Recovering an Interactive 3D Scene from a Single Image**|机构待确认|[2610.16146](http://arxiv.org/abs/2610.16146)|null|
+|**2026-10-12**|**Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding**|机构待确认|[2610.16118](http://arxiv.org/abs/2610.16118)|**[link](https://zeld0n.github.io/framepack-U/))**|
+|**2026-10-12**|**Meaningful Moments: A Corpus of VLM-Derived Temporal Importance Labels for Video Action Recognition**|机构待确认|[2610.16009](http://arxiv.org/abs/2610.16009)|null|
+|**2026-10-11**|**Attention Sinks in VLMs Are Borrowed, Not Seen**|机构待确认|[2610.15855](http://arxiv.org/abs/2610.15855)|null|
+|**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|机构待确认|[2610.15854](http://arxiv.org/abs/2610.15854)|null|
+|**2026-10-11**|**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation**|机构待确认|[2610.15572](http://arxiv.org/abs/2610.15572)|**[link](https://connerqiu.github.io/look-before-you-move/)**|
+|**2026-10-11**|**A Decade of PhotoMappers: A Longitudinal Study of Crowdsourced Disaster Photos Geolocalization with Vision-Language Models and Geospatial Reasoning**|机构待确认|[2610.15403](http://arxiv.org/abs/2610.15403)|**[link](https://github.com/bobleegogogo/PhotoMappers-VLM)**|
+|**2026-10-11**|**Have You Seen It Clearly? Uncertainty-Guided Belief Refinement for Zero-Shot Object Navigation**|机构待确认|[2610.15375](http://arxiv.org/abs/2610.15375)|null|
 |**2026-10-11**|**LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation**|机构待确认|[2610.15362](http://arxiv.org/abs/2610.15362)|null|
 |**2026-10-11**|**EvolvAttack: Backdooring self Evolving VLM Agents**|机构待确认|[2610.15244](http://arxiv.org/abs/2610.15244)|null|
 |**2026-10-10**|**Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation**|机构待确认|[2610.15227](http://arxiv.org/abs/2610.15227)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-08**|**Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models**|机构待确认|[2610.12355](http://arxiv.org/abs/2610.12355)|**[link](https://github.com/ZJU-REAL/GPD)**|
 |**2026-10-08**|**Instance-anchored interaction evidence: Grounding robot plans in human pointing and handling**|机构待确认|[2610.12157](http://arxiv.org/abs/2610.12157)|**[link](https://github.com/WeiZhou96/iae-watchact)**|
 |**2026-10-08**|**Healthy Counterfactual Generation via Diffusion Inpainting for Mammography Classification**|机构待确认|[2610.12147](http://arxiv.org/abs/2610.12147)|**[link](https://github.com/ines03garcia/diffusion-based-counterfactual-generation)**|
-|**2026-10-08**|**Instruction-Conditioned Electromagnetic Spectrum Understanding via Budget-Adaptive Signal Tokenization**|机构待确认|[2610.12142](http://arxiv.org/abs/2610.12142)|null|
-|**2026-10-08**|**FearCaut-Qwen: Affective Steering in a Vision-Language Model Shifts the Decision Criterion for Hazard Assessment**|机构待确认|[2610.11986](http://arxiv.org/abs/2610.11986)|null|
-|**2026-10-08**|**Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion**|机构待确认|[2610.11954](http://arxiv.org/abs/2610.11954)|null|
-|**2026-10-08**|**Does Target Alignment Mean Target Recovery? An Evidence-Ladder Study of Adversarial Claims on Contrastive Encoders**|机构待确认|[2610.11938](http://arxiv.org/abs/2610.11938)|null|
-|**2026-10-08**|**Beyond Visual Enhancement: Adaptive Multi-Context Steering to Mitigate LVLM Hallucinations**|机构待确认|[2610.11907](http://arxiv.org/abs/2610.11907)|null|
-|**2026-10-08**|**From Suppression to Repair: Mitigating Object Hallucination in Large Vision-Language Models via Localized Distribution Alignment**|机构待确认|[2610.11826](http://arxiv.org/abs/2610.11826)|null|
-|**2026-10-08**|**From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction**|机构待确认|[2610.11818](http://arxiv.org/abs/2610.11818)|**[link](https://github.com/uddipan77/Analysis-of-Lightweight-Vision-Language-Models-for-Document-OCR-and-Structured-Output-Generation)**|
-|**2026-10-08**|**Seek-and-View Reasoning for Multi-View Spatial Understanding**|机构待确认|[2610.11810](http://arxiv.org/abs/2610.11810)|**[link](https://seekandview2026.github.io)**|
-|**2026-10-08**|**VESSI - VLM-Enhanced Support for Surveillance and Investigations**|机构待确认|[2610.11674](http://arxiv.org/abs/2610.11674)|null|
-|**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|机构待确认|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
-|**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|机构待确认|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
-|**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|机构待确认|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
-|**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|机构待确认|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 12 / 131 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 12 / 131 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

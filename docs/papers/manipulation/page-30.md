@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-25**|**RelAfford6D: Relational 6D Affordance Graphs for Constraint-Driven Robotic Manipulation**|机构待确认|[2606.27036](http://arxiv.org/abs/2606.27036)|null|
+|**2026-06-25**|**Ordinal Neural Collapse as a Representation Prior for Visual Navigation**|机构待确认|[2606.26839](http://arxiv.org/abs/2606.26839)|null|
+|**2026-06-25**|**Improving Vision-Language-Action Model Fine-Tuning with Structured Stage and Keyframe Supervision**|机构待确认|[2606.26801](http://arxiv.org/abs/2606.26801)|null|
+|**2026-06-25**|**SSI-Policy: Learning Structured Scene Interfaces for Vision-Language Robotic Manipulation**|机构待确认|[2606.26800](http://arxiv.org/abs/2606.26800)|null|
+|**2026-06-24**|**WatchAct: A Benchmark for Behavior-Grounded Robot Manipulation**|机构待确认|[2606.26443](http://arxiv.org/abs/2606.26443)|null|
+|**2026-06-24**|**Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?**|机构待确认|[2606.26428](http://arxiv.org/abs/2606.26428)|**[link](https://play2perfect.github.io)**|
 |**2026-06-24**|**MPC-Injection: Biasing Off-Policy Locomotion RL Toward Controller-Induced Behavior Basins**|机构待确认|[2606.26392](http://arxiv.org/abs/2606.26392)|null|
 |**2026-06-24**|**Scaling Nonlinear Optimization: Many Problems One GPU**|机构待确认|[2606.26341](http://arxiv.org/abs/2606.26341)|**[link](https://github.com/johnviljoen/jaxipm)**|
 |**2026-06-24**|**NavIsaacLab: Generating Realistic Crowd via Parallel Robot Learning for Benchmarking Human-aware Navigation**|机构待确认|[2606.26265](http://arxiv.org/abs/2606.26265)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-21**|**PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models**|机构待确认|[2606.22540](http://arxiv.org/abs/2606.22540)|**[link](https://inceptionwang.github.io/PolicyTrim/)**|
 |**2026-06-21**|**ARP: Enhancing Quantized Skill Abstractions via Visual Alignment and Iterative Refinement for Robotic Manipulation**|机构待确认|[2606.22480](http://arxiv.org/abs/2606.22480)|null|
 |**2026-06-21**|**Do Rigid-Body Simulators Dream of Soft Robots? Learning Contact-Rich Manipulation for Tendon-Driven Continuum Robots**|机构待确认|[2606.22397](http://arxiv.org/abs/2606.22397)|**[link](https://continuumroboticslab.github.io/opencr-mujoco/)**|
-|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|机构待确认|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
-|**2026-06-21**|**FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World Manipulation**|机构待确认|[2606.22303](http://arxiv.org/abs/2606.22303)|**[link](https://flowdpg.github.io)**|
-|**2026-06-21**|**Any-Body Guard: Universal Safeguarding for Manipulation Policies via Action Masking**|机构待确认|[2606.22278](http://arxiv.org/abs/2606.22278)|null|
-|**2026-06-20**|**RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations**|机构待确认|[2606.22142](http://arxiv.org/abs/2606.22142)|null|
-|**2026-06-20**|**DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects**|机构待确认|[2606.22116](http://arxiv.org/abs/2606.22116)|**[link](https://deformx.github.io/)**|
-|**2026-06-20**|**How Should a Simulation-to-Reality Transfer Budget Be Spent?**|机构待确认|[2606.22062](http://arxiv.org/abs/2606.22062)|**[link](https://github.com/YTomar79/sim2real_budget)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

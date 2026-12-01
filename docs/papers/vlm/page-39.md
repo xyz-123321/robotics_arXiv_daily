@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-26**|**RSICCLLM: A Multimodal Large Language Model for Remote Sensing Image Change Captioning**|机构待确认|[2606.28266](http://arxiv.org/abs/2606.28266)|**[link](https://github.com/keaill/RSICCLLM)**|
+|**2026-06-26**|**EchoSonar-R: A Multi-View Reasoning-Enabled Model for Disease Classification and Report Generation in Echocardiography**|机构待确认|[2606.28164](http://arxiv.org/abs/2606.28164)|null|
+|**2026-06-26**|**ReScene: Structured Indoor Scene Reconstruction from Multi-View Captures**|机构待确认|[2606.28060](http://arxiv.org/abs/2606.28060)|null|
+|**2026-06-26**|**Phase Matters: Characterizing Heterogeneous Vision-Language Inference on a Mobile SoC**|机构待确认|[2606.27906](http://arxiv.org/abs/2606.27906)|null|
+|**2026-06-26**|**SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion**|机构待确认|[2606.27876](http://arxiv.org/abs/2606.27876)|**[link](https://github.com/Hyu-Zhang/SpatialUAV)**|
+|**2026-06-26**|**LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation**|机构待确认|[2606.27871](http://arxiv.org/abs/2606.27871)|null|
+|**2026-06-26**|**MVPruner: Dynamic Token Pruning for Accelerating Multi-view Vision-Language Models in Autonomous Driving**|机构待确认|[2606.27660](http://arxiv.org/abs/2606.27660)|null|
+|**2026-06-26**|**VLM-Aware Meta-Optic Front-End Design for Frozen Vision-Language Models**|机构待确认|[2606.27646](http://arxiv.org/abs/2606.27646)|null|
+|**2026-06-25**|**Qwen-Image-2.0-RL Technical Report**|机构待确认|[2606.27608](http://arxiv.org/abs/2606.27608)|null|
+|**2026-06-25**|**Dismantling Pathological Shortcuts: A Causal Framework for Faithful LVLM Decoding**|机构待确认|[2606.27596](http://arxiv.org/abs/2606.27596)|**[link](https://github.com/Cc2021start/Fox)**|
+|**2026-06-25**|**Large Language Model Teaches Visual Students: Cross-Modality Transfer of Fine-Grained Conceptual Knowledge**|机构待确认|[2606.27527](http://arxiv.org/abs/2606.27527)|**[link](https://github.com/lliangthomas/lavid)**|
+|**2026-06-25**|**Aloe-Vision: Robust Vision-Language Models for Healthcare**|机构待确认|[2606.27500](http://arxiv.org/abs/2606.27500)|null|
+|**2026-06-25**|**HarmVideoBench: Benchmarking Harmful Video Understanding in Large Multimodal Models**|机构待确认|[2606.27187](http://arxiv.org/abs/2606.27187)|null|
 |**2026-06-25**|**Automating Potential-based Reward Shaping with Vision Language Model Guidance**|机构待确认|[2606.27180](http://arxiv.org/abs/2606.27180)|null|
 |**2026-06-25**|**GAVEL: Grounded Caption Error Verification and Localization**|机构待确认|[2606.26923](http://arxiv.org/abs/2606.26923)|null|
 |**2026-06-25**|**Risk-Aware Selective Multimodal Driver Monitoring with Driver-State World Modeling**|机构待确认|[2606.26922](http://arxiv.org/abs/2606.26922)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-23**|**P-MTP: Efficient Document Parsing via Multi-Token Prediction with Progressive Depth Scaling**|机构待确认|[2606.24447](http://arxiv.org/abs/2606.24447)|null|
 |**2026-06-23**|**EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**|机构待确认|[2606.24422](http://arxiv.org/abs/2606.24422)|**[link](https://leiyj23.github.io/EgoSAT/)**|
 |**2026-06-23**|**PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models**|机构待确认|[2606.24388](http://arxiv.org/abs/2606.24388)|**[link](https://huggingface.co/datasets/it4lia/PHANTOM)**|
-|**2026-06-23**|**Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints**|机构待确认|[2606.24353](http://arxiv.org/abs/2606.24353)|null|
-|**2026-06-23**|**Ill-Posed by Design: Probing Evidence Use in VLMs**|机构待确认|[2606.24335](http://arxiv.org/abs/2606.24335)|null|
-|**2026-06-23**|**A Benchmark for Hallucination Detection in VLMs for Gastrointestinal Endoscopy**|机构待确认|[2606.24115](http://arxiv.org/abs/2606.24115)|null|
-|**2026-06-23**|**DriveStack-VLA: Render-Teacher Alignment for BEV-Based DeepStack Vision-Language-Action Model**|机构待确认|[2606.24051](http://arxiv.org/abs/2606.24051)|null|
-|**2026-06-22**|**Trustworthy Image Authentication using Forensic Knowledge Graphs**|机构待确认|[2606.23917](http://arxiv.org/abs/2606.23917)|null|
-|**2026-06-22**|**The Professor: Multi-Teacher Unsupervised Prompt Distillation for Vision-Language Models**|机构待确认|[2606.23897](http://arxiv.org/abs/2606.23897)|null|
-|**2026-06-22**|**REALM: A Unified Red-Teaming Benchmark for Physical-World VLMs**|机构待确认|[2606.23892](http://arxiv.org/abs/2606.23892)|**[link](https://github.com/UCF-ML-Research/REALM)**|
-|**2026-06-22**|**E-MRL: Cross-view Aligned Evidence-driven Multimodal Reinforcement Learning for Reliable 3D Tumor Analysis**|机构待确认|[2606.23888](http://arxiv.org/abs/2606.23888)|null|
-|**2026-06-22**|**HANCLIP: A Family of Hyperbolic Angular Negation Vision Language Models**|机构待确认|[2606.23843](http://arxiv.org/abs/2606.23843)|null|
-|**2026-06-22**|**Semantic Browsing: Controllable Diversity for Image Generation**|机构待确认|[2606.23679](http://arxiv.org/abs/2606.23679)|**[link](https://saradorfman1.github.io/SemanticBrowsing-webpage/)**|
-|**2026-06-22**|**Data Selection Through Iterative Self-Filtering for Vision-Language Settings**|机构待确认|[2606.23611](http://arxiv.org/abs/2606.23611)|null|
-|**2026-06-22**|**Brain-Adapter: A Dual-Stream Vision-Language MIL Framework for Comprehensive 3D CT Diagnosis of Acute Intracranial Pathologies**|机构待确认|[2606.23494](http://arxiv.org/abs/2606.23494)|null|
-|**2026-06-22**|**CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift**|机构待确认|[2606.23487](http://arxiv.org/abs/2606.23487)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

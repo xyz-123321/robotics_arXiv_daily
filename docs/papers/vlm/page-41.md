@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 41 / 131 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 41 / 131 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-18**|**WeGenBench: A Multidimensional Diagnostic Benchmark towards Text-to-Image Model Optimization**|机构待确认|[2606.20100](http://arxiv.org/abs/2606.20100)|null|
+|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|机构待确认|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
+|**2026-06-18**|**Timage: A Generative Text-in-Image Paradigm for Fine-Tuning Vision-Language Models**|机构待确认|[2606.19944](http://arxiv.org/abs/2606.19944)|null|
+|**2026-06-18**|**Occ-VLM: Occupancy Grounded Vision Language Model for Indoor Scene Understanding**|机构待确认|[2606.19776](http://arxiv.org/abs/2606.19776)|null|
+|**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|机构待确认|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
+|**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|机构待确认|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
+|**2026-06-17**|**SAFE-Cascade: Cost-Adaptive Vision-Language Routing for Chart Question Answering**|机构待确认|[2606.19646](http://arxiv.org/abs/2606.19646)|null|
+|**2026-06-17**|**VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions**|机构待确认|[2606.19627](http://arxiv.org/abs/2606.19627)|null|
+|**2026-06-17**|**Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification**|机构待确认|[2606.19598](http://arxiv.org/abs/2606.19598)|null|
+|**2026-06-17**|**Language-Instructed Vision Embeddings for Controllable and Generalizable Perception**|机构待确认|[2606.19584](http://arxiv.org/abs/2606.19584)|null|
+|**2026-06-17**|**Concept Flow Models: Anchoring Concept-Based Reasoning with Hierarchical Bottlenecks**|机构待确认|[2606.19489](http://arxiv.org/abs/2606.19489)|null|
+|**2026-06-17**|**Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|机构待确认|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
+|**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|机构待确认|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
 |**2026-06-17**|**A Multi-Domain Benchmark for Detecting AI-Generated Text-Rich Images from GPT-Image-2**|机构待确认|[2606.19259](http://arxiv.org/abs/2606.19259)|null|
 |**2026-06-17**|**OneCanvas: 3D Scene Understanding via Panoramic Reprojection**|机构待确认|[2606.19253](http://arxiv.org/abs/2606.19253)|**[link](https://baranowskibrt.github.io/onecanvas/)**|
 |**2026-06-17**|**ReSiReg: Towards Spatially Consistent Semantics in Language-Conditioned Robotic Tasks**|机构待确认|[2606.19088](http://arxiv.org/abs/2606.19088)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-15**|**FusionRS: A Large-Scale RGB-Infrared Remote Sensing Dataset for Dual-Modal Vision-Language Foundation Models**|机构待确认|[2606.17020](http://arxiv.org/abs/2606.17020)|null|
 |**2026-06-15**|**Binary Tracking for Spatial QA and Navigation with Open Vision-Language Models**|机构待确认|[2606.16902](http://arxiv.org/abs/2606.16902)|**[link](https://ndb796.github.io/BinaryTracking)**|
 |**2026-06-15**|**Semantic Flip: Synthetic OOD Generation for Robust Refusal in Embodied Question Answering and Spatial Localization**|机构待确认|[2606.16898](http://arxiv.org/abs/2606.16898)|**[link](https://github.com/ndb796/SemanticFlip)**|
-|**2026-06-15**|**LLM-based Visual Code Completion for Aerospace Geometric Design**|机构待确认|[2606.16806](http://arxiv.org/abs/2606.16806)|null|
-|**2026-06-15**|**LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control**|机构待确认|[2606.16802](http://arxiv.org/abs/2606.16802)|null|
-|**2026-06-15**|**Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment**|机构待确认|[2606.16799](http://arxiv.org/abs/2606.16799)|**[link](https://github.com/YMlinfeng/MST-CLIPIQA)**|
-|**2026-06-15**|**Look Again Before You Abstain:Budgeted Conformal Evidence Acquisition for Reliable Vision-Language Model**|机构待确认|[2606.16667](http://arxiv.org/abs/2606.16667)|null|
-|**2026-06-15**|**Vision-Language Models as Zero-Annotation Oracles in Histopathology**|机构待确认|[2606.16658](http://arxiv.org/abs/2606.16658)|**[link](https://github.com/VishalJ99/vlm-wsi-auto-context)**|
-|**2026-06-15**|**Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?**|机构待确认|[2606.16583](http://arxiv.org/abs/2606.16583)|null|
-|**2026-06-15**|**PROSE: Training-Free Egocentric Scene Registration with Vision-Language Models**|机构待确认|[2606.16569](http://arxiv.org/abs/2606.16569)|**[link](https://rckola.github.io/prose/)**|
-|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|机构待确认|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
-|**2026-06-15**|**Chronological Blindness: Benchmarking Temporal Reasoning in Vision-Language Models with CHRONOSIGHT**|机构待确认|[2606.16334](http://arxiv.org/abs/2606.16334)|null|
-|**2026-06-15**|**VisualClaw: A Real-Time, Personalized Agent for the Physical World**|机构待确认|[2606.16295](http://arxiv.org/abs/2606.16295)|null|
-|**2026-06-15**|**KeepLoRA++: Continual Learning with Layer-Scaled Residual Gradient Adaptation**|机构待确认|[2606.16256](http://arxiv.org/abs/2606.16256)|null|
-|**2026-06-15**|**Closed-Loop Triplet Synergistic Generation for Long-Form Video**|机构待确认|[2606.16184](http://arxiv.org/abs/2606.16184)|null|
-|**2026-06-15**|**TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting**|机构待确认|[2606.16173](http://arxiv.org/abs/2606.16173)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 41 / 131 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 41 / 131 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

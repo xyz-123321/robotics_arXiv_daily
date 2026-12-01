@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-16**|**When Robots Sleep: Offline Skill Consolidation for Shared-Policy Robot Learning**|机构待确认|[2606.17493](http://arxiv.org/abs/2606.17493)|null|
+|**2026-06-16**|**WeaveLA: Event Driven Cross-Subtask Latent Memory Weaving for Repetitive Robot Manipulation**|机构待确认|[2606.17463](http://arxiv.org/abs/2606.17463)|null|
+|**2026-06-16**|**AnnotateAnything: Automatic Annotation of 3D Assets for Robot Manipulation**|机构待确认|[2606.17446](http://arxiv.org/abs/2606.17446)|null|
+|**2026-06-16**|**DexLink Hand: A Compact, Affordable, 16-DOF Linkage-Driven Hand with Human-Like Dexterity**|机构待确认|[2606.17418](http://arxiv.org/abs/2606.17418)|null|
+|**2026-06-16**|**EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning**|机构待确认|[2606.17385](http://arxiv.org/abs/2606.17385)|**[link](https://huggingface.co/spaces/Rice-RobotPI-Lab/EgoInfinity)**|
+|**2026-06-15**|**Contrastive Action-Image Pre-training for Visuomotor Control**|机构待确认|[2606.17256](http://arxiv.org/abs/2606.17256)|null|
 |**2026-06-15**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|机构待确认|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
 |**2026-06-15**|**Geometric Action Model for Robot Policy Learning**|机构待确认|[2606.17046](http://arxiv.org/abs/2606.17046)|**[link](https://cvlab-kaist.github.io/Geometric-Action-Model/)**|
 |**2026-06-15**|**R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies**|机构待确认|[2606.17040](http://arxiv.org/abs/2606.17040)|**[link](https://r2rdreamer.github.io/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-11**|**GIVE: Grounding Human Gestures in Vision-Language-Action Models**|机构待确认|[2606.13435](http://arxiv.org/abs/2606.13435)|**[link](https://luis-cloud-sg.github.io/GIVE-project/)**|
 |**2026-06-11**|**Rarity-Gated Context Conditioning for Offline Imitation Learning-Based Maritime Anomaly Detection**|机构待确认|[2606.13311](http://arxiv.org/abs/2606.13311)|null|
 |**2026-06-11**|**See Selectively, Act Adaptively: Dual-Level Structural Decomposition for Bimanual Robot Manipulation**|机构待确认|[2606.13279](http://arxiv.org/abs/2606.13279)|null|
-|**2026-06-11**|**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**|机构待确认|[2606.13040](http://arxiv.org/abs/2606.13040)|null|
-|**2026-06-11**|**EmbodiSteer: Steering Embodiment-Agnostic Visuomotor Policies with Joint-Space Guidance for Zero-Shot Cross-Embodiment Deployment**|机构待确认|[2606.12965](http://arxiv.org/abs/2606.12965)|null|
-|**2026-06-11**|**Towards Reliable Sequential Object Picking in Clutter: The Runner-up Solution to RGMC 2025**|机构待确认|[2606.12954](http://arxiv.org/abs/2606.12954)|null|
-|**2026-06-11**|**An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics**|机构待确认|[2606.12936](http://arxiv.org/abs/2606.12936)|null|
-|**2026-06-10**|**Sparse2Act: Learning Action-Aligned Sparse 3D Representations for Cross-Domain Robot Manipulation**|机构待确认|[2606.12759](http://arxiv.org/abs/2606.12759)|null|
-|**2026-06-10**|**EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations**|机构待确认|[2606.12604](http://arxiv.org/abs/2606.12604)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 14 / 131 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 14 / 131 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-06**|**Unsupervised Long-Tailed Adaptation of Vision-Language Models**|机构待确认|[2610.07903](http://arxiv.org/abs/2610.07903)|null|
+|**2026-10-06**|**Reading, Not Manipulating: Leveraging Router Logits for Multimodal Safety in MoE Vision-Language Models**|机构待确认|[2610.07774](http://arxiv.org/abs/2610.07774)|null|
+|**2026-10-06**|**Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs**|机构待确认|[2610.07729](http://arxiv.org/abs/2610.07729)|null|
+|**2026-10-06**|**Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling**|机构待确认|[2610.07689](http://arxiv.org/abs/2610.07689)|null|
+|**2026-10-05**|**Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding**|机构待确认|[2610.06611](http://arxiv.org/abs/2610.06611)|null|
+|**2026-10-05**|**BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning**|机构待确认|[2610.06571](http://arxiv.org/abs/2610.06571)|null|
+|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|机构待确认|[2610.06510](http://arxiv.org/abs/2610.06510)|null|
+|**2026-10-05**|**SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs**|机构待确认|[2610.06413](http://arxiv.org/abs/2610.06413)|**[link](https://github.com/spatialchain/SpatialChainBenchmark)**|
+|**2026-10-05**|**Readout Blindness: VLM Scores Miss the Spatial Direction Their Frozen Encoders Retain**|机构待确认|[2610.06324](http://arxiv.org/abs/2610.06324)|null|
+|**2026-10-05**|**Future Anchored Verification and Online Recovery for World Action Models**|机构待确认|[2610.06280](http://arxiv.org/abs/2610.06280)|null|
+|**2026-10-05**|**EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations**|机构待确认|[2610.06196](http://arxiv.org/abs/2610.06196)|null|
+|**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|机构待确认|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
+|**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|机构待确认|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
 |**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|机构待确认|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
 |**2026-10-05**|**ReMem: Streaming Video Understanding With Long Context Retention**|机构待确认|[2610.05940](http://arxiv.org/abs/2610.05940)|null|
 |**2026-10-05**|**Fitting Vision Adapters at Frontier Scales**|机构待确认|[2610.05897](http://arxiv.org/abs/2610.05897)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-30**|**CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding**|机构待确认|[2609.39924](http://arxiv.org/abs/2609.39924)|**[link](https://github.com/ernie-research/CoVisco.git)**|
 |**2026-09-30**|**MCD: Causal Distillation of Multimodal In-Context Learning in Large Vision-Language Models**|机构待确认|[2609.39920](http://arxiv.org/abs/2609.39920)|null|
 |**2026-09-30**|**Learning Where to Look: Anatomical Grounding and Guided Attention for Cardiac MRI Vision-Language Models**|机构待确认|[2609.39899](http://arxiv.org/abs/2609.39899)|null|
-|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|机构待确认|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
-|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|机构待确认|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
-|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|机构待确认|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
-|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|机构待确认|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
-|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|机构待确认|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
-|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|机构待确认|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
-|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|机构待确认|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
-|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|机构待确认|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
-|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|机构待确认|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
-|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|机构待确认|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
-|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|机构待确认|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
-|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|机构待确认|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|机构待确认|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 14 / 131 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 14 / 131 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

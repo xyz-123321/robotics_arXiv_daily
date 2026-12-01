@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -34,6 +34,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-27**|**Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies**|机构待确认|[2508.20072](http://arxiv.org/abs/2508.20072)|null|
+|**2025-08-28**|**Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation**|机构待确认|[2508.19958](http://arxiv.org/abs/2508.19958)|**[link](https://long-vla.github.io)**|
+|**2025-08-28**|**Ego-centric Predictive Model Conditioned on Hand Trajectories**|机构待确认|[2508.19852](http://arxiv.org/abs/2508.19852)|null|
+|**2025-08-15**|**TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models**|机构待确认|[2508.19257](http://arxiv.org/abs/2508.19257)|null|
+|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
+|**2025-08-26**|**FlowVLA: Thinking in Motion with a Visual Chain of Thought**|机构待确认|[2508.18269](http://arxiv.org/abs/2508.18269)|null|
+|**2025-09-06**|**4D Visual Pre-training for Robot Learning**|机构待确认|[2508.17230](http://arxiv.org/abs/2508.17230)|null|
 |**2025-08-23**|**NinA: Normalizing Flows in Action. Training VLA Models with Normalizing Flows**|机构待确认|[2508.16845](http://arxiv.org/abs/2508.16845)|**[link](https://github.com/dunnolab/NinA/)**|
 |**2025-08-22**|**Do What? Teaching Vision-Language-Action Models to Reject the Impossible**|机构待确认|[2508.16292](http://arxiv.org/abs/2508.16292)|null|
 |**2025-11-13**|**Survey of Vision-Language-Action Models for Embodied Manipulation**|机构待确认|[2508.15201](http://arxiv.org/abs/2508.15201)|null|
@@ -77,17 +84,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-07-21**|**Being-H0: Vision-Language-Action Pretraining from Large-Scale Human Videos**|机构待确认|[2507.15597](http://arxiv.org/abs/2507.15597)|null|
 |**2025-07-22**|**GR-3 Technical Report**|机构待确认|[2507.15493](http://arxiv.org/abs/2507.15493)|**[link](https://seed.bytedance.com/GR3/)**|
 |**2025-07-18**|**EdgeVLA: Efficient Vision-Language-Action Models**|机构待确认|[2507.14049](http://arxiv.org/abs/2507.14049)|**[link](https://github.com/kscalelabs/evla)**|
-|**2025-07-23**|**LaViPlan : Language-Guided Visual Path Planning with RLVR**|机构待确认|[2507.12911](http://arxiv.org/abs/2507.12911)|null|
-|**2025-07-17**|**AnyPos: Automated Task-Agnostic Actions for Bimanual Manipulation**|机构待确认|[2507.12768](http://arxiv.org/abs/2507.12768)|null|
-|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|机构待确认|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
-|**2025-07-14**|**Vision Language Action Models in Robotic Manipulation: A Systematic Review**|机构待确认|[2507.10672](http://arxiv.org/abs/2507.10672)|null|
-|**2025-07-12**|**Tactile-VLA: Unlocking Vision-Language-Action Model's Physical Knowledge for Tactile Generalization**|机构待确认|[2507.09160](http://arxiv.org/abs/2507.09160)|null|
-|**2025-07-09**|**3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds**|机构待确认|[2507.06484](http://arxiv.org/abs/2507.06484)|**[link](https://ai.stanford.edu/~sunfanyun/3d-generalist/)**|
-|**2025-07-07**|**NavigScene: Bridging Local Perception and Global Navigation for Beyond-Visual-Range Autonomous Driving**|机构待确认|[2507.05227](http://arxiv.org/abs/2507.05227)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>

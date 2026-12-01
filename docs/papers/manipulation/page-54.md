@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 54 / 84 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 54 / 84 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-12**|**Iterative Compositional Data Generation for Robot Control**|机构待确认|[2512.10891](http://arxiv.org/abs/2512.10891)|null|
+|**2025-12-11**|**XDen-1K: A Density Field Dataset of Real-World Objects**|机构待确认|[2512.10668](http://arxiv.org/abs/2512.10668)|**[link](https://xden-1k.github.io/)**|
+|**2025-12-10**|**Fast Functionally Redundant Inverse Kinematics for Robotic Toolpath Optimisation in Manufacturing Tasks**|机构待确认|[2512.10116](http://arxiv.org/abs/2512.10116)|**[link](https://ssl.linklings.net/conferences/acra/acra2025_proceedings/views/includes/files/pap149s2.pdf)**|
+|**2025-12-10**|**HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models**|机构待确认|[2512.09928](http://arxiv.org/abs/2512.09928)|**[link](https://hifvla.github.io)**|
+|**2025-12-10**|**Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation**|机构待确认|[2512.09851](http://arxiv.org/abs/2512.09851)|null|
+|**2025-12-10**|**ViTA-Seg: Vision Transformer for Amodal Segmentation in Robotics**|机构待确认|[2512.09510](http://arxiv.org/abs/2512.09510)|null|
 |**2025-12-10**|**Development of a Compliant Gripper for Safe Robot-Assisted Trouser Dressing-Undressing**|机构待确认|[2512.09462](http://arxiv.org/abs/2512.09462)|null|
 |**2025-12-10**|**H2R-Grounder: A Paired-Data-Free Paradigm for Translating Human Interaction Videos into Physically Grounded Robot Videos**|机构待确认|[2512.09406](http://arxiv.org/abs/2512.09406)|null|
 |**2025-12-10**|**One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation**|机构待确认|[2512.09297](http://arxiv.org/abs/2512.09297)|**[link](https://hnuzhy.github.io/projects/BiDemoSyn/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-04**|**Hybrid-Diffusion Models: Combining Open-loop Routines with Visuomotor Diffusion Policies**|机构待确认|[2512.04960](http://arxiv.org/abs/2512.04960)|null|
 |**2025-12-04**|**FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via neural Action Tokenization**|机构待确认|[2512.04952](http://arxiv.org/abs/2512.04952)|null|
 |**2025-12-04**|**Hoi! -- A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation**|机构待确认|[2512.04884](http://arxiv.org/abs/2512.04884)|null|
-|**2025-12-04**|**MOVE: A Simple Motion-Based Data Collection Paradigm for Spatial Generalization in Robotic Manipulation**|机构待确认|[2512.04813](http://arxiv.org/abs/2512.04813)|**[link](https://github.com/lucywang720/MOVE)**|
-|**2025-12-04**|**Bridging Simulation and Reality: Cross-Domain Transfer with Semantic 2D Gaussian Splatting**|机构待确认|[2512.04731](http://arxiv.org/abs/2512.04731)|null|
-|**2025-12-04**|**TRINITY: An Evolved LLM Coordinator**|机构待确认|[2512.04695](http://arxiv.org/abs/2512.04695)|null|
-|**2025-12-04**|**Gauss-Newton accelerated MPPI Control**|机构待确认|[2512.04579](http://arxiv.org/abs/2512.04579)|null|
-|**2025-12-04**|**GTM: Simulating the World of Tools for AI Agents**|机构待确认|[2512.04535](http://arxiv.org/abs/2512.04535)|null|
-|**2025-12-04**|**MARL Warehouse Robots**|机构待确认|[2512.04463](http://arxiv.org/abs/2512.04463)|**[link](https://pallman14.github.io/MARL-QMIX-Warehouse-Robots/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 54 / 84 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 54 / 84 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

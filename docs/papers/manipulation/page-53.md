@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 53 / 84 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 53 / 84 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-22**|**DTCCL: Disengagement-Triggered Contrastive Continual Learning for Autonomous Bus Planners**|机构待确认|[2512.18988](http://arxiv.org/abs/2512.18988)|null|
+|**2025-12-21**|**Offline Reinforcement Learning for End-to-End Autonomous Driving**|机构待确认|[2512.18662](http://arxiv.org/abs/2512.18662)|**[link](https://github.com/ToyotaInfoTech/PEBC)**|
+|**2025-12-21**|**ChronoDreamer: Action-Conditioned World Model as an Online Simulator for Robotic Planning**|机构待确认|[2512.18619](http://arxiv.org/abs/2512.18619)|null|
+|**2025-12-21**|**SD2AIL: Adversarial Imitation Learning from Synthetic Demonstrations via Diffusion Models**|机构待确认|[2512.18583](http://arxiv.org/abs/2512.18583)|**[link](https://github.com/positron-lpc/SD2AIL)**|
+|**2025-12-20**|**STORM: Search-Guided Generative World Models for Robotic Manipulation**|机构待确认|[2512.18477](http://arxiv.org/abs/2512.18477)|null|
+|**2025-12-20**|**AOMGen: Photoreal, Physics-Consistent Demonstration Generation for Articulated Object Manipulation**|机构待确认|[2512.18396](http://arxiv.org/abs/2512.18396)|null|
 |**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|机构待确认|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
 |**2025-12-19**|**SurgiPose: Estimating Surgical Tool Kinematics from Monocular Video for Surgical Robot Learning**|机构待确认|[2512.18068](http://arxiv.org/abs/2512.18068)|null|
 |**2025-12-19**|**Embodied4C: Measuring What Matters for Embodied Vision-Language Navigation**|机构待确认|[2512.18028](http://arxiv.org/abs/2512.18028)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-12**|**UniBYD: A Unified Framework for Learning Robotic Manipulation Across Embodiments Beyond Imitation of Human Demonstrations**|机构待确认|[2512.11609](http://arxiv.org/abs/2512.11609)|null|
 |**2025-12-12**|**Towards Logic-Aware Manipulation: A Knowledge Primitive for VLM-Based Assistants in Smart Manufacturing**|机构待确认|[2512.11275](http://arxiv.org/abs/2512.11275)|null|
 |**2025-12-11**|**Learning Category-level Last-meter Navigation from RGB Demonstrations of a Single-instance**|机构待确认|[2512.11173](http://arxiv.org/abs/2512.11173)|null|
-|**2025-12-12**|**Iterative Compositional Data Generation for Robot Control**|机构待确认|[2512.10891](http://arxiv.org/abs/2512.10891)|null|
-|**2025-12-11**|**XDen-1K: A Density Field Dataset of Real-World Objects**|机构待确认|[2512.10668](http://arxiv.org/abs/2512.10668)|**[link](https://xden-1k.github.io/)**|
-|**2025-12-10**|**Fast Functionally Redundant Inverse Kinematics for Robotic Toolpath Optimisation in Manufacturing Tasks**|机构待确认|[2512.10116](http://arxiv.org/abs/2512.10116)|**[link](https://ssl.linklings.net/conferences/acra/acra2025_proceedings/views/includes/files/pap149s2.pdf)**|
-|**2025-12-10**|**HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models**|机构待确认|[2512.09928](http://arxiv.org/abs/2512.09928)|**[link](https://hifvla.github.io)**|
-|**2025-12-10**|**Simultaneous Tactile-Visual Perception for Learning Multimodal Robot Manipulation**|机构待确认|[2512.09851](http://arxiv.org/abs/2512.09851)|null|
-|**2025-12-10**|**ViTA-Seg: Vision Transformer for Amodal Segmentation in Robotics**|机构待确认|[2512.09510](http://arxiv.org/abs/2512.09510)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 53 / 84 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 53 / 84 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

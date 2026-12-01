@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-24**|**EviSafe: Evidence-Grounded Safety Evaluation for Vision-Language Models**|机构待确认|[2608.23313](http://arxiv.org/abs/2608.23313)|null|
+|**2026-08-24**|**Grounding Free-Form Instructions for Fashion Complementary Image Generation**|机构待确认|[2608.23302](http://arxiv.org/abs/2608.23302)|null|
+|**2026-08-24**|**E2S-Pruner: Progressive Two-Stage Evidence Fusion for Visual Token Pruning in Vision-Language Models**|机构待确认|[2608.23253](http://arxiv.org/abs/2608.23253)|**[link](https://github.com/taoyu-qian/E2S-Pruner.git)**|
+|**2026-08-24**|**Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines**|机构待确认|[2608.23176](http://arxiv.org/abs/2608.23176)|null|
+|**2026-08-24**|**CaRGo-T: Causal Reasoning Graph-of-Thought improves Multimodal Humor Comprehension**|机构待确认|[2608.23172](http://arxiv.org/abs/2608.23172)|**[link](https://github.com/abhi1nandy2/CaRGo-T)**|
+|**2026-08-24**|**An end-to-end-trained vision-language model for native-language prostate pathology report generation**|机构待确认|[2608.23143](http://arxiv.org/abs/2608.23143)|null|
+|**2026-08-24**|**Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?**|机构待确认|[2608.23074](http://arxiv.org/abs/2608.23074)|null|
+|**2026-08-24**|**Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia**|机构待确认|[2608.23065](http://arxiv.org/abs/2608.23065)|**[link](https://culturalmoment-benchmark.github.io/)**|
+|**2026-08-24**|**ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language Understanding**|机构待确认|[2608.22996](http://arxiv.org/abs/2608.22996)|**[link](https://github.com/baokou-fw2/ENCORE)**|
+|**2026-08-24**|**WADE: A Reasoning-Annotated Benchmark for Multi-Instance Floating-Waste Grounding with Compact Vision-Language Models**|机构待确认|[2608.22950](http://arxiv.org/abs/2608.22950)|null|
+|**2026-08-24**|**Knowing Isn't Always Saying: When Do Spatial Encodings Reach Answers in Vision-Language Models?**|机构待确认|[2608.22916](http://arxiv.org/abs/2608.22916)|null|
+|**2026-08-24**|**SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation**|机构待确认|[2608.22896](http://arxiv.org/abs/2608.22896)|null|
+|**2026-08-24**|**FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding**|机构待确认|[2608.22883](http://arxiv.org/abs/2608.22883)|null|
 |**2026-08-24**|**UniMem: Unifying Multimodal Memory and Control for Vision-Language-Action Models**|机构待确认|[2608.22869](http://arxiv.org/abs/2608.22869)|null|
 |**2026-08-24**|**SAVER: Selective Auditing of Verbal Evidence for Error Recovery in VLM Change Reasoning**|机构待确认|[2608.22857](http://arxiv.org/abs/2608.22857)|null|
 |**2026-08-21**|**VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences**|机构待确认|[2608.21357](http://arxiv.org/abs/2608.21357)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-19**|**ReWEIGH the Evidence: Calibrating Token-Level Ordinal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models**|机构待确认|[2608.19075](http://arxiv.org/abs/2608.19075)|null|
 |**2026-08-19**|**ForeSightGuide: An Anticipatory Framework toward Accurate and Low-Redundancy Guidance for the Visually Impaired**|机构待确认|[2608.18993](http://arxiv.org/abs/2608.18993)|null|
 |**2026-08-19**|**Uncertainty-Aware Art-Historical Dating with Vision-Language Models**|机构待确认|[2608.18984](http://arxiv.org/abs/2608.18984)|null|
-|**2026-08-19**|**Breaking the weakest link to evade vision language models**|机构待确认|[2608.18938](http://arxiv.org/abs/2608.18938)|null|
-|**2026-08-19**|**DentAgent: Evidence-Centric Multi-Agent Coordination for Multimodal Dental Reasoning**|机构待确认|[2608.18878](http://arxiv.org/abs/2608.18878)|null|
-|**2026-08-19**|**EVADE: Evidence-Verified Agentic Diagnosis with Escape**|机构待确认|[2608.18833](http://arxiv.org/abs/2608.18833)|null|
-|**2026-08-19**|**CL4D: Contrastive Language-4D Pretraining for Vision-Language Reasoning in Dynamic Scenes**|机构待确认|[2608.18734](http://arxiv.org/abs/2608.18734)|null|
-|**2026-08-19**|**Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI**|机构待确认|[2608.18671](http://arxiv.org/abs/2608.18671)|null|
-|**2026-08-19**|**When Safety Overrides Vision: Exploring Dynamics between Vision Influence and Safety Alignment in Vision-Language Models**|机构待确认|[2608.18628](http://arxiv.org/abs/2608.18628)|null|
-|**2026-08-19**|**COSTA: A Cluster-Centric Paradigm for Annotation-Free Open-Set Semantic Segmentation of Aerial Point Clouds with Domain Shifts**|机构待确认|[2608.18479](http://arxiv.org/abs/2608.18479)|null|
-|**2026-08-19**|**Reducing Technician Search Burden: A Multimodal RAG for Cessna 172 Maintenance Manual**|机构待确认|[2608.18465](http://arxiv.org/abs/2608.18465)|null|
-|**2026-08-18**|**From Inference to Adaptation: A Unified Optimal Transport View of Vision Language Model**|机构待确认|[2608.18339](http://arxiv.org/abs/2608.18339)|null|
-|**2026-08-18**|**XRF-to-Optical Field-of-View Localization with Vision Language Models**|机构待确认|[2608.18309](http://arxiv.org/abs/2608.18309)|null|
-|**2026-08-18**|**Evaluating Structured Information Extraction with Open Models in a High Risk Public Sector Application**|机构待确认|[2608.18289](http://arxiv.org/abs/2608.18289)|null|
-|**2026-08-18**|**Memory Tree Guided Key Frame Querying for Efficient 3D Question Answering**|机构待确认|[2608.18009](http://arxiv.org/abs/2608.18009)|**[link](https://github.com/hsiangwei0903/MemTree3D)**|
-|**2026-08-18**|**PerFact: Perception-Derived Fact Prompting for 3D Brain MRI Report Generation**|机构待确认|[2608.17926](http://arxiv.org/abs/2608.17926)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>

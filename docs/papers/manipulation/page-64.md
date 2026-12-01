@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 64 / 84 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 64 / 84 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-09**|**Agent Learning via Early Experience**|机构待确认|[2510.08558](http://arxiv.org/abs/2510.08558)|null|
+|**2025-10-09**|**R2RGEN: Real-to-Real 3D Data Generation for Spatially Generalized Manipulation**|机构待确认|[2510.08547](http://arxiv.org/abs/2510.08547)|**[link](https://r2rgen.github.io/)**|
+|**2025-10-09**|**Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge**|机构待确认|[2510.08316](http://arxiv.org/abs/2510.08316)|null|
+|**2025-10-09**|**FastUMI-100K: Advancing Data-driven Robotic Manipulation with a Large-scale UMI-style Dataset**|机构待确认|[2510.08022](http://arxiv.org/abs/2510.08022)|**[link](https://github.com/MrKeee/FastUMI-100K)**|
+|**2025-10-09**|**DM1: MeanFlow with Dispersive Regularization for 1-Step Robotic Manipulation**|机构待确认|[2510.07865](http://arxiv.org/abs/2510.07865)|**[link](https://guowei-zou.github.io/dm1/)**|
+|**2025-10-09**|**Trajectory Conditioned Cross-embodiment Skill Transfer**|机构待确认|[2510.07773](http://arxiv.org/abs/2510.07773)|null|
 |**2025-10-11**|**Differentiable Particle Optimization for Fast Sequential Manipulation**|机构待确认|[2510.07674](http://arxiv.org/abs/2510.07674)|null|
 |**2025-10-08**|**WristWorld: Generating Wrist-Views via 4D World Models for Robotic Manipulation**|机构待确认|[2510.07313](http://arxiv.org/abs/2510.07313)|null|
 |**2025-10-09**|**TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics**|机构待确认|[2510.07181](http://arxiv.org/abs/2510.07181)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-02**|**MiniBEE: A New Form Factor for Compact Bimanual Dexterity**|机构待确认|[2510.01603](http://arxiv.org/abs/2510.01603)|null|
 |**2025-10-02**|**Predictive Preference Learning from Human Interventions**|机构待确认|[2510.01545](http://arxiv.org/abs/2510.01545)|**[link](https://metadriverse.github.io/ppl)**|
 |**2025-10-02**|**Information Seeking for Robust Decision Making under Partial Observability**|机构待确认|[2510.01531](http://arxiv.org/abs/2510.01531)|**[link](https://infoseekerllm.github.io)**|
-|**2025-10-01**|**Online Hierarchical Policy Learning using Physics Priors for Robot Navigation in Unknown Environments**|机构待确认|[2510.01519](http://arxiv.org/abs/2510.01519)|null|
-|**2025-10-01**|**Density-Ratio Weighted Behavioral Cloning: Learning Control Policies from Corrupted Datasets**|机构待确认|[2510.01479](http://arxiv.org/abs/2510.01479)|null|
-|**2025-10-01**|**AFFORD2ACT: Affordance-Guided Automatic Keypoint Selection for Generalizable and Lightweight Robotic Manipulation**|机构待确认|[2510.01433](http://arxiv.org/abs/2510.01433)|null|
-|**2025-10-01**|**How Well do Diffusion Policies Learn Kinematic Constraint Manifolds?**|机构待确认|[2510.01404](http://arxiv.org/abs/2510.01404)|**[link](https://diffusion-learns-kinematic.github.io)**|
-|**2025-10-01**|**Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models**|机构待确认|[2510.01184](http://arxiv.org/abs/2510.01184)|**[link](https://temporalscorerescaling.github.io/)**|
-|**2025-10-01**|**Prometheus: Universal, Open-Source Mocap-Based Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|机构待确认|[2510.01023](http://arxiv.org/abs/2510.01023)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 64 / 84 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 64 / 84 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-20**|**Imitation of Arm Gestures by the Semi-Humanoid Robot NICO**|机构待确认|[2607.18197](http://arxiv.org/abs/2607.18197)|null|
+|**2026-07-20**|**From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation**|机构待确认|[2607.17769](http://arxiv.org/abs/2607.17769)|null|
+|**2026-07-19**|**Articulated Humanoid Head for a Robot Receptionist Capable of Natural Human Interaction**|机构待确认|[2607.17042](http://arxiv.org/abs/2607.17042)|null|
 |**2026-07-13**|**Algorithmic Accuracy as a Motivational Driver in Robot-Mediated Learning: A Comparative Study of Cross-Correlation and CNN-Based Sound Detection in an Interactive Quiz Game**|机构待确认|[2607.16299](http://arxiv.org/abs/2607.16299)|null|
 |**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|机构待确认|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
 |**2026-07-21**|**PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction**|机构待确认|[2607.15579](http://arxiv.org/abs/2607.15579)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-18**|**Bidirectional Tutoring for Developmental Motor Learning in Robots: Co-Developed Interaction Dynamics Support Stable Learning**|机构待确认|[2606.19728](http://arxiv.org/abs/2606.19728)|null|
 |**2026-06-17**|**Proprioceptive Invariant State Estimation for Humanoid Robots on Non-Inertial Ground**|机构待确认|[2606.19512](http://arxiv.org/abs/2606.19512)|null|
 |**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|机构待确认|[2606.18772](http://arxiv.org/abs/2606.18772)|null|
-|**2026-06-17**|**Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs**|机构待确认|[2606.18747](http://arxiv.org/abs/2606.18747)|null|
-|**2026-06-16**|**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**|机构待确认|[2606.17833](http://arxiv.org/abs/2606.17833)|null|
-|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|机构待确认|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-24**|**Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking**|机构待确认|[2602.21435](http://arxiv.org/abs/2602.21435)|null|
+|**2026-02-24**|**PSF-Med: Measuring and Explaining Paraphrase Sensitivity in Medical Vision Language Models**|机构待确认|[2602.21428](http://arxiv.org/abs/2602.21428)|null|
+|**2026-02-24**|**Exploring Vision-Language Models for Open-Vocabulary Zero-Shot Action Segmentation**|机构待确认|[2602.21406](http://arxiv.org/abs/2602.21406)|null|
+|**2026-02-24**|**MMLoP: Multi-Modal Low-Rank Prompting for Efficient Vision-Language Adaptation**|机构待确认|[2602.21397](http://arxiv.org/abs/2602.21397)|**[link](https://github.com/sajjad-ucsb/MMLoP)**|
+|**2026-02-24**|**Spa3R: Predictive Spatial Field Modeling for 3D Visual Reasoning**|机构待确认|[2602.21186](http://arxiv.org/abs/2602.21186)|null|
+|**2026-02-24**|**Seeing Through Words: Controlling Visual Retrieval Quality with Language Models**|机构待确认|[2602.21175](http://arxiv.org/abs/2602.21175)|**[link](https://github.com/Jianglin954/QCQC)**|
+|**2026-02-24**|**LUMEN: Longitudinal Multi-Modal Radiology Model for Prognosis and Diagnosis**|机构待确认|[2602.21142](http://arxiv.org/abs/2602.21142)|null|
+|**2026-02-24**|**VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation**|机构待确认|[2602.21054](http://arxiv.org/abs/2602.21054)|null|
+|**2026-02-24**|**OCR-Agent: Agentic OCR with Capability and Memory Reflection**|机构待确认|[2602.21053](http://arxiv.org/abs/2602.21053)|**[link](https://github.com/AIGeeksGroup/OCR-Agent)**|
+|**2026-02-24**|**Not Just What's There: Enabling CLIP to Comprehend Negated Visual Descriptions Without Fine-tuning**|机构待确认|[2602.21035](http://arxiv.org/abs/2602.21035)|null|
+|**2026-02-24**|**From Perception to Action: An Interactive Benchmark for Vision Reasoning**|机构待确认|[2602.21015](http://arxiv.org/abs/2602.21015)|**[link](https://social-ai-studio.github.io/CHAIN/)**|
+|**2026-02-24**|**SpatiaLQA: A Benchmark for Evaluating Spatial Logical Reasoning in Vision-Language Models**|机构待确认|[2602.20901](http://arxiv.org/abs/2602.20901)|**[link](https://github.com/xieyc99/SpatiaLQA)**|
+|**2026-02-24**|**Diagnosing Causal Reasoning in Vision-Language Models via Structured Relevance Graphs**|机构待确认|[2602.20878](http://arxiv.org/abs/2602.20878)|null|
 |**2026-02-24**|**MUSE: Harnessing Precise and Diverse Semantics for Few-Shot Whole Slide Image Classification**|机构待确认|[2602.20873](http://arxiv.org/abs/2602.20873)|**[link](https://github.com/JiahaoXu-god/CVPR2026_MUSE)**|
 |**2026-02-24**|**On the Explainability of Vision-Language Models in Art History**|机构待确认|[2602.20853](http://arxiv.org/abs/2602.20853)|null|
 |**2026-02-24**|**GatedCLIP: Gated Multimodal Fusion for Hateful Memes Detection**|机构待确认|[2602.20818](http://arxiv.org/abs/2602.20818)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-20**|**FENCE: A Financial and Multimodal Jailbreak Detection Dataset**|机构待确认|[2602.18154](http://arxiv.org/abs/2602.18154)|null|
 |**2026-02-20**|**OODBench: Out-of-Distribution Benchmark for Large Vision-Language Models**|机构待确认|[2602.18094](http://arxiv.org/abs/2602.18094)|null|
 |**2026-02-20**|**UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models**|机构待确认|[2602.18020](http://arxiv.org/abs/2602.18020)|null|
-|**2026-02-19**|**Understanding the Fine-Grained Knowledge Capabilities of Vision-Language Models**|机构待确认|[2602.17871](http://arxiv.org/abs/2602.17871)|null|
-|**2026-02-19**|**Enabling Training-Free Text-Based Remote Sensing Segmentation**|机构待确认|[2602.17799](http://arxiv.org/abs/2602.17799)|**[link](https://github.com/josesosajs/trainfree-rs-segmentation)**|
-|**2026-02-19**|**CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild**|机构待确认|[2602.17770](http://arxiv.org/abs/2602.17770)|**[link](https://balamuruganthambiraja.github.io/CLUTCH/)**|
-|**2026-02-19**|**Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting**|机构待确认|[2602.17645](http://arxiv.org/abs/2602.17645)|**[link](https://github.com/vila-lab/M-Attack-V2)**|
-|**2026-02-19**|**Catastrophic Forgetting Resilient One-Shot Incremental Federated Learning**|机构待确认|[2602.17625](http://arxiv.org/abs/2602.17625)|null|
-|**2026-02-19**|**AI Gamestore: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games**|机构待确认|[2602.17594](http://arxiv.org/abs/2602.17594)|**[link](https://aigamestore.org)**|
-|**2026-02-19**|**LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs**|机构待确认|[2602.17535](http://arxiv.org/abs/2602.17535)|null|
-|**2026-02-19**|**Selective Training for Large Vision Language Models via Visual Information Gain**|机构待确认|[2602.17186](http://arxiv.org/abs/2602.17186)|null|
-|**2026-02-18**|**Narrow fine-tuning erodes safety alignment in vision-language agents**|机构待确认|[2602.16931](http://arxiv.org/abs/2602.16931)|null|
-|**2026-02-20**|**MALLVI: A Multi-Agent Framework for Integrated Generalized Robotics Manipulation**|机构待确认|[2602.16898](http://arxiv.org/abs/2602.16898)|**[link](https://github.com/iman1234ahmadi/MALLVI)**|
-|**2026-02-18**|**DODO: Discrete OCR Diffusion Models**|机构待确认|[2602.16872](http://arxiv.org/abs/2602.16872)|null|
-|**2026-02-18**|**Saliency-Aware Multi-Route Thinking: Revisiting Vision-Language Reasoning**|机构待确认|[2602.16702](http://arxiv.org/abs/2602.16702)|null|
-|**2026-02-18**|**A Contrastive Learning Framework Empowered by Attention-based Feature Adaptation for Street-View Image Classification**|机构待确认|[2602.16590](http://arxiv.org/abs/2602.16590)|**[link](https://github.com/SpaceTimeLab/CLIP-MHAdapter)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 41 / 84 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 41 / 84 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-27**|**Partial Motion Imitation for Learning Cart Pushing with Legged Manipulators**|机构待确认|[2603.26659](http://arxiv.org/abs/2603.26659)|null|
+|**2026-03-27**|**Addressing Ambiguity in Imitation Learning through Product of Experts based Negative Feedback**|机构待确认|[2603.26467](http://arxiv.org/abs/2603.26467)|null|
+|**2026-03-27**|**120 Minutes and a Laptop: Minimalist Image-goal Navigation via Unsupervised Exploration and Offline RL**|机构待确认|[2603.26441](http://arxiv.org/abs/2603.26441)|null|
+|**2026-03-27**|**T-800: An 800 Hz Data Glove for Precise Hand Gesture Tracking**|机构待确认|[2603.26403](http://arxiv.org/abs/2603.26403)|null|
+|**2026-03-27**|**DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching**|机构待确认|[2603.26320](http://arxiv.org/abs/2603.26320)|null|
+|**2026-03-26**|**Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories**|机构待确认|[2603.25903](http://arxiv.org/abs/2603.25903)|null|
 |**2026-03-26**|**SoftMimicGen: A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation**|机构待确认|[2603.25725](http://arxiv.org/abs/2603.25725)|null|
 |**2026-03-26**|**Towards Generalizable Robotic Data Flywheel: High-Dimensional Factorization and Composition**|机构待确认|[2603.25583](http://arxiv.org/abs/2603.25583)|null|
 |**2026-03-26**|**Towards Embodied AI with MuscleMimic: Unlocking full-body musculoskeletal motor learning at scale**|机构待确认|[2603.25544](http://arxiv.org/abs/2603.25544)|**[link](https://github.com/amathislab/musclemimic)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-19**|**MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy for Robotic Manipulation**|机构待确认|[2603.18494](http://arxiv.org/abs/2603.18494)|null|
 |**2026-03-19**|**Contact Status Recognition and Slip Detection with a Bio-inspired Tactile Hand**|机构待确认|[2603.18370](http://arxiv.org/abs/2603.18370)|null|
 |**2026-03-18**|**ManiDreams: An Open-Source Library for Robust Object Manipulation via Uncertainty-aware Task-specific Intuitive Physics**|机构待确认|[2603.18336](http://arxiv.org/abs/2603.18336)|**[link](https://manidreams.github.io)**|
-|**2026-03-18**|**Approximate Subgraph Matching with Neural Graph Representations and Reinforcement Learning**|机构待确认|[2603.18314](http://arxiv.org/abs/2603.18314)|**[link](https://github.com/KaiyangLi1992/RL-ASM)**|
-|**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|机构待确认|[2603.18284](http://arxiv.org/abs/2603.18284)|null|
-|**2026-03-18**|**DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation**|机构待确认|[2603.17851](http://arxiv.org/abs/2603.17851)|**[link](https://xitong-c.github.io/DexViTac/)**|
-|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|机构待确认|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
-|**2026-03-18**|**Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control**|机构待确认|[2603.17834](http://arxiv.org/abs/2603.17834)|null|
-|**2026-03-18**|**VolumeDP: Modeling Volumetric Representation for Manipulation Policy Learning**|机构待确认|[2603.17720](http://arxiv.org/abs/2603.17720)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 41 / 84 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 41 / 84 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

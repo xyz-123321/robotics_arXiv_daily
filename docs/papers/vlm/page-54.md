@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-10**|**AssemLM: Spatial Reasoning Multimodal Large Language Models for Robotic Assembly**|机构待确认|[2604.08983](http://arxiv.org/abs/2604.08983)|**[link](https://assemlmhome.github.io/)**|
+|**2026-04-10**|**Low-Data Supervised Adaptation Outperforms Prompting for Cloud Segmentation Under Domain Shift**|机构待确认|[2604.08956](http://arxiv.org/abs/2604.08956)|null|
+|**2026-04-09**|**ParseBench: A Document Parsing Benchmark for AI Agents**|机构待确认|[2604.08538](http://arxiv.org/abs/2604.08538)|**[link](https://github.com/run-llama/ParseBench)**|
+|**2026-04-09**|**What They Saw, Not Just Where They Looked: Semantic Scanpath Similarity via VLMs and NLP metric**|机构待确认|[2604.08494](http://arxiv.org/abs/2604.08494)|null|
+|**2026-04-09**|**LAMP: Lift Image-Editing as General 3D Priors for Open-world Manipulation**|机构待确认|[2604.08475](http://arxiv.org/abs/2604.08475)|null|
+|**2026-04-09**|**CrashSight: A Phase-Aware, Infrastructure-Centric Video Benchmark for Traffic Crash Scene Understanding and Reasoning**|机构待确认|[2604.08457](http://arxiv.org/abs/2604.08457)|null|
+|**2026-04-09**|**Entropy-Gradient Grounding: Training-Free Evidence Retrieval in Vision-Language Models**|机构待确认|[2604.08456](http://arxiv.org/abs/2604.08456)|**[link](https://entropy-gradient-grounding.github.io/)**|
+|**2026-04-09**|**Phantasia: Context-Adaptive Backdoors in Vision Language Models**|机构待确认|[2604.08395](http://arxiv.org/abs/2604.08395)|null|
+|**2026-04-09**|**PokeGym: A Visually-Driven Long-Horizon Benchmark for Vision-Language Models**|机构待确认|[2604.08340](http://arxiv.org/abs/2604.08340)|null|
+|**2026-04-09**|**Can Vision Language Models Judge Action Quality? An Empirical Evaluation**|机构待确认|[2604.08294](http://arxiv.org/abs/2604.08294)|null|
+|**2026-04-09**|**EditCaption: Human-Aligned Instruction Synthesis for Image Editing via Supervised Fine-Tuning and Direct Preference Optimization**|机构待确认|[2604.08213](http://arxiv.org/abs/2604.08213)|null|
+|**2026-04-09**|**Vision-Language Foundation Models for Comprehensive Automated Pavement Condition Assessment**|机构待确认|[2604.08212](http://arxiv.org/abs/2604.08212)|null|
+|**2026-04-09**|**MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning**|机构待确认|[2604.08203](http://arxiv.org/abs/2604.08203)|null|
 |**2026-04-09**|**A Statistical-AI Framework for Detecting Transient Flares in SDSS Stripe 82 Quasar Light Curves**|机构待确认|[2604.08196](http://arxiv.org/abs/2604.08196)|null|
 |**2026-04-09**|**ViVa: A Video-Generative Value Model for Robot Reinforcement Learning**|机构待确认|[2604.08168](http://arxiv.org/abs/2604.08168)|null|
 |**2026-04-09**|**T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation**|机构待确认|[2604.08167](http://arxiv.org/abs/2604.08167)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-07**|**Is CLIP Cross-Eyed? Revealing and Mitigating Center Bias in the CLIP Family**|机构待确认|[2604.05971](http://arxiv.org/abs/2604.05971)|null|
 |**2026-04-07**|**"I See What You Did There": Can Large Vision-Language Models Understand Multimodal Puns?**|机构待确认|[2604.05930](http://arxiv.org/abs/2604.05930)|null|
 |**2026-04-07**|**AICA-Bench: Holistically Examining the Capabilities of VLMs in Affective Image Content Analysis**|机构待确认|[2604.05900](http://arxiv.org/abs/2604.05900)|null|
-|**2026-04-07**|**Reading Between the Pixels: An Inscriptive Jailbreak Attack on Text-to-Image Models**|机构待确认|[2604.05853](http://arxiv.org/abs/2604.05853)|null|
-|**2026-04-07**|**Vision-Guided Iterative Refinement for Frontend Code Generation**|机构待确认|[2604.05839](http://arxiv.org/abs/2604.05839)|null|
-|**2026-04-07**|**WikiSeeker: Rethinking the Role of Vision-Language Models in Knowledge-Based Visual Question Answering**|机构待确认|[2604.05818](http://arxiv.org/abs/2604.05818)|**[link](https://github.com/zhuyjan/WikiSeeker)**|
-|**2026-04-07**|**Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0**|机构待确认|[2604.05767](http://arxiv.org/abs/2604.05767)|null|
-|**2026-04-07**|**MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models**|机构待确认|[2604.05738](http://arxiv.org/abs/2604.05738)|null|
-|**2026-04-07**|**T2T: Captioning Smartphone Activities Using Mobile Traffic**|机构待确认|[2604.05642](http://arxiv.org/abs/2604.05642)|null|
-|**2026-04-07**|**ID-Selection: Importance-Diversity Based Visual Token Selection for Efficient LVLM Inference**|机构待确认|[2604.05601](http://arxiv.org/abs/2604.05601)|null|
-|**2026-04-07**|**Efficient Inference for Large Vision-Language Models: Bottlenecks, Techniques, and Prospects**|机构待确认|[2604.05546](http://arxiv.org/abs/2604.05546)|**[link](https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference)**|
-|**2026-04-07**|**CrowdVLA: Embodied Vision-Language-Action Agents for Context-Aware Crowd Simulation**|机构待确认|[2604.05525](http://arxiv.org/abs/2604.05525)|null|
-|**2026-04-07**|**Benchmarking Vision-Language Models under Contradictory Virtual Content Attacks in Augmented Reality**|机构待确认|[2604.05510](http://arxiv.org/abs/2604.05510)|null|
-|**2026-04-07**|**Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models**|机构待确认|[2604.05497](http://arxiv.org/abs/2604.05497)|null|
-|**2026-04-07**|**Unifying VLM-Guided Flow Matching and Spectral Anomaly Detection for Interpretable Veterinary Diagnosis**|机构待确认|[2604.05482](http://arxiv.org/abs/2604.05482)|**[link](https://github.com/Pu-Wang-alt/Canine-pneumothorax)**|
-|**2026-04-07**|**Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction**|机构待确认|[2604.05477](http://arxiv.org/abs/2604.05477)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

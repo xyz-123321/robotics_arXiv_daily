@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 69 / 84 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 69 / 84 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-04**|**Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement**|机构待确认|[2509.04645](http://arxiv.org/abs/2509.04645)|**[link](https://planning-from-point-clouds.github.io/))**|
+|**2025-09-04**|**Action Chunking with Transformers for Image-Based Spacecraft Guidance and Control**|机构待确认|[2509.04628](http://arxiv.org/abs/2509.04628)|null|
+|**2025-09-04**|**In-Context Policy Adaptation via Cross-Domain Skill Diffusion**|机构待确认|[2509.04535](http://arxiv.org/abs/2509.04535)|null|
+|**2025-09-04**|**EMMA: Scaling Mobile Manipulation via Egocentric Human Data**|机构待确认|[2509.04443](http://arxiv.org/abs/2509.04443)|null|
+|**2025-09-04**|**Balancing Signal and Variance: Adaptive Offline RL Post-Training for VLA Flow Models**|机构待确认|[2509.04063](http://arxiv.org/abs/2509.04063)|null|
+|**2025-09-04**|**FPC-VLA: A Vision-Language-Action Framework with a Supervisor for Failure Prediction and Correction**|机构待确认|[2509.04018](http://arxiv.org/abs/2509.04018)|null|
 |**2025-09-04**|**Weakly-Supervised Learning of Dense Functional Correspondences**|机构待确认|[2509.03893](http://arxiv.org/abs/2509.03893)|**[link](https://dense-functional-correspondence.github.io/)**|
 |**2025-09-05**|**Learning Multi-Stage Pick-and-Place with a Legged Mobile Manipulator**|机构待确认|[2509.03859](http://arxiv.org/abs/2509.03859)|null|
 |**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|机构待确认|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-27**|**Impedance Primitive-augmented Hierarchical Reinforcement Learning for Sequential Tasks**|机构待确认|[2508.19607](http://arxiv.org/abs/2508.19607)|null|
 |**2025-08-26**|**Gentle Object Retraction in Dense Clutter Using Multimodal Force Sensing and Imitation Learning**|机构待确认|[2508.19476](http://arxiv.org/abs/2508.19476)|null|
 |**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|机构待确认|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
-|**2025-08-26**|**Inference of Human-derived Specifications of Object Placement via Demonstration**|机构待确认|[2508.19367](http://arxiv.org/abs/2508.19367)|null|
-|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
-|**2025-08-26**|**LSD-3D: Large-Scale 3D Driving Scene Generation with Geometry Grounding**|机构待确认|[2508.19204](http://arxiv.org/abs/2508.19204)|**[link](https://light.princeton.edu/LSD-3D)**|
-|**2025-08-27**|**AutoRing: Imitation Learning--based Autonomous Intraocular Foreign Body Removal Manipulation with Eye Surgical Robot**|机构待确认|[2508.19191](http://arxiv.org/abs/2508.19191)|null|
-|**2025-08-28**|**From Tabula Rasa to Emergent Abilities: Discovering Robot Skills via Real-World Unsupervised Quality-Diversity**|机构待确认|[2508.19172](http://arxiv.org/abs/2508.19172)|null|
-|**2025-08-26**|**Playstyle and Artificial Intelligence: An Initial Blueprint Through the Lens of Video Games**|机构待确认|[2508.19152](http://arxiv.org/abs/2508.19152)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 69 / 84 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 69 / 84 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>

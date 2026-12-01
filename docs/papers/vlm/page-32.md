@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|机构待确认|[2607.26579](http://arxiv.org/abs/2607.26579)|null|
+|**2026-07-29**|**Recover, Decode, Reguard: Guard-Agnostic Defense Amplification againstEncoded VLM Jailbreaks**|机构待确认|[2607.26574](http://arxiv.org/abs/2607.26574)|null|
+|**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|机构待确认|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
+|**2026-07-29**|**MedARC: Training-Free Adaptive Redundancy Compression of Visual Tokens for 3D Medical Vision-Language Models**|机构待确认|[2607.26554](http://arxiv.org/abs/2607.26554)|null|
+|**2026-07-29**|**TPCD: Tone-Pressure Contrastive Decoding and the Label-Free Gating Bottleneck in Vision-Language Models**|机构待确认|[2607.26536](http://arxiv.org/abs/2607.26536)|null|
+|**2026-07-29**|**EgoSafe: A First-Person Mobile-Captured Benchmark for Visual Safety Understanding**|机构待确认|[2607.26518](http://arxiv.org/abs/2607.26518)|null|
+|**2026-07-28**|**Rethinking Clinical Relevance in Chest X-ray Machine Learning: How Evaluation References Define Performance**|机构待确认|[2607.26333](http://arxiv.org/abs/2607.26333)|null|
+|**2026-07-28**|**VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening**|机构待确认|[2607.26042](http://arxiv.org/abs/2607.26042)|null|
+|**2026-07-28**|**MODUS: Decoder-Only Any-to-Any Modeling of Diverse Modalities**|机构待确认|[2607.25948](http://arxiv.org/abs/2607.25948)|**[link](https://modus-multimodal.epfl.ch)**|
+|**2026-07-28**|**Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA**|机构待确认|[2607.25921](http://arxiv.org/abs/2607.25921)|null|
+|**2026-07-28**|**Fine-Grained Food Image Understanding via Target-Aware Data Alignment**|机构待确认|[2607.25794](http://arxiv.org/abs/2607.25794)|null|
+|**2026-07-28**|**Instruction-based Image Editing: A Survey on Data, Models, Evaluation, and Applications**|机构待确认|[2607.25642](http://arxiv.org/abs/2607.25642)|null|
+|**2026-07-28**|**Forensic Reproducibility Audit of a Radiology Vision-Language Model Benchmark: From Intended Protocol to Released Artifact**|机构待确认|[2607.25589](http://arxiv.org/abs/2607.25589)|**[link](https://doi.org/10.5281/zenodo.21629849)**|
 |**2026-07-28**|**Argus-Unified: Towards A Compact and Economical Unified Model for Image Understanding and Generation**|机构待确认|[2607.25527](http://arxiv.org/abs/2607.25527)|null|
 |**2026-07-28**|**Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering**|机构待确认|[2607.25479](http://arxiv.org/abs/2607.25479)|null|
 |**2026-07-28**|**Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based on Multimodal Expert-Guided Assessment**|机构待确认|[2607.25393](http://arxiv.org/abs/2607.25393)|**[link](https://github.com/SikangSHU/DMCoStain)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-07-23**|**Pixels for Programs? A Cross-Provider Case Study of Input-Token Accounting for Source Code as Text and Images**|机构待确认|[2607.21672](http://arxiv.org/abs/2607.21672)|null|
 |**2026-07-23**|**Ordered Action Tokens for Visuomotor Policy Learning**|机构待确认|[2607.21670](http://arxiv.org/abs/2607.21670)|null|
 |**2026-07-23**|**3D-Aware VLMs with Implicit and Explicit Geometries**|机构待确认|[2607.21595](http://arxiv.org/abs/2607.21595)|**[link](https://github.com/Vegetebird/VLM-IE3D)**|
-|**2026-07-23**|**MIRROR: Learning from the Other View for Multi-Modal Reasoning**|机构待确认|[2607.21552](http://arxiv.org/abs/2607.21552)|null|
-|**2026-07-23**|**Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach**|机构待确认|[2607.21417](http://arxiv.org/abs/2607.21417)|null|
-|**2026-07-23**|**When Are Reasoning-Based Guardrails Not Efficient? ResponseGuard: A Fast Vision-Language Guard for Real-Time Moderation**|机构待确认|[2607.21401](http://arxiv.org/abs/2607.21401)|**[link](https://ndb796.github.io/ResponseGuard)**|
-|**2026-07-23**|**CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA**|机构待确认|[2607.21155](http://arxiv.org/abs/2607.21155)|null|
-|**2026-07-23**|**Do Pathology Vision-Language Models Truly See Pathology?**|机构待确认|[2607.21065](http://arxiv.org/abs/2607.21065)|null|
-|**2026-07-23**|**GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Models for Remote Sensing Image Interpretation**|机构待确认|[2607.21036](http://arxiv.org/abs/2607.21036)|**[link](https://github.com/fuyimin96/GeoThreat)**|
-|**2026-07-23**|**ZONDA: Zero-shot Object Navigation with Dynamic Avoidance in Multi-floor Environments**|机构待确认|[2607.21025](http://arxiv.org/abs/2607.21025)|null|
-|**2026-07-23**|**ProCap: Prominence-guided Object Rectification for Faithful and Comprehensive Video Captioning**|机构待确认|[2607.21022](http://arxiv.org/abs/2607.21022)|null|
-|**2026-07-23**|**Sparse Concept Channels in Frozen 3D CT Vision Encoders**|机构待确认|[2607.20993](http://arxiv.org/abs/2607.20993)|null|
-|**2026-07-23**|**DINO-VPT: Hierarchical Visual Prompt Tuning for Joint Physical-Digital Face Anti-Spoofing**|机构待确认|[2607.20900](http://arxiv.org/abs/2607.20900)|null|
-|**2026-07-22**|**Robostral Navigate**|机构待确认|[2607.20785](http://arxiv.org/abs/2607.20785)|null|
-|**2026-07-22**|**Rethinking Open-World Video Anomaly Detection: Diagnosing Definition Blindness**|机构待确认|[2607.20780](http://arxiv.org/abs/2607.20780)|null|
-|**2026-07-22**|**Learning to Detect UI Principle Violations via Reinforcement Learning**|机构待确认|[2607.20690](http://arxiv.org/abs/2607.20690)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

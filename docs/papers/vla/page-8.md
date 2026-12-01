@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 8 / 51 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 8 / 51 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-02**|**AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data**|机构待确认|[2611.03815](http://arxiv.org/abs/2611.03815)|**[link](https://a-0.airoa.io)**|
+|**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|机构待确认|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
+|**2026-11-02**|**VLALagBench: Understanding When and Why VLA Inference Latency Matters**|机构待确认|[2611.03103](http://arxiv.org/abs/2611.03103)|**[link](https://github.com/codestrongestx/VLALagBench)**|
+|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|机构待确认|[2611.02777](http://arxiv.org/abs/2611.02777)|null|
+|**2026-11-02**|**HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation**|机构待确认|[2611.02660](http://arxiv.org/abs/2611.02660)|**[link](https://kimspacehuni.github.io/HeLM/)**|
+|**2026-11-02**|**RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild**|机构待确认|[2611.02497](http://arxiv.org/abs/2611.02497)|**[link](https://robocolosseum.ai/)**|
+|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|机构待确认|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
 |**2026-11-01**|**When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem**|机构待确认|[2611.02101](http://arxiv.org/abs/2611.02101)|null|
 |**2026-11-01**|**Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs**|机构待确认|[2611.02076](http://arxiv.org/abs/2611.02076)|**[link](https://github.com/sjyu001/SARD)**|
 |**2026-11-01**|**ODE Policy: Robot Learning via Action Dynamics, Not Actions**|机构待确认|[2611.01729](http://arxiv.org/abs/2611.01729)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|机构待确认|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
 |**2026-10-27**|**PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations**|机构待确认|[2610.37381](http://arxiv.org/abs/2610.37381)|null|
 |**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|机构待确认|[2610.37378](http://arxiv.org/abs/2610.37378)|null|
-|**2026-10-27**|**Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer**|机构待确认|[2610.37330](http://arxiv.org/abs/2610.37330)|null|
-|**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|机构待确认|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
-|**2026-10-27**|**Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution**|机构待确认|[2610.37215](http://arxiv.org/abs/2610.37215)|null|
-|**2026-10-27**|**Evaluation-Guided Demonstration Refinement for Vision-Language-Action Policies: The Winning Entry in the MetaFine Open Competition**|机构待确认|[2610.36765](http://arxiv.org/abs/2610.36765)|null|
-|**2026-10-27**|**Making Self-Driving Laboratories Auditable:A Unified Framework for Hybrid Actions,Measurements, and Safe Execution**|机构待确认|[2610.36761](http://arxiv.org/abs/2610.36761)|null|
-|**2026-10-26**|**ASPEN: Adaptive Semantic Reasoning via Command Persistence Prediction for Efficient Navigation VLAs**|机构待确认|[2610.36285](http://arxiv.org/abs/2610.36285)|null|
-|**2026-10-26**|**Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy**|机构待确认|[2610.35832](http://arxiv.org/abs/2610.35832)|**[link](https://internrobotics.github.io/EBench-Astra-Tech-Report/)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 8 / 51 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 8 / 51 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-12**|**Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation**|机构待确认|[2508.08570](http://arxiv.org/abs/2508.08570)|null|
+|**2025-08-11**|**VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models**|机构待确认|[2508.08521](http://arxiv.org/abs/2508.08521)|null|
+|**2025-08-11**|**Re:Verse -- Can Your VLM Read a Manga?**|机构待确认|[2508.08508](http://arxiv.org/abs/2508.08508)|null|
+|**2025-08-11**|**ODYSSEY: Open-World Quadrupeds Exploration and Manipulation for Long-Horizon Tasks**|机构待确认|[2508.08240](http://arxiv.org/abs/2508.08240)|null|
+|**2025-08-11**|**Spatial-ORMLLM: Improve Spatial Relation Understanding in the Operating Room with Multimodal Large Language Model**|机构待确认|[2508.08199](http://arxiv.org/abs/2508.08199)|null|
+|**2025-08-11**|**BadPromptFL: A Novel Backdoor Threat to Prompt-based Federated Learning in Multimodal Models**|机构待确认|[2508.08040](http://arxiv.org/abs/2508.08040)|null|
+|**2025-08-11**|**TRIDE: A Text-assisted Radar-Image weather-aware fusion network for Depth Estimation**|机构待确认|[2508.08038](http://arxiv.org/abs/2508.08038)|**[link](https://github.com/harborsarah/TRIDE)**|
+|**2025-08-11**|**TAG: A Simple Yet Effective Temporal-Aware Approach for Zero-Shot Video Temporal Grounding**|机构待确认|[2508.07925](http://arxiv.org/abs/2508.07925)|**[link](https://github.com/Nuetee/TAG)**|
+|**2025-08-11**|**RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering**|机构待确认|[2508.07918](http://arxiv.org/abs/2508.07918)|null|
+|**2025-08-11**|**CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning**|机构待确认|[2508.07871](http://arxiv.org/abs/2508.07871)|null|
+|**2025-08-11**|**Effortless Vision-Language Model Specialization in Histopathology without Annotation**|机构待确认|[2508.07835](http://arxiv.org/abs/2508.07835)|**[link](https://github.com/DeepMicroscopy/Annotation-free-VLM-specialization)**|
+|**2025-08-11**|**MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization**|机构待确认|[2508.07833](http://arxiv.org/abs/2508.07833)|**[link](https://anaekin.github.io/MIMIC)**|
+|**2025-08-11**|**Architectural Co-Design for Zero-Shot Anomaly Detection: Decoupling Representation and Dynamically Fusing Features in CLIP**|机构待确认|[2508.07819](http://arxiv.org/abs/2508.07819)|**[link](https://github.com/cockmake/ACD-CLIP)**|
 |**2025-08-11**|**SwarmVLM: VLM-Guided Impedance Control for Autonomous Navigation of Heterogeneous Robots in Dynamic Warehousing**|机构待确认|[2508.07814](http://arxiv.org/abs/2508.07814)|null|
 |**2025-08-11**|**Grasp-HGN: Grasping the Unexpected**|机构待确认|[2508.07648](http://arxiv.org/abs/2508.07648)|null|
 |**2025-08-11**|**Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents**|机构待确认|[2508.07642](http://arxiv.org/abs/2508.07642)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|机构待确认|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
 |**2025-08-07**|**Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation**|机构待确认|[2508.05008](http://arxiv.org/abs/2508.05008)|null|
 |**2025-08-07**|**Attribute Guidance With Inherent Pseudo-label For Occluded Person Re-identification**|机构待确认|[2508.04998](http://arxiv.org/abs/2508.04998)|null|
-|**2025-08-07**|**Unified modality separation: A vision-language framework for unsupervised domain adaptation**|机构待确认|[2508.04987](http://arxiv.org/abs/2508.04987)|null|
-|**2025-08-07**|**Accelerating Conditional Prompt Learning via Masked Image Modeling for Vision-Language Models**|机构待确认|[2508.04942](http://arxiv.org/abs/2508.04942)|null|
-|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|机构待确认|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
-|**2025-08-06**|**Automated Bug Frame Retrieval from Gameplay Videos Using Vision-Language Models**|机构待确认|[2508.04895](http://arxiv.org/abs/2508.04895)|null|
-|**2025-08-06**|**Dual-Stream Attention with Multi-Modal Queries for Object Detection in Transportation Applications**|机构待确认|[2508.04868](http://arxiv.org/abs/2508.04868)|**[link](https://github.com/DET-LIP/DAMM}{GitHub)**|
-|**2025-08-01**|**MMRAG-DocQA: A Multi-Modal Retrieval-Augmented Generation Method for Document Question-Answering with Hierarchical Index and Multi-Granularity Retrieval**|机构待确认|[2508.00579](http://arxiv.org/abs/2508.00579)|null|
-|**2025-08-01**|**Training-Free Class Purification for Open-Vocabulary Semantic Segmentation**|机构待确认|[2508.00557](http://arxiv.org/abs/2508.00557)|null|
-|**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|机构待确认|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
-|**2025-08-01**|**Your other Left! Vision-Language Models Fail to Identify Relative Positions in Medical Images**|机构待确认|[2508.00549](http://arxiv.org/abs/2508.00549)|null|
-|**2025-08-01**|**EFlat-LoRA: Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond**|机构待确认|[2508.00522](http://arxiv.org/abs/2508.00522)|null|
-|**2025-08-01**|**When Vision-Language Model (VLM) Meets Beam Prediction: A Multimodal Contrastive Learning Framework**|机构待确认|[2508.00456](http://arxiv.org/abs/2508.00456)|null|
-|**2025-08-01**|**CLIPTime: Time-Aware Multimodal Representation Learning from Images and Text**|机构待确认|[2508.00447](http://arxiv.org/abs/2508.00447)|null|
-|**2025-08-01**|**AutoDebias: Automated Framework for Debiasing Text-to-Image Models**|机构待确认|[2508.00445](http://arxiv.org/abs/2508.00445)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>

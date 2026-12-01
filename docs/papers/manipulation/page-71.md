@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 71 / 84 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 71 / 84 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-15**|**Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward**|机构待确认|[2508.11143](http://arxiv.org/abs/2508.11143)|null|
+|**2025-08-14**|**Robot Policy Evaluation for Sim-to-Real Transfer: A Benchmarking Perspective**|机构待确认|[2508.11117](http://arxiv.org/abs/2508.11117)|null|
+|**2025-08-14**|**GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning**|机构待确认|[2508.11049](http://arxiv.org/abs/2508.11049)|null|
+|**2025-08-14**|**3D FlowMatch Actor: Unified 3D Policy for Single- and Dual-Arm Manipulation**|机构待确认|[2508.11002](http://arxiv.org/abs/2508.11002)|**[link](https://3d-flowmatch-actor.github.io/)**|
+|**2025-08-15**|**KDPE: A Kernel Density Estimation Strategy for Diffusion Policy Trajectory Selection**|机构待确认|[2508.10511](http://arxiv.org/abs/2508.10511)|null|
+|**2025-08-14**|**Large Model Empowered Embodied AI: A Survey on Decision-Making and Embodied Learning**|机构待确认|[2508.10399](http://arxiv.org/abs/2508.10399)|null|
 |**2025-08-14**|**Leveraging OS-Level Primitives for Robotic Action Management**|机构待确认|[2508.10259](http://arxiv.org/abs/2508.10259)|null|
 |**2025-08-13**|**Masquerade: Learning from In-the-wild Human Videos using Data-Editing**|机构待确认|[2508.09976](http://arxiv.org/abs/2508.09976)|**[link](https://masquerade-robot.github.io/)**|
 |**2025-08-13**|**Toward Human-Robot Teaming: Learning Handover Behaviors from 3D Scenes**|机构待确认|[2508.09855](http://arxiv.org/abs/2508.09855)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-06**|**Optimization of sliding control parameters for a 3-dof robot arm using genetic algorithm (GA)**|机构待确认|[2508.04009](http://arxiv.org/abs/2508.04009)|null|
 |**2025-08-05**|**Constraint-Preserving Data Generation for Visuomotor Policy Learning**|机构待确认|[2508.03944](http://arxiv.org/abs/2508.03944)|**[link](https://cp-gen.github.io)**|
 |**2025-08-05**|**DiWA: Diffusion Policy Adaptation with World Models**|机构待确认|[2508.03645](http://arxiv.org/abs/2508.03645)|null|
-|**2025-08-05**|**ActionSink: Toward Precise Robot Manipulation with Dynamic Integration of Action Flow**|机构待确认|[2508.03218](http://arxiv.org/abs/2508.03218)|null|
-|**2025-08-05**|**Safety-Aware Imitation Learning via MPC-Guided Disturbance Injection**|机构待确认|[2508.03129](http://arxiv.org/abs/2508.03129)|null|
-|**2025-08-07**|**Hand-Eye Autonomous Delivery: Learning Humanoid Navigation, Locomotion and Reaching**|机构待确认|[2508.03068](http://arxiv.org/abs/2508.03068)|null|
-|**2025-08-05**|**Aerobatic maneuvers in insect-scale flapping-wing aerial robots via deep-learned robust tube model predictive control**|机构待确认|[2508.03043](http://arxiv.org/abs/2508.03043)|null|
-|**2025-08-04**|**Learning User Interaction Forces using Vision for a Soft Finger Exosuit**|机构待确认|[2508.02870](http://arxiv.org/abs/2508.02870)|null|
-|**2025-08-04**|**Manip4Care: Robotic Manipulation of Human Limbs for Solving Assistive Tasks**|机构待确认|[2508.02649](http://arxiv.org/abs/2508.02649)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 71 / 84 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 71 / 84 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 55 / 84 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 55 / 84 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-04**|**MOVE: A Simple Motion-Based Data Collection Paradigm for Spatial Generalization in Robotic Manipulation**|机构待确认|[2512.04813](http://arxiv.org/abs/2512.04813)|**[link](https://github.com/lucywang720/MOVE)**|
+|**2025-12-04**|**Bridging Simulation and Reality: Cross-Domain Transfer with Semantic 2D Gaussian Splatting**|机构待确认|[2512.04731](http://arxiv.org/abs/2512.04731)|null|
+|**2025-12-04**|**TRINITY: An Evolved LLM Coordinator**|机构待确认|[2512.04695](http://arxiv.org/abs/2512.04695)|null|
+|**2025-12-04**|**Gauss-Newton accelerated MPPI Control**|机构待确认|[2512.04579](http://arxiv.org/abs/2512.04579)|null|
+|**2025-12-04**|**GTM: Simulating the World of Tools for AI Agents**|机构待确认|[2512.04535](http://arxiv.org/abs/2512.04535)|null|
+|**2025-12-04**|**MARL Warehouse Robots**|机构待确认|[2512.04463](http://arxiv.org/abs/2512.04463)|**[link](https://pallman14.github.io/MARL-QMIX-Warehouse-Robots/)**|
 |**2025-12-04**|**Vision-Language-Action Models for Selective Robotic Disassembly: A Case Study on Critical Component Extraction from Desktops**|机构待确认|[2512.04446](http://arxiv.org/abs/2512.04446)|null|
 |**2025-12-04**|**Bridging Probabilistic Inference and Behavior Trees: An Interactive Framework for Adaptive Multi-Robot Cooperation**|机构待确认|[2512.04404](http://arxiv.org/abs/2512.04404)|null|
 |**2025-12-04**|**Development of a 15-Degree-of-Freedom Bionic Hand with Cable-Driven Transmission and Distributed Actuation**|机构待确认|[2512.04399](http://arxiv.org/abs/2512.04399)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-01**|**SARL: Spatially-Aware Self-Supervised Representation Learning for Visuo-Tactile Perception**|机构待确认|[2512.01908](http://arxiv.org/abs/2512.01908)|null|
 |**2025-12-01**|**Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching**|机构待确认|[2512.01850](http://arxiv.org/abs/2512.01850)|**[link](https://github.com/PRBonn/RAP)**|
 |**2025-12-02**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|机构待确认|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
-|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|机构待确认|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
-|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|机构待确认|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
-|**2025-12-01**|**SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge**|机构待确认|[2512.01629](http://arxiv.org/abs/2512.01629)|**[link](https://heyumeng.com/SPARK/index.html)**|
-|**2025-12-01**|**A Cross-Embodiment Gripper Benchmark for Rigid-Object Manipulation in Aerial and Industrial Robotics**|机构待确认|[2512.01598](http://arxiv.org/abs/2512.01598)|null|
-|**2025-12-01**|**On robotic manipulators with time-dependent inertial parameters: From physical consistency to boundedness of the mass matrix**|机构待确认|[2512.01482](http://arxiv.org/abs/2512.01482)|null|
-|**2025-12-01**|**$\mathbf{M^3A}$ Policy: Mutable Material Manipulation Augmentation Policy through Photometric Re-rendering**|机构待确认|[2512.01446](http://arxiv.org/abs/2512.01446)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 55 / 84 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 55 / 84 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

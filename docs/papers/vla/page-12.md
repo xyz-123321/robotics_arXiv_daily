@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 12 / 51 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 12 / 51 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies**|机构待确认|[2610.12285](http://arxiv.org/abs/2610.12285)|null|
+|**2026-10-08**|**Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning**|机构待确认|[2610.12231](http://arxiv.org/abs/2610.12231)|null|
+|**2026-10-08**|**ContourVLA: A Closed-Loop Perception-Action Contour Policy for Generalized Referring Expression Segmentation**|机构待确认|[2610.12107](http://arxiv.org/abs/2610.12107)|null|
+|**2026-10-08**|**Recompose and Refine Latent Reasoning Flows for Vision-Language-Action Models**|机构待确认|[2610.12090](http://arxiv.org/abs/2610.12090)|null|
+|**2026-10-08**|**ManiUnit: A Manipulation Skill Dataset and Benchmark for Long-Horizon Tasks**|机构待确认|[2610.12089](http://arxiv.org/abs/2610.12089)|null|
+|**2026-10-08**|**Humanoid World Action Model With Joint State--Action Generation**|机构待确认|[2610.12026](http://arxiv.org/abs/2610.12026)|null|
+|**2026-10-08**|**REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models**|机构待确认|[2610.12007](http://arxiv.org/abs/2610.12007)|**[link](https://react-vla.github.io)**|
 |**2026-10-08**|**CAPABLE: Capability-Aware Policy Adaptation via Behavioral Latent Encoding**|机构待确认|[2610.11971](http://arxiv.org/abs/2610.11971)|null|
 |**2026-10-08**|**Tell Robot What Not to Do: A Negation Understanding Perspective**|机构待确认|[2610.11952](http://arxiv.org/abs/2610.11952)|null|
 |**2026-10-08**|**PathTime-VLA: Path-Time Decoupling for Factorized Post-Training of Vision-Language-Action Policies**|机构待确认|[2610.11771](http://arxiv.org/abs/2610.11771)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-05**|**Odyssey: A Closed-Loop Benchmark for Long-Horizon Real-World Driving with Explicit Navigation Routes**|机构待确认|[2610.06469](http://arxiv.org/abs/2610.06469)|null|
 |**2026-10-05**|**Wiring Matters: Injection Topology and Initialization of Affordance Heads in Vision-Language-Action Policies**|机构待确认|[2610.06318](http://arxiv.org/abs/2610.06318)|null|
 |**2026-10-05**|**VLA-ZO: Fast Zeroth-Order Adaptation for Vision-Language-Action Models**|机构待确认|[2610.06271](http://arxiv.org/abs/2610.06271)|null|
-|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|机构待确认|[2610.06235](http://arxiv.org/abs/2610.06235)|null|
-|**2026-10-05**|**Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models**|机构待确认|[2610.06184](http://arxiv.org/abs/2610.06184)|null|
-|**2026-10-05**|**How (and How Not) to Use Data Augmentation in VLA Post-Training**|机构待确认|[2610.05994](http://arxiv.org/abs/2610.05994)|**[link](https://bramgrooten.nl/vla-augm/)**|
-|**2026-10-05**|**OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies**|机构待确认|[2610.05878](http://arxiv.org/abs/2610.05878)|null|
-|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|机构待确认|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
-|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|机构待确认|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-04**|**When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models**|机构待确认|[2610.05492](http://arxiv.org/abs/2610.05492)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 12 / 51 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 12 / 51 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

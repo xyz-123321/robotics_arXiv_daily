@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 57 / 84 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 57 / 84 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-25**|**OVAL-Grasp: Open-Vocabulary Affordance Localization for Task Oriented Grasping**|机构待确认|[2511.20841](http://arxiv.org/abs/2511.20841)|null|
+|**2025-11-25**|**Conformal Safety Monitoring for Flight Testing: A Case Study in Data-Driven Safety Learning**|机构待确认|[2511.20811](http://arxiv.org/abs/2511.20811)|null|
+|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
+|**2025-11-25**|**Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning**|机构待确认|[2511.20593](http://arxiv.org/abs/2511.20593)|**[link](https://github.com/allemmbinn/S2NNDS)**|
+|**2025-11-25**|**Gated Uncertainty-Aware Runtime Dual Invariants for Neural Signal-Controlled Robotics**|机构待确认|[2511.20570](http://arxiv.org/abs/2511.20570)|null|
+|**2025-11-25**|**Metric, inertially aligned monocular state estimation via kinetodynamic priors**|机构待确认|[2511.20496](http://arxiv.org/abs/2511.20496)|null|
 |**2025-11-25**|**Improved adaptive wind driven optimization algorithm for real-time path planning**|机构待确认|[2511.20394](http://arxiv.org/abs/2511.20394)|null|
 |**2025-11-25**|**How Robot Kinematics Influence Human Performance in Virtual Robot-to-Human Handover Tasks**|机构待确认|[2511.20299](http://arxiv.org/abs/2511.20299)|null|
 |**2025-11-25**|**HAFO: Humanoid Force-Adaptive Control for Intense External Force Interaction Environments**|机构待确认|[2511.20275](http://arxiv.org/abs/2511.20275)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-21**|**MfNeuPAN: Proactive End-to-End Navigation in Dynamic Environments via Direct Multi-Frame Point Constraints**|机构待确认|[2511.17013](http://arxiv.org/abs/2511.17013)|null|
 |**2025-11-21**|**Stable Offline Hand-Eye Calibration for any Robot with Just One Mark**|机构待确认|[2511.17001](http://arxiv.org/abs/2511.17001)|null|
 |**2025-11-20**|**Dexterity from Smart Lenses: Multi-Fingered Robot Manipulation with In-the-Wild Human Demonstrations**|机构待确认|[2511.16661](http://arxiv.org/abs/2511.16661)|null|
-|**2025-11-20**|**InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy**|机构待确认|[2511.16651](http://arxiv.org/abs/2511.16651)|null|
-|**2025-11-20**|**Toward Artificial Palpation: Representation Learning of Touch on Soft Bodies**|机构待确认|[2511.16596](http://arxiv.org/abs/2511.16596)|null|
-|**2025-11-20**|**Green Resilience of Cyber-Physical Systems: Doctoral Dissertation**|机构待确认|[2511.16593](http://arxiv.org/abs/2511.16593)|null|
-|**2025-11-21**|**VLA-Pruner: Temporal-Aware Dual-Level Visual Token Pruning for Efficient Vision-Language-Action Inference**|机构待确认|[2511.16449](http://arxiv.org/abs/2511.16449)|null|
-|**2025-11-20**|**Graph Neural Networks for Surgical Scene Segmentation**|机构待确认|[2511.16430](http://arxiv.org/abs/2511.16430)|null|
-|**2025-11-20**|**LAOF: Robust Latent Action Learning with Optical Flow Constraints**|机构待确认|[2511.16407](http://arxiv.org/abs/2511.16407)|**[link](https://github.com/XizoB/LAOF)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 57 / 84 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 57 / 84 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>

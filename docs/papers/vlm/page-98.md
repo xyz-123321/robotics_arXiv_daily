@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-09**|**Executable Analytic Concepts as the Missing Link Between VLM Insight and Precise Manipulation**|机构待确认|[2510.07975](http://arxiv.org/abs/2510.07975)|null|
+|**2025-10-09**|**Effective and Stealthy One-Shot Jailbreaks on Deployed Mobile Vision-Language Agents**|机构待确认|[2510.07809](http://arxiv.org/abs/2510.07809)|null|
+|**2025-10-09**|**GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models**|机构待确认|[2510.07791](http://arxiv.org/abs/2510.07791)|**[link](https://github.com/X-Luffy/GTR-Bench)**|
+|**2025-10-09**|**IntentionVLA: Generalizable and Efficient Embodied Intention Reasoning for Human-Robot Interaction**|机构待确认|[2510.07778](http://arxiv.org/abs/2510.07778)|null|
+|**2025-10-09**|**Multimodal Safety Evaluation in Generative Agent Social Simulations**|机构待确认|[2510.07709](http://arxiv.org/abs/2510.07709)|null|
+|**2025-10-09**|**Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models**|机构待确认|[2510.07632](http://arxiv.org/abs/2510.07632)|null|
+|**2025-10-08**|**Cross-Modal Attention Guided Unlearning in Vision-Language Models**|机构待确认|[2510.07567](http://arxiv.org/abs/2510.07567)|null|
+|**2025-10-08**|**Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices**|机构待确认|[2510.07545](http://arxiv.org/abs/2510.07545)|null|
+|**2025-10-09**|**TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics**|机构待确认|[2510.07181](http://arxiv.org/abs/2510.07181)|null|
+|**2025-10-08**|**Few-Shot Adaptation Benchmark for Remote Sensing Vision-Language Models**|机构待确认|[2510.07135](http://arxiv.org/abs/2510.07135)|**[link](https://github.com/elkhouryk/fewshot_RSVLMs)**|
+|**2025-10-08**|**TALENT: Table VQA via Augmented Language-Enhanced Natural-text Transcription**|机构待确认|[2510.07098](http://arxiv.org/abs/2510.07098)|null|
+|**2025-10-08**|**Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications**|机构待确认|[2510.07077](http://arxiv.org/abs/2510.07077)|**[link](https://vla-survey.github.io)**|
+|**2025-10-08**|**Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration**|机构待确认|[2510.07035](http://arxiv.org/abs/2510.07035)|**[link](https://github.com/tewiSong/FlexMol)**|
 |**2025-10-08**|**Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness**|机构待确认|[2510.06790](http://arxiv.org/abs/2510.06790)|null|
 |**2025-10-08**|**TTRV: Test-Time Reinforcement Learning for Vision Language Models**|机构待确认|[2510.06783](http://arxiv.org/abs/2510.06783)|null|
 |**2025-10-08**|**ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory**|机构待确认|[2510.06664](http://arxiv.org/abs/2510.06664)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-03**|**Med-K2N: Flexible K-to-N Modality Translation for Medical Image Synthesis**|机构待确认|[2510.02815](http://arxiv.org/abs/2510.02815)|null|
 |**2025-10-03**|**MaskCD: Mitigating LVLM Hallucinations by Image Head Masked Contrastive Decoding**|机构待确认|[2510.02790](http://arxiv.org/abs/2510.02790)|**[link](https://github.com/Deng-Jingyuan/MaskCD)**|
 |**2025-10-03**|**OTR: Synthesizing Overlay Text Dataset for Text Removal**|机构待确认|[2510.02787](http://arxiv.org/abs/2510.02787)|**[link](https://doi.org/10.1145/3746027.3758297)**|
-|**2025-10-03**|**Reasoning Riddles: How Explainability Reveals Cognitive Limits in Vision-Language Models**|机构待确认|[2510.02780](http://arxiv.org/abs/2510.02780)|null|
-|**2025-10-03**|**AdaRD-key: Adaptive Relevance-Diversity Keyframe Sampling for Long-form Video understanding**|机构待确认|[2510.02778](http://arxiv.org/abs/2510.02778)|**[link](https://github.com/Xian867/AdaRD-Key)**|
-|**2025-10-03**|**Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models**|机构待确认|[2510.02750](http://arxiv.org/abs/2510.02750)|null|
-|**2025-10-03**|**Team Xiaomi EV-AD VLA: Caption-Guided Retrieval System for Cross-Modal Drone Navigation -- Technical Report for IROS 2025 RoboSense Challenge Track 4**|机构待确认|[2510.02728](http://arxiv.org/abs/2510.02728)|null|
-|**2025-10-03**|**ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks**|机构待确认|[2510.02677](http://arxiv.org/abs/2510.02677)|**[link](https://arms-redteaming-agent.github.io)**|
-|**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|机构待确认|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
-|**2025-10-02**|**Multimodal Function Vectors for Spatial Relations**|机构待确认|[2510.02528](http://arxiv.org/abs/2510.02528)|null|
-|**2025-10-02**|**From Behavioral Performance to Internal Competence: Interpreting Vision-Language Models with VLM-Lens**|机构待确认|[2510.02292](http://arxiv.org/abs/2510.02292)|**[link](https://github.com/compling-wat/vlm-lens)**|
-|**2025-10-02**|**microCLIP: Unsupervised CLIP Adaptation via Coarse-Fine Token Fusion for Fine-Grained Image Classification**|机构待确认|[2510.02270](http://arxiv.org/abs/2510.02270)|**[link](https://github.com/sathiiii/microCLIP)**|
-|**2025-10-02**|**Say One Thing, Do Another? Diagnosing Reasoning-Execution Gaps in VLM-Powered Mobile-Use Agents**|机构待确认|[2510.02204](http://arxiv.org/abs/2510.02204)|null|
-|**2025-10-02**|**GeoPurify: A Data-Efficient Geometric Distillation Framework for Open-Vocabulary 3D Segmentation**|机构待确认|[2510.02186](http://arxiv.org/abs/2510.02186)|**[link](https://github.com/tj12323/GeoPurify)**|
-|**2025-10-02**|**Unlocking Vision-Language Models for Video Anomaly Detection via Fine-Grained Prompting**|机构待确认|[2510.02155](http://arxiv.org/abs/2510.02155)|null|
-|**2025-10-02**|**Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving**|机构待确认|[2510.01795](http://arxiv.org/abs/2510.01795)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>

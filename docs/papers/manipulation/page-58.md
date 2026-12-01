@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy**|机构待确认|[2511.16651](http://arxiv.org/abs/2511.16651)|null|
+|**2025-11-20**|**Toward Artificial Palpation: Representation Learning of Touch on Soft Bodies**|机构待确认|[2511.16596](http://arxiv.org/abs/2511.16596)|null|
+|**2025-11-20**|**Green Resilience of Cyber-Physical Systems: Doctoral Dissertation**|机构待确认|[2511.16593](http://arxiv.org/abs/2511.16593)|null|
+|**2025-11-21**|**VLA-Pruner: Temporal-Aware Dual-Level Visual Token Pruning for Efficient Vision-Language-Action Inference**|机构待确认|[2511.16449](http://arxiv.org/abs/2511.16449)|null|
+|**2025-11-20**|**Graph Neural Networks for Surgical Scene Segmentation**|机构待确认|[2511.16430](http://arxiv.org/abs/2511.16430)|null|
+|**2025-11-20**|**LAOF: Robust Latent Action Learning with Optical Flow Constraints**|机构待确认|[2511.16407](http://arxiv.org/abs/2511.16407)|**[link](https://github.com/XizoB/LAOF)**|
 |**2025-11-20**|**Homogeneous Proportional-Integral-Derivative Controller in Mobile Robotic Manipulators**|机构待确认|[2511.16406](http://arxiv.org/abs/2511.16406)|null|
 |**2025-11-20**|**Robot Metacognition: Decision Making with Confidence for Tool Invention**|机构待确认|[2511.16390](http://arxiv.org/abs/2511.16390)|null|
 |**2025-11-20**|**Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning**|机构待确认|[2511.16333](http://arxiv.org/abs/2511.16333)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-18**|**Towards Deploying VLA without Fine-Tuning: Plug-and-Play Inference-Time VLA Policy Steering via Embodied Evolutionary Diffusion**|机构待确认|[2511.14178](http://arxiv.org/abs/2511.14178)|null|
 |**2025-11-18**|**RoboTidy : A 3D Gaussian Splatting Household Tidying Benchmark for Embodied Navigation and Action**|机构待确认|[2511.14161](http://arxiv.org/abs/2511.14161)|null|
 |**2025-11-18**|**AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models**|机构待确认|[2511.14148](http://arxiv.org/abs/2511.14148)|**[link](https://github.com/YuhuaJiang2002/AsyncVLA)**|
-|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|机构待确认|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
-|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|机构待确认|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
-|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|机构待确认|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
-|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|机构待确认|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
-|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|机构待确认|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
-|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|机构待确认|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>

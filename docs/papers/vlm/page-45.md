@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-14**|**Do We Really Need External Tools to Mitigate Hallucinations? SIRA: Shared-Prefix Internal Reconstruction of Attribution**|机构待确认|[2605.14621](http://arxiv.org/abs/2605.14621)|null|
+|**2026-05-14**|**Mitigating Mask Prior Drift and Positional Attention Collapse in Large Diffusion Vision-Language Models**|机构待确认|[2605.14530](http://arxiv.org/abs/2605.14530)|null|
+|**2026-05-14**|**GeoVista: Visually Grounded Active Perception for Ultra-High-Resolution Remote Sensing Understanding**|机构待确认|[2605.14475](http://arxiv.org/abs/2605.14475)|**[link](https://github.com/ryan6073/GeoVista)**|
+|**2026-05-14**|**CoRDS: Coreset-based Representative and Diverse Selection for Streaming Video Understanding**|机构待确认|[2605.14310](http://arxiv.org/abs/2605.14310)|null|
+|**2026-05-14**|**ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition**|机构待确认|[2605.14309](http://arxiv.org/abs/2605.14309)|null|
+|**2026-05-14**|**To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model**|机构待确认|[2605.14291](http://arxiv.org/abs/2605.14291)|null|
+|**2026-05-13**|**CurveBench: A Benchmark for Exact Topological Reasoning over Nested Jordan Curves**|机构待确认|[2605.14068](http://arxiv.org/abs/2605.14068)|null|
+|**2026-05-13**|**Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning**|机构待确认|[2605.13835](http://arxiv.org/abs/2605.13835)|null|
+|**2026-05-13**|**Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context**|机构待确认|[2605.13831](http://arxiv.org/abs/2605.13831)|**[link](https://github.com/zhaowei-wang-nlp/MMProLong)**|
+|**2026-05-13**|**RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data**|机构待确认|[2605.13775](http://arxiv.org/abs/2605.13775)|null|
+|**2026-05-13**|**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**|机构待确认|[2605.13667](http://arxiv.org/abs/2605.13667)|**[link](https://github.com/markus0440/SceneGraphVLM.git)**|
+|**2026-05-13**|**ProjGuard: Safety Monitoring for Computer-Use Agents via Low-Dimensional Projections**|机构待确认|[2605.13631](http://arxiv.org/abs/2605.13631)|**[link](https://github.com/kebincontreras/ProjGuard)**|
+|**2026-05-13**|**GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models**|机构待确认|[2605.13375](http://arxiv.org/abs/2605.13375)|null|
 |**2026-05-13**|**GeoFlowVLM: Geometry-Aware Joint Uncertainty for Frozen Vision-Language Embedding**|机构待确认|[2605.13352](http://arxiv.org/abs/2605.13352)|null|
 |**2026-05-13**|**KamonBench: A Grammar-Based Dataset for Evaluating Compositional Factor Recovery in Vision-Language Models**|机构待确认|[2605.13322](http://arxiv.org/abs/2605.13322)|null|
 |**2026-05-13**|**HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation**|机构待确认|[2605.13321](http://arxiv.org/abs/2605.13321)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-11**|**WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation**|机构待确认|[2605.10912](http://arxiv.org/abs/2605.10912)|**[link](https://github.com/internlm/WildClawBench)**|
 |**2026-05-11**|**Grounded or Guessing? LVLM Confidence Estimation via Blind-Image Contrastive Ranking**|机构待确认|[2605.10893](http://arxiv.org/abs/2605.10893)|null|
 |**2026-05-11**|**Count Anything at Any Granularity**|机构待确认|[2605.10887](http://arxiv.org/abs/2605.10887)|**[link](https://verg-avesta.github.io/KubriCount/)**|
-|**2026-05-11**|**Learning More from Less: Exploiting Counterfactuals for Data-Efficient Chart Understanding**|机构待确认|[2605.10855](http://arxiv.org/abs/2605.10855)|null|
-|**2026-05-11**|**Verification Mirage: Mapping the Reliability Boundary of Self-Verification in Medical VQA**|机构待确认|[2605.10850](http://arxiv.org/abs/2605.10850)|null|
-|**2026-05-11**|**Probing Cross-modal Information Hubs in Audio-Visual LLMs**|机构待确认|[2605.10815](http://arxiv.org/abs/2605.10815)|**[link](https://github.com/kaistmm/crossmodal-hub)**|
-|**2026-05-11**|**Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization**|机构待确认|[2605.10764](http://arxiv.org/abs/2605.10764)|null|
-|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|机构待确认|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
-|**2026-05-11**|**C-CoT: Counterfactual Chain-of-Thought with Vision-Language Models for Safe Autonomous Driving**|机构待确认|[2605.10744](http://arxiv.org/abs/2605.10744)|null|
-|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|机构待确认|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
-|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|机构待确认|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
-|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|机构待确认|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
-|**2026-05-11**|**DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving**|机构待确认|[2605.10564](http://arxiv.org/abs/2605.10564)|**[link](https://github.com/hotdogcheesewhite/DeepSight)**|
-|**2026-05-11**|**Progressive Photorealistic Simplification**|机构待确认|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
-|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|机构待确认|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
-|**2026-05-11**|**AnomalyClaw: A Universal Visual Anomaly Detection Agent via Tool-Grounded Refutation**|机构待确认|[2605.10397](http://arxiv.org/abs/2605.10397)|**[link](https://github.com/jam-cc/AnomalyClaw)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>

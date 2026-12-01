@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 19 / 51 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 19 / 51 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-30**|**Training-Free Action Correction for VLA Model Failures via Language Feedback**|机构待确认|[2608.29967](http://arxiv.org/abs/2608.29967)|**[link](https://correctvla.github.io)**|
+|**2026-08-30**|**SymVD: Symmetric Vision Language Action Distillation for Robot Manipulation**|机构待确认|[2608.29828](http://arxiv.org/abs/2608.29828)|null|
+|**2026-08-30**|**DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting**|机构待确认|[2608.29749](http://arxiv.org/abs/2608.29749)|null|
+|**2026-08-30**|**Drive the Thoughts: Runtime Monitoring of VLA Reasoning-Trajectory Consistency**|机构待确认|[2608.29583](http://arxiv.org/abs/2608.29583)|**[link](https://github.com/776styjsu/drive-the-thoughts)**|
+|**2026-08-30**|**AGM: Achievement-Grounded Memory for Closed-Loop Agents with Frozen VLA Policies**|机构待确认|[2608.29537](http://arxiv.org/abs/2608.29537)|null|
+|**2026-08-29**|**SMILE: Smooth Motion for Improved Long-Horizon VLA Execution**|机构待确认|[2608.29432](http://arxiv.org/abs/2608.29432)|null|
+|**2026-08-29**|**AdaVLA: Adaptive Step Flow Matching for Training-free Acceleration of Vision-Language-Action Models**|机构待确认|[2608.29208](http://arxiv.org/abs/2608.29208)|null|
 |**2026-08-29**|**DREAM: Deployment-Time Demonstration Generation via Real-to-Sim for Scalable Policy Adaptation**|机构待确认|[2608.29078](http://arxiv.org/abs/2608.29078)|null|
 |**2026-08-29**|**A Degradation-Tolerance Benchmark for Camera-Only End-to-End Driving**|机构待确认|[2608.29005](http://arxiv.org/abs/2608.29005)|null|
 |**2026-08-28**|**DeicticVLA: Unifying Instruction Modes Based on Language and Deictic Gestures in a Single VLA**|机构待确认|[2608.28108](http://arxiv.org/abs/2608.28108)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-20**|**Logic-VLA: A Temporal Logic Conditioned Vision-Language-Action Model**|机构待确认|[2608.20556](http://arxiv.org/abs/2608.20556)|null|
 |**2026-08-20**|**EndoLIFT: Language-Disambiguated Latent-Conditioned Rectified Flow for Bidirectional Endoscopic Control**|机构待确认|[2608.20478](http://arxiv.org/abs/2608.20478)|null|
 |**2026-08-20**|**Planning-Oriented End-to-End Autonomous Driving: Architectures, Evaluation, and Emerging Paradigms**|机构待确认|[2608.20111](http://arxiv.org/abs/2608.20111)|null|
-|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|机构待确认|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
-|**2026-08-20**|**OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation**|机构待确认|[2608.19589](http://arxiv.org/abs/2608.19589)|null|
-|**2026-08-19**|**Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation**|机构待确认|[2608.19490](http://arxiv.org/abs/2608.19490)|**[link](https://self-supervised-control.pages.dev/)**|
-|**2026-08-19**|**GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting**|机构待确认|[2608.19066](http://arxiv.org/abs/2608.19066)|null|
-|**2026-08-19**|**The Embodiment Gap in Robot Foundation Models**|机构待确认|[2608.18433](http://arxiv.org/abs/2608.18433)|null|
-|**2026-08-19**|**Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies**|机构待确认|[2608.18410](http://arxiv.org/abs/2608.18410)|null|
-|**2026-08-18**|**Plug-and-Play Traffic Element Awareness for End-to-End Autonomous Driving**|机构待确认|[2608.18035](http://arxiv.org/abs/2608.18035)|**[link](https://zzongzheng0918.github.io/TE-Aware-E2E-AD/)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 19 / 51 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 19 / 51 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

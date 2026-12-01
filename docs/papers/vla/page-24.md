@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 24 / 51 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 24 / 51 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-10**|**Can the Cloud Drive? Infrastructure Feasibility of Offloading Autonomous Driving Across 5G and 6G**|机构待确认|[2607.09045](http://arxiv.org/abs/2607.09045)|null|
+|**2026-07-10**|**Learning More from Less: Reinforcement Learning from Hindsight**|机构待确认|[2607.09042](http://arxiv.org/abs/2607.09042)|null|
+|**2026-07-09**|**CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding**|机构待确认|[2607.08974](http://arxiv.org/abs/2607.08974)|**[link](https://omron-sinicx.github.io/clap/)**|
+|**2026-07-09**|**Prompt-Driven Exploration**|机构待确认|[2607.08837](http://arxiv.org/abs/2607.08837)|null|
+|**2026-07-10**|**FabriVLA: A Lightweight Vision-Language-Action Model for Precise Multi-Task Manipulation**|机构待确认|[2607.08575](http://arxiv.org/abs/2607.08575)|null|
+|**2026-07-14**|**Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents**|机构待确认|[2607.08448](http://arxiv.org/abs/2607.08448)|**[link](https://github.com/RLinf/RPent)**|
+|**2026-07-09**|**WCog-VLA: A Dual-Level World-Cognitive Vision-Language-Action Model for End-to-End Autonomous Driving**|机构待确认|[2607.08375](http://arxiv.org/abs/2607.08375)|null|
 |**2026-07-09**|**TFP: Temporally Conditioned Memory-Fusion Policies for Visuomotor Learning**|机构待确认|[2607.08283](http://arxiv.org/abs/2607.08283)|null|
 |**2026-07-09**|**LEEVLA: Seeing What Matters in Latent Environment Evolution for Vision-Language-Action**|机构待确认|[2607.08182](http://arxiv.org/abs/2607.08182)|**[link](https://github.com/LyuQi127/LEEVLA)**|
 |**2026-07-09**|**Post-Training in End-to-End Autonomous Driving**|机构待确认|[2607.08072](http://arxiv.org/abs/2607.08072)|**[link](https://github.com/RYNing/Awesome-Post-Training-In-Autonomous-Driving-Papers)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-07-02**|**Guided Action Flow: Q-Guided Inference for Flow-Matching Vision-Language-Action Policies**|机构待确认|[2607.02092](http://arxiv.org/abs/2607.02092)|null|
 |**2026-07-02**|**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**|机构待确认|[2607.01804](http://arxiv.org/abs/2607.01804)|null|
 |**2026-07-02**|**Teaching Vision-Language-Action Models What to See and Where to Look**|机构待确认|[2607.01658](http://arxiv.org/abs/2607.01658)|**[link](https://github.com/ShivaTeam/DriveTeach-VLA)**|
-|**2026-07-02**|**VLAFlow: A Unified Training Framework for Vision-Language-Action Models via Co-training and Future Latent Alignment**|机构待确认|[2607.01586](http://arxiv.org/abs/2607.01586)|null|
-|**2026-07-01**|**Neuro-Symbolic Safety Guidance for Vision-Language-Action Models via Constrained Flow Matching**|机构待确认|[2607.01378](http://arxiv.org/abs/2607.01378)|null|
-|**2026-07-01**|**FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model**|机构待确认|[2607.01212](http://arxiv.org/abs/2607.01212)|**[link](https://dannymcy.github.io/furniturevla/)**|
-|**2026-07-01**|**Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation**|机构待确认|[2607.01067](http://arxiv.org/abs/2607.01067)|null|
-|**2026-07-01**|**Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts**|机构待确认|[2607.00666](http://arxiv.org/abs/2607.00666)|**[link](https://twkang43.github.io/projects/dart)**|
-|**2026-07-01**|**Unleashing More Actions via Action Compositional Training for VLA Models**|机构待确认|[2607.00351](http://arxiv.org/abs/2607.00351)|null|
-|**2026-06-30**|**Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments**|机构待确认|[2606.32009](http://arxiv.org/abs/2606.32009)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 24 / 51 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 24 / 51 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>

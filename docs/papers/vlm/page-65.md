@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 65 / 131 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 65 / 131 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-09**|**It's Time to Get It Right: Improving Analog Clock Reading and Clock-Hand Spatial Reasoning in Vision-Language Models**|机构待确认|[2603.08011](http://arxiv.org/abs/2603.08011)|null|
+|**2026-03-09**|**ViSA-Enhanced Aerial VLN: A Visual-Spatial Reasoning Enhanced Framework for Aerial Vision-Language Navigation**|机构待确认|[2603.08007](http://arxiv.org/abs/2603.08007)|null|
+|**2026-03-08**|**AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions**|机构待确认|[2603.07394](http://arxiv.org/abs/2603.07394)|**[link](https://aqua-iclr2026.github.io/)**|
+|**2026-03-07**|**VisualScratchpad: Inference-time Visual Concepts Analysis in Vision Language Models**|机构待确认|[2603.07335](http://arxiv.org/abs/2603.07335)|null|
+|**2026-03-07**|**The Model Knows Which Tokens Matter: Automatic Token Selection via Noise Gating**|机构待确认|[2603.07135](http://arxiv.org/abs/2603.07135)|**[link](https://github.com/MedHK23/AutoSelect)**|
+|**2026-03-07**|**Deep Expert Injection for Anchoring Retinal VLMs with Domain-Specific Knowledge**|机构待确认|[2603.07131](http://arxiv.org/abs/2603.07131)|null|
+|**2026-03-07**|**Vision Language Models Cannot Reason About Physical Transformation**|机构待确认|[2603.07109](http://arxiv.org/abs/2603.07109)|null|
+|**2026-03-07**|**VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness**|机构待确认|[2603.07080](http://arxiv.org/abs/2603.07080)|null|
+|**2026-03-07**|**Physics-Guided VLM Priors for All-Cloud Removal**|机构待确认|[2603.07074](http://arxiv.org/abs/2603.07074)|null|
+|**2026-03-07**|**VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding**|机构待确认|[2603.07071](http://arxiv.org/abs/2603.07071)|null|
+|**2026-03-07**|**Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation**|机构待确认|[2603.07048](http://arxiv.org/abs/2603.07048)|null|
+|**2026-03-07**|**Self-Supervised Multi-Modal World Model with 4D Space-Time Embedding**|机构待确认|[2603.07039](http://arxiv.org/abs/2603.07039)|**[link](https://github.com/legel/deepearth)**|
+|**2026-03-07**|**OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation**|机构待确认|[2603.07022](http://arxiv.org/abs/2603.07022)|**[link](https://github.com/wleilei/OV-DEIM)**|
 |**2026-03-07**|**TrajPred: Trajectory-Conditioned Joint Embedding Prediction for Surgical Instrument-Tissue Interaction Recognition in Vision-Language Models**|机构待确认|[2603.06999](http://arxiv.org/abs/2603.06999)|null|
 |**2026-03-07**|**Perception-Aware Multimodal Spatial Reasoning from Monocular Images**|机构待确认|[2603.06985](http://arxiv.org/abs/2603.06985)|null|
 |**2026-03-07**|**Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards**|机构待确认|[2603.06958](http://arxiv.org/abs/2603.06958)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-05**|**AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM**|机构待确认|[2603.04908](http://arxiv.org/abs/2603.04908)|null|
 |**2026-03-05**|**Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs**|机构待确认|[2603.04896](http://arxiv.org/abs/2603.04896)|null|
 |**2026-03-05**|**Differentially Private Multimodal In-Context Learning**|机构待确认|[2603.04894](http://arxiv.org/abs/2603.04894)|null|
-|**2026-03-04**|**Decoding the Pulse of Reasoning VLMs in Multi-Image Understanding Tasks**|机构待确认|[2603.04676](http://arxiv.org/abs/2603.04676)|null|
-|**2026-03-04**|**Using Vision + Language Models to Predict Item Difficulty**|机构待确认|[2603.04670](http://arxiv.org/abs/2603.04670)|null|
-|**2026-03-04**|**TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning**|机构待确认|[2603.04380](http://arxiv.org/abs/2603.04380)|null|
-|**2026-03-04**|**Scalable Evaluation of the Realism of Synthetic Environmental Augmentations in Images**|机构待确认|[2603.04325](http://arxiv.org/abs/2603.04325)|null|
-|**2026-03-04**|**Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild**|机构待确认|[2603.04205](http://arxiv.org/abs/2603.04205)|null|
-|**2026-03-04**|**When Visual Evidence is Ambiguous: Pareidolia as a Diagnostic Probe for Vision Models**|机构待确认|[2603.03989](http://arxiv.org/abs/2603.03989)|null|
-|**2026-03-04**|**Lightweight Visual Reasoning for Socially-Aware Robots**|机构待确认|[2603.03942](http://arxiv.org/abs/2603.03942)|**[link](https://github.com/alessioGalatolo/VLM-Reasoning-for-Robotics)**|
-|**2026-03-04**|**DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models**|机构待确认|[2603.03857](http://arxiv.org/abs/2603.03857)|null|
-|**2026-03-03**|**Logit-Level Uncertainty Quantification in Vision-Language Models for Histopathology Image Analysis**|机构待确认|[2603.03527](http://arxiv.org/abs/2603.03527)|null|
-|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|机构待确认|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
-|**2026-03-03**|**Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping**|机构待确认|[2603.03278](http://arxiv.org/abs/2603.03278)|**[link](https://tether-research.github.io)**|
-|**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|机构待确认|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
-|**2026-03-03**|**TagaVLM: Topology-Aware Global Action Reasoning for Vision-Language Navigation**|机构待确认|[2603.02972](http://arxiv.org/abs/2603.02972)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 65 / 131 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 65 / 131 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-14**|**Cost-Optimal Foundation Model Deployment Portfolio for Transportation Management**|机构待确认|[2607.13239](http://arxiv.org/abs/2607.13239)|null|
+|**2026-07-14**|**How You Ask Shapes What You Get: Auditing Breast-Cancer Misinformation in TikTok Search**|机构待确认|[2607.13147](http://arxiv.org/abs/2607.13147)|null|
+|**2026-07-15**|**Breaking Déjà Vu: Independent Auditing of Visual Place Recognition through Vision-Language Reasoning**|机构待确认|[2607.12818](http://arxiv.org/abs/2607.12818)|null|
+|**2026-07-14**|**Visual Access Boundaries in Vision-Language Model Reasoning**|机构待确认|[2607.12815](http://arxiv.org/abs/2607.12815)|null|
+|**2026-07-14**|**CoRe: A Comprehensive Framework for Cross-Image Comparative Reasoning in Vision-Language Models**|机构待确认|[2607.12786](http://arxiv.org/abs/2607.12786)|null|
+|**2026-07-14**|**VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression**|机构待确认|[2607.12756](http://arxiv.org/abs/2607.12756)|**[link](https://github.com/Zyvpeng/VisCo}{)**|
+|**2026-07-14**|**MaxSAT-Based Feedback for Guiding Vision-Language Models in Sudoku**|机构待确认|[2607.12711](http://arxiv.org/abs/2607.12711)|null|
+|**2026-07-14**|**A Learning-Rate-Gated Failure of GRPO in a Small Language and Vision-Language Model Web Agent: A Controlled Null and Its Mechanism**|机构待确认|[2607.12640](http://arxiv.org/abs/2607.12640)|null|
+|**2026-07-14**|**Gaussian Mixture Modeling for Event-Aware Visual Allocation in Long Video Understanding**|机构待确认|[2607.12557](http://arxiv.org/abs/2607.12557)|null|
+|**2026-07-14**|**MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning**|机构待确认|[2607.12418](http://arxiv.org/abs/2607.12418)|null|
+|**2026-07-14**|**DM-KG: A Novel Method for Boosting Spatial Cognition of Vision-Language Models in Street View Imagery**|机构待确认|[2607.12319](http://arxiv.org/abs/2607.12319)|null|
+|**2026-07-14**|**Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks**|机构待确认|[2607.12278](http://arxiv.org/abs/2607.12278)|null|
+|**2026-07-13**|**The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning**|机构待确认|[2607.12177](http://arxiv.org/abs/2607.12177)|null|
 |**2026-07-13**|**An Empirical Analysis of Continual Learning for Heterogeneous Medical Visual Question Answering**|机构待确认|[2607.12048](http://arxiv.org/abs/2607.12048)|null|
 |**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|机构待确认|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
 |**2026-07-13**|**Interaction Scaling: Grounding the Third Axis of Test-Time Compute**|机构待确认|[2607.11598](http://arxiv.org/abs/2607.11598)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-07-09**|**Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models**|机构待确认|[2607.08891](http://arxiv.org/abs/2607.08891)|**[link](https://github.com/AdityaJoglekar/Ortho2CAD)**|
 |**2026-07-09**|**Prompt-Driven Exploration**|机构待确认|[2607.08837](http://arxiv.org/abs/2607.08837)|null|
 |**2026-07-09**|**AUTOPILOT VQA: Benchmarking Vision-Language Models for Incident-Centric Dashcam Understanding**|机构待确认|[2607.08745](http://arxiv.org/abs/2607.08745)|null|
-|**2026-07-09**|**When Structured Sparse Autoencoders Learn Consistent Concepts Across Modalities**|机构待确认|[2607.08605](http://arxiv.org/abs/2607.08605)|null|
-|**2026-07-09**|**VEGAS: Human-Aligned Video Caption Evaluation via Gaze**|机构待确认|[2607.08489](http://arxiv.org/abs/2607.08489)|null|
-|**2026-07-09**|**OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice**|机构待确认|[2607.08423](http://arxiv.org/abs/2607.08423)|null|
-|**2026-07-09**|**Attribute Retrieving for Open-Vocabulary Endoscopic Compositional Referring Segmentation**|机构待确认|[2607.08397](http://arxiv.org/abs/2607.08397)|null|
-|**2026-07-09**|**FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation**|机构待确认|[2607.08359](http://arxiv.org/abs/2607.08359)|null|
-|**2026-07-09**|**Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment**|机构待确认|[2607.08029](http://arxiv.org/abs/2607.08029)|null|
-|**2026-07-08**|**Creativity from Friction: Human-AI Interaction for Exploratory Structural Design**|机构待确认|[2607.07521](http://arxiv.org/abs/2607.07521)|null|
-|**2026-07-08**|**HIVE: Understanding Post-Hallucination Reasoning in Vision Language Models**|机构待确认|[2607.07507](http://arxiv.org/abs/2607.07507)|**[link](https://github.com/hefengcs/HIVE)**|
-|**2026-07-08**|**Multi-Agent Robotic Control with Onboard Vision-Language Models**|机构待确认|[2607.07403](http://arxiv.org/abs/2607.07403)|null|
-|**2026-07-08**|**Heterogeneity-Adaptive Diffusion Schrodinger Bridge for PET-Guided Whole-Body MRI Translation**|机构待确认|[2607.07401](http://arxiv.org/abs/2607.07401)|null|
-|**2026-07-08**|**When Prompts Ignore Structure: Graph-Based Attribute Reasoning for Calibrated VLMs**|机构待确认|[2607.07395](http://arxiv.org/abs/2607.07395)|null|
-|**2026-07-08**|**Generalist Vision-Language Models for Fast Radio Burst detection: a zero-shot benchmark against a specialized detector**|机构待确认|[2607.07382](http://arxiv.org/abs/2607.07382)|null|
-|**2026-07-08**|**On Adversarial Vulnerability of Vision-Language Models through the Lens of Intermediate Spectral Subspaces**|机构待确认|[2607.07375](http://arxiv.org/abs/2607.07375)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 82 / 131 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 82 / 131 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|机构待确认|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
+|**2025-12-19**|**AdaptPrompt: Parameter-Efficient Adaptation of VLMs for Generalizable Deepfake Detection**|机构待确认|[2512.17730](http://arxiv.org/abs/2512.17730)|null|
+|**2025-12-19**|**PathFLIP: Fine-grained Language-Image Pretraining for Versatile Computational Pathology**|机构待确认|[2512.17621](http://arxiv.org/abs/2512.17621)|null|
+|**2025-12-19**|**Xiaomi MiMo-VL-Miloco Technical Report**|机构待确认|[2512.17436](http://arxiv.org/abs/2512.17436)|**[link](https://github.com/XiaoMi/xiaomi-mimo-vl-miloco)**|
+|**2025-12-19**|**ImagineNav++: Prompting Vision-Language Models as Embodied Navigator through Scene Imagination**|机构待确认|[2512.17435](http://arxiv.org/abs/2512.17435)|null|
+|**2025-12-19**|**RadImageNet-VQA: A Large-Scale CT and MRI Dataset for Radiologic Visual Question Answering**|机构待确认|[2512.17396](http://arxiv.org/abs/2512.17396)|null|
+|**2025-12-19**|**Are Vision Language Models Cross-Cultural Theory of Mind Reasoners?**|机构待确认|[2512.17394](http://arxiv.org/abs/2512.17394)|null|
+|**2025-12-19**|**Democratizing Pathology Co-Pilots: An Open Pipeline and Dataset for Whole-Slide Vision-Language Modelling**|机构待确认|[2512.17326](http://arxiv.org/abs/2512.17326)|null|
+|**2025-12-19**|**A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs**|机构待确认|[2512.17319](http://arxiv.org/abs/2512.17319)|**[link](https://github.com/Yunkaidang/RSHR)**|
+|**2025-12-19**|**Auxiliary Descriptive Knowledge for Few-Shot Adaptation of Vision-Language Model**|机构待确认|[2512.17313](http://arxiv.org/abs/2512.17313)|null|
+|**2025-12-19**|**Deep But Reliable: Advancing Multi-turn Reasoning for Thinking with Images**|机构待确认|[2512.17306](http://arxiv.org/abs/2512.17306)|null|
+|**2025-12-19**|**Vision-Language Model Guided Image Restoration**|机构待确认|[2512.17292](http://arxiv.org/abs/2512.17292)|null|
+|**2025-12-19**|**LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition**|机构待确认|[2512.17228](http://arxiv.org/abs/2512.17228)|null|
 |**2025-12-19**|**DAVE: A VLM Vision Encoder for Document Understanding and Web Agents**|机构待确认|[2512.17221](http://arxiv.org/abs/2512.17221)|null|
 |**2025-12-19**|**CheXPO-v2: Preference Optimization for Chest X-ray VLMs with Knowledge Graph Consistency**|机构待确认|[2512.17213](http://arxiv.org/abs/2512.17213)|**[link](https://github.com/ecoxial2007/CheX-Phi4MM)**|
 |**2025-12-19**|**Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs**|机构待确认|[2512.17206](http://arxiv.org/abs/2512.17206)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-16**|**Puzzle Curriculum GRPO for Vision-Centric Reasoning**|机构待确认|[2512.14944](http://arxiv.org/abs/2512.14944)|**[link](https://pcgrpo.github.io)**|
 |**2025-12-16**|**Parameter Efficient Multimodal Instruction Tuning for Romanian Vision Language Models**|机构待确认|[2512.14926](http://arxiv.org/abs/2512.14926)|null|
 |**2025-12-16**|**Improving VQA Reliability: A Dual-Assessment Approach with Self-Reflection and Cross-Model Verification**|机构待确认|[2512.14770](http://arxiv.org/abs/2512.14770)|null|
-|**2025-12-16**|**Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models**|机构待确认|[2512.14661](http://arxiv.org/abs/2512.14661)|**[link](https://github.com/dubcyfor3/Focus)**|
-|**2025-12-16**|**A4-Agent: An Agentic Framework for Zero-Shot Affordance Reasoning**|机构待确认|[2512.14442](http://arxiv.org/abs/2512.14442)|null|
-|**2025-12-16**|**DISCODE: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning**|机构待确认|[2512.14420](http://arxiv.org/abs/2512.14420)|null|
-|**2025-12-16**|**Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure**|机构待确认|[2512.14336](http://arxiv.org/abs/2512.14336)|null|
-|**2025-12-16**|**From YOLO to VLMs: Advancing Zero-Shot and Few-Shot Detection of Wastewater Treatment Plants Using Satellite Imagery in MENA Region**|机构待确认|[2512.14312](http://arxiv.org/abs/2512.14312)|null|
-|**2025-12-16**|**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**|机构待确认|[2512.14177](http://arxiv.org/abs/2512.14177)|null|
-|**2025-12-16**|**UIXPOSE: Mobile Malware Detection via Intention-Behaviour Discrepancy Analysis**|机构待确认|[2512.14130](http://arxiv.org/abs/2512.14130)|null|
-|**2025-12-16**|**Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries**|机构待确认|[2512.14102](http://arxiv.org/abs/2512.14102)|null|
-|**2025-12-16**|**SDAR-VL: Stable and Efficient Block-wise Diffusion for Vision-Language Understanding**|机构待确认|[2512.14068](http://arxiv.org/abs/2512.14068)|null|
-|**2025-12-16**|**OmniDrive-R1: Reinforcement-driven Interleaved Multi-modal Chain-of-Thought for Trustworthy Vision-Language Autonomous Driving**|机构待确认|[2512.14044](http://arxiv.org/abs/2512.14044)|null|
-|**2025-12-16**|**MobileWorldBench: Towards Semantic World Modeling For Mobile Agents**|机构待确认|[2512.14014](http://arxiv.org/abs/2512.14014)|**[link](https://github.com/jacklishufan/MobileWorld)**|
-|**2025-12-16**|**Autonomous Construction-Site Safety Inspection Using Mobile Robots: A Multilayer VLM-LLM Pipeline**|机构待确认|[2512.13974](http://arxiv.org/abs/2512.13974)|null|
-|**2025-12-15**|**From Unlearning to UNBRANDING: A Benchmark for Trademark-Safe Text-to-Image Generation**|机构待确认|[2512.13953](http://arxiv.org/abs/2512.13953)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 82 / 131 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 82 / 131 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

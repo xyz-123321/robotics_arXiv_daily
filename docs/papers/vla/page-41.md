@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 41 / 51 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 41 / 51 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-12**|**BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Models**|机构待确认|[2512.11769](http://arxiv.org/abs/2512.11769)|**[link](https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model)**|
+|**2025-12-12**|**Embodied Image Compression**|机构待确认|[2512.11612](http://arxiv.org/abs/2512.11612)|null|
+|**2025-12-12**|**Atomic Action Slicing: Planner-Aligned Options for Generalist VLA Agents**|机构待确认|[2512.11584](http://arxiv.org/abs/2512.11584)|null|
+|**2025-12-19**|**An Anatomy of Vision-Language-Action Models: From Modules to Milestones and Challenges**|机构待确认|[2512.11362](http://arxiv.org/abs/2512.11362)|**[link](https://suyuz1.github.io/VLA-Survey-Anatomy/)**|
+|**2025-12-12**|**Benchmarking the Generality of Vision-Language-Action Models**|机构待确认|[2512.11315](http://arxiv.org/abs/2512.11315)|null|
+|**2025-12-12**|**Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy**|机构待确认|[2512.11218](http://arxiv.org/abs/2512.11218)|null|
+|**2025-12-15**|**WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control**|机构待确认|[2512.11047](http://arxiv.org/abs/2512.11047)|null|
 |**2025-12-11**|**RoboNeuron: A Modular Framework Linking Foundation Models and ROS for Embodied AI**|机构待确认|[2512.10394](http://arxiv.org/abs/2512.10394)|**[link](https://github.com/guanweifan/RoboNeuron)**|
 |**2025-12-11**|**Latent Chain-of-Thought World Modeling for End-to-End Driving**|机构待确认|[2512.10226](http://arxiv.org/abs/2512.10226)|null|
 |**2025-12-10**|**HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models**|机构待确认|[2512.09928](http://arxiv.org/abs/2512.09928)|**[link](https://hifvla.github.io)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-02**|**Radiologist Copilot: An Agentic Assistant with Orchestrated Tools for Radiology Reporting with Quality Control**|机构待确认|[2512.02814](http://arxiv.org/abs/2512.02814)|null|
 |**2025-12-03**|**Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols**|机构待确认|[2512.02787](http://arxiv.org/abs/2512.02787)|**[link](https://x1nyuzhou.github.io/vifailback.github.io/)**|
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|机构待确认|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
-|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|机构待确认|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
-|**2025-12-02**|**Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos**|机构待确认|[2512.01803](http://arxiv.org/abs/2512.01803)|null|
-|**2025-12-02**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|机构待确认|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
-|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|机构待确认|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
-|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|机构待确认|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
-|**2025-12-01**|**NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction**|机构待确认|[2512.01550](http://arxiv.org/abs/2512.01550)|null|
-|**2025-11-30**|**VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference**|机构待确认|[2512.01031](http://arxiv.org/abs/2512.01031)|**[link](https://github.com/mit-han-lab/vlash)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 41 / 51 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 41 / 51 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

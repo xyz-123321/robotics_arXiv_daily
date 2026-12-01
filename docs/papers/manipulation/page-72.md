@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 72 / 84 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 72 / 84 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-05**|**ActionSink: Toward Precise Robot Manipulation with Dynamic Integration of Action Flow**|机构待确认|[2508.03218](http://arxiv.org/abs/2508.03218)|null|
+|**2025-08-05**|**Safety-Aware Imitation Learning via MPC-Guided Disturbance Injection**|机构待确认|[2508.03129](http://arxiv.org/abs/2508.03129)|null|
+|**2025-08-07**|**Hand-Eye Autonomous Delivery: Learning Humanoid Navigation, Locomotion and Reaching**|机构待确认|[2508.03068](http://arxiv.org/abs/2508.03068)|null|
+|**2025-08-05**|**Aerobatic maneuvers in insect-scale flapping-wing aerial robots via deep-learned robust tube model predictive control**|机构待确认|[2508.03043](http://arxiv.org/abs/2508.03043)|null|
+|**2025-08-04**|**Learning User Interaction Forces using Vision for a Soft Finger Exosuit**|机构待确认|[2508.02870](http://arxiv.org/abs/2508.02870)|null|
+|**2025-08-04**|**Manip4Care: Robotic Manipulation of Human Limbs for Solving Assistive Tasks**|机构待确认|[2508.02649](http://arxiv.org/abs/2508.02649)|null|
 |**2025-08-04**|**D2PPO: Diffusion Policy Policy Optimization with Dispersive Loss**|机构待确认|[2508.02644](http://arxiv.org/abs/2508.02644)|null|
 |**2025-08-01**|**On-Device Diffusion Transformer Policy for Efficient Robot Manipulation**|机构待确认|[2508.00697](http://arxiv.org/abs/2508.00697)|null|
 |**2025-08-01**|**HannesImitation: Grasping with the Hannes Prosthetic Hand via Imitation Learning**|机构待确认|[2508.00491](http://arxiv.org/abs/2508.00491)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-07-18**|**Improving Low-Cost Teleoperation: Augmenting GELLO with Force**|机构待确认|[2507.13602](http://arxiv.org/abs/2507.13602)|null|
 |**2025-07-17**|**The Imitation Game: Turing Machine Imitator is Length Generalizable Reasoner**|机构待确认|[2507.13332](http://arxiv.org/abs/2507.13332)|null|
 |**2025-07-17**|**ZipMPC: Compressed Context-Dependent MPC Cost via Imitation Learning**|机构待确认|[2507.13088](http://arxiv.org/abs/2507.13088)|null|
-|**2025-07-17**|**Generalist Bimanual Manipulation via Foundation Video Diffusion Models**|机构待确认|[2507.12898](http://arxiv.org/abs/2507.12898)|null|
-|**2025-07-17**|**Supervised Fine Tuning on Curated Data is Reinforcement Learning (and can be improved)**|机构待确认|[2507.12856](http://arxiv.org/abs/2507.12856)|**[link](https://independentresearch.ai/posts/iwsft)**|
-|**2025-07-17**|**DEMONSTRATE: Zero-shot Language to Robotic Control via Multi-task Demonstration Learning**|机构待确认|[2507.12855](http://arxiv.org/abs/2507.12855)|null|
-|**2025-07-17**|**Learning to Predict Mobile Robot Stability in Off-Road Environments**|机构待确认|[2507.12731](http://arxiv.org/abs/2507.12731)|null|
-|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|机构待确认|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
-|**2025-07-16**|**The Developments and Challenges towards Dexterous and Embodied Robotic Manipulation: A Survey**|机构待确认|[2507.11840](http://arxiv.org/abs/2507.11840)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 72 / 84 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 72 / 84 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>

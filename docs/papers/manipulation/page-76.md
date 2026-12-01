@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 76 / 84 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 76 / 84 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-17**|**Steering Robots with Inference-Time Interactions**|机构待确认|[2506.14287](http://arxiv.org/abs/2506.14287)|null|
+|**2025-06-17**|**AMPLIFY: Actionless Motion Priors for Robot Learning from Videos**|机构待确认|[2506.14198](http://arxiv.org/abs/2506.14198)|null|
+|**2025-06-17**|**Non-Overlap-Aware Egocentric Pose Estimation for Collaborative Perception in Connected Autonomy**|机构待确认|[2506.14180](http://arxiv.org/abs/2506.14180)|null|
+|**2025-06-17**|**GAF: Gaussian Action Field as a Dvnamic World Model for Robotic Mlanipulation**|机构待确认|[2506.14135](http://arxiv.org/abs/2506.14135)|**[link](https://ChaiYing1.github.io/projects/GAF/)**|
+|**2025-06-16**|**ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning**|机构待确认|[2506.13867](http://arxiv.org/abs/2506.13867)|null|
+|**2025-06-16**|**Touch begins where vision ends: Generalizable policies for contact-rich manipulation**|机构待确认|[2506.13762](http://arxiv.org/abs/2506.13762)|null|
 |**2025-06-16**|**Prompting with the Future: Open-World Model Predictive Control with Interactive Digital Twins**|机构待确认|[2506.13761](http://arxiv.org/abs/2506.13761)|null|
 |**2025-06-16**|**What Matters in Learning from Large-Scale Datasets for Robot Manipulation**|机构待确认|[2506.13536](http://arxiv.org/abs/2506.13536)|null|
 |**2025-06-16**|**A Survey on Imitation Learning for Contact-Rich Tasks in Robotics**|机构待确认|[2506.13498](http://arxiv.org/abs/2506.13498)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-09**|**ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving**|机构待确认|[2506.08052](http://arxiv.org/abs/2506.08052)|null|
 |**2025-06-09**|**BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models**|机构待确认|[2506.07961](http://arxiv.org/abs/2506.07961)|null|
 |**2025-06-09**|**BitVLA: 1-bit Vision-Language-Action Models for Robotics Manipulation**|机构待确认|[2506.07530](http://arxiv.org/abs/2506.07530)|**[link](https://github.com/ustcwhy/BitVLA)**|
-|**2025-06-09**|**Reinforcement Learning via Implicit Imitation Guidance**|机构待确认|[2506.07505](http://arxiv.org/abs/2506.07505)|null|
-|**2025-06-09**|**RAPID Hand: A Robust, Affordable, Perception-Integrated, Dexterous Manipulation Platform for Generalist Robot Autonomy**|机构待确认|[2506.07490](http://arxiv.org/abs/2506.07490)|null|
-|**2025-06-08**|**CARoL: Context-aware Adaptation for Robot Learning**|机构待确认|[2506.07006](http://arxiv.org/abs/2506.07006)|null|
-|**2025-06-07**|**SpikePingpong: High-Frequency Spike Vision-based Robot Learning for Precise Striking in Table Tennis Game**|机构待确认|[2506.06690](http://arxiv.org/abs/2506.06690)|null|
-|**2025-06-07**|**RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation**|机构待确认|[2506.06677](http://arxiv.org/abs/2506.06677)|null|
-|**2025-06-07**|**Self-Adapting Improvement Loops for Robotic Learning**|机构待确认|[2506.06658](http://arxiv.org/abs/2506.06658)|**[link](https://diffusion-supervision.github.io/silvr/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 76 / 84 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 76 / 84 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>

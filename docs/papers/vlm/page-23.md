@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 23 / 131 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 23 / 131 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-31**|**Do VLMs Share Safety Neurons Across Modalities?**|机构待确认|[2608.30750](http://arxiv.org/abs/2608.30750)|null|
+|**2026-08-31**|**BiG-SURE - Bipartite Graph for Semantic Uncertainty and Reliability Estimation of LLMs**|机构待确认|[2608.30646](http://arxiv.org/abs/2608.30646)|null|
+|**2026-08-31**|**GarmentWeaver: Schema-Aware Structured Synthesis for Multimodal Sewing Patterns**|机构待确认|[2608.30550](http://arxiv.org/abs/2608.30550)|null|
+|**2026-08-31**|**Lot Machine: Multimodal Lot Extraction from Auction Catalogs**|机构待确认|[2608.30510](http://arxiv.org/abs/2608.30510)|**[link](https://github.com/mathiaszinnen/auction-lot-extraction)**|
+|**2026-08-31**|**VisER: Visual Evidence and Reliance for Object Hallucination Detection in LVLMs**|机构待确认|[2608.30480](http://arxiv.org/abs/2608.30480)|null|
+|**2026-08-31**|**ImageEval 2026: Culturally Grounded Arabic Multimodal Evaluation**|机构待确认|[2608.30475](http://arxiv.org/abs/2608.30475)|null|
+|**2026-08-31**|**Whole-Slide Image Analysis under Realistic Few-Shot Annotation Protocols**|机构待确认|[2608.30420](http://arxiv.org/abs/2608.30420)|null|
+|**2026-08-31**|**Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation**|机构待确认|[2608.30396](http://arxiv.org/abs/2608.30396)|null|
+|**2026-08-31**|**Augmenting Human Performance with an XR Agent Learning from Online Behavior and BCI Evidence**|机构待确认|[2608.30369](http://arxiv.org/abs/2608.30369)|null|
+|**2026-08-31**|**Co-Annotator: Expert-Distilled ViT and VLM for Visual and Documentation Guidance in Age-Related Macular Degeneration**|机构待确认|[2608.30352](http://arxiv.org/abs/2608.30352)|null|
+|**2026-08-31**|**ScenePilot: Grow-and-Repair Policy for Text-Driven 3D Indoor Scene Generation**|机构待确认|[2608.30307](http://arxiv.org/abs/2608.30307)|null|
+|**2026-08-31**|**Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs**|机构待确认|[2608.30263](http://arxiv.org/abs/2608.30263)|null|
+|**2026-08-31**|**Frontier vision-language models have overtaken young adults at detecting AI-generated portraits -- but not their calibration**|机构待确认|[2608.30210](http://arxiv.org/abs/2608.30210)|**[link](https://doi.org/10.5281/zenodo.22148304)**|
 |**2026-08-31**|**DICS: Exploring Data Intrinsic Consistency for Visual Instruction Selection**|机构待确认|[2608.30209](http://arxiv.org/abs/2608.30209)|**[link](https://github.com/cqu-student/DICS)**|
 |**2026-08-31**|**SIR: Self-improving Red-teaming for Compute Use Agents**|机构待确认|[2608.30207](http://arxiv.org/abs/2608.30207)|null|
 |**2026-08-31**|**LandmarkLens: Predicting and Presenting Effective Landmarks for Mixed-Reality Urban Exploration**|机构待确认|[2608.30142](http://arxiv.org/abs/2608.30142)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-27**|**Multi-Image Visual Token Pruning in Large Visual Language Models**|机构待确认|[2608.26806](http://arxiv.org/abs/2608.26806)|**[link](https://github.com/zry13/AVTP}{this)**|
 |**2026-08-27**|**Decoupling Planning and Control for Instructable Agents**|机构待确认|[2608.26788](http://arxiv.org/abs/2608.26788)|**[link](https://zinengtang.github.io/instruct-to-act/)**|
 |**2026-08-27**|**Self-Reflective Multi-modal Reasoning for Short-Video Fake News Detection**|机构待确认|[2608.26787](http://arxiv.org/abs/2608.26787)|null|
-|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|机构待确认|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
-|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|机构待确认|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
-|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|机构待确认|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
-|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|机构待确认|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
-|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|机构待确认|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
-|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|机构待确认|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
-|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|机构待确认|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
-|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|机构待确认|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
-|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|机构待确认|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
-|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|机构待确认|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
-|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|机构待确认|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
-|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|机构待确认|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
-|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|机构待确认|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 23 / 131 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 23 / 131 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

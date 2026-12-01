@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,11 +32,14 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|机构待确认|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
+|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|机构待确认|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|机构待确认|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
 |**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|机构待确认|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
 |**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|机构待确认|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
 |**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|机构待确认|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
 |**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|机构待确认|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
-|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO, Nantes Univ - ECN<br>LAAS-GEPETTO <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
+|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO<br>LAAS-MEMS <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
 |**2026-11-19**|**Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning**|机构待确认|[2611.26054](https://arxiv.org/abs/2611.26054)|null|
 |**2026-11-19**|**Fast and Accurate Body Estimation in Pixels, World Space and Scenes**|机构待确认|[2611.25801](https://arxiv.org/abs/2611.25801)|null|
 |**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|机构待确认|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
@@ -79,13 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-11**|**Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles**|机构待确认|[2611.14853](https://arxiv.org/abs/2611.14853)|null|
 |**2026-11-10**|**Personalized Affective Perception via Continual Learning in Human-Agent Negotiation**|机构待确认|[2611.14247](http://arxiv.org/abs/2611.14247)|null|
 |**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|机构待确认|[2611.13929](http://arxiv.org/abs/2611.13929)|null|
-|**2026-11-16**|**AHEADance: Anticipatory Humanoid Dance from Streaming Audio**|机构待确认|[2611.13370](http://arxiv.org/abs/2611.13370)|null|
-|**2026-11-09**|**Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation**|机构待确认|[2611.12409](http://arxiv.org/abs/2611.12409)|null|
-|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|机构待确认|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

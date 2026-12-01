@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-29**|**What Does "Now" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click**|机构待确认|[2610.39282](http://arxiv.org/abs/2610.39282)|**[link](https://github.com/multimodal-ai-engineering/preflight-bench)**|
+|**2026-10-27**|**Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video**|机构待确认|[2610.37619](http://arxiv.org/abs/2610.37619)|**[link](https://tennis-vision.csail.mit.edu/)**|
+|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|机构待确认|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
+|**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|机构待确认|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
+|**2026-10-27**|**TimeLineXR: An Interactive Exploration of Time in Vision-Language Models**|机构待确认|[2610.37349](http://arxiv.org/abs/2610.37349)|**[link](https://github.com/sterngefeuert/timeline-xr)**|
+|**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|机构待确认|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
+|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|机构待确认|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
+|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|机构待确认|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
+|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|机构待确认|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
+|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|机构待确认|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
+|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|机构待确认|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
+|**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|机构待确认|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
+|**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|机构待确认|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
 |**2026-10-27**|**Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs**|机构待确认|[2610.36671](http://arxiv.org/abs/2610.36671)|null|
 |**2026-10-27**|**PRISM-BENCH: Diagnosing Grounded and Faithful Multimodal Reasoning Beyond Final-Answer Accuracy**|机构待确认|[2610.36554](http://arxiv.org/abs/2610.36554)|**[link](https://huggingface.co/datasets/vanshbhatia/PRISM-BENCH)**|
 |**2026-10-27**|**A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs**|机构待确认|[2610.36449](http://arxiv.org/abs/2610.36449)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-23**|**PCFBench: How Far Can Large Vision-Language Models Go in Physics-aware Photonic Inverse Design?**|机构待确认|[2610.32485](http://arxiv.org/abs/2610.32485)|null|
 |**2026-10-23**|**PathJev: Decision-Native Vision-Language Modelling for Histopathology**|机构待确认|[2610.32478](http://arxiv.org/abs/2610.32478)|**[link](https://github.com/CosmoIknosLab/PathJev)**|
 |**2026-10-23**|**Reading Between the Layers: Cross-Modal Alignment and Representational Hierarchy in Vision Transformers**|机构待确认|[2610.32463](http://arxiv.org/abs/2610.32463)|null|
-|**2026-10-23**|**PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models**|机构待确认|[2610.32440](http://arxiv.org/abs/2610.32440)|null|
-|**2026-10-23**|**When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning**|机构待确认|[2610.32431](http://arxiv.org/abs/2610.32431)|null|
-|**2026-10-23**|**Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images**|机构待确认|[2610.32423](http://arxiv.org/abs/2610.32423)|null|
-|**2026-10-23**|**Search-Based Testing of Modality Sensitivity in Vision Language Models**|机构待确认|[2610.32360](http://arxiv.org/abs/2610.32360)|null|
-|**2026-10-23**|**LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners**|机构待确认|[2610.32348](http://arxiv.org/abs/2610.32348)|null|
-|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|机构待确认|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
-|**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|机构待确认|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
-|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|机构待确认|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
-|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|机构待确认|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
-|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|机构待确认|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
-|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|机构待确认|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
-|**2026-10-22**|**Progress Probes $P^2$ : Lightweight Runtime Monitoring for Vision-Language-Action Models**|机构待确认|[2610.31613](http://arxiv.org/abs/2610.31613)|null|
-|**2026-10-22**|**CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models**|机构待确认|[2610.31566](http://arxiv.org/abs/2610.31566)|**[link](https://github.com/royerlab/celltrack-bench)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

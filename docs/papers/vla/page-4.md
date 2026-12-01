@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 4 / 51 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 4 / 51 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**$ζ_0$ : A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control**|机构待确认|[2611.29277](https://arxiv.org/abs/2611.29277)|**[link](https://github.com/chenyizhi123/Zeta0)**|
+|**2026-11-22**|**InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning**|机构待确认|[2611.29230](https://arxiv.org/abs/2611.29230)|null|
+|**2026-11-21**|**JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models**|机构待确认|[2611.29096](https://arxiv.org/abs/2611.29096)|null|
+|**2026-11-21**|**NAT: Scaling Causal Neural Action Tokenizers Across Embodiments**|机构待确认|[2611.28873](https://arxiv.org/abs/2611.28873)|null|
+|**2026-11-21**|**KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics**|机构待确认|[2611.28871](https://arxiv.org/abs/2611.28871)|null|
+|**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|机构待确认|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
+|**2026-11-21**|**Spatially Grounded Latent Lookahead for Vision-Language-Action Models**|机构待确认|[2611.28839](https://arxiv.org/abs/2611.28839)|null|
 |**2026-11-21**|**DeRail: Escaping Trajectory Priors via Counterfactual Action Steering for Mid-Execution Instruction Switching**|机构待确认|[2611.28803](https://arxiv.org/abs/2611.28803)|null|
 |**2026-11-21**|**VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping**|机构待确认|[2611.28752](https://arxiv.org/abs/2611.28752)|null|
 |**2026-11-21**|**AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments**|机构待确认|[2611.28585](https://arxiv.org/abs/2611.28585)|null|
@@ -77,17 +84,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-19**|**TuringPAI: A Foundation for On-Device Physical AI**|机构待确认|[2611.25474](https://arxiv.org/abs/2611.25474)|null|
 |**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|机构待确认|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
 |**2026-11-19**|**LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models**|机构待确认|[2611.25460](https://arxiv.org/abs/2611.25460)|null|
-|**2026-11-19**|**Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation**|机构待确认|[2611.25400](https://arxiv.org/abs/2611.25400)|null|
-|**2026-11-19**|**RefreshGrad: An Online Adaptive Data-sampling Method for Diffusion-based Visuomotor Learning**|机构待确认|[2611.25398](https://arxiv.org/abs/2611.25398)|null|
-|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|机构待确认|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
-|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|机构待确认|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
-|**2026-11-18**|**MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation**|机构待确认|[2611.25105](https://arxiv.org/abs/2611.25105)|null|
-|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|机构待确认|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
-|**2026-11-18**|**NereidVLA: Learning to Understand and Navigate the Underwater World**|机构待确认|[2611.24864](https://arxiv.org/abs/2611.24864)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 4 / 51 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 4 / 51 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

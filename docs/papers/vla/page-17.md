@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 17 / 51 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 17 / 51 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-17**|**WorldContact: A Contact-Centric World Model for Scalable Robot Learning**|机构待确认|[2609.19600](http://arxiv.org/abs/2609.19600)|null|
+|**2026-09-17**|**Recovering Aggressively Pruned Vision-Language-Action Models with Offline Hidden-State Distillation**|机构待确认|[2609.19579](http://arxiv.org/abs/2609.19579)|null|
+|**2026-09-16**|**FASA: Feedback-Aware Sampling Adaptation for Efficient Diffusion-Based VLA Models**|机构待确认|[2609.19475](http://arxiv.org/abs/2609.19475)|null|
+|**2026-09-16**|**rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference**|机构待确认|[2609.19104](http://arxiv.org/abs/2609.19104)|null|
+|**2026-09-16**|**VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge**|机构待确认|[2609.18663](http://arxiv.org/abs/2609.18663)|null|
+|**2026-09-16**|**FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory**|机构待确认|[2609.18623](http://arxiv.org/abs/2609.18623)|null|
+|**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|机构待确认|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
 |**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|机构待确认|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
 |**2026-09-16**|**ActionPiece: Rethinking Action Tokenization for Autoregressive Vision-Language-Action Models**|机构待确认|[2609.18487](http://arxiv.org/abs/2609.18487)|**[link](https://deepcybo-physai.github.io/ActionPiece/)**|
 |**2026-09-16**|**WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories**|机构待确认|[2609.18435](http://arxiv.org/abs/2609.18435)|**[link](https://github.com/tsudalab/WetRobo)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-09**|**FolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects**|机构待确认|[2609.10243](http://arxiv.org/abs/2609.10243)|null|
 |**2026-09-09**|**RoboDrop: Curating VLA Post-Training Data via Local Gradient Compatibility**|机构待确认|[2609.10021](http://arxiv.org/abs/2609.10021)|null|
 |**2026-09-09**|**Time-Frequency Geometric Cross-Attention for Chunked Vision-Language-Action Models**|机构待确认|[2609.09925](http://arxiv.org/abs/2609.09925)|null|
-|**2026-09-09**|**Modality-Decoupled Federated Learning for Privacy-Preserving Embodied Intelligence in 6G**|机构待确认|[2609.09591](http://arxiv.org/abs/2609.09591)|null|
-|**2026-09-08**|**No Free Checker: A Survey of Verifiers for Robot Policies**|机构待确认|[2609.09250](http://arxiv.org/abs/2609.09250)|**[link](https://github.com/ZJUSCL/Awesome-Robot-Verifier)**|
-|**2026-09-08**|**TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model**|机构待确认|[2609.09158](http://arxiv.org/abs/2609.09158)|null|
-|**2026-09-08**|**DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination**|机构待确认|[2609.09119](http://arxiv.org/abs/2609.09119)|null|
-|**2026-09-08**|**WorldAgen: Unified State-Action Prediction with Test-Time World Model Training**|机构待确认|[2609.08162](http://arxiv.org/abs/2609.08162)|null|
-|**2026-09-07**|**ComVLA: Communication-Aware Split Inference for VLA Models in 6G-Connected Robotics**|机构待确认|[2609.07838](http://arxiv.org/abs/2609.07838)|null|
-|**2026-09-07**|**ICI-VLA: In-Context Imitation with Spatiotemporally Aligned Demonstrations for Vision-Language-Action Models**|机构待确认|[2609.07581](http://arxiv.org/abs/2609.07581)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 17 / 51 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 17 / 51 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

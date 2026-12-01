@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 42 / 84 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 42 / 84 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-18**|**Approximate Subgraph Matching with Neural Graph Representations and Reinforcement Learning**|机构待确认|[2603.18314](http://arxiv.org/abs/2603.18314)|**[link](https://github.com/KaiyangLi1992/RL-ASM)**|
+|**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|机构待确认|[2603.18284](http://arxiv.org/abs/2603.18284)|null|
+|**2026-03-18**|**DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation**|机构待确认|[2603.17851](http://arxiv.org/abs/2603.17851)|**[link](https://xitong-c.github.io/DexViTac/)**|
+|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|机构待确认|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
+|**2026-03-18**|**Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control**|机构待确认|[2603.17834](http://arxiv.org/abs/2603.17834)|null|
+|**2026-03-18**|**VolumeDP: Modeling Volumetric Representation for Manipulation Policy Learning**|机构待确认|[2603.17720](http://arxiv.org/abs/2603.17720)|null|
 |**2026-03-18**|**DexEXO: A Wearability-First Dexterous Exoskeleton for Operator-Agnostic Demonstration and Learning**|机构待确认|[2603.17323](http://arxiv.org/abs/2603.17323)|**[link](https://dexexo-research.github.io/)**|
 |**2026-03-17**|**Influence of Gripper Design on Human Demonstration Quality for Robot Learning**|机构待确认|[2603.17189](http://arxiv.org/abs/2603.17189)|null|
 |**2026-03-17**|**TeleDex: Accessible Dexterous Teleoperation**|机构待确认|[2603.17065](http://arxiv.org/abs/2603.17065)|**[link](https://www.orayyan.com/teledex)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-14**|**ST-VLA: Enabling 4D-Aware Spatiotemporal Understanding for General Robot Manipulation**|机构待确认|[2603.13788](http://arxiv.org/abs/2603.13788)|null|
 |**2026-03-14**|**KoopmanFlow: Spectrally Decoupled Generative Control Policy via Koopman Structural Bias**|机构待确认|[2603.13781](http://arxiv.org/abs/2603.13781)|null|
 |**2026-03-14**|**Exploration-assisted Bottleneck Transition Toward Robust and Data-efficient Deformable Object Manipulation**|机构待确认|[2603.13756](http://arxiv.org/abs/2603.13756)|null|
-|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|机构待确认|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
-|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|机构待确认|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
-|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|机构待确认|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
-|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|机构待确认|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
-|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|机构待确认|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
-|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|机构待确认|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 42 / 84 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 42 / 84 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>

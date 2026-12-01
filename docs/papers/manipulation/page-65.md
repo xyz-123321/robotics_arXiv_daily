@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 65 / 84 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 65 / 84 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-01**|**Online Hierarchical Policy Learning using Physics Priors for Robot Navigation in Unknown Environments**|机构待确认|[2510.01519](http://arxiv.org/abs/2510.01519)|null|
+|**2025-10-01**|**Density-Ratio Weighted Behavioral Cloning: Learning Control Policies from Corrupted Datasets**|机构待确认|[2510.01479](http://arxiv.org/abs/2510.01479)|null|
+|**2025-10-01**|**AFFORD2ACT: Affordance-Guided Automatic Keypoint Selection for Generalizable and Lightweight Robotic Manipulation**|机构待确认|[2510.01433](http://arxiv.org/abs/2510.01433)|null|
+|**2025-10-01**|**How Well do Diffusion Policies Learn Kinematic Constraint Manifolds?**|机构待确认|[2510.01404](http://arxiv.org/abs/2510.01404)|**[link](https://diffusion-learns-kinematic.github.io)**|
+|**2025-10-01**|**Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models**|机构待确认|[2510.01184](http://arxiv.org/abs/2510.01184)|**[link](https://temporalscorerescaling.github.io/)**|
+|**2025-10-01**|**Prometheus: Universal, Open-Source Mocap-Based Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|机构待确认|[2510.01023](http://arxiv.org/abs/2510.01023)|null|
 |**2025-10-01**|**On Discovering Algorithms for Adversarial Imitation Learning**|机构待确认|[2510.00922](http://arxiv.org/abs/2510.00922)|**[link](https://github.com/shshnkreddy/DAIL)**|
 |**2025-10-01**|**TubeDAgger: Reducing the Number of Expert Interventions with Stochastic Reach-Tubes**|机构待确认|[2510.00906](http://arxiv.org/abs/2510.00906)|null|
 |**2025-09-30**|**MLA: A Multisensory Language-Action Model for Multimodal Understanding and Forecasting in Robotic Manipulation**|机构待确认|[2509.26642](http://arxiv.org/abs/2509.26642)|**[link](https://robotic-mla.github.io/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-26**|**ReLAM: Learning Anticipation Model for Rewarding Visual Robotic Manipulation**|机构待确认|[2509.22402](http://arxiv.org/abs/2509.22402)|null|
 |**2025-09-26**|**RoboView-Bias: Benchmarking Visual Bias in Embodied Agents for Robotic Manipulation**|机构待确认|[2509.22356](http://arxiv.org/abs/2509.22356)|null|
 |**2025-09-26**|**DemoGrasp: Universal Dexterous Grasping from a Single Demonstration**|机构待确认|[2509.22149](http://arxiv.org/abs/2509.22149)|null|
-|**2025-09-26**|**Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation**|机构待确认|[2509.22093](http://arxiv.org/abs/2509.22093)|null|
-|**2025-09-26**|**Teaching Transformers to Solve Combinatorial Problems through Efficient Trial & Error**|机构待确认|[2509.22023](http://arxiv.org/abs/2509.22023)|null|
-|**2025-09-26**|**WAVE: Worm Gear-based Adaptive Variable Elasticity for Decoupling Actuators from External Forces**|机构待确认|[2509.21878](http://arxiv.org/abs/2509.21878)|null|
-|**2025-09-26**|**Learning Multi-Skill Legged Locomotion Using Conditional Adversarial Motion Priors**|机构待确认|[2509.21810](http://arxiv.org/abs/2509.21810)|null|
-|**2025-09-26**|**The Turkish Ice Cream Robot: Examining Playful Deception in Social Human-Robot Interactions**|机构待确认|[2509.21776](http://arxiv.org/abs/2509.21776)|**[link](https://hyeonseong-kim98.github.io/turkish-ice-cream-robot/)**|
-|**2025-09-25**|**Generating Stable Placements via Physics-guided Diffusion Models**|机构待确认|[2509.21664](http://arxiv.org/abs/2509.21664)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 65 / 84 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 65 / 84 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>

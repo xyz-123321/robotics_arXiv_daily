@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 15 / 84 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 15 / 84 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-28**|**Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning**|机构待确认|[2609.34794](http://arxiv.org/abs/2609.34794)|**[link](https://github.com/ocean-luna/openvla-decide-then-explain)**|
+|**2026-09-28**|**HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**|机构待确认|[2609.34674](http://arxiv.org/abs/2609.34674)|**[link](http://shinben0327.github.io/hoi-retarget)**|
+|**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|机构待确认|[2609.34554](http://arxiv.org/abs/2609.34554)|null|
+|**2026-09-28**|**ARS: Agentic Reward System for Robot Learning**|机构待确认|[2609.34484](http://arxiv.org/abs/2609.34484)|**[link](https://github.com/midea-ai/ars)**|
+|**2026-09-28**|**From World Models to World Action Models: Rethinking Next-State Prediction**|机构待确认|[2609.34414](http://arxiv.org/abs/2609.34414)|null|
+|**2026-09-28**|**RoboIRGBench: Benchmarking Implicit Referential Grounding in Vision-Language-Action Models**|机构待确认|[2609.34384](http://arxiv.org/abs/2609.34384)|**[link](https://aernar.github.io/RoboIRGBench/)**|
 |**2026-09-28**|**Derivative-Free Generalized Multivariable Super-Twisting Control for Constrained Euler-Lagrange Systems**|机构待确认|[2609.34379](http://arxiv.org/abs/2609.34379)|null|
 |**2026-09-28**|**TLC-DiT: Task-Aligned Local Visual Conditioning for Robust Multitask Robot Manipulation**|机构待确认|[2609.34297](http://arxiv.org/abs/2609.34297)|null|
 |**2026-09-28**|**WAM-OPD: Sharpening World Action Models via On-Policy Distillation**|机构待确认|[2609.34250](http://arxiv.org/abs/2609.34250)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-24**|**Outcome-Sensitive Motion Search for Impact-Aware Dexterous Catching**|机构待确认|[2609.29020](http://arxiv.org/abs/2609.29020)|null|
 |**2026-09-24**|**CALM: Current Aligned Link Manipulation for Single Arm Oversized Object Lifting**|机构待确认|[2609.29017](http://arxiv.org/abs/2609.29017)|null|
 |**2026-09-24**|**Learning from Mixed-Quality Deployment Experience for Robot Manipulation**|机构待确认|[2609.29000](http://arxiv.org/abs/2609.29000)|null|
-|**2026-09-24**|**ActGaze: Learning Action-Grounded Gaze through Counterfactual Visual Interventions for High-Precision Manipulation**|机构待确认|[2609.28955](http://arxiv.org/abs/2609.28955)|null|
-|**2026-09-24**|**Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation**|机构待确认|[2609.28927](http://arxiv.org/abs/2609.28927)|null|
-|**2026-09-23**|**KeyGen: Unsupervised Keypoint based Object-Centric Representations for Category-Level Policy Generalization**|机构待确认|[2609.28818](http://arxiv.org/abs/2609.28818)|null|
-|**2026-09-23**|**Watch, Recall, Act: Always-On Robots in Concurrent Embodied Streams**|机构待确认|[2609.28429](http://arxiv.org/abs/2609.28429)|null|
-|**2026-09-23**|**PointCast: One World Model for Rigid, Articulated, and Deformable Object Manipulation**|机构待确认|[2609.28393](http://arxiv.org/abs/2609.28393)|**[link](https://pointcast-wm.github.io.)**|
-|**2026-09-23**|**BrickCraft-Duo: Efficient Dual-Arm Skill Learning and Refinement for Compositional Long-Horizon Assembly**|机构待确认|[2609.28281](http://arxiv.org/abs/2609.28281)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 15 / 84 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 15 / 84 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|机构待确认|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
+|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|机构待确认|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
+|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|机构待确认|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
+|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|机构待确认|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
+|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|机构待确认|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|机构待确认|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
 |**2026-03-13**|**Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies**|机构待确认|[2603.12868](http://arxiv.org/abs/2603.12868)|null|
 |**2026-03-13**|**Easy-IIL: Reducing Human Operational Burden in Interactive Imitation Learning via Assistant Experts**|机构待确认|[2603.12769](http://arxiv.org/abs/2603.12769)|null|
 |**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-10**|**See, Plan, Rewind: Progress-Aware Vision-Language-Action Models for Robust Robotic Manipulation**|机构待确认|[2603.09292](http://arxiv.org/abs/2603.09292)|**[link](https://tingjundai.github.io/SPRVLA/)**|
 |**2026-03-10**|**TRIP-Bag: A Portable Teleoperation System for Plug-and-Play Robotic Arms and Leaders**|机构待确认|[2603.09226](http://arxiv.org/abs/2603.09226)|null|
 |**2026-03-10**|**DexHiL: A Human-in-the-Loop Framework for Vision-Language-Action Model Post-Training in Dexterous Manipulation**|机构待确认|[2603.09121](http://arxiv.org/abs/2603.09121)|null|
-|**2026-03-10**|**Provably Safe Trajectory Generation for Manipulators Under Motion and Environmental Uncertainties**|机构待确认|[2603.09083](http://arxiv.org/abs/2603.09083)|null|
-|**2026-03-10**|**Quality over Quantity: Demonstration Curation via Influence Functions for Data-Centric Robot Learning**|机构待确认|[2603.09056](http://arxiv.org/abs/2603.09056)|null|
-|**2026-03-10**|**Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation**|机构待确认|[2603.09051](http://arxiv.org/abs/2603.09051)|null|
-|**2026-03-09**|**PlayWorld: Learning Robot World Models from Autonomous Play**|机构待确认|[2603.09030](http://arxiv.org/abs/2603.09030)|**[link](https://robot-playworld.github.io/)**|
-|**2026-03-09**|**APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model**|机构待确认|[2603.08862](http://arxiv.org/abs/2603.08862)|null|
-|**2026-03-09**|**Agentic Critical Training**|机构待确认|[2603.08706](http://arxiv.org/abs/2603.08706)|**[link](https://attention-is-all-i-need.github.io/ACT/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

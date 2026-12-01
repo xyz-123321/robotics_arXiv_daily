@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 721 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|机构待确认|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
+|**2026-11-16**|**WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning**|机构待确认|[2611.21143](https://arxiv.org/abs/2611.21143)|null|
 |**2026-11-16**|**MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space**|机构待确认|[2611.21060](http://arxiv.org/abs/2611.21060)|null|
 |**2026-11-15**|**DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping**|机构待确认|[2611.20273](https://arxiv.org/abs/2611.20273)|null|
 |**2026-11-15**|**DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use**|机构待确认|[2611.20202](https://arxiv.org/abs/2611.20202)|null|
@@ -80,12 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-27**|**DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks**|机构待确认|[2610.37799](http://arxiv.org/abs/2610.37799)|**[link](https://dexsuiteorg.github.io)**|
 |**2026-11-03**|**Dexterous In-Hand Object Pose Reaching with Learned Safety Filters**|机构待确认|[2610.37652](http://arxiv.org/abs/2610.37652)|**[link](https://ian-chuang.github.io/dexsafe/)**|
 |**2026-10-27**|**A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation**|机构待确认|[2610.36789](http://arxiv.org/abs/2610.36789)|null|
-|**2026-10-27**|**CARD: Contact-Anchored Retargeting for Dexterous Manipulation**|机构待确认|[2610.36539](http://arxiv.org/abs/2610.36539)|**[link](https://card-retargeting.github.io/)**|
-|**2026-10-26**|**DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection**|机构待确认|[2610.35462](http://arxiv.org/abs/2610.35462)|null|
 
 </div>
 
-<p class="page-summary">共 721 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 723 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

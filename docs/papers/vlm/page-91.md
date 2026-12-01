@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 91 / 131 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 91 / 131 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-90.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-14**|**From Synthetic Scenes to Real Performance: Enhancing Spatial Reasoning in VLMs**|机构待确认|[2511.11440](http://arxiv.org/abs/2511.11440)|null|
+|**2025-11-14**|**VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models**|机构待确认|[2511.11438](http://arxiv.org/abs/2511.11438)|null|
+|**2025-11-14**|**Comprehension of Multilingual Expressions Referring to Target Objects in Visual Inputs**|机构待确认|[2511.11427](http://arxiv.org/abs/2511.11427)|null|
+|**2025-11-14**|**BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning**|机构待确认|[2511.11421](http://arxiv.org/abs/2511.11421)|null|
+|**2025-11-14**|**Q-Doc: Benchmarking Document Image Quality Assessment Capabilities in Multi-modal Large Language Models**|机构待确认|[2511.11410](http://arxiv.org/abs/2511.11410)|**[link](https://github.com/cydxf/Q-Doc)**|
+|**2025-11-14**|**MicroVQA++: High-Quality Microscopy Reasoning Dataset with Weakly Supervised Graphs for Multimodal Large Language Model**|机构待确认|[2511.11407](http://arxiv.org/abs/2511.11407)|null|
+|**2025-11-14**|**DocSLM: A Small Vision-Language Model for Long Multimodal Document Understanding**|机构待确认|[2511.11313](http://arxiv.org/abs/2511.11313)|**[link](https://github.com/Tanveer81/DocSLM.git)**|
+|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|机构待确认|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
+|**2025-11-14**|**AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models**|机构待确认|[2511.11299](http://arxiv.org/abs/2511.11299)|**[link](https://github.com/HaokunChen245/AUVIC)**|
+|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
+|**2025-11-14**|**GraphPilot: Grounded Scene Graph Conditioning for Language-Based Autonomous Driving**|机构待确认|[2511.11266](http://arxiv.org/abs/2511.11266)|**[link](https://github.com/iis-esslingen/GraphPilot)**|
+|**2025-11-14**|**Discovering Meaningful Units with Visually Grounded Semantics from Image Captions**|机构待确认|[2511.11262](http://arxiv.org/abs/2511.11262)|null|
+|**2025-11-14**|**CountSteer: Steering Attention for Object Counting in Diffusion Models**|机构待确认|[2511.11253](http://arxiv.org/abs/2511.11253)|null|
 |**2025-11-13**|**Enhancing the Outcome Reward-based RL Training of MLLMs with Self-Consistency Sampling**|机构待确认|[2511.10648](http://arxiv.org/abs/2511.10648)|null|
 |**2025-11-13**|**Querying Labeled Time Series Data with Scenario Programs**|机构待确认|[2511.10627](http://arxiv.org/abs/2511.10627)|null|
 |**2025-11-13**|**Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals**|机构待确认|[2511.10615](http://arxiv.org/abs/2511.10615)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-09**|**ALIGN: A Vision-Language Framework for High-Accuracy Accident Location Inference through Geo-Spatial Neural Reasoning**|机构待确认|[2511.06316](http://arxiv.org/abs/2511.06316)|null|
 |**2025-11-09**|**TinyChemVL: Advancing Chemical Vision-Language Models via Efficient Visual Token Reduction and Complex Reaction Tasks**|机构待确认|[2511.06283](http://arxiv.org/abs/2511.06283)|null|
 |**2025-11-09**|**WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation**|机构待确认|[2511.06251](http://arxiv.org/abs/2511.06251)|null|
-|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|机构待确认|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
-|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|机构待确认|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
-|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|机构待确认|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
-|**2025-11-07**|**Visual Spatial Tuning**|机构待确认|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
-|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|机构待确认|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
-|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|机构待确认|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
-|**2025-11-07**|**iFlyBot-VLM Technical Report**|机构待确认|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
-|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|机构待确认|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
-|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|机构待确认|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
-|**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|机构待确认|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
-|**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|机构待确认|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
-|**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|机构待确认|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
-|**2025-11-06**|**Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm**|机构待确认|[2511.04570](http://arxiv.org/abs/2511.04570)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 91 / 131 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 91 / 131 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-90.html" rel="prev">上一页</a>

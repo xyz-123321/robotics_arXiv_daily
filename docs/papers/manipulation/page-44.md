@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 44 / 84 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 44 / 84 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-10**|**Provably Safe Trajectory Generation for Manipulators Under Motion and Environmental Uncertainties**|机构待确认|[2603.09083](http://arxiv.org/abs/2603.09083)|null|
+|**2026-03-10**|**Quality over Quantity: Demonstration Curation via Influence Functions for Data-Centric Robot Learning**|机构待确认|[2603.09056](http://arxiv.org/abs/2603.09056)|null|
+|**2026-03-10**|**Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation**|机构待确认|[2603.09051](http://arxiv.org/abs/2603.09051)|null|
+|**2026-03-09**|**PlayWorld: Learning Robot World Models from Autonomous Play**|机构待确认|[2603.09030](http://arxiv.org/abs/2603.09030)|**[link](https://robot-playworld.github.io/)**|
+|**2026-03-09**|**APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model**|机构待确认|[2603.08862](http://arxiv.org/abs/2603.08862)|null|
+|**2026-03-09**|**Agentic Critical Training**|机构待确认|[2603.08706](http://arxiv.org/abs/2603.08706)|**[link](https://attention-is-all-i-need.github.io/ACT/)**|
 |**2026-03-09**|**Exp-Force: Experience-Conditioned Pre-Grasp Force Selection with Vision-Language Models**|机构待确认|[2603.08668](http://arxiv.org/abs/2603.08668)|null|
 |**2026-03-09**|**FOMO-3D: Using Vision Foundation Models for Long-Tailed 3D Object Detection**|机构待确认|[2603.08611](http://arxiv.org/abs/2603.08611)|null|
 |**2026-03-09**|**EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation**|机构待确认|[2603.08541](http://arxiv.org/abs/2603.08541)|**[link](https://zhangzhiyuanzhang.github.io/equibim-website/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-05**|**Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation**|机构待确认|[2603.05185](http://arxiv.org/abs/2603.05185)|null|
 |**2026-03-05**|**Lifelong Language-Conditioned Robotic Manipulation Learning**|机构待确认|[2603.05160](http://arxiv.org/abs/2603.05160)|null|
 |**2026-03-05**|**SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation**|机构待确认|[2603.05117](http://arxiv.org/abs/2603.05117)|**[link](https://github.com/Youqiang-Gui/SeedPolicy)**|
-|**2026-03-05**|**SPIRIT: Perceptive Shared Autonomy for Robust Robotic Manipulation under Deep Learning Uncertainty**|机构待确认|[2603.05111](http://arxiv.org/abs/2603.05111)|null|
-|**2026-03-05**|**GaussTwin: Unified Simulation and Correction with Gaussian Splatting for Robotic Digital Twins**|机构待确认|[2603.05108](http://arxiv.org/abs/2603.05108)|null|
-|**2026-03-05**|**A Unified Hybrid Control Architecture for Multi-DOF Robotic Manipulators**|机构待确认|[2603.04988](http://arxiv.org/abs/2603.04988)|null|
-|**2026-03-05**|**VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory**|机构待确认|[2603.04910](http://arxiv.org/abs/2603.04910)|**[link](https://github.com/HarryLui98/code_vpwem)**|
-|**2026-03-05**|**Hyperbolic Multiview Pretraining for Robotic Manipulation**|机构待确认|[2603.04848](http://arxiv.org/abs/2603.04848)|null|
-|**2026-03-05**|**Task-Relevant and Irrelevant Region-Aware Augmentation for Generalizable Vision-Based Imitation Learning in Agricultural Manipulation**|机构待确认|[2603.04845](http://arxiv.org/abs/2603.04845)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 44 / 84 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 44 / 84 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>

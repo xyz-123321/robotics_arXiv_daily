@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 371 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|机构待确认|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models**|机构待确认|[2611.27645](https://arxiv.org/abs/2611.27645)|null|
 |**2026-11-20**|**Synthesizing Expressive Human-Object Interactions via Test-time Latent Adaptation**|机构待确认|[2611.27603](https://arxiv.org/abs/2611.27603)|null|
 |**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|机构待确认|[2611.27499](https://arxiv.org/abs/2611.27499)|null|
 |**2026-11-20**|**Learning When to Ask: Advisor-Aware Post-Training for SLM Agents**|机构待确认|[2611.27443](https://arxiv.org/abs/2611.27443)|null|
@@ -47,7 +49,7 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-19**|**Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning**|机构待确认|[2611.26302](https://arxiv.org/abs/2611.26302)|null|
 |**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|机构待确认|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
 |**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|机构待确认|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
-|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO, Nantes Univ - ECN<br>LAAS-GEPETTO <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
+|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO<br>LAAS-MEMS <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
 |**2026-11-19**|**Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning**|机构待确认|[2611.26054](https://arxiv.org/abs/2611.26054)|null|
 |**2026-11-19**|**Learning optimal gaits and styles for terrain-adaptive quadruped locomotion**|机构待确认|[2611.25958](https://arxiv.org/abs/2611.25958)|null|
 |**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|机构待确认|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
@@ -81,12 +83,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-17**|**How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models**|机构待确认|[2611.23620](https://arxiv.org/abs/2611.23620)|null|
 |**2026-11-17**|**Learning and Control in Physically Coupled Dynamical Systems**|机构待确认|[2611.23502](https://arxiv.org/abs/2611.23502)|null|
 |**2026-11-17**|**CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion**|机构待确认|[2611.23102](https://arxiv.org/abs/2611.23102)|null|
-|**2026-11-17**|**Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model**|机构待确认|[2611.22998](https://arxiv.org/abs/2611.22998)|null|
-|**2026-11-17**|**Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation**|机构待确认|[2611.22883](https://arxiv.org/abs/2611.22883)|null|
 
 </div>
 
-<p class="page-summary">共 371 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

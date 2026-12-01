@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 25 / 51 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 25 / 51 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-02**|**VLAFlow: A Unified Training Framework for Vision-Language-Action Models via Co-training and Future Latent Alignment**|机构待确认|[2607.01586](http://arxiv.org/abs/2607.01586)|null|
+|**2026-07-01**|**Neuro-Symbolic Safety Guidance for Vision-Language-Action Models via Constrained Flow Matching**|机构待确认|[2607.01378](http://arxiv.org/abs/2607.01378)|null|
+|**2026-07-01**|**FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model**|机构待确认|[2607.01212](http://arxiv.org/abs/2607.01212)|**[link](https://dannymcy.github.io/furniturevla/)**|
+|**2026-07-01**|**Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation**|机构待确认|[2607.01067](http://arxiv.org/abs/2607.01067)|null|
+|**2026-07-01**|**Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts**|机构待确认|[2607.00666](http://arxiv.org/abs/2607.00666)|**[link](https://twkang43.github.io/projects/dart)**|
+|**2026-07-01**|**Unleashing More Actions via Action Compositional Training for VLA Models**|机构待确认|[2607.00351](http://arxiv.org/abs/2607.00351)|null|
+|**2026-06-30**|**Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments**|机构待确认|[2606.32009](http://arxiv.org/abs/2606.32009)|null|
 |**2026-06-30**|**OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation**|机构待确认|[2606.31993](http://arxiv.org/abs/2606.31993)|**[link](https://robin-lab.cs.utexas.edu/oopsieverse/.)**|
 |**2026-06-30**|**Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models**|机构待确认|[2606.31846](http://arxiv.org/abs/2606.31846)|null|
 |**2026-06-30**|**UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models**|机构待确认|[2606.31723](http://arxiv.org/abs/2606.31723)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-24**|**FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation**|机构待确认|[2606.26006](http://arxiv.org/abs/2606.26006)|null|
 |**2026-06-24**|**Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models**|机构待确认|[2606.25985](http://arxiv.org/abs/2606.25985)|null|
 |**2026-06-24**|**ROAD-VLA: Robust Online Adaptation via Self-Distillation for Vision-Language-Action Models**|机构待确认|[2606.25800](http://arxiv.org/abs/2606.25800)|null|
-|**2026-06-24**|**WOLF-VLA: Whole-Body Humanoid Optimal Locomotion Framework for Vision-Language-Action Learning**|机构待确认|[2606.25591](http://arxiv.org/abs/2606.25591)|null|
-|**2026-06-24**|**Decoupling Semantics and Geometric Grounding: Spatial Visual Prompts for Language-Conditioned Imitation Learning**|机构待确认|[2606.25360](http://arxiv.org/abs/2606.25360)|null|
-|**2026-06-23**|**Reflective VLA: In-Context Action Consequences Make VLAs Generalize**|机构待确认|[2606.25215](http://arxiv.org/abs/2606.25215)|null|
-|**2026-06-23**|**InSight: Self-Guided Skill Acquisition via Steerable VLAs**|机构待确认|[2606.24884](http://arxiv.org/abs/2606.24884)|**[link](https://insight-vla.github.io)**|
-|**2026-06-23**|**MANGO: Automated Multi-Agent Test Oracle Generation for Vision-Language-Action Models**|机构待确认|[2606.24815](http://arxiv.org/abs/2606.24815)|null|
-|**2026-06-23**|**G $^3$ VLA: Geometric inductive bias for Vision-Language-Action Models**|机构待确认|[2606.24472](http://arxiv.org/abs/2606.24472)|null|
-|**2026-06-23**|**Supervise What Survives: Geometry-Guided VLA Adaptation from Synthetic Robot Videos**|机构待确认|[2606.24448](http://arxiv.org/abs/2606.24448)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 25 / 51 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 25 / 51 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>

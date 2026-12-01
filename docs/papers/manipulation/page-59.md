@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 59 / 84 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 59 / 84 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|机构待确认|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
+|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|机构待确认|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
+|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|机构待确认|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
+|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|机构待确认|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
+|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|机构待确认|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
+|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|机构待确认|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
 |**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|机构待确认|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
 |**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|机构待确认|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
 |**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|机构待确认|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-13**|**Efficient Verification and Falsification of ReLU Neural Barrier Certificates**|机构待确认|[2511.10015](http://arxiv.org/abs/2511.10015)|null|
 |**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
 |**2025-11-13**|**A Study on Enhancing the Generalization Ability of Visuomotor Policies via Data Augmentation**|机构待确认|[2511.09932](http://arxiv.org/abs/2511.09932)|null|
-|**2025-11-13**|**Harnessing Bounded-Support Evolution Strategies for Policy Refinement**|机构待确认|[2511.09923](http://arxiv.org/abs/2511.09923)|null|
-|**2025-11-13**|**Evolving Rules: Imitation and Best Response Learning in Cournot Oligopoly**|机构待确认|[2511.09839](http://arxiv.org/abs/2511.09839)|null|
-|**2025-11-13**|**Provably Safe Stein Variational Clarity-Aware Informative Planning**|机构待确认|[2511.09836](http://arxiv.org/abs/2511.09836)|**[link](https://usahai18.github.io/stein_clarity/))**|
-|**2025-11-12**|**A Robust Task-Level Control Architecture for Learned Dynamical Systems**|机构待确认|[2511.09790](http://arxiv.org/abs/2511.09790)|null|
-|**2025-11-12**|**Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy**|机构待确认|[2511.09737](http://arxiv.org/abs/2511.09737)|**[link](https://github.com/bramgrooten/sparc)**|
-|**2025-11-12**|**Baby Sophia: A Developmental Approach to Self-Exploration through Self-Touch and Hand Regard**|机构待确认|[2511.09727](http://arxiv.org/abs/2511.09727)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 59 / 84 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 59 / 84 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>

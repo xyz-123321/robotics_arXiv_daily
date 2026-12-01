@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 31 / 84 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 31 / 84 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|机构待确认|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
+|**2026-06-21**|**FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World Manipulation**|机构待确认|[2606.22303](http://arxiv.org/abs/2606.22303)|**[link](https://flowdpg.github.io)**|
+|**2026-06-21**|**Any-Body Guard: Universal Safeguarding for Manipulation Policies via Action Masking**|机构待确认|[2606.22278](http://arxiv.org/abs/2606.22278)|null|
+|**2026-06-20**|**RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations**|机构待确认|[2606.22142](http://arxiv.org/abs/2606.22142)|null|
+|**2026-06-20**|**DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects**|机构待确认|[2606.22116](http://arxiv.org/abs/2606.22116)|**[link](https://deformx.github.io/)**|
+|**2026-06-20**|**How Should a Simulation-to-Reality Transfer Budget Be Spent?**|机构待确认|[2606.22062](http://arxiv.org/abs/2606.22062)|**[link](https://github.com/YTomar79/sim2real_budget)**|
 |**2026-06-20**|**Provably Efficient Policy-Reward Co-Pretraining for Adversarial Imitation Learning**|机构待确认|[2606.22056](http://arxiv.org/abs/2606.22056)|null|
 |**2026-06-20**|**RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation**|机构待确认|[2606.22027](http://arxiv.org/abs/2606.22027)|null|
 |**2026-06-20**|**CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation**|机构待确认|[2606.21935](http://arxiv.org/abs/2606.21935)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-06-16**|**MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2606.17598](http://arxiv.org/abs/2606.17598)|**[link](https://github.com/microsoft/MuseVLA)**|
 |**2026-06-16**|**GASE: Gaussian Splatting-Based Automated System for Reconstructing Embodied-Simulation Environments**|机构待确认|[2606.17520](http://arxiv.org/abs/2606.17520)|null|
 |**2026-06-16**|**MagicSim: A Unified Infrastructure for Executable Embodied Interaction**|机构待确认|[2606.17511](http://arxiv.org/abs/2606.17511)|null|
-|**2026-06-16**|**When Robots Sleep: Offline Skill Consolidation for Shared-Policy Robot Learning**|机构待确认|[2606.17493](http://arxiv.org/abs/2606.17493)|null|
-|**2026-06-16**|**WeaveLA: Event Driven Cross-Subtask Latent Memory Weaving for Repetitive Robot Manipulation**|机构待确认|[2606.17463](http://arxiv.org/abs/2606.17463)|null|
-|**2026-06-16**|**AnnotateAnything: Automatic Annotation of 3D Assets for Robot Manipulation**|机构待确认|[2606.17446](http://arxiv.org/abs/2606.17446)|null|
-|**2026-06-16**|**DexLink Hand: A Compact, Affordable, 16-DOF Linkage-Driven Hand with Human-Like Dexterity**|机构待确认|[2606.17418](http://arxiv.org/abs/2606.17418)|null|
-|**2026-06-16**|**EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning**|机构待确认|[2606.17385](http://arxiv.org/abs/2606.17385)|**[link](https://huggingface.co/spaces/Rice-RobotPI-Lab/EgoInfinity)**|
-|**2026-06-15**|**Contrastive Action-Image Pre-training for Visuomotor Control**|机构待确认|[2606.17256](http://arxiv.org/abs/2606.17256)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 31 / 84 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 31 / 84 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>

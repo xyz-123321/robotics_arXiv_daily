@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 106 / 131 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 106 / 131 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-28**|**MedFoundationHub: A Lightweight and Secure Toolkit for Deploying Medical Vision Language Foundation Models**|机构待确认|[2508.20345](http://arxiv.org/abs/2508.20345)|null|
+|**2025-08-28**|**GUARD: Guideline Upholding Test through Adaptive Role-play and Jailbreak Diagnostics for LLMs**|机构待确认|[2508.20325](http://arxiv.org/abs/2508.20325)|null|
+|**2025-08-27**|**A Novel Framework for Automated Explain Vision Model Using Vision-Language Models**|机构待确认|[2508.20227](http://arxiv.org/abs/2508.20227)|null|
+|**2025-08-27**|**Segmentation Assisted Incremental Test Time Adaptation in an Open World**|机构待确认|[2508.20029](http://arxiv.org/abs/2508.20029)|null|
+|**2025-08-27**|**SWIRL: A Staged Workflow for Interleaved Reinforcement Learning in Mobile GUI Control**|机构待确认|[2508.20018](http://arxiv.org/abs/2508.20018)|null|
+|**2025-08-27**|**GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity**|机构待确认|[2508.19972](http://arxiv.org/abs/2508.19972)|null|
+|**2025-08-27**|**Assessing the Geolocation Capabilities, Limitations and Societal Risks of Generative Vision-Language Models**|机构待确认|[2508.19967](http://arxiv.org/abs/2508.19967)|null|
+|**2025-08-27**|**KRETA: A Benchmark for Korean Reading and Reasoning in Text-Rich VQA Attuned to Diverse Visual Contexts**|机构待确认|[2508.19944](http://arxiv.org/abs/2508.19944)|**[link](https://github.com/tabtoyou/KRETA)**|
+|**2025-08-28**|**NLKI: A lightweight Natural Language Knowledge Integration Framework for Improving Small VLMs in Commonsense VQA Tasks**|机构待确认|[2508.19724](http://arxiv.org/abs/2508.19724)|null|
+|**2025-08-27**|**InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning**|机构待确认|[2508.19679](http://arxiv.org/abs/2508.19679)|null|
+|**2025-08-27**|**Self-Rewarding Vision-Language Model via Reasoning Decomposition**|机构待确认|[2508.19652](http://arxiv.org/abs/2508.19652)|null|
+|**2025-08-27**|**FakeSV-VLM: Taming VLM for Detecting Fake Short-Video News via Progressive Mixture-Of-Experts Adapter**|机构待确认|[2508.19639](http://arxiv.org/abs/2508.19639)|null|
+|**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|机构待确认|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
 |**2025-08-26**|**Fine-Tuning Vision-Language Models for Neutrino Event Analysis in High-Energy Physics Experiments**|机构待确认|[2508.19376](http://arxiv.org/abs/2508.19376)|null|
 |**2025-08-26**|**AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays**|机构待确认|[2508.19322](http://arxiv.org/abs/2508.19322)|**[link](https://github.com/XLIAaron/uncertainty-aware-cxr-agent)**|
 |**2025-10-01**|**Object Detection with Multimodal Large Vision-Language Models: An In-depth Review**|机构待确认|[2508.19294](http://arxiv.org/abs/2508.19294)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-22**|**Modular Embedding Recomposition for Incremental Learning**|机构待确认|[2508.16463](http://arxiv.org/abs/2508.16463)|**[link](https://github.com/aimagelab/mammoth)**|
 |**2025-08-22**|**Structuring GUI Elements through Vision Language Models: Towards Action Space Generation**|机构待确认|[2508.16271](http://arxiv.org/abs/2508.16271)|null|
 |**2025-08-22**|**RAGSR: Regional Attention Guided Diffusion for Image Super-Resolution**|机构待确认|[2508.16158](http://arxiv.org/abs/2508.16158)|null|
-|**2025-08-22**|**Beyond Human-prompting: Adaptive Prompt Tuning with Semantic Alignment for Anomaly Detection**|机构待确认|[2508.16157](http://arxiv.org/abs/2508.16157)|null|
-|**2025-08-22**|**Prompting with Sign Parameters for Low-resource Sign Language Instruction Generation**|机构待确认|[2508.16076](http://arxiv.org/abs/2508.16076)|**[link](https://openreview.net/pdf?id=KkVMBkjbra)**|
-|**2025-08-22**|**Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants**|机构待确认|[2508.16070](http://arxiv.org/abs/2508.16070)|null|
-|**2025-08-21**|**Glo-VLMs: Leveraging Vision-Language Models for Fine-Grained Diseased Glomerulus Classification**|机构待确认|[2508.15960](http://arxiv.org/abs/2508.15960)|null|
-|**2025-08-21**|**Semantic-Aware Ship Detection with Vision-Language Integration**|机构待确认|[2508.15930](http://arxiv.org/abs/2508.15930)|null|
-|**2025-08-21**|**VT-LVLM-AR: A Video-Temporal Large Vision-Language Model Adapter for Fine-Grained Action Recognition in Long-Term Videos**|机构待确认|[2508.15903](http://arxiv.org/abs/2508.15903)|null|
-|**2025-08-21**|**LLM-empowered Dynamic Prompt Routing for Vision-Language Models Tuning under Long-Tailed Distributions**|机构待确认|[2508.15688](http://arxiv.org/abs/2508.15688)|null|
-|**2025-08-21**|**Mind and Motion Aligned: A Joint Evaluation IsaacSim Benchmark for Task Planning and Low-Level Policies in Mobile Manipulation**|机构待确认|[2508.15663](http://arxiv.org/abs/2508.15663)|null|
-|**2025-08-21**|**DesignCLIP: Multimodal Learning with CLIP for Design Patent Understanding**|机构待确认|[2508.15297](http://arxiv.org/abs/2508.15297)|null|
-|**2025-08-21**|**Normal and Abnormal Pathology Knowledge-Augmented Vision-Language Model for Anomaly Detection in Pathology Images**|机构待确认|[2508.15256](http://arxiv.org/abs/2508.15256)|**[link](https://github.com/QuIIL/ICCV2025_Ano-NAViLa)**|
-|**2025-08-21**|**Pathology-Informed Latent Diffusion Model for Anomaly Detection in Lymph Node Metastasis**|机构待确认|[2508.15236](http://arxiv.org/abs/2508.15236)|**[link](https://github.com/QuIIL/AnoPILaD)**|
-|**2025-08-21**|**See it. Say it. Sorted: Agentic System for Compositional Diagram Generation**|机构待确认|[2508.15222](http://arxiv.org/abs/2508.15222)|**[link](https://github.com/hantaoZhangrichard/see_it_say_it_sorted.git)**|
-|**2025-08-21**|**ContextualLVLM-Agent: A Holistic Framework for Multi-Turn Visually-Grounded Dialogue and Complex Instruction Following**|机构待确认|[2508.15164](http://arxiv.org/abs/2508.15164)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 106 / 131 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 106 / 131 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 79 / 84 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 79 / 84 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-23**|**Classification of assembly tasks combining multiple primitive actions using Transformers and xLSTMs**|机构待确认|[2505.18012](http://arxiv.org/abs/2505.18012)|null|
+|**2025-05-23**|**Is Single-View Mesh Reconstruction Ready for Robotics?**|机构待确认|[2505.17966](http://arxiv.org/abs/2505.17966)|null|
+|**2025-05-23**|**SynRES: Towards Referring Expression Segmentation in the Wild via Synthetic Data**|机构待确认|[2505.17695](http://arxiv.org/abs/2505.17695)|**[link](https://github.com/UTLLab/SynRES)**|
+|**2025-05-23**|**Learning Equilibria from Data: Provably Efficient Multi-Agent Imitation Learning**|机构待确认|[2505.17610](http://arxiv.org/abs/2505.17610)|null|
+|**2025-05-23**|**Dynamic Manipulation of Deformable Objects in 3D: Simulation, Benchmark and Learning Strategy**|机构待确认|[2505.17434](http://arxiv.org/abs/2505.17434)|null|
+|**2025-05-23**|**Bootstrapping Imitation Learning for Long-horizon Manipulation via Hierarchical Data Collection Space**|机构待确认|[2505.17389](http://arxiv.org/abs/2505.17389)|null|
 |**2025-05-22**|**ScanBot: Towards Intelligent Surface Scanning in Embodied Robotic Systems**|机构待确认|[2505.17295](http://arxiv.org/abs/2505.17295)|null|
 |**2025-05-22**|**CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning**|机构待确认|[2505.17006](http://arxiv.org/abs/2505.17006)|null|
 |**2025-05-22**|**3D Equivariant Visuomotor Policy Learning via Spherical Projection**|机构待确认|[2505.16969](http://arxiv.org/abs/2505.16969)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-18**|**PartDexTOG: Generating Dexterous Task-Oriented Grasping via Language-driven Part Analysis**|机构待确认|[2505.12294](http://arxiv.org/abs/2505.12294)|null|
 |**2025-05-20**|**RoboFAC: A Comprehensive Framework for Robotic Failure Analysis and Correction**|机构待确认|[2505.12224](http://arxiv.org/abs/2505.12224)|**[link](https://github.com/MINT-SJTU/RoboFAC)**|
 |**2025-05-20**|**Learning Impact-Rich Rotational Maneuvers via Centroidal Velocity Rewards and Sim-to-Real Techniques: A One-Leg Hopper Flip Case Study**|机构待确认|[2505.12222](http://arxiv.org/abs/2505.12222)|null|
-|**2025-05-17**|**L2D2: Robot Learning from 2D Drawings**|机构待确认|[2505.12072](http://arxiv.org/abs/2505.12072)|null|
-|**2025-05-17**|**H2R: A Human-to-Robot Data Augmentation for Robot Pre-training from Videos**|机构待确认|[2505.11920](http://arxiv.org/abs/2505.11920)|null|
-|**2025-05-17**|**GLOVER++: Unleashing the Potential of Affordance Learning from Human Behaviors for Robotic Manipulation**|机构待确认|[2505.11865](http://arxiv.org/abs/2505.11865)|null|
-|**2025-05-17**|**Learning IMU Bias with Diffusion Model**|机构待确认|[2505.11763](http://arxiv.org/abs/2505.11763)|null|
-|**2025-05-16**|**Zero-Shot Visual Generalization in Robot Manipulation**|机构待确认|[2505.11719](http://arxiv.org/abs/2505.11719)|null|
-|**2025-05-16**|**Employing Laban Shape for Generating Emotionally and Functionally Expressive Trajectories in Robotic Manipulators**|机构待确认|[2505.11716](http://arxiv.org/abs/2505.11716)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 79 / 84 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 79 / 84 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

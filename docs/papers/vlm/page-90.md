@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 90 / 131 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 90 / 131 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-19**|**What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs**|机构待确认|[2511.15316](http://arxiv.org/abs/2511.15316)|null|
+|**2025-11-19**|**Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models**|机构待确认|[2511.15311](http://arxiv.org/abs/2511.15311)|null|
+|**2025-11-19**|**Text2Loc++: Generalizing 3D Point Cloud Localization from Natural Language**|机构待确认|[2511.15308](http://arxiv.org/abs/2511.15308)|null|
+|**2025-11-18**|**ARC Is a Vision Problem!**|机构待确认|[2511.14761](http://arxiv.org/abs/2511.14761)|**[link](https://github.com/lillian039/VARC)**|
+|**2025-11-18**|**UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning**|机构待确认|[2511.14760](http://arxiv.org/abs/2511.14760)|null|
+|**2025-11-18**|**$π^{*}_{0.6}$ : a VLA That Learns From Experience**|机构待确认|[2511.14759](http://arxiv.org/abs/2511.14759)|null|
+|**2025-11-18**|**Vision Large Language Models Are Good Noise Handlers in Engagement Analysis**|机构待确认|[2511.14749](http://arxiv.org/abs/2511.14749)|null|
+|**2025-11-18**|**Measuring AI Progress in Drug Discovery: A Reproducible Leaderboard for the Tox21 Challenge**|机构待确认|[2511.14744](http://arxiv.org/abs/2511.14744)|null|
+|**2025-11-18**|**Attention via Synaptic Plasticity is All You Need: A Biologically Inspired Spiking Neuromorphic Transformer**|机构待确认|[2511.14691](http://arxiv.org/abs/2511.14691)|null|
+|**2025-11-18**|**NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards**|机构待确认|[2511.14659](http://arxiv.org/abs/2511.14659)|**[link](https://declare-lab.github.io/nora-1.5)**|
+|**2025-11-18**|**Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities**|机构待确认|[2511.14631](http://arxiv.org/abs/2511.14631)|**[link](https://github.com/CMBAgents/cmbagent)**|
+|**2025-11-18**|**Is Your VLM for Autonomous Driving Safety-Ready? A Comprehensive Benchmark for Evaluating External and In-Cabin Risks**|机构待确认|[2511.14592](http://arxiv.org/abs/2511.14592)|null|
+|**2025-11-18**|**OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models**|机构待确认|[2511.14582](http://arxiv.org/abs/2511.14582)|**[link](https://github.com/KD-TAO/OmniZip)**|
 |**2025-11-18**|**Task Addition and Weight Disentanglement in Closed-Vocabulary Models**|机构待确认|[2511.14569](http://arxiv.org/abs/2511.14569)|null|
 |**2025-11-18**|**Enhancing End-to-End Autonomous Driving with Risk Semantic Distillaion from VLM**|机构待确认|[2511.14499](http://arxiv.org/abs/2511.14499)|null|
 |**2025-11-18**|**Agentic Video Intelligence: A Flexible Framework for Advanced Video Exploration and Understanding**|机构待确认|[2511.14446](http://arxiv.org/abs/2511.14446)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|机构待确认|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
 |**2025-11-14**|**Benchmarking Visual LLMs Resilience to Unanswerable Questions on Visually Rich Documents**|机构待确认|[2511.11468](http://arxiv.org/abs/2511.11468)|null|
 |**2025-11-14**|**VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation**|机构待确认|[2511.11450](http://arxiv.org/abs/2511.11450)|**[link](https://www.github.com/MIC-DKFZ/VoxTell)**|
-|**2025-11-14**|**From Synthetic Scenes to Real Performance: Enhancing Spatial Reasoning in VLMs**|机构待确认|[2511.11440](http://arxiv.org/abs/2511.11440)|null|
-|**2025-11-14**|**VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models**|机构待确认|[2511.11438](http://arxiv.org/abs/2511.11438)|null|
-|**2025-11-14**|**Comprehension of Multilingual Expressions Referring to Target Objects in Visual Inputs**|机构待确认|[2511.11427](http://arxiv.org/abs/2511.11427)|null|
-|**2025-11-14**|**BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning**|机构待确认|[2511.11421](http://arxiv.org/abs/2511.11421)|null|
-|**2025-11-14**|**Q-Doc: Benchmarking Document Image Quality Assessment Capabilities in Multi-modal Large Language Models**|机构待确认|[2511.11410](http://arxiv.org/abs/2511.11410)|**[link](https://github.com/cydxf/Q-Doc)**|
-|**2025-11-14**|**MicroVQA++: High-Quality Microscopy Reasoning Dataset with Weakly Supervised Graphs for Multimodal Large Language Model**|机构待确认|[2511.11407](http://arxiv.org/abs/2511.11407)|null|
-|**2025-11-14**|**DocSLM: A Small Vision-Language Model for Long Multimodal Document Understanding**|机构待确认|[2511.11313](http://arxiv.org/abs/2511.11313)|**[link](https://github.com/Tanveer81/DocSLM.git)**|
-|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|机构待确认|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
-|**2025-11-14**|**AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models**|机构待确认|[2511.11299](http://arxiv.org/abs/2511.11299)|**[link](https://github.com/HaokunChen245/AUVIC)**|
-|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
-|**2025-11-14**|**GraphPilot: Grounded Scene Graph Conditioning for Language-Based Autonomous Driving**|机构待确认|[2511.11266](http://arxiv.org/abs/2511.11266)|**[link](https://github.com/iis-esslingen/GraphPilot)**|
-|**2025-11-14**|**Discovering Meaningful Units with Visually Grounded Semantics from Image Captions**|机构待确认|[2511.11262](http://arxiv.org/abs/2511.11262)|null|
-|**2025-11-14**|**CountSteer: Steering Attention for Object Counting in Diffusion Models**|机构待确认|[2511.11253](http://arxiv.org/abs/2511.11253)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 90 / 131 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 90 / 131 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>

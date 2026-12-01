@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 73 / 131 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 73 / 131 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-04**|**VideoBrain: Learning Adaptive Frame Sampling for Long Video Understanding**|机构待确认|[2602.04094](http://arxiv.org/abs/2602.04094)|**[link](https://github.com/junbo-zou/VideoBrain)**|
+|**2026-02-03**|**Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement**|机构待确认|[2602.03983](http://arxiv.org/abs/2602.03983)|null|
+|**2026-02-03**|**VLS: Steering Pretrained Robot Policies via Vision-Language Models**|机构待确认|[2602.03973](http://arxiv.org/abs/2602.03973)|**[link](https://vision-language-steering.github.io/webpage/)**|
+|**2026-02-03**|**They Said Memes Were Harmless-We Found the Ones That Hurt: Decoding Jokes, Symbols, and Cultural References**|机构待确认|[2602.03822](http://arxiv.org/abs/2602.03822)|null|
+|**2026-02-03**|**Zero-shot large vision-language model prompting for automated bone identification in paleoradiology x-ray archives**|机构待确认|[2602.03750](http://arxiv.org/abs/2602.03750)|null|
+|**2026-02-03**|**Edge-Optimized Vision-Language Models for Underground Infrastructure Assessment**|机构待确认|[2602.03742](http://arxiv.org/abs/2602.03742)|null|
+|**2026-02-03**|**RegionReasoner: Region-Grounded Multi-Round Visual Reasoning**|机构待确认|[2602.03733](http://arxiv.org/abs/2602.03733)|null|
+|**2026-02-03**|**MM-SCALE: Grounded Multimodal Moral Reasoning via Scalar Judgment and Listwise Alignment**|机构待确认|[2602.03665](http://arxiv.org/abs/2602.03665)|null|
+|**2026-02-03**|**KTV: Keyframes and Key Tokens Selection for Efficient Training-Free Video LLMs**|机构待确认|[2602.03615](http://arxiv.org/abs/2602.03615)|null|
+|**2026-02-03**|**TIPS Over Tricks: Simple Prompts for Effective Zero-shot Anomaly Detection**|机构待确认|[2602.03594](http://arxiv.org/abs/2602.03594)|null|
+|**2026-02-03**|**Interpretable Logical Anomaly Classification via Constraint Decomposition and Instruction Fine-Tuning**|机构待确认|[2602.03530](http://arxiv.org/abs/2602.03530)|null|
+|**2026-02-03**|**Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with Disentangled Alignment and Structure-aware Guidance**|机构待确认|[2602.03491](http://arxiv.org/abs/2602.03491)|**[link](https://github.com/AAAndy-Zhu/TableVLM)**|
+|**2026-02-03**|**Contextualized Visual Personalization in Vision-Language Models**|机构待确认|[2602.03454](http://arxiv.org/abs/2602.03454)|**[link](https://github.com/oyt9306/CoViP)**|
 |**2026-02-03**|**AesRec: A Dataset for Aesthetics-Aligned Clothing Outfit Recommendation**|机构待确认|[2602.03416](http://arxiv.org/abs/2602.03416)|null|
 |**2026-02-03**|**Risk Awareness Injection: Calibrating Vision-Language Models for Safety without Compromising Utility**|机构待确认|[2602.03402](http://arxiv.org/abs/2602.03402)|null|
 |**2026-02-03**|**POP: Prefill-Only Pruning for Efficient Large Model Inference**|机构待确认|[2602.03295](http://arxiv.org/abs/2602.03295)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-30**|**One-shot Optimized Steering Vector for Hallucination Mitigation for VLMs**|机构待确认|[2601.23041](http://arxiv.org/abs/2601.23041)|null|
 |**2026-01-30**|**Triage: Hierarchical Visual Budgeting for Efficient Video Reasoning in Vision-Language Models**|机构待确认|[2601.22959](http://arxiv.org/abs/2601.22959)|null|
 |**2026-01-30**|**Alignment among Language, Vision and Action Representations**|机构待确认|[2601.22948](http://arxiv.org/abs/2601.22948)|null|
-|**2026-01-30**|**A Comparative Evaluation of Large Vision-Language Models for 2D Object Detection under SOTIF Conditions**|机构待确认|[2601.22830](http://arxiv.org/abs/2601.22830)|null|
-|**2026-01-30**|**Decomposing and Composing: Towards Efficient Vision-Language Continual Learning via Rank-1 Expert Pool in a Single LoRA**|机构待确认|[2601.22828](http://arxiv.org/abs/2601.22828)|null|
-|**2026-01-30**|**HeatMat: Simulation of City Material Impact on Urban Heat Island Effect**|机构待确认|[2601.22796](http://arxiv.org/abs/2601.22796)|null|
-|**2026-01-30**|**Procedural Knowledge Extraction from Industrial Troubleshooting Guides Using Vision Language Models**|机构待确认|[2601.22754](http://arxiv.org/abs/2601.22754)|null|
-|**2026-01-30**|**StreamSense: Streaming Social Task Detection with Selective Vision-Language Model Routing**|机构待确认|[2601.22738](http://arxiv.org/abs/2601.22738)|null|
-|**2026-01-30**|**Lingua-SafetyBench: A Benchmark for Safety Evaluation of Multilingual Vision-Language Models**|机构待确认|[2601.22737](http://arxiv.org/abs/2601.22737)|**[link](https://github.com/zsxr15/Lingua-SafetyBench.Warning)**|
-|**2026-01-30**|**Vision-Language Models Unlock Task-Centric Latent Actions**|机构待确认|[2601.22714](http://arxiv.org/abs/2601.22714)|null|
-|**2026-01-30**|**Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs**|机构待确认|[2601.22709](http://arxiv.org/abs/2601.22709)|**[link](https://github.com/ForeverBlue816/GRACE)**|
-|**2026-01-30**|**Best-of-Q: Improving VLM agents with Q-function Action Ranking at Inference**|机构待确认|[2601.22701](http://arxiv.org/abs/2601.22701)|null|
-|**2026-01-30**|**Bi-MCQ: Reformulating Vision-Language Alignment for Negation Understanding**|机构待确认|[2601.22696](http://arxiv.org/abs/2601.22696)|null|
-|**2026-01-30**|**Leveraging Data to Say No: Memory Augmented Plug-and-Play Selective Prediction**|机构待确认|[2601.22570](http://arxiv.org/abs/2601.22570)|**[link](https://github.com/kingston-aditya/MA-PaPSP)**|
-|**2026-01-30**|**Countering the Over-Reliance Trap: Mitigating Object Hallucination for LVLMs via a Self-Validation Framework**|机构待确认|[2601.22451](http://arxiv.org/abs/2601.22451)|**[link](https://github.com/Liushiyu-0709/SelfVal)**|
-|**2026-01-29**|**Jailbreaks on Vision Language Model via Multimodal Reasoning**|机构待确认|[2601.22398](http://arxiv.org/abs/2601.22398)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 73 / 131 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 73 / 131 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 8 / 18 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 8 / 18 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-17**|**Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs**|机构待确认|[2606.18747](http://arxiv.org/abs/2606.18747)|null|
+|**2026-06-16**|**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**|机构待确认|[2606.17833](http://arxiv.org/abs/2606.17833)|null|
+|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|机构待确认|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
 |**2026-06-15**|**WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots**|机构待确认|[2606.16600](http://arxiv.org/abs/2606.16600)|**[link](https://github.com/pairs-lab/WaveSync}{WaveSync)**|
 |**2026-06-14**|**$λ$ -Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety**|机构待确认|[2606.16022](http://arxiv.org/abs/2606.16022)|null|
 |**2026-06-14**|**Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models**|机构待确认|[2606.15918](http://arxiv.org/abs/2606.15918)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-12**|**Mapping Embodied Affective Touch Strategies on a Humanoid Robot**|机构待确认|[2605.11825](http://arxiv.org/abs/2605.11825)|null|
 |**2026-05-07**|**Multi-Robot Coordination in V2X Environments**|机构待确认|[2605.06662](http://arxiv.org/abs/2605.06662)|null|
 |**2026-05-05**|**Constraint-Enhanced Reinforcement Learning Based on Dynamic Decoupled Spherical Radial Squashing**|机构待确认|[2605.04185](http://arxiv.org/abs/2605.04185)|null|
-|**2026-05-05**|**BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|机构待确认|[2605.03452](http://arxiv.org/abs/2605.03452)|null|
-|**2026-05-06**|**RLDX-1 Technical Report**|机构待确认|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
-|**2026-05-04**|**Natural Gradient Bayesian Filtering: Geometry-Aware Filter for Dynamical Systems**|机构待确认|[2605.02306](http://arxiv.org/abs/2605.02306)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 8 / 18 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 8 / 18 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

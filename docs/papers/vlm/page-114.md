@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-01**|**Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact**|机构待确认|[2507.00951](http://arxiv.org/abs/2507.00951)|null|
+|**2025-07-01**|**The Age of Sensorial Zero Trust: Why We Can No Longer Trust Our Senses**|机构待确认|[2507.00907](http://arxiv.org/abs/2507.00907)|null|
+|**2025-07-01**|**ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models**|机构待确认|[2507.00898](http://arxiv.org/abs/2507.00898)|**[link](https://github.com/zifuwan/ONLY)**|
+|**2025-07-01**|**GaussianVLM: Scene-centric 3D Vision-Language Models using Language-aligned Gaussian Splats for Embodied Reasoning and Beyond**|机构待确认|[2507.00886](http://arxiv.org/abs/2507.00886)|null|
+|**2025-07-01**|**UPRE: Zero-Shot Domain Adaptation for Object Detection via Unified Prompt and Representation Enhancement**|机构待确认|[2507.00721](http://arxiv.org/abs/2507.00721)|**[link](https://github.com/AMAP-ML/UPRE)**|
+|**2025-07-01**|**Contrasting Cognitive Styles in Vision-Language Models: Holistic Attention in Japanese Versus Analytical Focus in English**|机构待确认|[2507.00700](http://arxiv.org/abs/2507.00700)|null|
+|**2025-07-01**|**Context-Aware Academic Emotion Dataset and Benchmark**|机构待确认|[2507.00586](http://arxiv.org/abs/2507.00586)|null|
+|**2025-07-01**|**Not All Attention Heads Are What You Need: Refining CLIP's Image Representation with Attention Ablation**|机构待确认|[2507.00537](http://arxiv.org/abs/2507.00537)|null|
+|**2025-07-01**|**Box-QAymo: Box-Referring VQA Dataset for Autonomous Driving**|机构待确认|[2507.00525](http://arxiv.org/abs/2507.00525)|null|
+|**2025-06-30**|**EXPERT: An Explainable Image Captioning Evaluation Metric with Structured Explanations**|机构待确认|[2506.24016](http://arxiv.org/abs/2506.24016)|**[link](https://github.com/hjkim811/EXPERT)**|
+|**2025-06-30**|**The Illusion of Progress? A Critical Look at Test-Time Adaptation for Vision-Language Models**|机构待确认|[2506.24000](http://arxiv.org/abs/2506.24000)|**[link](https://github.com/TomSheng21/tta-vlm)**|
+|**2025-06-30**|**GroundingDINO-US-SAM: Text-Prompted Multi-Organ Segmentation in Ultrasound with LoRA-Tuned Vision-Language Models**|机构待确认|[2506.23903](http://arxiv.org/abs/2506.23903)|null|
+|**2025-06-30**|**A Closer Look at Conditional Prompt Tuning for Vision-Language Models**|机构待确认|[2506.23856](http://arxiv.org/abs/2506.23856)|**[link](https://github.com/Koorye/CaPT)**|
 |**2025-06-30**|**Interpretable Zero-Shot Learning with Locally-Aligned Vision-Language Model**|机构待确认|[2506.23822](http://arxiv.org/abs/2506.23822)|**[link](https://github.com/shiming-chen/LaZSL)**|
 |**2025-06-30**|**Visual Textualization for Image Prompted Object Detection**|机构待确认|[2506.23785](http://arxiv.org/abs/2506.23785)|**[link](https://github.com/WitGotFlg/VisTex-OVLM)**|
 |**2025-06-30**|**PAC Bench: Do Foundation Models Understand Prerequisites for Executing Manipulation Policies?**|机构待确认|[2506.23725](http://arxiv.org/abs/2506.23725)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-26**|**Global and Local Entailment Learning for Natural World Imagery**|机构待确认|[2506.21476](http://arxiv.org/abs/2506.21476)|null|
 |**2025-06-26**|**Spatial Mental Modeling from Limited Views**|机构待确认|[2506.21458](http://arxiv.org/abs/2506.21458)|null|
 |**2025-06-27**|**ShotBench: Expert-Level Cinematic Understanding in Vision-Language Models**|机构待确认|[2506.21356](http://arxiv.org/abs/2506.21356)|null|
-|**2025-06-26**|**LLaVA-Pose: Enhancing Human Pose and Action Understanding via Keypoint-Integrated Instruction Tuning**|机构待确认|[2506.21317](http://arxiv.org/abs/2506.21317)|**[link](https://github.com/Ody-trek/LLaVA-Pose)**|
-|**2025-06-26**|**DrishtiKon: Multi-Granular Visual Grounding for Text-Rich Document Images**|机构待确认|[2506.21316](http://arxiv.org/abs/2506.21316)|null|
-|**2025-06-26**|**World-aware Planning Narratives Enhance Large Vision-Language Model Planner**|机构待确认|[2506.21230](http://arxiv.org/abs/2506.21230)|null|
-|**2025-06-26**|**Personalized Federated Learning via Dual-Prompt Optimization and Cross Fusion**|机构待确认|[2506.21144](http://arxiv.org/abs/2506.21144)|null|
-|**2025-06-26**|**V2X-REALM: Vision-Language Model-Based Robust End-to-End Cooperative Autonomous Driving with Adaptive Long-Tail Modeling**|机构待确认|[2506.21041](http://arxiv.org/abs/2506.21041)|null|
-|**2025-06-26**|**Multimodal Prompt Alignment for Facial Expression Recognition**|机构待确认|[2506.21017](http://arxiv.org/abs/2506.21017)|null|
-|**2025-06-26**|**Style-Aligned Image Composition for Robust Detection of Abnormal Cells in Cytopathology**|机构待确认|[2506.21001](http://arxiv.org/abs/2506.21001)|**[link](https://github.com/Joey-Qi/SAIC)**|
-|**2025-06-26**|**TSDASeg: A Two-Stage Model with Direct Alignment for Interactive Point Cloud Segmentation**|机构待确认|[2506.20991](http://arxiv.org/abs/2506.20991)|null|
-|**2025-06-26**|**SharpZO: Hybrid Sharpness-Aware Vision Language Model Prompt Tuning via Forward-Only Passes**|机构待确认|[2506.20990](http://arxiv.org/abs/2506.20990)|null|
-|**2025-06-26**|**Parallels Between VLA Model Post-Training and Human Motor Learning: Progress, Challenges, and Trends**|机构待确认|[2506.20966](http://arxiv.org/abs/2506.20966)|**[link](https://github.com/AoqunJin/Awesome-VLA-Post-Training)**|
-|**2025-06-26**|**E-FreeM2: Efficient Training-Free Multi-Scale and Cross-Modal News Verification via MLLMs**|机构待确认|[2506.20944](http://arxiv.org/abs/2506.20944)|null|
-|**2025-06-25**|**Leveraging Vision-Language Models to Select Trustworthy Super-Resolution Samples Generated by Diffusion Models**|机构待确认|[2506.20832](http://arxiv.org/abs/2506.20832)|null|
-|**2025-06-25**|**How do Foundation Models Compare to Skeleton-Based Approaches for Gesture Recognition in Human-Robot Interaction?**|机构待确认|[2506.20795](http://arxiv.org/abs/2506.20795)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>

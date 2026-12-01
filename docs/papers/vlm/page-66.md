@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 66 / 131 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 66 / 131 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-04**|**Decoding the Pulse of Reasoning VLMs in Multi-Image Understanding Tasks**|机构待确认|[2603.04676](http://arxiv.org/abs/2603.04676)|null|
+|**2026-03-04**|**Using Vision + Language Models to Predict Item Difficulty**|机构待确认|[2603.04670](http://arxiv.org/abs/2603.04670)|null|
+|**2026-03-04**|**TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning**|机构待确认|[2603.04380](http://arxiv.org/abs/2603.04380)|null|
+|**2026-03-04**|**Scalable Evaluation of the Realism of Synthetic Environmental Augmentations in Images**|机构待确认|[2603.04325](http://arxiv.org/abs/2603.04325)|null|
+|**2026-03-04**|**Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild**|机构待确认|[2603.04205](http://arxiv.org/abs/2603.04205)|null|
+|**2026-03-04**|**When Visual Evidence is Ambiguous: Pareidolia as a Diagnostic Probe for Vision Models**|机构待确认|[2603.03989](http://arxiv.org/abs/2603.03989)|null|
+|**2026-03-04**|**Lightweight Visual Reasoning for Socially-Aware Robots**|机构待确认|[2603.03942](http://arxiv.org/abs/2603.03942)|**[link](https://github.com/alessioGalatolo/VLM-Reasoning-for-Robotics)**|
+|**2026-03-04**|**DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models**|机构待确认|[2603.03857](http://arxiv.org/abs/2603.03857)|null|
+|**2026-03-03**|**Logit-Level Uncertainty Quantification in Vision-Language Models for Histopathology Image Analysis**|机构待确认|[2603.03527](http://arxiv.org/abs/2603.03527)|null|
+|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|机构待确认|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
+|**2026-03-03**|**Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping**|机构待确认|[2603.03278](http://arxiv.org/abs/2603.03278)|**[link](https://tether-research.github.io)**|
+|**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|机构待确认|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
+|**2026-03-03**|**TagaVLM: Topology-Aware Global Action Reasoning for Vision-Language Navigation**|机构待确认|[2603.02972](http://arxiv.org/abs/2603.02972)|null|
 |**2026-03-03**|**Semi-Supervised Few-Shot Adaptation of Vision-Language Models**|机构待确认|[2603.02959](http://arxiv.org/abs/2603.02959)|**[link](https://github.com/jusiro/SS-Text-U)**|
 |**2026-03-03**|**Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models**|机构待确认|[2603.02872](http://arxiv.org/abs/2603.02872)|**[link](https://github.com/EIT-NLP/StreamingLLM/tree/main/TaYS)**|
 |**2026-03-03**|**Nodes Are Early, Edges Are Late: Probing Diagram Representations in Large Vision-Language Models**|机构待确认|[2603.02865](http://arxiv.org/abs/2603.02865)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-01**|**Monocular 3D Object Position Estimation with VLMs for Human-Robot Interaction**|机构待确认|[2603.01224](http://arxiv.org/abs/2603.01224)|null|
 |**2026-03-01**|**TC-SSA: Token Compression via Semantic Slot Aggregation for Gigapixel Pathology Reasoning**|机构待确认|[2603.01143](http://arxiv.org/abs/2603.01143)|null|
 |**2026-02-27**|**Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification**|机构待确认|[2602.24111](http://arxiv.org/abs/2602.24111)|null|
-|**2026-02-27**|**Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization**|机构待确认|[2602.24059](http://arxiv.org/abs/2602.24059)|null|
-|**2026-02-27**|**GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models**|机构待确认|[2602.24027](http://arxiv.org/abs/2602.24027)|null|
-|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|机构待确认|[2602.24014](http://arxiv.org/abs/2602.24014)|null|
-|**2026-02-27**|**CC-VQA: Conflict- and Correlation-Aware Method for Mitigating Knowledge Conflict in Knowledge-Based Visual Question Answering**|机构待确认|[2602.23952](http://arxiv.org/abs/2602.23952)|**[link](https://github.com/cqu-student/CC-VQA)**|
-|**2026-02-27**|**Open-Vocabulary Semantic Segmentation in Remote Sensing via Hierarchical Attention Masking and Model Composition**|机构待确认|[2602.23869](http://arxiv.org/abs/2602.23869)|null|
-|**2026-02-27**|**Human-Centered Multimodal Fusion for Sexism Detection in Memes with Eye-Tracking, Heart Rate, and EEG Signals**|机构待确认|[2602.23862](http://arxiv.org/abs/2602.23862)|null|
-|**2026-02-27**|**Footprint-Guided Exemplar-Free Continual Histopathology Report Generation**|机构待确认|[2602.23817](http://arxiv.org/abs/2602.23817)|null|
-|**2026-02-27**|**See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent**|机构待确认|[2602.23806](http://arxiv.org/abs/2602.23806)|null|
-|**2026-02-27**|**Shape vs. Context: Examining Human--AI Gaps in Ambiguous Japanese Character Recognition**|机构待确认|[2602.23746](http://arxiv.org/abs/2602.23746)|null|
-|**2026-02-27**|**Suppressing Prior-Comparison Hallucinations in Radiology Report Generation via Semantically Decoupled Latent Steering**|机构待确认|[2602.23676](http://arxiv.org/abs/2602.23676)|null|
-|**2026-02-27**|**ProtoDCS: Towards Robust and Efficient Open-Set Test-Time Adaptation for Vision-Language Models**|机构待确认|[2602.23653](http://arxiv.org/abs/2602.23653)|**[link](https://github.com/O-YangF/ProtoDCS)**|
-|**2026-02-27**|**3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection**|机构待确认|[2602.23652](http://arxiv.org/abs/2602.23652)|**[link](https://github.com/RomantiDr/MedMAP)**|
-|**2026-02-27**|**Pseudo Contrastive Learning for Diagram Comprehension in Multimodal Models**|机构待确认|[2602.23589](http://arxiv.org/abs/2602.23589)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 66 / 131 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 66 / 131 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>

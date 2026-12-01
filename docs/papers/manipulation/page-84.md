@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 84 / 84 页 · 显示 4151–4187 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 84 / 84 页 · 显示 4151–4193 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -30,6 +30,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|机构待确认|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
+|**2025-04-09**|**Digital Gene: Learning about the Physical World through Analytic Concepts**|机构待确认|[2504.04170](http://arxiv.org/abs/2504.04170)|null|
+|**2025-04-04**|**Dexterous Manipulation through Imitation Learning: A Survey**|机构待确认|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
+|**2025-04-04**|**GraphSeg: Segmented 3D Representations via Graph Edge Addition and Contraction**|机构待确认|[2504.03129](http://arxiv.org/abs/2504.03129)|**[link](https://github.com/tomtang502/graphseg.git)**|
+|**2025-04-03**|**Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets**|机构待确认|[2504.02792](http://arxiv.org/abs/2504.02792)|null|
+|**2025-04-03**|**Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision**|机构待确认|[2504.02477](http://arxiv.org/abs/2504.02477)|**[link](https://github.com/Xiaofeng-Han-Res/MF-RV)**|
 |**2025-04-02**|**RoboAct-CLIP: Video-Driven Pre-training of Atomic Action Understanding for Robotics**|机构待确认|[2504.02069](http://arxiv.org/abs/2504.02069)|null|
 |**2025-04-02**|**Slot-Level Robotic Placement via Visual Imitation from Single Human Video**|机构待确认|[2504.01959](http://arxiv.org/abs/2504.01959)|null|
 |**2025-04-02**|**Learning with Imperfect Models: When Multi-step Prediction Mitigates Compounding Error**|机构待确认|[2504.01766](http://arxiv.org/abs/2504.01766)|null|
@@ -70,7 +76,7 @@ generated_by: robotics-arxiv-pagination
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 84 / 84 页 · 显示 4151–4187 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 84 / 84 页 · 显示 4151–4193 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>

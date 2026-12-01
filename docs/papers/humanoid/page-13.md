@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|机构待确认|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|机构待确认|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
+|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|机构待确认|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
 |**2025-11-15**|**Learning Adaptive Neural Teleoperation for Humanoid Robots: From Inverse Kinematics to End-to-End Control**|机构待确认|[2511.12390](http://arxiv.org/abs/2511.12390)|null|
 |**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|机构待确认|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
 |**2025-11-13**|**DecARt Leg: Design and Evaluation of a Novel Humanoid Robot Leg with Decoupled Actuation for Agile Locomotion**|机构待确认|[2511.10021](http://arxiv.org/abs/2511.10021)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-09**|**Reliability of Single-Level Equality-Constrained Inverse Optimal Control**|机构待确认|[2510.08406](http://arxiv.org/abs/2510.08406)|null|
 |**2025-10-15**|**Towards Proprioception-Aware Embodied Planning for Dual-Arm Humanoid Robots**|机构待确认|[2510.07882](http://arxiv.org/abs/2510.07882)|null|
 |**2025-10-10**|**DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction**|机构待确认|[2510.07152](http://arxiv.org/abs/2510.07152)|null|
-|**2025-10-07**|**A Co-Design Framework for Energy-Aware Monoped Jumping with Detailed Actuator Modeling**|机构待确认|[2510.05923](http://arxiv.org/abs/2510.05923)|null|
-|**2025-10-06**|**Walking, Rolling, and Beyond: First-Principles and RL Locomotion on a TARS-Inspired Robot**|机构待确认|[2510.05001](http://arxiv.org/abs/2510.05001)|null|
-|**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|机构待确认|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

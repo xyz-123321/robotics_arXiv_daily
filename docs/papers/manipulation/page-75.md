@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 75 / 84 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 75 / 84 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-02**|**World-aware Planning Narratives Enhance Large Vision-Language Model Planner**|机构待确认|[2506.21230](http://arxiv.org/abs/2506.21230)|null|
+|**2025-06-26**|**UAIbot: Beginner-friendly web-based simulator for interactive robotics learning and research**|机构待确认|[2506.21178](http://arxiv.org/abs/2506.21178)|null|
+|**2025-06-26**|**Knowledge-Driven Imitation Learning: Enabling Generalization Across Diverse Conditions**|机构待确认|[2506.21057](http://arxiv.org/abs/2506.21057)|null|
+|**2025-06-26**|**Parallels Between VLA Model Post-Training and Human Motor Learning: Progress, Challenges, and Trends**|机构待确认|[2506.20966](http://arxiv.org/abs/2506.20966)|**[link](https://github.com/AoqunJin/Awesome-VLA-Post-Training)**|
+|**2025-06-25**|**Learning-Based Distance Estimation for 360° Single-Sensor Setups**|机构待确认|[2506.20586](http://arxiv.org/abs/2506.20586)|null|
+|**2025-06-25**|**Learn to Position -- A Novel Meta Method for Robotic Positioning**|机构待确认|[2506.20445](http://arxiv.org/abs/2506.20445)|null|
 |**2025-06-25**|**Beyond-Expert Performance with Limited Demonstrations: Efficient Imitation Learning with Double Exploration**|机构待确认|[2506.20307](http://arxiv.org/abs/2506.20307)|null|
 |**2025-06-24**|**Unified Vision-Language-Action Model**|机构待确认|[2506.19850](http://arxiv.org/abs/2506.19850)|null|
 |**2025-06-24**|**T-Rex: Task-Adaptive Spatial Representation Extraction for Robotic Manipulation with Vision-Language Models**|机构待确认|[2506.19498](http://arxiv.org/abs/2506.19498)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-17**|**SENIOR: Efficient Query Selection and Preference-Guided Exploration in Preference-based Reinforcement Learning**|机构待确认|[2506.14648](http://arxiv.org/abs/2506.14648)|null|
 |**2025-06-17**|**Latent Action Diffusion for Cross-Embodiment Manipulation**|机构待确认|[2506.14608](http://arxiv.org/abs/2506.14608)|**[link](https://mimicrobotics.github.io/lad/)**|
 |**2025-06-19**|**ClutterDexGrasp: A Sim-to-Real System for General Dexterous Grasping in Cluttered Scenes**|机构待确认|[2506.14317](http://arxiv.org/abs/2506.14317)|null|
-|**2025-06-17**|**Steering Robots with Inference-Time Interactions**|机构待确认|[2506.14287](http://arxiv.org/abs/2506.14287)|null|
-|**2025-06-17**|**AMPLIFY: Actionless Motion Priors for Robot Learning from Videos**|机构待确认|[2506.14198](http://arxiv.org/abs/2506.14198)|null|
-|**2025-06-17**|**Non-Overlap-Aware Egocentric Pose Estimation for Collaborative Perception in Connected Autonomy**|机构待确认|[2506.14180](http://arxiv.org/abs/2506.14180)|null|
-|**2025-06-17**|**GAF: Gaussian Action Field as a Dvnamic World Model for Robotic Mlanipulation**|机构待确认|[2506.14135](http://arxiv.org/abs/2506.14135)|**[link](https://ChaiYing1.github.io/projects/GAF/)**|
-|**2025-06-16**|**ATK: Automatic Task-driven Keypoint Selection for Robust Policy Learning**|机构待确认|[2506.13867](http://arxiv.org/abs/2506.13867)|null|
-|**2025-06-16**|**Touch begins where vision ends: Generalizable policies for contact-rich manipulation**|机构待确认|[2506.13762](http://arxiv.org/abs/2506.13762)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 75 / 84 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 75 / 84 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>

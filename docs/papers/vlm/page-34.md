@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-20**|**Learning to Detect Cross-Modal Negation: An Analysis of Latent Representations and an Attention-Based Solution**|机构待确认|[2607.17712](http://arxiv.org/abs/2607.17712)|**[link](https://ieeexplore.ieee.org/abstract/document/11527861)**|
+|**2026-07-20**|**Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation**|机构待确认|[2607.17693](http://arxiv.org/abs/2607.17693)|null|
+|**2026-07-20**|**LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation**|机构待确认|[2607.17653](http://arxiv.org/abs/2607.17653)|**[link](https://github.com/iamjingli/LFM)**|
+|**2026-07-20**|**Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation**|机构待确认|[2607.17499](http://arxiv.org/abs/2607.17499)|null|
+|**2026-07-19**|**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**|机构待确认|[2607.17323](http://arxiv.org/abs/2607.17323)|null|
+|**2026-07-19**|**LenGuard-GPC: Length Guarding with Guided-Prompt Consistency for Spatial Reasoning Reinforce Learning**|机构待确认|[2607.17243](http://arxiv.org/abs/2607.17243)|null|
+|**2026-07-19**|**Searching for Task-Specific Vision Paths: Evolutionary Block Pruning Across Vision-Language Models**|机构待确认|[2607.17052](http://arxiv.org/abs/2607.17052)|**[link](https://github.com/TarunTomar122/vision-pathways)**|
+|**2026-07-19**|**EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding**|机构待确认|[2607.17050](http://arxiv.org/abs/2607.17050)|**[link](https://github.com/Yyhhh6/EvoGUI)**|
+|**2026-07-18**|**G2-Nav: Grounded and Guarded Vision-Language Costmaps for Robot Social Navigation**|机构待确认|[2607.16956](http://arxiv.org/abs/2607.16956)|**[link](https://github.com/centiLinda/G2-Nav)**|
+|**2026-07-18**|**Look Clearly Before Answering: Mitigating Hallucinations in LVLMs via Saliency-Driven Perceptual Realignment**|机构待确认|[2607.16841](http://arxiv.org/abs/2607.16841)|**[link](https://github.com/PengSyuChen/SDPR}{)**|
+|**2026-07-18**|**FUSAR-R1: A Large-Scale Reasoning Model for Intelligent Interpretation of SAR Images**|机构待确认|[2607.16819](http://arxiv.org/abs/2607.16819)|null|
+|**2026-07-17**|**Vision-Language Assistant for Emotional Reactions to Risky Driving**|机构待确认|[2607.16181](http://arxiv.org/abs/2607.16181)|null|
+|**2026-07-17**|**Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs**|机构待确认|[2607.16105](http://arxiv.org/abs/2607.16105)|null|
 |**2026-07-17**|**How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA**|机构待确认|[2607.16094](http://arxiv.org/abs/2607.16094)|null|
 |**2026-07-17**|**More with Less: a Large Scale Remote Sensing VLM with a Simple Recipe**|机构待确认|[2607.15942](http://arxiv.org/abs/2607.15942)|**[link](https://github.com/insait-institute/MLRS)**|
 |**2026-07-17**|**Von Mises-Fisher Mixture Model with Dynamic Shrinkage for Realistic Test-Time Transduction**|机构待确认|[2607.15851](http://arxiv.org/abs/2607.15851)|**[link](https://github.com/walawalagoose/MOON)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-07-15**|**Joint On-and-Off Policy Learning for Vision-and-Language Navigation**|机构待确认|[2607.13461](http://arxiv.org/abs/2607.13461)|null|
 |**2026-07-15**|**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**|机构待确认|[2607.13429](http://arxiv.org/abs/2607.13429)|**[link](https://github.com/dwipddalal/Anchor-Align)**|
 |**2026-07-15**|**Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models**|机构待确认|[2607.13395](http://arxiv.org/abs/2607.13395)|null|
-|**2026-07-14**|**Cost-Optimal Foundation Model Deployment Portfolio for Transportation Management**|机构待确认|[2607.13239](http://arxiv.org/abs/2607.13239)|null|
-|**2026-07-14**|**How You Ask Shapes What You Get: Auditing Breast-Cancer Misinformation in TikTok Search**|机构待确认|[2607.13147](http://arxiv.org/abs/2607.13147)|null|
-|**2026-07-15**|**Breaking Déjà Vu: Independent Auditing of Visual Place Recognition through Vision-Language Reasoning**|机构待确认|[2607.12818](http://arxiv.org/abs/2607.12818)|null|
-|**2026-07-14**|**Visual Access Boundaries in Vision-Language Model Reasoning**|机构待确认|[2607.12815](http://arxiv.org/abs/2607.12815)|null|
-|**2026-07-14**|**CoRe: A Comprehensive Framework for Cross-Image Comparative Reasoning in Vision-Language Models**|机构待确认|[2607.12786](http://arxiv.org/abs/2607.12786)|null|
-|**2026-07-14**|**VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression**|机构待确认|[2607.12756](http://arxiv.org/abs/2607.12756)|**[link](https://github.com/Zyvpeng/VisCo}{)**|
-|**2026-07-14**|**MaxSAT-Based Feedback for Guiding Vision-Language Models in Sudoku**|机构待确认|[2607.12711](http://arxiv.org/abs/2607.12711)|null|
-|**2026-07-14**|**A Learning-Rate-Gated Failure of GRPO in a Small Language and Vision-Language Model Web Agent: A Controlled Null and Its Mechanism**|机构待确认|[2607.12640](http://arxiv.org/abs/2607.12640)|null|
-|**2026-07-14**|**Gaussian Mixture Modeling for Event-Aware Visual Allocation in Long Video Understanding**|机构待确认|[2607.12557](http://arxiv.org/abs/2607.12557)|null|
-|**2026-07-14**|**MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning**|机构待确认|[2607.12418](http://arxiv.org/abs/2607.12418)|null|
-|**2026-07-14**|**DM-KG: A Novel Method for Boosting Spatial Cognition of Vision-Language Models in Street View Imagery**|机构待确认|[2607.12319](http://arxiv.org/abs/2607.12319)|null|
-|**2026-07-14**|**Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks**|机构待确认|[2607.12278](http://arxiv.org/abs/2607.12278)|null|
-|**2026-07-13**|**The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning**|机构待确认|[2607.12177](http://arxiv.org/abs/2607.12177)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

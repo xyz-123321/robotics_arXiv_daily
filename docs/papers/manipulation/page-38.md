@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 38 / 84 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 38 / 84 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-21**|**Wrench-Aware Admittance Control for Unknown-Payload Manipulation**|机构待确认|[2604.19469](http://arxiv.org/abs/2604.19469)|null|
+|**2026-04-21**|**RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation**|机构待确认|[2604.19092](http://arxiv.org/abs/2604.19092)|null|
+|**2026-04-21**|**Accelerating trajectory optimization with Sobolev-trained diffusion policies**|机构待确认|[2604.19011](http://arxiv.org/abs/2604.19011)|null|
+|**2026-04-21**|**Gated Memory Policy**|机构待确认|[2604.18933](http://arxiv.org/abs/2604.18933)|null|
+|**2026-04-20**|**Task-Adaptive Admittance Control for Human-Quadrotor Cooperative Load Transportation with Dynamic Cable-Length Regulation**|机构待确认|[2604.18905](http://arxiv.org/abs/2604.18905)|null|
+|**2026-04-21**|**MultiWorld: Scalable Multi-Agent Multi-View Video World Models**|机构待确认|[2604.18564](http://arxiv.org/abs/2604.18564)|null|
 |**2026-04-20**|**Real-Time Algorithms for Model Predictive Control of Hybrid Dynamical Systems**|机构待确认|[2604.18432](http://arxiv.org/abs/2604.18432)|**[link](https://github.com/nosnoc/nosnoc)**|
 |**2026-04-20**|**COFFAIL: A Dataset of Successful and Anomalous Robot Skill Executions in the Context of Coffee Preparation**|机构待确认|[2604.18236](http://arxiv.org/abs/2604.18236)|null|
 |**2026-04-20**|**Can Explicit Physical Feasibility Benefit VLA Learning? An Empirical Study**|机构待确认|[2604.17896](http://arxiv.org/abs/2604.17896)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-13**|**ScoRe-Flow: Complete Distributional Control via Score-Based Reinforcement Learning for Flow Matching**|机构待确认|[2604.10962](http://arxiv.org/abs/2604.10962)|null|
 |**2026-04-12**|**LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment**|机构待确认|[2604.10677](http://arxiv.org/abs/2604.10677)|null|
 |**2026-04-12**|**OmniUMI: Towards Physically Grounded Robot Learning via Human-Aligned Multimodal Interaction**|机构待确认|[2604.10647](http://arxiv.org/abs/2604.10647)|null|
-|**2026-04-12**|**AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Afford Correspondence**|机构待确认|[2604.10579](http://arxiv.org/abs/2604.10579)|null|
-|**2026-04-14**|**AnySlot: Goal-Conditioned Vision-Language-Action Policies for Zero-Shot Slot-Level Placement**|机构待确认|[2604.10432](http://arxiv.org/abs/2604.10432)|null|
-|**2026-04-11**|**Device-Conditioned Neural Architecture Search for Efficient Robotic Manipulation**|机构待确认|[2604.10170](http://arxiv.org/abs/2604.10170)|null|
-|**2026-04-11**|**MoRI: Mixture of RL and IL Experts for Long-Horizon Manipulation Tasks**|机构待确认|[2604.10165](http://arxiv.org/abs/2604.10165)|null|
-|**2026-04-11**|**Vision-Language-Action Model, Robustness, Multi-modal Learning, Robot Manipulation**|机构待确认|[2604.10055](http://arxiv.org/abs/2604.10055)|null|
-|**2026-04-10**|**Text-Guided 6D Object Pose Rearrangement via Closed-Loop VLM Agents**|机构待确认|[2604.09781](http://arxiv.org/abs/2604.09781)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 38 / 84 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 38 / 84 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

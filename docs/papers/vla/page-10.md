@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 10 / 51 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 10 / 51 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-21**|**From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation**|机构待确认|[2610.29560](http://arxiv.org/abs/2610.29560)|null|
+|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|机构待确认|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
+|**2026-10-22**|**NavBind: Diagnosing Instruction-Action Binding at Route Forks in Navigation VLAs**|机构待确认|[2610.29203](http://arxiv.org/abs/2610.29203)|null|
+|**2026-10-21**|**SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training**|机构待确认|[2610.29161](http://arxiv.org/abs/2610.29161)|null|
+|**2026-10-20**|**Real2Sem2Real: 3D Semantic Augmentations for Robot Learning from a Single Human RGB Demonstration**|机构待确认|[2610.28880](http://arxiv.org/abs/2610.28880)|**[link](https://real2sem2real.github.io/)**|
+|**2026-10-20**|**Perceives but Doesn't Brake: A Perception-Action Binding Gap in Reasoning Driving VLAs**|机构待确认|[2610.28184](http://arxiv.org/abs/2610.28184)|null|
+|**2026-10-20**|**Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models**|机构待确认|[2610.28166](http://arxiv.org/abs/2610.28166)|null|
 |**2026-10-20**|**FIT-MAC: A Closed-Loop Multi-Agent Framework for Robust Vision-Language-Action Models**|机构待确认|[2610.28109](http://arxiv.org/abs/2610.28109)|null|
 |**2026-10-20**|**PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations**|机构待确认|[2610.28019](http://arxiv.org/abs/2610.28019)|null|
 |**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|机构待确认|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-13**|**EmbodiedEvo: Self-improving Coding Agents for Physical Intelligence**|机构待确认|[2610.18867](http://arxiv.org/abs/2610.18867)|null|
 |**2026-10-13**|**Interaction Latents as Actions for Contact-Rich Manipulation**|机构待确认|[2610.18855](http://arxiv.org/abs/2610.18855)|null|
 |**2026-10-13**|**LIBERO-RIG: A Hardware-Setup Robustness Benchmark for Vision-Language-Action Models**|机构待确认|[2610.18843](http://arxiv.org/abs/2610.18843)|null|
-|**2026-10-13**|**SEAR: Self-Evolving Agentic Robotics**|机构待确认|[2610.18792](http://arxiv.org/abs/2610.18792)|null|
-|**2026-10-13**|**EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning**|机构待确认|[2610.18790](http://arxiv.org/abs/2610.18790)|null|
-|**2026-10-13**|**GreenWAM: A World Foundation Model for Robotics**|机构待确认|[2610.18774](http://arxiv.org/abs/2610.18774)|**[link](https://greenvla.github.io/GreenWAM)**|
-|**2026-10-13**|**ForkCast: Predictive Recovery for Vision-Language-Action Policies via Counterfactual Futures**|机构待确认|[2610.18650](http://arxiv.org/abs/2610.18650)|null|
-|**2026-10-13**|**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**|机构待确认|[2610.18568](http://arxiv.org/abs/2610.18568)|null|
-|**2026-10-13**|**Benchmarking Interaction-Oriented Aerial Mobility across Heterogeneous Environments**|机构待确认|[2610.18381](http://arxiv.org/abs/2610.18381)|null|
-|**2026-10-13**|**TRACE: Efficient Transfer Learning for Neural Whole-Body Control Across Humanoid Embodiments**|机构待确认|[2610.17999](http://arxiv.org/abs/2610.17999)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 10 / 51 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 10 / 51 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

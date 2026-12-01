@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-07**|**Reading Between the Pixels: An Inscriptive Jailbreak Attack on Text-to-Image Models**|机构待确认|[2604.05853](http://arxiv.org/abs/2604.05853)|null|
+|**2026-04-07**|**Vision-Guided Iterative Refinement for Frontend Code Generation**|机构待确认|[2604.05839](http://arxiv.org/abs/2604.05839)|null|
+|**2026-04-07**|**WikiSeeker: Rethinking the Role of Vision-Language Models in Knowledge-Based Visual Question Answering**|机构待确认|[2604.05818](http://arxiv.org/abs/2604.05818)|**[link](https://github.com/zhuyjan/WikiSeeker)**|
+|**2026-04-07**|**Beyond the Beep: Scalable Collision Anticipation and Real-Time Explainability with BADAS-2.0**|机构待确认|[2604.05767](http://arxiv.org/abs/2604.05767)|null|
+|**2026-04-07**|**MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models**|机构待确认|[2604.05738](http://arxiv.org/abs/2604.05738)|null|
+|**2026-04-07**|**T2T: Captioning Smartphone Activities Using Mobile Traffic**|机构待确认|[2604.05642](http://arxiv.org/abs/2604.05642)|null|
+|**2026-04-07**|**ID-Selection: Importance-Diversity Based Visual Token Selection for Efficient LVLM Inference**|机构待确认|[2604.05601](http://arxiv.org/abs/2604.05601)|null|
+|**2026-04-07**|**Efficient Inference for Large Vision-Language Models: Bottlenecks, Techniques, and Prospects**|机构待确认|[2604.05546](http://arxiv.org/abs/2604.05546)|**[link](https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference)**|
+|**2026-04-07**|**CrowdVLA: Embodied Vision-Language-Action Agents for Context-Aware Crowd Simulation**|机构待确认|[2604.05525](http://arxiv.org/abs/2604.05525)|null|
+|**2026-04-07**|**Benchmarking Vision-Language Models under Contradictory Virtual Content Attacks in Augmented Reality**|机构待确认|[2604.05510](http://arxiv.org/abs/2604.05510)|null|
+|**2026-04-07**|**Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models**|机构待确认|[2604.05497](http://arxiv.org/abs/2604.05497)|null|
+|**2026-04-07**|**Unifying VLM-Guided Flow Matching and Spectral Anomaly Detection for Interpretable Veterinary Diagnosis**|机构待确认|[2604.05482](http://arxiv.org/abs/2604.05482)|**[link](https://github.com/Pu-Wang-alt/Canine-pneumothorax)**|
+|**2026-04-07**|**Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction**|机构待确认|[2604.05477](http://arxiv.org/abs/2604.05477)|null|
 |**2026-04-07**|**A Synthetic Eye Movement Dataset for Script Reading Detection: Real Trajectory Replay on a 3D Simulator**|机构待确认|[2604.05475](http://arxiv.org/abs/2604.05475)|null|
 |**2026-04-07**|**UAVReason: A Unified, Large-Scale Benchmark for Multimodal Aerial Scene Reasoning and Generation**|机构待确认|[2604.05377](http://arxiv.org/abs/2604.05377)|null|
 |**2026-04-07**|**ExpressMM: Expressive Mobile Manipulation Behaviors in Human-Robot Interactions**|机构待确认|[2604.05320](http://arxiv.org/abs/2604.05320)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-04**|**Towards the AI Historian: Agentic Information Extraction from Primary Sources**|机构待确认|[2604.03553](http://arxiv.org/abs/2604.03553)|null|
 |**2026-04-03**|**Fine-tuning DeepSeek-OCR-2 for Molecular Structure Recognition**|机构待确认|[2604.03476](http://arxiv.org/abs/2604.03476)|null|
 |**2026-04-03**|**RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation**|机构待确认|[2604.03454](http://arxiv.org/abs/2604.03454)|null|
-|**2026-04-03**|**CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning**|机构待确认|[2604.03231](http://arxiv.org/abs/2604.03231)|null|
-|**2026-04-03**|**The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling**|机构待确认|[2604.03191](http://arxiv.org/abs/2604.03191)|null|
-|**2026-04-03**|**EffiMiniVLM: A Compact Dual-Encoder Regression Framework**|机构待确认|[2604.03172](http://arxiv.org/abs/2604.03172)|null|
-|**2026-04-03**|**Chart-RL: Policy Optimization Reinforcement Learning for Enhanced Visual Reasoning in Chart Question Answering with Vision Language Models**|机构待确认|[2604.03157](http://arxiv.org/abs/2604.03157)|null|
-|**2026-04-03**|**FSUNav: A Cerebrum-Cerebellum Architecture for Fast, Safe, and Universal Zero-Shot Goal-Oriented Navigation**|机构待确认|[2604.03139](http://arxiv.org/abs/2604.03139)|null|
-|**2026-04-03**|**Revealing Physical-World Semantic Vulnerabilities: Universal Adversarial Patches for Infrared Vision-Language Models**|机构待确认|[2604.03117](http://arxiv.org/abs/2604.03117)|**[link](https://github.com/dyx6663/UCGP)**|
-|**2026-04-03**|**QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection**|机构待确认|[2604.03040](http://arxiv.org/abs/2604.03040)|null|
-|**2026-04-03**|**Collaborative Multi-Mode Pruning for Vision-Language Models**|机构待确认|[2604.02956](http://arxiv.org/abs/2604.02956)|**[link](https://github.com/Wuzimeng/CoMP.git)**|
-|**2026-04-03**|**Toward an Artificial General Teacher: Procedural Geometry Data Generation and Visual Grounding with Vision-Language Models**|机构待确认|[2604.02893](http://arxiv.org/abs/2604.02893)|null|
-|**2026-04-03**|**InstructTable: Improving Table Structure Recognition Through Instructions**|机构待确认|[2604.02880](http://arxiv.org/abs/2604.02880)|null|
-|**2026-04-03**|**MMPhysVideo: Scaling Physical Plausibility in Video Generation via Joint Multimodal Modeling**|机构待确认|[2604.02817](http://arxiv.org/abs/2604.02817)|**[link](https://shubolin028.github.io/MMPhysVideo-Page)**|
-|**2026-04-03**|**Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision**|机构待确认|[2604.02812](http://arxiv.org/abs/2604.02812)|null|
-|**2026-04-03**|**PaveBench: A Versatile Benchmark for Pavement Distress Perception and Interactive Vision-Language Analysis**|机构待确认|[2604.02804](http://arxiv.org/abs/2604.02804)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

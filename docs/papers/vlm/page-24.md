@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 24 / 131 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 24 / 131 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|机构待确认|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
+|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|机构待确认|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
+|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|机构待确认|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
+|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|机构待确认|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
+|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|机构待确认|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
+|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|机构待确认|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
+|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|机构待确认|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
+|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|机构待确认|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
+|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|机构待确认|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
+|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|机构待确认|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
+|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|机构待确认|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
+|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|机构待确认|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
+|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|机构待确认|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
 |**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|机构待确认|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
 |**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|机构待确认|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
 |**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|机构待确认|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-24**|**Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search**|机构待确认|[2608.23503](http://arxiv.org/abs/2608.23503)|null|
 |**2026-08-24**|**What's the Catch? Evaluating Temporal Consistency in Vision-Language Models**|机构待确认|[2608.23474](http://arxiv.org/abs/2608.23474)|null|
 |**2026-08-24**|**OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation**|机构待确认|[2608.23354](http://arxiv.org/abs/2608.23354)|**[link](https://github.com/avanalperen/OptiSight-Python-Multimodal-CoT-for-Visual-Reasoning)**|
-|**2026-08-24**|**EviSafe: Evidence-Grounded Safety Evaluation for Vision-Language Models**|机构待确认|[2608.23313](http://arxiv.org/abs/2608.23313)|null|
-|**2026-08-24**|**Grounding Free-Form Instructions for Fashion Complementary Image Generation**|机构待确认|[2608.23302](http://arxiv.org/abs/2608.23302)|null|
-|**2026-08-24**|**E2S-Pruner: Progressive Two-Stage Evidence Fusion for Visual Token Pruning in Vision-Language Models**|机构待确认|[2608.23253](http://arxiv.org/abs/2608.23253)|**[link](https://github.com/taoyu-qian/E2S-Pruner.git)**|
-|**2026-08-24**|**Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines**|机构待确认|[2608.23176](http://arxiv.org/abs/2608.23176)|null|
-|**2026-08-24**|**CaRGo-T: Causal Reasoning Graph-of-Thought improves Multimodal Humor Comprehension**|机构待确认|[2608.23172](http://arxiv.org/abs/2608.23172)|**[link](https://github.com/abhi1nandy2/CaRGo-T)**|
-|**2026-08-24**|**An end-to-end-trained vision-language model for native-language prostate pathology report generation**|机构待确认|[2608.23143](http://arxiv.org/abs/2608.23143)|null|
-|**2026-08-24**|**Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?**|机构待确认|[2608.23074](http://arxiv.org/abs/2608.23074)|null|
-|**2026-08-24**|**Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia**|机构待确认|[2608.23065](http://arxiv.org/abs/2608.23065)|**[link](https://culturalmoment-benchmark.github.io/)**|
-|**2026-08-24**|**ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language Understanding**|机构待确认|[2608.22996](http://arxiv.org/abs/2608.22996)|**[link](https://github.com/baokou-fw2/ENCORE)**|
-|**2026-08-24**|**WADE: A Reasoning-Annotated Benchmark for Multi-Instance Floating-Waste Grounding with Compact Vision-Language Models**|机构待确认|[2608.22950](http://arxiv.org/abs/2608.22950)|null|
-|**2026-08-24**|**Knowing Isn't Always Saying: When Do Spatial Encodings Reach Answers in Vision-Language Models?**|机构待确认|[2608.22916](http://arxiv.org/abs/2608.22916)|null|
-|**2026-08-24**|**SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation**|机构待确认|[2608.22896](http://arxiv.org/abs/2608.22896)|null|
-|**2026-08-24**|**FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding**|机构待确认|[2608.22883](http://arxiv.org/abs/2608.22883)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 24 / 131 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 24 / 131 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>

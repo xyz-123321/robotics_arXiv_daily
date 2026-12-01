@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-03**|**Reasoning Riddles: How Explainability Reveals Cognitive Limits in Vision-Language Models**|机构待确认|[2510.02780](http://arxiv.org/abs/2510.02780)|null|
+|**2025-10-03**|**AdaRD-key: Adaptive Relevance-Diversity Keyframe Sampling for Long-form Video understanding**|机构待确认|[2510.02778](http://arxiv.org/abs/2510.02778)|**[link](https://github.com/Xian867/AdaRD-Key)**|
+|**2025-10-03**|**Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models**|机构待确认|[2510.02750](http://arxiv.org/abs/2510.02750)|null|
+|**2025-10-03**|**Team Xiaomi EV-AD VLA: Caption-Guided Retrieval System for Cross-Modal Drone Navigation -- Technical Report for IROS 2025 RoboSense Challenge Track 4**|机构待确认|[2510.02728](http://arxiv.org/abs/2510.02728)|null|
+|**2025-10-03**|**ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks**|机构待确认|[2510.02677](http://arxiv.org/abs/2510.02677)|**[link](https://arms-redteaming-agent.github.io)**|
+|**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|机构待确认|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
+|**2025-10-02**|**Multimodal Function Vectors for Spatial Relations**|机构待确认|[2510.02528](http://arxiv.org/abs/2510.02528)|null|
+|**2025-10-02**|**From Behavioral Performance to Internal Competence: Interpreting Vision-Language Models with VLM-Lens**|机构待确认|[2510.02292](http://arxiv.org/abs/2510.02292)|**[link](https://github.com/compling-wat/vlm-lens)**|
+|**2025-10-02**|**microCLIP: Unsupervised CLIP Adaptation via Coarse-Fine Token Fusion for Fine-Grained Image Classification**|机构待确认|[2510.02270](http://arxiv.org/abs/2510.02270)|**[link](https://github.com/sathiiii/microCLIP)**|
+|**2025-10-02**|**Say One Thing, Do Another? Diagnosing Reasoning-Execution Gaps in VLM-Powered Mobile-Use Agents**|机构待确认|[2510.02204](http://arxiv.org/abs/2510.02204)|null|
+|**2025-10-02**|**GeoPurify: A Data-Efficient Geometric Distillation Framework for Open-Vocabulary 3D Segmentation**|机构待确认|[2510.02186](http://arxiv.org/abs/2510.02186)|**[link](https://github.com/tj12323/GeoPurify)**|
+|**2025-10-02**|**Unlocking Vision-Language Models for Video Anomaly Detection via Fine-Grained Prompting**|机构待确认|[2510.02155](http://arxiv.org/abs/2510.02155)|null|
+|**2025-10-02**|**Nav-EE: Navigation-Guided Early Exiting for Efficient Vision-Language Models in Autonomous Driving**|机构待确认|[2510.01795](http://arxiv.org/abs/2510.01795)|null|
 |**2025-10-02**|**Accelerating Attention with Basis Decomposition**|机构待确认|[2510.01718](http://arxiv.org/abs/2510.01718)|**[link](https://github.com/abcbdf/basis-decomposition-official)**|
 |**2025-10-02**|**Contrastive Representation Regularization for Vision-Language-Action Models**|机构待确认|[2510.01711](http://arxiv.org/abs/2510.01711)|null|
 |**2025-10-02**|**VaPR -- Vision-language Preference alignment for Reasoning**|机构待确认|[2510.01700](http://arxiv.org/abs/2510.01700)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-29**|**TemMed-Bench: Evaluating Temporal Medical Image Reasoning in Vision-Language Models**|机构待确认|[2509.25143](http://arxiv.org/abs/2509.25143)|null|
 |**2025-09-29**|**Visual serial processing deficits explain divergences in human and VLM reasoning**|机构待确认|[2509.25142](http://arxiv.org/abs/2509.25142)|null|
 |**2025-09-29**|**GeoVLM-R1: Reinforcement Fine-Tuning for Improved Remote Sensing Reasoning**|机构待确认|[2509.25026](http://arxiv.org/abs/2509.25026)|**[link](https://mustansarfiaz.github.io/GeoVLM-R1/)**|
-|**2025-09-29**|**World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training**|机构待确认|[2509.24948](http://arxiv.org/abs/2509.24948)|**[link](https://github.com/amap-cvlab/world-env)**|
-|**2025-09-29**|**From Code to Action: Hierarchical Learning of Diffusion-VLM Policies**|机构待确认|[2509.24917](http://arxiv.org/abs/2509.24917)|null|
-|**2025-09-29**|**Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models**|机构待确认|[2509.24837](http://arxiv.org/abs/2509.24837)|null|
-|**2025-09-29**|**IA-VLA: Input Augmentation for Vision-Language-Action models in settings with semantically complex tasks**|机构待确认|[2509.24768](http://arxiv.org/abs/2509.24768)|null|
-|**2025-09-29**|**IWR-Bench: Can LVLMs reconstruct interactive webpage from a user interaction video?**|机构待确认|[2509.24709](http://arxiv.org/abs/2509.24709)|**[link](https://github.com/SIGMME/IWR-Bench)**|
-|**2025-09-29**|**Can you SPLICE it together? A Human Curated Benchmark for Probing Visual Reasoning in VLMs**|机构待确认|[2509.24640](http://arxiv.org/abs/2509.24640)|null|
-|**2025-09-30**|**Inducing Dyslexia in Vision Language Models**|机构待确认|[2509.24597](http://arxiv.org/abs/2509.24597)|null|
-|**2025-09-29**|**TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models**|机构待确认|[2509.24566](http://arxiv.org/abs/2509.24566)|null|
-|**2025-09-29**|**CORE-3D: Context-aware Open-vocabulary Retrieval by Embeddings in 3D**|机构待确认|[2509.24528](http://arxiv.org/abs/2509.24528)|null|
-|**2025-09-29**|**PhysiAgent: An Embodied Agent Framework in Physical World**|机构待确认|[2509.24524](http://arxiv.org/abs/2509.24524)|null|
-|**2025-09-29**|**GRPO-MA: Multi-Answer Generation in GRPO for Stable and Efficient Chain-of-Thought Training**|机构待确认|[2509.24494](http://arxiv.org/abs/2509.24494)|**[link](https://github.com/whcpumpkin/GRPO-MA)**|
-|**2025-09-29**|**Euclid's Gift: Enhancing Spatial Perception and Reasoning in Vision-Language Models via Geometric Surrogate Tasks**|机构待确认|[2509.24473](http://arxiv.org/abs/2509.24473)|null|
-|**2025-09-29**|**AXIS: Explainable Time Series Anomaly Detection with Large Language Models**|机构待确认|[2509.24378](http://arxiv.org/abs/2509.24378)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>

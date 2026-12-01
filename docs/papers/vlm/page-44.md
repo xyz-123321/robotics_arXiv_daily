@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-08**|**Failure-Aware Refinement of Vision-Language Model for Lithography Defect Detection**|机构待确认|[2606.08908](http://arxiv.org/abs/2606.08908)|null|
+|**2026-06-05**|**MemDreamer: Decoupling Perception and Reasoning for Long Video Understanding via Hierarchical Graph Memory and Agentic Retrieval Mechanism**|机构待确认|[2606.07512](http://arxiv.org/abs/2606.07512)|null|
+|**2026-06-05**|**TEVI: Text-Conditioned Editing of Visual Representations via Sparse Autoencoders for Improved Vision-Language Alignment**|机构待确认|[2606.07451](http://arxiv.org/abs/2606.07451)|**[link](https://github.com/neuroexplicit-saar/TEVI)**|
+|**2026-06-05**|**Defending Jailbreak Attacks on Large Language Models via Manifold Trajectory Kinetics**|机构待确认|[2606.07335](http://arxiv.org/abs/2606.07335)|**[link](https://github.com/Rookie143/mtk)**|
+|**2026-06-05**|**Textual Supervision Enhances Geospatial Representations in Vision-Language Models**|机构待确认|[2606.07172](http://arxiv.org/abs/2606.07172)|null|
+|**2026-06-05**|**TraRA: Trajectory-level Recognition Aggregation for Video Text Spotting in Urban Surveillance**|机构待确认|[2606.07161](http://arxiv.org/abs/2606.07161)|**[link](https://github.com/trid2912/TraRA)**|
+|**2026-06-05**|**GP-Adapter: Gaussian Process CLIP-Adapter for Few-Shot Out-of-Distribution Detection**|机构待确认|[2606.07102](http://arxiv.org/abs/2606.07102)|**[link](https://github.com/tms-byte/GP-Adapter)**|
+|**2026-06-05**|**Teaching the Way, Not the Answer: Privileged Tutoring Distillation for Multimodal Policy Optimization**|机构待确认|[2606.07000](http://arxiv.org/abs/2606.07000)|null|
+|**2026-06-05**|**SS-TPT: Stability and Suitability-Guided Test-Time Prompt Tuning for Adversarially Robust Vision-Language Models**|机构待确认|[2606.06943](http://arxiv.org/abs/2606.06943)|**[link](https://github.com/sunoh-kim/SS-TPT)**|
+|**2026-06-05**|**When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness**|机构待确认|[2606.06938](http://arxiv.org/abs/2606.06938)|**[link](https://github.com/sunoh-kim/MAC)**|
+|**2026-06-05**|**Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors**|机构待确认|[2606.06891](http://arxiv.org/abs/2606.06891)|**[link](https://stream3d-vlm.github.io/)**|
+|**2026-06-05**|**Diagnosing Visual Ignorance in Vision-Language Models**|机构待确认|[2606.06890](http://arxiv.org/abs/2606.06890)|null|
+|**2026-06-05**|**MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models**|机构待确认|[2606.06853](http://arxiv.org/abs/2606.06853)|null|
 |**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|机构待确认|[2606.06836](http://arxiv.org/abs/2606.06836)|null|
 |**2026-06-04**|**MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models**|机构待确认|[2606.06760](http://arxiv.org/abs/2606.06760)|null|
 |**2026-06-04**|**Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception**|机构待确认|[2606.06714](http://arxiv.org/abs/2606.06714)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-14**|**Can Visual Mamba Improve AI-Generated Image Detection? An In-Depth Investigation**|机构待确认|[2605.14799](http://arxiv.org/abs/2605.14799)|null|
 |**2026-05-14**|**EVA: Editing for Versatile Alignment against Jailbreaks**|机构待确认|[2605.14750](http://arxiv.org/abs/2605.14750)|null|
 |**2026-05-14**|**SceneFunRI: Reasoning the Invisible for Task-Driven Functional Object Localization**|机构待确认|[2605.14704](http://arxiv.org/abs/2605.14704)|null|
-|**2026-05-14**|**Do We Really Need External Tools to Mitigate Hallucinations? SIRA: Shared-Prefix Internal Reconstruction of Attribution**|机构待确认|[2605.14621](http://arxiv.org/abs/2605.14621)|null|
-|**2026-05-14**|**Mitigating Mask Prior Drift and Positional Attention Collapse in Large Diffusion Vision-Language Models**|机构待确认|[2605.14530](http://arxiv.org/abs/2605.14530)|null|
-|**2026-05-14**|**GeoVista: Visually Grounded Active Perception for Ultra-High-Resolution Remote Sensing Understanding**|机构待确认|[2605.14475](http://arxiv.org/abs/2605.14475)|**[link](https://github.com/ryan6073/GeoVista)**|
-|**2026-05-14**|**CoRDS: Coreset-based Representative and Diverse Selection for Streaming Video Understanding**|机构待确认|[2605.14310](http://arxiv.org/abs/2605.14310)|null|
-|**2026-05-14**|**ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition**|机构待确认|[2605.14309](http://arxiv.org/abs/2605.14309)|null|
-|**2026-05-14**|**To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model**|机构待确认|[2605.14291](http://arxiv.org/abs/2605.14291)|null|
-|**2026-05-13**|**CurveBench: A Benchmark for Exact Topological Reasoning over Nested Jordan Curves**|机构待确认|[2605.14068](http://arxiv.org/abs/2605.14068)|null|
-|**2026-05-13**|**Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning**|机构待确认|[2605.13835](http://arxiv.org/abs/2605.13835)|null|
-|**2026-05-13**|**Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context**|机构待确认|[2605.13831](http://arxiv.org/abs/2605.13831)|**[link](https://github.com/zhaowei-wang-nlp/MMProLong)**|
-|**2026-05-13**|**RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data**|机构待确认|[2605.13775](http://arxiv.org/abs/2605.13775)|null|
-|**2026-05-13**|**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**|机构待确认|[2605.13667](http://arxiv.org/abs/2605.13667)|**[link](https://github.com/markus0440/SceneGraphVLM.git)**|
-|**2026-05-13**|**ProjGuard: Safety Monitoring for Computer-Use Agents via Low-Dimensional Projections**|机构待确认|[2605.13631](http://arxiv.org/abs/2605.13631)|**[link](https://github.com/kebincontreras/ProjGuard)**|
-|**2026-05-13**|**GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models**|机构待确认|[2605.13375](http://arxiv.org/abs/2605.13375)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 75 / 131 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 75 / 131 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-27**|**Physics-Aware Novel-View Acoustic Synthesis with Vision-Language Priors and 3D Acoustic Environment Modeling**|机构待确认|[2601.19712](http://arxiv.org/abs/2601.19712)|**[link](https://physnvas.github.io/)**|
+|**2026-01-27**|**KeepLoRA: Continual Learning with Residual Gradient Adaptation**|机构待确认|[2601.19659](http://arxiv.org/abs/2601.19659)|**[link](https://github.com/MaolinLuo/KeepLoRA)**|
+|**2026-01-27**|**ScenePilot-Bench: A Large-Scale Dataset and Benchmark for Evaluation of Vision-Language Models in Autonomous Driving**|机构待确认|[2601.19582](http://arxiv.org/abs/2601.19582)|**[link](https://github.com/yjwangtj/ScenePilot-4K)**|
+|**2026-01-27**|**Automated Safety Benchmarking: A Multi-agent Pipeline for LVLMs**|机构待确认|[2601.19507](http://arxiv.org/abs/2601.19507)|null|
+|**2026-01-27**|**From Internal Diagnosis to External Auditing: A VLM-Driven Paradigm for Online Test-Time Backdoor Defense**|机构待确认|[2601.19448](http://arxiv.org/abs/2601.19448)|null|
+|**2026-01-27**|**RoamScene3D: Immersive Text-to-3D Scene Generation via Adaptive Object-aware Roaming**|机构待确认|[2601.19433](http://arxiv.org/abs/2601.19433)|**[link](https://github.com/JS-CHU/RoamScene3D)**|
+|**2026-01-27**|**Gazeify Then Voiceify: Physical Object Referencing Through Gaze and Voice Interaction with Displayless Smart Glasses**|机构待确认|[2601.19281](http://arxiv.org/abs/2601.19281)|null|
+|**2026-01-27**|**GhostUI: Unveiling Hidden Interactions in Mobile UI**|机构待确认|[2601.19258](http://arxiv.org/abs/2601.19258)|null|
+|**2026-01-27**|**Contrastive Spectral Rectification: Test-Time Defense towards Zero-shot Adversarial Robustness of CLIP**|机构待确认|[2601.19210](http://arxiv.org/abs/2601.19210)|**[link](https://github.com/Summu77/CSR)**|
+|**2026-01-27**|**MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning**|机构待确认|[2601.19204](http://arxiv.org/abs/2601.19204)|**[link](https://github.com/ControlNet/MATA)**|
+|**2026-01-27**|**Before Smelling the Video: A Two-Stage Pipeline for Interpretable Video-to-Scent Plans**|机构待确认|[2601.19203](http://arxiv.org/abs/2601.19203)|null|
+|**2026-01-27**|**Do Images Speak Louder than Words? Investigating the Effect of Textual Misinformation in VLMs**|机构待确认|[2601.19202](http://arxiv.org/abs/2601.19202)|null|
+|**2026-01-27**|**m2sv: A Scalable Benchmark for Map-to-Street-View Spatial Reasoning**|机构待确认|[2601.19099](http://arxiv.org/abs/2601.19099)|null|
 |**2026-01-26**|**Goal-oriented Communication for Fast and Robust Robotic Fault Detection and Recovery**|机构待确认|[2601.18765](http://arxiv.org/abs/2601.18765)|null|
 |**2026-01-26**|**Why Keep Your Doubts to Yourself? Trading Visual Uncertainties in Multi-Agent Bandit Systems**|机构待确认|[2601.18735](http://arxiv.org/abs/2601.18735)|null|
 |**2026-01-26**|**Advances and Innovations in the Multi-Agent Robotic System (MARS) Challenge**|机构待确认|[2601.18733](http://arxiv.org/abs/2601.18733)|**[link](https://mars-eai.github.io/MARS-Challenge-Webpage/)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-21**|**CompliantVLA-adaptor: VLM-Guided Variable Impedance Action for Safe Contact-Rich Manipulation**|机构待确认|[2601.15541](http://arxiv.org/abs/2601.15541)|null|
 |**2026-01-21**|**DevPrompt: Deviation-Based Prompt Learning for One-Normal ShotImage Anomaly Detection**|机构待确认|[2601.15453](http://arxiv.org/abs/2601.15453)|null|
 |**2026-01-21**|**CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation**|机构待确认|[2601.15408](http://arxiv.org/abs/2601.15408)|**[link](https://github.com/PabloMessina/CURE)**|
-|**2026-01-21**|**Improving MoE Compute Efficiency by Composing Weight and Data Sparsity**|机构待确认|[2601.15370](http://arxiv.org/abs/2601.15370)|null|
-|**2026-01-21**|**Towards Understanding Best Practices for Quantization of Vision-Language Models**|机构待确认|[2601.15287](http://arxiv.org/abs/2601.15287)|**[link](https://github.com/gautomdas/mmq)**|
-|**2026-01-21**|**Iterative Refinement Improves Compositional Image Generation**|机构待确认|[2601.15286](http://arxiv.org/abs/2601.15286)|**[link](https://iterative-img-gen.github.io/)**|
-|**2026-01-21**|**PROGRESSLM: Towards Progress Reasoning in Vision-Language Models**|机构待确认|[2601.15224](http://arxiv.org/abs/2601.15224)|**[link](https://progresslm.github.io/ProgressLM/)**|
-|**2026-01-21**|**Training-Free and Interpretable Hateful Video Detection via Multi-stage Adversarial Reasoning**|机构待确认|[2601.15115](http://arxiv.org/abs/2601.15115)|**[link](https://github.com/Multimodal-Intelligence-Lab-MIL/MARS)**|
-|**2026-01-21**|**Unified Multi-Dataset Training for TBPS**|机构待确认|[2601.14978](http://arxiv.org/abs/2601.14978)|null|
-|**2026-01-21**|**Vision-Language Models on the Edge for Real-Time Robotic Perception**|机构待确认|[2601.14921](http://arxiv.org/abs/2601.14921)|null|
-|**2026-01-21**|**HumanoidVLM: Vision-Language-Guided Impedance Control for Contact-Rich Humanoid Manipulation**|机构待确认|[2601.14874](http://arxiv.org/abs/2601.14874)|null|
-|**2026-01-21**|**Measuring and Aligning Abstraction in Vision-Language Models with Medical Taxonomies**|机构待确认|[2601.14827](http://arxiv.org/abs/2601.14827)|null|
-|**2026-01-21**|**Does medical specialization of VLMs enhance discriminative power?: A comprehensive investigation through feature distribution analysis**|机构待确认|[2601.14774](http://arxiv.org/abs/2601.14774)|null|
-|**2026-01-21**|**Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning**|机构待确认|[2601.14750](http://arxiv.org/abs/2601.14750)|**[link](https://github.com/TencentBAC/RoT)**|
-|**2026-01-21**|**DeepMoLM: Leveraging Visual and Geometric Structural Information for Molecule-Text Modeling**|机构待确认|[2601.14732](http://arxiv.org/abs/2601.14732)|**[link](https://github.com/1anj/DeepMoLM)**|
-|**2026-01-21**|**Typhoon OCR: Open Vision-Language Model For Thai Document Extraction**|机构待确认|[2601.14722](http://arxiv.org/abs/2601.14722)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 75 / 131 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 75 / 131 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>

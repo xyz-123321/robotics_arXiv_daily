@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-11**|**VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model**|机构待确认|[2509.09372](http://arxiv.org/abs/2509.09372)|**[link](https://github.com/OpenHelix-Team/VLA-Adapter)**|
+|**2025-09-11**|**Curriculum-Based Multi-Tier Semantic Exploration via Deep Reinforcement Learning**|机构待确认|[2509.09356](http://arxiv.org/abs/2509.09356)|null|
+|**2025-09-11**|**Image Recognition with Vision and Language Embeddings of VLMs**|机构待确认|[2509.09311](http://arxiv.org/abs/2509.09311)|**[link](https://github.com/gonikisgo/bmvc2025-vlm-image-recognition)**|
+|**2025-09-11**|**Visual Programmability: A Guide for Code-as-Thought in Chart Understanding**|机构待确认|[2509.09286](http://arxiv.org/abs/2509.09286)|null|
+|**2025-09-11**|**Towards Better Dental AI: A Multimodal Benchmark and Instruction Dataset for Panoramic X-ray Analysis**|机构待确认|[2509.09254](http://arxiv.org/abs/2509.09254)|**[link](https://github.com/isbrycee/OralGPT)**|
+|**2025-09-11**|**Bridging the Gap Between Ideal and Real-world Evaluation: Benchmarking AI-Generated Image Detection in Challenging Scenarios**|机构待确认|[2509.09172](http://arxiv.org/abs/2509.09172)|null|
+|**2025-09-11**|**Zero-shot Hierarchical Plant Segmentation via Foundation Segmentation Models and Text-to-image Attention**|机构待确认|[2509.09116](http://arxiv.org/abs/2509.09116)|**[link](https://github.com/JunhaoXing/ZeroPlantSeg)**|
+|**2025-09-10**|**COCO-Urdu: A Large-Scale Urdu Image-Caption Dataset with Multimodal Quality Estimation**|机构待确认|[2509.09014](http://arxiv.org/abs/2509.09014)|**[link](https://huggingface.co/datasets/umairhassan02/urdu-translated-coco-captions-subset.)**|
+|**2025-09-10**|**Can Vision-Language Models Solve Visual Math Equations?**|机构待确认|[2509.09013](http://arxiv.org/abs/2509.09013)|null|
+|**2025-09-10**|**Generalized User-Oriented Image Semantic Coding Empowered by Large Vision-Language Model**|机构待确认|[2509.08913](http://arxiv.org/abs/2509.08913)|null|
+|**2025-09-10**|**Recurrence Meets Transformers for Universal Multimodal Retrieval**|机构待确认|[2509.08897](http://arxiv.org/abs/2509.08897)|**[link](https://github.com/aimagelab/ReT-2)**|
+|**2025-09-10**|**RewardDance: Reward Scaling in Visual Generation**|机构待确认|[2509.08826](http://arxiv.org/abs/2509.08826)|null|
+|**2025-09-10**|**RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation**|机构待确认|[2509.08820](http://arxiv.org/abs/2509.08820)|**[link](https://zzongzheng0918.github.io/RoboChemist.github.io/)**|
 |**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|机构待确认|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
 |**2025-09-10**|**TCPO: Thought-Centric Preference Optimization for Effective Embodied Decision-making**|机构待确认|[2509.08500](http://arxiv.org/abs/2509.08500)|null|
 |**2025-09-10**|**A Structured Review of Underwater Object Detection Challenges and Solutions: From Traditional to Large Vision Language Models**|机构待确认|[2509.08490](http://arxiv.org/abs/2509.08490)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-05**|**Dual-Domain Perspective on Degradation-Aware Fusion: A VLM-Guided Robust Infrared and Visible Image Fusion Framework**|机构待确认|[2509.05000](http://arxiv.org/abs/2509.05000)|null|
 |**2025-09-05**|**SynGen-Vision: Synthetic Data Generation for training industrial vision models**|机构待确认|[2509.04894](http://arxiv.org/abs/2509.04894)|null|
 |**2025-09-05**|**TemporalFlowViz: Parameter-Aware Visual Analytics for Interpreting Scramjet Combustion Evolution**|机构待确认|[2509.04834](http://arxiv.org/abs/2509.04834)|null|
-|**2025-09-05**|**FloodVision: Urban Flood Depth Estimation Using Foundation Vision-Language Models and Domain Knowledge Graph**|机构待确认|[2509.04772](http://arxiv.org/abs/2509.04772)|null|
-|**2025-09-05**|**Dynamic Group Detection using VLM-augmented Temporal Groupness Graph**|机构待确认|[2509.04758](http://arxiv.org/abs/2509.04758)|**[link](https://github.com/irajisamurai/VLM-GroupDetection.git)**|
-|**2025-09-04**|**Guideline-Consistent Segmentation via Multi-Agent Refinement**|机构待确认|[2509.04687](http://arxiv.org/abs/2509.04687)|null|
-|**2025-09-04**|**TRUST-VL: An Explainable News Assistant for General Multimodal Misinformation Detection**|机构待确认|[2509.04448](http://arxiv.org/abs/2509.04448)|**[link](https://yanzehong.github.io/trust-vl/)**|
-|**2025-09-05**|**GeoArena: An Open Platform for Benchmarking Large Vision-language Models on WorldWide Image Geolocalization**|机构待确认|[2509.04334](http://arxiv.org/abs/2509.04334)|null|
-|**2025-09-04**|**Learning Active Perception via Self-Evolving Preference Optimization for GUI Grounding**|机构待确认|[2509.04243](http://arxiv.org/abs/2509.04243)|null|
-|**2025-09-04**|**An Automated, Scalable Machine Learning Model Inversion Assessment Pipeline**|机构待确认|[2509.04214](http://arxiv.org/abs/2509.04214)|null|
-|**2025-09-04**|**Real Time FPGA Based Transformers & VLMs for Vision Tasks: SOTA Designs and Optimizations**|机构待确认|[2509.04162](http://arxiv.org/abs/2509.04162)|null|
-|**2025-09-04**|**Multimodal Feature Fusion Network with Text Difference Enhancement for Remote Sensing Change Detection**|机构待确认|[2509.03961](http://arxiv.org/abs/2509.03961)|**[link](https://github.com/yikuizhai/MMChange)**|
-|**2025-09-04**|**Attn-Adapter: Attention Is All You Need for Online Few-shot Learner of Vision-Language Model**|机构待确认|[2509.03895](http://arxiv.org/abs/2509.03895)|null|
-|**2025-09-04**|**Weakly-Supervised Learning of Dense Functional Correspondences**|机构待确认|[2509.03893](http://arxiv.org/abs/2509.03893)|**[link](https://dense-functional-correspondence.github.io/)**|
-|**2025-09-04**|**Expedition & Expansion: Leveraging Semantic Representations for Goal-Directed Exploration in Continuous Cellular Automata**|机构待确认|[2509.03863](http://arxiv.org/abs/2509.03863)|null|
-|**2025-09-04**|**Measuring How (Not Just Whether) VLMs Build Common Ground**|机构待确认|[2509.03805](http://arxiv.org/abs/2509.03805)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>

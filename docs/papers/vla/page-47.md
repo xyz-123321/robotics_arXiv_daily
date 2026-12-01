@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 47 / 51 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 47 / 51 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-24**|**Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving**|机构待确认|[2509.20109](http://arxiv.org/abs/2509.20109)|null|
+|**2025-09-24**|**FreezeVLA: Action-Freezing Attacks against Vision-Language-Action Models**|机构待确认|[2509.19870](http://arxiv.org/abs/2509.19870)|null|
+|**2025-09-24**|**Beyond Human Demonstrations: Diffusion-Based Reinforcement Learning to Generate Data for VLA Training**|机构待确认|[2509.19752](http://arxiv.org/abs/2509.19752)|null|
+|**2025-09-23**|**Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action**|机构待确认|[2509.19571](http://arxiv.org/abs/2509.19571)|**[link](https://montrealrobotics.ca/agentic-scene-policies.github.io/)**|
+|**2025-09-23**|**OmniVLA: An Omni-Modal Vision-Language-Action Model for Robot Navigation**|机构待确认|[2509.19480](http://arxiv.org/abs/2509.19480)|null|
+|**2025-09-25**|**Pure Vision Language Action (VLA) Models: A Comprehensive Survey**|机构待确认|[2509.19012](http://arxiv.org/abs/2509.19012)|null|
+|**2025-09-23**|**Eva-VLA: Evaluating Vision-Language-Action Models' Robustness Under Real-World Physical Variations**|机构待确认|[2509.18953](http://arxiv.org/abs/2509.18953)|null|
 |**2025-09-22**|**Latent Action Pretraining Through World Modeling**|机构待确认|[2509.18428](http://arxiv.org/abs/2509.18428)|null|
 |**2025-09-18**|**VLA-LPAF: Lightweight Perspective-Adaptive Fusion for Vision-Language-Action to Enable More Unconstrained Robotic Manipulation**|机构待确认|[2509.18183](http://arxiv.org/abs/2509.18183)|null|
 |**2025-09-19**|**CoReVLA: A Dual-Stage End-to-End Autonomous Driving Framework for Long-Tail Scenarios via Collect-and-Refine**|机构待确认|[2509.15968](http://arxiv.org/abs/2509.15968)|**[link](https://github.com/FanGShiYuu/CoReVLA)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-30**|**Mechanistic interpretability for steering vision-language-action models**|机构待确认|[2509.00328](http://arxiv.org/abs/2509.00328)|**[link](https://vla-mech-interp.github.io/)**|
 |**2025-09-09**|**EmbodiedOneVision: Interleaved Vision-Text-Action Pretraining for General Robot Control**|机构待确认|[2508.21112](http://arxiv.org/abs/2508.21112)|null|
 |**2025-10-02**|**CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification**|机构待确认|[2508.21046](http://arxiv.org/abs/2508.21046)|**[link](https://jiutian-vl.github.io/CogVLA-page)**|
-|**2025-08-27**|**Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies**|机构待确认|[2508.20072](http://arxiv.org/abs/2508.20072)|null|
-|**2025-08-28**|**Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation**|机构待确认|[2508.19958](http://arxiv.org/abs/2508.19958)|**[link](https://long-vla.github.io)**|
-|**2025-08-28**|**Ego-centric Predictive Model Conditioned on Hand Trajectories**|机构待确认|[2508.19852](http://arxiv.org/abs/2508.19852)|null|
-|**2025-08-15**|**TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models**|机构待确认|[2508.19257](http://arxiv.org/abs/2508.19257)|null|
-|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|机构待确认|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
-|**2025-08-26**|**FlowVLA: Thinking in Motion with a Visual Chain of Thought**|机构待确认|[2508.18269](http://arxiv.org/abs/2508.18269)|null|
-|**2025-09-06**|**4D Visual Pre-training for Robot Learning**|机构待确认|[2508.17230](http://arxiv.org/abs/2508.17230)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 47 / 51 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 47 / 51 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>

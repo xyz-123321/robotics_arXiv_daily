@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|机构待确认|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
+|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|机构待确认|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
+|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|机构待确认|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
+|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|机构待确认|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
+|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|机构待确认|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
+|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|机构待确认|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
+|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|机构待确认|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
+|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
+|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|机构待确认|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
+|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|机构待确认|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
+|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|机构待确认|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
+|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|机构待确认|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
+|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|机构待确认|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
 |**2025-11-25**|**DesignPref: Capturing Personal Preferences in Visual Design Generation**|机构待确认|[2511.20513](http://arxiv.org/abs/2511.20513)|null|
 |**2025-11-25**|**NVIDIA Nemotron Parse 1.1**|机构待确认|[2511.20478](http://arxiv.org/abs/2511.20478)|null|
 |**2025-11-25**|**Object-Centric Vision Token Pruning for Vision Language Models**|机构待确认|[2511.20439](http://arxiv.org/abs/2511.20439)|**[link](https://github.com/GarryLarry010131/OC-VTP)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-21**|**REMSA: An LLM Agent for Foundation Model Selection in Remote Sensing**|机构待确认|[2511.17442](http://arxiv.org/abs/2511.17442)|**[link](https://github.com/be-chen/REMSA)**|
 |**2025-11-21**|**SMILE: A Composite Lexical-Semantic Metric for Question-Answering Evaluation**|机构待确认|[2511.17432](http://arxiv.org/abs/2511.17432)|null|
 |**2025-11-21**|**SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding**|机构待确认|[2511.17411](http://arxiv.org/abs/2511.17411)|null|
-|**2025-11-21**|**IndustryNav: Exploring Spatial Reasoning of Embodied Agents in Dynamic Industrial Navigation**|机构待确认|[2511.17384](http://arxiv.org/abs/2511.17384)|null|
-|**2025-11-21**|**METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model**|机构待确认|[2511.17366](http://arxiv.org/abs/2511.17366)|null|
-|**2025-11-21**|**UAM: A Unified Attention-Mamba Backbone of Multimodal Framework for Tumor Cell Classification**|机构待确认|[2511.17355](http://arxiv.org/abs/2511.17355)|null|
-|**2025-11-21**|**Agentic Program Verification**|机构待确认|[2511.17330](http://arxiv.org/abs/2511.17330)|null|
-|**2025-11-21**|**SpatialGeo:Boosting Spatial Reasoning in Multimodal LLMs via Geometry-Semantics Fusion**|机构待确认|[2511.17308](http://arxiv.org/abs/2511.17308)|null|
-|**2025-11-21**|**MolSight: Optical Chemical Structure Recognition with SMILES Pretraining, Multi-Granularity Learning and Reinforcement Learning**|机构待确认|[2511.17300](http://arxiv.org/abs/2511.17300)|null|
-|**2025-11-21**|**Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation**|机构待确认|[2511.17282](http://arxiv.org/abs/2511.17282)|null|
-|**2025-11-21**|**A Little More Like This: Text-to-Image Retrieval with Vision-Language Models Using Relevance Feedback**|机构待确认|[2511.17255](http://arxiv.org/abs/2511.17255)|null|
-|**2025-11-21**|**Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats**|机构待确认|[2511.17254](http://arxiv.org/abs/2511.17254)|**[link](https://github.com/SooLab/AllPath)**|
-|**2025-11-21**|**Lost in Translation and Noise: A Deep Dive into the Failure Modes of VLMs on Real-World Tables**|机构待确认|[2511.17238](http://arxiv.org/abs/2511.17238)|**[link](https://github.com/anshulsc/MirageTVQA)**|
-|**2025-11-21**|**Scaling Self-Supervised and Cross-Modal Pretraining for Volumetric CT Transformers**|机构待确认|[2511.17209](http://arxiv.org/abs/2511.17209)|null|
-|**2025-11-21**|**VLA-4D: Embedding 4D Awareness into Vision-Language-Action Models for SpatioTemporally Coherent Robotic Manipulation**|机构待确认|[2511.17199](http://arxiv.org/abs/2511.17199)|null|
-|**2025-11-21**|**Device-Guided Music Transfer**|机构待确认|[2511.17136](http://arxiv.org/abs/2511.17136)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>

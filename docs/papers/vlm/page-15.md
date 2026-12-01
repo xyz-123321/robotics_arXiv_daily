@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 15 / 131 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 15 / 131 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|机构待确认|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
+|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|机构待确认|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
+|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|机构待确认|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
+|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|机构待确认|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
+|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|机构待确认|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
+|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|机构待确认|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
+|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|机构待确认|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
+|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|机构待确认|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
+|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|机构待确认|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
+|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|机构待确认|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
+|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|机构待确认|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
+|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|机构待确认|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
+|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|机构待确认|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
 |**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|机构待确认|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
 |**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|机构待确认|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
 |**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|机构待确认|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|机构待确认|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
 |**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|机构待确认|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
 |**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|机构待确认|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
-|**2026-09-28**|**SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization**|机构待确认|[2609.34884](http://arxiv.org/abs/2609.34884)|null|
-|**2026-09-28**|**P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration**|机构待确认|[2609.34867](http://arxiv.org/abs/2609.34867)|null|
-|**2026-09-28**|**When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model**|机构待确认|[2609.34861](http://arxiv.org/abs/2609.34861)|**[link](https://github.com/kmc3661/DeFT)**|
-|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|机构待确认|[2609.34826](http://arxiv.org/abs/2609.34826)|**[link](https://github.com/yuh-zha/WM-VLM)**|
-|**2026-09-28**|**From Perception to Integration: Revisiting the Internal Dynamics of Reasoning in Vision-Language Models**|机构待确认|[2609.34809](http://arxiv.org/abs/2609.34809)|**[link](https://github.com/allenxu09/from-perception-to-integration)**|
-|**2026-09-28**|**ControlTrace: Recovering Control Fields for Hidden-Content Recognition**|机构待确认|[2609.34807](http://arxiv.org/abs/2609.34807)|null|
-|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|机构待确认|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
-|**2026-09-28**|**When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**|机构待确认|[2609.34781](http://arxiv.org/abs/2609.34781)|null|
-|**2026-09-28**|**Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models**|机构待确认|[2609.34765](http://arxiv.org/abs/2609.34765)|**[link](https://github.com/kmc3661/BFQ)**|
-|**2026-09-28**|**PanoVLN: Towards Effective Panoramic Vision-and-Language Navigation**|机构待确认|[2609.34759](http://arxiv.org/abs/2609.34759)|**[link](https://wangzhen-w.github.io/PanoVLN/)**|
-|**2026-09-28**|**Do Emotion Concepts Generalize Across Sources, Modalities, and Architectures in Vision-Language Models?**|机构待确认|[2609.34742](http://arxiv.org/abs/2609.34742)|null|
-|**2026-09-28**|**Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective**|机构待确认|[2609.34652](http://arxiv.org/abs/2609.34652)|**[link](https://github.com/Levi-Ackman/ViRe)**|
-|**2026-09-28**|**Backdoor as Probe: Test-Time Adversarial Defense for CLIP**|机构待确认|[2609.34641](http://arxiv.org/abs/2609.34641)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 15 / 131 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 15 / 131 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

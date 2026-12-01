@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 371 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -32,6 +32,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|机构待确认|[2611.02777](https://arxiv.org/abs/2611.02777)|null|
+|**2026-11-02**|**Beyond $L_\infty$ -Norm Sets: Synthesizing Interpretable Non-Uniform Uncertainty Sets for Evaluation-Time State-Adversarial Robustness**|机构待确认|[2611.02576](https://arxiv.org/abs/2611.02576)|null|
 |**2026-11-02**|**Neuro Inspired Robotics: What Robot Learning Can Borrow from the Sensorimotor Brain**|机构待确认|[2611.02510](https://arxiv.org/abs/2611.02510)|null|
 |**2026-11-02**|**To Coordinate or Not to Coordinate? Learning to Swim with Eight Soft Arms**|机构待确认|[2611.02468](https://arxiv.org/abs/2611.02468)|null|
 |**2026-11-02**|**Learning Purposeful Co-designs of Bio-inspired Quadrupedal Robots**|机构待确认|[2611.02462](https://arxiv.org/abs/2611.02462)|null|
@@ -80,12 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|机构待确认|[2610.37865](https://arxiv.org/abs/2610.37865)|null|
 |**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|机构待确认|[2610.37666](https://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
 |**2026-10-27**|**When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies**|机构待确认|[2610.37547](https://arxiv.org/abs/2610.37547)|null|
-|**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|机构待确认|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
-|**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|机构待确认|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
 
 </div>
 
-<p class="page-summary">共 371 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

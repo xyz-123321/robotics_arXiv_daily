@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-04**|**MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification**|机构待确认|[2608.03474](http://arxiv.org/abs/2608.03474)|null|
+|**2026-08-04**|**Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding**|机构待确认|[2608.03471](http://arxiv.org/abs/2608.03471)|null|
+|**2026-08-04**|**OliveGemma: A 3 Billion Visual Language Model for Recognising the Mediterranean & European Diet**|机构待确认|[2608.03428](http://arxiv.org/abs/2608.03428)|**[link](https://github.com/tsiokris/OliveGemma)**|
+|**2026-08-04**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|机构待确认|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
+|**2026-08-04**|**GUI-Lens: Coarse-to-Fine Cropping for GUI Grounding with General-Purpose VLMs**|机构待确认|[2608.03270](http://arxiv.org/abs/2608.03270)|**[link](https://github.com/Fzkuji/GUI-Agent-Harness)**|
+|**2026-08-04**|**Open-Linguistic Concept Unified Learning for Cross-Site Interpretable Dermatology Image Diagnosis**|机构待确认|[2608.03225](http://arxiv.org/abs/2608.03225)|**[link](https://github.com/wuchengyu123/UniCon)**|
+|**2026-08-04**|**Aligning Large Vision-Language Models at Test Time: A Trajectory-Guided Structured Sampling Approach**|机构待确认|[2608.03204](http://arxiv.org/abs/2608.03204)|null|
+|**2026-08-04**|**Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning**|机构待确认|[2608.03161](http://arxiv.org/abs/2608.03161)|null|
+|**2026-08-04**|**Adaptive Two-Stage Visual Token Pruning for Efficient Inference in Video-Language Models**|机构待确认|[2608.03112](http://arxiv.org/abs/2608.03112)|null|
+|**2026-08-04**|**Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation**|机构待确认|[2608.03064](http://arxiv.org/abs/2608.03064)|null|
+|**2026-08-04**|**Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding**|机构待确认|[2608.02980](http://arxiv.org/abs/2608.02980)|**[link](https://qwen-3d.github.io/)**|
+|**2026-08-03**|**SABRE: A Multi-Agent Approach for Selecting Out-of-Distribution Detectors Under a Budget**|机构待确认|[2608.02959](http://arxiv.org/abs/2608.02959)|null|
+|**2026-08-03**|**In-Context Collapse in Vision-Language Models and How to Mitigate it?**|机构待确认|[2608.02830](http://arxiv.org/abs/2608.02830)|null|
 |**2026-08-03**|**SAGE: Semantic Explainability of Attention-Based Survival Models in Computational Pathology**|机构待确认|[2608.02803](http://arxiv.org/abs/2608.02803)|null|
 |**2026-08-03**|**Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI**|机构待确认|[2608.02790](http://arxiv.org/abs/2608.02790)|null|
 |**2026-08-03**|**Grounding Agentic VLMs with Dedicated Segmentation for Fine-Grained Vehicle Damage Assessment**|机构待确认|[2608.02470](http://arxiv.org/abs/2608.02470)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-01**|**SpatialAfford: Teaching Compact VLMs Where to Look and Where to Ground for Affordance**|机构待确认|[2608.00502](http://arxiv.org/abs/2608.00502)|null|
 |**2026-08-01**|**CrossProjection: Geometric Grounding Beyond Viewpoint Change in Architectural Drawings**|机构待确认|[2608.00473](http://arxiv.org/abs/2608.00473)|null|
 |**2026-08-01**|**Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds**|机构待确认|[2608.00463](http://arxiv.org/abs/2608.00463)|**[link](https://masaki-lmd.github.io/scene2sound/)**|
-|**2026-07-31**|**ORCA: ORgan-Centroid Aggregation for Training-Free 3D CT Visual Token Compression**|机构待确认|[2608.00345](http://arxiv.org/abs/2608.00345)|**[link](https://github.com/renjie-liang/ORCA-3DCT)**|
-|**2026-07-31**|**Hybrid Attention Estimation Pipeline for Adaptive HRI Using an Expressive Robotic Head**|机构待确认|[2608.00284](http://arxiv.org/abs/2608.00284)|null|
-|**2026-07-31**|**Learning to See Locally and Align Clinically with Pathology Semantics for Radiology Report Generation**|机构待确认|[2608.00279](http://arxiv.org/abs/2608.00279)|null|
-|**2026-07-31**|**Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind**|机构待确认|[2608.00261](http://arxiv.org/abs/2608.00261)|null|
-|**2026-07-31**|**Latent-Centroid Steering: Single-Pass Classifier-Free Guidance for Command-Aligned Autonomous Driving**|机构待确认|[2608.00237](http://arxiv.org/abs/2608.00237)|**[link](https://github.com/codingmlinprocess/LCS)**|
-|**2026-07-31**|**Sycophancy Undermines Epistemic Vigilance in Cooperative Vision-Language Tasks**|机构待确认|[2607.29585](http://arxiv.org/abs/2607.29585)|null|
-|**2026-07-31**|**MoRoute: Dynamic Routing for In-Context Multimodal Video Generation**|机构待确认|[2607.29545](http://arxiv.org/abs/2607.29545)|**[link](https://orange-3dv-team.github.io/MoRoute/)**|
-|**2026-07-31**|**QR-Structured Thermal Triggers for Targeted Semantic Attacks on Infrared Vision-Language Models**|机构待确认|[2607.29445](http://arxiv.org/abs/2607.29445)|null|
-|**2026-07-31**|**Role-Break in Attention Heads: Understanding and Detecting Hallucinations in VLMs**|机构待确认|[2607.29412](http://arxiv.org/abs/2607.29412)|null|
-|**2026-07-31**|**SAGP: Semantic Affordance-Guided Grasp Planning via Coarse-Zone VLM Reasoning**|机构待确认|[2607.29374](http://arxiv.org/abs/2607.29374)|null|
-|**2026-07-31**|**SatEdit: Mask-Conditioned Image Editing via VLM-Guided Segment Annotation**|机构待确认|[2607.29367](http://arxiv.org/abs/2607.29367)|null|
-|**2026-07-31**|**When Model Priors Conflict with Visual Evidence: Mitigating Commonsense-Driven Hallucinations by Selective Prior Calibration**|机构待确认|[2607.29240](http://arxiv.org/abs/2607.29240)|null|
-|**2026-07-31**|**Locally Consistent Transductive Information Maximization for Few-Shot Remote Sensing Scene Classification**|机构待确认|[2607.29192](http://arxiv.org/abs/2607.29192)|**[link](https://github.com/elkhouryk/LC-TIM)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

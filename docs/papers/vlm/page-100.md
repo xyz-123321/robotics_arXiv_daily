@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-29**|**World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training**|机构待确认|[2509.24948](http://arxiv.org/abs/2509.24948)|**[link](https://github.com/amap-cvlab/world-env)**|
+|**2025-09-29**|**From Code to Action: Hierarchical Learning of Diffusion-VLM Policies**|机构待确认|[2509.24917](http://arxiv.org/abs/2509.24917)|null|
+|**2025-09-29**|**Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models**|机构待确认|[2509.24837](http://arxiv.org/abs/2509.24837)|null|
+|**2025-09-29**|**IA-VLA: Input Augmentation for Vision-Language-Action models in settings with semantically complex tasks**|机构待确认|[2509.24768](http://arxiv.org/abs/2509.24768)|null|
+|**2025-09-29**|**IWR-Bench: Can LVLMs reconstruct interactive webpage from a user interaction video?**|机构待确认|[2509.24709](http://arxiv.org/abs/2509.24709)|**[link](https://github.com/SIGMME/IWR-Bench)**|
+|**2025-09-29**|**Can you SPLICE it together? A Human Curated Benchmark for Probing Visual Reasoning in VLMs**|机构待确认|[2509.24640](http://arxiv.org/abs/2509.24640)|null|
+|**2025-09-30**|**Inducing Dyslexia in Vision Language Models**|机构待确认|[2509.24597](http://arxiv.org/abs/2509.24597)|null|
+|**2025-09-29**|**TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models**|机构待确认|[2509.24566](http://arxiv.org/abs/2509.24566)|null|
+|**2025-09-29**|**CORE-3D: Context-aware Open-vocabulary Retrieval by Embeddings in 3D**|机构待确认|[2509.24528](http://arxiv.org/abs/2509.24528)|null|
+|**2025-09-29**|**PhysiAgent: An Embodied Agent Framework in Physical World**|机构待确认|[2509.24524](http://arxiv.org/abs/2509.24524)|null|
+|**2025-09-29**|**GRPO-MA: Multi-Answer Generation in GRPO for Stable and Efficient Chain-of-Thought Training**|机构待确认|[2509.24494](http://arxiv.org/abs/2509.24494)|**[link](https://github.com/whcpumpkin/GRPO-MA)**|
+|**2025-09-29**|**Euclid's Gift: Enhancing Spatial Perception and Reasoning in Vision-Language Models via Geometric Surrogate Tasks**|机构待确认|[2509.24473](http://arxiv.org/abs/2509.24473)|null|
+|**2025-09-29**|**AXIS: Explainable Time Series Anomaly Detection with Large Language Models**|机构待确认|[2509.24378](http://arxiv.org/abs/2509.24378)|null|
 |**2025-09-29**|**SONAR: Semantic-Object Navigation with Aggregated Reasoning through a Cross-Modal Inference Paradigm**|机构待确认|[2509.24321](http://arxiv.org/abs/2509.24321)|null|
 |**2025-09-30**|**FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting**|机构待确认|[2509.24304](http://arxiv.org/abs/2509.24304)|null|
 |**2025-09-29**|**ViReSkill: Vision-Grounded Replanning with Skill Memory for LLM-Based Planning in Lifelong Robot Learning**|机构待确认|[2509.24219](http://arxiv.org/abs/2509.24219)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-25**|**Mammo-CLIP Dissect: A Framework for Analysing Mammography Concepts in Vision-Language Models**|机构待确认|[2509.21102](http://arxiv.org/abs/2509.21102)|**[link](https://github.com/Suaiba/Mammo-CLIP-Dissect)**|
 |**2025-09-25**|**SoM-1K: A Thousand-Problem Benchmark Dataset for Strength of Materials**|机构待确认|[2509.21079](http://arxiv.org/abs/2509.21079)|null|
 |**2025-09-25**|**Unlocking Financial Insights: An advanced Multimodal Summarization with Multimodal Output Framework for Financial Advisory Videos**|机构待确认|[2509.20961](http://arxiv.org/abs/2509.20961)|**[link](https://github.com/sarmistha-D/FASTER)**|
-|**2025-09-25**|**Decoding the Surgical Scene: A Scoping Review of Scene Graphs in Surgery**|机构待确认|[2509.20941](http://arxiv.org/abs/2509.20941)|null|
-|**2025-09-25**|**MTRDrive: Memory-Tool Synergistic Reasoning for Robust Autonomous Driving in Corner Cases**|机构待确认|[2509.20843](http://arxiv.org/abs/2509.20843)|null|
-|**2025-09-25**|**DAC-LoRA: Dynamic Adversarial Curriculum for Efficient and Robust Few-Shot Adaptation**|机构待确认|[2509.20792](http://arxiv.org/abs/2509.20792)|null|
-|**2025-09-25**|**Provenance Analysis of Archaeological Artifacts via Multimodal RAG Systems**|机构待确认|[2509.20769](http://arxiv.org/abs/2509.20769)|null|
-|**2025-09-25**|**Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models**|机构待确认|[2509.20751](http://arxiv.org/abs/2509.20751)|null|
-|**2025-09-25**|**Recov-Vision: Linking Street View Imagery and Vision-Language Models for Post-Disaster Recovery**|机构待确认|[2509.20628](http://arxiv.org/abs/2509.20628)|null|
-|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|机构待确认|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
-|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|机构待确认|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
-|**2025-09-24**|**Universal Camouflage Attack on Vision-Language Models for Autonomous Driving**|机构待确认|[2509.20196](http://arxiv.org/abs/2509.20196)|null|
-|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|机构待确认|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
-|**2025-09-24**|**A Simple Data Augmentation Strategy for Text-in-Image Scientific VQA**|机构待确认|[2509.20119](http://arxiv.org/abs/2509.20119)|null|
-|**2025-09-24**|**Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving**|机构待确认|[2509.20109](http://arxiv.org/abs/2509.20109)|null|
-|**2025-09-24**|**Queryable 3D Scene Representation: A Multi-Modal Framework for Semantic Reasoning and Robotic Task Planning**|机构待确认|[2509.20077](http://arxiv.org/abs/2509.20077)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>

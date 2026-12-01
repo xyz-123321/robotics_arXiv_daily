@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-21**|**IndustryNav: Exploring Spatial Reasoning of Embodied Agents in Dynamic Industrial Navigation**|机构待确认|[2511.17384](http://arxiv.org/abs/2511.17384)|null|
+|**2025-11-21**|**METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model**|机构待确认|[2511.17366](http://arxiv.org/abs/2511.17366)|null|
+|**2025-11-21**|**UAM: A Unified Attention-Mamba Backbone of Multimodal Framework for Tumor Cell Classification**|机构待确认|[2511.17355](http://arxiv.org/abs/2511.17355)|null|
+|**2025-11-21**|**Agentic Program Verification**|机构待确认|[2511.17330](http://arxiv.org/abs/2511.17330)|null|
+|**2025-11-21**|**SpatialGeo:Boosting Spatial Reasoning in Multimodal LLMs via Geometry-Semantics Fusion**|机构待确认|[2511.17308](http://arxiv.org/abs/2511.17308)|null|
+|**2025-11-21**|**MolSight: Optical Chemical Structure Recognition with SMILES Pretraining, Multi-Granularity Learning and Reinforcement Learning**|机构待确认|[2511.17300](http://arxiv.org/abs/2511.17300)|null|
+|**2025-11-21**|**Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation**|机构待确认|[2511.17282](http://arxiv.org/abs/2511.17282)|null|
+|**2025-11-21**|**A Little More Like This: Text-to-Image Retrieval with Vision-Language Models Using Relevance Feedback**|机构待确认|[2511.17255](http://arxiv.org/abs/2511.17255)|null|
+|**2025-11-21**|**Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats**|机构待确认|[2511.17254](http://arxiv.org/abs/2511.17254)|**[link](https://github.com/SooLab/AllPath)**|
+|**2025-11-21**|**Lost in Translation and Noise: A Deep Dive into the Failure Modes of VLMs on Real-World Tables**|机构待确认|[2511.17238](http://arxiv.org/abs/2511.17238)|**[link](https://github.com/anshulsc/MirageTVQA)**|
+|**2025-11-21**|**Scaling Self-Supervised and Cross-Modal Pretraining for Volumetric CT Transformers**|机构待确认|[2511.17209](http://arxiv.org/abs/2511.17209)|null|
+|**2025-11-21**|**VLA-4D: Embedding 4D Awareness into Vision-Language-Action Models for SpatioTemporally Coherent Robotic Manipulation**|机构待确认|[2511.17199](http://arxiv.org/abs/2511.17199)|null|
+|**2025-11-21**|**Device-Guided Music Transfer**|机构待确认|[2511.17136](http://arxiv.org/abs/2511.17136)|null|
 |**2025-11-20**|**Learning to Think Fast and Slow for Visual Language Models**|机构待确认|[2511.16670](http://arxiv.org/abs/2511.16670)|null|
 |**2025-11-20**|**Video-as-Answer: Predict and Generate Next Video Event with Joint-GRPO**|机构待确认|[2511.16669](http://arxiv.org/abs/2511.16669)|**[link](https://video-as-answer.github.io/)**|
 |**2025-11-20**|**Cognitive Foundations for Reasoning and Their Manifestation in LLMs**|机构待确认|[2511.16660](http://arxiv.org/abs/2511.16660)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-19**|**Breaking Expert Knowledge Limits: Self-Pruning for Large Language Models**|机构待确认|[2511.15390](http://arxiv.org/abs/2511.15390)|null|
 |**2025-11-19**|**Zero-Shot Open-Vocabulary Human Motion Grounding with Test-Time Training**|机构待确认|[2511.15379](http://arxiv.org/abs/2511.15379)|null|
 |**2025-11-19**|**C2F-Space: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models**|机构待确认|[2511.15333](http://arxiv.org/abs/2511.15333)|null|
-|**2025-11-19**|**What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs**|机构待确认|[2511.15316](http://arxiv.org/abs/2511.15316)|null|
-|**2025-11-19**|**Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models**|机构待确认|[2511.15311](http://arxiv.org/abs/2511.15311)|null|
-|**2025-11-19**|**Text2Loc++: Generalizing 3D Point Cloud Localization from Natural Language**|机构待确认|[2511.15308](http://arxiv.org/abs/2511.15308)|null|
-|**2025-11-18**|**ARC Is a Vision Problem!**|机构待确认|[2511.14761](http://arxiv.org/abs/2511.14761)|**[link](https://github.com/lillian039/VARC)**|
-|**2025-11-18**|**UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning**|机构待确认|[2511.14760](http://arxiv.org/abs/2511.14760)|null|
-|**2025-11-18**|**$π^{*}_{0.6}$ : a VLA That Learns From Experience**|机构待确认|[2511.14759](http://arxiv.org/abs/2511.14759)|null|
-|**2025-11-18**|**Vision Large Language Models Are Good Noise Handlers in Engagement Analysis**|机构待确认|[2511.14749](http://arxiv.org/abs/2511.14749)|null|
-|**2025-11-18**|**Measuring AI Progress in Drug Discovery: A Reproducible Leaderboard for the Tox21 Challenge**|机构待确认|[2511.14744](http://arxiv.org/abs/2511.14744)|null|
-|**2025-11-18**|**Attention via Synaptic Plasticity is All You Need: A Biologically Inspired Spiking Neuromorphic Transformer**|机构待确认|[2511.14691](http://arxiv.org/abs/2511.14691)|null|
-|**2025-11-18**|**NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards**|机构待确认|[2511.14659](http://arxiv.org/abs/2511.14659)|**[link](https://declare-lab.github.io/nora-1.5)**|
-|**2025-11-18**|**Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities**|机构待确认|[2511.14631](http://arxiv.org/abs/2511.14631)|**[link](https://github.com/CMBAgents/cmbagent)**|
-|**2025-11-18**|**Is Your VLM for Autonomous Driving Safety-Ready? A Comprehensive Benchmark for Evaluating External and In-Cabin Risks**|机构待确认|[2511.14592](http://arxiv.org/abs/2511.14592)|null|
-|**2025-11-18**|**OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models**|机构待确认|[2511.14582](http://arxiv.org/abs/2511.14582)|**[link](https://github.com/KD-TAO/OmniZip)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>

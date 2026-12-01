@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-13**|**Evaluating Open-Source Vision-Language Models for Multimodal Sarcasm Detection**|机构待确认|[2510.11852](http://arxiv.org/abs/2510.11852)|**[link](https://icdmw25mmai.github.io/)**|
+|**2025-10-13**|**Data or Language Supervision: What Makes CLIP Better than DINO?**|机构待确认|[2510.11835](http://arxiv.org/abs/2510.11835)|null|
+|**2025-10-13**|**CodePlot-CoT: Mathematical Visual Reasoning by Thinking with Code-Driven Images**|机构待确认|[2510.11718](http://arxiv.org/abs/2510.11718)|**[link](https://github.com/HKU-MMLab/Math-VR-CodePlot-CoT)**|
+|**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|机构待确认|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
+|**2025-10-13**|**EvoCAD: Evolutionary CAD Code Generation with Vision Language Models**|机构待确认|[2510.11631](http://arxiv.org/abs/2510.11631)|null|
+|**2025-10-13**|**mmWalk: Towards Multi-modal Multi-view Walking Assistance**|机构待确认|[2510.11520](http://arxiv.org/abs/2510.11520)|**[link](https://github.com/KediYing/mmWalk)**|
+|**2025-10-13**|**Coupled Degradation Modeling and Fusion: A VLM-Guided Degradation-Coupled Network for Degradation-Aware Infrared and Visible Image Fusion**|机构待确认|[2510.11456](http://arxiv.org/abs/2510.11456)|**[link](https://github.com/Lmmh058/VGDCFusion)**|
+|**2025-10-13**|**Template-Based Text-to-Image Alignment for Language Accessibility: A Study on Visualizing Text Simplifications**|机构待确认|[2510.11314](http://arxiv.org/abs/2510.11314)|null|
+|**2025-10-13**|**When Does Supervised Training Pay Off? The Hidden Economics of Object Detection in the Era of Vision-Language Models**|机构待确认|[2510.11302](http://arxiv.org/abs/2510.11302)|null|
+|**2025-10-13**|**$Δ\mathrm{Energy}$ : Optimizing Energy Change During Vision-Language Alignment Improves both OOD Detection and OOD Generalization**|机构待确认|[2510.11296](http://arxiv.org/abs/2510.11296)|null|
+|**2025-10-13**|**Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering**|机构待确认|[2510.11295](http://arxiv.org/abs/2510.11295)|null|
+|**2025-10-13**|**Evaluating Reasoning Faithfulness in Medical Vision-Language Models using Multimodal Perturbations**|机构待确认|[2510.11196](http://arxiv.org/abs/2510.11196)|null|
+|**2025-10-13**|**BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models**|机构待确认|[2510.11178](http://arxiv.org/abs/2510.11178)|**[link](https://github.com/Social-AI-Studio/BLEnD-Vis)**|
 |**2025-10-13**|**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**|机构待确认|[2510.11027](http://arxiv.org/abs/2510.11027)|null|
 |**2025-10-13**|**GeoVLMath: Enhancing Geometry Reasoning in Vision-Language Models via Cross-Modal Reward for Auxiliary Line Creation**|机构待确认|[2510.11020](http://arxiv.org/abs/2510.11020)|null|
 |**2025-10-13**|**COCO-Tree: Compositional Hierarchical Concept Trees for Enhanced Reasoning in Vision Language Models**|机构待确认|[2510.11012](http://arxiv.org/abs/2510.11012)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-09**|**Chain-of-Trigger: An Agentic Backdoor that Paradoxically Enhances Agentic Robustness**|机构待确认|[2510.08238](http://arxiv.org/abs/2510.08238)|null|
 |**2025-10-09**|**Approximate Domain Unlearning for Vision-Language Models**|机构待确认|[2510.08132](http://arxiv.org/abs/2510.08132)|null|
 |**2025-10-09**|**CIR-CoT: Towards Interpretable Composed Image Retrieval via End-to-End Chain-of-Thought Reasoning**|机构待确认|[2510.08003](http://arxiv.org/abs/2510.08003)|null|
-|**2025-10-09**|**Executable Analytic Concepts as the Missing Link Between VLM Insight and Precise Manipulation**|机构待确认|[2510.07975](http://arxiv.org/abs/2510.07975)|null|
-|**2025-10-09**|**Effective and Stealthy One-Shot Jailbreaks on Deployed Mobile Vision-Language Agents**|机构待确认|[2510.07809](http://arxiv.org/abs/2510.07809)|null|
-|**2025-10-09**|**GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models**|机构待确认|[2510.07791](http://arxiv.org/abs/2510.07791)|**[link](https://github.com/X-Luffy/GTR-Bench)**|
-|**2025-10-09**|**IntentionVLA: Generalizable and Efficient Embodied Intention Reasoning for Human-Robot Interaction**|机构待确认|[2510.07778](http://arxiv.org/abs/2510.07778)|null|
-|**2025-10-09**|**Multimodal Safety Evaluation in Generative Agent Social Simulations**|机构待确认|[2510.07709](http://arxiv.org/abs/2510.07709)|null|
-|**2025-10-09**|**Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models**|机构待确认|[2510.07632](http://arxiv.org/abs/2510.07632)|null|
-|**2025-10-08**|**Cross-Modal Attention Guided Unlearning in Vision-Language Models**|机构待确认|[2510.07567](http://arxiv.org/abs/2510.07567)|null|
-|**2025-10-08**|**Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices**|机构待确认|[2510.07545](http://arxiv.org/abs/2510.07545)|null|
-|**2025-10-09**|**TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics**|机构待确认|[2510.07181](http://arxiv.org/abs/2510.07181)|null|
-|**2025-10-08**|**Few-Shot Adaptation Benchmark for Remote Sensing Vision-Language Models**|机构待确认|[2510.07135](http://arxiv.org/abs/2510.07135)|**[link](https://github.com/elkhouryk/fewshot_RSVLMs)**|
-|**2025-10-08**|**TALENT: Table VQA via Augmented Language-Enhanced Natural-text Transcription**|机构待确认|[2510.07098](http://arxiv.org/abs/2510.07098)|null|
-|**2025-10-08**|**Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications**|机构待确认|[2510.07077](http://arxiv.org/abs/2510.07077)|**[link](https://vla-survey.github.io)**|
-|**2025-10-08**|**Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration**|机构待确认|[2510.07035](http://arxiv.org/abs/2510.07035)|**[link](https://github.com/tewiSong/FlexMol)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>

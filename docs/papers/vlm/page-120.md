@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-03**|**OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models**|机构待确认|[2506.03135](http://arxiv.org/abs/2506.03135)|null|
+|**2025-06-03**|**EgoVLM: Policy Optimization for Egocentric Video Understanding**|机构待确认|[2506.03097](http://arxiv.org/abs/2506.03097)|**[link](https://github.com/adityavavre/VidEgoVLM)**|
+|**2025-06-03**|**DPO Learning with LLMs-Judge Signal for Computer Use Agents**|机构待确认|[2506.03095](http://arxiv.org/abs/2506.03095)|null|
+|**2025-06-03**|**From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit**|机构待确认|[2506.03093](http://arxiv.org/abs/2506.03093)|null|
+|**2025-06-03**|**Text-guided Generation of Efficient Personalized Inspection Plans**|机构待确认|[2506.02917](http://arxiv.org/abs/2506.02917)|null|
+|**2025-06-04**|**FlySearch: Exploring how vision-language models explore**|机构待确认|[2506.02896](http://arxiv.org/abs/2506.02896)|null|
+|**2025-06-03**|**Surfer-H Meets Holo1: Cost-Efficient Web Agent Powered by Open Weights**|机构待确认|[2506.02865](http://arxiv.org/abs/2506.02865)|null|
+|**2025-06-03**|**SemVink: Advancing VLMs' Semantic Understanding of Optical Illusions via Visual Global Thinking**|机构待确认|[2506.02803](http://arxiv.org/abs/2506.02803)|null|
+|**2025-06-04**|**Open-PMC-18M: A High-Fidelity Large Scale Medical Dataset for Multimodal Representation Learning**|机构待确认|[2506.02738](http://arxiv.org/abs/2506.02738)|null|
+|**2025-06-03**|**Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation**|机构待确认|[2506.02708](http://arxiv.org/abs/2506.02708)|null|
+|**2025-06-03**|**Small Aid, Big Leap: Efficient Test-Time Adaptation for Vision-Language Models with AdaptNet**|机构待确认|[2506.02671](http://arxiv.org/abs/2506.02671)|**[link](https://github.com/walawalagoose/TTD)**|
+|**2025-06-03**|**Hierarchical Question-Answering for Driving Scene Understanding Using Vision-Language Models**|机构待确认|[2506.02615](http://arxiv.org/abs/2506.02615)|null|
+|**2025-06-03**|**Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models**|机构待确认|[2506.02557](http://arxiv.org/abs/2506.02557)|null|
 |**2025-06-03**|**Sign Language: Towards Sign Understanding for Robot Autonomy**|机构待确认|[2506.02556](http://arxiv.org/abs/2506.02556)|null|
 |**2025-06-03**|**SurgVLM: A Large Vision-Language Model and Systematic Evaluation Benchmark for Surgical Intelligence**|机构待确认|[2506.02555](http://arxiv.org/abs/2506.02555)|null|
 |**2025-06-03**|**Rethinking Post-Unlearning Behavior of Large Vision-Language Models**|机构待确认|[2506.02541](http://arxiv.org/abs/2506.02541)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-05-30**|**Qwen Look Again: Guiding Vision-Language Reasoning Models to Re-attention Visual Information**|机构待确认|[2505.23558](http://arxiv.org/abs/2505.23558)|**[link](https://github.com/liar406/look_again)**|
 |**2025-05-29**|**TRAP: Targeted Redirecting of Agentic Preferences**|机构待确认|[2505.23518](http://arxiv.org/abs/2505.23518)|**[link](https://github.com/uiuc-focal-lab/TRAP)**|
 |**2025-05-29**|**VCapsBench: A Large-scale Fine-grained Benchmark for Video Caption Quality Evaluation**|机构待确认|[2505.23484](http://arxiv.org/abs/2505.23484)|**[link](https://github.com/gxym/vcapsbench)**|
-|**2025-05-29**|**Beam-Guided Knowledge Replay for Knowledge-Rich Image Captioning using Vision-Language Model**|机构待确认|[2505.23358](http://arxiv.org/abs/2505.23358)|null|
-|**2025-05-29**|**LADA: Scalable Label-Specific CLIP Adapter for Continual Learning**|机构待确认|[2505.23271](http://arxiv.org/abs/2505.23271)|**[link](https://github.com/maolinluo/lada)**|
-|**2025-05-29**|**VLM-RRT: Vision Language Model Guided RRT Search for Autonomous UAV Navigation**|机构待确认|[2505.23267](http://arxiv.org/abs/2505.23267)|null|
-|**2025-05-29**|**Disrupting Vision-Language Model-Driven Navigation Services via Adversarial Object Fusion**|机构待确认|[2505.23266](http://arxiv.org/abs/2505.23266)|null|
-|**2025-05-29**|**ChartMind: A Comprehensive Benchmark for Complex Real-world Multimodal Chart Question Answering**|机构待确认|[2505.23242](http://arxiv.org/abs/2505.23242)|null|
-|**2025-05-29**|**PhotoArtAgent: Intelligent Photo Retouching with Language Model-Based Artist Agents**|机构待确认|[2505.23130](http://arxiv.org/abs/2505.23130)|null|
-|**2025-05-29**|**Are Unified Vision-Language Models Necessary: Generalization Across Understanding and Generation**|机构待确认|[2505.23043](http://arxiv.org/abs/2505.23043)|**[link](https://github.com/majordavidzhang/generalization_unified_vlm)**|
-|**2025-05-29**|**An Empirical Study of Federated Prompt Learning for Vision Language Model**|机构待确认|[2505.23024](http://arxiv.org/abs/2505.23024)|null|
-|**2025-05-29**|**SeG-SR: Integrating Semantic Knowledge into Remote Sensing Image Super-Resolution via Vision-Language Model**|机构待确认|[2505.23010](http://arxiv.org/abs/2505.23010)|null|
-|**2025-05-29**|**QLIP: A Dynamic Quadtree Vision Prior Enhances MLLM Performance Without Retraining**|机构待确认|[2505.23004](http://arxiv.org/abs/2505.23004)|**[link](https://github.com/kyrochi/qlip)**|
-|**2025-05-28**|**Zero-Shot Vision Encoder Grafting via LLM Surrogates**|机构待确认|[2505.22664](http://arxiv.org/abs/2505.22664)|**[link](https://github.com/facebookresearch/zero)**|
-|**2025-05-28**|**Training Free Stylized Abstraction**|机构待确认|[2505.22663](http://arxiv.org/abs/2505.22663)|**[link](https://kartik-3004.github.io/TF-SA/)**|
-|**2025-05-28**|**VScan: Rethinking Visual Token Reduction for Efficient Large Vision-Language Models**|机构待确认|[2505.22654](http://arxiv.org/abs/2505.22654)|**[link](https://github.com/Tencent/SelfEvolvingAgent/tree/main/VScan)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>

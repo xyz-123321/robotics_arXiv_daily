@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 18 / 51 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 18 / 51 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-09**|**Modality-Decoupled Federated Learning for Privacy-Preserving Embodied Intelligence in 6G**|机构待确认|[2609.09591](http://arxiv.org/abs/2609.09591)|null|
+|**2026-09-08**|**No Free Checker: A Survey of Verifiers for Robot Policies**|机构待确认|[2609.09250](http://arxiv.org/abs/2609.09250)|**[link](https://github.com/ZJUSCL/Awesome-Robot-Verifier)**|
+|**2026-09-08**|**TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model**|机构待确认|[2609.09158](http://arxiv.org/abs/2609.09158)|null|
+|**2026-09-08**|**DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination**|机构待确认|[2609.09119](http://arxiv.org/abs/2609.09119)|null|
+|**2026-09-08**|**WorldAgen: Unified State-Action Prediction with Test-Time World Model Training**|机构待确认|[2609.08162](http://arxiv.org/abs/2609.08162)|null|
+|**2026-09-07**|**ComVLA: Communication-Aware Split Inference for VLA Models in 6G-Connected Robotics**|机构待确认|[2609.07838](http://arxiv.org/abs/2609.07838)|null|
+|**2026-09-07**|**ICI-VLA: In-Context Imitation with Spatiotemporally Aligned Demonstrations for Vision-Language-Action Models**|机构待确认|[2609.07581](http://arxiv.org/abs/2609.07581)|null|
 |**2026-09-07**|**Measuring Language Transfer in Robot Policies: Adding Greek to a Cosmos3 Vision-Language-Action Policy**|机构待确认|[2609.07470](http://arxiv.org/abs/2609.07470)|**[link](https://huggingface.co/KIEFERSA/Sophea-Nano-Policy-LIBERO-Greek-v1)**|
 |**2026-09-07**|**Large Discrete Policy: Advancing Explicit Behavior Modeling with Stochastic Iterative Scoring**|机构待确认|[2609.07049](http://arxiv.org/abs/2609.07049)|null|
 |**2026-09-07**|**MEMOBench: A Process Level Memory Benchmark for Robotic Manipulation**|机构待确认|[2609.07047](http://arxiv.org/abs/2609.07047)|**[link](https://github.com/Collab-Gen/MEMOBench)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-31**|**CometVLA: Co-Training on an Embodied Data Pyramid towards Physical Understanding**|机构待确认|[2608.30289](http://arxiv.org/abs/2608.30289)|null|
 |**2026-08-31**|**Rethinking Language's Role in Efficient VLA for Autonomous Vehicles: Toward Smarter, Trustworthy Driving**|机构待确认|[2608.30144](http://arxiv.org/abs/2608.30144)|null|
 |**2026-08-31**|**Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving**|机构待确认|[2608.30122](http://arxiv.org/abs/2608.30122)|null|
-|**2026-08-30**|**Training-Free Action Correction for VLA Model Failures via Language Feedback**|机构待确认|[2608.29967](http://arxiv.org/abs/2608.29967)|**[link](https://correctvla.github.io)**|
-|**2026-08-30**|**SymVD: Symmetric Vision Language Action Distillation for Robot Manipulation**|机构待确认|[2608.29828](http://arxiv.org/abs/2608.29828)|null|
-|**2026-08-30**|**DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting**|机构待确认|[2608.29749](http://arxiv.org/abs/2608.29749)|null|
-|**2026-08-30**|**Drive the Thoughts: Runtime Monitoring of VLA Reasoning-Trajectory Consistency**|机构待确认|[2608.29583](http://arxiv.org/abs/2608.29583)|**[link](https://github.com/776styjsu/drive-the-thoughts)**|
-|**2026-08-30**|**AGM: Achievement-Grounded Memory for Closed-Loop Agents with Frozen VLA Policies**|机构待确认|[2608.29537](http://arxiv.org/abs/2608.29537)|null|
-|**2026-08-29**|**SMILE: Smooth Motion for Improved Long-Horizon VLA Execution**|机构待确认|[2608.29432](http://arxiv.org/abs/2608.29432)|null|
-|**2026-08-29**|**AdaVLA: Adaptive Step Flow Matching for Training-free Acceleration of Vision-Language-Action Models**|机构待确认|[2608.29208](http://arxiv.org/abs/2608.29208)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 18 / 51 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 18 / 51 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

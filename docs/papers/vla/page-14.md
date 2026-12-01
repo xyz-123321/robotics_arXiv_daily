@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 14 / 51 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 14 / 51 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**Toward Real-Time VLAs: Stage-Aware Two-Step Flow Denoising and System-Level Evaluation**|机构待确认|[2609.39822](http://arxiv.org/abs/2609.39822)|**[link](https://embodied.magiclab.top/works/inference/index.html.)**|
+|**2026-09-30**|**Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models**|机构待确认|[2609.39820](http://arxiv.org/abs/2609.39820)|null|
+|**2026-09-30**|**Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model**|机构待确认|[2609.39794](http://arxiv.org/abs/2609.39794)|null|
+|**2026-09-30**|**From Local Whole-Body VLA Behaviors to Scene-Scale Aerial Manipulation**|机构待确认|[2609.39670](http://arxiv.org/abs/2609.39670)|null|
+|**2026-09-30**|**GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives**|机构待确认|[2609.39601](http://arxiv.org/abs/2609.39601)|**[link](https://groundingpi.github.io/)**|
+|**2026-09-30**|**Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts**|机构待确认|[2609.39526](http://arxiv.org/abs/2609.39526)|null|
+|**2026-09-30**|**Spike-driven Vision-Language-Action Model**|机构待确认|[2609.39514](http://arxiv.org/abs/2609.39514)|null|
 |**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|机构待确认|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
 |**2026-09-30**|**MotionWeave: Learning Motion-Centered Future Dynamics for Vision-Language-Action Policies**|机构待确认|[2609.39324](http://arxiv.org/abs/2609.39324)|**[link](https://github.com/autu-mn/MotionWeave)**|
 |**2026-09-30**|**The Planning Limits of Latent World Models**|机构待确认|[2609.39235](http://arxiv.org/abs/2609.39235)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-28**|**Adjoint Guidance Flow: Amortized Critic Guidance for VLA Policies**|机构待确认|[2609.34944](http://arxiv.org/abs/2609.34944)|null|
 |**2026-09-28**|**Don't Throw Away the Tail: Action Upcycling for Policy Acceleration**|机构待确认|[2609.34911](http://arxiv.org/abs/2609.34911)|**[link](https://acupcycling.github.io/)**|
 |**2026-09-28**|**Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning**|机构待确认|[2609.34794](http://arxiv.org/abs/2609.34794)|**[link](https://github.com/ocean-luna/openvla-decide-then-explain)**|
-|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|机构待确认|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
-|**2026-09-28**|**Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization**|机构待确认|[2609.34688](http://arxiv.org/abs/2609.34688)|null|
-|**2026-09-28**|**Natural State-Prediction Accuracy can Hide Weak Controlled Responsiveness in VLA Readouts**|机构待确认|[2609.34684](http://arxiv.org/abs/2609.34684)|null|
-|**2026-09-28**|**The Low-Rank Structure of VLA Reinforcement Learning**|机构待确认|[2609.34599](http://arxiv.org/abs/2609.34599)|null|
-|**2026-09-28**|**Brain-Conditioned Action Policies for Neural Motor Decoding**|机构待确认|[2609.34561](http://arxiv.org/abs/2609.34561)|null|
-|**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|机构待确认|[2609.34554](http://arxiv.org/abs/2609.34554)|null|
-|**2026-09-28**|**Gaze Prompts: Temporally Dense Human Attention for Vision-Language-Action Fine-Tuning**|机构待确认|[2609.34550](http://arxiv.org/abs/2609.34550)|null|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 14 / 51 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 14 / 51 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

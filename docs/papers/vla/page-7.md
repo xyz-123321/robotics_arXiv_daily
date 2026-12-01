@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 7 / 51 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 7 / 51 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation**|机构待确认|[2611.11554](http://arxiv.org/abs/2611.11554)|**[link](https://kimodo-policy.github.io/)**|
+|**2026-11-08**|**From Game Generation to Game Playing: Fully Automated Ability Training for Vision-Language-Action Models**|机构待确认|[2611.11136](http://arxiv.org/abs/2611.11136)|null|
+|**2026-11-08**|**Efficient VLA Inference via Retrieval-Based Speculation and Hardware Acceleration**|机构待确认|[2611.11098](http://arxiv.org/abs/2611.11098)|null|
+|**2026-11-08**|**Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution**|机构待确认|[2611.11089](http://arxiv.org/abs/2611.11089)|null|
+|**2026-11-07**|**Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G**|机构待确认|[2611.11023](http://arxiv.org/abs/2611.11023)|null|
+|**2026-11-07**|**Zero-Shot VLA Adaptation with Retrieved Guidance**|机构待确认|[2611.10894](http://arxiv.org/abs/2611.10894)|null|
+|**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|机构待确认|[2611.10872](http://arxiv.org/abs/2611.10872)|null|
 |**2026-11-07**|**Look Ahead: Search-Driven Reasoning in Embodied AI**|机构待确认|[2611.10769](http://arxiv.org/abs/2611.10769)|null|
 |**2026-11-06**|**On Agentic Manipulation Policies**|机构待确认|[2611.09892](http://arxiv.org/abs/2611.09892)|**[link](https://apple-aiml-research.github.io/ml-amp/)**|
 |**2026-11-06**|**SURE:Spatiotemporal Uncertainty Representation for Efficient Vision-Language-Action Learning**|机构待确认|[2611.09684](http://arxiv.org/abs/2611.09684)|null|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-03**|**Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs**|机构待确认|[2611.04166](http://arxiv.org/abs/2611.04166)|null|
 |**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|机构待确认|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
 |**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|机构待确认|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
-|**2026-11-02**|**AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data**|机构待确认|[2611.03815](http://arxiv.org/abs/2611.03815)|**[link](https://a-0.airoa.io)**|
-|**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|机构待确认|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
-|**2026-11-02**|**VLALagBench: Understanding When and Why VLA Inference Latency Matters**|机构待确认|[2611.03103](http://arxiv.org/abs/2611.03103)|**[link](https://github.com/codestrongestx/VLALagBench)**|
-|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|机构待确认|[2611.02777](http://arxiv.org/abs/2611.02777)|null|
-|**2026-11-02**|**HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation**|机构待确认|[2611.02660](http://arxiv.org/abs/2611.02660)|**[link](https://kimspacehuni.github.io/HeLM/)**|
-|**2026-11-02**|**RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild**|机构待确认|[2611.02497](http://arxiv.org/abs/2611.02497)|**[link](https://robocolosseum.ai/)**|
-|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|机构待确认|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 7 / 51 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 7 / 51 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

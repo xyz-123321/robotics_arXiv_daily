@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 45 / 84 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 45 / 84 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-05**|**SPIRIT: Perceptive Shared Autonomy for Robust Robotic Manipulation under Deep Learning Uncertainty**|机构待确认|[2603.05111](http://arxiv.org/abs/2603.05111)|null|
+|**2026-03-05**|**GaussTwin: Unified Simulation and Correction with Gaussian Splatting for Robotic Digital Twins**|机构待确认|[2603.05108](http://arxiv.org/abs/2603.05108)|null|
+|**2026-03-05**|**A Unified Hybrid Control Architecture for Multi-DOF Robotic Manipulators**|机构待确认|[2603.04988](http://arxiv.org/abs/2603.04988)|null|
+|**2026-03-05**|**VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory**|机构待确认|[2603.04910](http://arxiv.org/abs/2603.04910)|**[link](https://github.com/HarryLui98/code_vpwem)**|
+|**2026-03-05**|**Hyperbolic Multiview Pretraining for Robotic Manipulation**|机构待确认|[2603.04848](http://arxiv.org/abs/2603.04848)|null|
+|**2026-03-05**|**Task-Relevant and Irrelevant Region-Aware Augmentation for Generalizable Vision-Based Imitation Learning in Agricultural Manipulation**|机构待确认|[2603.04845](http://arxiv.org/abs/2603.04845)|null|
 |**2026-03-05**|**Data-Driven Control of a Magnetically Actuated Fish-Like Robot**|机构待确认|[2603.04787](http://arxiv.org/abs/2603.04787)|null|
 |**2026-03-04**|**RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies**|机构待确认|[2603.04639](http://arxiv.org/abs/2603.04639)|null|
 |**2026-03-04**|**ELLIPSE: Evidential Learning for Robust Waypoints and Uncertainties**|机构待确认|[2603.04585](http://arxiv.org/abs/2603.04585)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-28**|**COMBAT: Conditional World Models for Behavioral Agent Training**|机构待确认|[2603.00825](http://arxiv.org/abs/2603.00825)|null|
 |**2026-02-28**|**UniHM: Unified Dexterous Hand Manipulation with Vision Language Model**|机构待确认|[2603.00732](http://arxiv.org/abs/2603.00732)|null|
 |**2026-02-28**|**TGM-VLA: Task-Guided Mixup for Sampling-Efficient and Robust Robotic Manipulation**|机构待确认|[2603.00615](http://arxiv.org/abs/2603.00615)|**[link](https://github.com/PuFanqi23/TGM-VLA)**|
-|**2026-02-28**|**Zero-Shot Robotic Manipulation via 3D Gaussian Splatting-Enhanced Multimodal Retrieval-Augmented Generation**|机构待确认|[2603.00500](http://arxiv.org/abs/2603.00500)|null|
-|**2026-02-27**|**Planning from Observation and Interaction**|机构待确认|[2602.24121](http://arxiv.org/abs/2602.24121)|null|
-|**2026-02-27**|**ABPolicy: Asynchronous B-Spline Flow Policy for Real-Time and Smooth Robotic Manipulation**|机构待确认|[2602.23901](http://arxiv.org/abs/2602.23901)|null|
-|**2026-02-27**|**Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping**|机构待确认|[2602.23870](http://arxiv.org/abs/2602.23870)|null|
-|**2026-02-27**|**Beyond State-Wise Mirror Descent: Offline Policy Optimization with Parameteric Policies**|机构待确认|[2602.23811](http://arxiv.org/abs/2602.23811)|null|
-|**2026-02-27**|**Actor-Critic Pretraining for Proximal Policy Optimization**|机构待确认|[2602.23804](http://arxiv.org/abs/2602.23804)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 45 / 84 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 45 / 84 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>

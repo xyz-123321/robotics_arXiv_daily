@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 62 / 131 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 62 / 131 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-17**|**V-DyKnow: A Dynamic Benchmark for Time-Sensitive Knowledge in Vision Language Models**|机构待确认|[2603.16581](http://arxiv.org/abs/2603.16581)|null|
+|**2026-03-17**|**Segmentation-Based Attention Entropy: Detecting and Mitigating Object Hallucinations in Large Vision-Language Models**|机构待确认|[2603.16558](http://arxiv.org/abs/2603.16558)|null|
+|**2026-03-17**|**Visual Distraction Undermines Moral Reasoning in Vision-Language Models**|机构待确认|[2603.16445](http://arxiv.org/abs/2603.16445)|null|
+|**2026-03-17**|**Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation**|机构待确认|[2603.16284](http://arxiv.org/abs/2603.16284)|**[link](https://github.com/huttersadan/LTS-FS)**|
+|**2026-03-17**|**FG-SGL: Fine-Grained Semantic Guidance Learning via Motion Process Decomposition for Micro-Gesture Recognition**|机构待确认|[2603.16269](http://arxiv.org/abs/2603.16269)|null|
+|**2026-03-17**|**Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning**|机构待确认|[2603.16189](http://arxiv.org/abs/2603.16189)|null|
+|**2026-03-17**|**PathGLS: Evaluating Pathology Vision-Language Models without Ground Truth through Multi-Dimensional Consistency**|机构待确认|[2603.16113](http://arxiv.org/abs/2603.16113)|**[link](https://github.com/My13ad/PathGLS)**|
+|**2026-03-17**|**LICA: Layered Image Composition Annotations for Graphic Design Research**|机构待确认|[2603.16098](http://arxiv.org/abs/2603.16098)|null|
+|**2026-03-17**|**Parallel In-context Learning for Large Vision Language Models**|机构待确认|[2603.16092](http://arxiv.org/abs/2603.16092)|**[link](https://github.com/yshinya6/parallel-icl)**|
+|**2026-03-17**|**Interact3D: Compositional 3D Generation of Interactive Objects**|机构待确认|[2603.16085](http://arxiv.org/abs/2603.16085)|null|
+|**2026-03-17**|**Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models**|机构待确认|[2603.16065](http://arxiv.org/abs/2603.16065)|null|
+|**2026-03-16**|**Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models**|机构待确认|[2603.16001](http://arxiv.org/abs/2603.16001)|**[link](https://github.com/LezJ/ATV-Pruning)**|
+|**2026-03-16**|**Do Not Leave a Gap: Hallucination-Free Object Concealment in Vision-Language Models**|机构待确认|[2603.15940](http://arxiv.org/abs/2603.15940)|null|
 |**2026-03-16**|**AsgardBench - Evaluating Visually Grounded Interactive Planning Under Minimal Feedback**|机构待确认|[2603.15888](http://arxiv.org/abs/2603.15888)|null|
 |**2026-03-16**|**Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**|机构待确认|[2603.15557](http://arxiv.org/abs/2603.15557)|null|
 |**2026-03-16**|**ViX-Ray: A Vietnamese Chest X-Ray Dataset for Vision-Language Models**|机构待确认|[2603.15513](http://arxiv.org/abs/2603.15513)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-13**|**Navig-AI-tion: Navigation by Contextual AI and Spatial Audio**|机构待确认|[2603.13200](http://arxiv.org/abs/2603.13200)|null|
 |**2026-03-13**|**Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos**|机构待确认|[2603.13185](http://arxiv.org/abs/2603.13185)|**[link](https://github.com/rohithpeddi/WorldSGG)**|
 |**2026-03-13**|**Geometry-Guided Camera Motion Understanding in VideoLLMs**|机构待确认|[2603.13119](http://arxiv.org/abs/2603.13119)|null|
-|**2026-03-13**|**Evaluating VLMs' Spatial Reasoning Over Robot Motion: A Step Towards Robot Planning with Motion Preferences**|机构待确认|[2603.13100](http://arxiv.org/abs/2603.13100)|null|
-|**2026-03-13**|**Topo-R1: Detecting Topological Anomalies via Vision-Language Models**|机构待确认|[2603.13054](http://arxiv.org/abs/2603.13054)|null|
-|**2026-03-13**|**ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models**|机构待确认|[2603.13033](http://arxiv.org/abs/2603.13033)|null|
-|**2026-03-13**|**A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks**|机构待确认|[2603.12998](http://arxiv.org/abs/2603.12998)|null|
-|**2026-03-13**|**Test-Time Attention Purification for Backdoored Large Vision Language Models**|机构待确认|[2603.12989](http://arxiv.org/abs/2603.12989)|null|
-|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|机构待确认|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
-|**2026-03-13**|**MotionAnymesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins**|机构待确认|[2603.12936](http://arxiv.org/abs/2603.12936)|null|
-|**2026-03-13**|**Rethinking VLMs for Image Forgery Detection and Localization**|机构待确认|[2603.12930](http://arxiv.org/abs/2603.12930)|**[link](https://github.com/sha0fengGuo/IFDL-VLM)**|
-|**2026-03-13**|**Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models**|机构待确认|[2603.12893](http://arxiv.org/abs/2603.12893)|**[link](https://github.com/NVlabs/finite-difference-flow-optimization)**|
-|**2026-03-13**|**NanoVDR: Distilling a 2B Vision-Language Retriever into a 70M Text-Only Encoder for Visual Document Retrieval**|机构待确认|[2603.12824](http://arxiv.org/abs/2603.12824)|null|
-|**2026-03-13**|**Adaptive Vision-Language Model Routing for Computer Use Agents**|机构待确认|[2603.12823](http://arxiv.org/abs/2603.12823)|**[link](https://github.com/vllm-project/semantic-router)**|
-|**2026-03-13**|**What Makes VLMs Robust? Towards Reconciling Robustness and Accuracy in Vision-Language Models**|机构待确认|[2603.12799](http://arxiv.org/abs/2603.12799)|null|
-|**2026-03-13**|**Generalized Recognition of Basic Surgical Actions Enables Skill Assessment and Vision-Language-Model-based Surgical Planning**|机构待确认|[2603.12787](http://arxiv.org/abs/2603.12787)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 62 / 131 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 62 / 131 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>

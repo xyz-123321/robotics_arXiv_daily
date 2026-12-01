@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 14 / 84 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 14 / 84 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation**|机构待确认|[2610.00575](http://arxiv.org/abs/2610.00575)|null|
+|**2026-09-30**|**Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?**|机构待确认|[2609.40341](http://arxiv.org/abs/2609.40341)|null|
+|**2026-09-30**|**STARS: From Spatiotemporal Dynamics to Social Representations in Human-Robot Interaction**|机构待确认|[2609.40245](http://arxiv.org/abs/2609.40245)|**[link](https://larg.github.io/stars/)**|
+|**2026-09-30**|**Tactile Curiosity Drives Robot Interaction**|机构待确认|[2609.40134](http://arxiv.org/abs/2609.40134)|**[link](https://go.klem.nz/tacex)**|
+|**2026-09-30**|**Identifiable Decomposition of Submovements in Human Hand Trajectories**|机构待确认|[2609.40012](http://arxiv.org/abs/2609.40012)|null|
+|**2026-09-30**|**Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models**|机构待确认|[2609.39820](http://arxiv.org/abs/2609.39820)|null|
 |**2026-09-30**|**Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model**|机构待确认|[2609.39794](http://arxiv.org/abs/2609.39794)|null|
 |**2026-09-30**|**RoboCoach: World Models as Active Coaches for Compositional Robot Skills**|机构待确认|[2609.39685](http://arxiv.org/abs/2609.39685)|**[link](https://robocoach-ai.github.io/)**|
 |**2026-09-30**|**GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives**|机构待确认|[2609.39601](http://arxiv.org/abs/2609.39601)|**[link](https://groundingpi.github.io/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-28**|**Learning to Act under Visual Interruptions with Vision-Language-Action Models**|机构待确认|[2609.35003](http://arxiv.org/abs/2609.35003)|**[link](https://minglejiang.github.io/Mail-Bench/)**|
 |**2026-09-28**|**ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning**|机构待确认|[2609.34982](http://arxiv.org/abs/2609.34982)|**[link](https://github.com/Di-Zhu123/ActionUNet)**|
 |**2026-09-28**|**Proactive Dialogue Policy Optimization via Cognitive-State Transition**|机构待确认|[2609.34948](http://arxiv.org/abs/2609.34948)|null|
-|**2026-09-28**|**Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning**|机构待确认|[2609.34794](http://arxiv.org/abs/2609.34794)|**[link](https://github.com/ocean-luna/openvla-decide-then-explain)**|
-|**2026-09-28**|**HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**|机构待确认|[2609.34674](http://arxiv.org/abs/2609.34674)|**[link](http://shinben0327.github.io/hoi-retarget)**|
-|**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|机构待确认|[2609.34554](http://arxiv.org/abs/2609.34554)|null|
-|**2026-09-28**|**ARS: Agentic Reward System for Robot Learning**|机构待确认|[2609.34484](http://arxiv.org/abs/2609.34484)|**[link](https://github.com/midea-ai/ars)**|
-|**2026-09-28**|**From World Models to World Action Models: Rethinking Next-State Prediction**|机构待确认|[2609.34414](http://arxiv.org/abs/2609.34414)|null|
-|**2026-09-28**|**RoboIRGBench: Benchmarking Implicit Referential Grounding in Vision-Language-Action Models**|机构待确认|[2609.34384](http://arxiv.org/abs/2609.34384)|**[link](https://aernar.github.io/RoboIRGBench/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 14 / 84 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 14 / 84 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

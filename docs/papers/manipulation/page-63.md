@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 63 / 84 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 63 / 84 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-16**|**Open TeleDex: A Hardware-Agnostic Teleoperation System for Imitation Learning based Dexterous Manipulation**|机构待确认|[2510.14771](http://arxiv.org/abs/2510.14771)|null|
+|**2025-10-16**|**Accelerated Multi-Modal Motion Planning Using Context-Conditioned Diffusion Models**|机构待确认|[2510.14615](http://arxiv.org/abs/2510.14615)|null|
+|**2025-10-16**|**Restoring Noisy Demonstration for Imitation Learning With Diffusion Models**|机构待确认|[2510.14467](http://arxiv.org/abs/2510.14467)|null|
+|**2025-10-16**|**Expertise need not monopolize: Action-Specialized Mixture of Experts for Vision-Language-Action Learning**|机构待确认|[2510.14300](http://arxiv.org/abs/2510.14300)|null|
+|**2025-10-15**|**ViTacGen: Robotic Pushing with Vision-to-Touch Generation**|机构待确认|[2510.14117](http://arxiv.org/abs/2510.14117)|null|
+|**2025-10-15**|**Optimistic Reinforcement Learning-Based Skill Insertions for Task and Motion Planning**|机构待确认|[2510.14065](http://arxiv.org/abs/2510.14065)|null|
 |**2025-10-17**|**CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations**|机构待确认|[2510.14049](http://arxiv.org/abs/2510.14049)|null|
 |**2025-10-15**|**LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models**|机构待确认|[2510.13626](http://arxiv.org/abs/2510.13626)|null|
 |**2025-10-15**|**Efficient Force and Stiffness Prediction in Robotic Produce Handling with a Piezoresistive Pressure Sensor**|机构待确认|[2510.13616](http://arxiv.org/abs/2510.13616)|**[link](https://drive.google.com/drive/folders/1jol-_z6gaUfjpL1Qi7EG420usTbVSodv?usp=sharing)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-10-09**|**Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation**|机构待确认|[2510.08807](http://arxiv.org/abs/2510.08807)|null|
 |**2025-10-09**|**Geometry-aware Policy Imitation**|机构待确认|[2510.08787](http://arxiv.org/abs/2510.08787)|null|
 |**2025-10-09**|**Point and Go: Intuitive Reference Frame Reallocation in Mode Switching for Assistive Robotics**|机构待确认|[2510.08753](http://arxiv.org/abs/2510.08753)|null|
-|**2025-10-09**|**Agent Learning via Early Experience**|机构待确认|[2510.08558](http://arxiv.org/abs/2510.08558)|null|
-|**2025-10-09**|**R2RGEN: Real-to-Real 3D Data Generation for Spatially Generalized Manipulation**|机构待确认|[2510.08547](http://arxiv.org/abs/2510.08547)|**[link](https://r2rgen.github.io/)**|
-|**2025-10-09**|**Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge**|机构待确认|[2510.08316](http://arxiv.org/abs/2510.08316)|null|
-|**2025-10-09**|**FastUMI-100K: Advancing Data-driven Robotic Manipulation with a Large-scale UMI-style Dataset**|机构待确认|[2510.08022](http://arxiv.org/abs/2510.08022)|**[link](https://github.com/MrKeee/FastUMI-100K)**|
-|**2025-10-09**|**DM1: MeanFlow with Dispersive Regularization for 1-Step Robotic Manipulation**|机构待确认|[2510.07865](http://arxiv.org/abs/2510.07865)|**[link](https://guowei-zou.github.io/dm1/)**|
-|**2025-10-09**|**Trajectory Conditioned Cross-embodiment Skill Transfer**|机构待确认|[2510.07773](http://arxiv.org/abs/2510.07773)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 63 / 84 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 63 / 84 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>

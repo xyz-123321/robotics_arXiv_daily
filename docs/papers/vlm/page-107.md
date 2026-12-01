@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-22**|**Beyond Human-prompting: Adaptive Prompt Tuning with Semantic Alignment for Anomaly Detection**|机构待确认|[2508.16157](http://arxiv.org/abs/2508.16157)|null|
+|**2025-08-22**|**Prompting with Sign Parameters for Low-resource Sign Language Instruction Generation**|机构待确认|[2508.16076](http://arxiv.org/abs/2508.16076)|**[link](https://openreview.net/pdf?id=KkVMBkjbra)**|
+|**2025-08-22**|**Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants**|机构待确认|[2508.16070](http://arxiv.org/abs/2508.16070)|null|
+|**2025-08-21**|**Glo-VLMs: Leveraging Vision-Language Models for Fine-Grained Diseased Glomerulus Classification**|机构待确认|[2508.15960](http://arxiv.org/abs/2508.15960)|null|
+|**2025-08-21**|**Semantic-Aware Ship Detection with Vision-Language Integration**|机构待确认|[2508.15930](http://arxiv.org/abs/2508.15930)|null|
+|**2025-08-21**|**VT-LVLM-AR: A Video-Temporal Large Vision-Language Model Adapter for Fine-Grained Action Recognition in Long-Term Videos**|机构待确认|[2508.15903](http://arxiv.org/abs/2508.15903)|null|
+|**2025-08-21**|**LLM-empowered Dynamic Prompt Routing for Vision-Language Models Tuning under Long-Tailed Distributions**|机构待确认|[2508.15688](http://arxiv.org/abs/2508.15688)|null|
+|**2025-08-21**|**Mind and Motion Aligned: A Joint Evaluation IsaacSim Benchmark for Task Planning and Low-Level Policies in Mobile Manipulation**|机构待确认|[2508.15663](http://arxiv.org/abs/2508.15663)|null|
+|**2025-08-21**|**DesignCLIP: Multimodal Learning with CLIP for Design Patent Understanding**|机构待确认|[2508.15297](http://arxiv.org/abs/2508.15297)|null|
+|**2025-08-21**|**Normal and Abnormal Pathology Knowledge-Augmented Vision-Language Model for Anomaly Detection in Pathology Images**|机构待确认|[2508.15256](http://arxiv.org/abs/2508.15256)|**[link](https://github.com/QuIIL/ICCV2025_Ano-NAViLa)**|
+|**2025-08-21**|**Pathology-Informed Latent Diffusion Model for Anomaly Detection in Lymph Node Metastasis**|机构待确认|[2508.15236](http://arxiv.org/abs/2508.15236)|**[link](https://github.com/QuIIL/AnoPILaD)**|
+|**2025-08-21**|**See it. Say it. Sorted: Agentic System for Compositional Diagram Generation**|机构待确认|[2508.15222](http://arxiv.org/abs/2508.15222)|**[link](https://github.com/hantaoZhangrichard/see_it_say_it_sorted.git)**|
+|**2025-08-21**|**ContextualLVLM-Agent: A Holistic Framework for Multi-Turn Visually-Grounded Dialogue and Complex Instruction Following**|机构待确认|[2508.15164](http://arxiv.org/abs/2508.15164)|null|
 |**2025-08-20**|**MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs**|机构待确认|[2508.15036](http://arxiv.org/abs/2508.15036)|null|
 |**2025-08-20**|**WISE-FUSE: Efficient Whole Slide Image Encoding via Coarse-to-Fine Patch Selection with VLM and LLM Knowledge Fusion**|机构待确认|[2508.14537](http://arxiv.org/abs/2508.14537)|null|
 |**2025-08-19**|**Multi-Rationale Explainable Object Recognition via Contrastive Conditional Inference**|机构待确认|[2508.14280](http://arxiv.org/abs/2508.14280)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-17**|**M3PO: Multimodal-Model-Guided Preference Optimization for Visual Instruction Following**|机构待确认|[2508.12458](http://arxiv.org/abs/2508.12458)|null|
 |**2025-08-17**|**X-Ray-CoT: Interpretable Chest X-ray Diagnosis with Vision-Language Models via Chain-of-Thought Reasoning**|机构待确认|[2508.12455](http://arxiv.org/abs/2508.12455)|null|
 |**2025-08-17**|**LMAD: Integrated End-to-End Vision-Language Model for Explainable Autonomous Driving**|机构待确认|[2508.12404](http://arxiv.org/abs/2508.12404)|null|
-|**2025-08-17**|**MPCAR: Multi-Perspective Contextual Augmentation for Enhanced Visual Reasoning in Large Vision-Language Models**|机构待确认|[2508.12400](http://arxiv.org/abs/2508.12400)|null|
-|**2025-08-17**|**Federated Cross-Modal Style-Aware Prompt Generation**|机构待确认|[2508.12399](http://arxiv.org/abs/2508.12399)|null|
-|**2025-08-15**|**Reinforcing Video Reasoning Segmentation to Think Before It Segments**|机构待确认|[2508.11538](http://arxiv.org/abs/2508.11538)|null|
-|**2025-08-15**|**OVSegDT: Segmenting Transformer for Open-Vocabulary Object Goal Navigation**|机构待确认|[2508.11479](http://arxiv.org/abs/2508.11479)|**[link](https://github.com/CognitiveAISystems/OVSegDT)**|
-|**2025-08-15**|**ImagiDrive: A Unified Imagination-and-Planning Framework for Autonomous Driving**|机构待确认|[2508.11428](http://arxiv.org/abs/2508.11428)|null|
-|**2025-08-15**|**Semantically Guided Adversarial Testing of Vision Models Using Language Models**|机构待确认|[2508.11341](http://arxiv.org/abs/2508.11341)|null|
-|**2025-08-15**|**Noise Matters: Optimizing Matching Noise for Diffusion Classifiers**|机构待确认|[2508.11330](http://arxiv.org/abs/2508.11330)|null|
-|**2025-08-15**|**Logic Unseen: Revealing the Logical Blindspots of Vision-Language Models**|机构待确认|[2508.11317](http://arxiv.org/abs/2508.11317)|null|
-|**2025-08-15**|**Vision-Language Models display a strong gender bias**|机构待确认|[2508.11262](http://arxiv.org/abs/2508.11262)|null|
-|**2025-08-15**|**Generalized Decoupled Learning for Enhancing Open-Vocabulary Dense Perception**|机构待确认|[2508.11256](http://arxiv.org/abs/2508.11256)|**[link](https://github.com/xiaomoguhz/DeCLIP)**|
-|**2025-08-15**|**UAV-VL-R1: Generalizing Vision-Language Models via Supervised Fine-Tuning and Multi-Stage GRPO for UAV Visual Reasoning**|机构待确认|[2508.11196](http://arxiv.org/abs/2508.11196)|null|
-|**2025-08-15**|**Fine-Grained VLM Fine-tuning via Latent Hierarchical Adapter Learning**|机构待确认|[2508.11176](http://arxiv.org/abs/2508.11176)|null|
-|**2025-08-15**|**Better Supervised Fine-tuning for VQA: Integer-Only Loss**|机构待确认|[2508.11170](http://arxiv.org/abs/2508.11170)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>

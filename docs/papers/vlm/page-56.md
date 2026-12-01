@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 56 / 131 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 56 / 131 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-03**|**CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning**|机构待确认|[2604.03231](http://arxiv.org/abs/2604.03231)|null|
+|**2026-04-03**|**The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling**|机构待确认|[2604.03191](http://arxiv.org/abs/2604.03191)|null|
+|**2026-04-03**|**EffiMiniVLM: A Compact Dual-Encoder Regression Framework**|机构待确认|[2604.03172](http://arxiv.org/abs/2604.03172)|null|
+|**2026-04-03**|**Chart-RL: Policy Optimization Reinforcement Learning for Enhanced Visual Reasoning in Chart Question Answering with Vision Language Models**|机构待确认|[2604.03157](http://arxiv.org/abs/2604.03157)|null|
+|**2026-04-03**|**FSUNav: A Cerebrum-Cerebellum Architecture for Fast, Safe, and Universal Zero-Shot Goal-Oriented Navigation**|机构待确认|[2604.03139](http://arxiv.org/abs/2604.03139)|null|
+|**2026-04-03**|**Revealing Physical-World Semantic Vulnerabilities: Universal Adversarial Patches for Infrared Vision-Language Models**|机构待确认|[2604.03117](http://arxiv.org/abs/2604.03117)|**[link](https://github.com/dyx6663/UCGP)**|
+|**2026-04-03**|**QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection**|机构待确认|[2604.03040](http://arxiv.org/abs/2604.03040)|null|
+|**2026-04-03**|**Collaborative Multi-Mode Pruning for Vision-Language Models**|机构待确认|[2604.02956](http://arxiv.org/abs/2604.02956)|**[link](https://github.com/Wuzimeng/CoMP.git)**|
+|**2026-04-03**|**Toward an Artificial General Teacher: Procedural Geometry Data Generation and Visual Grounding with Vision-Language Models**|机构待确认|[2604.02893](http://arxiv.org/abs/2604.02893)|null|
+|**2026-04-03**|**InstructTable: Improving Table Structure Recognition Through Instructions**|机构待确认|[2604.02880](http://arxiv.org/abs/2604.02880)|null|
+|**2026-04-03**|**MMPhysVideo: Scaling Physical Plausibility in Video Generation via Joint Multimodal Modeling**|机构待确认|[2604.02817](http://arxiv.org/abs/2604.02817)|**[link](https://shubolin028.github.io/MMPhysVideo-Page)**|
+|**2026-04-03**|**Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision**|机构待确认|[2604.02812](http://arxiv.org/abs/2604.02812)|null|
+|**2026-04-03**|**PaveBench: A Versatile Benchmark for Pavement Distress Perception and Interactive Vision-Language Analysis**|机构待确认|[2604.02804](http://arxiv.org/abs/2604.02804)|null|
 |**2026-04-03**|**EnsemHalDet: Robust VLM Hallucination Detection via Ensemble of Internal State Detectors**|机构待确认|[2604.02784](http://arxiv.org/abs/2604.02784)|null|
 |**2026-04-03**|**Moondream Segmentation: From Words to Masks**|机构待确认|[2604.02593](http://arxiv.org/abs/2604.02593)|**[link](https://moondream.ai/me/playground)**|
 |**2026-04-02**|**WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Language Models**|机构待确认|[2604.02570](http://arxiv.org/abs/2604.02570)|**[link](https://github.com/SAI-Lab-NYU/WSVD}{)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-04-01**|**LinguDistill: Recovering Linguistic Ability in Vision- Language Models via Selective Cross-Modal Distillation**|机构待确认|[2604.00829](http://arxiv.org/abs/2604.00829)|null|
 |**2026-04-01**|**Continual Vision-Language Learning for Remote Sensing: Benchmarking and Analysis**|机构待确认|[2604.00820](http://arxiv.org/abs/2604.00820)|null|
 |**2026-04-01**|**An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models**|机构待确认|[2604.00784](http://arxiv.org/abs/2604.00784)|null|
-|**2026-04-01**|**IWP: Token Pruning as Implicit Weight Pruning in Large Vision Language Models**|机构待确认|[2604.00757](http://arxiv.org/abs/2604.00757)|null|
-|**2026-04-01**|**HarassGuard: Detecting Harassment Behaviors in Social Virtual Reality with Vision-Language Models**|机构待确认|[2604.00592](http://arxiv.org/abs/2604.00592)|null|
-|**2026-04-01**|**AceTone: Bridging Words and Colors for Conditional Image Grading**|机构待确认|[2604.00530](http://arxiv.org/abs/2604.00530)|null|
-|**2026-04-01**|**Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding**|机构待确认|[2604.00528](http://arxiv.org/abs/2604.00528)|null|
-|**2026-04-01**|**A Reasoning-Enabled Vision-Language Foundation Model for Chest X-ray Interpretation**|机构待确认|[2604.00493](http://arxiv.org/abs/2604.00493)|**[link](https://github.com/YBZh/CheXOne)**|
-|**2026-04-01**|**All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models**|机构待确认|[2604.00479](http://arxiv.org/abs/2604.00479)|null|
-|**2026-04-01**|**First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models**|机构待确认|[2604.00455](http://arxiv.org/abs/2604.00455)|**[link](https://github.com/jiwooha20/FLB)**|
-|**2026-03-31**|**Prompt-Guided Prefiltering for VLM Image Compression**|机构待确认|[2604.00314](http://arxiv.org/abs/2604.00314)|**[link](https://github.com/bardia-az/pgp-vlm-compression)**|
-|**2026-03-31**|**The Geometry of Compromise: Unlocking Generative Capabilities via Controllable Modality Alignment**|机构待确认|[2604.00279](http://arxiv.org/abs/2604.00279)|null|
-|**2026-03-31**|**Q-Mask: Query-driven Causal Masks for Text Anchoring in OCR-Oriented Vision-Language Models**|机构待确认|[2604.00161](http://arxiv.org/abs/2604.00161)|null|
-|**2026-03-31**|**Hierarchical Pre-Training of Vision Encoders with Large Language Models**|机构待确认|[2604.00086](http://arxiv.org/abs/2604.00086)|null|
-|**2026-03-31**|**Scaling Video Pretraining for Surgical Foundation Models**|机构待确认|[2603.29966](http://arxiv.org/abs/2603.29966)|null|
-|**2026-03-31**|**DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA**|机构待确认|[2603.29844](http://arxiv.org/abs/2603.29844)|**[link](https://xpeng-robotics.github.io/dial)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 56 / 131 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 56 / 131 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>

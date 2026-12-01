@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 21 / 84 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 21 / 84 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-27**|**Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling**|机构待确认|[2608.26800](http://arxiv.org/abs/2608.26800)|null|
+|**2026-08-30**|**PredVLA: Predictive Sensorimotor Modeling for Sub-Million-Parameter Robot Manipulation**|机构待确认|[2608.26673](http://arxiv.org/abs/2608.26673)|null|
+|**2026-08-27**|**FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation**|机构待确认|[2608.26645](http://arxiv.org/abs/2608.26645)|null|
+|**2026-08-27**|**Memory Anchors for Continual Robot Learning**|机构待确认|[2608.26545](http://arxiv.org/abs/2608.26545)|null|
+|**2026-08-26**|**WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression**|机构待确认|[2608.26239](http://arxiv.org/abs/2608.26239)|null|
+|**2026-08-27**|**Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization**|机构待确认|[2608.26103](http://arxiv.org/abs/2608.26103)|**[link](https://robbyant-research.github.io/Zero-WAM/)**|
 |**2026-08-26**|**Fast Generative Grasping via Lie Group-Constrained MeanFlow**|机构待确认|[2608.26076](http://arxiv.org/abs/2608.26076)|null|
 |**2026-08-26**|**StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models**|机构待确认|[2608.26067](http://arxiv.org/abs/2608.26067)|null|
 |**2026-08-26**|**$R^3$ : Training Robots to Reason in Natural Language via Reinforcement Learning**|机构待确认|[2608.26053](http://arxiv.org/abs/2608.26053)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-21**|**Neural-Primitive: An Efficient End-to-end Local Planner with Primitive-based Imitation Learning for Autonomous Flight**|机构待确认|[2608.20948](http://arxiv.org/abs/2608.20948)|null|
 |**2026-08-21**|**Rethinking Demonstration Unlearning in Imitation Learning for Robotics**|机构待确认|[2608.20784](http://arxiv.org/abs/2608.20784)|null|
 |**2026-08-20**|**DreamHand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery**|机构待确认|[2608.20308](http://arxiv.org/abs/2608.20308)|**[link](https://ggxxii.github.io/dreamhand/)**|
-|**2026-08-20**|**RoMAN-Flow: Taming Autoregressive Normalizing Flows for Offline Reinforcement Learning in Robotic Manipulation**|机构待确认|[2608.20208](http://arxiv.org/abs/2608.20208)|**[link](https://github.com/konnyaku28/RoMAN-Flow)**|
-|**2026-08-20**|**Planning-Oriented End-to-End Autonomous Driving: Architectures, Evaluation, and Emerging Paradigms**|机构待确认|[2608.20111](http://arxiv.org/abs/2608.20111)|null|
-|**2026-08-20**|**Wave-Based Bilateral Teleoperation between Nonlinear Manipulators with Direct Contact Force Feedback**|机构待确认|[2608.20043](http://arxiv.org/abs/2608.20043)|null|
-|**2026-08-20**|**Learning Highly Dynamic Skills Transition for Quadruped Jumping Through Constrained Space**|机构待确认|[2608.19977](http://arxiv.org/abs/2608.19977)|null|
-|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|机构待确认|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
-|**2026-08-20**|**GOAG: Generative and Object-Agnostic Grasp Planner for Dexterous Robotic Manipulation**|机构待确认|[2608.19759](http://arxiv.org/abs/2608.19759)|**[link](https://cea-list.github.io/goagweb/)**|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 21 / 84 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 21 / 84 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

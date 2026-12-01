@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**RoboAssist: Interactive Human-Humanoid Planning for Long-Horizon Surgical Assistance**|机构待确认|[2609.39384](http://arxiv.org/abs/2609.39384)|**[link](https://roboassist.github.io)**|
+|**2026-09-30**|**NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation**|机构待确认|[2609.39000](http://arxiv.org/abs/2609.39000)|null|
+|**2026-09-29**|**Dense Temporal Motion Retargeting for Legged Robots**|机构待确认|[2609.38617](http://arxiv.org/abs/2609.38617)|**[link](https://jaeryeongnicolekim.com/Dense-Temporal-Motion-Retargeting-For-Legged-Robots/)**|
 |**2026-09-29**|**GestAdapt: Workspace-Conditioned Co-Speech Gesture Generation for Humanoid Robots**|机构待确认|[2609.38400](http://arxiv.org/abs/2609.38400)|null|
 |**2026-09-29**|**Learning Expressive and Compositional Motion Representation via Spectral Skills**|机构待确认|[2609.37677](http://arxiv.org/abs/2609.37677)|null|
 |**2026-09-29**|**OTRetarget: Joint Robot and Object Motion Retargeting via Optimal Transport**|机构待确认|[2609.36602](http://arxiv.org/abs/2609.36602)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-13**|**Skill Composition for Legged Robot Reinforcement Learning**|机构待确认|[2609.14647](http://arxiv.org/abs/2609.14647)|null|
 |**2026-09-02**|**Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement**|机构待确认|[2609.13236](http://arxiv.org/abs/2609.13236)|null|
 |**2026-09-11**|**DWMP: Leveraging Dual World Models for Humanoid Obstacle Traversal**|机构待确认|[2609.12347](http://arxiv.org/abs/2609.12347)|null|
-|**2026-09-10**|**PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving**|机构待确认|[2609.10372](http://arxiv.org/abs/2609.10372)|null|
-|**2026-09-13**|**SwingBot: Learning Whole-Body Brachiation for Humanoid Robots**|机构待确认|[2609.10283](http://arxiv.org/abs/2609.10283)|null|
-|**2026-09-08**|**TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model**|机构待确认|[2609.09158](http://arxiv.org/abs/2609.09158)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 2540 篇 · 第 11 / 51 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 11 / 51 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-13**|**SEAR: Self-Evolving Agentic Robotics**|机构待确认|[2610.18792](http://arxiv.org/abs/2610.18792)|null|
+|**2026-10-13**|**EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning**|机构待确认|[2610.18790](http://arxiv.org/abs/2610.18790)|null|
+|**2026-10-13**|**GreenWAM: A World Foundation Model for Robotics**|机构待确认|[2610.18774](http://arxiv.org/abs/2610.18774)|**[link](https://greenvla.github.io/GreenWAM)**|
+|**2026-10-13**|**ForkCast: Predictive Recovery for Vision-Language-Action Policies via Counterfactual Futures**|机构待确认|[2610.18650](http://arxiv.org/abs/2610.18650)|null|
+|**2026-10-13**|**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**|机构待确认|[2610.18568](http://arxiv.org/abs/2610.18568)|null|
+|**2026-10-13**|**Benchmarking Interaction-Oriented Aerial Mobility across Heterogeneous Environments**|机构待确认|[2610.18381](http://arxiv.org/abs/2610.18381)|null|
+|**2026-10-13**|**TRACE: Efficient Transfer Learning for Neural Whole-Body Control Across Humanoid Embodiments**|机构待确认|[2610.17999](http://arxiv.org/abs/2610.17999)|null|
 |**2026-10-13**|**Breaking the Average: Overcoming Convergent Defaults in Robotic Manipulation via Diagnostic Chain-of-Thought and Structured Guidance**|机构待确认|[2610.17983](http://arxiv.org/abs/2610.17983)|null|
 |**2026-10-13**|**WoVR+: World Model as Reliable Simulator for Versatile VLA Policy Optimization with RL**|机构待确认|[2610.17922](http://arxiv.org/abs/2610.17922)|null|
 |**2026-10-13**|**TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency**|机构待确认|[2610.17540](http://arxiv.org/abs/2610.17540)|**[link](https://tacitvla.github.io)**|
@@ -78,17 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-08**|**REMM: Revisable Embodied Memory for Manipulation**|机构待确认|[2610.12710](http://arxiv.org/abs/2610.12710)|**[link](https://revanthsenthil.github.io/remm/)**|
 |**2026-10-08**|**Spa-Bench: A Real-Robot Benchmark for Spatial Grounding in Vision-Language-Action Models**|机构待确认|[2610.12696](http://arxiv.org/abs/2610.12696)|**[link](https://justintiensmith.github.io/Spa-Bench/)**|
 |**2026-10-08**|**VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation**|机构待确认|[2610.12451](http://arxiv.org/abs/2610.12451)|**[link](https://boyaohan.github.io/VersaCamVLA.github.io/)**|
-|**2026-10-08**|**PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies**|机构待确认|[2610.12285](http://arxiv.org/abs/2610.12285)|null|
-|**2026-10-08**|**Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning**|机构待确认|[2610.12231](http://arxiv.org/abs/2610.12231)|null|
-|**2026-10-08**|**ContourVLA: A Closed-Loop Perception-Action Contour Policy for Generalized Referring Expression Segmentation**|机构待确认|[2610.12107](http://arxiv.org/abs/2610.12107)|null|
-|**2026-10-08**|**Recompose and Refine Latent Reasoning Flows for Vision-Language-Action Models**|机构待确认|[2610.12090](http://arxiv.org/abs/2610.12090)|null|
-|**2026-10-08**|**ManiUnit: A Manipulation Skill Dataset and Benchmark for Long-Horizon Tasks**|机构待确认|[2610.12089](http://arxiv.org/abs/2610.12089)|null|
-|**2026-10-08**|**Humanoid World Action Model With Joint State--Action Generation**|机构待确认|[2610.12026](http://arxiv.org/abs/2610.12026)|null|
-|**2026-10-08**|**REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models**|机构待确认|[2610.12007](http://arxiv.org/abs/2610.12007)|**[link](https://react-vla.github.io)**|
 
 </div>
 
-<p class="page-summary">共 2540 篇 · 第 11 / 51 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2547 篇 · 第 11 / 51 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

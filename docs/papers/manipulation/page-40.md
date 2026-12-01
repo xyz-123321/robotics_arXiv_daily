@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 40 / 84 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 40 / 84 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-03**|**Behavior-Constrained Reinforcement Learning with Receding-Horizon Credit Assignment for High-Performance Control**|机构待确认|[2604.03023](http://arxiv.org/abs/2604.03023)|null|
+|**2026-04-03**|**Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision**|机构待确认|[2604.02812](http://arxiv.org/abs/2604.02812)|null|
+|**2026-04-03**|**ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving**|机构待确认|[2604.02714](http://arxiv.org/abs/2604.02714)|**[link](https://zihaosheng.github.io/ExploreVLA/)**|
+|**2026-04-03**|**Complex-Valued GNNs for Distributed Basis-Invariant Control of Planar Systems**|机构待确认|[2604.02615](http://arxiv.org/abs/2604.02615)|null|
+|**2026-04-02**|**Tune to Learn: How Controller Gains Shape Robot Policy Learning**|机构待确认|[2604.02523](http://arxiv.org/abs/2604.02523)|**[link](https://younghyopark.me/tune-to-learn)**|
+|**2026-04-02**|**F2F-AP: Flow-to-Future Asynchronous Policy for Real-time Dynamic Manipulation**|机构待确认|[2604.02408](http://arxiv.org/abs/2604.02408)|null|
 |**2026-04-02**|**Cross-Modal Visuo-Tactile Object Perception**|机构待确认|[2604.02108](http://arxiv.org/abs/2604.02108)|null|
 |**2026-04-02**|**CompassAD: Intent-Driven 3D Affordance Grounding in Functionally Competing Objects**|机构待确认|[2604.02060](http://arxiv.org/abs/2604.02060)|null|
 |**2026-04-02**|**Integrated Identification of Collaborative Robots for Robot Assisted 3D Printing Processes**|机构待确认|[2604.01991](http://arxiv.org/abs/2604.01991)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-28**|**Liquid Networks with Mixture Density Heads for Efficient Imitation Learning**|机构待确认|[2603.27058](http://arxiv.org/abs/2603.27058)|null|
 |**2026-03-27**|**VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation**|机构待确认|[2603.26666](http://arxiv.org/abs/2603.26666)|null|
 |**2026-03-30**|**Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning**|机构待确认|[2603.26660](http://arxiv.org/abs/2603.26660)|null|
-|**2026-03-27**|**Partial Motion Imitation for Learning Cart Pushing with Legged Manipulators**|机构待确认|[2603.26659](http://arxiv.org/abs/2603.26659)|null|
-|**2026-03-27**|**Addressing Ambiguity in Imitation Learning through Product of Experts based Negative Feedback**|机构待确认|[2603.26467](http://arxiv.org/abs/2603.26467)|null|
-|**2026-03-27**|**120 Minutes and a Laptop: Minimalist Image-goal Navigation via Unsupervised Exploration and Offline RL**|机构待确认|[2603.26441](http://arxiv.org/abs/2603.26441)|null|
-|**2026-03-27**|**T-800: An 800 Hz Data Glove for Precise Hand Gesture Tracking**|机构待确认|[2603.26403](http://arxiv.org/abs/2603.26403)|null|
-|**2026-03-27**|**DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching**|机构待确认|[2603.26320](http://arxiv.org/abs/2603.26320)|null|
-|**2026-03-26**|**Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories**|机构待确认|[2603.25903](http://arxiv.org/abs/2603.25903)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 40 / 84 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 40 / 84 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>

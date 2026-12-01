@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 60 / 84 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 60 / 84 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-13**|**Harnessing Bounded-Support Evolution Strategies for Policy Refinement**|机构待确认|[2511.09923](http://arxiv.org/abs/2511.09923)|null|
+|**2025-11-13**|**Evolving Rules: Imitation and Best Response Learning in Cournot Oligopoly**|机构待确认|[2511.09839](http://arxiv.org/abs/2511.09839)|null|
+|**2025-11-13**|**Provably Safe Stein Variational Clarity-Aware Informative Planning**|机构待确认|[2511.09836](http://arxiv.org/abs/2511.09836)|**[link](https://usahai18.github.io/stein_clarity/))**|
+|**2025-11-12**|**A Robust Task-Level Control Architecture for Learned Dynamical Systems**|机构待确认|[2511.09790](http://arxiv.org/abs/2511.09790)|null|
+|**2025-11-12**|**Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy**|机构待确认|[2511.09737](http://arxiv.org/abs/2511.09737)|**[link](https://github.com/bramgrooten/sparc)**|
+|**2025-11-12**|**Baby Sophia: A Developmental Approach to Self-Exploration through Self-Touch and Hand Regard**|机构待确认|[2511.09727](http://arxiv.org/abs/2511.09727)|null|
 |**2025-11-12**|**SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning**|机构待确认|[2511.09681](http://arxiv.org/abs/2511.09681)|**[link](https://github.com/tairanhuang/seba)**|
 |**2025-11-12**|**Statistically Consistent Approximate Model Predictive Control**|机构待确认|[2511.09661](http://arxiv.org/abs/2511.09661)|null|
 |**2025-11-12**|**IFG: Internet-Scale Guidance for Functional Grasping Generation**|机构待确认|[2511.09558](http://arxiv.org/abs/2511.09558)|**[link](https://ifgrasping.github.io/)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-04**|**Dexterous Robotic Piano Playing at Scale**|机构待确认|[2511.02504](http://arxiv.org/abs/2511.02504)|null|
 |**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|机构待确认|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
 |**2025-10-31**|**A Step Toward World Models: A Survey on Robotic Manipulation**|机构待确认|[2511.02097](http://arxiv.org/abs/2511.02097)|null|
-|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|机构待确认|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
-|**2025-11-01**|**iFlyBot-VLA Technical Report**|机构待确认|[2511.01914](http://arxiv.org/abs/2511.01914)|null|
-|**2025-11-03**|**SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation**|机构待确认|[2511.01501](http://arxiv.org/abs/2511.01501)|null|
-|**2025-11-03**|**RobustVLA: Robustness-Aware Reinforcement Post-Training for Vision-Language-Action Models**|机构待确认|[2511.01331](http://arxiv.org/abs/2511.01331)|null|
-|**2025-11-03**|**Improving Needle Penetration via Precise Rotational Insertion Using Iterative Learning Control**|机构待确认|[2511.01256](http://arxiv.org/abs/2511.01256)|null|
-|**2025-11-03**|**Embodiment Transfer Learning for Vision-Language-Action Models**|机构待确认|[2511.01224](http://arxiv.org/abs/2511.01224)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 60 / 84 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 60 / 84 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>

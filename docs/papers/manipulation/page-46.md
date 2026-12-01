@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 46 / 84 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 46 / 84 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-28**|**Zero-Shot Robotic Manipulation via 3D Gaussian Splatting-Enhanced Multimodal Retrieval-Augmented Generation**|机构待确认|[2603.00500](http://arxiv.org/abs/2603.00500)|null|
+|**2026-02-27**|**Planning from Observation and Interaction**|机构待确认|[2602.24121](http://arxiv.org/abs/2602.24121)|null|
+|**2026-02-27**|**ABPolicy: Asynchronous B-Spline Flow Policy for Real-Time and Smooth Robotic Manipulation**|机构待确认|[2602.23901](http://arxiv.org/abs/2602.23901)|null|
+|**2026-02-27**|**Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping**|机构待确认|[2602.23870](http://arxiv.org/abs/2602.23870)|null|
+|**2026-02-27**|**Beyond State-Wise Mirror Descent: Offline Policy Optimization with Parameteric Policies**|机构待确认|[2602.23811](http://arxiv.org/abs/2602.23811)|null|
+|**2026-02-27**|**Actor-Critic Pretraining for Proximal Policy Optimization**|机构待确认|[2602.23804](http://arxiv.org/abs/2602.23804)|null|
 |**2026-02-27**|**StemVLA:An Open-Source Vision-Language-Action Model with Future 3D Spatial Geometry Knowledge and 4D Historical Representation**|机构待确认|[2602.23721](http://arxiv.org/abs/2602.23721)|null|
 |**2026-02-27**|**FAVLA: A Force-Adaptive Fast-Slow VLA model for Contact-Rich Robotic Manipulation**|机构待确认|[2602.23648](http://arxiv.org/abs/2602.23648)|null|
 |**2026-02-27**|**VCA: Vision-Click-Action Framework for Precise Manipulation of Segmented Objects in Target Ambiguous Environments**|机构待确认|[2602.23583](http://arxiv.org/abs/2602.23583)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-02-21**|**Issues with Measuring Task Complexity via Random Policies in Robotic Tasks**|机构待确认|[2602.18856](http://arxiv.org/abs/2602.18856)|null|
 |**2026-02-21**|**HeRO: Hierarchical 3D Semantic Representation for Pose-aware Object Manipulation**|机构待确认|[2602.18817](http://arxiv.org/abs/2602.18817)|**[link](https://github.com/Chongyang-99/HeRO)**|
 |**2026-02-21**|**RoboCurate: Harnessing Diversity with Action-Verified Neural Trajectory for Robot Learning**|机构待确认|[2602.18742](http://arxiv.org/abs/2602.18742)|**[link](https://seungkukim.github.io/robocurate/)**|
-|**2026-02-20**|**Enhancing Goal Inference via Correction Timing**|机构待确认|[2602.18603](http://arxiv.org/abs/2602.18603)|null|
-|**2026-02-20**|**SimVLA: A Simple VLA Baseline for Robotic Manipulation**|机构待确认|[2602.18224](http://arxiv.org/abs/2602.18224)|null|
-|**2026-02-20**|**UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models**|机构待确认|[2602.18020](http://arxiv.org/abs/2602.18020)|null|
-|**2026-02-20**|**Quasi-Periodic Gaussian Process Predictive Iterative Learning Control**|机构待确认|[2602.18014](http://arxiv.org/abs/2602.18014)|null|
-|**2026-02-20**|**Learning Optimal and Sample-Efficient Decision Policies with Guarantees**|机构待确认|[2602.17978](http://arxiv.org/abs/2602.17978)|null|
-|**2026-02-20**|**Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO**|机构待确认|[2602.17954](http://arxiv.org/abs/2602.17954)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 46 / 84 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 46 / 84 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

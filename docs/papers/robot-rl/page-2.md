@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 371 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**BARE: Body-Aware Reflexive Evasion for Humanoid Robots**|机构待确认|[2611.32642](https://arxiv.org/abs/2611.32642)|null|
+|**2026-11-24**|**ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning**|Zhejiang University<br>The University of Hong Kong <small>[来源](https://arxiv.org/html/2611.32639)</small>|[2611.32639](https://arxiv.org/abs/2611.32639)|null|
 |**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|机构待确认|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
 |**2026-11-24**|**Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation**|机构待确认|[2611.32238](https://arxiv.org/abs/2611.32238)|null|
 |**2026-11-24**|**SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal**|机构待确认|[2611.32186](https://arxiv.org/abs/2611.32186)|null|
@@ -80,12 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-21**|**VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping**|机构待确认|[2611.28752](https://arxiv.org/abs/2611.28752)|null|
 |**2026-11-21**|**Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning**|机构待确认|[2611.28616](https://arxiv.org/abs/2611.28616)|null|
 |**2026-11-20**|**Neural Fidelity Calibration for Informative Sim-to-Real Adaptation**|机构待确认|[2611.28274](https://arxiv.org/abs/2611.28274)|**[link](https://www.youwei-yu.com/nfc/)**|
-|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|机构待确认|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
-|**2026-11-20**|**Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models**|机构待确认|[2611.27645](https://arxiv.org/abs/2611.27645)|null|
 
 </div>
 
-<p class="page-summary">共 371 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

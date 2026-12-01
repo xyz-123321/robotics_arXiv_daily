@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 56 / 84 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 56 / 84 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|机构待确认|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
+|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|机构待确认|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
+|**2025-12-01**|**SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge**|机构待确认|[2512.01629](http://arxiv.org/abs/2512.01629)|**[link](https://heyumeng.com/SPARK/index.html)**|
+|**2025-12-01**|**A Cross-Embodiment Gripper Benchmark for Rigid-Object Manipulation in Aerial and Industrial Robotics**|机构待确认|[2512.01598](http://arxiv.org/abs/2512.01598)|null|
+|**2025-12-01**|**On robotic manipulators with time-dependent inertial parameters: From physical consistency to boundedness of the mass matrix**|机构待确认|[2512.01482](http://arxiv.org/abs/2512.01482)|null|
+|**2025-12-01**|**$\mathbf{M^3A}$ Policy: Mutable Material Manipulation Augmentation Policy through Photometric Re-rendering**|机构待确认|[2512.01446](http://arxiv.org/abs/2512.01446)|null|
 |**2025-12-01**|**PointNet4D: A Lightweight 4D Point Cloud Video Backbone for Online and Offline Perception in Robotic Applications**|机构待确认|[2512.01383](http://arxiv.org/abs/2512.01383)|null|
 |**2025-12-01**|**Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1**|机构待确认|[2512.01358](http://arxiv.org/abs/2512.01358)|null|
 |**2025-12-01**|**Discovering Self-Protective Falling Policy for Humanoid Robot via Deep Reinforcement Learning**|机构待确认|[2512.01336](http://arxiv.org/abs/2512.01336)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-25**|**ACE-F: A Cross Embodiment Foldable System with Force Feedback for Dexterous Teleoperation**|机构待确认|[2511.20887](http://arxiv.org/abs/2511.20887)|null|
 |**2025-11-25**|**MODEST: Multi-Optics Depth-of-Field Stereo Dataset**|机构待确认|[2511.20853](http://arxiv.org/abs/2511.20853)|**[link](https://modest-dataset.netlify.app/)**|
 |**2025-11-25**|**NOIR 2.0: Neural Signal Operated Intelligent Robots for Everyday Activities**|机构待确认|[2511.20848](http://arxiv.org/abs/2511.20848)|null|
-|**2025-11-25**|**OVAL-Grasp: Open-Vocabulary Affordance Localization for Task Oriented Grasping**|机构待确认|[2511.20841](http://arxiv.org/abs/2511.20841)|null|
-|**2025-11-25**|**Conformal Safety Monitoring for Flight Testing: A Case Study in Data-Driven Safety Learning**|机构待确认|[2511.20811](http://arxiv.org/abs/2511.20811)|null|
-|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
-|**2025-11-25**|**Safe and Stable Neural Network Dynamical Systems for Robot Motion Planning**|机构待确认|[2511.20593](http://arxiv.org/abs/2511.20593)|**[link](https://github.com/allemmbinn/S2NNDS)**|
-|**2025-11-25**|**Gated Uncertainty-Aware Runtime Dual Invariants for Neural Signal-Controlled Robotics**|机构待确认|[2511.20570](http://arxiv.org/abs/2511.20570)|null|
-|**2025-11-25**|**Metric, inertially aligned monocular state estimation via kinetodynamic priors**|机构待确认|[2511.20496](http://arxiv.org/abs/2511.20496)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 56 / 84 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 56 / 84 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>

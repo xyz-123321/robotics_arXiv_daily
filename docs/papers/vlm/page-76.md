@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 76 / 131 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 76 / 131 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-21**|**Improving MoE Compute Efficiency by Composing Weight and Data Sparsity**|机构待确认|[2601.15370](http://arxiv.org/abs/2601.15370)|null|
+|**2026-01-21**|**Towards Understanding Best Practices for Quantization of Vision-Language Models**|机构待确认|[2601.15287](http://arxiv.org/abs/2601.15287)|**[link](https://github.com/gautomdas/mmq)**|
+|**2026-01-21**|**Iterative Refinement Improves Compositional Image Generation**|机构待确认|[2601.15286](http://arxiv.org/abs/2601.15286)|**[link](https://iterative-img-gen.github.io/)**|
+|**2026-01-21**|**PROGRESSLM: Towards Progress Reasoning in Vision-Language Models**|机构待确认|[2601.15224](http://arxiv.org/abs/2601.15224)|**[link](https://progresslm.github.io/ProgressLM/)**|
+|**2026-01-21**|**Training-Free and Interpretable Hateful Video Detection via Multi-stage Adversarial Reasoning**|机构待确认|[2601.15115](http://arxiv.org/abs/2601.15115)|**[link](https://github.com/Multimodal-Intelligence-Lab-MIL/MARS)**|
+|**2026-01-21**|**Unified Multi-Dataset Training for TBPS**|机构待确认|[2601.14978](http://arxiv.org/abs/2601.14978)|null|
+|**2026-01-21**|**Vision-Language Models on the Edge for Real-Time Robotic Perception**|机构待确认|[2601.14921](http://arxiv.org/abs/2601.14921)|null|
+|**2026-01-21**|**HumanoidVLM: Vision-Language-Guided Impedance Control for Contact-Rich Humanoid Manipulation**|机构待确认|[2601.14874](http://arxiv.org/abs/2601.14874)|null|
+|**2026-01-21**|**Measuring and Aligning Abstraction in Vision-Language Models with Medical Taxonomies**|机构待确认|[2601.14827](http://arxiv.org/abs/2601.14827)|null|
+|**2026-01-21**|**Does medical specialization of VLMs enhance discriminative power?: A comprehensive investigation through feature distribution analysis**|机构待确认|[2601.14774](http://arxiv.org/abs/2601.14774)|null|
+|**2026-01-21**|**Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning**|机构待确认|[2601.14750](http://arxiv.org/abs/2601.14750)|**[link](https://github.com/TencentBAC/RoT)**|
+|**2026-01-21**|**DeepMoLM: Leveraging Visual and Geometric Structural Information for Molecule-Text Modeling**|机构待确认|[2601.14732](http://arxiv.org/abs/2601.14732)|**[link](https://github.com/1anj/DeepMoLM)**|
+|**2026-01-21**|**Typhoon OCR: Open Vision-Language Model For Thai Document Extraction**|机构待确认|[2601.14722](http://arxiv.org/abs/2601.14722)|null|
 |**2026-01-21**|**Unified Multimodal and Multilingual Retrieval via Multi-Task Learning with NLU Integration**|机构待确认|[2601.14714](http://arxiv.org/abs/2601.14714)|null|
 |**2026-01-21**|**AutoDriDM: An Explainable Benchmark for Decision-Making of Vision-Language Models in Autonomous Driving**|机构待确认|[2601.14702](http://arxiv.org/abs/2601.14702)|null|
 |**2026-01-21**|**Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis**|机构待确认|[2601.14637](http://arxiv.org/abs/2601.14637)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-16**|**Image-Text Knowledge Modeling for Unsupervised Multi-Scenario Person Re-Identification**|机构待确认|[2601.11243](http://arxiv.org/abs/2601.11243)|null|
 |**2026-01-16**|**MMedExpert-R1: Strengthening Multimodal Medical Reasoning via Domain-Specific Adaptation and Clinical Guideline Reinforcement**|机构待确认|[2601.10949](http://arxiv.org/abs/2601.10949)|null|
 |**2026-01-16**|**PatientVLM Meets DocVLM: Pre-Consultation Dialogue Between Vision-Language Models for Efficient Diagnosis**|机构待确认|[2601.10945](http://arxiv.org/abs/2601.10945)|null|
-|**2026-01-15**|**Can Vision-Language Models Understand Construction Workers? An Exploratory Study**|机构待确认|[2601.10835](http://arxiv.org/abs/2601.10835)|null|
-|**2026-01-15**|**Future Optical Flow Prediction Improves Robot Control & Video Generation**|机构待确认|[2601.10781](http://arxiv.org/abs/2601.10781)|**[link](https://fofpred.github.io)**|
-|**2026-01-15**|**Alterbute: Editing Intrinsic Attributes of Objects in Images**|机构待确认|[2601.10714](http://arxiv.org/abs/2601.10714)|**[link](https://talreiss.github.io/alterbute/)**|
-|**2026-01-15**|**From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion**|机构待确认|[2601.10710](http://arxiv.org/abs/2601.10710)|null|
-|**2026-01-15**|**Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding**|机构待确认|[2601.10611](http://arxiv.org/abs/2601.10611)|null|
-|**2026-01-15**|**Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure**|机构待确认|[2601.10551](http://arxiv.org/abs/2601.10551)|null|
-|**2026-01-15**|**SVII-3D: Advancing Roadside Infrastructure Inventory with Decimeter-level 3D Localization and Comprehension from Sparse Street Imagery**|机构待确认|[2601.10535](http://arxiv.org/abs/2601.10535)|null|
-|**2026-01-16**|**MERGETUNE: Continued fine-tuning of vision-language models**|机构待确认|[2601.10497](http://arxiv.org/abs/2601.10497)|**[link](https://github.com/Surrey-UP-Lab/MERGETUNE)**|
-|**2026-01-15**|**Urban Socio-Semantic Segmentation with Vision-Language Reasoning**|机构待确认|[2601.10477](http://arxiv.org/abs/2601.10477)|**[link](https://github.com/AMAP-ML/SocioReasoner)**|
-|**2026-01-15**|**SurgGoal: Rethinking Surgical Planning Evaluation via Goal-Satisfiability**|机构待确认|[2601.10455](http://arxiv.org/abs/2601.10455)|null|
-|**2026-01-15**|**Global Context Compression with Interleaved Vision-Text Transformation**|机构待确认|[2601.10378](http://arxiv.org/abs/2601.10378)|null|
-|**2026-01-15**|**Hierarchical Refinement of Universal Multimodal Attacks on Vision-Language Models**|机构待确认|[2601.10313](http://arxiv.org/abs/2601.10313)|null|
-|**2026-01-15**|**V-Zero: Self-Improving Multimodal Reasoning with Zero Annotation**|机构待确认|[2601.10094](http://arxiv.org/abs/2601.10094)|**[link](https://github.com/SatonoDia/V-Zero)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 76 / 131 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 76 / 131 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>

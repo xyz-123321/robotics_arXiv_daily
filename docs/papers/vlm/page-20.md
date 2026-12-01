@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|机构待确认|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
+|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|机构待确认|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
+|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|机构待确认|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
+|**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|机构待确认|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
+|**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|机构待确认|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
+|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|机构待确认|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
+|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|机构待确认|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
+|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|机构待确认|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
+|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|机构待确认|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
+|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|机构待确认|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
+|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|机构待确认|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
+|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|机构待确认|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
+|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|机构待确认|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
 |**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|机构待确认|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
 |**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|机构待确认|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
 |**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|机构待确认|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-08**|**Observe Before You Alert: Adaptive Driver Alerting with Vision-Language Models**|机构待确认|[2609.08130](http://arxiv.org/abs/2609.08130)|null|
 |**2026-09-08**|**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**|机构待确认|[2609.08123](http://arxiv.org/abs/2609.08123)|null|
 |**2026-09-07**|**BanglaMemeX: Advancing Cultural Metaphoric Image Interpretation in Bangla with a Multimodal Explainable Dataset**|机构待确认|[2609.08029](http://arxiv.org/abs/2609.08029)|null|
-|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|机构待确认|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
-|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|机构待确认|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
-|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|机构待确认|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
-|**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|机构待确认|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
-|**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|机构待确认|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
-|**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|机构待确认|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
-|**2026-09-07**|**Parser-Free VLM Verification for Federated Weakly Supervised Video Anomaly Detection**|机构待确认|[2609.07455](http://arxiv.org/abs/2609.07455)|null|
-|**2026-09-07**|**Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification**|机构待确认|[2609.07403](http://arxiv.org/abs/2609.07403)|null|
-|**2026-09-07**|**Social Intuition vs. Machine Reasoning: Anticipating Human-Robot Interaction from multiple modalities**|机构待确认|[2609.07394](http://arxiv.org/abs/2609.07394)|null|
-|**2026-09-07**|**Can Agents Win the Video Browser Showdown?**|机构待确认|[2609.07311](http://arxiv.org/abs/2609.07311)|null|
-|**2026-09-07**|**Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection**|机构待确认|[2609.07229](http://arxiv.org/abs/2609.07229)|null|
-|**2026-09-07**|**Phase-and-First-Arrival VLM Feedback for Sparse-Reward Reinforcement Learning in Surgical Manipulation**|机构待确认|[2609.07211](http://arxiv.org/abs/2609.07211)|**[link](https://surgphase.verloge.space)**|
-|**2026-09-07**|**PhysMAS: Physics-Grounded Multi-Agent Synthesis of Compositional 4D Gaussians**|机构待确认|[2609.07174](http://arxiv.org/abs/2609.07174)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 52 / 84 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 52 / 84 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|机构待确认|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|机构待确认|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
+|**2026-01-04**|**STEMNIST: Spiking Tactile Extended MNIST Neuromorphic Dataset**|机构待确认|[2601.01658](http://arxiv.org/abs/2601.01658)|null|
+|**2026-01-04**|**Action-Sketcher: From Reasoning to Action via Visual Sketches for Long-Horizon Robotic Manipulation**|机构待确认|[2601.01618](http://arxiv.org/abs/2601.01618)|null|
+|**2026-01-04**|**Online Estimation and Manipulation of Articulated Objects**|机构待确认|[2601.01438](http://arxiv.org/abs/2601.01438)|null|
+|**2026-01-02**|**Value Vision-Language-Action Planning & Search**|机构待确认|[2601.00969](http://arxiv.org/abs/2601.00969)|null|
 |**2026-01-08**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|机构待确认|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
 |**2026-01-01**|**Imitation from Observations with Trajectory-Level Generative Embeddings**|机构待确认|[2601.00452](http://arxiv.org/abs/2601.00452)|null|
 |**2026-01-05**|**Compositional Diffusion with Guided Search for Long-Horizon Planning**|机构待确认|[2601.00126](http://arxiv.org/abs/2601.00126)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-12-22**|**OMP: One-step Meanflow Policy with Directional Alignment**|机构待确认|[2512.19347](http://arxiv.org/abs/2512.19347)|null|
 |**2025-12-22**|**Are All Data Necessary? Efficient Data Pruning for Large-scale Autonomous Driving Dataset via Trajectory Entropy Maximization**|机构待确认|[2512.19270](http://arxiv.org/abs/2512.19270)|null|
 |**2025-12-22**|**Translating Flow to Policy via Hindsight Online Imitation**|机构待确认|[2512.19269](http://arxiv.org/abs/2512.19269)|null|
-|**2025-12-22**|**DTCCL: Disengagement-Triggered Contrastive Continual Learning for Autonomous Bus Planners**|机构待确认|[2512.18988](http://arxiv.org/abs/2512.18988)|null|
-|**2025-12-21**|**Offline Reinforcement Learning for End-to-End Autonomous Driving**|机构待确认|[2512.18662](http://arxiv.org/abs/2512.18662)|**[link](https://github.com/ToyotaInfoTech/PEBC)**|
-|**2025-12-21**|**ChronoDreamer: Action-Conditioned World Model as an Online Simulator for Robotic Planning**|机构待确认|[2512.18619](http://arxiv.org/abs/2512.18619)|null|
-|**2025-12-21**|**SD2AIL: Adversarial Imitation Learning from Synthetic Demonstrations via Diffusion Models**|机构待确认|[2512.18583](http://arxiv.org/abs/2512.18583)|**[link](https://github.com/positron-lpc/SD2AIL)**|
-|**2025-12-20**|**STORM: Search-Guided Generative World Models for Robotic Manipulation**|机构待确认|[2512.18477](http://arxiv.org/abs/2512.18477)|null|
-|**2025-12-20**|**AOMGen: Photoreal, Physics-Consistent Demonstration Generation for Articulated Object Manipulation**|机构待确认|[2512.18396](http://arxiv.org/abs/2512.18396)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 52 / 84 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 52 / 84 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>

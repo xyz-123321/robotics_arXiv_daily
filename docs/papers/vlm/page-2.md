@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 2 / 131 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 2 / 131 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-25**|**PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation**|机构待确认|[2611.33733](https://arxiv.org/abs/2611.33733)|null|
+|**2026-11-25**|**Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models**|University of Georgia <small>[来源](https://arxiv.org/html/2611.33621)</small>|[2611.33621](https://arxiv.org/abs/2611.33621)|**[link](https://github.com/hzxbzp/sample-and-verify)**|
+|**2026-11-24**|**Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild**|University of Virginia<br>Stanford University <small>[来源](https://arxiv.org/html/2611.33145)</small>|[2611.33145](https://arxiv.org/abs/2611.33145)|**[link](https://dyfcalid.github.io/Lost-on-Campus/)**|
+|**2026-11-24**|**ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification**|机构待确认|[2611.33143](https://arxiv.org/abs/2611.33143)|**[link](https://rxjfighting.github.io/ROAM-Bench/)**|
+|**2026-11-24**|**CAPER: PartGround and PlanRefine for Reliable Manual-Guided Robotic Assembly Planning**|Yaran ChenXi&#x27;an Jiaotong-Liverpool University <small>[来源](https://arxiv.org/html/2611.32986)</small>|[2611.32986](https://arxiv.org/abs/2611.32986)|**[link](https://xhzzzz123.github.io/CAPER/)**|
+|**2026-11-24**|**Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning**|Purdue University <small>[来源](https://arxiv.org/html/2611.32813)</small>|[2611.32813](https://arxiv.org/abs/2611.32813)|null|
+|**2026-11-24**|**CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery**|机构待确认|[2611.32493](https://arxiv.org/abs/2611.32493)|null|
+|**2026-11-24**|**LookAnything: A Foundation Model for Holistic Gaze Following**|机构待确认|[2611.32351](https://arxiv.org/abs/2611.32351)|null|
+|**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|机构待确认|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
+|**2026-11-24**|**VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation**|机构待确认|[2611.32245](https://arxiv.org/abs/2611.32245)|null|
+|**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|机构待确认|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
+|**2026-11-24**|**RoboProbe: Benchmarking Physical Plausibility of Robot World Models**|机构待确认|[2611.32152](https://arxiv.org/abs/2611.32152)|null|
+|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|机构待确认|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
 |**2026-11-24**|**VLG-Drive: Unifying Vision-Language and Geometric Priors for Autonomous Driving**|机构待确认|[2611.31952](https://arxiv.org/abs/2611.31952)|null|
 |**2026-11-24**|**DUALingo: A Dual-Hand Instruction-Guided Dataset for Affordance Grounding on 3D Objects**|机构待确认|[2611.31919](https://arxiv.org/abs/2611.31919)|**[link](https://nycu-pair-labs.github.io/DUALingo/)**|
 |**2026-11-23**|**Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models**|机构待确认|[2611.31452](https://arxiv.org/abs/2611.31452)|null|
@@ -69,23 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|机构待确认|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
 |**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|机构待确认|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
 |**2026-11-22**|**SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence**|机构待确认|[2611.29168](https://arxiv.org/abs/2611.29168)|null|
-|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|机构待确认|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
-|**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|机构待确认|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
-|**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|机构待确认|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
-|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|机构待确认|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
-|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|机构待确认|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
-|**2026-11-16**|**Vision-Language Truck Driving Advisories Grounded in Provincial Rules and Forecast Risks**|机构待确认|[2611.28079](https://arxiv.org/abs/2611.28079)|null|
-|**2026-11-20**|**StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning**|机构待确认|[2611.27915](https://arxiv.org/abs/2611.27915)|**[link](https://xpeng-robotics.github.io/stereovlm/)**|
-|**2026-11-20**|**An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory**|机构待确认|[2611.27782](https://arxiv.org/abs/2611.27782)|null|
-|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|机构待确认|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
-|**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|机构待确认|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
-|**2026-11-20**|**Seeing Is Not Steering: Where Verifiable Reasoning Can Enter an End-to-End Driving Planner**|机构待确认|[2611.27638](https://arxiv.org/abs/2611.27638)|null|
-|**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|机构待确认|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
-|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|机构待确认|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 2 / 131 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 2 / 131 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

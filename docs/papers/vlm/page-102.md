@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 102 / 131 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 102 / 131 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-101.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-22**|**ChartHal: A Fine-grained Framework Evaluating Hallucination of Large Vision Language Models in Chart Understanding**|机构待确认|[2509.17481](http://arxiv.org/abs/2509.17481)|**[link](https://github.com/ymcui/ChartHal)**|
+|**2025-09-22**|**Training-Free Label Space Alignment for Universal Domain Adaptation**|机构待确认|[2509.17452](http://arxiv.org/abs/2509.17452)|null|
+|**2025-09-23**|**Multi-scale Temporal Prediction via Incremental Generation and Multi-agent Collaboration**|机构待确认|[2509.17429](http://arxiv.org/abs/2509.17429)|null|
+|**2025-09-22**|**Vision Language Models Are Not (Yet) Spelling Correctors**|机构待确认|[2509.17418](http://arxiv.org/abs/2509.17418)|null|
+|**2025-09-22**|**Mano Report**|机构待确认|[2509.17336](http://arxiv.org/abs/2509.17336)|null|
+|**2025-09-22**|**UIPro: Unleashing Superior Interaction Capability For GUI Agents**|机构待确认|[2509.17328](http://arxiv.org/abs/2509.17328)|null|
+|**2025-09-22**|**OpenGVL - Benchmarking Visual Temporal Progress for Data Curation**|机构待确认|[2509.17321](http://arxiv.org/abs/2509.17321)|null|
+|**2025-09-21**|**FlagEval Findings Report: A Preliminary Evaluation of Large Reasoning Models on Automatically Verifiable Textual and Visual Questions**|机构待确认|[2509.17177](http://arxiv.org/abs/2509.17177)|**[link](https://flageval-baai.github.io/LRM-Eval/)**|
+|**2025-09-21**|**MoCLIP-Lite: Efficient Video Recognition by Fusing CLIP with Motion Vectors**|机构待确认|[2509.17084](http://arxiv.org/abs/2509.17084)|**[link](https://github.com/microa/MoCLIP-Lite)**|
+|**2025-09-21**|**CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner**|机构待确认|[2509.17065](http://arxiv.org/abs/2509.17065)|**[link](https://github.com/xmed-lab/CardiacCLIP)**|
+|**2025-09-21**|**AgriDoctor: A Multimodal Intelligent Assistant for Agriculture**|机构待确认|[2509.17044](http://arxiv.org/abs/2509.17044)|null|
+|**2025-09-21**|**Orchestrate, Generate, Reflect: A VLM-Based Multi-Agent Collaboration Framework for Automated Driving Policy Learning**|机构待确认|[2509.17042](http://arxiv.org/abs/2509.17042)|null|
+|**2025-09-21**|**When Color-Space Decoupling Meets Diffusion for Adverse-Weather Image Restoration**|机构待确认|[2509.17024](http://arxiv.org/abs/2509.17024)|**[link](https://github.com/fiwy0527/LCDiff)**|
 |**2025-09-19**|**Robust Vision-Language Models via Tensor Decomposition: A Defense Against Adversarial Attacks**|机构待确认|[2509.16163](http://arxiv.org/abs/2509.16163)|null|
 |**2025-09-19**|**Randomized Smoothing Meets Vision-Language Models**|机构待确认|[2509.16088](http://arxiv.org/abs/2509.16088)|null|
 |**2025-09-19**|**I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models**|机构待确认|[2509.16072](http://arxiv.org/abs/2509.16072)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-17**|**Can Current AI Models Count What We Mean, Not What They See? A Benchmark and Systematic Evaluation**|机构待确认|[2509.13939](http://arxiv.org/abs/2509.13939)|null|
 |**2025-09-17**|**Towards Rationale-Answer Alignment of LVLMs via Self-Rationale Calibration**|机构待确认|[2509.13919](http://arxiv.org/abs/2509.13919)|null|
 |**2025-09-17**|**EDITS: Enhancing Dataset Distillation with Implicit Textual Semantics**|机构待确认|[2509.13858](http://arxiv.org/abs/2509.13858)|**[link](https://github.com/einsteinxia/EDITS)**|
-|**2025-09-17**|**Diving into Mitigating Hallucinations from a Vision Perspective for Large Vision-Language Models**|机构待确认|[2509.13836](http://arxiv.org/abs/2509.13836)|null|
-|**2025-09-17**|**Iterative Prompt Refinement for Safer Text-to-Image Generation**|机构待确认|[2509.13760](http://arxiv.org/abs/2509.13760)|**[link](https://github.com/ku-dmlab/IPR)**|
-|**2025-09-17**|**Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings**|机构待确认|[2509.13731](http://arxiv.org/abs/2509.13731)|null|
-|**2025-09-17**|**DREAM: Domain-aware Reasoning for Efficient Autonomous Underwater Monitoring**|机构待确认|[2509.13666](http://arxiv.org/abs/2509.13666)|null|
-|**2025-09-16**|**Intelligent Healthcare Imaging Platform An VLM-Based Framework for Automated Medical Image Analysis and Clinical Report Generation**|机构待确认|[2509.13590](http://arxiv.org/abs/2509.13590)|null|
-|**2025-09-16**|**Using Visual Language Models to Control Bionic Hands: Assessment of Object Perception and Grasp Inference**|机构待确认|[2509.13572](http://arxiv.org/abs/2509.13572)|null|
-|**2025-09-16**|**EdiVal-Agent: An Object-Centric Framework for Automated, Scalable, Fine-Grained Evaluation of Multi-Turn Editing**|机构待确认|[2509.13399](http://arxiv.org/abs/2509.13399)|null|
-|**2025-09-16**|**3D Aware Region Prompted Vision Language Model**|机构待确认|[2509.13317](http://arxiv.org/abs/2509.13317)|**[link](https://www.anjiecheng.me/sr3d)**|
-|**2025-09-16**|**Image Realness Assessment and Localization with Multimodal Features**|机构待确认|[2509.13289](http://arxiv.org/abs/2509.13289)|null|
-|**2025-09-16**|**ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement**|机构待确认|[2509.13282](http://arxiv.org/abs/2509.13282)|null|
-|**2025-09-16**|**RadGame: An AI-Powered Platform for Radiology Education**|机构待确认|[2509.13270](http://arxiv.org/abs/2509.13270)|null|
-|**2025-09-16**|**HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models**|机构待确认|[2509.13067](http://arxiv.org/abs/2509.13067)|null|
-|**2025-09-16**|**Perception Before Reasoning: Two-Stage Reinforcement Learning for Visual Reasoning in Vision-Language Models**|机构待确认|[2509.13031](http://arxiv.org/abs/2509.13031)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 102 / 131 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 102 / 131 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-101.html" rel="prev">上一页</a>

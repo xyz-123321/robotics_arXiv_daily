@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-16**|**KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation**|机构待确认|[2609.18869](http://arxiv.org/abs/2609.18869)|null|
+|**2026-09-16**|**Decodable but Misrouted: Sparse Features Uncover a Readout Gap in Vision-Language Models for Harmful Meme Detection**|机构待确认|[2609.18860](http://arxiv.org/abs/2609.18860)|null|
+|**2026-09-16**|**Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter**|机构待确认|[2609.18718](http://arxiv.org/abs/2609.18718)|null|
+|**2026-09-16**|**RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection**|机构待确认|[2609.18690](http://arxiv.org/abs/2609.18690)|null|
+|**2026-09-16**|**GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation**|机构待确认|[2609.18581](http://arxiv.org/abs/2609.18581)|**[link](https://github.com/Teacher-Tom/GroundingVLN](https://github.com/Teacher-Tom/GroundingVLN)**|
+|**2026-09-16**|**Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot**|机构待确认|[2609.18518](http://arxiv.org/abs/2609.18518)|null|
+|**2026-09-16**|**The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models**|机构待确认|[2609.18453](http://arxiv.org/abs/2609.18453)|null|
+|**2026-09-16**|**VLM-MPPI: Grounding Natural Language in Behaviorally Diverse Trajectories for Aerial Navigation**|机构待确认|[2609.18451](http://arxiv.org/abs/2609.18451)|null|
+|**2026-09-16**|**From Pixels to Semantics: Edge AI for UAV-Based Critical Infrastructure Inspection**|机构待确认|[2609.18448](http://arxiv.org/abs/2609.18448)|null|
+|**2026-09-16**|**Vocabulary-Guided Gait Recognition**|机构待确认|[2609.18413](http://arxiv.org/abs/2609.18413)|null|
+|**2026-09-16**|**Decoupling Vision, Language, and Action for Efficient Multi-Task Robot Policies**|机构待确认|[2609.18374](http://arxiv.org/abs/2609.18374)|null|
+|**2026-09-16**|**Visual Input and Its Framing Affect Attribute-based Descriptions Produced by Large Vision-Language Models**|机构待确认|[2609.18345](http://arxiv.org/abs/2609.18345)|null|
+|**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|机构待确认|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
 |**2026-09-16**|**Understanding Dynamic Scenes at Gigapixel Scale: Wide-Area Spatio-Temporal Perception from UAVs**|机构待确认|[2609.18210](http://arxiv.org/abs/2609.18210)|null|
 |**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|机构待确认|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
 |**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|机构待确认|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-14**|**Rethinking Correctness for Uncertainty Estimation in Clinical Prediction with Vision-Language Models**|机构待确认|[2609.15180](http://arxiv.org/abs/2609.15180)|null|
 |**2026-09-14**|**C $^2$ Nav: Compare Before You Commit for Zero-Shot Vision-and-Language Navigation**|机构待确认|[2609.15142](http://arxiv.org/abs/2609.15142)|null|
 |**2026-09-14**|**PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models**|机构待确认|[2609.14973](http://arxiv.org/abs/2609.14973)|**[link](https://deepcybo-physai.github.io/PhysBrain-1.5/)**|
-|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|机构待确认|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
-|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|机构待确认|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
-|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|机构待确认|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
-|**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|机构待确认|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
-|**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|机构待确认|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
-|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|机构待确认|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
-|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|机构待确认|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
-|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|机构待确认|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
-|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|机构待确认|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
-|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|机构待确认|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
-|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|机构待确认|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
-|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|机构待确认|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
-|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|机构待确认|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-129.html" rel="prev">上一页</a>
@@ -32,6 +32,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-08**|**PromptHMR: Promptable Human Mesh Recovery**|机构待确认|[2504.06397](http://arxiv.org/abs/2504.06397)|**[link](https://yufu-wang.github.io/phmr-page)**|
+|**2025-04-08**|**SemiDAViL: Semi-supervised Domain Adaptation with Vision-Language Guidance for Semantic Segmentation**|机构待确认|[2504.06389](http://arxiv.org/abs/2504.06389)|**[link](https://github.com/hritam-98/SemiDAViL}{GitHub)**|
+|**2025-04-08**|**OmniSVG: A Unified Scalable Vector Graphics Generation Model**|机构待确认|[2504.06263](http://arxiv.org/abs/2504.06263)|**[link](https://omnisvg.github.io/)**|
+|**2025-04-08**|**Latent Multimodal Reconstruction for Misinformation Detection**|机构待确认|[2504.06010](http://arxiv.org/abs/2504.06010)|**[link](https://github.com/stevejpapad/miscaptioned-image-reconstruction)**|
+|**2025-04-08**|**Measuring Déjà vu Memorization Efficiently**|机构待确认|[2504.05651](http://arxiv.org/abs/2504.05651)|null|
+|**2025-04-08**|**A Lightweight Large Vision-language Model for Multimodal Medical Images**|机构待确认|[2504.05575](http://arxiv.org/abs/2504.05575)|null|
+|**2025-04-10**|**ChartQAPro: A More Diverse and Challenging Benchmark for Chart Question Answering**|机构待确认|[2504.05506](http://arxiv.org/abs/2504.05506)|**[link](https://github.com/vis-nlp/ChartQAPro)**|
+|**2025-04-07**|**Trust Through Transparency: Explainable Social Navigation for Autonomous Mobile Robots via Vision-Language Models**|机构待确认|[2504.05477](http://arxiv.org/abs/2504.05477)|null|
+|**2025-04-07**|**Taxonomy-Aware Evaluation of Vision-Language Models**|机构待确认|[2504.05457](http://arxiv.org/abs/2504.05457)|null|
+|**2025-04-07**|**Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly**|机构待确认|[2504.05445](http://arxiv.org/abs/2504.05445)|null|
+|**2025-04-07**|**InteractVLM: 3D Interaction Reasoning from 2D Foundational Models**|机构待确认|[2504.05303](http://arxiv.org/abs/2504.05303)|null|
+|**2025-04-07**|**SmolVLM: Redefining small and efficient multimodal models**|机构待确认|[2504.05299](http://arxiv.org/abs/2504.05299)|null|
+|**2025-04-07**|**A Reality Check of Vision-Language Pre-training in Radiology: Have We Progressed Using Text?**|机构待确认|[2504.05227](http://arxiv.org/abs/2504.05227)|**[link](https://github.com/jusiro/DLILP)**|
 |**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|机构待确认|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/PPjmchen/VLMPC)**|
 |**2025-04-08**|**A Taxonomy of Self-Handover**|机构待确认|[2504.04939](http://arxiv.org/abs/2504.04939)|null|
 |**2025-04-07**|**SCAM: A Real-World Typographic Robustness Evaluation for Multimodal Foundation Models**|机构待确认|[2504.04893](http://arxiv.org/abs/2504.04893)|null|
@@ -69,23 +82,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-04-03**|**Re-thinking Temporal Search for Long-Form Video Understanding**|机构待确认|[2504.02259](http://arxiv.org/abs/2504.02259)|null|
 |**2025-04-03**|**SocialGesture: Delving into Multi-person Gesture Understanding**|机构待确认|[2504.02244](http://arxiv.org/abs/2504.02244)|null|
 |**2025-04-02**|**FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs**|机构待确认|[2504.01916](http://arxiv.org/abs/2504.01916)|**[link](https://github.com/tiiuae/FineLIP)**|
-|**2025-04-02**|**Is Temporal Prompting All We Need For Limited Labeled Action Recognition?**|机构待确认|[2504.01890](http://arxiv.org/abs/2504.01890)|null|
-|**2025-04-02**|**Prompting Medical Vision-Language Models to Mitigate Diagnosis Bias by Generating Realistic Dermoscopic Images**|机构待确认|[2504.01838](http://arxiv.org/abs/2504.01838)|**[link](https://github.com/munia03/dermdit)**|
-|**2025-04-02**|**BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing**|机构待确认|[2504.01786](http://arxiv.org/abs/2504.01786)|null|
-|**2025-04-02**|**AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization**|机构待确认|[2504.01735](http://arxiv.org/abs/2504.01735)|null|
-|**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|机构待确认|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
-|**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|机构待确认|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
-|**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|机构待确认|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
-|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|机构待确认|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
-|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|机构待确认|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
-|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|机构待确认|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
-|**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|机构待确认|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
-|**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|机构待确认|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
-|**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|机构待确认|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-129.html" rel="prev">上一页</a>

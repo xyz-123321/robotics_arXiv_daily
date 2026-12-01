@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 119 / 131 页 · 显示 5901–5950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 119 / 131 页 · 显示 5901–5950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-118.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-09**|**LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments**|机构待确认|[2506.07416](http://arxiv.org/abs/2506.07416)|null|
+|**2025-06-09**|**MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems**|机构待确认|[2506.07399](http://arxiv.org/abs/2506.07399)|null|
+|**2025-06-06**|**CoMemo: LVLMs Need Image Context with Image Memory**|机构待确认|[2506.06279](http://arxiv.org/abs/2506.06279)|null|
+|**2025-06-06**|**Movie Facts and Fibs (MF $^2$ ): A Benchmark for Long Movie Understanding**|机构待确认|[2506.06275](http://arxiv.org/abs/2506.06275)|null|
+|**2025-06-06**|**Challenging Vision-Language Models with Surgical Data: A New Dataset and Broad Benchmarking Study**|机构待确认|[2506.06232](http://arxiv.org/abs/2506.06232)|null|
+|**2025-06-06**|**GenIR: Generative Visual Feedback for Mental Image Retrieval**|机构待确认|[2506.06220](http://arxiv.org/abs/2506.06220)|null|
+|**2025-06-06**|**STSBench: A Spatio-temporal Scenario Benchmark for Multi-modal Large Language Models in Autonomous Driving**|机构待确认|[2506.06218](http://arxiv.org/abs/2506.06218)|**[link](https://github.com/LRP-IVC/STSBench)**|
+|**2025-06-06**|**WisWheat: A Three-Tiered Vision-Language Dataset for Wheat Management**|机构待确认|[2506.06084](http://arxiv.org/abs/2506.06084)|null|
+|**2025-06-06**|**Full Conformal Adaptation of Medical Vision-Language Models**|机构待确认|[2506.06076](http://arxiv.org/abs/2506.06076)|**[link](https://github.com/jusiro/FCA)**|
+|**2025-06-06**|**BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning**|机构待确认|[2506.06072](http://arxiv.org/abs/2506.06072)|null|
+|**2025-06-06**|**MCA-Bench: A Multimodal Benchmark for Evaluating CAPTCHA Robustness Against VLM-based Attacks**|机构待确认|[2506.05982](http://arxiv.org/abs/2506.05982)|null|
+|**2025-06-06**|**HMVLM: Multistage Reasoning-Enhanced Vision-Language Model for Long-Tailed Driving Scenarios**|机构待确认|[2506.05883](http://arxiv.org/abs/2506.05883)|null|
+|**2025-06-06**|**Do Large Vision-Language Models Distinguish between the Actual and Apparent Features of Illusions?**|机构待确认|[2506.05765](http://arxiv.org/abs/2506.05765)|**[link](https://github.com/ynklab/FILM)**|
 |**2025-06-06**|**MoralCLIP: Contrastive Alignment of Vision-and-Language Representations with Moral Foundations Theory**|机构待确认|[2506.05696](http://arxiv.org/abs/2506.05696)|null|
 |**2025-06-06**|**DriveAction: A Benchmark for Exploring Human-like Driving Decisions in VLA Models**|机构待确认|[2506.05667](http://arxiv.org/abs/2506.05667)|**[link](https://huggingface.co/datasets/LiAuto-DriveAction/drive-action)**|
 |**2025-06-05**|**MORSE-500: A Programmatically Controllable Video Benchmark to Stress-Test Multimodal Reasoning**|机构待确认|[2506.05523](http://arxiv.org/abs/2506.05523)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-03**|**Toward Reliable VLM: A Fine-Grained Benchmark and Framework for Exposure, Bias, and Inference in Korean Street Views**|机构待确认|[2506.03371](http://arxiv.org/abs/2506.03371)|null|
 |**2025-06-03**|**Robustness in Both Domains: CLIP Needs a Robust Text Encoder**|机构待确认|[2506.03355](http://arxiv.org/abs/2506.03355)|**[link](https://github.com/LIONS-EPFL/LEAF)**|
 |**2025-06-03**|**Grounded Vision-Language Interpreter for Integrated Task and Motion Planning**|机构待确认|[2506.03270](http://arxiv.org/abs/2506.03270)|null|
-|**2025-06-03**|**OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models**|机构待确认|[2506.03135](http://arxiv.org/abs/2506.03135)|null|
-|**2025-06-03**|**EgoVLM: Policy Optimization for Egocentric Video Understanding**|机构待确认|[2506.03097](http://arxiv.org/abs/2506.03097)|**[link](https://github.com/adityavavre/VidEgoVLM)**|
-|**2025-06-03**|**DPO Learning with LLMs-Judge Signal for Computer Use Agents**|机构待确认|[2506.03095](http://arxiv.org/abs/2506.03095)|null|
-|**2025-06-03**|**From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit**|机构待确认|[2506.03093](http://arxiv.org/abs/2506.03093)|null|
-|**2025-06-03**|**Text-guided Generation of Efficient Personalized Inspection Plans**|机构待确认|[2506.02917](http://arxiv.org/abs/2506.02917)|null|
-|**2025-06-04**|**FlySearch: Exploring how vision-language models explore**|机构待确认|[2506.02896](http://arxiv.org/abs/2506.02896)|null|
-|**2025-06-03**|**Surfer-H Meets Holo1: Cost-Efficient Web Agent Powered by Open Weights**|机构待确认|[2506.02865](http://arxiv.org/abs/2506.02865)|null|
-|**2025-06-03**|**SemVink: Advancing VLMs' Semantic Understanding of Optical Illusions via Visual Global Thinking**|机构待确认|[2506.02803](http://arxiv.org/abs/2506.02803)|null|
-|**2025-06-04**|**Open-PMC-18M: A High-Fidelity Large Scale Medical Dataset for Multimodal Representation Learning**|机构待确认|[2506.02738](http://arxiv.org/abs/2506.02738)|null|
-|**2025-06-03**|**Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation**|机构待确认|[2506.02708](http://arxiv.org/abs/2506.02708)|null|
-|**2025-06-03**|**Small Aid, Big Leap: Efficient Test-Time Adaptation for Vision-Language Models with AdaptNet**|机构待确认|[2506.02671](http://arxiv.org/abs/2506.02671)|**[link](https://github.com/walawalagoose/TTD)**|
-|**2025-06-03**|**Hierarchical Question-Answering for Driving Scene Understanding Using Vision-Language Models**|机构待确认|[2506.02615](http://arxiv.org/abs/2506.02615)|null|
-|**2025-06-03**|**Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models**|机构待确认|[2506.02557](http://arxiv.org/abs/2506.02557)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 119 / 131 页 · 显示 5901–5950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 119 / 131 页 · 显示 5901–5950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-118.html" rel="prev">上一页</a>

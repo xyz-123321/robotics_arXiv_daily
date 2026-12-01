@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-06**|**Domain-Grounded Candidate Selection for Agentic Image Editing: A Shadow Removal Case**|机构待确认|[2608.06075](http://arxiv.org/abs/2608.06075)|null|
+|**2026-08-06**|**The Next Screenshot Knows: Gated Hindsight Distillation for Mobile GUI Agents**|机构待确认|[2608.06065](http://arxiv.org/abs/2608.06065)|null|
+|**2026-08-06**|**Learning from Failures: Retrieval-Centric CoT via Hard Negatives for Unified Multimodal Retrieval**|机构待确认|[2608.06060](http://arxiv.org/abs/2608.06060)|null|
+|**2026-08-06**|**Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation**|机构待确认|[2608.05999](http://arxiv.org/abs/2608.05999)|null|
+|**2026-08-06**|**Training a Conditioned Video Game Agent on a VLM Annotated Dataset**|机构待确认|[2608.05954](http://arxiv.org/abs/2608.05954)|null|
+|**2026-08-06**|**VLMs for Videogame Data Annotation**|机构待确认|[2608.05949](http://arxiv.org/abs/2608.05949)|null|
+|**2026-08-06**|**Respect Your Zero-Shot Uncertainty: Conservative Calibration for Test-Time-Adapted Vision-Language Models**|机构待确认|[2608.05945](http://arxiv.org/abs/2608.05945)|null|
+|**2026-08-06**|**Mapping Armenian Paris: Extracting and Geocoding Commercial Advertisements from the 20th-Century Diaspora Press**|机构待确认|[2608.05911](http://arxiv.org/abs/2608.05911)|null|
+|**2026-08-06**|**ViSR-KGC: Visual Subgraph Reasoning with Vision-Language Models for Multimodal Knowledge Graph Completion**|机构待确认|[2608.05833](http://arxiv.org/abs/2608.05833)|null|
+|**2026-08-06**|**Vorch-Omni: Multi-Task Orchestration of Sight and Sound**|机构待确认|[2608.05803](http://arxiv.org/abs/2608.05803)|**[link](https://vorch-project.github.io/Vorch-Omni-project/)**|
+|**2026-08-06**|**In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use**|机构待确认|[2608.05738](http://arxiv.org/abs/2608.05738)|null|
+|**2026-08-06**|**Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots**|机构待确认|[2608.05715](http://arxiv.org/abs/2608.05715)|null|
+|**2026-08-06**|**TAU-Bench: From Anomaly Instance Tracking to Fine-Grained Video Anomaly Understanding**|机构待确认|[2608.05699](http://arxiv.org/abs/2608.05699)|null|
 |**2026-08-06**|**Consistency Has a Computable Blind Spot: A Commutation Theory of Label-Free Reliability for Vision-Language Figure Reading**|机构待确认|[2608.05675](http://arxiv.org/abs/2608.05675)|null|
 |**2026-08-06**|**TruthLens: Object Hallucination Detection via Self-Evaluating Truthfulness Scores in LVLMs**|机构待确认|[2608.05616](http://arxiv.org/abs/2608.05616)|**[link](https://github.com/wyqstan/TruthLens)**|
 |**2026-08-06**|**OmniMech: All-in-one Multimodal Mechanical Benchmark for 3D Reconstruction**|机构待确认|[2608.05539](http://arxiv.org/abs/2608.05539)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-08-04**|**Attention is Case-Sensitive**|机构待确认|[2608.03711](http://arxiv.org/abs/2608.03711)|null|
 |**2026-08-04**|**When Teachers Mislead: Spurious-Signal-Aware On-Policy Distillation**|机构待确认|[2608.03632](http://arxiv.org/abs/2608.03632)|null|
 |**2026-08-04**|**SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models**|机构待确认|[2608.03580](http://arxiv.org/abs/2608.03580)|null|
-|**2026-08-04**|**MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification**|机构待确认|[2608.03474](http://arxiv.org/abs/2608.03474)|null|
-|**2026-08-04**|**Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding**|机构待确认|[2608.03471](http://arxiv.org/abs/2608.03471)|null|
-|**2026-08-04**|**OliveGemma: A 3 Billion Visual Language Model for Recognising the Mediterranean & European Diet**|机构待确认|[2608.03428](http://arxiv.org/abs/2608.03428)|**[link](https://github.com/tsiokris/OliveGemma)**|
-|**2026-08-04**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|机构待确认|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
-|**2026-08-04**|**GUI-Lens: Coarse-to-Fine Cropping for GUI Grounding with General-Purpose VLMs**|机构待确认|[2608.03270](http://arxiv.org/abs/2608.03270)|**[link](https://github.com/Fzkuji/GUI-Agent-Harness)**|
-|**2026-08-04**|**Open-Linguistic Concept Unified Learning for Cross-Site Interpretable Dermatology Image Diagnosis**|机构待确认|[2608.03225](http://arxiv.org/abs/2608.03225)|**[link](https://github.com/wuchengyu123/UniCon)**|
-|**2026-08-04**|**Aligning Large Vision-Language Models at Test Time: A Trajectory-Guided Structured Sampling Approach**|机构待确认|[2608.03204](http://arxiv.org/abs/2608.03204)|null|
-|**2026-08-04**|**Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning**|机构待确认|[2608.03161](http://arxiv.org/abs/2608.03161)|null|
-|**2026-08-04**|**Adaptive Two-Stage Visual Token Pruning for Efficient Inference in Video-Language Models**|机构待确认|[2608.03112](http://arxiv.org/abs/2608.03112)|null|
-|**2026-08-04**|**Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation**|机构待确认|[2608.03064](http://arxiv.org/abs/2608.03064)|null|
-|**2026-08-04**|**Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding**|机构待确认|[2608.02980](http://arxiv.org/abs/2608.02980)|**[link](https://qwen-3d.github.io/)**|
-|**2026-08-03**|**SABRE: A Multi-Agent Approach for Selecting Out-of-Distribution Detectors Under a Budget**|机构待确认|[2608.02959](http://arxiv.org/abs/2608.02959)|null|
-|**2026-08-03**|**In-Context Collapse in Vision-Language Models and How to Mitigate it?**|机构待确认|[2608.02830](http://arxiv.org/abs/2608.02830)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 61 / 131 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 61 / 131 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-19**|**Agentic Flow Steering and Parallel Rollout Search for Spatially Grounded Text-to-Image Generation**|机构待确认|[2603.18627](http://arxiv.org/abs/2603.18627)|null|
+|**2026-03-19**|**GenVideoLens: Where LVLMs Fall Short in AI-Generated Video Detection?**|机构待确认|[2603.18625](http://arxiv.org/abs/2603.18625)|null|
+|**2026-03-19**|**Complementary Text-Guided Attention for Zero-Shot Adversarial Robustness**|机构待确认|[2603.18598](http://arxiv.org/abs/2603.18598)|null|
+|**2026-03-19**|**HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering**|机构待确认|[2603.18558](http://arxiv.org/abs/2603.18558)|**[link](https://danbenami.github.io/HiMu.io/)**|
+|**2026-03-19**|**CoDA: Exploring Chain-of-Distribution Attacks and Post-Hoc Token-Space Repair for Medical Vision-Language Models**|机构待确认|[2603.18545](http://arxiv.org/abs/2603.18545)|null|
+|**2026-03-19**|**Scaling Sim-to-Real Reinforcement Learning for Robot VLAs with Generative 3D Worlds**|机构待确认|[2603.18532](http://arxiv.org/abs/2603.18532)|**[link](https://horizonrobotics.github.io/gail/scale-vla-rl)**|
+|**2026-03-19**|**Counting Circuits: Mechanistic Interpretability of Visual Reasoning in Large Vision-Language Models**|机构待确认|[2603.18523](http://arxiv.org/abs/2603.18523)|null|
+|**2026-03-19**|**Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning**|机构待确认|[2603.18495](http://arxiv.org/abs/2603.18495)|null|
+|**2026-03-19**|**T-QPM: Enabling Temporal Out-Of-Distribution Detection and Domain Generalization for Vision-Language Models in Open-World**|机构待确认|[2603.18481](http://arxiv.org/abs/2603.18481)|null|
+|**2026-03-19**|**Do Vision Language Models Understand Human Engagement in Games?**|机构待确认|[2603.18480](http://arxiv.org/abs/2603.18480)|null|
+|**2026-03-19**|**MedQ-UNI: Toward Unified Medical Image Quality Assessment and Restoration via Vision-Language Modeling**|机构待确认|[2603.18465](http://arxiv.org/abs/2603.18465)|null|
+|**2026-03-19**|**Seeking Universal Shot Language Understanding Solutions**|机构待确认|[2603.18448](http://arxiv.org/abs/2603.18448)|null|
+|**2026-03-19**|**Mind the Rarities: Can Rare Skin Diseases Be Reliably Diagnosed via Diagnostic Reasoning?**|机构待确认|[2603.18418](http://arxiv.org/abs/2603.18418)|null|
 |**2026-03-18**|**DriveVLM-RL: Neuroscience-Inspired Reinforcement Learning with Vision-Language Models for Safe and Deployable Autonomous Driving**|机构待确认|[2603.18315](http://arxiv.org/abs/2603.18315)|null|
 |**2026-03-18**|**GoalVLM: VLM-driven Object Goal Navigation for Multi-Agent System**|机构待确认|[2603.18210](http://arxiv.org/abs/2603.18210)|null|
 |**2026-03-18**|**VLM-AutoDrive: Post-Training Vision-Language Models for Safety-Critical Autonomous Driving Events**|机构待确认|[2603.18178](http://arxiv.org/abs/2603.18178)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-17**|**HeBA: Heterogeneous Bottleneck Adapters for Robust Vision-Language Models**|机构待确认|[2603.16653](http://arxiv.org/abs/2603.16653)|**[link](https://github.com/Jahid12012021/VLM-HeBA)**|
 |**2026-03-17**|**FlowComposer: Composable Flows for Compositional Zero-Shot Learning**|机构待确认|[2603.16641](http://arxiv.org/abs/2603.16641)|null|
 |**2026-03-17**|**Rationale Matters: Learning Transferable Rubrics via Proxy-Guided Critique for VLMReward Models**|机构待确认|[2603.16600](http://arxiv.org/abs/2603.16600)|**[link](https://github.com/Qwen-Applications/Proxy-GRM)**|
-|**2026-03-17**|**V-DyKnow: A Dynamic Benchmark for Time-Sensitive Knowledge in Vision Language Models**|机构待确认|[2603.16581](http://arxiv.org/abs/2603.16581)|null|
-|**2026-03-17**|**Segmentation-Based Attention Entropy: Detecting and Mitigating Object Hallucinations in Large Vision-Language Models**|机构待确认|[2603.16558](http://arxiv.org/abs/2603.16558)|null|
-|**2026-03-17**|**Visual Distraction Undermines Moral Reasoning in Vision-Language Models**|机构待确认|[2603.16445](http://arxiv.org/abs/2603.16445)|null|
-|**2026-03-17**|**Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation**|机构待确认|[2603.16284](http://arxiv.org/abs/2603.16284)|**[link](https://github.com/huttersadan/LTS-FS)**|
-|**2026-03-17**|**FG-SGL: Fine-Grained Semantic Guidance Learning via Motion Process Decomposition for Micro-Gesture Recognition**|机构待确认|[2603.16269](http://arxiv.org/abs/2603.16269)|null|
-|**2026-03-17**|**Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning**|机构待确认|[2603.16189](http://arxiv.org/abs/2603.16189)|null|
-|**2026-03-17**|**PathGLS: Evaluating Pathology Vision-Language Models without Ground Truth through Multi-Dimensional Consistency**|机构待确认|[2603.16113](http://arxiv.org/abs/2603.16113)|**[link](https://github.com/My13ad/PathGLS)**|
-|**2026-03-17**|**LICA: Layered Image Composition Annotations for Graphic Design Research**|机构待确认|[2603.16098](http://arxiv.org/abs/2603.16098)|null|
-|**2026-03-17**|**Parallel In-context Learning for Large Vision Language Models**|机构待确认|[2603.16092](http://arxiv.org/abs/2603.16092)|**[link](https://github.com/yshinya6/parallel-icl)**|
-|**2026-03-17**|**Interact3D: Compositional 3D Generation of Interactive Objects**|机构待确认|[2603.16085](http://arxiv.org/abs/2603.16085)|null|
-|**2026-03-17**|**Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models**|机构待确认|[2603.16065](http://arxiv.org/abs/2603.16065)|null|
-|**2026-03-16**|**Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models**|机构待确认|[2603.16001](http://arxiv.org/abs/2603.16001)|**[link](https://github.com/LezJ/ATV-Pruning)**|
-|**2026-03-16**|**Do Not Leave a Gap: Hallucination-Free Object Concealment in Vision-Language Models**|机构待确认|[2603.15940](http://arxiv.org/abs/2603.15940)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 61 / 131 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 61 / 131 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>

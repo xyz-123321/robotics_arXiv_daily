@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-11**|**Learning More from Less: Exploiting Counterfactuals for Data-Efficient Chart Understanding**|机构待确认|[2605.10855](http://arxiv.org/abs/2605.10855)|null|
+|**2026-05-11**|**Verification Mirage: Mapping the Reliability Boundary of Self-Verification in Medical VQA**|机构待确认|[2605.10850](http://arxiv.org/abs/2605.10850)|null|
+|**2026-05-11**|**Probing Cross-modal Information Hubs in Audio-Visual LLMs**|机构待确认|[2605.10815](http://arxiv.org/abs/2605.10815)|**[link](https://github.com/kaistmm/crossmodal-hub)**|
+|**2026-05-11**|**Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization**|机构待确认|[2605.10764](http://arxiv.org/abs/2605.10764)|null|
+|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|机构待确认|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
+|**2026-05-11**|**C-CoT: Counterfactual Chain-of-Thought with Vision-Language Models for Safe Autonomous Driving**|机构待确认|[2605.10744](http://arxiv.org/abs/2605.10744)|null|
+|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|机构待确认|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
+|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|机构待确认|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
+|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|机构待确认|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
+|**2026-05-11**|**DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving**|机构待确认|[2605.10564](http://arxiv.org/abs/2605.10564)|**[link](https://github.com/hotdogcheesewhite/DeepSight)**|
+|**2026-05-11**|**Progressive Photorealistic Simplification**|机构待确认|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
+|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|机构待确认|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
+|**2026-05-11**|**AnomalyClaw: A Universal Visual Anomaly Detection Agent via Tool-Grounded Refutation**|机构待确认|[2605.10397](http://arxiv.org/abs/2605.10397)|**[link](https://github.com/jam-cc/AnomalyClaw)**|
 |**2026-05-11**|**SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation**|机构待确认|[2605.10376](http://arxiv.org/abs/2605.10376)|null|
 |**2026-05-11**|**How Mobile World Model Guides GUI Agents?**|机构待确认|[2605.10347](http://arxiv.org/abs/2605.10347)|null|
 |**2026-05-11**|**Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation**|机构待确认|[2605.10118](http://arxiv.org/abs/2605.10118)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-05-07**|**ChartZero: Synthetic Priors Enable Zero Shot Chart Data Extraction**|机构待确认|[2605.05820](http://arxiv.org/abs/2605.05820)|null|
 |**2026-05-07**|**CXR-ContraBench: Benchmarking Negated-Option Attraction in Medical VLMs**|机构待确认|[2605.05810](http://arxiv.org/abs/2605.05810)|**[link](https://github.com/fangzr/cxr-contrabench-code)**|
 |**2026-05-07**|**Large Vision-Language Models Get Lost in Attention**|机构待确认|[2605.05668](http://arxiv.org/abs/2605.05668)|null|
-|**2026-05-07**|**AffectSeek: Agentic Affective Understanding in Long Videos under Vague User Queries**|机构待确认|[2605.05640](http://arxiv.org/abs/2605.05640)|null|
-|**2026-05-07**|**Leveraging Image Generators to Address Training Data Scarcity: The Gen4Regen Dataset for Forest Regeneration Mapping**|机构待确认|[2605.05627](http://arxiv.org/abs/2605.05627)|null|
-|**2026-05-07**|**SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs**|机构待确认|[2605.05546](http://arxiv.org/abs/2605.05546)|null|
-|**2026-05-06**|**FoodCHA: Multi-Modal LLM Agent for Fine-Grained Food Analysis**|机构待确认|[2605.05499](http://arxiv.org/abs/2605.05499)|null|
-|**2026-05-06**|**PRISM: Perception Reasoning Interleaved for Sequential Decision Making**|机构待确认|[2605.05407](http://arxiv.org/abs/2605.05407)|null|
-|**2026-05-06**|**Open-SAT: LLM-Guided Query Embedding Refinement for Open-Vocabulary Object Retrieval in Satellite Imagery**|机构待确认|[2605.05344](http://arxiv.org/abs/2605.05344)|null|
-|**2026-05-06**|**Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging**|机构待确认|[2605.05161](http://arxiv.org/abs/2605.05161)|**[link](https://github.com/bkainz/WALDO_MICCAI26_demo)**|
-|**2026-05-06**|**Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation**|机构待确认|[2605.05054](http://arxiv.org/abs/2605.05054)|null|
-|**2026-05-06**|**When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise**|机构待确认|[2605.05045](http://arxiv.org/abs/2605.05045)|null|
-|**2026-05-06**|**Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification**|机构待确认|[2605.05027](http://arxiv.org/abs/2605.05027)|**[link](https://github.com/zu-zi/PAD)**|
-|**2026-05-06**|**FairEnc: A Fair Vision-Language Model with Fair Vision and Text Encoders for Glaucoma Detection**|机构待确认|[2605.04882](http://arxiv.org/abs/2605.04882)|**[link](https://github.com/Mohamed-Elhabebe/FairEnc)**|
-|**2026-05-06**|**Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing**|机构待确认|[2605.04733](http://arxiv.org/abs/2605.04733)|null|
-|**2026-05-06**|**RF-Analyzer: Can Vision-Language Models Learn RF Understanding from Synthetic Data?**|机构待确认|[2605.04676](http://arxiv.org/abs/2605.04676)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

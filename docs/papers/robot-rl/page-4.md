@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 371 篇 · 第 4 / 8 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 4 / 8 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-17**|**Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model**|机构待确认|[2611.22998](https://arxiv.org/abs/2611.22998)|null|
+|**2026-11-17**|**Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation**|机构待确认|[2611.22883](https://arxiv.org/abs/2611.22883)|null|
 |**2026-11-17**|**Pixel is All You Need**|机构待确认|[2611.22820](https://arxiv.org/abs/2611.22820)|null|
 |**2026-11-17**|**Learning Accurate End-Effector Trajectory Tracking with Inertial Feedback for a Quadruped Manipulator**|机构待确认|[2611.22695](https://arxiv.org/abs/2611.22695)|null|
 |**2026-11-17**|**Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving**|机构待确认|[2611.22691](https://arxiv.org/abs/2611.22691)|null|
@@ -82,12 +84,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|机构待确认|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
 |**2026-11-12**|**Memory-Efficient Parallel Policy Learning for Collapse-Reactive Retreat via Hybrid Terrain Modeling**|机构待确认|[2611.16337](https://arxiv.org/abs/2611.16337)|null|
 |**2026-11-11**|**Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators**|机构待确认|[2611.16020](https://arxiv.org/abs/2611.16020)|null|
-|**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|机构待确认|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
-|**2026-11-11**|**What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation**|机构待确认|[2611.15491](https://arxiv.org/abs/2611.15491)|null|
 
 </div>
 
-<p class="page-summary">共 371 篇 · 第 4 / 8 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 4 / 8 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

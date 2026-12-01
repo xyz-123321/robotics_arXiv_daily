@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-23**|**Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection**|机构待确认|[2603.21511](http://arxiv.org/abs/2603.21511)|**[link](https://github.com/wistful-8029/BTP-3DAD}{https://github.com/wistful-8029/BTP-3DAD)**|
+|**2026-03-23**|**Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification**|机构待确认|[2603.21504](http://arxiv.org/abs/2603.21504)|**[link](https://github.com/Jayanie/HIPSS)**|
+|**2026-03-23**|**Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models**|机构待确认|[2603.21484](http://arxiv.org/abs/2603.21484)|null|
+|**2026-03-23**|**ALADIN:Attribute-Language Distillation Network for Person Re-Identification**|机构待确认|[2603.21482](http://arxiv.org/abs/2603.21482)|null|
+|**2026-03-22**|**ResPrune: Text-Conditioned Subspace Reconstruction for Visual Token Pruning in Large Vision-Language Models**|机构待确认|[2603.21105](http://arxiv.org/abs/2603.21105)|null|
+|**2026-03-22**|**NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection**|机构待确认|[2603.21069](http://arxiv.org/abs/2603.21069)|null|
+|**2026-03-22**|**When Minor Edits Matter: LLM-Driven Prompt Attack for Medical VLM Robustness in Ultrasound**|机构待确认|[2603.21047](http://arxiv.org/abs/2603.21047)|null|
+|**2026-03-22**|**SkinCLIP-VL: Consistency-Aware Vision-Language Learning for Multimodal Skin Cancer Diagnosis**|机构待确认|[2603.21010](http://arxiv.org/abs/2603.21010)|null|
+|**2026-03-22**|**Consistent but Dangerous: Per-Sample Safety Classification Reveals False Reliability in Medical Vision-Language Models**|机构待确认|[2603.20985](http://arxiv.org/abs/2603.20985)|null|
+|**2026-03-21**|**Swim2Real: VLM-Guided System Identification for Sim-to-Real Transfer**|机构待确认|[2603.20827](http://arxiv.org/abs/2603.20827)|**[link](https://swim2real.github.io)**|
+|**2026-03-21**|**ME-IQA: Memory-Enhanced Image Quality Assessment via Re-Ranking**|机构待确认|[2603.20785](http://arxiv.org/abs/2603.20785)|null|
+|**2026-03-21**|**VSD-MOT: End-to-End Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Distillation**|机构待确认|[2603.20731](http://arxiv.org/abs/2603.20731)|null|
+|**2026-03-21**|**Satellite-to-Street: Synthesizing Post-Disaster Views from Satellite Imagery via Generative Vision Models**|机构待确认|[2603.20697](http://arxiv.org/abs/2603.20697)|null|
 |**2026-03-21**|**Attention in Space: Functional Roles of VLM Heads for Spatial Reasoning**|机构待确认|[2603.20662](http://arxiv.org/abs/2603.20662)|null|
 |**2026-03-21**|**StageCraft: Execution Aware Mitigation of Distractor and Obstruction Failures in VLA Models**|机构待确认|[2603.20659](http://arxiv.org/abs/2603.20659)|null|
 |**2026-03-21**|**From 50% to Mastery in 3 Days: A Low-Resource SOP for Localizing Graduate-Level AI Tutors via Shadow-RAG**|机构待确认|[2603.20650](http://arxiv.org/abs/2603.20650)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-03-19**|**HORNet: Task-Guided Frame Selection for Video Question Answering with Vision-Language Models**|机构待确认|[2603.18850](http://arxiv.org/abs/2603.18850)|**[link](https://github.com/ostadabbas/HORNet)**|
 |**2026-03-19**|**Perceptio: Perception Enhanced Vision Language Models via Spatial Token Generation**|机构待确认|[2603.18795](http://arxiv.org/abs/2603.18795)|null|
 |**2026-03-19**|**Balanced Thinking: Improving Chain of Thought Training in Vision Language Models**|机构待确认|[2603.18656](http://arxiv.org/abs/2603.18656)|null|
-|**2026-03-19**|**Agentic Flow Steering and Parallel Rollout Search for Spatially Grounded Text-to-Image Generation**|机构待确认|[2603.18627](http://arxiv.org/abs/2603.18627)|null|
-|**2026-03-19**|**GenVideoLens: Where LVLMs Fall Short in AI-Generated Video Detection?**|机构待确认|[2603.18625](http://arxiv.org/abs/2603.18625)|null|
-|**2026-03-19**|**Complementary Text-Guided Attention for Zero-Shot Adversarial Robustness**|机构待确认|[2603.18598](http://arxiv.org/abs/2603.18598)|null|
-|**2026-03-19**|**HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering**|机构待确认|[2603.18558](http://arxiv.org/abs/2603.18558)|**[link](https://danbenami.github.io/HiMu.io/)**|
-|**2026-03-19**|**CoDA: Exploring Chain-of-Distribution Attacks and Post-Hoc Token-Space Repair for Medical Vision-Language Models**|机构待确认|[2603.18545](http://arxiv.org/abs/2603.18545)|null|
-|**2026-03-19**|**Scaling Sim-to-Real Reinforcement Learning for Robot VLAs with Generative 3D Worlds**|机构待确认|[2603.18532](http://arxiv.org/abs/2603.18532)|**[link](https://horizonrobotics.github.io/gail/scale-vla-rl)**|
-|**2026-03-19**|**Counting Circuits: Mechanistic Interpretability of Visual Reasoning in Large Vision-Language Models**|机构待确认|[2603.18523](http://arxiv.org/abs/2603.18523)|null|
-|**2026-03-19**|**Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning**|机构待确认|[2603.18495](http://arxiv.org/abs/2603.18495)|null|
-|**2026-03-19**|**T-QPM: Enabling Temporal Out-Of-Distribution Detection and Domain Generalization for Vision-Language Models in Open-World**|机构待确认|[2603.18481](http://arxiv.org/abs/2603.18481)|null|
-|**2026-03-19**|**Do Vision Language Models Understand Human Engagement in Games?**|机构待确认|[2603.18480](http://arxiv.org/abs/2603.18480)|null|
-|**2026-03-19**|**MedQ-UNI: Toward Unified Medical Image Quality Assessment and Restoration via Vision-Language Modeling**|机构待确认|[2603.18465](http://arxiv.org/abs/2603.18465)|null|
-|**2026-03-19**|**Seeking Universal Shot Language Understanding Solutions**|机构待确认|[2603.18448](http://arxiv.org/abs/2603.18448)|null|
-|**2026-03-19**|**Mind the Rarities: Can Rare Skin Diseases Be Reliably Diagnosed via Diagnostic Reasoning?**|机构待确认|[2603.18418](http://arxiv.org/abs/2603.18418)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 16 / 84 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 16 / 84 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-24**|**ActGaze: Learning Action-Grounded Gaze through Counterfactual Visual Interventions for High-Precision Manipulation**|机构待确认|[2609.28955](http://arxiv.org/abs/2609.28955)|null|
+|**2026-09-24**|**Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation**|机构待确认|[2609.28927](http://arxiv.org/abs/2609.28927)|null|
+|**2026-09-23**|**KeyGen: Unsupervised Keypoint based Object-Centric Representations for Category-Level Policy Generalization**|机构待确认|[2609.28818](http://arxiv.org/abs/2609.28818)|null|
+|**2026-09-23**|**Watch, Recall, Act: Always-On Robots in Concurrent Embodied Streams**|机构待确认|[2609.28429](http://arxiv.org/abs/2609.28429)|null|
+|**2026-09-23**|**PointCast: One World Model for Rigid, Articulated, and Deformable Object Manipulation**|机构待确认|[2609.28393](http://arxiv.org/abs/2609.28393)|**[link](https://pointcast-wm.github.io.)**|
+|**2026-09-23**|**BrickCraft-Duo: Efficient Dual-Arm Skill Learning and Refinement for Compositional Long-Horizon Assembly**|机构待确认|[2609.28281](http://arxiv.org/abs/2609.28281)|null|
 |**2026-09-23**|**VLMs Can Describe, But Not Measure: Object-Centric Scene Understanding for Robotic Manipulation**|机构待确认|[2609.28184](http://arxiv.org/abs/2609.28184)|null|
 |**2026-09-23**|**Finite-Sample Probabilistic Safety Certification for AI-Based Grid-Edge Coordination**|机构待确认|[2609.28182](http://arxiv.org/abs/2609.28182)|null|
 |**2026-09-23**|**Distillation for Efficient Multitask Manipulation Policies via Conditional Flow Matching**|机构待确认|[2609.28107](http://arxiv.org/abs/2609.28107)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-09-20**|**FinsSim: A Reality-Aligned Integrated Simulation Platform for Underwater Robot Learning**|机构待确认|[2609.23943](http://arxiv.org/abs/2609.23943)|null|
 |**2026-09-20**|**BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control**|机构待确认|[2609.23896](http://arxiv.org/abs/2609.23896)|null|
 |**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|机构待确认|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
-|**2026-09-20**|**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**|机构待确认|[2609.23614](http://arxiv.org/abs/2609.23614)|null|
-|**2026-09-20**|**AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation**|机构待确认|[2609.23578](http://arxiv.org/abs/2609.23578)|null|
-|**2026-09-20**|**G6D: Geometric Learning-Free RGB-D 6D Pose Solver for Robotic Manipulation**|机构待确认|[2609.23566](http://arxiv.org/abs/2609.23566)|**[link](https://ai4control.github.io/G6D-Project-Page)**|
-|**2026-09-20**|**Stability-Aware Imitation Learning from Model Predictive Control for Autonomous Vehicle Lateral Control: Exact Q-Loss and a Novel Training Procedure**|机构待确认|[2609.23506](http://arxiv.org/abs/2609.23506)|null|
-|**2026-09-20**|**Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations**|机构待确认|[2609.23486](http://arxiv.org/abs/2609.23486)|null|
-|**2026-09-20**|**BiRoAD: Learning Shared and Role-Adaptive Representations for Bimanual Manipulation**|机构待确认|[2609.23445](http://arxiv.org/abs/2609.23445)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 16 / 84 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 16 / 84 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

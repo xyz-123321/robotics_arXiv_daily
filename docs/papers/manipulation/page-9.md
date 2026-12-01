@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 9 / 84 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 9 / 84 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-26**|**RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation**|机构待确认|[2610.35458](http://arxiv.org/abs/2610.35458)|null|
+|**2026-10-26**|**MMGNet: Multi-Modal 6-DoF Grasp Synthesis for Cluttered Scenes**|机构待确认|[2610.34893](http://arxiv.org/abs/2610.34893)|null|
+|**2026-10-26**|**Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning**|机构待确认|[2610.34839](http://arxiv.org/abs/2610.34839)|**[link](https://objective-mismatch-hri.github.io/supplementary/)**|
+|**2026-10-26**|**RobotAgentBench: Towards Open-world Robot Autonomy**|机构待确认|[2610.34649](http://arxiv.org/abs/2610.34649)|**[link](https://aetherlabsai.github.io/RobotAgentBench/)**|
+|**2026-10-25**|**TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning**|机构待确认|[2610.34519](http://arxiv.org/abs/2610.34519)|null|
+|**2026-10-25**|**Nonlinear Control of Aerial Manipulator**|机构待确认|[2610.34454](http://arxiv.org/abs/2610.34454)|null|
 |**2026-10-25**|**Scaling Dexterous Manipulation via Action Representation Pretraining**|机构待确认|[2610.34453](http://arxiv.org/abs/2610.34453)|**[link](https://arpg-project.github.io/)**|
 |**2026-10-25**|**AuRA: From Atoms to Bits through Autonomous Robot Interaction**|机构待确认|[2610.34452](http://arxiv.org/abs/2610.34452)|**[link](https://aura-robot.github.io/)**|
 |**2026-10-25**|**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**|机构待确认|[2610.34356](http://arxiv.org/abs/2610.34356)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-Latent)**|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-10-21**|**CausGround: Causal Interaction Grounding for Adaptive Embodied Planning**|机构待确认|[2610.29702](http://arxiv.org/abs/2610.29702)|**[link](https://causground.github.io)**|
 |**2026-10-21**|**Toward Recursive Self-Improvement in Physical AI**|机构待确认|[2610.29677](http://arxiv.org/abs/2610.29677)|**[link](https://physical2rsi.github.io/)**|
 |**2026-10-21**|**DriveMLP: When Training Strategy Outperforms Model Complexity in Autonomous Driving**|机构待确认|[2610.29676](http://arxiv.org/abs/2610.29676)|**[link](https://github.com/alessandro-canevaro/DriveMLP)**|
-|**2026-10-21**|**Joint-Angle Invariance of Jacobian-Based Performance Indices for Serial Robotic Manipulators**|机构待确认|[2610.29570](http://arxiv.org/abs/2610.29570)|null|
-|**2026-10-21**|**Mixture of Flow Matching and Particle Filter for Proprioception-Based Online Contact Estimation**|机构待确认|[2610.29568](http://arxiv.org/abs/2610.29568)|null|
-|**2026-10-21**|**From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation**|机构待确认|[2610.29560](http://arxiv.org/abs/2610.29560)|null|
-|**2026-10-21**|**Distance Field Driven Reinforcement Learning for Reactive and Robust Collision Avoidance**|机构待确认|[2610.29452](http://arxiv.org/abs/2610.29452)|null|
-|**2026-10-21**|**LiveAct: Towards Real-Time Multi-Agent World Models with Heterogeneous Action Interfaces**|机构待确认|[2610.29408](http://arxiv.org/abs/2610.29408)|**[link](https://liveact-ai.github.io)**|
-|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|机构待确认|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 9 / 84 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 9 / 84 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

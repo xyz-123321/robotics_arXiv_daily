@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 116 / 131 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 116 / 131 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-115.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-21**|**Histopathology Image Report Generation by Vision Language Model with Multimodal In-Context Learning**|机构待确认|[2506.17645](http://arxiv.org/abs/2506.17645)|null|
+|**2025-06-21**|**CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning**|机构待确认|[2506.17629](http://arxiv.org/abs/2506.17629)|**[link](https://github.com/Teacher-Tom/CLiViS)**|
+|**2025-06-21**|**DRAMA-X: A Fine-grained Intent Prediction and Risk Reasoning Benchmark For Driving**|机构待确认|[2506.17590](http://arxiv.org/abs/2506.17590)|**[link](https://github.com/taco-group/DRAMA-X)**|
+|**2025-06-21**|**HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models**|机构待确认|[2506.17587](http://arxiv.org/abs/2506.17587)|null|
+|**2025-06-20**|**Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction**|机构待确认|[2506.17503](http://arxiv.org/abs/2506.17503)|**[link](https://github.com/jusiro/SCA-T)**|
+|**2025-06-20**|**Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation**|机构待确认|[2506.17500](http://arxiv.org/abs/2506.17500)|**[link](https://github.com/jusiro/SS-Text)**|
+|**2025-06-20**|**General-Purpose Robotic Navigation via LVLM-Orchestrated Perception, Reasoning, and Acting**|机构待确认|[2506.17462](http://arxiv.org/abs/2506.17462)|null|
+|**2025-06-20**|**Aha Moment Revisited: Are VLMs Truly Capable of Self Verification in Inference-time Scaling?**|机构待确认|[2506.17417](http://arxiv.org/abs/2506.17417)|null|
+|**2025-06-20**|**VLN-R1: Vision-Language Navigation via Reinforcement Fine-Tuning**|机构待确认|[2506.17221](http://arxiv.org/abs/2506.17221)|null|
+|**2025-06-20**|**Machine Mental Imagery: Empower Multimodal Reasoning with Latent Visual Tokens**|机构待确认|[2506.17218](http://arxiv.org/abs/2506.17218)|**[link](https://vlm-mirage.github.io/)**|
+|**2025-06-20**|**Do We Need Large VLMs for Spotting Soccer Actions?**|机构待确认|[2506.17144](http://arxiv.org/abs/2506.17144)|null|
+|**2025-06-20**|**Prmpt2Adpt: Prompt-Based Zero-Shot Domain Adaptation for Resource-Constrained Environments**|机构待确认|[2506.16994](http://arxiv.org/abs/2506.16994)|null|
+|**2025-06-20**|**FOCUS: Unified Vision-Language Modeling for Interactive Editing Driven by Referential Segmentation**|机构待确认|[2506.16806](http://arxiv.org/abs/2506.16806)|null|
 |**2025-06-20**|**Co-VisiON: Co-Visibility ReasONing on Sparse Image Sets of Indoor Scenes**|机构待确认|[2506.16805](http://arxiv.org/abs/2506.16805)|null|
 |**2025-06-20**|**Cross-Modal Obfuscation for Jailbreak Attacks on Large Vision-Language Models**|机构待确认|[2506.16760](http://arxiv.org/abs/2506.16760)|null|
 |**2025-06-20**|**TeSG: Textual Semantic Guidance for Infrared and Visible Image Fusion**|机构待确认|[2506.16730](http://arxiv.org/abs/2506.16730)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-06-17**|**Adapting Lightweight Vision Language Models for Radiological Visual Question Answering**|机构待确认|[2506.14451](http://arxiv.org/abs/2506.14451)|null|
 |**2025-06-17**|**Causally Steered Diffusion for Automated Video Counterfactual Generation**|机构待确认|[2506.14404](http://arxiv.org/abs/2506.14404)|null|
 |**2025-06-17**|**Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments**|机构待确认|[2506.14233](http://arxiv.org/abs/2506.14233)|null|
-|**2025-06-17**|**Interpreting Biomedical VLMs on High-Imbalance Out-of-Distributions: An Insight into BiomedCLIP on Radiology**|机构待确认|[2506.14136](http://arxiv.org/abs/2506.14136)|**[link](https://github.com/Nafiz95/BioVLM_Eval_CXR)**|
-|**2025-06-17**|**A Hierarchical Test Platform for Vision Language Model (VLM)-Integrated Real-World Autonomous Driving**|机构待确认|[2506.14100](http://arxiv.org/abs/2506.14100)|null|
-|**2025-06-16**|**Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation**|机构待确认|[2506.14015](http://arxiv.org/abs/2506.14015)|null|
-|**2025-06-16**|**GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics**|机构待确认|[2506.14009](http://arxiv.org/abs/2506.14009)|null|
-|**2025-06-16**|**Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography**|机构待确认|[2506.13964](http://arxiv.org/abs/2506.13964)|null|
-|**2025-06-16**|**HierVL: Semi-Supervised Segmentation leveraging Hierarchical Vision-Language Synergy with Dynamic Text-Spatial Query Alignment**|机构待确认|[2506.13925](http://arxiv.org/abs/2506.13925)|null|
-|**2025-06-16**|**Touch begins where vision ends: Generalizable policies for contact-rich manipulation**|机构待确认|[2506.13762](http://arxiv.org/abs/2506.13762)|null|
-|**2025-06-16**|**Prompting with the Future: Open-World Model Predictive Control with Interactive Digital Twins**|机构待确认|[2506.13761](http://arxiv.org/abs/2506.13761)|null|
-|**2025-06-16**|**OTFusion: Bridging Vision-only and Vision-Language Models via Optimal Transport for Transductive Zero-Shot Learning**|机构待确认|[2506.13723](http://arxiv.org/abs/2506.13723)|**[link](https://github.com/Afleve/self-adaptive-Optimal-Transport)**|
-|**2025-06-16**|**ROSA: Harnessing Robot States for Vision-Language and Action Alignment**|机构待确认|[2506.13679](http://arxiv.org/abs/2506.13679)|null|
-|**2025-06-16**|**DualEdit: Dual Editing for Knowledge Updating in Vision-Language Models**|机构待确认|[2506.13638](http://arxiv.org/abs/2506.13638)|**[link](https://github.com/zhiyiscs/DualEdit)**|
-|**2025-06-16**|**VLM-SFD: VLM-Assisted Siamese Flow Diffusion Framework for Dual-Arm Cooperative Manipulation**|机构待确认|[2506.13428](http://arxiv.org/abs/2506.13428)|null|
-|**2025-06-16**|**Uncertainty-Informed Active Perception for Open Vocabulary Object Goal Navigation**|机构待确认|[2506.13367](http://arxiv.org/abs/2506.13367)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 116 / 131 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 116 / 131 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-115.html" rel="prev">上一页</a>

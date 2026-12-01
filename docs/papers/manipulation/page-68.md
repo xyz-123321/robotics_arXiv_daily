@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 68 / 84 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 68 / 84 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-15**|**Deceptive Risk Minimization: Out-of-Distribution Generalization by Deceiving Distribution Shift Detectors**|机构待确认|[2509.12081](http://arxiv.org/abs/2509.12081)|null|
+|**2025-09-15**|**Imitation Learning as Return Distribution Matching**|机构待确认|[2509.12026](http://arxiv.org/abs/2509.12026)|null|
+|**2025-09-15**|**Gesture-Based Robot Control Integrating Mm-wave Radar and Behavior Trees**|机构待确认|[2509.12008](http://arxiv.org/abs/2509.12008)|null|
+|**2025-09-15**|**Learning to Generate 4D LiDAR Sequences**|机构待确认|[2509.11959](http://arxiv.org/abs/2509.11959)|**[link](https://lidarcrafter.github.io/)**|
+|**2025-09-15**|**Learning Representations in Video Game Agents with Supervised Contrastive Imitation Learning**|机构待确认|[2509.11880](http://arxiv.org/abs/2509.11880)|null|
+|**2025-09-15**|**Tenma: Robust Cross-Embodiment Robot Manipulation with Diffusion Transformer**|机构待确认|[2509.11865](http://arxiv.org/abs/2509.11865)|null|
 |**2025-09-17**|**TrajBooster: Boosting Humanoid Whole-Body Manipulation via Trajectory-Centric Learning**|机构待确认|[2509.11839](http://arxiv.org/abs/2509.11839)|null|
 |**2025-09-15**|**Inference-stage Adaptation-projection Strategy Adapts Diffusion Policy to Cross-manipulators Scenarios**|机构待确认|[2509.11621](http://arxiv.org/abs/2509.11621)|null|
 |**2025-09-15**|**RAPTOR: A Foundation Policy for Quadrotor Control**|机构待确认|[2509.11481](http://arxiv.org/abs/2509.11481)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-09-08**|**Sticker-TTS: Learn to Utilize Historical Experience with a Sticker-driven Test-Time Scaling Framework**|机构待确认|[2509.05007](http://arxiv.org/abs/2509.05007)|**[link](https://github.com/RUCAIBox/Sticker-TTS)**|
 |**2025-09-05**|**Imitation Learning Based on Disentangled Representation Learning of Behavioral Characteristics**|机构待确认|[2509.04737](http://arxiv.org/abs/2509.04737)|null|
 |**2025-09-04**|**Surformer v2: A Multimodal Classifier for Surface Understanding from Touch and Vision**|机构待确认|[2509.04658](http://arxiv.org/abs/2509.04658)|null|
-|**2025-09-04**|**Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement**|机构待确认|[2509.04645](http://arxiv.org/abs/2509.04645)|**[link](https://planning-from-point-clouds.github.io/))**|
-|**2025-09-04**|**Action Chunking with Transformers for Image-Based Spacecraft Guidance and Control**|机构待确认|[2509.04628](http://arxiv.org/abs/2509.04628)|null|
-|**2025-09-04**|**In-Context Policy Adaptation via Cross-Domain Skill Diffusion**|机构待确认|[2509.04535](http://arxiv.org/abs/2509.04535)|null|
-|**2025-09-04**|**EMMA: Scaling Mobile Manipulation via Egocentric Human Data**|机构待确认|[2509.04443](http://arxiv.org/abs/2509.04443)|null|
-|**2025-09-04**|**Balancing Signal and Variance: Adaptive Offline RL Post-Training for VLA Flow Models**|机构待确认|[2509.04063](http://arxiv.org/abs/2509.04063)|null|
-|**2025-09-04**|**FPC-VLA: A Vision-Language-Action Framework with a Supervisor for Failure Prediction and Correction**|机构待确认|[2509.04018](http://arxiv.org/abs/2509.04018)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 68 / 84 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 68 / 84 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

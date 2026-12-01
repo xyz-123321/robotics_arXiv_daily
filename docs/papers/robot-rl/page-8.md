@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 371 篇 · 第 8 / 8 页 · 显示 351–371 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 8 / 8 页 · 显示 351–373 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -30,6 +30,8 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|机构待确认|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
+|**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|机构待确认|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
 |**2026-10-27**|**Autonomous fixed-wing interception using reinforcement learning**|机构待确认|[2610.37470](https://arxiv.org/abs/2610.37470)|null|
 |**2026-10-27**|**Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction**|机构待确认|[2610.37441](https://arxiv.org/abs/2610.37441)|null|
 |**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|机构待确认|[2610.37378](https://arxiv.org/abs/2610.37378)|null|
@@ -54,7 +56,7 @@ generated_by: robotics-arxiv-pagination
 
 </div>
 
-<p class="page-summary">共 371 篇 · 第 8 / 8 页 · 显示 351–371 篇 · 每页 50 篇</p>
+<p class="page-summary">共 373 篇 · 第 8 / 8 页 · 显示 351–373 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

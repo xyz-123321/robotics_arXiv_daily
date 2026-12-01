@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 4187 篇 · 第 51 / 84 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 51 / 84 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-19**|**ForeDiffusion: Foresight-Conditioned Diffusion Policy via Future View Construction for Robot Manipulation**|机构待确认|[2601.12925](http://arxiv.org/abs/2601.12925)|null|
+|**2026-01-19**|**Dynamic Hand Gesture Recognition for Robot Manipulator Tasks**|机构待确认|[2601.12918](http://arxiv.org/abs/2601.12918)|null|
+|**2026-01-19**|**Contact-Aware Neural Dynamics**|机构待确认|[2601.12796](http://arxiv.org/abs/2601.12796)|null|
+|**2026-01-18**|**ReWorld: Multi-Dimensional Reward Modeling for Embodied World Models**|机构待确认|[2601.12428](http://arxiv.org/abs/2601.12428)|null|
+|**2026-01-18**|**Learning Diverse Skills for Behavior Models with Mixture of Experts**|机构待确认|[2601.12397](http://arxiv.org/abs/2601.12397)|**[link](https://github.com/robotnav-bot/Di-BM)**|
+|**2026-01-17**|**BiKC+: Bimanual Hierarchical Imitation with Keypose-Conditioned Coordination-Aware Consistency Policies**|机构待确认|[2601.12116](http://arxiv.org/abs/2601.12116)|**[link](https://github.com/JoanaHXU/BiKC-plus)**|
 |**2026-01-16**|**Risk-Aware Human-in-the-Loop Framework with Adaptive Intrusion Response for Autonomous Vehicles**|机构待确认|[2601.11781](http://arxiv.org/abs/2601.11781)|null|
 |**2026-01-16**|**Generative Scenario Rollouts for End-to-End Autonomous Driving**|机构待确认|[2601.11475](http://arxiv.org/abs/2601.11475)|null|
 |**2026-01-16**|**The Great March 100: 100 Detail-oriented Tasks for Evaluating Embodied AI Agents**|机构待确认|[2601.11421](http://arxiv.org/abs/2601.11421)|null|
@@ -79,16 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2026-01-06**|**A High-Fidelity Digital Twin for Robotic Manipulation Based on 3D Gaussian Splatting**|机构待确认|[2601.03200](http://arxiv.org/abs/2601.03200)|null|
 |**2026-01-06**|**SOP: A Scalable Online Post-Training System for Vision-Language-Action Models**|机构待确认|[2601.03044](http://arxiv.org/abs/2601.03044)|null|
 |**2026-01-05**|**InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation**|机构待确认|[2601.02456](http://arxiv.org/abs/2601.02456)|**[link](https://internrobotics.github.io/internvla-a1.github.io/)**|
-|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|机构待确认|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
-|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|机构待确认|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
-|**2026-01-04**|**STEMNIST: Spiking Tactile Extended MNIST Neuromorphic Dataset**|机构待确认|[2601.01658](http://arxiv.org/abs/2601.01658)|null|
-|**2026-01-04**|**Action-Sketcher: From Reasoning to Action via Visual Sketches for Long-Horizon Robotic Manipulation**|机构待确认|[2601.01618](http://arxiv.org/abs/2601.01618)|null|
-|**2026-01-04**|**Online Estimation and Manipulation of Articulated Objects**|机构待确认|[2601.01438](http://arxiv.org/abs/2601.01438)|null|
-|**2026-01-02**|**Value Vision-Language-Action Planning & Search**|机构待确认|[2601.00969](http://arxiv.org/abs/2601.00969)|null|
 
 </div>
 
-<p class="page-summary">共 4187 篇 · 第 51 / 84 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4193 篇 · 第 51 / 84 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-17**|**MPCAR: Multi-Perspective Contextual Augmentation for Enhanced Visual Reasoning in Large Vision-Language Models**|机构待确认|[2508.12400](http://arxiv.org/abs/2508.12400)|null|
+|**2025-08-17**|**Federated Cross-Modal Style-Aware Prompt Generation**|机构待确认|[2508.12399](http://arxiv.org/abs/2508.12399)|null|
+|**2025-08-15**|**Reinforcing Video Reasoning Segmentation to Think Before It Segments**|机构待确认|[2508.11538](http://arxiv.org/abs/2508.11538)|null|
+|**2025-08-15**|**OVSegDT: Segmenting Transformer for Open-Vocabulary Object Goal Navigation**|机构待确认|[2508.11479](http://arxiv.org/abs/2508.11479)|**[link](https://github.com/CognitiveAISystems/OVSegDT)**|
+|**2025-08-15**|**ImagiDrive: A Unified Imagination-and-Planning Framework for Autonomous Driving**|机构待确认|[2508.11428](http://arxiv.org/abs/2508.11428)|null|
+|**2025-08-15**|**Semantically Guided Adversarial Testing of Vision Models Using Language Models**|机构待确认|[2508.11341](http://arxiv.org/abs/2508.11341)|null|
+|**2025-08-15**|**Noise Matters: Optimizing Matching Noise for Diffusion Classifiers**|机构待确认|[2508.11330](http://arxiv.org/abs/2508.11330)|null|
+|**2025-08-15**|**Logic Unseen: Revealing the Logical Blindspots of Vision-Language Models**|机构待确认|[2508.11317](http://arxiv.org/abs/2508.11317)|null|
+|**2025-08-15**|**Vision-Language Models display a strong gender bias**|机构待确认|[2508.11262](http://arxiv.org/abs/2508.11262)|null|
+|**2025-08-15**|**Generalized Decoupled Learning for Enhancing Open-Vocabulary Dense Perception**|机构待确认|[2508.11256](http://arxiv.org/abs/2508.11256)|**[link](https://github.com/xiaomoguhz/DeCLIP)**|
+|**2025-08-15**|**UAV-VL-R1: Generalizing Vision-Language Models via Supervised Fine-Tuning and Multi-Stage GRPO for UAV Visual Reasoning**|机构待确认|[2508.11196](http://arxiv.org/abs/2508.11196)|null|
+|**2025-08-15**|**Fine-Grained VLM Fine-tuning via Latent Hierarchical Adapter Learning**|机构待确认|[2508.11176](http://arxiv.org/abs/2508.11176)|null|
+|**2025-08-15**|**Better Supervised Fine-tuning for VQA: Integer-Only Loss**|机构待确认|[2508.11170](http://arxiv.org/abs/2508.11170)|null|
 |**2025-08-14**|**Utilizing Vision-Language Models as Action Models for Intent Recognition and Assistance**|机构待确认|[2508.11093](http://arxiv.org/abs/2508.11093)|null|
 |**2025-08-14**|**Are Large Pre-trained Vision Language Models Effective Construction Safety Inspectors?**|机构待确认|[2508.11011](http://arxiv.org/abs/2508.11011)|null|
 |**2025-08-14**|**Not There Yet: Evaluating Vision Language Models in Simulating the Visual Perception of People with Low Vision**|机构待确认|[2508.10972](http://arxiv.org/abs/2508.10972)|null|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-12**|**STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision**|机构待确认|[2508.08688](http://arxiv.org/abs/2508.08688)|null|
 |**2025-08-12**|**AME: Aligned Manifold Entropy for Robust Vision-Language Distillation**|机构待确认|[2508.08644](http://arxiv.org/abs/2508.08644)|null|
 |**2025-08-13**|**Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization**|机构待确认|[2508.08604](http://arxiv.org/abs/2508.08604)|null|
-|**2025-08-12**|**Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation**|机构待确认|[2508.08570](http://arxiv.org/abs/2508.08570)|null|
-|**2025-08-11**|**VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models**|机构待确认|[2508.08521](http://arxiv.org/abs/2508.08521)|null|
-|**2025-08-11**|**Re:Verse -- Can Your VLM Read a Manga?**|机构待确认|[2508.08508](http://arxiv.org/abs/2508.08508)|null|
-|**2025-08-11**|**ODYSSEY: Open-World Quadrupeds Exploration and Manipulation for Long-Horizon Tasks**|机构待确认|[2508.08240](http://arxiv.org/abs/2508.08240)|null|
-|**2025-08-11**|**Spatial-ORMLLM: Improve Spatial Relation Understanding in the Operating Room with Multimodal Large Language Model**|机构待确认|[2508.08199](http://arxiv.org/abs/2508.08199)|null|
-|**2025-08-11**|**BadPromptFL: A Novel Backdoor Threat to Prompt-based Federated Learning in Multimodal Models**|机构待确认|[2508.08040](http://arxiv.org/abs/2508.08040)|null|
-|**2025-08-11**|**TRIDE: A Text-assisted Radar-Image weather-aware fusion network for Depth Estimation**|机构待确认|[2508.08038](http://arxiv.org/abs/2508.08038)|**[link](https://github.com/harborsarah/TRIDE)**|
-|**2025-08-11**|**TAG: A Simple Yet Effective Temporal-Aware Approach for Zero-Shot Video Temporal Grounding**|机构待确认|[2508.07925](http://arxiv.org/abs/2508.07925)|**[link](https://github.com/Nuetee/TAG)**|
-|**2025-08-11**|**RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering**|机构待确认|[2508.07918](http://arxiv.org/abs/2508.07918)|null|
-|**2025-08-11**|**CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning**|机构待确认|[2508.07871](http://arxiv.org/abs/2508.07871)|null|
-|**2025-08-11**|**Effortless Vision-Language Model Specialization in Histopathology without Annotation**|机构待确认|[2508.07835](http://arxiv.org/abs/2508.07835)|**[link](https://github.com/DeepMicroscopy/Annotation-free-VLM-specialization)**|
-|**2025-08-11**|**MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization**|机构待确认|[2508.07833](http://arxiv.org/abs/2508.07833)|**[link](https://anaekin.github.io/MIMIC)**|
-|**2025-08-11**|**Architectural Co-Design for Zero-Shot Anomaly Detection: Decoupling Representation and Dynamically Fusing Features in CLIP**|机构待确认|[2508.07819](http://arxiv.org/abs/2508.07819)|**[link](https://github.com/cockmake/ACD-CLIP)**|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>

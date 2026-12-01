@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 6509 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-05**|**FloodVision: Urban Flood Depth Estimation Using Foundation Vision-Language Models and Domain Knowledge Graph**|机构待确认|[2509.04772](http://arxiv.org/abs/2509.04772)|null|
+|**2025-09-05**|**Dynamic Group Detection using VLM-augmented Temporal Groupness Graph**|机构待确认|[2509.04758](http://arxiv.org/abs/2509.04758)|**[link](https://github.com/irajisamurai/VLM-GroupDetection.git)**|
+|**2025-09-04**|**Guideline-Consistent Segmentation via Multi-Agent Refinement**|机构待确认|[2509.04687](http://arxiv.org/abs/2509.04687)|null|
+|**2025-09-04**|**TRUST-VL: An Explainable News Assistant for General Multimodal Misinformation Detection**|机构待确认|[2509.04448](http://arxiv.org/abs/2509.04448)|**[link](https://yanzehong.github.io/trust-vl/)**|
+|**2025-09-05**|**GeoArena: An Open Platform for Benchmarking Large Vision-language Models on WorldWide Image Geolocalization**|机构待确认|[2509.04334](http://arxiv.org/abs/2509.04334)|null|
+|**2025-09-04**|**Learning Active Perception via Self-Evolving Preference Optimization for GUI Grounding**|机构待确认|[2509.04243](http://arxiv.org/abs/2509.04243)|null|
+|**2025-09-04**|**An Automated, Scalable Machine Learning Model Inversion Assessment Pipeline**|机构待确认|[2509.04214](http://arxiv.org/abs/2509.04214)|null|
+|**2025-09-04**|**Real Time FPGA Based Transformers & VLMs for Vision Tasks: SOTA Designs and Optimizations**|机构待确认|[2509.04162](http://arxiv.org/abs/2509.04162)|null|
+|**2025-09-04**|**Multimodal Feature Fusion Network with Text Difference Enhancement for Remote Sensing Change Detection**|机构待确认|[2509.03961](http://arxiv.org/abs/2509.03961)|**[link](https://github.com/yikuizhai/MMChange)**|
+|**2025-09-04**|**Attn-Adapter: Attention Is All You Need for Online Few-shot Learner of Vision-Language Model**|机构待确认|[2509.03895](http://arxiv.org/abs/2509.03895)|null|
+|**2025-09-04**|**Weakly-Supervised Learning of Dense Functional Correspondences**|机构待确认|[2509.03893](http://arxiv.org/abs/2509.03893)|**[link](https://dense-functional-correspondence.github.io/)**|
+|**2025-09-04**|**Expedition & Expansion: Leveraging Semantic Representations for Goal-Directed Exploration in Continuous Cellular Automata**|机构待确认|[2509.03863](http://arxiv.org/abs/2509.03863)|null|
+|**2025-09-04**|**Measuring How (Not Just Whether) VLMs Build Common Ground**|机构待确认|[2509.03805](http://arxiv.org/abs/2509.03805)|null|
 |**2025-09-04**|**Causality-guided Prompt Learning for Vision-language Models via Visual Granulation**|机构待确认|[2509.03803](http://arxiv.org/abs/2509.03803)|null|
 |**2025-09-04**|**MedVista3D: Vision-Language Modeling for Reducing Diagnostic Errors in 3D CT Disease Detection, Understanding and Reporting**|机构待确认|[2509.03800](http://arxiv.org/abs/2509.03800)|null|
 |**2025-09-03**|**Singular Value Few-shot Adaptation of Vision-Language Models**|机构待确认|[2509.03740](http://arxiv.org/abs/2509.03740)|**[link](https://github.com/HealthX-Lab/CLIP-SVD)**|
@@ -72,23 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-08-28**|**"Humor, Art, or Misinformation?": A Multimodal Dataset for Intent-Aware Synthetic Image Detection**|机构待确认|[2508.20670](http://arxiv.org/abs/2508.20670)|null|
 |**2025-08-28**|**Towards Mechanistic Defenses Against Typographic Attacks in CLIP**|机构待确认|[2508.20570](http://arxiv.org/abs/2508.20570)|null|
 |**2025-08-28**|**MedGR $^2$ : Breaking the Data Barrier for Medical Reasoning via Generative Reward Learning**|机构待确认|[2508.20549](http://arxiv.org/abs/2508.20549)|null|
-|**2025-08-28**|**MedFoundationHub: A Lightweight and Secure Toolkit for Deploying Medical Vision Language Foundation Models**|机构待确认|[2508.20345](http://arxiv.org/abs/2508.20345)|null|
-|**2025-08-28**|**GUARD: Guideline Upholding Test through Adaptive Role-play and Jailbreak Diagnostics for LLMs**|机构待确认|[2508.20325](http://arxiv.org/abs/2508.20325)|null|
-|**2025-08-27**|**A Novel Framework for Automated Explain Vision Model Using Vision-Language Models**|机构待确认|[2508.20227](http://arxiv.org/abs/2508.20227)|null|
-|**2025-08-27**|**Segmentation Assisted Incremental Test Time Adaptation in an Open World**|机构待确认|[2508.20029](http://arxiv.org/abs/2508.20029)|null|
-|**2025-08-27**|**SWIRL: A Staged Workflow for Interleaved Reinforcement Learning in Mobile GUI Control**|机构待确认|[2508.20018](http://arxiv.org/abs/2508.20018)|null|
-|**2025-08-27**|**GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity**|机构待确认|[2508.19972](http://arxiv.org/abs/2508.19972)|null|
-|**2025-08-27**|**Assessing the Geolocation Capabilities, Limitations and Societal Risks of Generative Vision-Language Models**|机构待确认|[2508.19967](http://arxiv.org/abs/2508.19967)|null|
-|**2025-08-27**|**KRETA: A Benchmark for Korean Reading and Reasoning in Text-Rich VQA Attuned to Diverse Visual Contexts**|机构待确认|[2508.19944](http://arxiv.org/abs/2508.19944)|**[link](https://github.com/tabtoyou/KRETA)**|
-|**2025-08-28**|**NLKI: A lightweight Natural Language Knowledge Integration Framework for Improving Small VLMs in Commonsense VQA Tasks**|机构待确认|[2508.19724](http://arxiv.org/abs/2508.19724)|null|
-|**2025-08-27**|**InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning**|机构待确认|[2508.19679](http://arxiv.org/abs/2508.19679)|null|
-|**2025-08-27**|**Self-Rewarding Vision-Language Model via Reasoning Decomposition**|机构待确认|[2508.19652](http://arxiv.org/abs/2508.19652)|null|
-|**2025-08-27**|**FakeSV-VLM: Taming VLM for Detecting Fake Short-Video News via Progressive Mixture-Of-Experts Adapter**|机构待确认|[2508.19639](http://arxiv.org/abs/2508.19639)|null|
-|**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|机构待确认|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
 
 </div>
 
-<p class="page-summary">共 6509 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6522 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>

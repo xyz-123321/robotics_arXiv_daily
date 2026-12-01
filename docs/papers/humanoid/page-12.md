@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 10:19（北京时间）。
+最近成功抓取：2026-12-01 11:08（北京时间）。
 
 机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
 
-<p class="page-summary">共 868 篇 · 第 12 / 18 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 12 / 18 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ generated_by: robotics-arxiv-pagination
 
 | Publish Date | Title | Institutions / 机构 | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-08**|**SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot via Roller Skate Swizzles**|机构待确认|[2601.04948](http://arxiv.org/abs/2601.04948)|null|
+|**2026-01-07**|**Locomotion Beyond Feet**|机构待确认|[2601.03607](http://arxiv.org/abs/2601.03607)|**[link](https://locomotion-beyond-feet.github.io/)**|
+|**2026-01-06**|**Soft Responsive Materials Enhance Humanoid Safety**|机构待确认|[2601.02857](http://arxiv.org/abs/2601.02857)|null|
 |**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|机构待确认|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
 |**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|机构待确认|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
 |**2025-12-31**|**Antagonistic Bowden-Cable Actuation of a Lightweight Robotic Hand: Toward Dexterous Manipulation for Payload Constrained Humanoids**|机构待确认|[2512.24657](http://arxiv.org/abs/2512.24657)|null|
@@ -82,13 +85,10 @@ generated_by: robotics-arxiv-pagination
 |**2025-11-22**|**Switch-JustDance: Benchmarking Whole Body Motion Tracking Policies Using a Commercial Console Game**|机构待确认|[2511.17925](http://arxiv.org/abs/2511.17925)|null|
 |**2025-11-18**|**Translating Cultural Choreography from Humanoid Forms to Robotic Arm**|机构待确认|[2511.17603](http://arxiv.org/abs/2511.17603)|null|
 |**2025-11-24**|**Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data**|机构待确认|[2511.17373](http://arxiv.org/abs/2511.17373)|null|
-|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|机构待确认|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
-|**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|机构待确认|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
-|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|机构待确认|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
 
 </div>
 
-<p class="page-summary">共 868 篇 · 第 12 / 18 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 871 篇 · 第 12 / 18 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
