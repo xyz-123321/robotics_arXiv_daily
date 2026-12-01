@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 723 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 734 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -32,6 +32,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-09**|**RAPID Hand: A Robust, Affordable, Perception-Integrated, Dexterous Manipulation Platform for Generalist Robot Autonomy**|Unconfirmed|[2506.07490](http://arxiv.org/abs/2506.07490)|null|
+|**2025-06-05**|**GEX: Democratizing Dexterity with Fully-Actuated Dexterous Hand and Exoskeleton Glove**|Unconfirmed|[2506.04982](http://arxiv.org/abs/2506.04982)|**[link](https://github.com/democratizing-dexterous/libgex)**|
+|**2025-06-06**|**ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning**|Unconfirmed|[2506.04941](http://arxiv.org/abs/2506.04941)|null|
+|**2025-06-03**|**Reachability Weighted Offline Goal-conditioned Resampling**|Unconfirmed|[2506.02577](http://arxiv.org/abs/2506.02577)|null|
+|**2025-05-30**|**Interactive Imitation Learning for Dexterous Robotic Manipulation: Challenges and Perspectives -- A Survey**|Unconfirmed|[2506.00098](http://arxiv.org/abs/2506.00098)|null|
+|**2025-05-30**|**DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation**|Unconfirmed|[2505.24853](http://arxiv.org/abs/2505.24853)|null|
+|**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
+|**2025-10-03**|**DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation**|Unconfirmed|[2505.21864](http://arxiv.org/abs/2505.21864)|null|
+|**2025-05-27**|**Learning Generalizable Robot Policy with Human Demonstration Video as a Prompt**|Unconfirmed|[2505.20795](http://arxiv.org/abs/2505.20795)|null|
+|**2025-05-25**|**MaskedManipulator: Versatile Whole-Body Control for Loco-Manipulation**|Unconfirmed|[2505.19086](http://arxiv.org/abs/2505.19086)|**[link](https://research.nvidia.com/labs/par/maskedmanipulator/)**|
+|**2025-05-24**|**Beyond Domain Randomization: Event-Inspired Perception for Visually Robust Adversarial Imitation from Videos**|Unconfirmed|[2505.18899](http://arxiv.org/abs/2505.18899)|**[link](https://github.com/vittoriogiammarino/eb-laifo)**|
 |**2025-05-24**|**DiffusionRL: Efficient Training of Diffusion Policies for Robotic Grasping Using RL-Adapted Large-Scale Datasets**|Unconfirmed|[2505.18876](http://arxiv.org/abs/2505.18876)|null|
 |**2025-05-27**|**GenPO: Generative Diffusion Models Meet On-Policy Reinforcement Learning**|Unconfirmed|[2505.18763](http://arxiv.org/abs/2505.18763)|null|
 |**2025-05-22**|**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**|Unconfirmed|[2505.16289](http://arxiv.org/abs/2505.16289)|null|
@@ -71,21 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-06**|**DexTOG: Learning Task-Oriented Dexterous Grasp with Language**|Unconfirmed|[2504.04573](http://arxiv.org/abs/2504.04573)|null|
 |**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|Unconfirmed|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
 |**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|Unconfirmed|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
-|**2025-09-11**|**Dexterous Manipulation through Imitation Learning: A Survey**|Unconfirmed|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
-|**2025-03-29**|**Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity**|Unconfirmed|[2503.23120](http://arxiv.org/abs/2503.23120)|null|
-|**2025-03-27**|**ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning**|Unconfirmed|[2503.21860](http://arxiv.org/abs/2503.21860)|null|
-|**2025-03-25**|**G-DexGrasp: Generalizable Dexterous Grasping Synthesis Via Part-Aware Prior Retrieval and Prior-Assisted Generation**|Unconfirmed|[2503.19457](http://arxiv.org/abs/2503.19457)|null|
-|**2025-03-16**|**Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills**|Unconfirmed|[2503.12533](http://arxiv.org/abs/2503.12533)|null|
-|**2025-03-14**|**Is Your Imitation Learning Policy Better than Mine? Policy Comparison with Near-Optimal Stopping**|Unconfirmed|[2503.10966](http://arxiv.org/abs/2503.10966)|null|
-|**2025-03-12**|**Sequential Multi-Object Grasping with One Dexterous Hand**|Unconfirmed|[2503.09078](http://arxiv.org/abs/2503.09078)|**[link](https://hesic73.github.io/SeqMultiGrasp/)**|
-|**2025-03-16**|**DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness**|Unconfirmed|[2503.08257](http://arxiv.org/abs/2503.08257)|**[link](https://github.com/4DVLab/DexGrasp-Anything)**|
-|**2025-03-13**|**AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems**|Unconfirmed|[2503.06669](http://arxiv.org/abs/2503.06669)|**[link](https://github.com/opendrivelab/agibot-world)**|
-|**2025-03-08**|**ReJSHand: Efficient Real-Time Hand Pose Estimation and Mesh Reconstruction Using Refined Joint and Skeleton Features**|Unconfirmed|[2503.05995](http://arxiv.org/abs/2503.05995)|**[link](https://github.com/daishipeng/rejshand)**|
-|**2025-03-07**|**Kaiwu: A Multimodal Manipulation Dataset and Framework for Robot Learning and Human-Robot Interaction**|Unconfirmed|[2503.05231](http://arxiv.org/abs/2503.05231)|null|
 
 </div>
 
-<p class="page-summary">共 723 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 734 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

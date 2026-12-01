@@ -1,0 +1,66 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#agentic-robotics) · [使用说明](../../README.html#usage)
+
+<h1>Agentic Robotics</h1>
+
+具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
+
+最近成功抓取：2026-12-02 00:00（北京时间）。
+
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<p class="page-summary">共 220 篇 · 第 5 / 5 页 · 显示 201–220 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-4.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span aria-current="page">5</span>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-10-29**|**RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories**|Unconfirmed|[2610.40333](https://arxiv.org/abs/2610.40333)|**[link](https://roboflywheel-com.github.io/RoboFlywheel-Articulation/)**|
+|**2026-10-29**|**LLM-guided Planar Loco-Manipulation for Quadruped Robots**|Unconfirmed|[2610.40248](https://arxiv.org/abs/2610.40248)|null|
+|**2026-10-29**|**LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks**|Unconfirmed|[2610.40016](https://arxiv.org/abs/2610.40016)|null|
+|**2026-10-29**|**Surrogate Uncertainty for Black-box Visual Grounding**|Unconfirmed|[2610.39798](https://arxiv.org/abs/2610.39798)|null|
+|**2026-10-29**|**Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory**|Unconfirmed|[2610.39446](https://arxiv.org/abs/2610.39446)|null|
+|**2026-10-29**|**CuBot-STT: Simultaneously Transport and Tighten for Lattice-type Modular Reconfiguration Robot**|Unconfirmed|[2610.39279](https://arxiv.org/abs/2610.39279)|null|
+|**2026-10-29**|**EmbodiExp: Compositional Experience Transfer for Embodied Agents**|Unconfirmed|[2610.39180](https://arxiv.org/abs/2610.39180)|null|
+|**2026-10-28**|**ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation**|Unconfirmed|[2610.38388](https://arxiv.org/abs/2610.38388)|**[link](https://agentic-quad-elevate.github.io/public/)**|
+|**2026-10-27**|**LabWorld: Learning Interactive 4D Worlds for Scientific Experimentation**|Unconfirmed|[2610.36592](https://arxiv.org/abs/2610.36592)|null|
+|**2026-10-27**|**RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding**|Unconfirmed|[2610.36533](https://arxiv.org/abs/2610.36533)|**[link](https://roboauto-ai.github.io/)**|
+|**2026-10-26**|**HIDRA: Hierarchical Dual-Routing Attention for Replay-Free Lifelong Imitation Learning**|Unconfirmed|[2610.36374](https://arxiv.org/abs/2610.36374)|**[link](https://github.com/yfqi/HIDRA)**|
+|**2026-10-26**|**OmniBrain-0: A Unified Agentic Model for Embodied Intelligence**|Unconfirmed|[2610.36013](https://arxiv.org/abs/2610.36013)|**[link](https://public-bots.github.io/OmniBrain-0/)**|
+|**2026-10-26**|**Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics**|Unconfirmed|[2610.35817](https://arxiv.org/abs/2610.35817)|null|
+|**2026-10-26**|**TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration**|Unconfirmed|[2610.35489](https://arxiv.org/abs/2610.35489)|**[link](https://github.com/yuanhui0325/TP-JSCC)**|
+|**2026-10-26**|**EmbodiedLab: Beyond Manipulation, Benchmarking Embodied Agents That Act to Know**|Unconfirmed|[2610.35385](https://arxiv.org/abs/2610.35385)|**[link](https://github.com/HexaFuture/EmbodiedLab)**|
+|**2026-10-26**|**Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data**|Unconfirmed|[2610.35075](https://arxiv.org/abs/2610.35075)|null|
+|**2026-10-26**|**MemVLN: Streaming Episodic Memory for Vision-Language Navigation**|Unconfirmed|[2610.35066](https://arxiv.org/abs/2610.35066)|**[link](https://memvln.github.io/)**|
+|**2026-10-26**|**VISTA: Active Exploration for Self-Improvement in Embodied Agents**|Unconfirmed|[2610.35051](https://arxiv.org/abs/2610.35051)|**[link](https://github.com/AgenticEI/VISTA)**|
+|**2026-10-26**|**SceneAgent: An Agentic Pipeline from 3D and 4D Captures to Simulation Environments**|Unconfirmed|[2610.34745](https://arxiv.org/abs/2610.34745)|null|
+|**2026-10-26**|**RobotAgentBench: Towards Open-world Robot Autonomy**|Unconfirmed|[2610.34649](https://arxiv.org/abs/2610.34649)|**[link](https://aetherlabsai.github.io/RobotAgentBench/)**|
+
+</div>
+
+<p class="page-summary">共 220 篇 · 第 5 / 5 页 · 显示 201–220 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-4.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span aria-current="page">5</span>
+</nav>
+

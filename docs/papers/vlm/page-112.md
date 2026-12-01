@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 112 / 128 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 112 / 128 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-30**|**GroundingDINO-US-SAM: Text-Prompted Multi-Organ Segmentation in Ultrasound with LoRA-Tuned Vision-Language Models**|Unconfirmed|[2506.23903](http://arxiv.org/abs/2506.23903)|null|
+|**2025-06-30**|**A Closer Look at Conditional Prompt Tuning for Vision-Language Models**|Unconfirmed|[2506.23856](http://arxiv.org/abs/2506.23856)|**[link](https://github.com/Koorye/CaPT)**|
+|**2025-06-30**|**Interpretable Zero-Shot Learning with Locally-Aligned Vision-Language Model**|Unconfirmed|[2506.23822](http://arxiv.org/abs/2506.23822)|**[link](https://github.com/shiming-chen/LaZSL)**|
+|**2025-06-30**|**Visual Textualization for Image Prompted Object Detection**|Unconfirmed|[2506.23785](http://arxiv.org/abs/2506.23785)|**[link](https://github.com/WitGotFlg/VisTex-OVLM)**|
+|**2025-06-30**|**PAC Bench: Do Foundation Models Understand Prerequisites for Executing Manipulation Policies?**|Unconfirmed|[2506.23725](http://arxiv.org/abs/2506.23725)|null|
+|**2025-06-30**|**On the Domain Robustness of Contrastive Vision-Language Models**|Unconfirmed|[2506.23663](http://arxiv.org/abs/2506.23663)|**[link](https://github.com/ml-lab-htw/deepbench)**|
+|**2025-06-30**|**CAI: Caption-Sensitive Attention Intervention for Mitigating Object Hallucination in Large Vision-Language Models**|Unconfirmed|[2506.23590](http://arxiv.org/abs/2506.23590)|null|
+|**2025-06-30**|**A Clinically-Grounded Two-Stage Framework for Renal CT Report Generation**|Unconfirmed|[2506.23584](http://arxiv.org/abs/2506.23584)|null|
+|**2025-07-01**|**ZonUI-3B: A Lightweight Vision-Language Model for Cross-Resolution GUI Grounding**|Unconfirmed|[2506.23491](http://arxiv.org/abs/2506.23491)|**[link](https://github.com/Han1018/ZonUI-3B)**|
+|**2025-06-30**|**Sanitizing Manufacturing Dataset Labels Using Vision-Language Models**|Unconfirmed|[2506.23465](http://arxiv.org/abs/2506.23465)|null|
+|**2025-06-29**|**GeoProg3D: Compositional Visual Reasoning for City-Scale 3D Language Fields**|Unconfirmed|[2506.23352](http://arxiv.org/abs/2506.23352)|null|
+|**2025-06-29**|**IR3D-Bench: Evaluating Vision-Language Model Scene Understanding as Agentic Inverse Rendering**|Unconfirmed|[2506.23329](http://arxiv.org/abs/2506.23329)|**[link](https://ir3d-bench.github.io/)**|
+|**2025-07-01**|**SurgTPGS: Semantic 3D Surgical Scene Understanding with Text Promptable Gaussian Splatting**|Unconfirmed|[2506.23309](http://arxiv.org/abs/2506.23309)|**[link](https://github.com/lastbasket/SurgTPGS)**|
+|**2025-06-29**|**Decoding Memes: Benchmarking Narrative Role Classification across Multilingual and Multimodal Models**|Unconfirmed|[2506.23122](http://arxiv.org/abs/2506.23122)|null|
+|**2025-06-29**|**MoCa: Modality-aware Continual Pre-training Makes Better Bidirectional Multimodal Embeddings**|Unconfirmed|[2506.23115](http://arxiv.org/abs/2506.23115)|**[link](https://haon-chen.github.io/MoCa/)**|
+|**2025-06-29**|**Empowering Small VLMs to Think with Dynamic Memorization and Exploration**|Unconfirmed|[2506.23061](http://arxiv.org/abs/2506.23061)|**[link](https://github.com/HKUST-LongGroup/DyME)**|
+|**2025-06-29**|**SoMi-ToM: Evaluating Multi-Perspective Theory of Mind in Embodied Social Interactions**|Unconfirmed|[2506.23046](http://arxiv.org/abs/2506.23046)|null|
+|**2025-06-28**|**Revisiting CroPA: A Reproducibility Study and Enhancements for Cross-Prompt Adversarial Transferability in Vision-Language Models**|Unconfirmed|[2506.22982](http://arxiv.org/abs/2506.22982)|null|
+|**2025-06-27**|**MiCo: Multi-image Contrast for Reinforcement Visual Reasoning**|Unconfirmed|[2506.22434](http://arxiv.org/abs/2506.22434)|null|
+|**2025-06-27**|**Test-Time Consistency in Vision Language Models**|Unconfirmed|[2506.22395](http://arxiv.org/abs/2506.22395)|null|
+|**2025-06-27**|**Exploiting Vision Language Model for Training-Free 3D Point Cloud OOD Detection via Graph Score Propagation**|Unconfirmed|[2506.22375](http://arxiv.org/abs/2506.22375)|null|
+|**2025-06-27**|**Rethinking Visual Token Reduction in LVLMs under Cross-modal Misalignment**|Unconfirmed|[2506.22283](http://arxiv.org/abs/2506.22283)|null|
+|**2025-06-27**|**COOCO -- Common Objects Out-of-Context -- Semantic Violation in Scenes: Investigating Multimodal Context in Referential Communication**|Unconfirmed|[2506.22274](http://arxiv.org/abs/2506.22274)|**[link](https://github.com/cs-nlp-uu/scenereg}{https://github.com/cs-nlp-uu/scenereg}$)**|
 |**2025-06-27**|**Visual Structures Helps Visual Reasoning: Addressing the Binding Problem in VLMs**|Unconfirmed|[2506.22146](http://arxiv.org/abs/2506.22146)|null|
 |**2025-06-27**|**Universal Retrieval for Multimodal Trajectory Modeling**|Unconfirmed|[2506.22056](http://arxiv.org/abs/2506.22056)|null|
 |**2025-06-27**|**Partial CLIP is Enough: Chimera-Seg for Zero-shot Semantic Segmentation**|Unconfirmed|[2506.22032](http://arxiv.org/abs/2506.22032)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-26**|**Parallels Between VLA Model Post-Training and Human Motor Learning: Progress, Challenges, and Trends**|Unconfirmed|[2506.20966](http://arxiv.org/abs/2506.20966)|**[link](https://github.com/AoqunJin/Awesome-VLA-Post-Training)**|
 |**2025-06-26**|**E-FreeM2: Efficient Training-Free Multi-Scale and Cross-Modal News Verification via MLLMs**|Unconfirmed|[2506.20944](http://arxiv.org/abs/2506.20944)|null|
 |**2025-06-25**|**Leveraging Vision-Language Models to Select Trustworthy Super-Resolution Samples Generated by Diffusion Models**|Unconfirmed|[2506.20832](http://arxiv.org/abs/2506.20832)|null|
-|**2025-06-25**|**How do Foundation Models Compare to Skeleton-Based Approaches for Gesture Recognition in Human-Robot Interaction?**|Unconfirmed|[2506.20795](http://arxiv.org/abs/2506.20795)|null|
-|**2025-06-27**|**Shape2Animal: Creative Animal Generation from Natural Silhouettes**|Unconfirmed|[2506.20616](http://arxiv.org/abs/2506.20616)|null|
-|**2025-06-25**|**HRIBench: Benchmarking Vision-Language Models for Real-Time Human Perception in Human-Robot Interaction**|Unconfirmed|[2506.20566](http://arxiv.org/abs/2506.20566)|**[link](https://github.com/interaction-lab/HRIBench)**|
-|**2025-06-25**|**Med-Art: Diffusion Transformer for 2D Medical Text-to-Image Generation**|Unconfirmed|[2506.20449](http://arxiv.org/abs/2506.20449)|**[link](https://medart-ai.github.io)**|
-|**2025-06-25**|**CARMA: Context-Aware Situational Grounding of Human-Robot Group Interactions by Combining Vision-Language Models with Object and Action Recognition**|Unconfirmed|[2506.20373](http://arxiv.org/abs/2506.20373)|null|
-|**2025-06-25**|**Mobile-R1: Towards Interactive Reinforcement Learning for VLM-Based Mobile Agent via Task-Level Rewards**|Unconfirmed|[2506.20332](http://arxiv.org/abs/2506.20332)|null|
-|**2025-06-25**|**MIRAGE: A Benchmark for Multimodal Information-Seeking and Reasoning in Agricultural Expert-Guided Conversations**|Unconfirmed|[2506.20100](http://arxiv.org/abs/2506.20100)|null|
-|**2025-06-24**|**Unified Vision-Language-Action Model**|Unconfirmed|[2506.19850](http://arxiv.org/abs/2506.19850)|null|
-|**2025-06-24**|**Evaluating Compliance with Visualization Guidelines in Diagrams for Scientific Publications Using Large Vision Language Models**|Unconfirmed|[2506.19825](http://arxiv.org/abs/2506.19825)|null|
-|**2025-06-24**|**CronusVLA: Transferring Latent Motion Across Time for Multi-Frame Prediction in Manipulation**|Unconfirmed|[2506.19816](http://arxiv.org/abs/2506.19816)|null|
-|**2025-06-24**|**UltraAD: Fine-Grained Ultrasound Anomaly Classification via Few-Shot CLIP Adaptation**|Unconfirmed|[2506.19694](http://arxiv.org/abs/2506.19694)|null|
-|**2025-06-24**|**PEVLM: Parallel Encoding for Vision-Language Models**|Unconfirmed|[2506.19651](http://arxiv.org/abs/2506.19651)|null|
-|**2025-06-24**|**V2T-CoT: From Vision to Text Chain-of-Thought for Medical Reasoning and Diagnosis**|Unconfirmed|[2506.19610](http://arxiv.org/abs/2506.19610)|null|
-|**2025-06-24**|**ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP**|Unconfirmed|[2506.19608](http://arxiv.org/abs/2506.19608)|null|
-|**2025-06-24**|**Fake or Real, Can Robots Tell? Evaluating Embodied Vision-Language Models on Real and 3D-Printed Objects**|Unconfirmed|[2506.19579](http://arxiv.org/abs/2506.19579)|null|
-|**2025-06-24**|**Visual hallucination detection in large vision-language models via evidential conflict**|Unconfirmed|[2506.19513](http://arxiv.org/abs/2506.19513)|**[link](https://github.com/HT86159/Evidential-Conflict)**|
-|**2025-06-24**|**T-Rex: Task-Adaptive Spatial Representation Extraction for Robotic Manipulation with Vision-Language Models**|Unconfirmed|[2506.19498](http://arxiv.org/abs/2506.19498)|null|
-|**2025-06-24**|**Emergence of Text Readability in Vision Language Models**|Unconfirmed|[2506.19389](http://arxiv.org/abs/2506.19389)|null|
-|**2025-06-24**|**Robotic Perception with a Large Tactile-Vision-Language Model for Physical Property Inference**|Unconfirmed|[2506.19303](http://arxiv.org/abs/2506.19303)|null|
-|**2025-06-24**|**Open-Vocabulary Camouflaged Object Segmentation with Cascaded Vision Language Models**|Unconfirmed|[2506.19300](http://arxiv.org/abs/2506.19300)|null|
-|**2025-06-24**|**Da Yu: Towards USV-Based Image Captioning for Waterway Surveillance and Scene Understanding**|Unconfirmed|[2506.19288](http://arxiv.org/abs/2506.19288)|null|
-|**2025-06-24**|**MSR-Align: Policy-Grounded Multimodal Alignment for Safety-Aware Reasoning in Vision-Language Models**|Unconfirmed|[2506.19257](http://arxiv.org/abs/2506.19257)|null|
-|**2025-06-24**|**Scaffolding Dexterous Manipulation with Vision-Language Models**|Unconfirmed|[2506.19212](http://arxiv.org/abs/2506.19212)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 112 / 128 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 112 / 128 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>

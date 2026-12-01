@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 64 / 128 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 64 / 128 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-09**|**Novel Semantic Prompting for Zero-Shot Action Recognition**|Unconfirmed|[2603.08289](http://arxiv.org/abs/2603.08289)|null|
+|**2026-03-09**|**SAIL: Test-Time Scaling for In-Context Imitation Learning with VLM**|Unconfirmed|[2603.08269](http://arxiv.org/abs/2603.08269)|null|
+|**2026-03-09**|**Seed2Scale: A Self-Evolving Data Engine for Embodied AI via Small to Large Model Synergy and Multimodal Evaluation**|Unconfirmed|[2603.08260](http://arxiv.org/abs/2603.08260)|null|
+|**2026-03-09**|**ALOOD: Exploiting Language Representations for LiDAR-based Out-of-Distribution Object Detection**|Unconfirmed|[2603.08180](http://arxiv.org/abs/2603.08180)|**[link](https://github.com/uulm-mrm/mmood3d)**|
+|**2026-03-09**|**Enhancing Cross-View UAV Geolocalization via LVLM-Driven Relational Modeling**|Unconfirmed|[2603.08063](http://arxiv.org/abs/2603.08063)|null|
+|**2026-03-09**|**It's Time to Get It Right: Improving Analog Clock Reading and Clock-Hand Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2603.08011](http://arxiv.org/abs/2603.08011)|null|
+|**2026-03-09**|**ViSA-Enhanced Aerial VLN: A Visual-Spatial Reasoning Enhanced Framework for Aerial Vision-Language Navigation**|Unconfirmed|[2603.08007](http://arxiv.org/abs/2603.08007)|null|
+|**2026-03-08**|**AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions**|Unconfirmed|[2603.07394](http://arxiv.org/abs/2603.07394)|**[link](https://aqua-iclr2026.github.io/)**|
+|**2026-03-07**|**VisualScratchpad: Inference-time Visual Concepts Analysis in Vision Language Models**|Unconfirmed|[2603.07335](http://arxiv.org/abs/2603.07335)|null|
+|**2026-03-07**|**The Model Knows Which Tokens Matter: Automatic Token Selection via Noise Gating**|Unconfirmed|[2603.07135](http://arxiv.org/abs/2603.07135)|**[link](https://github.com/MedHK23/AutoSelect)**|
+|**2026-03-07**|**Deep Expert Injection for Anchoring Retinal VLMs with Domain-Specific Knowledge**|Unconfirmed|[2603.07131](http://arxiv.org/abs/2603.07131)|null|
+|**2026-03-07**|**Vision Language Models Cannot Reason About Physical Transformation**|Unconfirmed|[2603.07109](http://arxiv.org/abs/2603.07109)|null|
+|**2026-03-07**|**VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness**|Unconfirmed|[2603.07080](http://arxiv.org/abs/2603.07080)|null|
+|**2026-03-07**|**Physics-Guided VLM Priors for All-Cloud Removal**|Unconfirmed|[2603.07074](http://arxiv.org/abs/2603.07074)|null|
+|**2026-03-07**|**VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding**|Unconfirmed|[2603.07071](http://arxiv.org/abs/2603.07071)|null|
+|**2026-03-07**|**Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation**|Unconfirmed|[2603.07048](http://arxiv.org/abs/2603.07048)|null|
+|**2026-03-07**|**Self-Supervised Multi-Modal World Model with 4D Space-Time Embedding**|Unconfirmed|[2603.07039](http://arxiv.org/abs/2603.07039)|**[link](https://github.com/legel/deepearth)**|
+|**2026-03-07**|**OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation**|Unconfirmed|[2603.07022](http://arxiv.org/abs/2603.07022)|**[link](https://github.com/wleilei/OV-DEIM)**|
+|**2026-03-07**|**TrajPred: Trajectory-Conditioned Joint Embedding Prediction for Surgical Instrument-Tissue Interaction Recognition in Vision-Language Models**|Unconfirmed|[2603.06999](http://arxiv.org/abs/2603.06999)|null|
+|**2026-03-07**|**Perception-Aware Multimodal Spatial Reasoning from Monocular Images**|Unconfirmed|[2603.06985](http://arxiv.org/abs/2603.06985)|null|
+|**2026-03-07**|**Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards**|Unconfirmed|[2603.06958](http://arxiv.org/abs/2603.06958)|null|
+|**2026-03-06**|**T2Nav Algebraic Topology Aware Temporal Graph Memory and Loop Detection for ZeroShot Visual Navigation**|Unconfirmed|[2603.06918](http://arxiv.org/abs/2603.06918)|null|
+|**2026-03-06**|**SysNav: Multi-Level Systematic Cooperation Enables Real-World, Cross-Embodiment Object Navigation**|Unconfirmed|[2603.06914](http://arxiv.org/abs/2603.06914)|null|
 |**2026-03-06**|**Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models**|Unconfirmed|[2603.06828](http://arxiv.org/abs/2603.06828)|null|
 |**2026-03-06**|**Multimodal Large Language Models as Image Classifiers**|Unconfirmed|[2603.06578](http://arxiv.org/abs/2603.06578)|null|
 |**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Unconfirmed|[2603.06570](http://arxiv.org/abs/2603.06570)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-05**|**Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation**|Unconfirmed|[2603.05185](http://arxiv.org/abs/2603.05185)|null|
 |**2026-03-05**|**Logi-PAR: Logic-Infused Patient Activity Recognition via Differentiable Rule**|Unconfirmed|[2603.05184](http://arxiv.org/abs/2603.05184)|**[link](https://github.com/zararkhan985/Logi-PAR.git)**|
 |**2026-03-05**|**Mario: Multimodal Graph Reasoning with Large Language Models**|Unconfirmed|[2603.05181](http://arxiv.org/abs/2603.05181)|**[link](https://github.com/sunyuanfu/Mario)**|
-|**2026-03-05**|**Direct Contact-Tolerant Motion Planning With Vision Language Models**|Unconfirmed|[2603.05017](http://arxiv.org/abs/2603.05017)|**[link](https://github.com/ChrisLeeUM/DCT)**|
-|**2026-03-05**|**AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM**|Unconfirmed|[2603.04908](http://arxiv.org/abs/2603.04908)|null|
-|**2026-03-05**|**Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs**|Unconfirmed|[2603.04896](http://arxiv.org/abs/2603.04896)|null|
-|**2026-03-05**|**Differentially Private Multimodal In-Context Learning**|Unconfirmed|[2603.04894](http://arxiv.org/abs/2603.04894)|null|
-|**2026-03-04**|**Decoding the Pulse of Reasoning VLMs in Multi-Image Understanding Tasks**|Unconfirmed|[2603.04676](http://arxiv.org/abs/2603.04676)|null|
-|**2026-03-04**|**Using Vision + Language Models to Predict Item Difficulty**|Unconfirmed|[2603.04670](http://arxiv.org/abs/2603.04670)|null|
-|**2026-03-04**|**TaxonRL: Reinforcement Learning with Intermediate Rewards for Interpretable Fine-Grained Visual Reasoning**|Unconfirmed|[2603.04380](http://arxiv.org/abs/2603.04380)|null|
-|**2026-03-04**|**Scalable Evaluation of the Realism of Synthetic Environmental Augmentations in Images**|Unconfirmed|[2603.04325](http://arxiv.org/abs/2603.04325)|null|
-|**2026-03-04**|**Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild**|Unconfirmed|[2603.04205](http://arxiv.org/abs/2603.04205)|null|
-|**2026-03-04**|**When Visual Evidence is Ambiguous: Pareidolia as a Diagnostic Probe for Vision Models**|Unconfirmed|[2603.03989](http://arxiv.org/abs/2603.03989)|null|
-|**2026-03-04**|**Lightweight Visual Reasoning for Socially-Aware Robots**|Unconfirmed|[2603.03942](http://arxiv.org/abs/2603.03942)|**[link](https://github.com/alessioGalatolo/VLM-Reasoning-for-Robotics)**|
-|**2026-03-04**|**DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models**|Unconfirmed|[2603.03857](http://arxiv.org/abs/2603.03857)|null|
-|**2026-03-03**|**Logit-Level Uncertainty Quantification in Vision-Language Models for Histopathology Image Analysis**|Unconfirmed|[2603.03527](http://arxiv.org/abs/2603.03527)|null|
-|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|Unconfirmed|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
-|**2026-03-03**|**Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping**|Unconfirmed|[2603.03278](http://arxiv.org/abs/2603.03278)|**[link](https://tether-research.github.io)**|
-|**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|Unconfirmed|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
-|**2026-03-03**|**TagaVLM: Topology-Aware Global Action Reasoning for Vision-Language Navigation**|Unconfirmed|[2603.02972](http://arxiv.org/abs/2603.02972)|null|
-|**2026-03-03**|**Semi-Supervised Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2603.02959](http://arxiv.org/abs/2603.02959)|**[link](https://github.com/jusiro/SS-Text-U)**|
-|**2026-03-03**|**Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models**|Unconfirmed|[2603.02872](http://arxiv.org/abs/2603.02872)|**[link](https://github.com/EIT-NLP/StreamingLLM/tree/main/TaYS)**|
-|**2026-03-03**|**Nodes Are Early, Edges Are Late: Probing Diagram Representations in Large Vision-Language Models**|Unconfirmed|[2603.02865](http://arxiv.org/abs/2603.02865)|null|
-|**2026-03-03**|**CoFL: Continuous Flow Fields for Language-Conditioned Navigation**|Unconfirmed|[2603.02854](http://arxiv.org/abs/2603.02854)|null|
-|**2026-03-03**|**iGVLM: Dynamic Instruction-Guided Vision Encoding for Question-Aware Multimodal Understanding**|Unconfirmed|[2603.02748](http://arxiv.org/abs/2603.02748)|null|
-|**2026-03-03**|**Behavior-Aware Anthropometric Scene Generation for Human-Usable 3D Layouts**|Unconfirmed|[2603.02662](http://arxiv.org/abs/2603.02662)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 64 / 128 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 64 / 128 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

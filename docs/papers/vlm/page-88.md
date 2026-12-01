@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 88 / 128 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 88 / 128 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**FT-NCFM: An Influence-Aware Data Distillation Framework for Efficient VLA Models**|Unconfirmed|[2511.16233](http://arxiv.org/abs/2511.16233)|null|
+|**2025-11-20**|**Can MLLMs Read the Room? A Multimodal Benchmark for Assessing Deception in Multi-Party Social Interactions**|Unconfirmed|[2511.16221](http://arxiv.org/abs/2511.16221)|null|
+|**2025-11-20**|**FlipVQA-Miner: Cross-Page Visual Question-Answer Mining from Textbooks**|Unconfirmed|[2511.16216](http://arxiv.org/abs/2511.16216)|**[link](https://github.com/OpenDCAI/DataFlow-VQA)**|
+|**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
+|**2025-11-20**|**From Performance to Understanding: A Vision for Explainable Automated Algorithm Design**|Unconfirmed|[2511.16201](http://arxiv.org/abs/2511.16201)|null|
+|**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|Unconfirmed|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
+|**2025-11-19**|**Think Visually, Reason Textually: Vision-Language Synergy in ARC**|Unconfirmed|[2511.15703](http://arxiv.org/abs/2511.15703)|**[link](https://github.com/InternLM/ARC-VL)**|
+|**2025-11-19**|**MoDES: Accelerating Mixture-of-Experts Multimodal Large Language Models via Dynamic Expert Skipping**|Unconfirmed|[2511.15690](http://arxiv.org/abs/2511.15690)|**[link](https://github.com/ModelTC/MoDES)**|
+|**2025-11-19**|**Walrus: A Cross-Domain Foundation Model for Continuum Dynamics**|Unconfirmed|[2511.15684](http://arxiv.org/abs/2511.15684)|null|
+|**2025-11-19**|**VisPlay: Self-Evolving Vision-Language Models from Images**|Unconfirmed|[2511.15661](http://arxiv.org/abs/2511.15661)|null|
+|**2025-11-19**|**Hierarchical Semantic Tree Anchoring for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2511.15633](http://arxiv.org/abs/2511.15633)|**[link](https://github.com/LAMDA-CL/NeurIPS2026-HASTEN)**|
+|**2025-11-19**|**The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification**|Unconfirmed|[2511.15622](http://arxiv.org/abs/2511.15622)|null|
+|**2025-11-19**|**When to Think and When to Look: Uncertainty-Guided Lookback**|Unconfirmed|[2511.15613](http://arxiv.org/abs/2511.15613)|null|
+|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
+|**2025-11-19**|**AVATAAR: Agentic Video Answering via Temporal Adaptive Alignment and Reasoning**|Unconfirmed|[2511.15578](http://arxiv.org/abs/2511.15578)|null|
+|**2025-11-19**|**Computer-Use Agents as Judges for Generative User Interface**|Unconfirmed|[2511.15567](http://arxiv.org/abs/2511.15567)|**[link](https://showlab.github.io/AUI)**|
+|**2025-11-19**|**Multimodal Evaluation of Russian-language Architectures**|Unconfirmed|[2511.15552](http://arxiv.org/abs/2511.15552)|null|
+|**2025-11-19**|**Learning to Expand Images for Efficient Visual Autoregressive Modeling**|Unconfirmed|[2511.15499](http://arxiv.org/abs/2511.15499)|null|
+|**2025-11-19**|**SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome**|Unconfirmed|[2511.15464](http://arxiv.org/abs/2511.15464)|null|
+|**2025-11-19**|**D4C: Data-free Quantization for Contrastive Language-Image Pre-training Models**|Unconfirmed|[2511.15411](http://arxiv.org/abs/2511.15411)|null|
+|**2025-11-19**|**Breaking Expert Knowledge Limits: Self-Pruning for Large Language Models**|Unconfirmed|[2511.15390](http://arxiv.org/abs/2511.15390)|null|
+|**2025-11-19**|**Zero-Shot Open-Vocabulary Human Motion Grounding with Test-Time Training**|Unconfirmed|[2511.15379](http://arxiv.org/abs/2511.15379)|null|
+|**2025-11-19**|**C2F-Space: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models**|Unconfirmed|[2511.15333](http://arxiv.org/abs/2511.15333)|null|
 |**2025-11-19**|**What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs**|Unconfirmed|[2511.15316](http://arxiv.org/abs/2511.15316)|null|
 |**2025-11-19**|**Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models**|Unconfirmed|[2511.15311](http://arxiv.org/abs/2511.15311)|null|
 |**2025-11-19**|**Text2Loc++: Generalizing 3D Point Cloud Localization from Natural Language**|Unconfirmed|[2511.15308](http://arxiv.org/abs/2511.15308)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-17**|**Part-X-MLLM: Part-aware 3D Multimodal Large Language Model**|Unconfirmed|[2511.13647](http://arxiv.org/abs/2511.13647)|null|
 |**2025-11-17**|**CacheFlow: Compressive Streaming Memory for Efficient Long-Form Video Understanding**|Unconfirmed|[2511.13644](http://arxiv.org/abs/2511.13644)|null|
 |**2025-11-17**|**CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product**|Unconfirmed|[2511.13626](http://arxiv.org/abs/2511.13626)|null|
-|**2025-11-17**|**FreeAskWorld: An Interactive and Closed-Loop Simulator for Human-Centric Embodied AI**|Unconfirmed|[2511.13524](http://arxiv.org/abs/2511.13524)|null|
-|**2025-11-17**|**Language-Guided Invariance Probing of Vision-Language Models**|Unconfirmed|[2511.13494](http://arxiv.org/abs/2511.13494)|null|
-|**2025-11-17**|**Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling**|Unconfirmed|[2511.13478](http://arxiv.org/abs/2511.13478)|null|
-|**2025-11-17**|**Trust in Vision-Language Models: Insights from a Participatory User Workshop**|Unconfirmed|[2511.13458](http://arxiv.org/abs/2511.13458)|null|
-|**2025-11-17**|**Unlocking the Forgery Detection Potential of Vanilla MLLMs: A Novel Training-Free Pipeline**|Unconfirmed|[2511.13442](http://arxiv.org/abs/2511.13442)|null|
-|**2025-11-17**|**VOPE: Revisiting Hallucination of Vision-Language Models in Voluntary Imagination Task**|Unconfirmed|[2511.13420](http://arxiv.org/abs/2511.13420)|null|
-|**2025-11-17**|**Attention Grounded Enhancement for Visual Document Retrieval**|Unconfirmed|[2511.13415](http://arxiv.org/abs/2511.13415)|**[link](https://github.com/VickiCui/AGREE)**|
-|**2025-11-17**|**Descriptor: Distance-Annotated Traffic Perception Question Answering (DTPQA)**|Unconfirmed|[2511.13397](http://arxiv.org/abs/2511.13397)|null|
-|**2025-11-17**|**Generalized Denoising Diffusion Codebook Models (gDDCM): Tokenizing images using a pre-trained diffusion model**|Unconfirmed|[2511.13387](http://arxiv.org/abs/2511.13387)|null|
-|**2025-11-17**|**Moving Pictures of Thought: Extracting Visual Knowledge in Charles S. Peirce's Manuscripts with Vision-Language Models**|Unconfirmed|[2511.13378](http://arxiv.org/abs/2511.13378)|null|
-|**2025-11-17**|**Tab-PET: Graph-Based Positional Encodings for Tabular Transformers**|Unconfirmed|[2511.13338](http://arxiv.org/abs/2511.13338)|null|
-|**2025-11-17**|**TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing**|Unconfirmed|[2511.13283](http://arxiv.org/abs/2511.13283)|null|
-|**2025-11-17**|**Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation**|Unconfirmed|[2511.13269](http://arxiv.org/abs/2511.13269)|**[link](https://github.com/linglingxiansen/SpatialSKy)**|
-|**2025-11-14**|**DocLens : A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding**|Unconfirmed|[2511.11552](http://arxiv.org/abs/2511.11552)|null|
-|**2025-11-14**|**Bridging Hidden States in Vision-Language Models**|Unconfirmed|[2511.11526](http://arxiv.org/abs/2511.11526)|**[link](https://github.com/jfeinashley/BRIDGE)**|
-|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
-|**2025-11-14**|**PAS : Prelim Attention Score for Detecting Object Hallucinations in Large Vision--Language Models**|Unconfirmed|[2511.11502](http://arxiv.org/abs/2511.11502)|null|
-|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
-|**2025-11-14**|**Benchmarking Visual LLMs Resilience to Unanswerable Questions on Visually Rich Documents**|Unconfirmed|[2511.11468](http://arxiv.org/abs/2511.11468)|null|
-|**2025-11-14**|**VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation**|Unconfirmed|[2511.11450](http://arxiv.org/abs/2511.11450)|**[link](https://www.github.com/MIC-DKFZ/VoxTell)**|
-|**2025-11-14**|**From Synthetic Scenes to Real Performance: Enhancing Spatial Reasoning in VLMs**|Unconfirmed|[2511.11440](http://arxiv.org/abs/2511.11440)|null|
-|**2025-11-14**|**VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models**|Unconfirmed|[2511.11438](http://arxiv.org/abs/2511.11438)|null|
-|**2025-11-14**|**Comprehension of Multilingual Expressions Referring to Target Objects in Visual Inputs**|Unconfirmed|[2511.11427](http://arxiv.org/abs/2511.11427)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 88 / 128 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 88 / 128 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>

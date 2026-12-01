@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-25**|**Virtual Biopsy for Intracranial Tumors Diagnosis on MRI**|Unconfirmed|[2602.21613](http://arxiv.org/abs/2602.21613)|null|
+|**2026-02-25**|**See It, Say It, Sorted: An Iterative Training-Free Framework for Visually-Grounded Multimodal Reasoning in LVLMs**|Unconfirmed|[2602.21497](http://arxiv.org/abs/2602.21497)|null|
+|**2026-02-24**|**Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking**|Unconfirmed|[2602.21435](http://arxiv.org/abs/2602.21435)|null|
+|**2026-02-24**|**PSF-Med: Measuring and Explaining Paraphrase Sensitivity in Medical Vision Language Models**|Unconfirmed|[2602.21428](http://arxiv.org/abs/2602.21428)|null|
+|**2026-02-24**|**Exploring Vision-Language Models for Open-Vocabulary Zero-Shot Action Segmentation**|Unconfirmed|[2602.21406](http://arxiv.org/abs/2602.21406)|null|
+|**2026-02-24**|**MMLoP: Multi-Modal Low-Rank Prompting for Efficient Vision-Language Adaptation**|Unconfirmed|[2602.21397](http://arxiv.org/abs/2602.21397)|**[link](https://github.com/sajjad-ucsb/MMLoP)**|
+|**2026-02-24**|**Spa3R: Predictive Spatial Field Modeling for 3D Visual Reasoning**|Unconfirmed|[2602.21186](http://arxiv.org/abs/2602.21186)|null|
+|**2026-02-24**|**Seeing Through Words: Controlling Visual Retrieval Quality with Language Models**|Unconfirmed|[2602.21175](http://arxiv.org/abs/2602.21175)|**[link](https://github.com/Jianglin954/QCQC)**|
+|**2026-02-24**|**LUMEN: Longitudinal Multi-Modal Radiology Model for Prognosis and Diagnosis**|Unconfirmed|[2602.21142](http://arxiv.org/abs/2602.21142)|null|
+|**2026-02-24**|**VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation**|Unconfirmed|[2602.21054](http://arxiv.org/abs/2602.21054)|null|
+|**2026-02-24**|**OCR-Agent: Agentic OCR with Capability and Memory Reflection**|Unconfirmed|[2602.21053](http://arxiv.org/abs/2602.21053)|**[link](https://github.com/AIGeeksGroup/OCR-Agent)**|
+|**2026-02-24**|**Not Just What's There: Enabling CLIP to Comprehend Negated Visual Descriptions Without Fine-tuning**|Unconfirmed|[2602.21035](http://arxiv.org/abs/2602.21035)|null|
+|**2026-02-24**|**From Perception to Action: An Interactive Benchmark for Vision Reasoning**|Unconfirmed|[2602.21015](http://arxiv.org/abs/2602.21015)|**[link](https://social-ai-studio.github.io/CHAIN/)**|
+|**2026-02-24**|**SpatiaLQA: A Benchmark for Evaluating Spatial Logical Reasoning in Vision-Language Models**|Unconfirmed|[2602.20901](http://arxiv.org/abs/2602.20901)|**[link](https://github.com/xieyc99/SpatiaLQA)**|
+|**2026-02-24**|**Diagnosing Causal Reasoning in Vision-Language Models via Structured Relevance Graphs**|Unconfirmed|[2602.20878](http://arxiv.org/abs/2602.20878)|null|
+|**2026-02-24**|**MUSE: Harnessing Precise and Diverse Semantics for Few-Shot Whole Slide Image Classification**|Unconfirmed|[2602.20873](http://arxiv.org/abs/2602.20873)|**[link](https://github.com/JiahaoXu-god/CVPR2026_MUSE)**|
+|**2026-02-24**|**On the Explainability of Vision-Language Models in Art History**|Unconfirmed|[2602.20853](http://arxiv.org/abs/2602.20853)|null|
+|**2026-02-24**|**GatedCLIP: Gated Multimodal Fusion for Hateful Memes Detection**|Unconfirmed|[2602.20818](http://arxiv.org/abs/2602.20818)|null|
+|**2026-02-24**|**NGL-Prompter: Training-Free Sewing Pattern Estimation from a Single Image**|Unconfirmed|[2602.20700](http://arxiv.org/abs/2602.20700)|null|
+|**2026-02-24**|**PromptCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding**|Unconfirmed|[2602.20696](http://arxiv.org/abs/2602.20696)|null|
+|**2026-02-24**|**How Foundational Skills Influence VLM-based Embodied Agents:A Native Perspective**|Unconfirmed|[2602.20687](http://arxiv.org/abs/2602.20687)|null|
+|**2026-02-24**|**Recursive Belief Vision Language Model**|Unconfirmed|[2602.20659](http://arxiv.org/abs/2602.20659)|null|
+|**2026-02-24**|**Vision-Language Models for Ergonomic Assessment of Manual Lifting Tasks: Estimating Horizontal and Vertical Hand Distances from RGB Video**|Unconfirmed|[2602.20658](http://arxiv.org/abs/2602.20658)|null|
 |**2026-02-23**|**NovaPlan: Zero-Shot Long-Horizon Manipulation via Closed-Loop Video Language Planning**|Unconfirmed|[2602.20119](http://arxiv.org/abs/2602.20119)|**[link](https://nova-plan.github.io/)**|
 |**2026-02-23**|**StructXLIP: Enhancing Vision-language Models with Multimodal Structural Cues**|Unconfirmed|[2602.20089](http://arxiv.org/abs/2602.20089)|**[link](https://github.com/intelligolabs/StructXLIP)**|
 |**2026-02-23**|**Do Large Language Models Understand Data Visualization Principles?**|Unconfirmed|[2602.20084](http://arxiv.org/abs/2602.20084)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-20**|**OODBench: Out-of-Distribution Benchmark for Large Vision-Language Models**|Unconfirmed|[2602.18094](http://arxiv.org/abs/2602.18094)|null|
 |**2026-02-20**|**UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models**|Unconfirmed|[2602.18020](http://arxiv.org/abs/2602.18020)|null|
 |**2026-02-19**|**Understanding the Fine-Grained Knowledge Capabilities of Vision-Language Models**|Unconfirmed|[2602.17871](http://arxiv.org/abs/2602.17871)|null|
-|**2026-02-19**|**Enabling Training-Free Text-Based Remote Sensing Segmentation**|Unconfirmed|[2602.17799](http://arxiv.org/abs/2602.17799)|**[link](https://github.com/josesosajs/trainfree-rs-segmentation)**|
-|**2026-02-19**|**CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild**|Unconfirmed|[2602.17770](http://arxiv.org/abs/2602.17770)|**[link](https://balamuruganthambiraja.github.io/CLUTCH/)**|
-|**2026-02-19**|**Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting**|Unconfirmed|[2602.17645](http://arxiv.org/abs/2602.17645)|**[link](https://github.com/vila-lab/M-Attack-V2)**|
-|**2026-02-19**|**Catastrophic Forgetting Resilient One-Shot Incremental Federated Learning**|Unconfirmed|[2602.17625](http://arxiv.org/abs/2602.17625)|null|
-|**2026-02-19**|**AI Gamestore: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games**|Unconfirmed|[2602.17594](http://arxiv.org/abs/2602.17594)|**[link](https://aigamestore.org)**|
-|**2026-02-19**|**LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs**|Unconfirmed|[2602.17535](http://arxiv.org/abs/2602.17535)|null|
-|**2026-02-19**|**Selective Training for Large Vision Language Models via Visual Information Gain**|Unconfirmed|[2602.17186](http://arxiv.org/abs/2602.17186)|null|
-|**2026-02-18**|**Narrow fine-tuning erodes safety alignment in vision-language agents**|Unconfirmed|[2602.16931](http://arxiv.org/abs/2602.16931)|null|
-|**2026-02-20**|**MALLVI: A Multi-Agent Framework for Integrated Generalized Robotics Manipulation**|Unconfirmed|[2602.16898](http://arxiv.org/abs/2602.16898)|**[link](https://github.com/iman1234ahmadi/MALLVI)**|
-|**2026-02-18**|**DODO: Discrete OCR Diffusion Models**|Unconfirmed|[2602.16872](http://arxiv.org/abs/2602.16872)|null|
-|**2026-02-18**|**Saliency-Aware Multi-Route Thinking: Revisiting Vision-Language Reasoning**|Unconfirmed|[2602.16702](http://arxiv.org/abs/2602.16702)|null|
-|**2026-02-18**|**A Contrastive Learning Framework Empowered by Attention-based Feature Adaptation for Street-View Image Classification**|Unconfirmed|[2602.16590](http://arxiv.org/abs/2602.16590)|**[link](https://github.com/SpaceTimeLab/CLIP-MHAdapter)**|
-|**2026-02-18**|**DressWild: Feed-Forward Pose-Agnostic Garment Sewing Pattern Generation from In-the-Wild Images**|Unconfirmed|[2602.16502](http://arxiv.org/abs/2602.16502)|null|
-|**2026-02-18**|**Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing**|Unconfirmed|[2602.16455](http://arxiv.org/abs/2602.16455)|null|
-|**2026-02-18**|**Designing Production-Scale OCR for India: Multilingual and Domain-Specific Systems**|Unconfirmed|[2602.16430](http://arxiv.org/abs/2602.16430)|null|
-|**2026-02-18**|**Peeking Ahead of the Field Study: Exploring VLM Personas as Support Tools for Embodied Studies in HCI**|Unconfirmed|[2602.16157](http://arxiv.org/abs/2602.16157)|null|
-|**2026-02-18**|**Evaluating Demographic Misrepresentation in Image-to-Image Portrait Editing**|Unconfirmed|[2602.16149](http://arxiv.org/abs/2602.16149)|null|
-|**2026-02-18**|**IRIS: Intent Resolution via Inference-time Saccades for Open-Ended VQA in Large Vision-Language Models**|Unconfirmed|[2602.16138](http://arxiv.org/abs/2602.16138)|null|
-|**2026-02-18**|**OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis**|Unconfirmed|[2602.16110](http://arxiv.org/abs/2602.16110)|**[link](https://github.com/ZJU4HealthCare/OmniCT)**|
-|**2026-02-17**|**MedProbCLIP: Probabilistic Adaptation of Vision-Language Foundation Model for Reliable Radiograph-Report Retrieval**|Unconfirmed|[2602.16019](http://arxiv.org/abs/2602.16019)|null|
-|**2026-02-17**|**BTReport: A Framework for Brain Tumor Radiology Report Generation with Clinically Relevant Features**|Unconfirmed|[2602.16006](http://arxiv.org/abs/2602.16006)|**[link](https://github.com/KurtLabUW/BTReport)**|
-|**2026-02-17**|**Can Vision-Language Models See Squares? Text-Recognition Mediates Spatial Reasoning Across Three Model Families**|Unconfirmed|[2602.15950](http://arxiv.org/abs/2602.15950)|null|
-|**2026-02-17**|**Visual Memory Injection Attacks for Multi-Turn Conversations**|Unconfirmed|[2602.15927](http://arxiv.org/abs/2602.15927)|**[link](https://github.com/chs20/visual-memory-injection)**|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

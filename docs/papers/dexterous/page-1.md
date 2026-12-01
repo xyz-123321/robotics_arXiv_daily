@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 723 篇 · 第 1 / 15 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 734 篇 · 第 1 / 15 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-30**|**RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement**|Unconfirmed|[2611.41908](https://arxiv.org/abs/2611.41908)|**[link](https://robopser.pages.dev/)**|
+|**2026-11-30**|**ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions**|University of Utah<br>National Taiwan University <small>[Source](https://arxiv.org/html/2611.41794)</small>|[2611.41794](https://arxiv.org/abs/2611.41794)|null|
+|**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|The University of Hong Kong<br>LimX Dynamics Technology Co <small>[Source](https://arxiv.org/html/2611.41658)</small>|[2611.41658](https://arxiv.org/abs/2611.41658)|**[link](https://song-kun.github.io/RAPID/)**|
+|**2026-11-30**|**Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model**|Shanghai Jiao Tong University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.41056)</small>|[2611.41056](https://arxiv.org/abs/2611.41056)|**[link](https://sanbens.github.io/dexify/)**|
+|**2026-11-30**|**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**|GigaAI<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40739)</small>|[2611.40739](https://arxiv.org/abs/2611.40739)|null|
+|**2026-11-30**|**VLA $^3$ : Towards Native Spatial Super-Sensing in Vision Language Action Model**|Unconfirmed|[2611.40705](https://arxiv.org/abs/2611.40705)|null|
+|**2026-11-29**|**DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation**|Unconfirmed|[2611.39826](https://arxiv.org/abs/2611.39826)|**[link](https://dexhoi27.github.io)**|
+|**2026-11-29**|**Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2611.39611)</small>|[2611.39611](https://arxiv.org/abs/2611.39611)|null|
+|**2026-11-29**|**Brick But Agile: A Compact, Modular Anthropomorphic LEGO Dexterous Hand for Education and Research**|Tsinghua University<br>Macau University of Science and Technology <small>[Source](https://arxiv.org/html/2611.39594)</small>|[2611.39594](https://arxiv.org/abs/2611.39594)|**[link](https://bba.renjun.one/)**|
+|**2026-11-29**|**Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation**|Unconfirmed|[2611.39453](https://arxiv.org/abs/2611.39453)|**[link](https://orangerangeangenge.github.io/Demo2Skill/)**|
+|**2026-11-29**|**DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations**|Unconfirmed|[2611.39288](https://arxiv.org/abs/2611.39288)|**[link](https://dexmimicanything.github.io/)**|
 |**2026-11-29**|**STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World**|Unconfirmed|[2611.39251](https://arxiv.org/abs/2611.39251)|null|
 |**2026-11-28**|**DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models**|Unconfirmed|[2611.38699](https://arxiv.org/abs/2611.38699)|null|
 |**2026-11-28**|**Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment**|Unconfirmed|[2611.38542](https://arxiv.org/abs/2611.38542)|**[link](https://primotion-ai.github.io/yuheng.github.io/)**|
@@ -69,21 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-20**|**Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design**|Unconfirmed|[2611.27967](https://arxiv.org/abs/2611.27967)|null|
 |**2026-11-20**|**ROSWORLD: When Digital Task Competence Meets Physical Execution**|Unconfirmed|[2611.27467](https://arxiv.org/abs/2611.27467)|null|
 |**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|Unconfirmed|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
-|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
-|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|Unconfirmed|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
-|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|Unconfirmed|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
-|**2026-11-19**|**TipDex-VTLA: Learning to Refine Actions with Visual Reliability and Tactile Feedback for Dexterous Manipulation**|Unconfirmed|[2611.25683](https://arxiv.org/abs/2611.25683)|null|
-|**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Unconfirmed|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
-|**2026-11-18**|**Render the Robot, Generate the World: One Video World Model Across Embodiments**|Unconfirmed|[2611.24925](https://arxiv.org/abs/2611.24925)|**[link](https://doppelwm.github.io/)**|
-|**2026-11-18**|**HandWorldBench: A Unified Benchmark for Hand-Centric World Models**|Unconfirmed|[2611.24731](https://arxiv.org/abs/2611.24731)|null|
-|**2026-11-18**|**SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data**|Unconfirmed|[2611.24585](https://arxiv.org/abs/2611.24585)|**[link](https://li-yaping.github.io/SHAPE/)**|
-|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Unconfirmed|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
-|**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|Unconfirmed|[2611.23961](https://arxiv.org/abs/2611.23961)|null|
-|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Unconfirmed|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
 
 </div>
 
-<p class="page-summary">共 723 篇 · 第 1 / 15 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 734 篇 · 第 1 / 15 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

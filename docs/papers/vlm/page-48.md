@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 48 / 128 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 48 / 128 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-30**|**CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling**|Unconfirmed|[2604.27361](http://arxiv.org/abs/2604.27361)|**[link](https://github.com/YingruiWoo/CasLayout)**|
+|**2026-04-29**|**InterPartAbility: Text-Guided Part Matching for Interpretable Person Re-Identification**|Unconfirmed|[2604.27122](http://arxiv.org/abs/2604.27122)|null|
+|**2026-04-29**|**World2VLM: Distilling World Model Imagination into VLMs for Dynamic Spatial Reasoning**|Unconfirmed|[2604.26934](http://arxiv.org/abs/2604.26934)|**[link](https://github.com/WanyueZhang-ai/World2VLM.)**|
+|**2026-04-29**|**Walk With Me: Long-Horizon Social Navigation for Human-Centric Outdoor Assistance**|Unconfirmed|[2604.26839](http://arxiv.org/abs/2604.26839)|null|
+|**2026-04-29**|**SynSur: An end-to-end generative pipeline for synthetic industrial surface defect generation and detection**|Unconfirmed|[2604.26633](http://arxiv.org/abs/2604.26633)|null|
+|**2026-04-29**|**Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models**|Unconfirmed|[2604.26508](http://arxiv.org/abs/2604.26508)|**[link](https://github.com/open-ep/ProSemComVLM)**|
+|**2026-04-29**|**A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows**|Unconfirmed|[2604.26462](http://arxiv.org/abs/2604.26462)|null|
+|**2026-04-29**|**Delineating Knowledge Boundaries for Honest Large Vision-Language Models**|Unconfirmed|[2604.26419](http://arxiv.org/abs/2604.26419)|null|
+|**2026-04-29**|**Topology-Aware Representation Alignment for Semi-Supervised Vision-Language Learning**|Unconfirmed|[2604.26370](http://arxiv.org/abs/2604.26370)|null|
+|**2026-04-29**|**UIGaze: How Closely Can VLMs Approximate Human Visual Attention on User Interfaces?**|Unconfirmed|[2604.26352](http://arxiv.org/abs/2604.26352)|null|
+|**2026-04-29**|**Efficient, VRAM-Constrained xLM Inference on Clients**|Unconfirmed|[2604.26334](http://arxiv.org/abs/2604.26334)|**[link](https://github.com/deepshnv/pipeshard-mlsys26-ae)**|
+|**2026-04-29**|**CheXthought: A global multimodal dataset of clinical chain-of-thought reasoning and visual attention for chest X-ray interpretation**|Unconfirmed|[2604.26288](http://arxiv.org/abs/2604.26288)|null|
+|**2026-04-29**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|Unconfirmed|[2604.26261](http://arxiv.org/abs/2604.26261)|null|
+|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
+|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
+|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
+|**2026-04-28**|**Instruction-Evidence Contrastive Dual-Stream Decoding for Grounded Vision-Language Reasoning**|Unconfirmed|[2604.25809](http://arxiv.org/abs/2604.25809)|null|
+|**2026-04-28**|**Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.25642](http://arxiv.org/abs/2604.25642)|**[link](https://github.com/huaiyi66/PTI)**|
+|**2026-04-28**|**SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents**|Unconfirmed|[2604.25562](http://arxiv.org/abs/2604.25562)|null|
+|**2026-04-28**|**HuM-Eval: A Coarse-to-Fine Framework for Human-Centric Video Evaluation**|Unconfirmed|[2604.25361](http://arxiv.org/abs/2604.25361)|null|
+|**2026-04-29**|**VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation**|Unconfirmed|[2604.25235](http://arxiv.org/abs/2604.25235)|**[link](https://github.com/divake/VLM-Judge-Uncertainty)**|
+|**2026-04-28**|**DRAGON: A Benchmark for Evidence-Grounded Visual Reasoning over Diagrams**|Unconfirmed|[2604.25231](http://arxiv.org/abs/2604.25231)|null|
+|**2026-04-28**|**One Perturbation, Two Failure Modes: Probing VLM Safety via Embedding-Guided Typographic Perturbations**|Unconfirmed|[2604.25102](http://arxiv.org/abs/2604.25102)|null|
 |**2026-04-27**|**Dynamic Decision Learning: Test-Time Evolution for Abnormality Grounding in Rare Diseases**|Unconfirmed|[2604.24972](http://arxiv.org/abs/2604.24972)|null|
 |**2026-04-27**|**Agentic AI for Remote Sensing: Technical Challenges and Research Directions**|Unconfirmed|[2604.24919](http://arxiv.org/abs/2604.24919)|null|
 |**2026-04-27**|**Interactive Episodic Memory with User Feedback**|Unconfirmed|[2604.24893](http://arxiv.org/abs/2604.24893)|**[link](https://nsubedi11.github.io/refocus)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-24**|**Contrastive Semantic Projection: Faithful Neuron Labeling with Contrastive Examples**|Unconfirmed|[2604.22477](http://arxiv.org/abs/2604.22477)|null|
 |**2026-04-24**|**DocPrune:Efficient Document Question Answering via Background, Question, and Comprehension-aware Token Pruning**|Unconfirmed|[2604.22281](http://arxiv.org/abs/2604.22281)|null|
 |**2026-04-24**|**CAGE-SGG: Counterfactual Active Graph Evidence for Open-Vocabulary Scene Graph Generation**|Unconfirmed|[2604.22274](http://arxiv.org/abs/2604.22274)|null|
-|**2026-04-24**|**CharTide: Data-Centric Chart-to-Code Generation via Tri-Perspective Tuning and Inquiry-Driven Evolution**|Unconfirmed|[2604.22192](http://arxiv.org/abs/2604.22192)|null|
-|**2026-04-24**|**Sum-of-Checks: Structured Reasoning for Surgical Safety with Large Vision-Language Models**|Unconfirmed|[2604.22156](http://arxiv.org/abs/2604.22156)|**[link](https://github.com/BrachioLab/SumOfChecks)**|
-|**2026-04-23**|**Incentivizing Neuro-symbolic Language-based Reasoning in VLMs via Reinforcement Learning**|Unconfirmed|[2604.22062](http://arxiv.org/abs/2604.22062)|**[link](https://github.com/i-like-bfs-and-dfs/wolfram-reasoning)**|
-|**2026-04-23**|**Source-Modality Monitoring in Vision-Language Models**|Unconfirmed|[2604.22038](http://arxiv.org/abs/2604.22038)|**[link](https://github.com/ethahtz/source-modality-monitoring)**|
-|**2026-04-23**|**When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs**|Unconfirmed|[2604.21911](http://arxiv.org/abs/2604.21911)|null|
-|**2026-04-23**|**From Codebooks to VLMs: Evaluating Automated Visual Discourse Analysis for Climate Change on Social Media**|Unconfirmed|[2604.21786](http://arxiv.org/abs/2604.21786)|**[link](https://github.com/KathPra/Codebooks2VLMs.git)**|
-|**2026-04-23**|**Ramen: Robust Test-Time Adaptation of Vision-Language Models with Active Sample Selection**|Unconfirmed|[2604.21728](http://arxiv.org/abs/2604.21728)|**[link](https://github.com/baowenxuan/Ramen)**|
-|**2026-04-23**|**Seeing Isn't Believing: Uncovering Blind Spots in Evaluator Vision-Language Models**|Unconfirmed|[2604.21523](http://arxiv.org/abs/2604.21523)|null|
-|**2026-04-23**|**VG-CoT: Towards Trustworthy Visual Reasoning via Grounded Chain-of-Thought**|Unconfirmed|[2604.21396](http://arxiv.org/abs/2604.21396)|null|
-|**2026-04-23**|**A Deployable Embodied Vision-Language Navigation System with Hierarchical Cognition and Context-Aware Exploration**|Unconfirmed|[2604.21363](http://arxiv.org/abs/2604.21363)|**[link](https://github.com/xukuanHIT/HiCo-Nav)**|
-|**2026-04-23**|**Prototype-Based Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2604.21360](http://arxiv.org/abs/2604.21360)|null|
-|**2026-04-23**|**Symbolic Grounding Reveals Representational Bottlenecks in Abstract Visual Reasoning**|Unconfirmed|[2604.21346](http://arxiv.org/abs/2604.21346)|null|
-|**2026-04-23**|**Reasoning About Traversability: Language-Guided Off-Road 3D Trajectory Planning**|Unconfirmed|[2604.21249](http://arxiv.org/abs/2604.21249)|null|
-|**2026-04-23**|**Reinforcing 3D Understanding in Point-VLMs via Geometric Reward Credit Assignment**|Unconfirmed|[2604.21160](http://arxiv.org/abs/2604.21160)|null|
-|**2026-04-22**|**Beyond Pixels: Introspective and Interactive Grounding for Visualization Agents**|Unconfirmed|[2604.21134](http://arxiv.org/abs/2604.21134)|null|
-|**2026-04-22**|**Weighting What Matters: Boosting Sample Efficiency in Medical Report Generation via Token Reweighting**|Unconfirmed|[2604.21082](http://arxiv.org/abs/2604.21082)|null|
-|**2026-04-22**|**Foveated Reasoning: Stateful, Action-based Visual Focusing for Vision-Language Models**|Unconfirmed|[2604.21079](http://arxiv.org/abs/2604.21079)|null|
-|**2026-04-22**|**InVitroVision: a Multi-Modal AI Model for Automated Description of Embryo Development using Natural Language**|Unconfirmed|[2604.21061](http://arxiv.org/abs/2604.21061)|null|
-|**2026-04-22**|**Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry**|Unconfirmed|[2604.20983](http://arxiv.org/abs/2604.20983)|null|
-|**2026-04-22**|**PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance**|Unconfirmed|[2604.20834](http://arxiv.org/abs/2604.20834)|null|
-|**2026-04-22**|**OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Model**|Unconfirmed|[2604.20806](http://arxiv.org/abs/2604.20806)|null|
-|**2026-04-22**|**R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs**|Unconfirmed|[2604.20696](http://arxiv.org/abs/2604.20696)|**[link](https://github.com/Jiahao000/R-CoV)**|
-|**2026-04-22**|**The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm**|Unconfirmed|[2604.20665](http://arxiv.org/abs/2604.20665)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 48 / 128 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 48 / 128 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>

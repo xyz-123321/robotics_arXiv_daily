@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-11**|**BlindSight: Harnessing Sparsity for Efficient VLMs**|Unconfirmed|[2507.09071](http://arxiv.org/abs/2507.09071)|null|
+|**2025-07-11**|**Beyond vividness: Content analysis of induced hallucinations reveals the hidden structure of individual differences in visual imagery**|Unconfirmed|[2507.09011](http://arxiv.org/abs/2507.09011)|null|
+|**2025-07-11**|**VIP: Visual Information Protection through Adversarial Attacks on Vision-Language Models**|Unconfirmed|[2507.08982](http://arxiv.org/abs/2507.08982)|**[link](https://github.com/hbrachemi/Vlm_defense-attack)**|
+|**2025-07-11**|**ByDeWay: Boost Your multimodal LLM with DEpth prompting in a Training-Free Way**|Unconfirmed|[2507.08679](http://arxiv.org/abs/2507.08679)|null|
+|**2025-07-11**|**Adaptive Framework for Ambient Intelligence in Rehabilitation Assistance**|Unconfirmed|[2507.08624](http://arxiv.org/abs/2507.08624)|null|
+|**2025-07-11**|**Emergent Natural Language with Communication Games for Improving Image Captioning Capabilities without Additional Data**|Unconfirmed|[2507.08610](http://arxiv.org/abs/2507.08610)|null|
+|**2025-07-11**|**BayesTTA: Continual-Temporal Test-Time Adaptation for Vision-Language Models via Gaussian Discriminant Analysis**|Unconfirmed|[2507.08607](http://arxiv.org/abs/2507.08607)|**[link](https://github.com/cuishuang99/BayesTTA}{https://github.com/cuishuang99/BayesTTA)**|
+|**2025-07-11**|**Efficient Deployment of Vision-Language Models on Mobile Devices: A Case Study on OnePlus 13R**|Unconfirmed|[2507.08505](http://arxiv.org/abs/2507.08505)|null|
+|**2025-07-11**|**LLaPa: A Vision-Language Model Framework for Counterfactual-Aware Procedural Planning**|Unconfirmed|[2507.08496](http://arxiv.org/abs/2507.08496)|**[link](https://github.com/sunshibo1234/LLaPa)**|
+|**2025-07-11**|**Multi-modal Mutual-Guidance Conditional Prompt Learning for Vision-Language Models**|Unconfirmed|[2507.08410](http://arxiv.org/abs/2507.08410)|null|
+|**2025-07-11**|**Making VLMs More Robot-Friendly: Self-Critical Distillation of Low-Level Procedural Reasoning**|Unconfirmed|[2507.08224](http://arxiv.org/abs/2507.08224)|**[link](https://github.com/chan0park/SelfReVision)**|
+|**2025-07-10**|**CLIP Won't Learn Object-Attribute Binding from Natural Data and Here is Why**|Unconfirmed|[2507.07985](http://arxiv.org/abs/2507.07985)|null|
+|**2025-07-10**|**Scaling RL to Long Videos**|Unconfirmed|[2507.07966](http://arxiv.org/abs/2507.07966)|**[link](https://github.com/NVlabs/Long-RL)**|
+|**2025-07-10**|**SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment**|Unconfirmed|[2507.07939](http://arxiv.org/abs/2507.07939)|**[link](https://github.com/amoreZgx1n/SAGE)**|
+|**2025-07-10**|**Energy-Guided Decoding for Object Hallucination Mitigation**|Unconfirmed|[2507.07731](http://arxiv.org/abs/2507.07731)|null|
+|**2025-07-10**|**One Object, Multiple Lies: A Benchmark for Cross-task Adversarial Attack on Unified Vision-Language Models**|Unconfirmed|[2507.07709](http://arxiv.org/abs/2507.07709)|null|
+|**2025-07-10**|**Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought**|Unconfirmed|[2507.07685](http://arxiv.org/abs/2507.07685)|**[link](https://github.com/yshinya6/red/)**|
+|**2025-07-11**|**ViLU: Learning Vision-Language Uncertainties for Failure Prediction**|Unconfirmed|[2507.07620](http://arxiv.org/abs/2507.07620)|**[link](https://github.com/ykrmm/ViLU)**|
+|**2025-07-10**|**LOSC: LiDAR Open-voc Segmentation Consolidator**|Unconfirmed|[2507.07605](http://arxiv.org/abs/2507.07605)|**[link](https://github.com/valeoai/LOSC)**|
+|**2025-07-10**|**The Synergy Dilemma of Long-CoT SFT and RL: Investigating Post-Training Techniques for Reasoning VLMs**|Unconfirmed|[2507.07562](http://arxiv.org/abs/2507.07562)|null|
+|**2025-07-10**|**ArchiveGPT: A human-centered evaluation of using a vision language model for image cataloguing**|Unconfirmed|[2507.07551](http://arxiv.org/abs/2507.07551)|null|
+|**2025-07-11**|**Entity Re-identification in Visual Storytelling via Contrastive Reinforcement Learning**|Unconfirmed|[2507.07340](http://arxiv.org/abs/2507.07340)|null|
+|**2025-07-09**|**ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation**|Unconfirmed|[2507.07317](http://arxiv.org/abs/2507.07317)|**[link](https://github.com/SherryXTChen/ADIEE.git)**|
 |**2025-07-09**|**LangNavBench: Evaluation of Natural Language Understanding in Semantic Navigation**|Unconfirmed|[2507.07299](http://arxiv.org/abs/2507.07299)|null|
 |**2025-07-09**|**MagiC: Evaluating Multimodal Cognition Toward Grounded Visual Reasoning**|Unconfirmed|[2507.07297](http://arxiv.org/abs/2507.07297)|null|
 |**2025-07-09**|**4KAgent: Agentic Any Image to 4K Super-Resolution**|Unconfirmed|[2507.07105](http://arxiv.org/abs/2507.07105)|**[link](https://4kagent.github.io)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-08**|**R-VLM: Region-Aware Vision Language Model for Precise GUI Grounding**|Unconfirmed|[2507.05673](http://arxiv.org/abs/2507.05673)|null|
 |**2025-07-08**|**Dynamic Rank Adaptation for Vision-Language Models**|Unconfirmed|[2507.05668](http://arxiv.org/abs/2507.05668)|null|
 |**2025-07-08**|**Structured Task Solving via Modular Embodied Intelligence: A Case Study on Rubik's Cube**|Unconfirmed|[2507.05607](http://arxiv.org/abs/2507.05607)|null|
-|**2025-07-08**|**Rethinking Layered Graphic Design Generation with a Top-Down Approach**|Unconfirmed|[2507.05601](http://arxiv.org/abs/2507.05601)|null|
-|**2025-07-08**|**PaddleOCR 3.0 Technical Report**|Unconfirmed|[2507.05595](http://arxiv.org/abs/2507.05595)|null|
-|**2025-07-07**|**Fine-Grained Vision-Language Modeling for Multimodal Training Assistants in Augmented Reality**|Unconfirmed|[2507.05515](http://arxiv.org/abs/2507.05515)|null|
-|**2025-07-07**|**Llama Nemoretriever Colembed: Top-Performing Text-Image Retrieval Model**|Unconfirmed|[2507.05513](http://arxiv.org/abs/2507.05513)|null|
-|**2025-07-07**|**OpenWorldSAM: Extending SAM2 for Universal Image Segmentation with Language Prompts**|Unconfirmed|[2507.05427](http://arxiv.org/abs/2507.05427)|**[link](https://github.com/GinnyXiao/OpenWorldSAM)**|
-|**2025-07-07**|**pFedMMA: Personalized Federated Fine-Tuning with Multi-Modal Adapter for Vision-Language Models**|Unconfirmed|[2507.05394](http://arxiv.org/abs/2507.05394)|null|
-|**2025-07-07**|**All in One: Visual-Description-Guided Unified Point Cloud Segmentation**|Unconfirmed|[2507.05211](http://arxiv.org/abs/2507.05211)|**[link](https://github.com/Hanzy1996/VDG-Uni3DSeg)**|
-|**2025-07-07**|**Differential Attention for Multimodal Crisis Event Analysis**|Unconfirmed|[2507.05165](http://arxiv.org/abs/2507.05165)|**[link](https://github.com/Munia03/Multimodal_Crisis_Event)**|
-|**2025-07-07**|**INTER: Mitigating Hallucination in Large Vision-Language Models by Interaction Guidance Sampling**|Unconfirmed|[2507.05056](http://arxiv.org/abs/2507.05056)|null|
-|**2025-07-07**|**Adaptation of Multi-modal Representation Models for Multi-task Surgical Computer Vision**|Unconfirmed|[2507.05020](http://arxiv.org/abs/2507.05020)|**[link](https://github.com/CAMMA-public/MML-SurgAdapt)**|
-|**2025-07-07**|**Training-free Generation of Temporally Consistent Rewards from VLMs**|Unconfirmed|[2507.04789](http://arxiv.org/abs/2507.04789)|null|
-|**2025-07-07**|**Vision-Language Models Can't See the Obvious**|Unconfirmed|[2507.04741](http://arxiv.org/abs/2507.04741)|null|
-|**2025-07-07**|**An analysis of vision-language models for fabric retrieval**|Unconfirmed|[2507.04735](http://arxiv.org/abs/2507.04735)|null|
-|**2025-07-07**|**A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets**|Unconfirmed|[2507.04699](http://arxiv.org/abs/2507.04699)|null|
-|**2025-07-07**|**MOSU: Autonomous Long-range Robot Navigation with Multi-modal Scene Understanding**|Unconfirmed|[2507.04686](http://arxiv.org/abs/2507.04686)|null|
-|**2025-07-07**|**Identify, Isolate, and Purge: Mitigating Hallucinations in LVLMs via Self-Evolving Distillation**|Unconfirmed|[2507.04680](http://arxiv.org/abs/2507.04680)|null|
-|**2025-07-06**|**VLM-TDP: VLM-guided Trajectory-conditioned Diffusion Policy for Robust Long-Horizon Manipulation**|Unconfirmed|[2507.04524](http://arxiv.org/abs/2507.04524)|null|
-|**2025-07-08**|**FA: Forced Prompt Learning of Vision-Language Models for Out-of-Distribution Detection**|Unconfirmed|[2507.04511](http://arxiv.org/abs/2507.04511)|**[link](https://github.com/0xFAFA/FA)**|
-|**2025-07-06**|**MVL-Loc: Leveraging Vision-Language Model for Generalizable Multi-Scene Camera Relocalization**|Unconfirmed|[2507.04509](http://arxiv.org/abs/2507.04509)|null|
-|**2025-07-06**|**Think Twice Before You Judge: Mixture of Dual Reasoning Experts for Multimodal Sarcasm Detection**|Unconfirmed|[2507.04458](http://arxiv.org/abs/2507.04458)|null|
-|**2025-07-06**|**Multi-Modal Semantic Parsing for the Interpretation of Tombstone Inscriptions**|Unconfirmed|[2507.04377](http://arxiv.org/abs/2507.04377)|null|
-|**2025-07-05**|**LVLM-Composer's Explicit Planning for Image Generation**|Unconfirmed|[2507.04152](http://arxiv.org/abs/2507.04152)|null|
-|**2025-07-05**|**Unlocking Compositional Control: Self-Supervision for LVLM-Based Image Generation**|Unconfirmed|[2507.04151](http://arxiv.org/abs/2507.04151)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>

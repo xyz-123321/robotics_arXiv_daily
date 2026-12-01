@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:55（北京时间）。
+最近成功抓取：2026-12-02 00:00（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6354 篇 · 第 14 / 128 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 14 / 128 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-06**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Unconfirmed|[2610.07982](http://arxiv.org/abs/2610.07982)|null|
+|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|Unconfirmed|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
+|**2026-10-06**|**Unsupervised Long-Tailed Adaptation of Vision-Language Models**|Unconfirmed|[2610.07903](http://arxiv.org/abs/2610.07903)|null|
+|**2026-10-06**|**Reading, Not Manipulating: Leveraging Router Logits for Multimodal Safety in MoE Vision-Language Models**|Unconfirmed|[2610.07774](http://arxiv.org/abs/2610.07774)|null|
+|**2026-10-06**|**Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs**|Unconfirmed|[2610.07729](http://arxiv.org/abs/2610.07729)|null|
+|**2026-10-06**|**Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling**|Unconfirmed|[2610.07689](http://arxiv.org/abs/2610.07689)|null|
+|**2026-10-05**|**Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding**|Unconfirmed|[2610.06611](http://arxiv.org/abs/2610.06611)|null|
+|**2026-10-05**|**BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning**|Unconfirmed|[2610.06571](http://arxiv.org/abs/2610.06571)|null|
+|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|Unconfirmed|[2610.06510](http://arxiv.org/abs/2610.06510)|null|
+|**2026-10-05**|**SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs**|Unconfirmed|[2610.06413](http://arxiv.org/abs/2610.06413)|**[link](https://github.com/spatialchain/SpatialChainBenchmark)**|
+|**2026-10-05**|**Readout Blindness: VLM Scores Miss the Spatial Direction Their Frozen Encoders Retain**|Unconfirmed|[2610.06324](http://arxiv.org/abs/2610.06324)|null|
+|**2026-10-05**|**Future Anchored Verification and Online Recovery for World Action Models**|Unconfirmed|[2610.06280](http://arxiv.org/abs/2610.06280)|null|
+|**2026-10-05**|**EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations**|Unconfirmed|[2610.06196](http://arxiv.org/abs/2610.06196)|null|
+|**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|Unconfirmed|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
+|**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|Unconfirmed|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
+|**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|Unconfirmed|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
+|**2026-10-05**|**ReMem: Streaming Video Understanding With Long Context Retention**|Unconfirmed|[2610.05940](http://arxiv.org/abs/2610.05940)|null|
+|**2026-10-05**|**Fitting Vision Adapters at Frontier Scales**|Unconfirmed|[2610.05897](http://arxiv.org/abs/2610.05897)|null|
+|**2026-10-05**|**Imagine to Act: High-Fidelity Data Synthesis via Image Editing World Model for Scalable GUI Agent Training**|Unconfirmed|[2610.05861](http://arxiv.org/abs/2610.05861)|**[link](https://github.com/swaydy-n/Infinite-Dreamer)**|
+|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Unconfirmed|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
+|**2026-10-05**|**Implementation of Zero-shot Semantic Communication on Software Defined Radio**|Unconfirmed|[2610.05764](http://arxiv.org/abs/2610.05764)|**[link](https://github.com/thanhlexyz/zsscsdr)**|
+|**2026-10-05**|**Rotated, but How Far? Diagnosing and Improving Object-Rotation Reasoning in VLMs**|Unconfirmed|[2610.05715](http://arxiv.org/abs/2610.05715)|null|
+|**2026-10-05**|**StageVLN: Spatial and Trajectory Auxiliary Guidance for Efficient Vision-Language Navigation**|Unconfirmed|[2610.05664](http://arxiv.org/abs/2610.05664)|null|
 |**2026-10-05**|**Visual Grounding Safety in Vision-Language Models**|Unconfirmed|[2610.05637](http://arxiv.org/abs/2610.05637)|null|
 |**2026-10-04**|**Atomic Visual Entailment: Enhancing Zero-Shot Vision-Language Reasoning through Atomic Fact Decomposition and Learned Selection**|Unconfirmed|[2610.05630](http://arxiv.org/abs/2610.05630)|null|
 |**2026-10-04**|**Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants**|Unconfirmed|[2610.05526](http://arxiv.org/abs/2610.05526)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**Less Data, Better Timing: Student-Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding**|Unconfirmed|[2609.40055](http://arxiv.org/abs/2609.40055)|null|
 |**2026-09-30**|**CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding**|Unconfirmed|[2609.39924](http://arxiv.org/abs/2609.39924)|**[link](https://github.com/ernie-research/CoVisco.git)**|
 |**2026-09-30**|**MCD: Causal Distillation of Multimodal In-Context Learning in Large Vision-Language Models**|Unconfirmed|[2609.39920](http://arxiv.org/abs/2609.39920)|null|
-|**2026-09-30**|**Learning Where to Look: Anatomical Grounding and Guided Attention for Cardiac MRI Vision-Language Models**|Unconfirmed|[2609.39899](http://arxiv.org/abs/2609.39899)|null|
-|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|Unconfirmed|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
-|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|Unconfirmed|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
-|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|Unconfirmed|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
-|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|Unconfirmed|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
-|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|Unconfirmed|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
-|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|Unconfirmed|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
-|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|Unconfirmed|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
-|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|Unconfirmed|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
-|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|Unconfirmed|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
-|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
-|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
-|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
-|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
-|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
-|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|Unconfirmed|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
-|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
-|**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
-|**2026-09-29**|**It's Not What the Image Shows: Irrelevant Context Destabilises VLM Judges Without Informing Them**|Unconfirmed|[2609.37863](http://arxiv.org/abs/2609.37863)|null|
-|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|Unconfirmed|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
-|**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|Unconfirmed|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
-|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Unconfirmed|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
 
 </div>
 
-<p class="page-summary">共 6354 篇 · 第 14 / 128 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6377 篇 · 第 14 / 128 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
