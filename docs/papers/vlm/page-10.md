@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6522 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 10 / 128 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 
@@ -35,24 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-23**|**PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models**|Unconfirmed|[2610.32440](http://arxiv.org/abs/2610.32440)|null|
-|**2026-10-23**|**When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning**|Unconfirmed|[2610.32431](http://arxiv.org/abs/2610.32431)|null|
-|**2026-10-23**|**Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images**|Unconfirmed|[2610.32423](http://arxiv.org/abs/2610.32423)|null|
-|**2026-10-23**|**Search-Based Testing of Modality Sensitivity in Vision Language Models**|Unconfirmed|[2610.32360](http://arxiv.org/abs/2610.32360)|null|
-|**2026-10-23**|**LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners**|Unconfirmed|[2610.32348](http://arxiv.org/abs/2610.32348)|null|
-|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Unconfirmed|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
-|**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|Unconfirmed|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
-|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
-|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Unconfirmed|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
-|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Unconfirmed|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
-|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Unconfirmed|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
-|**2026-10-22**|**Progress Probes $P^2$ : Lightweight Runtime Monitoring for Vision-Language-Action Models**|Unconfirmed|[2610.31613](http://arxiv.org/abs/2610.31613)|null|
-|**2026-10-22**|**CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models**|Unconfirmed|[2610.31566](http://arxiv.org/abs/2610.31566)|**[link](https://github.com/royerlab/celltrack-bench)**|
-|**2026-10-22**|**DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination**|Unconfirmed|[2610.31511](http://arxiv.org/abs/2610.31511)|null|
-|**2026-10-22**|**AgentVQA: A Unified Benchmark for Agentic Visual Understanding**|Unconfirmed|[2610.31494](http://arxiv.org/abs/2610.31494)|**[link](https://zlab-princeton.github.io/AgentVQA)**|
-|**2026-10-22**|**MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models**|Unconfirmed|[2610.31478](http://arxiv.org/abs/2610.31478)|**[link](https://github.com/kdawoud91/MoG-VLM)**|
-|**2026-10-22**|**Ask About the Right Moment: Training-Free Object Identity Reasoning for Video-Language Models**|Unconfirmed|[2610.31471](http://arxiv.org/abs/2610.31471)|null|
-|**2026-10-22**|**WeVisOne-VL: Unified Visual Perception from Objects to Pixels**|Unconfirmed|[2610.31329](http://arxiv.org/abs/2610.31329)|null|
 |**2026-10-22**|**Data-Driven Vision-Language Models for Remote Sensing: A Survey**|Unconfirmed|[2610.31304](http://arxiv.org/abs/2610.31304)|null|
 |**2026-10-22**|**ReCoG: Relational Concept Graph for Training-Free Personalization**|Unconfirmed|[2610.31282](http://arxiv.org/abs/2610.31282)|null|
 |**2026-10-22**|**Diagnostic Loss: Asymmetric Supervision for Radiology Report Generation**|Unconfirmed|[2610.30980](http://arxiv.org/abs/2610.30980)|**[link](https://github.com/gmum/DLoss)**|
@@ -85,10 +67,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation**|Unconfirmed|[2610.28476](http://arxiv.org/abs/2610.28476)|null|
 |**2026-10-20**|**Multimodal Reranking Is a System One Decision**|Unconfirmed|[2610.28435](http://arxiv.org/abs/2610.28435)|**[link](https://github.com/Ryenhails/rerank-as-decision)**|
 |**2026-10-20**|**A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis**|Unconfirmed|[2610.28410](http://arxiv.org/abs/2610.28410)|null|
+|**2026-10-20**|**VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning**|Unconfirmed|[2610.28386](http://arxiv.org/abs/2610.28386)|**[link](https://jiaweiwang-ai.github.io/VisualEvolve/)**|
+|**2026-10-20**|**Don't Skip the Baseline: A Controlled Comparison of Dynamic Expert Skipping in MoEs**|Unconfirmed|[2610.28369](http://arxiv.org/abs/2610.28369)|null|
+|**2026-10-20**|**Gated Prototype Transfer for Zero-Support Medical Vision Language Model**|Unconfirmed|[2610.28350](http://arxiv.org/abs/2610.28350)|**[link](https://github.com/sumaiyaafridi/GProtoT)**|
+|**2026-10-20**|**ABACUS: A Benchmark for Image Editing Models to Assess Object Category and Counting Under Scene Conservation**|Unconfirmed|[2610.28316](http://arxiv.org/abs/2610.28316)|**[link](https://github.com/CEA-LIST/ABACUS)**|
+|**2026-10-20**|**VGL-stGen: Learning a shared multimodal model for lung histology and spatial transcriptomics**|Unconfirmed|[2610.28266](http://arxiv.org/abs/2610.28266)|null|
+|**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|Unconfirmed|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
+|**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|Unconfirmed|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
+|**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|Unconfirmed|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
+|**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|Unconfirmed|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
+|**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|Unconfirmed|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
+|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Unconfirmed|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
+|**2026-10-20**|**Gaze2HOI: Gaze-Aware Intention Disambiguation for Egocentric Hand-Object Interaction Forecasting**|Unconfirmed|[2610.27877](http://arxiv.org/abs/2610.27877)|**[link](https://gaze2hoi.github.io/)**|
+|**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|Unconfirmed|[2610.27829](http://arxiv.org/abs/2610.27829)|null|
+|**2026-10-20**|**Give the Model a Finger: Developmentally Aligned Evaluation of Counting in Vision-Language Models**|Unconfirmed|[2610.27756](http://arxiv.org/abs/2610.27756)|null|
+|**2026-10-16**|**FedRAPP: Federated Test-Time Prompt Tuning for Vision-Language Models with Reliability-Aware Prompt Personalization**|Unconfirmed|[2610.23705](http://arxiv.org/abs/2610.23705)|null|
+|**2026-10-16**|**FlexPart: Text-Controlled Semantics-Aware 3D Part Segmentation at Flexible Granularity**|Unconfirmed|[2610.23659](http://arxiv.org/abs/2610.23659)|null|
+|**2026-10-16**|**A Language-Informed Loss for Visual Generation**|Unconfirmed|[2610.23653](http://arxiv.org/abs/2610.23653)|**[link](https://suchiragarwal.com/lilie)**|
+|**2026-10-16**|**Not Every Mention Is a Claim: Rethinking Object Hallucination Detection in Vision-Language Models**|Unconfirmed|[2610.23610](http://arxiv.org/abs/2610.23610)|null|
 
 </div>
 
-<p class="page-summary">共 6522 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 10 / 128 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 

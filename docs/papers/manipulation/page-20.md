@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4193 篇 · 第 20 / 84 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 20 / 83 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 
@@ -35,28 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-05**|**Where Success Breaks: Failure-Boundary Learning for Robust Vision-Language-Action Models**|Unconfirmed|[2609.06114](http://arxiv.org/abs/2609.06114)|null|
-|**2026-09-05**|**FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite**|Unconfirmed|[2609.06046](http://arxiv.org/abs/2609.06046)|null|
-|**2026-09-05**|**GIF: Agentic Generation of Interactive and Functional Object Compositions for Robot Learning**|Unconfirmed|[2609.05927](http://arxiv.org/abs/2609.05927)|null|
-|**2026-09-05**|**CR-VLA-Force: Learning Control-aware Compliance VLA Model for Robust Contact-rich Robotic Manipulation**|Unconfirmed|[2609.05832](http://arxiv.org/abs/2609.05832)|null|
-|**2026-09-04**|**GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation**|Unconfirmed|[2609.05588](http://arxiv.org/abs/2609.05588)|**[link](https://ge-act-v2.github.io/)**|
-|**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|Unconfirmed|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
-|**2026-09-04**|**RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?**|Unconfirmed|[2609.05324](http://arxiv.org/abs/2609.05324)|**[link](https://github.com/fanzhenxuan/RoboSPA)**|
-|**2026-09-04**|**LIBERO-RECOVER: Beyond Task Success Towards Failure Recovery in Robotic Manipulation Models**|Unconfirmed|[2609.05178](http://arxiv.org/abs/2609.05178)|null|
-|**2026-09-04**|**MINT: A Unified Model for World-Space Camera and Hand Motion Estimation from Scalable Egocentric Pipeline Supervision**|Unconfirmed|[2609.04958](http://arxiv.org/abs/2609.04958)|null|
-|**2026-09-04**|**HaptiNet: Networked Haptic Robots Enable Physical Co-presence in Geographically-Unconstrained Rehabilitation**|Unconfirmed|[2609.04799](http://arxiv.org/abs/2609.04799)|null|
-|**2026-09-03**|**FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models**|Unconfirmed|[2609.04277](http://arxiv.org/abs/2609.04277)|null|
-|**2026-09-03**|**GIFT: Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation**|Unconfirmed|[2609.04193](http://arxiv.org/abs/2609.04193)|null|
-|**2026-09-03**|**A Low-Cost, Open Platform for End-to-End Autonomous Driving on a Miniature Ackermann Vehicle**|Unconfirmed|[2609.04147](http://arxiv.org/abs/2609.04147)|null|
-|**2026-09-03**|**Toward Unified Robot Learning: Bridging Representation, Vision-Language-Action, and World Models**|Unconfirmed|[2609.03927](http://arxiv.org/abs/2609.03927)|null|
-|**2026-09-03**|**Revisiting Topological Graphs for Macro Action based Closed-loop Reinforcement Learning of Vision Language Navigation in Continuous Environment**|Unconfirmed|[2609.03906](http://arxiv.org/abs/2609.03906)|null|
-|**2026-09-03**|**WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models**|Unconfirmed|[2609.03681](http://arxiv.org/abs/2609.03681)|null|
 |**2026-09-03**|**FailBench: How Reliable are VLMs at Judging Robot Task Success?**|Unconfirmed|[2609.03611](http://arxiv.org/abs/2609.03611)|null|
 |**2026-09-03**|**Scaling Bimanual Household Manipulation from 1,500 hours of Demonstrations to On-Policy Corrections**|Unconfirmed|[2609.03591](http://arxiv.org/abs/2609.03591)|null|
 |**2026-09-03**|**R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models**|Unconfirmed|[2609.03276](http://arxiv.org/abs/2609.03276)|null|
 |**2026-09-02**|**RoboTok: An Internet-Scale Data Engine for Human Demonstration Retrieval and Dexterous Manipulation Learning**|Unconfirmed|[2609.03199](http://arxiv.org/abs/2609.03199)|**[link](https://rice-robotpi-lab.github.io/RoboTok/)**|
 |**2026-09-02**|**HINT: Human-Intent Inception for Long-Horizon Robot Manipulation**|Unconfirmed|[2609.02653](http://arxiv.org/abs/2609.02653)|**[link](https://robot-hint.github.io/)**|
-|**2026-09-02**|**Towards Zero-Shot Transfer Across Embodiments For Driving VLAs**|Unconfirmed|[2609.02341](http://arxiv.org/abs/2609.02341)|null|
 |**2026-09-02**|**Real-Time Dynamics-Based Torque-Sampling MPPI for Compliant and Force Aware Manipulation**|Unconfirmed|[2609.02020](http://arxiv.org/abs/2609.02020)|null|
 |**2026-09-01**|**Does Imitation Learning Preserve Temporal Robustness in Dexterous Manipulation? An Expert-Learner Comparison Across Task Execution Speeds**|Unconfirmed|[2609.01453](http://arxiv.org/abs/2609.01453)|**[link](https://github.com/coenwerem/parcelstow)**|
 |**2026-09-03**|**On Global Regulatability of Robot Manipulators by Classical PID**|Unconfirmed|[2609.01207](http://arxiv.org/abs/2609.01207)|null|
@@ -68,9 +51,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-31**|**Autonomously Acquiring Robot Manipulation Skills with Language-Driven Quality-Diversity**|Unconfirmed|[2608.30983](http://arxiv.org/abs/2608.30983)|null|
 |**2026-08-31**|**T3S: Improving Multi-Task Reinforcement Learning with Task-Specific Feature Selector and Scheduler**|Unconfirmed|[2608.30765](http://arxiv.org/abs/2608.30765)|null|
 |**2026-08-31**|**CanonNav: Disentangling Navigation Behavior from Camera Geometry in Cross-Platform Visual Navigation**|Unconfirmed|[2608.30242](http://arxiv.org/abs/2608.30242)|null|
-|**2026-08-31**|**Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving**|Unconfirmed|[2608.30122](http://arxiv.org/abs/2608.30122)|null|
 |**2026-08-30**|**SymVD: Symmetric Vision Language Action Distillation for Robot Manipulation**|Unconfirmed|[2608.29828](http://arxiv.org/abs/2608.29828)|null|
-|**2026-08-30**|**Self-Aware Active Learning Enables Continual Improvement in Autonomous Driving**|Unconfirmed|[2608.29772](http://arxiv.org/abs/2608.29772)|null|
 |**2026-08-30**|**LARC: Lazy Adaptive Reachability Certification of Robot Manipulator Trajectories**|Unconfirmed|[2608.29767](http://arxiv.org/abs/2608.29767)|null|
 |**2026-08-29**|**Bridging Semantics and Physics with Constrained LLMs for Safe and Trustworthy Robotic Manipulation**|Unconfirmed|[2608.29379](http://arxiv.org/abs/2608.29379)|null|
 |**2026-09-01**|**AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization**|Unconfirmed|[2608.29242](http://arxiv.org/abs/2608.29242)|**[link](https://xpeng-robotics.github.io/anyworld/)**|
@@ -85,10 +66,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-28**|**GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.27079](http://arxiv.org/abs/2608.27079)|null|
 |**2026-08-27**|**Riemann-1.0: An Embodied World Action Model for Physical AI**|Unconfirmed|[2608.27033](http://arxiv.org/abs/2608.27033)|null|
 |**2026-08-27**|**TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation**|Unconfirmed|[2608.26821](http://arxiv.org/abs/2608.26821)|null|
+|**2026-08-27**|**Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling**|Unconfirmed|[2608.26800](http://arxiv.org/abs/2608.26800)|null|
+|**2026-08-30**|**PredVLA: Predictive Sensorimotor Modeling for Sub-Million-Parameter Robot Manipulation**|Unconfirmed|[2608.26673](http://arxiv.org/abs/2608.26673)|null|
+|**2026-08-27**|**FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation**|Unconfirmed|[2608.26645](http://arxiv.org/abs/2608.26645)|null|
+|**2026-08-27**|**Memory Anchors for Continual Robot Learning**|Unconfirmed|[2608.26545](http://arxiv.org/abs/2608.26545)|null|
+|**2026-08-26**|**WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression**|Unconfirmed|[2608.26239](http://arxiv.org/abs/2608.26239)|null|
+|**2026-08-27**|**Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization**|Unconfirmed|[2608.26103](http://arxiv.org/abs/2608.26103)|**[link](https://robbyant-research.github.io/Zero-WAM/)**|
+|**2026-08-26**|**Fast Generative Grasping via Lie Group-Constrained MeanFlow**|Unconfirmed|[2608.26076](http://arxiv.org/abs/2608.26076)|null|
+|**2026-08-26**|**StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models**|Unconfirmed|[2608.26067](http://arxiv.org/abs/2608.26067)|null|
+|**2026-08-26**|**$R^3$ : Training Robots to Reason in Natural Language via Reinforcement Learning**|Unconfirmed|[2608.26053](http://arxiv.org/abs/2608.26053)|null|
+|**2026-08-26**|**Imitation Learning for Connection-Tableau Construction**|Unconfirmed|[2608.26009](http://arxiv.org/abs/2608.26009)|**[link](https://github.com/fredrrom/connections)**|
+|**2026-08-26**|**One Symptom, Three Levers: A Critical Review of On-Policy Self-Distillation**|Unconfirmed|[2608.25936](http://arxiv.org/abs/2608.25936)|null|
+|**2026-08-26**|**VISTA: Visually Inferred Spatial ConTact Attention for Contact-Rich Manipulation**|Unconfirmed|[2608.25872](http://arxiv.org/abs/2608.25872)|null|
+|**2026-08-27**|**LM-X: Explainable Action Modeling with Progress, Event, and Uncertainty Prediction for Generalist Robot Manipulation**|Unconfirmed|[2608.25757](http://arxiv.org/abs/2608.25757)|**[link](https://github.com/loongOpen/LoongWu-LM-X-VLA)**|
+|**2026-08-26**|**GaussianDream++: Efficient 3D Gaussian World Modeling for Robotic Manipulation**|Unconfirmed|[2608.25659](http://arxiv.org/abs/2608.25659)|null|
+|**2026-08-26**|**Advantage-Driven Explicit Memory for Social Navigation**|Unconfirmed|[2608.25610](http://arxiv.org/abs/2608.25610)|null|
+|**2026-08-26**|**RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation**|Unconfirmed|[2608.25585](http://arxiv.org/abs/2608.25585)|null|
+|**2026-08-26**|**V-Link: Recovering Lost Visual Representations in Action DiT for Vision-Language-Action Models**|Unconfirmed|[2608.25308](http://arxiv.org/abs/2608.25308)|null|
+|**2026-08-26**|**PointRL: Learning Point-Level Vision-Language Grounding from Verifiable Annotation Evidence**|Unconfirmed|[2608.25299](http://arxiv.org/abs/2608.25299)|null|
+|**2026-08-25**|**Longitudinal Robot Learning from Demonstration with Care Providers in a Home Environment**|Unconfirmed|[2608.25196](http://arxiv.org/abs/2608.25196)|null|
 
 </div>
 
-<p class="page-summary">共 4193 篇 · 第 20 / 84 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 20 / 83 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 

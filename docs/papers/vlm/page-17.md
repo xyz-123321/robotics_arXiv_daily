@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6522 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 17 / 128 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-18.html">18</a>
 <a href="./page-19.html">19</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-18.html" rel="next">下一页</a>
 </nav>
 
@@ -35,31 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-23**|**MEVL-STP: Multi-Encoder and Vision Language Model for Arbitrarily Shaped Scene Text Spotting**|Unconfirmed|[2609.28857](http://arxiv.org/abs/2609.28857)|**[link](https://github.com/doubleblind-afk/MEVL-STP)**|
-|**2026-09-23**|**Looks the Same, Answers Differently: Flip-Direction Steering for Robust Vision-Language Reasoning**|Unconfirmed|[2609.28851](http://arxiv.org/abs/2609.28851)|null|
-|**2026-09-23**|**CinematicVQA: Benchmarking Film-Grammar Reasoning in Large Vision-Language Models**|Unconfirmed|[2609.28813](http://arxiv.org/abs/2609.28813)|null|
-|**2026-09-23**|**AnchorReasoning: A Visual Grounding and Causal Reasoning Dataset in Long-Tail Autonomous Driving Scenarios**|Unconfirmed|[2609.28366](http://arxiv.org/abs/2609.28366)|null|
-|**2026-09-23**|**TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning**|Unconfirmed|[2609.28314](http://arxiv.org/abs/2609.28314)|**[link](https://prpl-group.com/tandem/.)**|
-|**2026-09-23**|**A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing**|Unconfirmed|[2609.28230](http://arxiv.org/abs/2609.28230)|**[link](https://github.com/wokaikaixinxin/ai4rs)**|
-|**2026-09-23**|**VLMs Can Describe, But Not Measure: Object-Centric Scene Understanding for Robotic Manipulation**|Unconfirmed|[2609.28184](http://arxiv.org/abs/2609.28184)|null|
-|**2026-09-23**|**Prompt, Probe, Train, or Annotate? Single-camera sports video understanding in amateur settings**|Unconfirmed|[2609.28049](http://arxiv.org/abs/2609.28049)|null|
-|**2026-09-23**|**FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology**|Unconfirmed|[2609.27710](http://arxiv.org/abs/2609.27710)|null|
-|**2026-09-23**|**Gender Bias in Vision-Language In-Context Learning**|Unconfirmed|[2609.27682](http://arxiv.org/abs/2609.27682)|null|
-|**2026-09-23**|**NV-Reason-CT: 3D Visual Language Model for CT Analysis**|Unconfirmed|[2609.27511](http://arxiv.org/abs/2609.27511)|null|
-|**2026-09-23**|**Beyond Balanced Accuracy: A Resolution and Parity-Controlled Benchmark for Vision-Language and Vision-Only Defect Assessment in UAV Power-Line Inspection**|Unconfirmed|[2609.27457](http://arxiv.org/abs/2609.27457)|null|
-|**2026-09-23**|**What Looks Like a Capability Limit in Vision-Language Models Is a Readout Limit**|Unconfirmed|[2609.27408](http://arxiv.org/abs/2609.27408)|null|
-|**2026-09-23**|**PRISM-VLM: A Multi-Axis Discriminative Benchmark for Compact Vision-Language Models**|Unconfirmed|[2609.27395](http://arxiv.org/abs/2609.27395)|null|
-|**2026-09-23**|**Can Vision-Language Models Analyze Human-Centered Video? Mapping Model Capabilities and Human-AI Collaborative Workflows**|Unconfirmed|[2609.27327](http://arxiv.org/abs/2609.27327)|null|
-|**2026-09-23**|**What Converges in the Platonic Representation Hypothesis? Structure over Geometry**|Unconfirmed|[2609.27252](http://arxiv.org/abs/2609.27252)|null|
-|**2026-09-22**|**Feed the Panel Dimensions, Not Verdicts: Rubric-Decomposed Fusion of Vision-Language Aesthetic Judges**|Unconfirmed|[2609.27110](http://arxiv.org/abs/2609.27110)|null|
-|**2026-09-22**|**Evaluating the Semantic-to-Geometric Gap in Adversarial Defenses Against Vision-Language Model-Based Plagiarism**|Unconfirmed|[2609.26733](http://arxiv.org/abs/2609.26733)|null|
-|**2026-09-22**|**Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding**|Unconfirmed|[2609.26638](http://arxiv.org/abs/2609.26638)|null|
-|**2026-09-22**|**Semantically-Guided Domain Randomization for Industrial Object Detection in Low-Image-Budget Regimes**|Unconfirmed|[2609.26505](http://arxiv.org/abs/2609.26505)|null|
-|**2026-09-22**|**Generalizing Manipulation Skills with a Local Coding Agent**|Unconfirmed|[2609.26499](http://arxiv.org/abs/2609.26499)|null|
-|**2026-09-22**|**SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation**|Unconfirmed|[2609.26408](http://arxiv.org/abs/2609.26408)|null|
-|**2026-09-22**|**Hierarchical Floorplan-Guided Vision-Language Exploration for Embodied Question Answering**|Unconfirmed|[2609.26360](http://arxiv.org/abs/2609.26360)|null|
-|**2026-09-22**|**Towards Systematic Qualification of Vision-Language Models for Automotive Perception Systems**|Unconfirmed|[2609.25945](http://arxiv.org/abs/2609.25945)|null|
-|**2026-09-22**|**Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes**|Unconfirmed|[2609.25841](http://arxiv.org/abs/2609.25841)|null|
 |**2026-09-22**|**Reading Right, Answering Wrong: How Visual Configuration Changes Affect Evidence Use in VLMs**|Unconfirmed|[2609.25770](http://arxiv.org/abs/2609.25770)|null|
 |**2026-09-22**|**SurgGraph: Quantitative Laparoscopic Video Understanding via Geometry-Grounded Scene Graphs**|Unconfirmed|[2609.25651](http://arxiv.org/abs/2609.25651)|null|
 |**2026-09-22**|**Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs**|Unconfirmed|[2609.25635](http://arxiv.org/abs/2609.25635)|**[link](https://github.com/Twilight03/STD)**|
@@ -85,10 +60,35 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**WidgetVA: A Widget-Centric Framework and Benchmark for Agentic Visual Analytics**|Unconfirmed|[2609.24094](http://arxiv.org/abs/2609.24094)|**[link](https://github.com/Hiverwin/widgetva)**|
 |**2026-09-21**|**DocMIDE: Learning Multi-Hop Implicit Derivation in Visually Rich Documents**|Unconfirmed|[2609.24092](http://arxiv.org/abs/2609.24092)|null|
 |**2026-09-21**|**A paired synthetic construction-site image dataset for robust computer vision under adverse conditions**|Unconfirmed|[2609.24075](http://arxiv.org/abs/2609.24075)|null|
+|**2026-09-21**|**All-in-One Multilingual Scene Text Recognition with Script-aware Mixture-of-Experts**|Unconfirmed|[2609.24058](http://arxiv.org/abs/2609.24058)|**[link](https://github.com/YesianRohn/ScriptMoE)**|
+|**2026-09-21**|**RoboTalk: Learning Multi-Robot Communication and Coordination from Multimodal Demonstrations**|Unconfirmed|[2609.23997](http://arxiv.org/abs/2609.23997)|null|
+|**2026-09-20**|**Topology-Informed Visual Prompting For Vision Language Action Policies**|Unconfirmed|[2609.23944](http://arxiv.org/abs/2609.23944)|null|
+|**2026-09-20**|**Which Terrain Is Better? Preference Learning with VLM Prototypes for Off-Road Traversability Ranking**|Unconfirmed|[2609.23673](http://arxiv.org/abs/2609.23673)|null|
+|**2026-09-20**|**Reassessing Global Gradient-Norm Imbalance in BLIP Fine-Tuning Across Physical Domains**|Unconfirmed|[2609.23655](http://arxiv.org/abs/2609.23655)|null|
+|**2026-09-20**|**PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding**|Unconfirmed|[2609.23601](http://arxiv.org/abs/2609.23601)|null|
+|**2026-09-20**|**PETR: Prompt Ensembling with Training-free Routing for Vision-Language Models**|Unconfirmed|[2609.23600](http://arxiv.org/abs/2609.23600)|null|
+|**2026-09-20**|**Elevator-VIGS: Separating Elevator Motion from Robot Motion in Visual-Inertial Gaussian Splatting SLAM**|Unconfirmed|[2609.23491](http://arxiv.org/abs/2609.23491)|null|
+|**2026-09-18**|**MintAct: A Unified Visual Agent for Digital Environments**|Unconfirmed|[2609.22083](http://arxiv.org/abs/2609.22083)|null|
+|**2026-09-18**|**DiaVLo: Diagnosing Behaviours of Vision-Language Models**|Unconfirmed|[2609.22008](http://arxiv.org/abs/2609.22008)|null|
+|**2026-09-18**|**When Should a Failing Robot Ask? Initiating Corrective Human-Robot Dialogue from Audited Sensor Evidence**|Unconfirmed|[2609.21942](http://arxiv.org/abs/2609.21942)|null|
+|**2026-09-18**|**Benchmarking the Explanatory Quality of Open-Weight Vision-Language Models in Face Recognition**|Unconfirmed|[2609.21879](http://arxiv.org/abs/2609.21879)|null|
+|**2026-09-18**|**Touvigation: Embodied Adaptive Object Acquisition for Blind and Low-Vision Users in Unfamiliar Indoor Environments**|Unconfirmed|[2609.21828](http://arxiv.org/abs/2609.21828)|null|
+|**2026-09-18**|**Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation**|Unconfirmed|[2609.21767](http://arxiv.org/abs/2609.21767)|**[link](https://github.com/rapid-vlm/rapid-vlm-rl)**|
+|**2026-09-18**|**Beyond Benchmark Scores: Auditing Medical Vision-Language Models for Chest X-Ray Tuberculosis Screening**|Unconfirmed|[2609.21763](http://arxiv.org/abs/2609.21763)|null|
+|**2026-09-18**|**ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction**|Unconfirmed|[2609.21755](http://arxiv.org/abs/2609.21755)|null|
+|**2026-09-18**|**Configurable Multi-Stage Vision Pipeline for Crop Disease and Pest Diagnosis**|Unconfirmed|[2609.21651](http://arxiv.org/abs/2609.21651)|null|
+|**2026-09-18**|**From Retrieval to Recognition:How Vision--Language Models Become OCR Specialists**|Unconfirmed|[2609.21543](http://arxiv.org/abs/2609.21543)|null|
+|**2026-09-18**|**FORTE: Task-Adaptive Force Capability Optimization for Mobile Manipulators**|Unconfirmed|[2609.21497](http://arxiv.org/abs/2609.21497)|**[link](https://github.com/yeying256/FORTE)**|
+|**2026-09-18**|**A Scene Language Model for Open-Vocabulary Scene Mapping**|Unconfirmed|[2609.21400](http://arxiv.org/abs/2609.21400)|null|
+|**2026-09-18**|**ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation**|Unconfirmed|[2609.21369](http://arxiv.org/abs/2609.21369)|null|
+|**2026-09-18**|**Hiding in Plain Sight: A Diffusion-based Mitigation of Geolocation Privacy Leakage in Vision-Language Models**|Unconfirmed|[2609.21363](http://arxiv.org/abs/2609.21363)|**[link](https://github.com/RachelWolowitz/Hiding_in_plain_sight)**|
+|**2026-09-18**|**VeriFuse: Bounded Vision-Language Arbitration and Reason-Guided Refinement for Cooperative 3D Perception**|Unconfirmed|[2609.21323](http://arxiv.org/abs/2609.21323)|null|
+|**2026-09-18**|**NaViRrator: Robot Navigation from Human-Readable Maps through a Learned Visual Route**|Unconfirmed|[2609.21316](http://arxiv.org/abs/2609.21316)|null|
+|**2026-09-18**|**Beyond Exact Match: Task-Aware GRPO for Cross-Domain PCBA Visual Question Answering**|Unconfirmed|[2609.21276](http://arxiv.org/abs/2609.21276)|null|
 
 </div>
 
-<p class="page-summary">共 6522 篇 · 第 17 / 131 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 17 / 128 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-18.html">18</a>
 <a href="./page-19.html">19</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-18.html" rel="next">下一页</a>
 </nav>
 

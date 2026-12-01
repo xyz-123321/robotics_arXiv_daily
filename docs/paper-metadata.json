@@ -934,7 +934,8 @@
         "Vision Language Action",
         "Vision-Language-Action"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.30179": {
     "title": "Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner",
@@ -6877,7 +6878,8 @@
         "Vision-Language Model",
         "VLM"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.31129": {
     "title": "FATCAT: Fault Injection Attacks Targeting Chip-level Alignment",
@@ -8448,7 +8450,8 @@
       "World Models": [
         "world model"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.28411": {
     "title": "ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play",
@@ -9386,7 +9389,8 @@
       "Data and Evaluation": [
         "dataset"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.26239": {
     "title": "Teaching Vision-Language-Action Models to Stop Safely",
@@ -9645,7 +9649,8 @@
       "Manipulation": [
         "Robotic Manipulation"
       ]
-    }
+    },
+    "content_exclusion": "abstract: repeated driving-domain evidence"
   },
   "2611.25461": {
     "title": "ActMem: From Latent Memory Reasoning to Grounded Robotic Action",
@@ -10133,7 +10138,8 @@
         "dataset",
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "abstract: repeated driving-domain evidence"
   },
   "2611.24585": {
     "title": "SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data",
@@ -15687,7 +15693,8 @@
       "Robot RL": [
         "reinforcement learning"
       ]
-    }
+    },
+    "content_exclusion": "abstract: driving study or evaluation"
   },
   "2611.22994": {
     "title": "Making Future-Predictive Representations Actionable",
@@ -15809,7 +15816,8 @@
       "Robot RL": [
         "reinforcement learning"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.22592": {
     "title": "Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching",
@@ -20759,7 +20767,8 @@
       "Robot RL": [
         "reinforcement learning"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous vehicle"
   },
   "2611.32642": {
     "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
@@ -21019,7 +21028,8 @@
       "Data and Evaluation": [
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.31588": {
     "title": "One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning",
@@ -21192,7 +21202,8 @@
       "Robot RL": [
         "test-time adaptation"
       ]
-    }
+    },
+    "content_exclusion": "title: end to end driving"
   },
   "2611.30636": {
     "title": "ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance",
@@ -21273,7 +21284,8 @@
       "Manipulation": [
         "Imitation Learning"
       ]
-    }
+    },
+    "content_exclusion": "abstract: repeated driving-domain evidence"
   },
   "2611.30265": {
     "title": "SGPC: Safety-Guiding Policy Constraint for Stable Off-Policy Safe Reinforcement Learning",
@@ -21699,7 +21711,8 @@
       "Data and Evaluation": [
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "title: driving"
   },
   "2611.29112": {
     "title": "Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication",
@@ -22376,7 +22389,8 @@
       "Robot RL": [
         "reinforcement learning"
       ]
-    }
+    },
+    "content_exclusion": "abstract: driving benchmark evaluation"
   },
   "2611.24083": {
     "title": "VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning",
@@ -22498,7 +22512,8 @@
       "Manipulation": [
         "Imitation Learning"
       ]
-    }
+    },
+    "content_exclusion": "title: end to end driving"
   },
   "2611.23502": {
     "title": "Learning and Control in Physically Coupled Dynamical Systems",
@@ -27585,7 +27600,8 @@
       "Data and Evaluation": [
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.31919": {
     "title": "DUALingo: A Dual-Hand Instruction-Guided Dataset for Affordance Grounding on 3D Objects",
@@ -27803,7 +27819,8 @@
       "Data and Evaluation": [
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.30171": {
     "title": "Audio-Visual Rearrangement",
@@ -28078,7 +28095,8 @@
         "Vision Language Model",
         "Vision-Language Model"
       ]
-    }
+    },
+    "content_exclusion": "title: end to end driving"
   },
   "2611.26883": {
     "title": "TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?",
@@ -28354,7 +28372,8 @@
       "Data and Evaluation": [
         "benchmark"
       ]
-    }
+    },
+    "content_exclusion": "title: end to end driving"
   },
   "2611.24376": {
     "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
@@ -28380,7 +28399,8 @@
         "VLM",
         "visual grounding"
       ]
-    }
+    },
+    "content_exclusion": "title: autonomous driving"
   },
   "2611.24327": {
     "title": "Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models",
@@ -45074,7 +45094,8 @@
       "Agentic Robotics": [
         "agentic"
       ]
-    }
+    },
+    "content_exclusion": "abstract: driving study or evaluation"
   },
   "2611.34675": {
     "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
@@ -45952,7 +45973,8 @@
         "self-improvement",
         "self-improving"
       ]
-    }
+    },
+    "content_exclusion": "abstract: driving benchmark evaluation"
   },
   "2611.33769": {
     "title": "FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers",
@@ -46595,7 +46617,8 @@
       "VLM": [
         "VLM"
       ]
-    }
+    },
+    "content_exclusion": "title: driving"
   },
   "2611.34485": {
     "title": "SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search",
@@ -46737,7 +46760,8 @@
         "Vision-Language Model",
         "VLM"
       ]
-    }
+    },
+    "content_exclusion": "title: driving"
   },
   "2611.34750": {
     "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
@@ -47640,7 +47664,8 @@
       "Agentic Robotics": [
         "agentic"
       ]
-    }
+    },
+    "content_exclusion": "abstract: repeated driving-domain evidence"
   },
   "2611.36418": {
     "title": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
@@ -47883,7 +47908,8 @@
         "post-training",
         "policy distillation"
       ]
-    }
+    },
+    "content_exclusion": "title: end to end driving"
   },
   "2611.37854": {
     "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
@@ -49265,7 +49291,8 @@
       "Robot RL": [
         "reinforcement learning"
       ]
-    }
+    },
+    "content_exclusion": "title: driving"
   },
   "2611.37831": {
     "title": "Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning",
@@ -49926,7 +49953,8 @@
         "Vision-Language Model",
         "VLM"
       ]
-    }
+    },
+    "content_exclusion": "abstract: driving benchmark evaluation"
   },
   "2611.35119": {
     "title": "Metric 4D Modeling for Embodied Perception",
@@ -50848,7 +50876,8 @@
         "Vision-Language-Action",
         "VLA"
       ]
-    }
+    },
+    "content_exclusion": "title: agentic driving"
   },
   "2611.38281": {
     "title": "Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions",
@@ -50957,7 +50986,8 @@
         "Vision Language Model",
         "Vision-Language Model"
       ]
-    }
+    },
+    "content_exclusion": "title: automated driving"
   },
   "2611.38170": {
     "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",

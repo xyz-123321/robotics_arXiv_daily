@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4193 篇 · 第 23 / 84 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 23 / 83 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-24.html">24</a>
 <a href="./page-25.html">25</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-24.html" rel="next">下一页</a>
 </nav>
 
@@ -35,27 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-08-15**|**Max-Q Selective Imitation for Human-in-the-Loop Online Robot Learning**|Unconfirmed|[2608.15088](http://arxiv.org/abs/2608.15088)|null|
-|**2026-08-14**|**Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation**|Unconfirmed|[2608.14379](http://arxiv.org/abs/2608.14379)|null|
-|**2026-08-14**|**PILOT: Privileged Imitation Learning for End-to-End Motion Planning of Autonomous UAVs under Partial Observability**|Unconfirmed|[2608.14082](http://arxiv.org/abs/2608.14082)|null|
-|**2026-08-14**|**FlatLab: A Unified Methodology Framework and Simulation-Based Benchmark for Robotic Manipulation of Flat Objects**|Unconfirmed|[2608.14049](http://arxiv.org/abs/2608.14049)|null|
-|**2026-08-13**|**hint $^2$ : Hierarchical World Models for Inference-Time Temporal Logic Guidance**|Unconfirmed|[2608.13678](http://arxiv.org/abs/2608.13678)|**[link](https://anonymous-hint2.github.io/)**|
-|**2026-08-13**|**DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation**|Unconfirmed|[2608.13489](http://arxiv.org/abs/2608.13489)|**[link](https://github.com/AMAP-ML/DreamX-Phi)**|
-|**2026-08-13**|**Predictive Relative-Velocity Steering for Safe Robotic Manipulator Teleoperation in Dynamic Environments**|Unconfirmed|[2608.13284](http://arxiv.org/abs/2608.13284)|null|
-|**2026-08-13**|**S2-HWM: Sparse Event-Structured Hierarchical World Model for Long-Horizon Surgical Robot Manipulation**|Unconfirmed|[2608.13103](http://arxiv.org/abs/2608.13103)|null|
-|**2026-08-13**|**H2R-Bench: Benchmarking Human-to-Robot Manipulation Video Generation in World Models**|Unconfirmed|[2608.13049](http://arxiv.org/abs/2608.13049)|null|
-|**2026-08-12**|**RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills**|Unconfirmed|[2608.12416](http://arxiv.org/abs/2608.12416)|null|
-|**2026-08-12**|**Redistribution-based Cost Inference Improves Sparse Safe Offline RL**|Unconfirmed|[2608.12306](http://arxiv.org/abs/2608.12306)|null|
-|**2026-08-12**|**HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing**|Unconfirmed|[2608.12122](http://arxiv.org/abs/2608.12122)|**[link](https://handedit.github.io/)**|
-|**2026-08-12**|**Enhancing Visual Domain Robustness in Behaviour Cloning via Saliency-Guided Augmentation**|Unconfirmed|[2608.11870](http://arxiv.org/abs/2608.11870)|**[link](https://github.com/Zheyu-Zhuang/RoboSaGA)**|
-|**2026-08-12**|**Motion-as-Prompt: Enhancing Motion Reasoning in Multimodal Large Language Models via Motion-Guided Cross-Frame Visual Prompting**|Unconfirmed|[2608.11655](http://arxiv.org/abs/2608.11655)|**[link](https://github.com/SunVictor23/MaP)**|
-|**2026-08-11**|**Adaptation of Generalist Robot Policies with Minimal Data**|Unconfirmed|[2608.11363](http://arxiv.org/abs/2608.11363)|null|
-|**2026-08-11**|**Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning**|Unconfirmed|[2608.11204](http://arxiv.org/abs/2608.11204)|null|
-|**2026-08-11**|**Enabling Scalable Kinesthetic Teaching via Observer-based Hand-guiding with Active Support**|Unconfirmed|[2608.10847](http://arxiv.org/abs/2608.10847)|null|
-|**2026-08-14**|**StageWAM: Joint-Embedding Stage Prediction for World-Action Models in Robot Manipulation**|Unconfirmed|[2608.10780](http://arxiv.org/abs/2608.10780)|null|
-|**2026-08-11**|**Precise Top-Layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks**|Unconfirmed|[2608.10648](http://arxiv.org/abs/2608.10648)|**[link](https://github.com/bhattner143/top-layer-fab-seg)**|
-|**2026-08-11**|**BooST: Bridging Semantics and Motions for Efficient Skill Transfer**|Unconfirmed|[2608.10600](http://arxiv.org/abs/2608.10600)|**[link](https://boost-robots.github.io/)**|
-|**2026-08-13**|**Real-World Cooperative Bimanual Dexterous Grasp of Large Objects from Single-View Observations**|Unconfirmed|[2608.10383](http://arxiv.org/abs/2608.10383)|null|
 |**2026-08-10**|**Chain of Spatial Thoughts: Modality-Agnostic Spatial Grounding for Vision Language Models**|Unconfirmed|[2608.10278](http://arxiv.org/abs/2608.10278)|null|
 |**2026-08-10**|**RynnValue: Scaling Robotic Value Foundation Models with Temporal Distance**|Unconfirmed|[2608.09853](http://arxiv.org/abs/2608.09853)|null|
 |**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|Unconfirmed|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
@@ -85,10 +64,31 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-06**|**VIDP: Variable Impedance Diffusion Policy for Compliant Robot Manipulation from Diverse Demonstrations**|Unconfirmed|[2608.06210](http://arxiv.org/abs/2608.06210)|null|
 |**2026-08-06**|**Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation**|Unconfirmed|[2608.05999](http://arxiv.org/abs/2608.05999)|null|
 |**2026-08-06**|**SkillMemo: Expert-guided Skill Memory Framework for Compositional Embodied Manipulation**|Unconfirmed|[2608.05970](http://arxiv.org/abs/2608.05970)|null|
+|**2026-08-06**|**XEWorld: Can Action-Conditioned World Models Generalize to Unseen Robot Embodiments?**|Unconfirmed|[2608.05799](http://arxiv.org/abs/2608.05799)|null|
+|**2026-08-06**|**In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use**|Unconfirmed|[2608.05738](http://arxiv.org/abs/2608.05738)|null|
+|**2026-08-06**|**SpaceVLA: Spatially Grounded VLA for Robotic Manipulation with User-Authored Grasp and Place Anchors**|Unconfirmed|[2608.05730](http://arxiv.org/abs/2608.05730)|null|
+|**2026-08-06**|**JoyAI-RA 0.5: Scaling Robot Manipulation Learning via Dual Action Alignment**|Unconfirmed|[2608.05674](http://arxiv.org/abs/2608.05674)|**[link](https://joyai-ra-05.github.io/)**|
+|**2026-08-06**|**ARGUS: Aligning Robot Scene Geometry Under Shifting Views with Large 3D Vision Models**|Unconfirmed|[2608.05579](http://arxiv.org/abs/2608.05579)|**[link](https://rsathua.github.io/ARGUS/)**|
+|**2026-08-05**|**World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.05369](http://arxiv.org/abs/2608.05369)|null|
+|**2026-08-05**|**VLAff: Vision-Language-Affordance Model for Unified Actionable Affordances**|Unconfirmed|[2608.05215](http://arxiv.org/abs/2608.05215)|**[link](https://ojh6404.github.io/vlaff/)**|
+|**2026-08-05**|**BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation**|Unconfirmed|[2608.05042](http://arxiv.org/abs/2608.05042)|null|
+|**2026-08-05**|**RORA: Realistic Object Reconstruction with Articulation**|Unconfirmed|[2608.04842](http://arxiv.org/abs/2608.04842)|null|
+|**2026-08-05**|**Differential 6-DOF Pose Estimation with Provable First-Order Immunity to Camera Calibration Errors**|Unconfirmed|[2608.04673](http://arxiv.org/abs/2608.04673)|**[link](https://github.com/zyoungszu/pami2026)**|
+|**2026-08-06**|**MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight**|Unconfirmed|[2608.04657](http://arxiv.org/abs/2608.04657)|null|
+|**2026-08-05**|**Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models**|Unconfirmed|[2608.04404](http://arxiv.org/abs/2608.04404)|null|
+|**2026-08-05**|**CofactVLA: Deconfounding Vision-Language-Action Models via Counterfactual Intervention**|Unconfirmed|[2608.04396](http://arxiv.org/abs/2608.04396)|null|
+|**2026-08-04**|**SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation**|Unconfirmed|[2608.04196](http://arxiv.org/abs/2608.04196)|**[link](https://lin-nie.github.io/SiMDex/)**|
+|**2026-08-04**|**Kitchen Robotic Manipulation utilizing Foundation Models**|Unconfirmed|[2608.04042](http://arxiv.org/abs/2608.04042)|null|
+|**2026-08-04**|**Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent**|Unconfirmed|[2608.03979](http://arxiv.org/abs/2608.03979)|**[link](https://github.com/Osilly/Vision-DeepResearch)**|
+|**2026-08-04**|**Bimanual Manipulation Within an 8 GB Budget: Zero-Copy Sensing and Quantized ACT on an Entry-Level Jetson**|Unconfirmed|[2608.03938](http://arxiv.org/abs/2608.03938)|null|
+|**2026-08-04**|**LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation**|Unconfirmed|[2608.03701](http://arxiv.org/abs/2608.03701)|null|
+|**2026-08-04**|**Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking**|Unconfirmed|[2608.03231](http://arxiv.org/abs/2608.03231)|null|
+|**2026-08-04**|**Accelerating Human-Aware Robot Trajectory Generation via Diffusion and Consistency Distillation**|Unconfirmed|[2608.03159](http://arxiv.org/abs/2608.03159)|null|
+|**2026-08-04**|**DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units**|Unconfirmed|[2608.03127](http://arxiv.org/abs/2608.03127)|null|
 
 </div>
 
-<p class="page-summary">共 4193 篇 · 第 23 / 84 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 23 / 83 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-24.html">24</a>
 <a href="./page-25.html">25</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-24.html" rel="next">下一页</a>
 </nav>
 

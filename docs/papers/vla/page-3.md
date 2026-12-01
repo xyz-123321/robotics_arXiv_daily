@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2547 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2385 篇 · 第 3 / 48 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -25,7 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-51.html">51</a>
+<a href="./page-48.html">48</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
@@ -33,10 +33,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-11-24**|**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**|Unconfirmed|[2611.32233](https://arxiv.org/abs/2611.32233)|null|
-|**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|Unconfirmed|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
-|**2026-11-24**|**KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation**|Unconfirmed|[2611.32081](https://arxiv.org/abs/2611.32081)|null|
-|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Unconfirmed|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
 |**2026-11-24**|**Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models**|Unconfirmed|[2611.31954](https://arxiv.org/abs/2611.31954)|**[link](https://lin0e0.github.io/TauPrune-VLA/)**|
 |**2026-11-24**|**Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning**|Unconfirmed|[2611.31903](https://arxiv.org/abs/2611.31903)|null|
 |**2026-11-24**|**RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments**|Unconfirmed|[2611.31894](https://arxiv.org/abs/2611.31894)|null|
@@ -47,7 +43,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs**|Unconfirmed|[2611.31511](https://arxiv.org/abs/2611.31511)|**[link](https://adrrp.github.io/vla-ood-robustness)**|
 |**2026-11-23**|**Embodied Neuro-symbolic AI: Making Robot Behavior Auditable, Safe, and Scalable**|Unconfirmed|[2611.31488](https://arxiv.org/abs/2611.31488)|null|
 |**2026-11-23**|**Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models**|Unconfirmed|[2611.31452](https://arxiv.org/abs/2611.31452)|null|
-|**2026-11-23**|**Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action**|Unconfirmed|[2611.31240](https://arxiv.org/abs/2611.31240)|**[link](https://cvlab-kaist.github.io/MoOP)**|
 |**2026-11-23**|**FATCAT: Fault Injection Attacks Targeting Chip-level Alignment**|Unconfirmed|[2611.31129](https://arxiv.org/abs/2611.31129)|null|
 |**2026-11-23**|**WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models**|Unconfirmed|[2611.31126](https://arxiv.org/abs/2611.31126)|null|
 |**2026-11-23**|**NoveltyGate: Robots Should Compute What They Haven&#x27;t Seen**|Unconfirmed|[2611.31099](https://arxiv.org/abs/2611.31099)|null|
@@ -62,7 +57,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation**|Unconfirmed|[2611.30516](https://arxiv.org/abs/2611.30516)|null|
 |**2026-11-23**|**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**|Unconfirmed|[2611.30490](https://arxiv.org/abs/2611.30490)|**[link](https://puzhenyuan.github.io/EgoStudy-website)**|
 |**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|Unconfirmed|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
-|**2026-11-23**|**AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving**|Unconfirmed|[2611.30389](https://arxiv.org/abs/2611.30389)|null|
 |**2026-11-23**|**SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation**|Unconfirmed|[2611.30363](https://arxiv.org/abs/2611.30363)|null|
 |**2026-11-23**|**ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models**|Unconfirmed|[2611.30308](https://arxiv.org/abs/2611.30308)|null|
 |**2026-11-23**|**Beyond Which: Where, How, and When in Vision-Language-Action Models**|Unconfirmed|[2611.30291](https://arxiv.org/abs/2611.30291)|null|
@@ -83,10 +77,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Unconfirmed|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
 |**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Unconfirmed|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
 |**2026-11-22**|**A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration**|Unconfirmed|[2611.29279](https://arxiv.org/abs/2611.29279)|null|
+|**2026-11-22**|**$ζ_0$ : A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control**|Unconfirmed|[2611.29277](https://arxiv.org/abs/2611.29277)|**[link](https://github.com/chenyizhi123/Zeta0)**|
+|**2026-11-22**|**InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning**|Unconfirmed|[2611.29230](https://arxiv.org/abs/2611.29230)|null|
+|**2026-11-21**|**JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models**|Unconfirmed|[2611.29096](https://arxiv.org/abs/2611.29096)|null|
+|**2026-11-21**|**NAT: Scaling Causal Neural Action Tokenizers Across Embodiments**|Unconfirmed|[2611.28873](https://arxiv.org/abs/2611.28873)|null|
+|**2026-11-21**|**KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics**|Unconfirmed|[2611.28871](https://arxiv.org/abs/2611.28871)|null|
+|**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|Unconfirmed|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
 
 </div>
 
-<p class="page-summary">共 2547 篇 · 第 3 / 51 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2385 篇 · 第 3 / 48 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -96,7 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-51.html">51</a>
+<a href="./page-48.html">48</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 

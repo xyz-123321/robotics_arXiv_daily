@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4193 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 27 / 83 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 
@@ -35,29 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-07-14**|**Deployable Human Preference Alignment in Robotics: Learning Representative Rewards from Diverse Human Preferences**|Unconfirmed|[2607.12466](http://arxiv.org/abs/2607.12466)|null|
-|**2026-07-14**|**VistaVLA: Geometry- and Semantic-Aware 3D Gaussian-Grounded VLA for Robotic Manipulation**|Unconfirmed|[2607.12356](http://arxiv.org/abs/2607.12356)|null|
-|**2026-07-14**|**Reducing Temporal Redundancy for Efficient Vision-Language-Action Inference**|Unconfirmed|[2607.12287](http://arxiv.org/abs/2607.12287)|null|
-|**2026-07-13**|**More than a Manipulator: Planning Propellant-Free Attitude Maneuvers for Free-Floating Spacecraft**|Unconfirmed|[2607.12130](http://arxiv.org/abs/2607.12130)|null|
-|**2026-07-13**|**Mixture of Frames Policy: Multi-Frame Action Denoising for Bimanual Mobile Manipulation**|Unconfirmed|[2607.11884](http://arxiv.org/abs/2607.11884)|null|
-|**2026-07-13**|**Trajectory Planning and Certification for 3-DOF Robot Manipulators Using Real Quantifier Elimination Based on Comprehensive Gröbner Systems**|Unconfirmed|[2607.11657](http://arxiv.org/abs/2607.11657)|null|
-|**2026-07-13**|**EDAR: Learning Environment-Dependent Action Representations for Robotic Manipulation**|Unconfirmed|[2607.11427](http://arxiv.org/abs/2607.11427)|null|
-|**2026-07-13**|**Towards Predictive, Aligned, and Scalable Robot Learning**|Unconfirmed|[2607.11270](http://arxiv.org/abs/2607.11270)|null|
-|**2026-07-13**|**Pix2Act: Image-Space Manipulation Policies with Equivariant Augmentation**|Unconfirmed|[2607.11167](http://arxiv.org/abs/2607.11167)|**[link](https://haojhuang.github.io/pix2act_page/)**|
-|**2026-07-13**|**VIA: Visual Interface Agent for Robot Control**|Unconfirmed|[2607.11119](http://arxiv.org/abs/2607.11119)|null|
-|**2026-07-13**|**SegDiff: Segmented Trajectory Diffusion for Consistent and Adaptive Robot Manipulation**|Unconfirmed|[2607.11027](http://arxiv.org/abs/2607.11027)|null|
-|**2026-07-12**|**A Single Diffusion-Policy Controller for Multi-Task Block Pushing with Zero-Shot Sim-to-Real Transfer**|Unconfirmed|[2607.10892](http://arxiv.org/abs/2607.10892)|null|
-|**2026-07-12**|**Action Map Policy: Learning 3D Closed-loop Manipulation via Pixel Classification**|Unconfirmed|[2607.10706](http://arxiv.org/abs/2607.10706)|**[link](https://haojhuang.github.io/amp_page/)**|
-|**2026-07-12**|**Dual-Process Atomic Skill Learning: Decoupling Semantic Reasoning and Real-Time Control**|Unconfirmed|[2607.10625](http://arxiv.org/abs/2607.10625)|**[link](https://github.com/Hatakekaka/DASL)**|
-|**2026-07-11**|**SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation**|Unconfirmed|[2607.10504](http://arxiv.org/abs/2607.10504)|**[link](https://github.com/tanvirnwu/SUREFlow)**|
-|**2026-07-11**|**Large Language Model Enhanced Differentiable Trajectory Planning for IoT-Enabled Autonomous Driving**|Unconfirmed|[2607.10438](http://arxiv.org/abs/2607.10438)|null|
-|**2026-07-11**|**VINE: Taming Generative Control Policies for Reinforcement Learning**|Unconfirmed|[2607.10369](http://arxiv.org/abs/2607.10369)|null|
-|**2026-07-11**|**Source-Lifted Flow Matching for Intervenable Multimodal Imitation**|Unconfirmed|[2607.10206](http://arxiv.org/abs/2607.10206)|null|
-|**2026-07-11**|**On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation**|Unconfirmed|[2607.10172](http://arxiv.org/abs/2607.10172)|null|
-|**2026-07-11**|**TAC-LOCO: Unified Whole-Body Control for Quadrupedal TACtile-Informed LOCO-Manipulation**|Unconfirmed|[2607.10132](http://arxiv.org/abs/2607.10132)|null|
-|**2026-07-10**|**Robo-ValueRL: Reliable Value Estimation for Offline-to-Online Reinforcement Learning**|Unconfirmed|[2607.09866](http://arxiv.org/abs/2607.09866)|**[link](https://gewu-lab.github.io/Robo-ValueRL/)**|
-|**2026-07-10**|**B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations**|Unconfirmed|[2607.09648](http://arxiv.org/abs/2607.09648)|null|
-|**2026-07-10**|**One-Shot Multimodal Learning from Demonstration with Force-Constrained Elastic Maps**|Unconfirmed|[2607.09515](http://arxiv.org/abs/2607.09515)|null|
 |**2026-07-10**|**PhysV2A: Reachability-Gated and Semantic-Mask-Constrained Feasibility Completion for Video-to-Robot Manipulation**|Unconfirmed|[2607.09365](http://arxiv.org/abs/2607.09365)|null|
 |**2026-07-10**|**Risk-Aware General-Utility Markov Decision Processes**|Unconfirmed|[2607.09298](http://arxiv.org/abs/2607.09298)|null|
 |**2026-07-10**|**GenVid2Robot: From Video Generation to Robot Manipulation via Rigid-Geometric Consistency**|Unconfirmed|[2607.09191](http://arxiv.org/abs/2607.09191)|null|
@@ -67,7 +44,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-09**|**SkillPlug: Unsupervised Skill Mining for Few-Shot Adaptation in Robotic Manipulation**|Unconfirmed|[2607.08354](http://arxiv.org/abs/2607.08354)|null|
 |**2026-07-09**|**AnyDexRT: Calibration-Free Dexterous Hand Retargeting with Few-Shot Human Guidance**|Unconfirmed|[2607.08341](http://arxiv.org/abs/2607.08341)|null|
 |**2026-07-08**|**Feedback Manipulation Regularization: Enabling Offline Agent Alignment for Imitation Learning**|Unconfirmed|[2607.07859](http://arxiv.org/abs/2607.07859)|null|
-|**2026-07-08**|**Shift & Drift: A Zero-Shot Benchmark for Generalizable and Robust Autonomous Driving Motion Planning**|Unconfirmed|[2607.07844](http://arxiv.org/abs/2607.07844)|null|
 |**2026-07-08**|**Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2607.07608](http://arxiv.org/abs/2607.07608)|**[link](https://github.com/quhongyu/LaMem-VLA)**|
 |**2026-07-08**|**Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting**|Unconfirmed|[2607.07491](http://arxiv.org/abs/2607.07491)|null|
 |**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|Unconfirmed|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
@@ -85,10 +61,34 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-07**|**SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models**|Unconfirmed|[2607.06442](http://arxiv.org/abs/2607.06442)|**[link](https://github.com/ChangtiWu/SIEVE}{SIEVE})**|
 |**2026-07-07**|**Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement**|Unconfirmed|[2607.06370](http://arxiv.org/abs/2607.06370)|null|
 |**2026-07-07**|**OrchardBench: A Physically-Grounded, GPU-Parallel Apple-Orchard Simulation Benchmark for Agricultural Robotics**|Unconfirmed|[2607.06337](http://arxiv.org/abs/2607.06337)|null|
+|**2026-07-07**|**LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation**|Unconfirmed|[2607.06323](http://arxiv.org/abs/2607.06323)|null|
+|**2026-07-06**|**Dynamic Evaluation of Classical and Control-Aware Optimal Trajectory Planning in Robot Manipulators**|Unconfirmed|[2607.05544](http://arxiv.org/abs/2607.05544)|null|
+|**2026-07-06**|**Learning 4D Geometric Priors for Inference-Efficient World Action Models**|Unconfirmed|[2607.05468](http://arxiv.org/abs/2607.05468)|null|
+|**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|Unconfirmed|[2607.05390](http://arxiv.org/abs/2607.05390)|null|
+|**2026-07-06**|**InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization**|Unconfirmed|[2607.04988](http://arxiv.org/abs/2607.04988)|**[link](https://internrobotics.github.io/internvla-a15.github.io/)**|
+|**2026-07-06**|**DSWAM: A Dual-System World Action Foundation Model for Fine-Grained Robot Manipulation**|Unconfirmed|[2607.04927](http://arxiv.org/abs/2607.04927)|null|
+|**2026-07-06**|**CAC-VLA: Context-Gated Action Conditioning for Vision-Language-Action Models**|Unconfirmed|[2607.04816](http://arxiv.org/abs/2607.04816)|null|
+|**2026-07-06**|**Spatial Attention: Adapting Execution Horizons for Diffusion Policies via Observation Sensitivity**|Unconfirmed|[2607.04739](http://arxiv.org/abs/2607.04739)|null|
+|**2026-07-06**|**Geometry-Aware Motion Latents for Learning Robust Manipulation Policies**|Unconfirmed|[2607.04714](http://arxiv.org/abs/2607.04714)|null|
+|**2026-07-06**|**KAM-WM: Kinematic Affordance Maps from Latent World Models for Robot Manipulation**|Unconfirmed|[2607.04652](http://arxiv.org/abs/2607.04652)|null|
+|**2026-07-06**|**SILO: Simulation-in-the-Loop Sim-to-Real Transfer for Multi-Stage Cable Routing**|Unconfirmed|[2607.04616](http://arxiv.org/abs/2607.04616)|**[link](https://silo-cable-routing.github.io/)**|
+|**2026-07-06**|**Simple-to-Complex Structured Demonstrations for Vision-Language-Action Learning**|Unconfirmed|[2607.04591](http://arxiv.org/abs/2607.04591)|null|
+|**2026-07-07**|**RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies**|Unconfirmed|[2607.04434](http://arxiv.org/abs/2607.04434)|**[link](https://robodojo-benchmark.com/)**|
+|**2026-07-05**|**Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling**|Unconfirmed|[2607.04409](http://arxiv.org/abs/2607.04409)|null|
+|**2026-07-05**|**HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models**|Unconfirmed|[2607.04265](http://arxiv.org/abs/2607.04265)|**[link](https://github.com/YeanRoot/HALO-WA)**|
+|**2026-07-05**|**SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects**|Unconfirmed|[2607.04234](http://arxiv.org/abs/2607.04234)|null|
+|**2026-07-05**|**XS-VLA: Coupling Coarse-grained Spatial Distillation with Latent Flow Matching for Lightweight Robotic Control**|Unconfirmed|[2607.04171](http://arxiv.org/abs/2607.04171)|**[link](https://999tom.github.io/xs-vla/)**|
+|**2026-07-05**|**ACE: Agentic Control for Embodied Manipulation via Zero-shot Workflow Reasoning**|Unconfirmed|[2607.04162](http://arxiv.org/abs/2607.04162)|null|
+|**2026-07-04**|**Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control**|Unconfirmed|[2607.03964](http://arxiv.org/abs/2607.03964)|null|
+|**2026-07-04**|**WSA $_1$ : a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control**|Unconfirmed|[2607.03941](http://arxiv.org/abs/2607.03941)|null|
+|**2026-07-04**|**Occluding the Solution Space: Planner-Agnostic Adversarial Attacks on Tolerance-Aware Manipulation**|Unconfirmed|[2607.03758](http://arxiv.org/abs/2607.03758)|null|
+|**2026-07-04**|**CoRE-VLA: Towards Scalable and Robust Vision-Language-Action Modeling via Conditional Routing of Experts**|Unconfirmed|[2607.03693](http://arxiv.org/abs/2607.03693)|null|
+|**2026-07-03**|**ROBOCYCLE: Autonomous Dual-Arm Robotic Manipulation and Coordination for Recycling Applications**|Unconfirmed|[2607.03616](http://arxiv.org/abs/2607.03616)|null|
+|**2026-07-03**|**Cross-Embodiment Robot Manipulation via a Unified Hand Action Space**|Unconfirmed|[2607.03570](http://arxiv.org/abs/2607.03570)|null|
 
 </div>
 
-<p class="page-summary">共 4193 篇 · 第 27 / 84 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 27 / 83 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 

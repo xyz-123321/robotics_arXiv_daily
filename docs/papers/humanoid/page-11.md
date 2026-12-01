@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 871 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,7 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-02-23**|**Humanoid Hanoi: Investigating Shared Whole-Body Control for Skill-Based Box Rearrangement**|Unconfirmed|[2602.13850](http://arxiv.org/abs/2602.13850)|**[link](https://osudrl.github.io/Humanoid_Hanoi/)**|
 |**2026-02-22**|**Impact-Robust Posture Optimization for Aerial Manipulation**|Unconfirmed|[2602.13762](http://arxiv.org/abs/2602.13762)|null|
 |**2026-02-14**|**A Kung Fu Athlete Bot That Can Do It All Day: Highly Dynamic, Balance-Challenging Motion Dataset and Autonomous Fall-Resilient Tracking**|Unconfirmed|[2602.13656](http://arxiv.org/abs/2602.13656)|null|
 |**2026-02-12**|**General Humanoid Whole-Body Control via Pretraining and Fast Adaptation**|Unconfirmed|[2602.11929](http://arxiv.org/abs/2602.11929)|null|
@@ -66,7 +65,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-30**|**ZEST: Zero-shot Embodied Skill Transfer for Athletic Robot Control**|Unconfirmed|[2602.00401](http://arxiv.org/abs/2602.00401)|null|
 |**2026-01-30**|**Robust and Generalized Humanoid Motion Tracking**|Unconfirmed|[2601.23080](http://arxiv.org/abs/2601.23080)|null|
 |**2026-01-30**|**RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing**|Unconfirmed|[2601.22517](http://arxiv.org/abs/2601.22517)|null|
-|**2026-01-26**|**HumanoidTurk: Expanding VR Haptics with Humanoids for Driving Simulations**|Unconfirmed|[2601.18975](http://arxiv.org/abs/2601.18975)|null|
 |**2026-01-26**|**Fauna Sprout: A lightweight, approachable, developer-ready humanoid robot**|Unconfirmed|[2601.18963](http://arxiv.org/abs/2601.18963)|null|
 |**2026-01-24**|**MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions**|Unconfirmed|[2601.17507](http://arxiv.org/abs/2601.17507)|null|
 |**2026-01-24**|**PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes**|Unconfirmed|[2601.17440](http://arxiv.org/abs/2601.17440)|null|
@@ -85,10 +83,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-12**|**AdaMorph: Unified Motion Retargeting via Embodiment-Aware Adaptive Transformers**|Unconfirmed|[2601.07284](http://arxiv.org/abs/2601.07284)|null|
 |**2026-01-11**|**RSLCPP -- Deterministic Simulations Using ROS 2**|Unconfirmed|[2601.07052](http://arxiv.org/abs/2601.07052)|**[link](https://github.com/TUMFTM/rslcpp)**|
 |**2026-01-09**|**Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds**|Unconfirmed|[2601.06286](http://arxiv.org/abs/2601.06286)|null|
+|**2026-01-08**|**SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot via Roller Skate Swizzles**|Unconfirmed|[2601.04948](http://arxiv.org/abs/2601.04948)|null|
+|**2026-01-07**|**Locomotion Beyond Feet**|Unconfirmed|[2601.03607](http://arxiv.org/abs/2601.03607)|**[link](https://locomotion-beyond-feet.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 871 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

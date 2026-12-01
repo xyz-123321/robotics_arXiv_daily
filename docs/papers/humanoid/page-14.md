@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 871 篇 · 第 14 / 18 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 14 / 18 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,8 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-10-07**|**A Co-Design Framework for Energy-Aware Monoped Jumping with Detailed Actuator Modeling**|Unconfirmed|[2510.05923](http://arxiv.org/abs/2510.05923)|null|
-|**2025-10-06**|**Walking, Rolling, and Beyond: First-Principles and RL Locomotion on a TARS-Inspired Robot**|Unconfirmed|[2510.05001](http://arxiv.org/abs/2510.05001)|null|
 |**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|Unconfirmed|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
 |**2025-10-03**|**LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy**|Unconfirmed|[2510.03529](http://arxiv.org/abs/2510.03529)|null|
 |**2025-10-03**|**Embracing Evolution: A Call for Body-Control Co-Design in Embodied Humanoid Robot**|Unconfirmed|[2510.03081](http://arxiv.org/abs/2510.03081)|null|
@@ -85,10 +83,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-08**|**Hierarchical Reduced-Order Model Predictive Control for Robust Locomotion on Humanoid Robots**|Unconfirmed|[2509.04722](http://arxiv.org/abs/2509.04722)|null|
 |**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
 |**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
+|**2025-09-04**|**HITTER: A HumanoId Table TEnnis Robot via Hierarchical Planning and Learning**|Unconfirmed|[2508.21043](http://arxiv.org/abs/2508.21043)|null|
+|**2025-09-16**|**Traversing the Narrow Path: A Two-Stage Reinforcement Learning Framework for Humanoid Beam Walking**|Unconfirmed|[2508.20661](http://arxiv.org/abs/2508.20661)|**[link](https://huangtc233.github.io/Traversing-the-Narrow-Path/)**|
 
 </div>
 
-<p class="page-summary">共 871 篇 · 第 14 / 18 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 14 / 18 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

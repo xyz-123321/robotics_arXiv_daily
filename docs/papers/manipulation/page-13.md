@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4193 篇 · 第 13 / 84 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 13 / 83 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 
@@ -35,16 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-06**|**Reactive Exploration of Unknown Environments for Redundant Robots using Virtual Model Control**|Unconfirmed|[2610.08110](http://arxiv.org/abs/2610.08110)|null|
-|**2026-10-06**|**Reactive Task-Oriented Robot-Human Handovers via Generative Hypothesis Selection**|Unconfirmed|[2610.08003](http://arxiv.org/abs/2610.08003)|null|
-|**2026-10-06**|**IronMan: Information-Constrained Video-Action Learning for Robot Manipulation**|Unconfirmed|[2610.07961](http://arxiv.org/abs/2610.07961)|null|
-|**2026-10-06**|**Commit While Futures Agree: Consequence-Aware Adaptive Action Chunking for Robot Manipulation**|Unconfirmed|[2610.07949](http://arxiv.org/abs/2610.07949)|null|
-|**2026-10-06**|**PACE: Stage-Consistent Long-Horizon Robot Manipulation via Progress-Aligned Context for Execution**|Unconfirmed|[2610.07917](http://arxiv.org/abs/2610.07917)|null|
-|**2026-10-06**|**ExoBridge: Learning a Bare Hand to Hand-Worn Exoskeleton Mapping through Human Limb Coupling**|Unconfirmed|[2610.07692](http://arxiv.org/abs/2610.07692)|null|
-|**2026-10-06**|**BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation**|Unconfirmed|[2610.07594](http://arxiv.org/abs/2610.07594)|**[link](https://github.com/swirl-uk/BiGym2)**|
-|**2026-10-05**|**Task-Space Imitation Guidance for Efficient Reinforcement Learning**|Unconfirmed|[2610.07527](http://arxiv.org/abs/2610.07527)|null|
-|**2026-10-05**|**SharedKV-BT: Node-Local Typed Decisions for Behavior-Tree Agents**|Unconfirmed|[2610.07327](http://arxiv.org/abs/2610.07327)|null|
-|**2026-10-05**|**RoboCap: A New Platform for Egocentric Robot Learning**|Unconfirmed|[2610.07217](http://arxiv.org/abs/2610.07217)|null|
 |**2026-10-05**|**Interleaved Projected Gradient Descent for Safe Imitation Learning**|Unconfirmed|[2610.07167](http://arxiv.org/abs/2610.07167)|null|
 |**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
 |**2026-10-05**|**Talk Like You: Imitating How You Speak in Real-Time Talking Head Generation**|Unconfirmed|[2610.06658](http://arxiv.org/abs/2610.06658)|**[link](https://bq-wang0511.github.io/TalkLikeYou/)**|
@@ -85,10 +75,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-01**|**TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models**|Unconfirmed|[2610.00899](http://arxiv.org/abs/2610.00899)|**[link](https://kskshr.github.io/toast/)**|
 |**2026-09-30**|**DITTO-X: Forward and Reverse Teleoperation for Dexterous Manipulation and Human Intervention**|Unconfirmed|[2610.00781](http://arxiv.org/abs/2610.00781)|null|
 |**2026-09-30**|**TacDyn-WAM: Learning Implicit Tactile Dynamics in a Heterogeneous Visuo-Tactile World Action Model**|Unconfirmed|[2610.00638](http://arxiv.org/abs/2610.00638)|null|
+|**2026-09-30**|**Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation**|Unconfirmed|[2610.00575](http://arxiv.org/abs/2610.00575)|null|
+|**2026-09-30**|**Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?**|Unconfirmed|[2609.40341](http://arxiv.org/abs/2609.40341)|null|
+|**2026-09-30**|**STARS: From Spatiotemporal Dynamics to Social Representations in Human-Robot Interaction**|Unconfirmed|[2609.40245](http://arxiv.org/abs/2609.40245)|**[link](https://larg.github.io/stars/)**|
+|**2026-09-30**|**Tactile Curiosity Drives Robot Interaction**|Unconfirmed|[2609.40134](http://arxiv.org/abs/2609.40134)|**[link](https://go.klem.nz/tacex)**|
+|**2026-09-30**|**Identifiable Decomposition of Submovements in Human Hand Trajectories**|Unconfirmed|[2609.40012](http://arxiv.org/abs/2609.40012)|null|
+|**2026-09-30**|**Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models**|Unconfirmed|[2609.39820](http://arxiv.org/abs/2609.39820)|null|
+|**2026-09-30**|**Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model**|Unconfirmed|[2609.39794](http://arxiv.org/abs/2609.39794)|null|
+|**2026-09-30**|**RoboCoach: World Models as Active Coaches for Compositional Robot Skills**|Unconfirmed|[2609.39685](http://arxiv.org/abs/2609.39685)|**[link](https://robocoach-ai.github.io/)**|
+|**2026-09-30**|**GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives**|Unconfirmed|[2609.39601](http://arxiv.org/abs/2609.39601)|**[link](https://groundingpi.github.io/)**|
+|**2026-09-30**|**Spike-driven Vision-Language-Action Model**|Unconfirmed|[2609.39514](http://arxiv.org/abs/2609.39514)|null|
 
 </div>
 
-<p class="page-summary">共 4193 篇 · 第 13 / 84 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 13 / 83 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 

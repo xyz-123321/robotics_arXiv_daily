@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4193 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 30 / 83 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 
@@ -35,33 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-06-25**|**RelAfford6D: Relational 6D Affordance Graphs for Constraint-Driven Robotic Manipulation**|Unconfirmed|[2606.27036](http://arxiv.org/abs/2606.27036)|null|
-|**2026-06-25**|**Ordinal Neural Collapse as a Representation Prior for Visual Navigation**|Unconfirmed|[2606.26839](http://arxiv.org/abs/2606.26839)|null|
-|**2026-06-25**|**Improving Vision-Language-Action Model Fine-Tuning with Structured Stage and Keyframe Supervision**|Unconfirmed|[2606.26801](http://arxiv.org/abs/2606.26801)|null|
-|**2026-06-25**|**SSI-Policy: Learning Structured Scene Interfaces for Vision-Language Robotic Manipulation**|Unconfirmed|[2606.26800](http://arxiv.org/abs/2606.26800)|null|
-|**2026-06-24**|**WatchAct: A Benchmark for Behavior-Grounded Robot Manipulation**|Unconfirmed|[2606.26443](http://arxiv.org/abs/2606.26443)|null|
-|**2026-06-24**|**Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?**|Unconfirmed|[2606.26428](http://arxiv.org/abs/2606.26428)|**[link](https://play2perfect.github.io)**|
-|**2026-06-24**|**MPC-Injection: Biasing Off-Policy Locomotion RL Toward Controller-Induced Behavior Basins**|Unconfirmed|[2606.26392](http://arxiv.org/abs/2606.26392)|null|
-|**2026-06-24**|**Scaling Nonlinear Optimization: Many Problems One GPU**|Unconfirmed|[2606.26341](http://arxiv.org/abs/2606.26341)|**[link](https://github.com/johnviljoen/jaxipm)**|
-|**2026-06-24**|**NavIsaacLab: Generating Realistic Crowd via Parallel Robot Learning for Benchmarking Human-aware Navigation**|Unconfirmed|[2606.26265](http://arxiv.org/abs/2606.26265)|null|
-|**2026-06-24**|**LiMoDE: Rethinking Lifelong Robot Manipulation from a Mixture-of-Dynamic-Experts Perspective**|Unconfirmed|[2606.26183](http://arxiv.org/abs/2606.26183)|null|
-|**2026-06-24**|**Learning Action Priors for Cross-embodiment Robot Manipulation**|Unconfirmed|[2606.26095](http://arxiv.org/abs/2606.26095)|null|
-|**2026-06-24**|**ForceBand: Learning Forceful Manipulation with sEMG**|Unconfirmed|[2606.26093](http://arxiv.org/abs/2606.26093)|null|
-|**2026-06-25**|**G2DP: Diffusion Planning with Spatio-Temporal Grid Guidance**|Unconfirmed|[2606.26017](http://arxiv.org/abs/2606.26017)|**[link](https://github.com/HangYuu/G2DP)**|
-|**2026-06-24**|**Action ControlNet: A Lightweight Delay-Aware Adapter for Smooth Asynchronous Control in Vision-Language-Action Models**|Unconfirmed|[2606.25985](http://arxiv.org/abs/2606.25985)|null|
-|**2026-06-24**|**DSP-SLAM++: A Unified Framework for Multi-Class, High-Fidelity Object SLAM in the Wild**|Unconfirmed|[2606.25953](http://arxiv.org/abs/2606.25953)|null|
-|**2026-06-24**|**ROAD-VLA: Robust Online Adaptation via Self-Distillation for Vision-Language-Action Models**|Unconfirmed|[2606.25800](http://arxiv.org/abs/2606.25800)|null|
-|**2026-06-24**|**Stage-Aware and Roughness-Constrained Diffusion Policy for Multi-Stage Robotic Polishing**|Unconfirmed|[2606.25754](http://arxiv.org/abs/2606.25754)|null|
-|**2026-06-24**|**WOLF-VLA: Whole-Body Humanoid Optimal Locomotion Framework for Vision-Language-Action Learning**|Unconfirmed|[2606.25591](http://arxiv.org/abs/2606.25591)|null|
-|**2026-06-24**|**AISPO: Enhancing Depth Reliability for Robotic Manipulation of Non-Lambertian Objects via Affine-Invariant Shape Prior**|Unconfirmed|[2606.25503](http://arxiv.org/abs/2606.25503)|null|
-|**2026-06-24**|**Decoupling Semantics and Geometric Grounding: Spatial Visual Prompts for Language-Conditioned Imitation Learning**|Unconfirmed|[2606.25360](http://arxiv.org/abs/2606.25360)|null|
-|**2026-06-23**|**GRAFT: Graph-Based Affordance Transfer via Part Correspondence**|Unconfirmed|[2606.25241](http://arxiv.org/abs/2606.25241)|null|
-|**2026-06-23**|**Spatio-Temporal Retrieval-based Priors for Adaptive Computational Teaching in Driving**|Unconfirmed|[2606.25224](http://arxiv.org/abs/2606.25224)|null|
-|**2026-06-23**|**RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation**|Unconfirmed|[2606.25212](http://arxiv.org/abs/2606.25212)|null|
-|**2026-06-23**|**Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control**|Unconfirmed|[2606.25136](http://arxiv.org/abs/2606.25136)|null|
-|**2026-06-23**|**World Value Models for Robotic Manipulation**|Unconfirmed|[2606.24742](http://arxiv.org/abs/2606.24742)|null|
-|**2026-06-23**|**Beyond Monotonic Progress: Retry-Supervised Value Learning for Robot Imitation**|Unconfirmed|[2606.24633](http://arxiv.org/abs/2606.24633)|null|
-|**2026-06-23**|**Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement**|Unconfirmed|[2606.24552](http://arxiv.org/abs/2606.24552)|null|
 |**2026-06-23**|**G $^3$ VLA: Geometric inductive bias for Vision-Language-Action Models**|Unconfirmed|[2606.24472](http://arxiv.org/abs/2606.24472)|null|
 |**2026-06-23**|**RE4: Transformation-aware Imitation of Object Interactions Using Manipulation Modes**|Unconfirmed|[2606.24403](http://arxiv.org/abs/2606.24403)|null|
 |**2026-06-23**|**An Introduction to Causal Reinforcement Learning**|Unconfirmed|[2606.24160](http://arxiv.org/abs/2606.24160)|null|
@@ -85,10 +58,37 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-21**|**PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models**|Unconfirmed|[2606.22540](http://arxiv.org/abs/2606.22540)|**[link](https://inceptionwang.github.io/PolicyTrim/)**|
 |**2026-06-21**|**ARP: Enhancing Quantized Skill Abstractions via Visual Alignment and Iterative Refinement for Robotic Manipulation**|Unconfirmed|[2606.22480](http://arxiv.org/abs/2606.22480)|null|
 |**2026-06-21**|**Do Rigid-Body Simulators Dream of Soft Robots? Learning Contact-Rich Manipulation for Tendon-Driven Continuum Robots**|Unconfirmed|[2606.22397](http://arxiv.org/abs/2606.22397)|**[link](https://continuumroboticslab.github.io/opencr-mujoco/)**|
+|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|Unconfirmed|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
+|**2026-06-21**|**FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World Manipulation**|Unconfirmed|[2606.22303](http://arxiv.org/abs/2606.22303)|**[link](https://flowdpg.github.io)**|
+|**2026-06-21**|**Any-Body Guard: Universal Safeguarding for Manipulation Policies via Action Masking**|Unconfirmed|[2606.22278](http://arxiv.org/abs/2606.22278)|null|
+|**2026-06-20**|**RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations**|Unconfirmed|[2606.22142](http://arxiv.org/abs/2606.22142)|null|
+|**2026-06-20**|**DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects**|Unconfirmed|[2606.22116](http://arxiv.org/abs/2606.22116)|**[link](https://deformx.github.io/)**|
+|**2026-06-20**|**How Should a Simulation-to-Reality Transfer Budget Be Spent?**|Unconfirmed|[2606.22062](http://arxiv.org/abs/2606.22062)|**[link](https://github.com/YTomar79/sim2real_budget)**|
+|**2026-06-20**|**Provably Efficient Policy-Reward Co-Pretraining for Adversarial Imitation Learning**|Unconfirmed|[2606.22056](http://arxiv.org/abs/2606.22056)|null|
+|**2026-06-20**|**RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation**|Unconfirmed|[2606.22027](http://arxiv.org/abs/2606.22027)|null|
+|**2026-06-20**|**CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation**|Unconfirmed|[2606.21935](http://arxiv.org/abs/2606.21935)|null|
+|**2026-06-19**|**Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models**|Unconfirmed|[2606.21672](http://arxiv.org/abs/2606.21672)|**[link](https://viccccciv.github.io/glam/)**|
+|**2026-06-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Unconfirmed|[2606.21600](http://arxiv.org/abs/2606.21600)|**[link](https://vqactflow.github.io/vqactflow/)**|
+|**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
+|**2026-06-19**|**UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling**|Unconfirmed|[2606.21501](http://arxiv.org/abs/2606.21501)|null|
+|**2026-06-19**|**Robot Self-Improvement via Human-Video Dynamics Models**|Unconfirmed|[2606.21406](http://arxiv.org/abs/2606.21406)|**[link](https://ethz-mrl.github.io/robot-self-improvement-website/)**|
+|**2026-06-19**|**VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models**|Unconfirmed|[2606.21386](http://arxiv.org/abs/2606.21386)|null|
+|**2026-06-19**|**Factor-Aware Mixture-of-Experts with Pretrained Encoder for Combinatorial Generalization**|Unconfirmed|[2606.21100](http://arxiv.org/abs/2606.21100)|null|
+|**2026-06-19**|**MV-WAM: Manifold-Aware World Action Model with Value Augmentation**|Unconfirmed|[2606.21088](http://arxiv.org/abs/2606.21088)|null|
+|**2026-06-18**|**MemoryWAM: Efficient World Action Modeling with Persistent Memory**|Unconfirmed|[2606.20562](http://arxiv.org/abs/2606.20562)|null|
+|**2026-06-18**|**Generating Robot Hands from Human Demonstrations**|Unconfirmed|[2606.20549](http://arxiv.org/abs/2606.20549)|null|
+|**2026-06-18**|**TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation**|Unconfirmed|[2606.20426](http://arxiv.org/abs/2606.20426)|null|
+|**2026-06-18**|**CoLI: A Reproducible Platform for Continuum Robot Learning via Monolithic 3D Printing and Isomorphic Teleoperation**|Unconfirmed|[2606.20389](http://arxiv.org/abs/2606.20389)|null|
+|**2026-06-18**|**Co-VLA: Coordination-Aware Structured Action Modeling for Dual-Arm Vision-Language-Action Systems**|Unconfirmed|[2606.20285](http://arxiv.org/abs/2606.20285)|null|
+|**2026-06-18**|**Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think**|Unconfirmed|[2606.20246](http://arxiv.org/abs/2606.20246)|null|
+|**2026-06-18**|**Frequency-Aware Flow Matching for Continuous and Consistent Robotic Action Generation**|Unconfirmed|[2606.20135](http://arxiv.org/abs/2606.20135)|**[link](https://github.com/gakakulicc/FAFM)**|
+|**2026-06-18**|**EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies**|Unconfirmed|[2606.20092](http://arxiv.org/abs/2606.20092)|null|
+|**2026-06-18**|**VFILC: Accurate Frequency Extrapolations in Imitation Learning via Sampling Frequency ILC**|Unconfirmed|[2606.20056](http://arxiv.org/abs/2606.20056)|null|
+|**2026-06-18**|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|Unconfirmed|[2606.19980](http://arxiv.org/abs/2606.19980)|null|
 
 </div>
 
-<p class="page-summary">共 4193 篇 · 第 30 / 84 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4116 篇 · 第 30 / 83 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-83.html">83</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 

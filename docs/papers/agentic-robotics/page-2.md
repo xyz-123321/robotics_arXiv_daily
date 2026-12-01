@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 198 篇 · 第 2 / 4 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 192 篇 · 第 2 / 4 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -30,15 +30,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-11-23**|**RUIBench: What Makes a Good Robot-Use Interface?**|Unconfirmed|[2611.31115](https://arxiv.org/abs/2611.31115)|**[link](https://showlab.github.io/RUIBench)**|
-|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|Unconfirmed|[2611.31098](https://arxiv.org/abs/2611.31098)|null|
-|**2026-11-23**|**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**|Zhejiang University<br>Stanford University <small>[Source](https://arxiv.org/abs/2611.31053)</small>|[2611.31053](https://arxiv.org/abs/2611.31053)|**[link](https://github.com/xuyicheng-zju/ReWeave)**|
 |**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Unconfirmed|[2611.31022](https://arxiv.org/abs/2611.31022)|null|
 |**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Unconfirmed|[2611.31002](https://arxiv.org/abs/2611.31002)|**[link](https://lab.einsia.ai/robo-universe/)**|
 |**2026-11-23**|**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**|Unconfirmed|[2611.30997](https://arxiv.org/abs/2611.30997)|null|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|Unconfirmed|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
 |**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Unconfirmed|[2611.30777](https://arxiv.org/abs/2611.30777)|**[link](https://miraymen.github.io/avataranyone)**|
-|**2026-11-23**|**AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving**|Unconfirmed|[2611.30389](https://arxiv.org/abs/2611.30389)|null|
 |**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Unconfirmed|[2611.30179](https://arxiv.org/abs/2611.30179)|null|
 |**2026-11-23**|**RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?**|Unconfirmed|[2611.30047](https://arxiv.org/abs/2611.30047)|**[link](https://robolivemem.github.io/)**|
 |**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|Unconfirmed|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
@@ -80,10 +76,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-14**|**NI-ACT: A Neural Intent Interface for Brain-Embodied Manipulation**|Unconfirmed|[2611.19332](https://arxiv.org/abs/2611.19332)|null|
 |**2026-11-14**|**HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains**|Unconfirmed|[2611.19274](https://arxiv.org/abs/2611.19274)|null|
 |**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|Unconfirmed|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
+|**2026-11-14**|**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**|Unconfirmed|[2611.19081](https://arxiv.org/abs/2611.19081)|null|
+|**2026-11-13**|**Training Reasoning Models in Simulation to Natively Use Real Robots**|Unconfirmed|[2611.18562](https://arxiv.org/abs/2611.18562)|null|
+|**2026-11-13**|**From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration**|Unconfirmed|[2611.18484](https://arxiv.org/abs/2611.18484)|null|
+|**2026-11-13**|**Envisioning Agentic Robotics: A New Era of Robotic Systems**|Unconfirmed|[2611.18359](https://arxiv.org/abs/2611.18359)|**[link](https://grid-robotics-official.github.io/agentic-robotics-roadmap)**|
 
 </div>
 
-<p class="page-summary">共 198 篇 · 第 2 / 4 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 192 篇 · 第 2 / 4 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2547 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2385 篇 · 第 48 / 48 页 · 显示 2351–2385 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -24,70 +24,51 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-46.html">46</a>
 <a href="./page-47.html">47</a>
 <span aria-current="page">48</span>
-<a href="./page-49.html">49</a>
-<a href="./page-50.html">50</a>
-<a href="./page-51.html">51</a>
-<a href="./page-49.html" rel="next">下一页</a>
 </nav>
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-08-27**|**Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies**|Unconfirmed|[2508.20072](http://arxiv.org/abs/2508.20072)|null|
-|**2025-08-28**|**Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation**|Unconfirmed|[2508.19958](http://arxiv.org/abs/2508.19958)|**[link](https://long-vla.github.io)**|
-|**2025-08-28**|**Ego-centric Predictive Model Conditioned on Hand Trajectories**|Unconfirmed|[2508.19852](http://arxiv.org/abs/2508.19852)|null|
-|**2025-08-15**|**TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models**|Unconfirmed|[2508.19257](http://arxiv.org/abs/2508.19257)|null|
-|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
-|**2025-08-26**|**FlowVLA: Thinking in Motion with a Visual Chain of Thought**|Unconfirmed|[2508.18269](http://arxiv.org/abs/2508.18269)|null|
-|**2025-09-06**|**4D Visual Pre-training for Robot Learning**|Unconfirmed|[2508.17230](http://arxiv.org/abs/2508.17230)|null|
-|**2025-08-23**|**NinA: Normalizing Flows in Action. Training VLA Models with Normalizing Flows**|Unconfirmed|[2508.16845](http://arxiv.org/abs/2508.16845)|**[link](https://github.com/dunnolab/NinA/)**|
-|**2025-08-22**|**Do What? Teaching Vision-Language-Action Models to Reject the Impossible**|Unconfirmed|[2508.16292](http://arxiv.org/abs/2508.16292)|null|
-|**2025-11-13**|**Survey of Vision-Language-Action Models for Embodied Manipulation**|Unconfirmed|[2508.15201](http://arxiv.org/abs/2508.15201)|null|
-|**2025-08-19**|**CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models**|Unconfirmed|[2508.13446](http://arxiv.org/abs/2508.13446)|null|
-|**2025-08-18**|**Grounding Actions in Camera Space: Observation-Centric Vision-Language-Action Policy**|Unconfirmed|[2508.13103](http://arxiv.org/abs/2508.13103)|null|
-|**2025-09-01**|**Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey**|Unconfirmed|[2508.13073](http://arxiv.org/abs/2508.13073)|**[link](https://github.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation)**|
-|**2025-08-17**|**Improving Pre-Trained Vision-Language-Action Policies with Model-Based Search**|Unconfirmed|[2508.12211](http://arxiv.org/abs/2508.12211)|null|
-|**2025-08-16**|**Toward General Physical Intelligence for Resilient Agile Manufacturing Automation**|Unconfirmed|[2508.11960](http://arxiv.org/abs/2508.11960)|null|
-|**2025-08-14**|**CorrectNav: Self-Correction Flywheel Empowers Vision-Language-Action Navigation Model**|Unconfirmed|[2508.10416](http://arxiv.org/abs/2508.10416)|null|
-|**2025-08-14**|**Large Model Empowered Embodied AI: A Survey on Decision-Making and Embodied Learning**|Unconfirmed|[2508.10399](http://arxiv.org/abs/2508.10399)|null|
-|**2025-08-14**|**ReconVLA: Reconstructive Vision-Language-Action Model as Effective Robot Perceiver**|Unconfirmed|[2508.10333](http://arxiv.org/abs/2508.10333)|null|
-|**2025-08-13**|**GeoVLA: Empowering 3D Representations in Vision-Language-Action Models**|Unconfirmed|[2508.09071](http://arxiv.org/abs/2508.09071)|**[link](https://linsun449.github.io/GeoVLA/)**|
-|**2025-08-12**|**Spatial Traces: Enhancing VLA Models with Spatial-Temporal Understanding**|Unconfirmed|[2508.09032](http://arxiv.org/abs/2508.09032)|null|
-|**2025-08-22**|**OmniVTLA: Vision-Tactile-Language-Action Model with Semantic-Aligned Tactile Sensing**|Unconfirmed|[2508.08706](http://arxiv.org/abs/2508.08706)|**[link](https://readerek.github.io/Objtac.github.io)**|
-|**2025-08-14**|**Reinforcement Learning in Vision: A Survey**|Unconfirmed|[2508.08189](http://arxiv.org/abs/2508.08189)|**[link](https://github.com/weijiawu/Awesome-Visual-Reinforcement-Learning)**|
-|**2025-08-12**|**MolmoAct: Action Reasoning Models that can Reason in Space**|Unconfirmed|[2508.07917](http://arxiv.org/abs/2508.07917)|**[link](https://allenai.org/blog/molmoact)**|
-|**2025-08-13**|**AgentWorld: An Interactive Simulation Platform for Scene Construction and Mobile Robotic Manipulation**|Unconfirmed|[2508.07770](http://arxiv.org/abs/2508.07770)|null|
-|**2025-08-23**|**GraphCoT-VLA: A 3D Spatial-Aware Reasoning Vision-Language-Action Model for Robotic Manipulation with Ambiguous Instructions**|Unconfirmed|[2508.07650](http://arxiv.org/abs/2508.07650)|null|
-|**2025-08-15**|**IRL-VLA: Training an Vision-Language-Action Policy via Reward World Model**|Unconfirmed|[2508.06571](http://arxiv.org/abs/2508.06571)|null|
-|**2025-08-06**|**Static and Plugged: Make Embodied Evaluation Simple**|Unconfirmed|[2508.06553](http://arxiv.org/abs/2508.06553)|null|
-|**2025-08-06**|**A tutorial note on collecting simulated data for vision-language-action models**|Unconfirmed|[2508.06547](http://arxiv.org/abs/2508.06547)|null|
-|**2025-08-07**|**Information-Theoretic Graph Fusion with Vision-Language-Action Model for Policy Reasoning and Dual Robotic Control**|Unconfirmed|[2508.05342](http://arxiv.org/abs/2508.05342)|null|
-|**2025-08-14**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
-|**2025-08-07**|**Learning to See and Act: Task-Aware View Planning for Robotic Manipulation**|Unconfirmed|[2508.05186](http://arxiv.org/abs/2508.05186)|**[link](https://hcplab-sysu.github.io/TAVP)**|
-|**2025-08-06**|**Perceiving and Acting in First-Person: A Dataset and Benchmark for Egocentric Human-Object-Human Interactions**|Unconfirmed|[2508.04681](http://arxiv.org/abs/2508.04681)|**[link](https://liangxuy.github.io/InterVLA/)**|
-|**2025-08-06**|**Following Route Instructions using Large Vision-Language Models: A Comparison between Low-level and Panoramic Action Spaces**|Unconfirmed|[2508.02917](http://arxiv.org/abs/2508.02917)|null|
-|**2025-08-04**|**MonoDream: Monocular Vision-Language Navigation with Panoramic Dreaming**|Unconfirmed|[2508.02549](http://arxiv.org/abs/2508.02549)|null|
-|**2025-08-04**|**CO-RFT: Efficient Fine-Tuning of Vision-Language-Action Models through Chunked Offline Reinforcement Learning**|Unconfirmed|[2508.02219](http://arxiv.org/abs/2508.02219)|null|
-|**2025-08-04**|**FedVLA: Federated Vision-Language-Action Learning with Dual Gating Mixture-of-Experts for Robotic Manipulation**|Unconfirmed|[2508.02190](http://arxiv.org/abs/2508.02190)|null|
-|**2025-08-04**|**RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models**|Unconfirmed|[2508.02062](http://arxiv.org/abs/2508.02062)|null|
-|**2025-07-31**|**XRoboToolkit: A Cross-Platform Framework for Robot Teleoperation**|Unconfirmed|[2508.00097](http://arxiv.org/abs/2508.00097)|**[link](https://github.com/XR-Robotics)**|
-|**2025-07-31**|**villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models**|Unconfirmed|[2507.23682](http://arxiv.org/abs/2507.23682)|**[link](https://aka.ms/villa-x)**|
-|**2025-07-31**|**A Unified Perception-Language-Action Framework for Adaptive Autonomous Driving**|Unconfirmed|[2507.23540](http://arxiv.org/abs/2507.23540)|null|
-|**2025-08-02**|**FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning**|Unconfirmed|[2507.23318](http://arxiv.org/abs/2507.23318)|null|
-|**2025-07-30**|**Spec-VLA: Speculative Decoding for Vision-Language-Action Models with Relaxed Acceptance**|Unconfirmed|[2507.22424](http://arxiv.org/abs/2507.22424)|null|
-|**2025-07-23**|**InstructVLA: Vision-Language-Action Instruction Tuning from Understanding to Manipulation**|Unconfirmed|[2507.17520](http://arxiv.org/abs/2507.17520)|null|
-|**2025-07-23**|**ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents**|Unconfirmed|[2507.17462](http://arxiv.org/abs/2507.17462)|null|
-|**2025-07-23**|**Confidence Calibration in Vision-Language-Action Models**|Unconfirmed|[2507.17383](http://arxiv.org/abs/2507.17383)|null|
-|**2025-07-29**|**VLA-Touch: Enhancing Vision-Language-Action Models with Dual-Level Tactile Feedback**|Unconfirmed|[2507.17294](http://arxiv.org/abs/2507.17294)|**[link](https://github.com/jxbi1010/VLA-Touch}{this)**|
-|**2025-07-22**|**ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning**|Unconfirmed|[2507.16815](http://arxiv.org/abs/2507.16815)|**[link](https://jasper0314-huang.github.io/thinkact-vla/)**|
-|**2025-07-21**|**Being-H0: Vision-Language-Action Pretraining from Large-Scale Human Videos**|Unconfirmed|[2507.15597](http://arxiv.org/abs/2507.15597)|null|
-|**2025-07-22**|**GR-3 Technical Report**|Unconfirmed|[2507.15493](http://arxiv.org/abs/2507.15493)|**[link](https://seed.bytedance.com/GR3/)**|
-|**2025-07-18**|**EdgeVLA: Efficient Vision-Language-Action Models**|Unconfirmed|[2507.14049](http://arxiv.org/abs/2507.14049)|**[link](https://github.com/kscalelabs/evla)**|
+|**2025-05-16**|**Task Reconstruction and Extrapolation for $π_0$ using Text Latent**|Unconfirmed|[2505.03500](http://arxiv.org/abs/2505.03500)|null|
+|**2025-05-06**|**GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data**|Unconfirmed|[2505.03233](http://arxiv.org/abs/2505.03233)|null|
+|**2025-05-04**|**CrayonRobo: Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2505.02166](http://arxiv.org/abs/2505.02166)|null|
+|**2025-05-04**|**Interleave-VLA: Enhancing Robot Manipulation with Interleaved Image-Text Instructions**|Unconfirmed|[2505.02152](http://arxiv.org/abs/2505.02152)|null|
+|**2025-04-28**|**NORA: A Small Open-Sourced Generalist Vision Language Action Model for Embodied Tasks**|Unconfirmed|[2504.19854](http://arxiv.org/abs/2504.19854)|null|
+|**2025-04-22**|**$π_{0.5}$ : a Vision-Language-Action Model with Open-World Generalization**|Unconfirmed|[2504.16054](http://arxiv.org/abs/2504.16054)|null|
+|**2025-04-22**|**Few-Shot Vision-Language Action-Incremental Policy Learning**|Unconfirmed|[2504.15517](http://arxiv.org/abs/2504.15517)|null|
+|**2025-04-18**|**GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents**|Unconfirmed|[2504.10458](http://arxiv.org/abs/2504.10458)|null|
+|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|Unconfirmed|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
+|**2025-04-02**|**Grounding Multimodal LLMs to Embodied Agents that Ask for Help with Reinforcement Learning**|Unconfirmed|[2504.00907](http://arxiv.org/abs/2504.00907)|null|
+|**2025-03-27**|**CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models**|Unconfirmed|[2503.22020](http://arxiv.org/abs/2503.22020)|**[link](https://cot-vla.github.io/)**|
+|**2025-04-14**|**MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation**|Unconfirmed|[2503.20384](http://arxiv.org/abs/2503.20384)|null|
+|**2025-03-25**|**Gemini Robotics: Bringing AI into the Physical World**|Unconfirmed|[2503.20020](http://arxiv.org/abs/2503.20020)|null|
+|**2025-03-25**|**Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy**|Unconfirmed|[2503.19757](http://arxiv.org/abs/2503.19757)|**[link](https://robodita.github.io)**|
+|**2025-03-25**|**DataPlatter: Boosting Robotic Manipulation Generalization with Minimal Costly Data**|Unconfirmed|[2503.19516](http://arxiv.org/abs/2503.19516)|null|
+|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
+|**2025-03-15**|**ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis**|Unconfirmed|[2503.14526](http://arxiv.org/abs/2503.14526)|**[link](https://yuffish.github.io/rebot/)**|
+|**2025-03-17**|**MoManipVLA: Transferring Vision-language-action Models for General Mobile Manipulation**|Unconfirmed|[2503.13446](http://arxiv.org/abs/2503.13446)|**[link](https://gary3410.github.io/momanipVLA/)**|
+|**2025-03-17**|**HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model**|Unconfirmed|[2503.10631](http://arxiv.org/abs/2503.10631)|null|
+|**2025-03-12**|**CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games**|Unconfirmed|[2503.09527](http://arxiv.org/abs/2503.09527)|null|
+|**2025-03-11**|**MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models**|Unconfirmed|[2503.08007](http://arxiv.org/abs/2503.08007)|null|
+|**2025-03-10**|**PointVLA: Injecting the 3D World into Vision-Language-Action Models**|Unconfirmed|[2503.07511](http://arxiv.org/abs/2503.07511)|null|
+|**2025-03-11**|**CLAD: Constrained Latent Action Diffusion for Vision-Language Procedure Planning**|Unconfirmed|[2503.06637](http://arxiv.org/abs/2503.06637)|null|
+|**2025-03-06**|**Refined Policy Distillation: From VLA Generalists to RL Experts**|Unconfirmed|[2503.05833](http://arxiv.org/abs/2503.05833)|null|
+|**2025-03-06**|**VLA Model-Expert Collaboration for Bi-directional Manipulation Learning**|Unconfirmed|[2503.04163](http://arxiv.org/abs/2503.04163)|null|
+|**2025-03-26**|**OTTER: A Vision-Language-Action Model with Text-Aware Visual Feature Extraction**|Unconfirmed|[2503.03734](http://arxiv.org/abs/2503.03734)|null|
+|**2025-03-05**|**SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Safe Reinforcement Learning**|Unconfirmed|[2503.03480](http://arxiv.org/abs/2503.03480)|null|
+|**2025-03-04**|**Accelerating Vision-Language-Action Model Integrated with Action Chunking via Parallel Decoding**|Unconfirmed|[2503.02310](http://arxiv.org/abs/2503.02310)|null|
+|**2025-03-03**|**CognitiveDrone: A VLA Model and Evaluation Benchmark for Real-Time Cognitive Task Solving and Reasoning in UAVs**|Unconfirmed|[2503.01378](http://arxiv.org/abs/2503.01378)|null|
+|**2024-07-23**|**Can VLMs be used on videos for action recognition? LLMs are Visual Reasoning Coordinators**|Unconfirmed|[2407.14834](http://arxiv.org/abs/2407.14834)|null|
+|**2024-03-15**|**3D-VLA: A 3D Vision-Language-Action Generative World Model**|Unconfirmed|[2403.09631](http://arxiv.org/abs/2403.09631)|**[link](https://vis-www.cs.umass.edu/3dvla/)**|
+|**2022-07-19**|**Zero-Shot Temporal Action Detection via Vision-Language Prompting**|Unconfirmed|[2207.08184](http://arxiv.org/abs/2207.08184)|**[link](https://github.com/sauradip/STALE)**|
+|**2022-06-01**|**ADAPT: Vision-Language Navigation with Modality-Aligned Action Prompts**|Unconfirmed|[2205.15509](http://arxiv.org/abs/2205.15509)|null|
+|**2022-08-16**|**A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility**|Unconfirmed|[2202.02312](http://arxiv.org/abs/2202.02312)|null|
+|**2017-04-25**|**An Analysis of Action Recognition Datasets for Language and Vision Tasks**|Unconfirmed|[1704.07129](http://arxiv.org/abs/1704.07129)|null|
 
 </div>
 
-<p class="page-summary">共 2547 篇 · 第 48 / 51 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2385 篇 · 第 48 / 48 页 · 显示 2351–2385 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -96,9 +77,5 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-46.html">46</a>
 <a href="./page-47.html">47</a>
 <span aria-current="page">48</span>
-<a href="./page-49.html">49</a>
-<a href="./page-50.html">50</a>
-<a href="./page-51.html">51</a>
-<a href="./page-49.html" rel="next">下一页</a>
 </nav>
 

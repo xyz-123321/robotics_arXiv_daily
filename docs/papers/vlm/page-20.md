@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6522 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 20 / 128 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 
@@ -35,32 +35,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|Unconfirmed|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
-|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|Unconfirmed|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
-|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Unconfirmed|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
-|**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|Unconfirmed|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
-|**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|Unconfirmed|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
-|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|Unconfirmed|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
-|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|Unconfirmed|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
-|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|Unconfirmed|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
-|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|Unconfirmed|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
-|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|Unconfirmed|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
-|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|Unconfirmed|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
-|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|Unconfirmed|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
-|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Unconfirmed|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
-|**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|Unconfirmed|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
-|**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|Unconfirmed|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
-|**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|Unconfirmed|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
-|**2026-09-10**|**Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2609.11310](http://arxiv.org/abs/2609.11310)|null|
-|**2026-09-10**|**Beyond Benchmarks: Using VLMs to Reveal Systematic Classification Failures Under Real World Conditions**|Unconfirmed|[2609.11126](http://arxiv.org/abs/2609.11126)|null|
-|**2026-09-10**|**New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models**|Unconfirmed|[2609.11022](http://arxiv.org/abs/2609.11022)|null|
-|**2026-09-09**|**Evaluation of Vision-Language Models Across Diverse Coastal Environments**|Unconfirmed|[2609.10855](http://arxiv.org/abs/2609.10855)|null|
-|**2026-09-09**|**BodyCam-VQA: Enhanced Body-Worn Camera Video Captioning via Multimodal Reasoning and Probe Question Generation**|Unconfirmed|[2609.10815](http://arxiv.org/abs/2609.10815)|null|
-|**2026-09-09**|**Think Before You Link: Rarity, Reasoning, and Retrieval in Multilingual Entity Linking**|Unconfirmed|[2609.10745](http://arxiv.org/abs/2609.10745)|null|
-|**2026-09-09**|**Show-Harness: Just a VLM Agent Can Play Robots**|Unconfirmed|[2609.10522](http://arxiv.org/abs/2609.10522)|**[link](https://showlab.github.io/Show-Harness)**|
-|**2026-09-09**|**Can Foundation Models Moderate Online Content? Evaluating Instruction- vs. Example-Driven Policy Operationalization**|Unconfirmed|[2609.10410](http://arxiv.org/abs/2609.10410)|null|
-|**2026-09-09**|**Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs**|Unconfirmed|[2609.10333](http://arxiv.org/abs/2609.10333)|null|
-|**2026-09-09**|**On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data**|Unconfirmed|[2609.10321](http://arxiv.org/abs/2609.10321)|null|
 |**2026-09-09**|**UOT-Gap: A Variational Principle for the Modality Gap in Vision-Language Models via Unbalanced Optimal Transport**|Unconfirmed|[2609.10224](http://arxiv.org/abs/2609.10224)|null|
 |**2026-09-09**|**Cost-Aware Vision--Language Model Arbitration for Fabric Structure Recognition A Deployable Multi-Agent System**|Unconfirmed|[2609.10065](http://arxiv.org/abs/2609.10065)|null|
 |**2026-09-09**|**From Pixels to Hierarchical Sequences: Quadtree Mask Encoding for Vision-Language Binary Change Detection**|Unconfirmed|[2609.09876](http://arxiv.org/abs/2609.09876)|null|
@@ -85,10 +59,36 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-08**|**Observe Before You Alert: Adaptive Driver Alerting with Vision-Language Models**|Unconfirmed|[2609.08130](http://arxiv.org/abs/2609.08130)|null|
 |**2026-09-08**|**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**|Unconfirmed|[2609.08123](http://arxiv.org/abs/2609.08123)|null|
 |**2026-09-07**|**BanglaMemeX: Advancing Cultural Metaphoric Image Interpretation in Bangla with a Multimodal Explainable Dataset**|Unconfirmed|[2609.08029](http://arxiv.org/abs/2609.08029)|null|
+|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|Unconfirmed|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
+|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|Unconfirmed|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
+|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|Unconfirmed|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
+|**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|Unconfirmed|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
+|**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|Unconfirmed|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
+|**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|Unconfirmed|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
+|**2026-09-07**|**Parser-Free VLM Verification for Federated Weakly Supervised Video Anomaly Detection**|Unconfirmed|[2609.07455](http://arxiv.org/abs/2609.07455)|null|
+|**2026-09-07**|**Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification**|Unconfirmed|[2609.07403](http://arxiv.org/abs/2609.07403)|null|
+|**2026-09-07**|**Social Intuition vs. Machine Reasoning: Anticipating Human-Robot Interaction from multiple modalities**|Unconfirmed|[2609.07394](http://arxiv.org/abs/2609.07394)|null|
+|**2026-09-07**|**Can Agents Win the Video Browser Showdown?**|Unconfirmed|[2609.07311](http://arxiv.org/abs/2609.07311)|null|
+|**2026-09-07**|**Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection**|Unconfirmed|[2609.07229](http://arxiv.org/abs/2609.07229)|null|
+|**2026-09-07**|**Phase-and-First-Arrival VLM Feedback for Sparse-Reward Reinforcement Learning in Surgical Manipulation**|Unconfirmed|[2609.07211](http://arxiv.org/abs/2609.07211)|**[link](https://surgphase.verloge.space)**|
+|**2026-09-07**|**PhysMAS: Physics-Grounded Multi-Agent Synthesis of Compositional 4D Gaussians**|Unconfirmed|[2609.07174](http://arxiv.org/abs/2609.07174)|null|
+|**2026-09-07**|**Ambient @ EgoLongQA 2026: Distilling Long-Video perception into a Sub-2B Model**|Unconfirmed|[2609.07154](http://arxiv.org/abs/2609.07154)|null|
+|**2026-09-07**|**NutriBench-Kitchen: Benchmarking Embodied AI for Nutrition Management**|Unconfirmed|[2609.07135](http://arxiv.org/abs/2609.07135)|**[link](https://github.com/V1ol1n/NutriBench-Kitchen)**|
+|**2026-09-07**|**SpatialBlock: Enhancing Spatial Intelligence in LVLMs via Synthetic Block-Stacking Problem**|Unconfirmed|[2609.07064](http://arxiv.org/abs/2609.07064)|**[link](https://github.com/rsoohyun/SpatialBlock)**|
+|**2026-09-07**|**FreqDoor: A Hidden Trojan in the Frequency Domain for Backdoor Attacks on Vision-Language Models**|Unconfirmed|[2609.07048](http://arxiv.org/abs/2609.07048)|null|
+|**2026-09-07**|**Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models**|Unconfirmed|[2609.06967](http://arxiv.org/abs/2609.06967)|**[link](https://github.com/SoongE/ReCalCon)**|
+|**2026-09-07**|**CARDEA: Auditable Reasoning Grounded in Spatial Evidence for End-to-End Coronary Angiography Interpretation**|Unconfirmed|[2609.06931](http://arxiv.org/abs/2609.06931)|**[link](https://huggingface.co/benbayibaurba/cardea-v0.)**|
+|**2026-09-07**|**BEFORE THE FLIP: Measuring Hidden Score Shifts In Quantized Vision Language Models Before The Answer Changes for Visual Question Answering**|Unconfirmed|[2609.06922](http://arxiv.org/abs/2609.06922)|null|
+|**2026-09-07**|**Contextual Observer Grounding: Evaluating Situated Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2609.06880](http://arxiv.org/abs/2609.06880)|null|
+|**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|Unconfirmed|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
+|**2026-09-04**|**Think-Verify-Revise: Neuro-Symbolic Visual Reasoning with Vision-Language Models and Dynamic Logic Tensor Networks**|Unconfirmed|[2609.05388](http://arxiv.org/abs/2609.05388)|**[link](https://github.com/homayoun-afshari/nesy)**|
+|**2026-09-04**|**Cross-Domain Tracker Adaptation Without Target-Domain Labels via Vision-Language Agents**|Unconfirmed|[2609.05239](http://arxiv.org/abs/2609.05239)|null|
+|**2026-09-04**|**From Vision to Language: Investigating Causal Information Flow in Multimodal Decision-Making**|Unconfirmed|[2609.05149](http://arxiv.org/abs/2609.05149)|null|
+|**2026-09-04**|**Learning 3D Editing without Paired Supervision via Generative Prior Distillation**|Unconfirmed|[2609.04942](http://arxiv.org/abs/2609.04942)|**[link](https://github.com/thiamine128/PriorEdit3D)**|
 
 </div>
 
-<p class="page-summary">共 6522 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 20 / 128 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 

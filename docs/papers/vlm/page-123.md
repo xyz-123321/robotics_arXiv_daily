@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6522 篇 · 第 123 / 131 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 123 / 128 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 
@@ -35,60 +35,60 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-05-22**|**SD-MAD: Sign-Driven Few-shot Multi-Anomaly Detection in Medical Images**|Unconfirmed|[2505.16659](http://arxiv.org/abs/2505.16659)|null|
-|**2025-05-22**|**Point, Detect, Count: Multi-Task Medical Image Understanding with Instruction-Tuned Vision-Language Models**|Unconfirmed|[2505.16647](http://arxiv.org/abs/2505.16647)|**[link](https://github.com/simula/PointDetectCount)**|
-|**2025-05-22**|**MEgoHand: Multimodal Egocentric Hand-Object Interaction Motion Generation**|Unconfirmed|[2505.16602](http://arxiv.org/abs/2505.16602)|null|
-|**2025-05-22**|**ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models**|Unconfirmed|[2505.16517](http://arxiv.org/abs/2505.16517)|null|
-|**2025-05-22**|**Implicit Jailbreak Attacks via Cross-Modal Information Concealment on Vision-Language Models**|Unconfirmed|[2505.16446](http://arxiv.org/abs/2505.16446)|null|
-|**2025-05-22**|**Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Large Vision-Language Models**|Unconfirmed|[2505.16416](http://arxiv.org/abs/2505.16416)|**[link](https://github.com/lose4578/circlerope)**|
-|**2025-05-22**|**Mitigating Hallucinations in Vision-Language Models through Image-Guided Head Suppression**|Unconfirmed|[2505.16411](http://arxiv.org/abs/2505.16411)|**[link](https://github.com/yueche77/spin)**|
-|**2025-05-22**|**VL-SAFE: Vision-Language Guided Safety-Aware Reinforcement Learning with World Models for Autonomous Driving**|Unconfirmed|[2505.16377](http://arxiv.org/abs/2505.16377)|null|
-|**2025-05-22**|**MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing**|Unconfirmed|[2505.16279](http://arxiv.org/abs/2505.16279)|null|
-|**2025-05-22**|**When VLMs Meet Image Classification: Test Sets Renovation via Missing Label Identification**|Unconfirmed|[2505.16149](http://arxiv.org/abs/2505.16149)|null|
-|**2025-05-22**|**Steering LVLMs via Sparse Autoencoder for Hallucination Mitigation**|Unconfirmed|[2505.16146](http://arxiv.org/abs/2505.16146)|**[link](https://github.com/huazhenglin2003/SSL)**|
-|**2025-05-21**|**InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition**|Unconfirmed|[2505.15818](http://arxiv.org/abs/2505.15818)|null|
-|**2025-05-21**|**From Grounding to Manipulation: Case Studies of Foundation Model Integration in Embodied Robotic Systems**|Unconfirmed|[2505.15685](http://arxiv.org/abs/2505.15685)|null|
-|**2025-05-21**|**FragFake: A Dataset for Fine-Grained Detection of Edited Images with Vision Language Models**|Unconfirmed|[2505.15644](http://arxiv.org/abs/2505.15644)|null|
-|**2025-05-21**|**Visual Perturbation and Adaptive Hard Negative Contrastive Learning for Compositional Reasoning in Vision-Language Models**|Unconfirmed|[2505.15576](http://arxiv.org/abs/2505.15576)|**[link](https://github.com/nynu-bdai/ahnpl)**|
-|**2025-05-21**|**TinyDrive: Multiscale Visual Question Answering with Selective Token Routing for Autonomous Driving**|Unconfirmed|[2505.15564](http://arxiv.org/abs/2505.15564)|null|
-|**2025-05-21**|**Clapper: Compact Learning and Video Representation in VLMs**|Unconfirmed|[2505.15529](http://arxiv.org/abs/2505.15529)|null|
-|**2025-05-21**|**Robo2VLM: Visual Question Answering from Large-Scale In-the-Wild Robot Manipulation Datasets**|Unconfirmed|[2505.15517](http://arxiv.org/abs/2505.15517)|null|
-|**2025-05-21**|**Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought**|Unconfirmed|[2505.15510](http://arxiv.org/abs/2505.15510)|null|
-|**2025-05-21**|**Prompt Tuning Vision Language Models with Margin Regularizer for Few-Shot Learning under Distribution Shifts**|Unconfirmed|[2505.15506](http://arxiv.org/abs/2505.15506)|**[link](https://github.com/debarshigit/promptmargin)**|
-|**2025-05-21**|**Beyond Linearity: Squeeze-and-Recalibrate Blocks for Few-Shot Whole Slide Image Classification**|Unconfirmed|[2505.15504](http://arxiv.org/abs/2505.15504)|**[link](https://github.com/BearCleverProud/MR-Block)**|
-|**2025-05-21**|**Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models**|Unconfirmed|[2505.15489](http://arxiv.org/abs/2505.15489)|null|
-|**2025-05-21**|**Chain-of-Focus: Adaptive Visual Search and Zooming for Multimodal Reasoning via RL**|Unconfirmed|[2505.15436](http://arxiv.org/abs/2505.15436)|**[link](https://github.com/xtong-zhang/Chain-of-Focus)**|
-|**2025-05-21**|**TimeCausality: Evaluating the Causal Ability in Time Dimension for Vision Language Models**|Unconfirmed|[2505.15435](http://arxiv.org/abs/2505.15435)|**[link](https://github.com/Zeqing-Wang/TimeCausality)**|
-|**2025-05-21**|**On the Robustness of Medical Vision-Language Models: Are they Truly Generalizable?**|Unconfirmed|[2505.15425](http://arxiv.org/abs/2505.15425)|**[link](https://github.com/BioMedIA-MBZUAI/RobustMedCLIP)**|
-|**2025-05-21**|**Are Vision-Language Models Safe in the Wild? A Meme-Based Benchmark Study**|Unconfirmed|[2505.15389](http://arxiv.org/abs/2505.15389)|**[link](https://github.com/oneonlee/Meme-Safety-Bench)**|
-|**2025-05-21**|**RAZER: Robust Accelerated Zero-Shot 3D Open-Vocabulary Panoptic Reconstruction with Spatio-Temporal Aggregation**|Unconfirmed|[2505.15373](http://arxiv.org/abs/2505.15373)|null|
-|**2025-05-21**|**Better Safe Than Sorry? Overreaction Problem of Vision Language Models in Visual Emergency Recognition**|Unconfirmed|[2505.15367](http://arxiv.org/abs/2505.15367)|null|
-|**2025-05-21**|**AgentThink: A Unified Framework for Tool-Augmented Chain-of-Thought Reasoning in Vision-Language Models for Autonomous Driving**|Unconfirmed|[2505.15298](http://arxiv.org/abs/2505.15298)|**[link](https://github.com/curryqka/AgentThink)**|
-|**2025-05-21**|**Blind Spot Navigation: Evolutionary Discovery of Sensitive Semantic Concepts for LVLMs**|Unconfirmed|[2505.15265](http://arxiv.org/abs/2505.15265)|null|
-|**2025-05-21**|**Fooling the LVLM Judges: Visual Biases in LVLM-Based Evaluation**|Unconfirmed|[2505.15249](http://arxiv.org/abs/2505.15249)|null|
-|**2025-05-20**|**UniCTokens: Boosting Personalized Understanding and Generation via Unified Concept Tokens**|Unconfirmed|[2505.14671](http://arxiv.org/abs/2505.14671)|**[link](https://github.com/arctanxarc/UniCTokens}{https://github.com/arctanxarc/UniCTokens)**|
-|**2025-05-20**|**CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation**|Unconfirmed|[2505.14646](http://arxiv.org/abs/2505.14646)|**[link](https://github.com/anniedoris/CAD-Coder)**|
-|**2025-05-20**|**Debating for Better Reasoning: An Unsupervised Multimodal Approach**|Unconfirmed|[2505.14627](http://arxiv.org/abs/2505.14627)|null|
-|**2025-05-21**|**PlanGPT-VL: Enhancing Urban Planning with Domain-Specific Vision-Language Models**|Unconfirmed|[2505.14481](http://arxiv.org/abs/2505.14481)|null|
-|**2025-05-20**|**RAVENEA: A Benchmark for Multimodal Retrieval-Augmented Visual Culture Understanding**|Unconfirmed|[2505.14462](http://arxiv.org/abs/2505.14462)|**[link](https://github.com/yfyuan01/ravenea)**|
-|**2025-05-20**|**SCAN: Semantic Document Layout Analysis for Textual and Visual Retrieval-Augmented Generation**|Unconfirmed|[2505.14381](http://arxiv.org/abs/2505.14381)|null|
-|**2025-05-20**|**Towards Embodied Cognition in Robots via Spatially Grounded Synthetic Worlds**|Unconfirmed|[2505.14366](http://arxiv.org/abs/2505.14366)|null|
-|**2025-05-20**|**DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning**|Unconfirmed|[2505.14362](http://arxiv.org/abs/2505.14362)|**[link](https://github.com/visual-agent/deepeyes)**|
-|**2025-05-20**|**Vision-Language Modeling Meets Remote Sensing: Models, Datasets and Perspectives**|Unconfirmed|[2505.14361](http://arxiv.org/abs/2505.14361)|null|
-|**2025-05-20**|**Plane Geometry Problem Solving with Multi-modal Reasoning: A Survey**|Unconfirmed|[2505.14340](http://arxiv.org/abs/2505.14340)|null|
-|**2025-05-20**|**Aligning Attention Distribution to Information Flow for Hallucination Mitigation in Large Vision-Language Models**|Unconfirmed|[2505.14257](http://arxiv.org/abs/2505.14257)|null|
-|**2025-05-20**|**Visual Agentic Reinforcement Fine-Tuning**|Unconfirmed|[2505.14246](http://arxiv.org/abs/2505.14246)|**[link](https://github.com/liuziyu77/visual-rft)**|
-|**2025-05-20**|**VoQA: Visual-only Question Answering**|Unconfirmed|[2505.14227](http://arxiv.org/abs/2505.14227)|null|
-|**2025-05-20**|**Breaking Language Barriers or Reinforcing Bias? A Study of Gender and Racial Disparities in Multilingual Contrastive Vision Language Models**|Unconfirmed|[2505.14160](http://arxiv.org/abs/2505.14160)|null|
-|**2025-05-20**|**Building a Stable Planner: An Extended Finite State Machine Based Planning Module for Mobile GUI Agent**|Unconfirmed|[2505.14141](http://arxiv.org/abs/2505.14141)|null|
-|**2025-05-20**|**NOVA: A Benchmark for Anomaly Localization and Clinical Reasoning in Brain MRI**|Unconfirmed|[2505.14064](http://arxiv.org/abs/2505.14064)|null|
-|**2025-05-20**|**ShieldVLM: Safeguarding the Multimodal Implicit Toxicity via Deliberative Reasoning with LVLMs**|Unconfirmed|[2505.14035](http://arxiv.org/abs/2505.14035)|null|
-|**2025-05-20**|**Toward Effective Reinforcement Learning Fine-Tuning for Medical VQA in Vision-Language Models**|Unconfirmed|[2505.13973](http://arxiv.org/abs/2505.13973)|null|
-|**2025-05-20**|**APEX: Empowering LLMs with Physics-Based Task Planning for Real-time Insight**|Unconfirmed|[2505.13921](http://arxiv.org/abs/2505.13921)|**[link](https://github.com/hwj20/apex_exp)**|
+|**2025-05-06**|**Learning Unknown Spoof Prompts for Generalized Face Anti-Spoofing Using Only Real Face Images**|Unconfirmed|[2505.03611](http://arxiv.org/abs/2505.03611)|null|
+|**2025-05-06**|**Learning Knowledge-based Prompts for Robust 3D Mask Presentation Attack Detection**|Unconfirmed|[2505.03610](http://arxiv.org/abs/2505.03610)|null|
+|**2025-05-06**|**Mitigating Image Captioning Hallucinations in Vision-Language Models**|Unconfirmed|[2505.03420](http://arxiv.org/abs/2505.03420)|null|
+|**2025-05-07**|**Enhancing Target-unspecific Tasks through a Features Matrix**|Unconfirmed|[2505.03414](http://arxiv.org/abs/2505.03414)|null|
+|**2025-05-06**|**Reducing Annotation Burden in Physical Activity Research Using Vision-Language Models**|Unconfirmed|[2505.03374](http://arxiv.org/abs/2505.03374)|null|
+|**2025-05-06**|**A Vision-Language Model for Focal Liver Lesion Classification**|Unconfirmed|[2505.03350](http://arxiv.org/abs/2505.03350)|null|
+|**2025-05-06**|**From Word to Sentence: A Large-Scale Multi-Instance Dataset for Open-Set Aerial Detection**|Unconfirmed|[2505.03334](http://arxiv.org/abs/2505.03334)|**[link](https://github.com/GT-Wei/MI-OAD)**|
+|**2025-05-06**|**Seeing the Abstract: Translating the Abstract Language for Vision Language Models**|Unconfirmed|[2505.03242](http://arxiv.org/abs/2505.03242)|**[link](https://github.com/davidetalon/fashionact)**|
+|**2025-05-06**|**VLM Q-Learning: Aligning Vision-Language Models for Interactive Decision-Making**|Unconfirmed|[2505.03181](http://arxiv.org/abs/2505.03181)|null|
+|**2025-05-06**|**Robust Fairness Vision-Language Learning for Medical Image Analysis**|Unconfirmed|[2505.03153](http://arxiv.org/abs/2505.03153)|**[link](https://github.com/purdue-m2/robust_fairness_for_medical_image)**|
+|**2025-05-05**|**Adversarial Robustness Analysis of Vision-Language Models in Medical Image Segmentation**|Unconfirmed|[2505.02971](http://arxiv.org/abs/2505.02971)|**[link](https://github.com/anjilab/secure-private-ai)**|
+|**2025-05-05**|**LISAT: Language-Instructed Segmentation Assistant for Satellite Imagery**|Unconfirmed|[2505.02829](http://arxiv.org/abs/2505.02829)|null|
+|**2025-05-05**|**HapticVLM: VLM-Driven Texture Recognition Aimed at Intelligent Haptic Interaction**|Unconfirmed|[2505.02569](http://arxiv.org/abs/2505.02569)|null|
+|**2025-05-05**|**Tevatron 2.0: Unified Document Retrieval Toolkit across Scale, Language, and Modality**|Unconfirmed|[2505.02466](http://arxiv.org/abs/2505.02466)|null|
+|**2025-05-05**|**Recent Advances in Out-of-Distribution Detection with CLIP-Like Models: A Survey**|Unconfirmed|[2505.02448](http://arxiv.org/abs/2505.02448)|null|
+|**2025-05-05**|**SuperEdit: Rectifying and Facilitating Supervision for Instruction-Based Image Editing**|Unconfirmed|[2505.02370](http://arxiv.org/abs/2505.02370)|**[link](https://github.com/bytedance/superedit)**|
+|**2025-05-05**|**TeDA: Boosting Vision-Lanuage Models for Zero-Shot 3D Object Retrieval via Testing-time Distribution Alignment**|Unconfirmed|[2505.02325](http://arxiv.org/abs/2505.02325)|**[link](https://github.com/wangzhichuan123/TeDA)**|
+|**2025-05-04**|**Compositional Image-Text Matching and Retrieval by Grounding Entities**|Unconfirmed|[2505.02278](http://arxiv.org/abs/2505.02278)|**[link](https://github.com/madhukarreddyvongala/GroundingCLIP)**|
+|**2025-05-04**|**Handling Imbalanced Pseudolabels for Vision-Language Models with Concept Alignment and Confusion-Aware Calibrated Margin**|Unconfirmed|[2505.02056](http://arxiv.org/abs/2505.02056)|null|
+|**2025-05-04**|**A Comprehensive Analysis for Visual Object Hallucination in Large Vision-Language Models**|Unconfirmed|[2505.01958](http://arxiv.org/abs/2505.01958)|null|
+|**2025-05-03**|**PhysNav-DG: A Novel Adaptive Framework for Robust VLM-Sensor Fusion in Navigation Applications**|Unconfirmed|[2505.01881](http://arxiv.org/abs/2505.01881)|null|
+|**2025-05-03**|**Enhancing the Learning Experience: Using Vision-Language Models to Generate Questions for Educational Videos**|Unconfirmed|[2505.01790](http://arxiv.org/abs/2505.01790)|null|
+|**2025-05-03**|**An LLM-Empowered Low-Resolution Vision System for On-Device Human Behavior Understanding**|Unconfirmed|[2505.01743](http://arxiv.org/abs/2505.01743)|null|
+|**2025-05-03**|**Vision and Intention Boost Large Language Model in Long-Term Action Anticipation**|Unconfirmed|[2505.01713](http://arxiv.org/abs/2505.01713)|null|
+|**2025-05-03**|**RoBridge: A Hierarchical Architecture Bridging Cognition and Execution for General Robotic Manipulation**|Unconfirmed|[2505.01709](http://arxiv.org/abs/2505.01709)|**[link](https://abliao.github.io/RoBridge/)**|
+|**2025-05-03**|**Topology-Aware CLIP Few-Shot Learning**|Unconfirmed|[2505.01694](http://arxiv.org/abs/2505.01694)|null|
+|**2025-05-02**|**TEMPURA: Temporal Event Masked Prediction and Understanding for Reasoning in Action**|Unconfirmed|[2505.01583](http://arxiv.org/abs/2505.01583)|null|
+|**2025-05-02**|**Grounding Task Assistance with Multimodal Cues from a Single Demonstration**|Unconfirmed|[2505.01578](http://arxiv.org/abs/2505.01578)|null|
+|**2025-05-02**|**Dynamic Robot Tool Use with Vision Language Models**|Unconfirmed|[2505.01399](http://arxiv.org/abs/2505.01399)|null|
+|**2025-05-02**|**Evaluating Vision Language Model Adaptations for Radiology Report Generation in Low-Resource Languages**|Unconfirmed|[2505.01096](http://arxiv.org/abs/2505.01096)|null|
+|**2025-05-02**|**Any-to-Any Vision-Language Model for Multimodal X-ray Imaging and Radiological Report Generation**|Unconfirmed|[2505.01091](http://arxiv.org/abs/2505.01091)|null|
+|**2025-05-02**|**Transferable Adversarial Attacks on Black-Box Vision-Language Models**|Unconfirmed|[2505.01050](http://arxiv.org/abs/2505.01050)|null|
+|**2025-04-30**|**Entropy Heat-Mapping: Localizing GPT-Based OCR Errors with Sliding-Window Shannon Analysis**|Unconfirmed|[2505.00746](http://arxiv.org/abs/2505.00746)|null|
+|**2025-05-01**|**Robotic Visual Instruction**|Unconfirmed|[2505.00693](http://arxiv.org/abs/2505.00693)|**[link](https://robotic-visual-instruction.github.io/)**|
+|**2025-05-01**|**Visual Test-time Scaling for GUI Agent Grounding**|Unconfirmed|[2505.00684](http://arxiv.org/abs/2505.00684)|**[link](https://github.com/tiangeluo/RegionFocus)**|
+|**2025-05-01**|**DeCo: Task Decomposition and Skill Composition for Zero-Shot Generalization in Long-Horizon 3D Manipulation**|Unconfirmed|[2505.00527](http://arxiv.org/abs/2505.00527)|null|
+|**2025-05-01**|**AdCare-VLM: Leveraging Large Vision Language Model (LVLM) to Monitor Long-Term Medication Adherence and Care**|Unconfirmed|[2505.00275](http://arxiv.org/abs/2505.00275)|null|
+|**2025-04-30**|**Detecting and Mitigating Hateful Content in Multimodal Memes with Vision-Language Models**|Unconfirmed|[2505.00150](http://arxiv.org/abs/2505.00150)|null|
+|**2025-04-30**|**Investigating Zero-Shot Diagnostic Pathology in Vision-Language Models with Efficient Prompt Design**|Unconfirmed|[2505.00134](http://arxiv.org/abs/2505.00134)|null|
+|**2025-04-30**|**Early Exit and Multi Stage Knowledge Distillation in VLMs for Video Summarization**|Unconfirmed|[2504.21831](http://arxiv.org/abs/2504.21831)|null|
+|**2025-04-30**|**Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models**|Unconfirmed|[2504.21559](http://arxiv.org/abs/2504.21559)|null|
+|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|Unconfirmed|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
+|**2025-04-30**|**Vision-Language Model-Based Semantic-Guided Imaging Biomarker for Early Lung Cancer Detection**|Unconfirmed|[2504.21344](http://arxiv.org/abs/2504.21344)|**[link](https://github.com/luotingzhuang/CLIP_nodule)**|
+|**2025-04-29**|**MemeBLIP2: A novel lightweight multimodal system to detect harmful memes**|Unconfirmed|[2504.21226](http://arxiv.org/abs/2504.21226)|null|
+|**2025-04-29**|**GLIP-OOD: Zero-Shot Graph OOD Detection with Foundation Model**|Unconfirmed|[2504.21186](http://arxiv.org/abs/2504.21186)|null|
+|**2025-04-29**|**Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization**|Unconfirmed|[2504.21063](http://arxiv.org/abs/2504.21063)|**[link](https://github.com/GongShuai8210/TRIP)**|
+|**2025-04-29**|**Real-Time Wayfinding Assistant for Blind and Low-Vision Users**|Unconfirmed|[2504.20976](http://arxiv.org/abs/2504.20976)|null|
+|**2025-04-29**|**FedMVP: Federated Multi-modal Visual Prompt Tuning for Vision-Language Models**|Unconfirmed|[2504.20860](http://arxiv.org/abs/2504.20860)|**[link](https://github.com/mainaksingha01/FedMVP)**|
+|**2025-04-29**|**In-Context Edit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer**|Unconfirmed|[2504.20690](http://arxiv.org/abs/2504.20690)|**[link](https://github.com/River-Zhang/ICEdit)**|
+|**2025-04-29**|**SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data**|Unconfirmed|[2504.20648](http://arxiv.org/abs/2504.20648)|null|
 
 </div>
 
-<p class="page-summary">共 6522 篇 · 第 123 / 131 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6354 篇 · 第 123 / 128 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-128.html">128</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-01 11:40（北京时间）。
+最近成功抓取：2026-12-01 11:55（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 871 篇 · 第 18 / 18 页 · 显示 851–871 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 18 / 18 页 · 显示 851–869 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -30,8 +30,6 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2025-03-13**|**NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots**|Unconfirmed|[2503.10554](http://arxiv.org/abs/2503.10554)|null|
-|**2025-03-12**|**Natural Humanoid Robot Locomotion with Generative Motion Prior**|Unconfirmed|[2503.09015](http://arxiv.org/abs/2503.09015)|null|
 |**2025-03-13**|**HumanoidPano: Hybrid Spherical Panoramic-LiDAR Cross-Modal Perception for Humanoid Robots**|Unconfirmed|[2503.09010](http://arxiv.org/abs/2503.09010)|null|
 |**2025-03-11**|**LiPS: Large-Scale Humanoid Robot Reinforcement Learning with Parallel-Series Structures**|Unconfirmed|[2503.08349](http://arxiv.org/abs/2503.08349)|null|
 |**2025-04-29**|**Learning Getting-Up Policies for Real-World Humanoid Robots**|Unconfirmed|[2502.12152](http://arxiv.org/abs/2502.12152)|**[link](https://humanoid-getup.github.io/)**|
@@ -54,7 +52,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 871 篇 · 第 18 / 18 页 · 显示 851–871 篇 · 每页 50 篇</p>
+<p class="page-summary">共 869 篇 · 第 18 / 18 页 · 显示 851–869 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

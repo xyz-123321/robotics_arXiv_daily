@@ -1,24 +1,24 @@
 {
-  "last_successful_fetch": "2026-12-01T03:40:06.415835+00:00",
+  "last_successful_fetch": "2026-12-01T03:55:42.322624+00:00",
   "topics": {
     "Agentic Robotics": {
-      "fetched": 91,
+      "fetched": 87,
       "since": "2026-11-17"
     },
     "VLA": {
-      "fetched": 234,
+      "fetched": 224,
       "since": "2026-11-17"
     },
     "Robot RL": {
-      "fetched": 159,
+      "fetched": 147,
       "since": "2026-11-17"
     },
     "VLM": {
-      "fetched": 135,
+      "fetched": 125,
       "since": "2026-11-17"
     },
     "Manipulation": {
-      "fetched": 186,
+      "fetched": 183,
       "since": "2026-11-17"
     },
     "Humanoid": {
