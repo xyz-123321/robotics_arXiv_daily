@@ -1,0 +1,104 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#robot-rl) · [使用说明](../../README.html#usage)
+
+<h1>Robot RL and Adaptation</h1>
+
+机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 371 篇 · 第 5 / 8 页 · 显示 201–250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-4.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span aria-current="page">5</span>
+<a href="./page-6.html">6</a>
+<a href="./page-7.html">7</a>
+<a href="./page-8.html">8</a>
+<a href="./page-6.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-11**|**A physics-constrained deep reinforcement learning method for autonomous mission planning of Titan deep space probes**|机构待确认|[2611.15389](https://arxiv.org/abs/2611.15389)|null|
+|**2026-11-11**|**APG-Planner: Learning Vision-Based High-Speed Trajectory Planning via Analytic Policy Gradient**|机构待确认|[2611.15296](https://arxiv.org/abs/2611.15296)|null|
+|**2026-11-11**|**Elastra: A Simulation Framework for Elastic Bodies**|机构待确认|[2611.15112](https://arxiv.org/abs/2611.15112)|**[link](https://github.com/yichg/elastra)**|
+|**2026-11-11**|**FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks**|机构待确认|[2611.14880](https://arxiv.org/abs/2611.14880)|null|
+|**2026-11-10**|**A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents**|机构待确认|[2611.14256](https://arxiv.org/abs/2611.14256)|null|
+|**2026-11-10**|**Koopman Model-Based Reinforcement Learning**|机构待确认|[2611.14186](https://arxiv.org/abs/2611.14186)|null|
+|**2026-11-10**|**Model-Free Runtime Measurement of Task-Relevant Information**|机构待确认|[2611.14111](https://arxiv.org/abs/2611.14111)|null|
+|**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|机构待确认|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
+|**2026-11-10**|**DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments**|机构待确认|[2611.13499](https://arxiv.org/abs/2611.13499)|null|
+|**2026-11-10**|**ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control**|机构待确认|[2611.13482](https://arxiv.org/abs/2611.13482)|null|
+|**2026-11-09**|**Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation**|机构待确认|[2611.13382](https://arxiv.org/abs/2611.13382)|null|
+|**2026-11-09**|**Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics**|机构待确认|[2611.13161](https://arxiv.org/abs/2611.13161)|null|
+|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|机构待确认|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
+|**2026-11-09**|**DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander**|机构待确认|[2611.12824](https://arxiv.org/abs/2611.12824)|null|
+|**2026-11-09**|**Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation**|机构待确认|[2611.12818](https://arxiv.org/abs/2611.12818)|null|
+|**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|机构待确认|[2611.12676](https://arxiv.org/abs/2611.12676)|null|
+|**2026-11-09**|**Simulation-aided Reinforcement Learning with Control Variates**|机构待确认|[2611.12643](https://arxiv.org/abs/2611.12643)|**[link](https://github.com/OmerHemo/Simulation-Aided-Reinforcement-Learning-with-Control-Variates)**|
+|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|机构待确认|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
+|**2026-11-09**|**RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies**|机构待确认|[2611.12251](https://arxiv.org/abs/2611.12251)|null|
+|**2026-11-09**|**Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs**|机构待确认|[2611.12205](https://arxiv.org/abs/2611.12205)|null|
+|**2026-11-09**|**SPARK: Simple Post-training for Adapting pRetrained Knowledge to Robot Control**|机构待确认|[2611.12102](https://arxiv.org/abs/2611.12102)|null|
+|**2026-11-09**|**OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation**|机构待确认|[2611.11996](https://arxiv.org/abs/2611.11996)|null|
+|**2026-11-09**|**An Evaluation of Tabular Foundation Models as Training-Free World Models**|机构待确认|[2611.11921](https://arxiv.org/abs/2611.11921)|null|
+|**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|机构待确认|[2611.11868](https://arxiv.org/abs/2611.11868)|null|
+|**2026-11-09**|**Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years**|机构待确认|[2611.11718](https://arxiv.org/abs/2611.11718)|null|
+|**2026-11-09**|**Data-Driven Precision Control of Soft Helicoid Robots**|机构待确认|[2611.11709](https://arxiv.org/abs/2611.11709)|null|
+|**2026-11-08**|**Qubit-to-Motion: Traceable Action Provenance in Hybrid QRL for Robotic Bin-Packing Sequencing**|机构待确认|[2611.11580](https://arxiv.org/abs/2611.11580)|null|
+|**2026-11-08**|**Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents**|机构待确认|[2611.11509](https://arxiv.org/abs/2611.11509)|null|
+|**2026-11-08**|**From Festival Video to the Stage: A Sim-to-Real Ladder for Long-Horizon Expressive Whole-Body Dance on a Commercial Humanoid**|机构待确认|[2611.11127](https://arxiv.org/abs/2611.11127)|null|
+|**2026-11-07**|**BRACE: Belief-guided Residual Adaptive Control for Safe Navigation under Unknown Disturbances**|机构待确认|[2611.10938](https://arxiv.org/abs/2611.10938)|null|
+|**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|机构待确认|[2611.10872](https://arxiv.org/abs/2611.10872)|null|
+|**2026-11-07**|**Learning When to Think: Adaptive Internal Computation for Reinforcement Learning**|机构待确认|[2611.10822](https://arxiv.org/abs/2611.10822)|null|
+|**2026-11-07**|**ReSkill: Selective Self-Improvement for Robot Manipulation**|机构待确认|[2611.10510](https://arxiv.org/abs/2611.10510)|null|
+|**2026-11-07**|**Grip, Trace, Write: Force-Aware Imitation and Reinforcement Learning for High-DoF Robotic Handwriting**|机构待确认|[2611.10451](https://arxiv.org/abs/2611.10451)|null|
+|**2026-11-07**|**Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners**|机构待确认|[2611.10430](https://arxiv.org/abs/2611.10430)|null|
+|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|机构待确认|[2611.10410](https://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
+|**2026-11-06**|**Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation**|机构待确认|[2611.09864](https://arxiv.org/abs/2611.09864)|null|
+|**2026-11-06**|**Autonomous Particle Image Velocimetry Using Zero-Shot Sim-to-Real Reinforcement Learning**|机构待确认|[2611.09679](https://arxiv.org/abs/2611.09679)|null|
+|**2026-11-06**|**DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control**|机构待确认|[2611.09605](https://arxiv.org/abs/2611.09605)|null|
+|**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|机构待确认|[2611.09266](https://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
+|**2026-11-06**|**FASTFUNNELS: Agile Multi Robot Navigation in Narrow Spaces via Adaptive Dynamic Funnels**|机构待确认|[2611.09005](https://arxiv.org/abs/2611.09005)|null|
+|**2026-11-06**|**Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents**|机构待确认|[2611.08946](https://arxiv.org/abs/2611.08946)|**[link](https://flex-rsi.github.io)**|
+|**2026-11-06**|**Lodos: A Lightweight Simulator Designed for Contact-Rich Interactions with Detailed Meshes**|机构待确认|[2611.08872](https://arxiv.org/abs/2611.08872)|**[link](https://github.com/martius-lab/lodos)**|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|机构待确认|[2611.08857](https://arxiv.org/abs/2611.08857)|null|
+|**2026-11-06**|**It Takes Two to Tangram: Multi-Agent Object Centric Reinforcement Learning for Assembly**|机构待确认|[2611.08814](https://arxiv.org/abs/2611.08814)|null|
+|**2026-11-05**|**VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models**|机构待确认|[2611.08698](https://arxiv.org/abs/2611.08698)|**[link](https://ai4ce.github.io/VICTR/)**|
+|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|机构待确认|[2611.08664](https://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
+|**2026-11-05**|**Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation**|机构待确认|[2611.08577](https://arxiv.org/abs/2611.08577)|**[link](https://github.com/Meituan-Robotics/Meituan-Robotics-0)**|
+|**2026-11-05**|**Q-OIL: Optimistic Exploration in Learning from Human Interventions**|机构待确认|[2611.08576](https://arxiv.org/abs/2611.08576)|**[link](https://weirdlabuw.github.io/qoil)**|
+|**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|机构待确认|[2611.08458](https://arxiv.org/abs/2611.08458)|null|
+
+</div>
+
+<p class="page-summary">共 371 篇 · 第 5 / 8 页 · 显示 201–250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-4.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span aria-current="page">5</span>
+<a href="./page-6.html">6</a>
+<a href="./page-7.html">7</a>
+<a href="./page-8.html">8</a>
+<a href="./page-6.html" rel="next">下一页</a>
+</nav>
+

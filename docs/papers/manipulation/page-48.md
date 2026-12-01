@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 48 / 84 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-47.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-46.html">46</a>
+<a href="./page-47.html">47</a>
+<span aria-current="page">48</span>
+<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-49.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-02-12**|**EasyMimic: A Low-Cost Framework for Robot Imitation Learning from Human Videos**|机构待确认|[2602.11464](http://arxiv.org/abs/2602.11464)|null|
+|**2026-02-11**|**Human Preference Modeling Using Visual Motion Prediction Improves Robot Skill Learning from Egocentric Human Video**|机构待确认|[2602.11393](http://arxiv.org/abs/2602.11393)|null|
+|**2026-02-11**|**MolmoSpaces: A Large-Scale Open Ecosystem for Robot Navigation and Manipulation**|机构待确认|[2602.11337](http://arxiv.org/abs/2602.11337)|null|
+|**2026-02-11**|**ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning**|机构待确认|[2602.11236](http://arxiv.org/abs/2602.11236)|**[link](https://amap-cvlab.github.io/ABot-Manipulation/)**|
+|**2026-02-11**|**YOR: Your Own Mobile Manipulator for Generalizable Robotics**|机构待确认|[2602.11150](http://arxiv.org/abs/2602.11150)|null|
+|**2026-02-11**|**OSIL: Learning Offline Safe Imitation Policies with Safety Inferred from Non-preferred Trajectories**|机构待确认|[2602.11018](http://arxiv.org/abs/2602.11018)|null|
+|**2026-02-12**|**Scaling World Model for Hierarchical Manipulation Policies**|机构待确认|[2602.10983](http://arxiv.org/abs/2602.10983)|null|
+|**2026-02-11**|**Towards Learning a Generalizable 3D Scene Representation from 2D Observations**|机构待确认|[2602.10943](http://arxiv.org/abs/2602.10943)|null|
+|**2026-02-11**|**Semi-Supervised Cross-Domain Imitation Learning**|机构待确认|[2602.10793](http://arxiv.org/abs/2602.10793)|**[link](https://github.com/NYCU-RL-Bandits-Lab/CDIL)**|
+|**2026-02-11**|**Say, Dream, and Act: Learning Video World Models for Instruction-Driven Robot Manipulation**|机构待确认|[2602.10717](http://arxiv.org/abs/2602.10717)|null|
+|**2026-02-11**|**From Interaction to Demonstration Quality in Virtual Reality: Effects of Interaction Modality and Visual Representation on Everyday Tasks**|机构待确认|[2602.10618](http://arxiv.org/abs/2602.10618)|null|
+|**2026-02-11**|**Flow-Enabled Generalization to Human Demonstrations in Few-Shot Imitation Learning**|机构待确认|[2602.10594](http://arxiv.org/abs/2602.10594)|null|
+|**2026-02-10**|**Adaptive Time Step Flow Matching for Autonomous Driving Motion Planning**|机构待确认|[2602.10285](http://arxiv.org/abs/2602.10285)|null|
+|**2026-02-10**|**ST4VLA: Spatially Guided Training for Vision-Language-Action Models**|机构待确认|[2602.10109](http://arxiv.org/abs/2602.10109)|null|
+|**2026-02-10**|**DexImit: Learning Bimanual Dexterous Manipulation from Monocular Human Videos**|机构待确认|[2602.10105](http://arxiv.org/abs/2602.10105)|null|
+|**2026-02-10**|**Robo3R: Enhancing Robotic Manipulation with Accurate Feed-Forward 3D Reconstruction**|机构待确认|[2602.10101](http://arxiv.org/abs/2602.10101)|null|
+|**2026-02-10**|**UniVTAC: A Unified Simulation Platform for Visuo-Tactile Manipulation Data Generation, Learning, and Benchmarking**|机构待确认|[2602.10093](http://arxiv.org/abs/2602.10093)|**[link](https://univtac.github.io/)**|
+|**2026-02-11**|**RoboSubtaskNet: Temporal Sub-task Segmentation for Human-to-Robot Skill Transfer in Real-World Environments**|机构待确认|[2602.10015](http://arxiv.org/abs/2602.10015)|null|
+|**2026-02-10**|**Learning Force-Regulated Manipulation with a Low-Cost Tactile-Force-Controlled Gripper**|机构待确认|[2602.10013](http://arxiv.org/abs/2602.10013)|null|
+|**2026-02-10**|**RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation**|机构待确认|[2602.09973](http://arxiv.org/abs/2602.09973)|null|
+|**2026-02-10**|**Instruct2Act: From Human Instruction to Actions Sequencing and Execution via Robot Action Network for Robotic Manipulation**|机构待确认|[2602.09940](http://arxiv.org/abs/2602.09940)|null|
+|**2026-02-10**|**TriPilot-FF: Coordinated Whole-Body Teleoperation with Force Feedback**|机构待确认|[2602.09888](http://arxiv.org/abs/2602.09888)|null|
+|**2026-02-10**|**MVISTA-4D: View-Consistent 4D World Model with Test-Time Action Inference for Robotic Manipulation**|机构待确认|[2602.09878](http://arxiv.org/abs/2602.09878)|null|
+|**2026-02-10**|**Diverse Skill Discovery for Quadruped Robots via Unsupervised Learning**|机构待确认|[2602.09767](http://arxiv.org/abs/2602.09767)|null|
+|**2026-02-10**|**VideoAfford: Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model**|机构待确认|[2602.09638](http://arxiv.org/abs/2602.09638)|null|
+|**2026-02-10**|**Preference Aligned Visuomotor Diffusion Policies for Deformable Object Manipulation**|机构待确认|[2602.09583](http://arxiv.org/abs/2602.09583)|null|
+|**2026-02-09**|**SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes**|机构待确认|[2602.09153](http://arxiv.org/abs/2602.09153)|**[link](https://scenesmith.github.io/)**|
+|**2026-02-09**|**TwinRL-VLA: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation**|机构待确认|[2602.09023](http://arxiv.org/abs/2602.09023)|null|
+|**2026-02-09**|**$χ_{0}$ : Resource-Aware Robust Manipulation via Taming Distributional Inconsistencies**|机构待确认|[2602.09021](http://arxiv.org/abs/2602.09021)|null|
+|**2026-02-09**|**Contact-Anchored Policies: Contact Conditioning Creates Strong Robot Utility Models**|机构待确认|[2602.09017](http://arxiv.org/abs/2602.09017)|null|
+|**2026-02-09**|**Learning Potentials for Dynamic Matching and Application to Heart Transplantation**|机构待确认|[2602.08878](http://arxiv.org/abs/2602.08878)|null|
+|**2026-02-09**|**Mimic Intent, Not Just Trajectories**|机构待确认|[2602.08602](http://arxiv.org/abs/2602.08602)|null|
+|**2026-02-09**|**GISA: A Benchmark for General Information-Seeking Assistant**|机构待确认|[2602.08543](http://arxiv.org/abs/2602.08543)|**[link](https://github.com/RUC-NLPIR/GISA)**|
+|**2026-02-09**|**Informative Object-centric Next Best View for Object-aware 3D Gaussian Splatting in Cluttered Scenes**|机构待确认|[2602.08266](http://arxiv.org/abs/2602.08266)|null|
+|**2026-02-09**|**STEP: Warm-Started Visuomotor Policies with Spatiotemporal Consistency Prediction**|机构待确认|[2602.08245](http://arxiv.org/abs/2602.08245)|**[link](https://github.com/Kimho666/STEP)**|
+|**2026-02-07**|**Trace-Focused Diffusion Policy for Multi-Modal Action Disambiguation in Long-Horizon Robotic Manipulation**|机构待确认|[2602.07388](http://arxiv.org/abs/2602.07388)|null|
+|**2026-02-07**|**Scalable Dexterous Robot Learning with AR-based Remote Human-Robot Interactions**|机构待确认|[2602.07341](http://arxiv.org/abs/2602.07341)|null|
+|**2026-02-07**|**RAPiD: Real-time Deterministic Trajectory Planning via Diffusion Behavior Priors for Safe and Efficient Autonomous Driving**|机构待确认|[2602.07339](http://arxiv.org/abs/2602.07339)|**[link](https://github.com/ruturajreddy/RAPiD)**|
+|**2026-02-07**|**Why Look at It at All?: Vision-Free Multifingered Blind Grasping Using Uniaxial Fingertip Force Sensing**|机构待确认|[2602.07326](http://arxiv.org/abs/2602.07326)|null|
+|**2026-02-06**|**MosaicThinker: On-Device Visual Spatial Reasoning for Embodied AI via Iterative Construction of Space Representation**|机构待确认|[2602.07082](http://arxiv.org/abs/2602.07082)|null|
+|**2026-02-06**|**SURE: Safe Uncertainty-Aware Robot-Environment Interaction using Trajectory Optimization**|机构待确认|[2602.06864](http://arxiv.org/abs/2602.06864)|null|
+|**2026-02-06**|**RAPID: Reconfigurable, Adaptive Platform for Iterative Design**|机构待确认|[2602.06653](http://arxiv.org/abs/2602.06653)|null|
+|**2026-02-06**|**Force Generative Imitation Learning: Bridging Position Trajectory and Force Commands through Control Technique**|机构待确认|[2602.06620](http://arxiv.org/abs/2602.06620)|null|
+|**2026-02-06**|**The Law of Task-Achieving Body Motion: Axiomatizing Success of Robot Manipulation Actions**|机构待确认|[2602.06572](http://arxiv.org/abs/2602.06572)|null|
+|**2026-02-06**|**Beyond the Majority: Long-tail Imitation Learning for Robotic Manipulation**|机构待确认|[2602.06512](http://arxiv.org/abs/2602.06512)|null|
+|**2026-02-06**|**World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy**|机构待确认|[2602.06508](http://arxiv.org/abs/2602.06508)|null|
+|**2026-02-06**|**Nipping the Drift in the Bud: Retrospective Rectification for Robust Vision-Language Navigation**|机构待确认|[2602.06356](http://arxiv.org/abs/2602.06356)|null|
+|**2026-02-06**|**A High-Fidelity Robotic Manipulator Teleoperation Framework for Human-Centered Augmented Reality Evaluation**|机构待确认|[2602.06273](http://arxiv.org/abs/2602.06273)|null|
+|**2026-02-05**|**TaSA: Two-Phased Deep Predictive Learning of Tactile Sensory Attenuation for Improving In-Grasp Manipulation**|机构待确认|[2602.05468](http://arxiv.org/abs/2602.05468)|null|
+|**2026-02-05**|**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**|机构待确认|[2602.05233](http://arxiv.org/abs/2602.05233)|null|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 48 / 84 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-47.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-46.html">46</a>
+<a href="./page-47.html">47</a>
+<span aria-current="page">48</span>
+<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-49.html" rel="next">下一页</a>
+</nav>
+

@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 24 / 84 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-23.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-22.html">22</a>
+<a href="./page-23.html">23</a>
+<span aria-current="page">24</span>
+<a href="./page-25.html">25</a>
+<a href="./page-26.html">26</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-25.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-08-05**|**VLAff: Vision-Language-Affordance Model for Unified Actionable Affordances**|机构待确认|[2608.05215](http://arxiv.org/abs/2608.05215)|**[link](https://ojh6404.github.io/vlaff/)**|
+|**2026-08-05**|**BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation**|机构待确认|[2608.05042](http://arxiv.org/abs/2608.05042)|null|
+|**2026-08-05**|**RORA: Realistic Object Reconstruction with Articulation**|机构待确认|[2608.04842](http://arxiv.org/abs/2608.04842)|null|
+|**2026-08-05**|**Differential 6-DOF Pose Estimation with Provable First-Order Immunity to Camera Calibration Errors**|机构待确认|[2608.04673](http://arxiv.org/abs/2608.04673)|**[link](https://github.com/zyoungszu/pami2026)**|
+|**2026-08-06**|**MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight**|机构待确认|[2608.04657](http://arxiv.org/abs/2608.04657)|null|
+|**2026-08-05**|**Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models**|机构待确认|[2608.04404](http://arxiv.org/abs/2608.04404)|null|
+|**2026-08-05**|**CofactVLA: Deconfounding Vision-Language-Action Models via Counterfactual Intervention**|机构待确认|[2608.04396](http://arxiv.org/abs/2608.04396)|null|
+|**2026-08-04**|**SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation**|机构待确认|[2608.04196](http://arxiv.org/abs/2608.04196)|**[link](https://lin-nie.github.io/SiMDex/)**|
+|**2026-08-04**|**Kitchen Robotic Manipulation utilizing Foundation Models**|机构待确认|[2608.04042](http://arxiv.org/abs/2608.04042)|null|
+|**2026-08-04**|**Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent**|机构待确认|[2608.03979](http://arxiv.org/abs/2608.03979)|**[link](https://github.com/Osilly/Vision-DeepResearch)**|
+|**2026-08-04**|**Bimanual Manipulation Within an 8 GB Budget: Zero-Copy Sensing and Quantized ACT on an Entry-Level Jetson**|机构待确认|[2608.03938](http://arxiv.org/abs/2608.03938)|null|
+|**2026-08-04**|**LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation**|机构待确认|[2608.03701](http://arxiv.org/abs/2608.03701)|null|
+|**2026-08-04**|**Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking**|机构待确认|[2608.03231](http://arxiv.org/abs/2608.03231)|null|
+|**2026-08-04**|**Accelerating Human-Aware Robot Trajectory Generation via Diffusion and Consistency Distillation**|机构待确认|[2608.03159](http://arxiv.org/abs/2608.03159)|null|
+|**2026-08-04**|**DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units**|机构待确认|[2608.03127](http://arxiv.org/abs/2608.03127)|null|
+|**2026-08-04**|**A Hierarchical Approach to Imitation Learning for Manipulation Tasks Requiring Time Varying Forces**|机构待确认|[2608.03103](http://arxiv.org/abs/2608.03103)|null|
+|**2026-08-04**|**EmbodiedVAE: Disentangled Video VAE for Efficient and Controllable Embodied Manipulation**|机构待确认|[2608.02990](http://arxiv.org/abs/2608.02990)|null|
+|**2026-08-03**|**Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data**|机构待确认|[2608.02580](http://arxiv.org/abs/2608.02580)|null|
+|**2026-08-03**|**Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models**|机构待确认|[2608.02497](http://arxiv.org/abs/2608.02497)|null|
+|**2026-08-03**|**Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models**|机构待确认|[2608.02197](http://arxiv.org/abs/2608.02197)|null|
+|**2026-08-03**|**Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills**|机构待确认|[2608.01851](http://arxiv.org/abs/2608.01851)|null|
+|**2026-08-03**|**Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies**|机构待确认|[2608.01826](http://arxiv.org/abs/2608.01826)|null|
+|**2026-08-03**|**TWINS: A Tactile Wearable Isomorphic Arm Networked System for Contact-Rich Manipulation Learning**|机构待确认|[2608.01733](http://arxiv.org/abs/2608.01733)|null|
+|**2026-08-03**|**AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation**|机构待确认|[2608.01603](http://arxiv.org/abs/2608.01603)|null|
+|**2026-08-03**|**Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models**|机构待确认|[2608.01573](http://arxiv.org/abs/2608.01573)|null|
+|**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|机构待确认|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
+|**2026-08-02**|**Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions**|机构待确认|[2608.01083](http://arxiv.org/abs/2608.01083)|null|
+|**2026-08-02**|**OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation**|机构待确认|[2608.01066](http://arxiv.org/abs/2608.01066)|null|
+|**2026-07-31**|**Diagnosing Compositional Generalization in Sequential Robot Tasks**|机构待确认|[2607.29687](http://arxiv.org/abs/2607.29687)|null|
+|**2026-07-31**|**RayViT: Ray-Conditioned Visual Representations for Viewpoint-Robust Imitation Learning**|机构待确认|[2607.29622](http://arxiv.org/abs/2607.29622)|null|
+|**2026-07-31**|**When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning**|机构待确认|[2607.29617](http://arxiv.org/abs/2607.29617)|null|
+|**2026-07-31**|**WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning**|机构待确认|[2607.29613](http://arxiv.org/abs/2607.29613)|null|
+|**2026-07-31**|**Safe Vision Language Action Models via Barrier Enhanced Flow Matching**|机构待确认|[2607.29569](http://arxiv.org/abs/2607.29569)|null|
+|**2026-07-31**|**STAGE: STyle-controllable Action GEneration for personalized autonomous driving**|机构待确认|[2607.29517](http://arxiv.org/abs/2607.29517)|**[link](https://github.com/CarlDegio/STAGE)**|
+|**2026-07-31**|**Temporal Policy: History-Initialized Action Generation for Robotic Learning from Demonstration**|机构待确认|[2607.29482](http://arxiv.org/abs/2607.29482)|**[link](https://github.com/dmiller12/TemporalPolicy)**|
+|**2026-07-31**|**BWM: A Low-Cost High-Fidelity World Simulator for Robot Learning**|机构待确认|[2607.29302](http://arxiv.org/abs/2607.29302)|null|
+|**2026-07-31**|**TRACT: Temporally Routed Action Chunks with Chronological Phase Authority for Contact-Rich Manipulation**|机构待确认|[2607.29285](http://arxiv.org/abs/2607.29285)|null|
+|**2026-07-31**|**ActFovea: Runtime Safeguarding for VLA Policies via Spatiotemporal Visual-Action Consistency**|机构待确认|[2607.29169](http://arxiv.org/abs/2607.29169)|**[link](https://github.com/SunnyYWD/ActFovea.git)**|
+|**2026-07-30**|**Mirror Learning**|机构待确认|[2607.28737](http://arxiv.org/abs/2607.28737)|null|
+|**2026-07-30**|**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**|机构待确认|[2607.28625](http://arxiv.org/abs/2607.28625)|**[link](https://ace-data-engine.github.io/ACE-Data-0/)**|
+|**2026-07-30**|**QuantWAMs: Calibrating at the Right Granularity for World Action Models**|机构待确认|[2607.28405](http://arxiv.org/abs/2607.28405)|null|
+|**2026-08-01**|**Hand-Object Interaction in the Age of Large Foundation Models:Reconstruction, Generation, and Embodied Transfer**|机构待确认|[2607.28394](http://arxiv.org/abs/2607.28394)|null|
+|**2026-07-30**|**SemAnCorr: Semantic Anchored Correspondence for Zero-Shot Manipulation Skill Transfer**|机构待确认|[2607.28382](http://arxiv.org/abs/2607.28382)|null|
+|**2026-07-30**|**LM-GRASP: Instance-Specific Language Models for Combinatorial Construction via Online Imitation Learning**|机构待确认|[2607.28135](http://arxiv.org/abs/2607.28135)|null|
+|**2026-07-30**|**RoboBRIDGE: A Modular Framework for Bridging Policies to Robust Real-World Robotic Agents**|机构待确认|[2607.27881](http://arxiv.org/abs/2607.27881)|null|
+|**2026-07-30**|**DexDirect: Direct Kinesthetic Arm Guidance for Efficient Dexterous Demonstration Collection**|机构待确认|[2607.27784](http://arxiv.org/abs/2607.27784)|null|
+|**2026-07-30**|**RedFlow: Redirect Failure into Action-Level Corrections for Flow-matching VLA Policy**|机构待确认|[2607.27782](http://arxiv.org/abs/2607.27782)|null|
+|**2026-07-30**|**World Action Planner: Generalizable Decision-Making with Action-Conditioned World Models**|机构待确认|[2607.27599](http://arxiv.org/abs/2607.27599)|null|
+|**2026-07-30**|**Cross-Embodiment Transfer via Behavior-Aligned Representations**|机构待确认|[2607.27549](http://arxiv.org/abs/2607.27549)|**[link](https://ajaysridhar.com/barx/)**|
+|**2026-07-29**|**Failure Detection for Surgical Robot Imitation Policies via Flow-Matching World Modeling**|机构待确认|[2607.27511](http://arxiv.org/abs/2607.27511)|null|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 24 / 84 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-23.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-22.html">22</a>
+<a href="./page-23.html">23</a>
+<span aria-current="page">24</span>
+<a href="./page-25.html">25</a>
+<a href="./page-26.html">26</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-25.html" rel="next">下一页</a>
+</nav>
+

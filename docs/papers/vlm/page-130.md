@@ -1,0 +1,100 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-129.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
+<span aria-current="page">130</span>
+<a href="./page-131.html">131</a>
+<a href="./page-131.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|机构待确认|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/PPjmchen/VLMPC)**|
+|**2025-04-08**|**A Taxonomy of Self-Handover**|机构待确认|[2504.04939](http://arxiv.org/abs/2504.04939)|null|
+|**2025-04-07**|**SCAM: A Real-World Typographic Robustness Evaluation for Multimodal Foundation Models**|机构待确认|[2504.04893](http://arxiv.org/abs/2504.04893)|null|
+|**2025-04-07**|**Don't Lag, RAG: Training-Free Adversarial Detection Using RAG**|机构待确认|[2504.04858](http://arxiv.org/abs/2504.04858)|null|
+|**2025-04-07**|**OCC-MLLM-CoT-Alpha: Towards Multi-stage Occlusion Recognition Based on Large Language Models via 3D-Aware Supervision and Chain-of-Thoughts Guidance**|机构待确认|[2504.04781](http://arxiv.org/abs/2504.04781)|null|
+|**2025-04-07**|**Feedback-Enhanced Hallucination-Resistant Vision-Language Model for Real-Time Scene Understanding**|机构待确认|[2504.04772](http://arxiv.org/abs/2504.04772)|null|
+|**2025-04-07**|**Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions**|机构待确认|[2504.04744](http://arxiv.org/abs/2504.04744)|null|
+|**2025-04-07**|**Enhancing Compositional Reasoning in Vision-Language Models with Synthetic Preference Data**|机构待确认|[2504.04740](http://arxiv.org/abs/2504.04740)|**[link](https://github.com/samarth4149/SCRAMBLe)**|
+|**2025-04-06**|**M2IV: Towards Efficient and Fine-grained Multimodal In-Context Learning in Large Vision-Language Models**|机构待确认|[2504.04633](http://arxiv.org/abs/2504.04633)|null|
+|**2025-04-06**|**Foundation Models for Software Engineering of Cyber-Physical Systems: the Road Ahead**|机构待确认|[2504.04630](http://arxiv.org/abs/2504.04630)|null|
+|**2025-04-06**|**Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection**|机构待确认|[2504.04517](http://arxiv.org/abs/2504.04517)|**[link](https://github.com/jaychempan/ETS)**|
+|**2025-04-06**|**OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning**|机构待确认|[2504.04348](http://arxiv.org/abs/2504.04348)|null|
+|**2025-04-06**|**MedM-VL: What Makes a Good Medical LVLM?**|机构待确认|[2504.04323](http://arxiv.org/abs/2504.04323)|**[link](https://github.com/MSIIP/MedM-VL)**|
+|**2025-04-05**|**GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill**|机构待确认|[2504.04191](http://arxiv.org/abs/2504.04191)|null|
+|**2025-04-05**|**LATTE: Lightweight Attention-based Traffic Accident Anticipation Engine**|机构待确认|[2504.04103](http://arxiv.org/abs/2504.04103)|null|
+|**2025-04-05**|**TARAC: Mitigating Hallucination in LVLMs via Temporal Attention Real-time Accumulative Connection**|机构待确认|[2504.04099](http://arxiv.org/abs/2504.04099)|null|
+|**2025-04-04**|**VideoComp: Advancing Fine-Grained Compositional and Temporal Alignment in Video-Text Models**|机构待确认|[2504.03970](http://arxiv.org/abs/2504.03970)|**[link](https://github.com/google-deepmind/video_comp)**|
+|**2025-04-04**|**Know What You do Not Know: Verbalized Uncertainty Estimation Robustness on Corrupted Images in Vision-Language Models**|机构待确认|[2504.03440](http://arxiv.org/abs/2504.03440)|null|
+|**2025-04-04**|**SARLANG-1M: A Benchmark for Vision-Language Modeling in SAR Image Understanding**|机构待确认|[2504.03254](http://arxiv.org/abs/2504.03254)|**[link](https://github.com/Jimmyxichen/SARLANG-1M)**|
+|**2025-04-04**|**Seeing is Believing: Belief-Space Planning with Foundation Models as Uncertainty Estimators**|机构待确认|[2504.03245](http://arxiv.org/abs/2504.03245)|null|
+|**2025-04-04**|**Mamba as a Bridge: Where Vision Foundation Models Meet Vision Language Models for Domain-Generalized Semantic Segmentation**|机构待确认|[2504.03193](http://arxiv.org/abs/2504.03193)|**[link](https://github.com/devinxzhang/MFuser)**|
+|**2025-04-04**|**NuScenes-SpatialQA: A Spatial Understanding and Reasoning Benchmark for Vision-Language Models in Autonomous Driving**|机构待确认|[2504.03164](http://arxiv.org/abs/2504.03164)|null|
+|**2025-04-04**|**TokenFLEX: Unified VLM Training for Flexible Visual Tokens Inference**|机构待确认|[2504.03154](http://arxiv.org/abs/2504.03154)|null|
+|**2025-04-04**|**MORAL: A Multimodal Reinforcement Learning Framework for Decision Making in Autonomous Laboratories**|机构待确认|[2504.03153](http://arxiv.org/abs/2504.03153)|null|
+|**2025-04-03**|**QID: Efficient Query-Informed ViTs in Data-Scarce Regimes for OCR-free Visual Document Understanding**|机构待确认|[2504.02971](http://arxiv.org/abs/2504.02971)|null|
+|**2025-04-03**|**STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection**|机构待确认|[2504.02823](http://arxiv.org/abs/2504.02823)|null|
+|**2025-04-03**|**Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models**|机构待确认|[2504.02821](http://arxiv.org/abs/2504.02821)|**[link](https://github.com/ExplainableML/sae-for-vlm)**|
+|**2025-04-03**|**Systematic Evaluation of Large Vision-Language Models for Surgical Artificial Intelligence**|机构待确认|[2504.02799](http://arxiv.org/abs/2504.02799)|null|
+|**2025-04-03**|**Robot-Led Vision Language Model Wellbeing Assessment of Children**|机构待确认|[2504.02765](http://arxiv.org/abs/2504.02765)|null|
+|**2025-04-04**|**Rethinking RL Scaling for Vision Language Models: A Transparent, From-Scratch Framework and Comprehensive Evaluation Scheme**|机构待确认|[2504.02587](http://arxiv.org/abs/2504.02587)|**[link](https://github.com/GAIR-NLP/MAYE)**|
+|**2025-04-03**|**Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision**|机构待确认|[2504.02477](http://arxiv.org/abs/2504.02477)|**[link](https://github.com/Xiaofeng-Han-Res/MF-RV)**|
+|**2025-04-03**|**Scaling Video-Language Models to 10K Frames via Hierarchical Differential Distillation**|机构待确认|[2504.02438](http://arxiv.org/abs/2504.02438)|**[link](https://github.com/steven-ccq/ViLAMP)**|
+|**2025-04-03**|**ReuseDroid: A VLM-empowered Android UI Test Migrator Boosted by Active Feedback**|机构待确认|[2504.02357](http://arxiv.org/abs/2504.02357)|null|
+|**2025-04-03**|**Large (Vision) Language Models are Unsupervised In-Context Learners**|机构待确认|[2504.02349](http://arxiv.org/abs/2504.02349)|**[link](https://github.com/mlbio-epfl/joint-inference)**|
+|**2025-04-03**|**Re-thinking Temporal Search for Long-Form Video Understanding**|机构待确认|[2504.02259](http://arxiv.org/abs/2504.02259)|null|
+|**2025-04-03**|**SocialGesture: Delving into Multi-person Gesture Understanding**|机构待确认|[2504.02244](http://arxiv.org/abs/2504.02244)|null|
+|**2025-04-02**|**FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs**|机构待确认|[2504.01916](http://arxiv.org/abs/2504.01916)|**[link](https://github.com/tiiuae/FineLIP)**|
+|**2025-04-02**|**Is Temporal Prompting All We Need For Limited Labeled Action Recognition?**|机构待确认|[2504.01890](http://arxiv.org/abs/2504.01890)|null|
+|**2025-04-02**|**Prompting Medical Vision-Language Models to Mitigate Diagnosis Bias by Generating Realistic Dermoscopic Images**|机构待确认|[2504.01838](http://arxiv.org/abs/2504.01838)|**[link](https://github.com/munia03/dermdit)**|
+|**2025-04-02**|**BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing**|机构待确认|[2504.01786](http://arxiv.org/abs/2504.01786)|null|
+|**2025-04-02**|**AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization**|机构待确认|[2504.01735](http://arxiv.org/abs/2504.01735)|null|
+|**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|机构待确认|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
+|**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|机构待确认|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
+|**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|机构待确认|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
+|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|机构待确认|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
+|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|机构待确认|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
+|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|机构待确认|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
+|**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|机构待确认|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
+|**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|机构待确认|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
+|**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|机构待确认|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 130 / 131 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-129.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
+<span aria-current="page">130</span>
+<a href="./page-131.html">131</a>
+<a href="./page-131.html" rel="next">下一页</a>
+</nav>
+

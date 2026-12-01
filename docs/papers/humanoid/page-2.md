@@ -1,0 +1,100 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#humanoid) · [使用说明](../../README.html#usage)
+
+<h1>Humanoid</h1>
+
+人形机器人、全身控制与移动操作。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 868 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|机构待确认|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
+|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|机构待确认|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
+|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|机构待确认|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
+|**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|机构待确认|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
+|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO, Nantes Univ - ECN<br>LAAS-GEPETTO <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
+|**2026-11-19**|**Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning**|机构待确认|[2611.26054](https://arxiv.org/abs/2611.26054)|null|
+|**2026-11-19**|**Fast and Accurate Body Estimation in Pixels, World Space and Scenes**|机构待确认|[2611.25801](https://arxiv.org/abs/2611.25801)|null|
+|**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|机构待确认|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|机构待确认|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
+|**2026-11-18**|**Render the Robot, Generate the World: One Video World Model Across Embodiments**|机构待确认|[2611.24925](https://arxiv.org/abs/2611.24925)|**[link](https://doppelwm.github.io/)**|
+|**2026-11-18**|**QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots**|机构待确认|[2611.24279](https://arxiv.org/abs/2611.24279)|**[link](https://github.com/haraduka/qddmm)**|
+|**2026-11-18**|**SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models**|机构待确认|[2611.24074](https://arxiv.org/abs/2611.24074)|null|
+|**2026-11-18**|**ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors**|机构待确认|[2611.23916](https://arxiv.org/abs/2611.23916)|null|
+|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|机构待确认|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
+|**2026-11-17**|**Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment**|机构待确认|[2611.22445](https://arxiv.org/abs/2611.22445)|null|
+|**2026-11-17**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|机构待确认|[2611.22275](https://arxiv.org/abs/2611.22275)|**[link](https://heaveho-humanoid.github.io/)**|
+|**2026-11-17**|**ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline**|机构待确认|[2611.22258](https://arxiv.org/abs/2611.22258)|null|
+|**2026-11-16**|**ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression**|机构待确认|[2611.20950](https://arxiv.org/abs/2611.20950)|null|
+|**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|机构待确认|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
+|**2026-11-16**|**QTOP: Scaling Humanoid Motion Tracking with Quantile Critics**|机构待确认|[2611.20791](https://arxiv.org/abs/2611.20791)|null|
+|**2026-11-16**|**SG-ODOM: Event-Driven Proprioceptive State Estimation with Stability-Gated Contact Updates for Legged Robots**|机构待确认|[2611.20710](https://arxiv.org/abs/2611.20710)|**[link](https://github.com/ori-drs/SG-ODOM)**|
+|**2026-11-16**|**XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute**|机构待确认|[2611.20452](https://arxiv.org/abs/2611.20452)|null|
+|**2026-11-15**|**MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams**|机构待确认|[2611.19998](https://arxiv.org/abs/2611.19998)|null|
+|**2026-11-14**|**Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots**|机构待确认|[2611.19616](https://arxiv.org/abs/2611.19616)|null|
+|**2026-11-14**|**ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation**|机构待确认|[2611.19153](https://arxiv.org/abs/2611.19153)|**[link](https://impedancemimic.github.io/ImpedanceMimic/)**|
+|**2026-11-14**|**Leaning Over to Reach Far-Away Objects**|机构待确认|[2611.19100](https://arxiv.org/abs/2611.19100)|**[link](https://h12leaner.github.io/)**|
+|**2026-11-14**|**Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies**|机构待确认|[2611.19047](https://arxiv.org/abs/2611.19047)|null|
+|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|机构待确认|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
+|**2026-11-13**|**When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners**|机构待确认|[2611.18491](https://arxiv.org/abs/2611.18491)|**[link](https://github.com/mkhoshnam/Selfplay-PPO-handover)**|
+|**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|机构待确认|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
+|**2026-11-13**|**VLAN: Vision-Language Accessible Navigation**|机构待确认|[2611.18346](https://arxiv.org/abs/2611.18346)|**[link](https://github.com/InSAI-Lab/VLAN)**|
+|**2026-11-13**|**PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots**|机构待确认|[2611.18110](https://arxiv.org/abs/2611.18110)|**[link](https://ariael21.github.io/polimop.html)**|
+|**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|机构待确认|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
+|**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|机构待确认|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
+|**2026-11-12**|**FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation**|机构待确认|[2611.17142](https://arxiv.org/abs/2611.17142)|null|
+|**2026-11-12**|**EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming**|机构待确认|[2611.16728](https://arxiv.org/abs/2611.16728)|null|
+|**2026-11-12**|**BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU**|机构待确认|[2611.16422](https://arxiv.org/abs/2611.16422)|**[link](https://github.com/fuyichen0725/blinkmimic)**|
+|**2026-11-12**|**PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control**|机构待确认|[2611.16188](https://arxiv.org/abs/2611.16188)|null|
+|**2026-11-11**|**Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority**|机构待确认|[2611.15928](https://arxiv.org/abs/2611.15928)|null|
+|**2026-11-11**|**Reading the Table: Sim-to-Real Game State Detection for the Chef&#x27;s Hat Card Game**|机构待确认|[2611.15524](https://arxiv.org/abs/2611.15524)|**[link](https://dnd-sidc.github.io/)**|
+|**2026-11-11**|**Elastra: A Simulation Framework for Elastic Bodies**|机构待确认|[2611.15112](https://arxiv.org/abs/2611.15112)|**[link](https://github.com/yichg/elastra)**|
+|**2026-11-11**|**CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction**|机构待确认|[2611.15101](https://arxiv.org/abs/2611.15101)|null|
+|**2026-11-11**|**ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking**|机构待确认|[2611.14985](https://arxiv.org/abs/2611.14985)|null|
+|**2026-11-11**|**From a Single RGB Image to Robot Execution: Metric Scene Alignment and Contact-Guided Retargeting**|机构待确认|[2611.14981](https://arxiv.org/abs/2611.14981)|null|
+|**2026-11-11**|**Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles**|机构待确认|[2611.14853](https://arxiv.org/abs/2611.14853)|null|
+|**2026-11-10**|**Personalized Affective Perception via Continual Learning in Human-Agent Negotiation**|机构待确认|[2611.14247](http://arxiv.org/abs/2611.14247)|null|
+|**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|机构待确认|[2611.13929](http://arxiv.org/abs/2611.13929)|null|
+|**2026-11-16**|**AHEADance: Anticipatory Humanoid Dance from Streaming Audio**|机构待确认|[2611.13370](http://arxiv.org/abs/2611.13370)|null|
+|**2026-11-09**|**Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation**|机构待确认|[2611.12409](http://arxiv.org/abs/2611.12409)|null|
+|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|机构待确认|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
+
+</div>
+
+<p class="page-summary">共 868 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+

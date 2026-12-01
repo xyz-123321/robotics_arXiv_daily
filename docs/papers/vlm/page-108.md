@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-107.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-106.html">106</a>
+<a href="./page-107.html">107</a>
+<span aria-current="page">108</span>
+<a href="./page-109.html">109</a>
+<a href="./page-110.html">110</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-109.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-08-14**|**Utilizing Vision-Language Models as Action Models for Intent Recognition and Assistance**|机构待确认|[2508.11093](http://arxiv.org/abs/2508.11093)|null|
+|**2025-08-14**|**Are Large Pre-trained Vision Language Models Effective Construction Safety Inspectors?**|机构待确认|[2508.11011](http://arxiv.org/abs/2508.11011)|null|
+|**2025-08-14**|**Not There Yet: Evaluating Vision Language Models in Simulating the Visual Perception of People with Low Vision**|机构待确认|[2508.10972](http://arxiv.org/abs/2508.10972)|null|
+|**2025-08-14**|**AEGIS: Authenticity Evaluation Benchmark for AI-Generated Video Sequences**|机构待确认|[2508.10771](http://arxiv.org/abs/2508.10771)|null|
+|**2025-08-14**|**From Diagnosis to Improvement: Probing Spatio-Physical Reasoning in Vision Language Models**|机构待确认|[2508.10770](http://arxiv.org/abs/2508.10770)|null|
+|**2025-08-14**|**IADGPT: Unified LVLM for Few-Shot Industrial Anomaly Detection, Localization, and Reasoning via In-Context Learning**|机构待确认|[2508.10681](http://arxiv.org/abs/2508.10681)|null|
+|**2025-08-14**|**AddressVLM: Cross-view Alignment Tuning for Image Address Localization using Large Vision-Language Models**|机构待确认|[2508.10667](http://arxiv.org/abs/2508.10667)|null|
+|**2025-08-14**|**SemPT: Semantic Prompt Tuning for Vision-Language Models**|机构待确认|[2508.10645](http://arxiv.org/abs/2508.10645)|null|
+|**2025-08-14**|**ChatENV: An Interactive Vision-Language Model for Sensor-Guided Environmental Monitoring and Scenario Simulation**|机构待确认|[2508.10635](http://arxiv.org/abs/2508.10635)|null|
+|**2025-08-14**|**Retrieval-Augmented Prompt for OOD Detection**|机构待确认|[2508.10556](http://arxiv.org/abs/2508.10556)|null|
+|**2025-08-14**|**DiFaR: Enhancing Multimodal Misinformation Detection with Diverse, Factual, and Relevant Rationales**|机构待确认|[2508.10444](http://arxiv.org/abs/2508.10444)|null|
+|**2025-08-14**|**MM-Food-100K: A 100,000-Sample Multimodal Food Intelligence Dataset with Verifiable Provenance**|机构待确认|[2508.10429](http://arxiv.org/abs/2508.10429)|**[link](https://huggingface.co/datasets/Codatta/MM-Food-100K)**|
+|**2025-08-14**|**STRIDE-QA: Visual Question Answering Dataset for Spatiotemporal Reasoning in Urban Driving Scenes**|机构待确认|[2508.10427](http://arxiv.org/abs/2508.10427)|**[link](https://turingmotors.github.io/stride-qa/)**|
+|**2025-08-14**|**PQ-DAF: Pose-driven Quality-controlled Data Augmentation for Data-scarce Driver Distraction Detection**|机构待确认|[2508.10397](http://arxiv.org/abs/2508.10397)|null|
+|**2025-08-14**|**Contrast Sensitivity Function of Multimodal Vision-Language Models**|机构待确认|[2508.10367](http://arxiv.org/abs/2508.10367)|null|
+|**2025-08-14**|**JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics**|机构待确认|[2508.10287](http://arxiv.org/abs/2508.10287)|null|
+|**2025-08-14**|**MRFD: Multi-Region Fusion Decoding with Self-Consistency for Mitigating Hallucinations in LVLMs**|机构待确认|[2508.10264](http://arxiv.org/abs/2508.10264)|null|
+|**2025-08-13**|**Efficient Forward-Only Data Valuation for Pretrained LLMs and VLMs**|机构待确认|[2508.10180](http://arxiv.org/abs/2508.10180)|null|
+|**2025-08-13**|**SynSpill: Improved Industrial Spill Detection With Synthetic Data**|机构待确认|[2508.10171](http://arxiv.org/abs/2508.10171)|null|
+|**2025-08-13**|**Interpretable Oracle Bone Script Decipherment through Radical and Pictographic Analysis with LVLMs**|机构待确认|[2508.10113](http://arxiv.org/abs/2508.10113)|**[link](https://github.com/PKXX1943/PD-OBS)**|
+|**2025-08-13**|**LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit**|机构待确认|[2508.09981](http://arxiv.org/abs/2508.09981)|**[link](https://github.com/ModelTC/LightCompress)**|
+|**2025-08-13**|**January Food Benchmark (JFB): A Public Benchmark Dataset and Evaluation Suite for Multimodal Food Analysis**|机构待确认|[2508.09966](http://arxiv.org/abs/2508.09966)|null|
+|**2025-08-14**|**Prototype-Guided Diffusion: Visual Conditioning without External Memory**|机构待确认|[2508.09922](http://arxiv.org/abs/2508.09922)|null|
+|**2025-08-12**|**OpenCUA: Open Foundations for Computer-Use Agents**|机构待确认|[2508.09123](http://arxiv.org/abs/2508.09123)|null|
+|**2025-08-12**|**Bridging Formal Language with Chain-of-Thought Reasoning to Geometry Problem Solving**|机构待确认|[2508.09099](http://arxiv.org/abs/2508.09099)|null|
+|**2025-08-12**|**Addressing Bias in VLMs for Glaucoma Detection Without Protected Attribute Supervision**|机构待确认|[2508.09087](http://arxiv.org/abs/2508.09087)|null|
+|**2025-08-13**|**GeoVLA: Empowering 3D Representations in Vision-Language-Action Models**|机构待确认|[2508.09071](http://arxiv.org/abs/2508.09071)|**[link](https://linsun449.github.io/GeoVLA/)**|
+|**2025-08-12**|**VLM-3D:End-to-End Vision-Language Models for Open-World 3D Perception**|机构待确认|[2508.09061](http://arxiv.org/abs/2508.09061)|null|
+|**2025-08-12**|**MVISU-Bench: Benchmarking Mobile Agents for Real-World Tasks by Multi-App, Vague, Interactive, Single-App and Unethical Instructions**|机构待确认|[2508.09057](http://arxiv.org/abs/2508.09057)|null|
+|**2025-08-12**|**Rational Inverse Reasoning**|机构待确认|[2508.08983](http://arxiv.org/abs/2508.08983)|null|
+|**2025-08-12**|**How Does a Virtual Agent Decide Where to Look? -- Symbolic Cognitive Reasoning for Embodied Head Rotation**|机构待确认|[2508.08930](http://arxiv.org/abs/2508.08930)|null|
+|**2025-08-12**|**Safe Semantics, Unsafe Interpretations: Tackling Implicit Reasoning Safety in Large Vision-Language Models**|机构待确认|[2508.08926](http://arxiv.org/abs/2508.08926)|null|
+|**2025-08-12**|**3DFroMLLM: 3D Prototype Generation only from Pretrained Multimodal LLMs**|机构待确认|[2508.08821](http://arxiv.org/abs/2508.08821)|null|
+|**2025-08-12**|**SafeFix: Targeted Model Repair via Controlled Image Generation**|机构待确认|[2508.08701](http://arxiv.org/abs/2508.08701)|**[link](https://github.com/oxu2/SafeFix)**|
+|**2025-08-12**|**STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision**|机构待确认|[2508.08688](http://arxiv.org/abs/2508.08688)|null|
+|**2025-08-12**|**AME: Aligned Manifold Entropy for Robust Vision-Language Distillation**|机构待确认|[2508.08644](http://arxiv.org/abs/2508.08644)|null|
+|**2025-08-13**|**Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization**|机构待确认|[2508.08604](http://arxiv.org/abs/2508.08604)|null|
+|**2025-08-12**|**Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation**|机构待确认|[2508.08570](http://arxiv.org/abs/2508.08570)|null|
+|**2025-08-11**|**VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models**|机构待确认|[2508.08521](http://arxiv.org/abs/2508.08521)|null|
+|**2025-08-11**|**Re:Verse -- Can Your VLM Read a Manga?**|机构待确认|[2508.08508](http://arxiv.org/abs/2508.08508)|null|
+|**2025-08-11**|**ODYSSEY: Open-World Quadrupeds Exploration and Manipulation for Long-Horizon Tasks**|机构待确认|[2508.08240](http://arxiv.org/abs/2508.08240)|null|
+|**2025-08-11**|**Spatial-ORMLLM: Improve Spatial Relation Understanding in the Operating Room with Multimodal Large Language Model**|机构待确认|[2508.08199](http://arxiv.org/abs/2508.08199)|null|
+|**2025-08-11**|**BadPromptFL: A Novel Backdoor Threat to Prompt-based Federated Learning in Multimodal Models**|机构待确认|[2508.08040](http://arxiv.org/abs/2508.08040)|null|
+|**2025-08-11**|**TRIDE: A Text-assisted Radar-Image weather-aware fusion network for Depth Estimation**|机构待确认|[2508.08038](http://arxiv.org/abs/2508.08038)|**[link](https://github.com/harborsarah/TRIDE)**|
+|**2025-08-11**|**TAG: A Simple Yet Effective Temporal-Aware Approach for Zero-Shot Video Temporal Grounding**|机构待确认|[2508.07925](http://arxiv.org/abs/2508.07925)|**[link](https://github.com/Nuetee/TAG)**|
+|**2025-08-11**|**RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering**|机构待确认|[2508.07918](http://arxiv.org/abs/2508.07918)|null|
+|**2025-08-11**|**CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning**|机构待确认|[2508.07871](http://arxiv.org/abs/2508.07871)|null|
+|**2025-08-11**|**Effortless Vision-Language Model Specialization in Histopathology without Annotation**|机构待确认|[2508.07835](http://arxiv.org/abs/2508.07835)|**[link](https://github.com/DeepMicroscopy/Annotation-free-VLM-specialization)**|
+|**2025-08-11**|**MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization**|机构待确认|[2508.07833](http://arxiv.org/abs/2508.07833)|**[link](https://anaekin.github.io/MIMIC)**|
+|**2025-08-11**|**Architectural Co-Design for Zero-Shot Anomaly Detection: Decoupling Representation and Dynamically Fusing Features in CLIP**|机构待确认|[2508.07819](http://arxiv.org/abs/2508.07819)|**[link](https://github.com/cockmake/ACD-CLIP)**|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-107.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-106.html">106</a>
+<a href="./page-107.html">107</a>
+<span aria-current="page">108</span>
+<a href="./page-109.html">109</a>
+<a href="./page-110.html">110</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-109.html" rel="next">下一页</a>
+</nav>
+

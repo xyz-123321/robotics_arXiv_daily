@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 125 / 131 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-124.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-123.html">123</a>
+<a href="./page-124.html">124</a>
+<span aria-current="page">125</span>
+<a href="./page-126.html">126</a>
+<a href="./page-127.html">127</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-126.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-05-12**|**Reproducibility, Replicability, and Insights into Visual Document Retrieval with Late Interaction**|机构待确认|[2505.07730](http://arxiv.org/abs/2505.07730)|null|
+|**2025-05-12**|**Through the Looking Glass: Common Sense Consistency Evaluation of Weird Images**|机构待确认|[2505.07704](http://arxiv.org/abs/2505.07704)|null|
+|**2025-05-12**|**Beyond CLIP Generalization: Against Forward&Backward Forgetting Adapter for Continual Learning of Vision-Language Models**|机构待确认|[2505.07690](http://arxiv.org/abs/2505.07690)|null|
+|**2025-05-12**|**Simple Semi-supervised Knowledge Distillation from Vision-Language Models via $\mathbf{\texttt{D}}$ual-$\mathbf{\texttt{H}}$ead $\mathbf{\texttt{O}}$ ptimization**|机构待确认|[2505.07675](http://arxiv.org/abs/2505.07675)|**[link](https://github.com/erjui/DHO)**|
+|**2025-05-12**|**Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning**|机构待确认|[2505.07538](http://arxiv.org/abs/2505.07538)|null|
+|**2025-05-12**|**AI-Enabled Accurate Non-Invasive Assessment of Pulmonary Hypertension Progression via Multi-Modal Echocardiography**|机构待确认|[2505.07347](http://arxiv.org/abs/2505.07347)|null|
+|**2025-05-12**|**Skywork-VL Reward: An Effective Reward Model for Multimodal Understanding and Reasoning**|机构待确认|[2505.07263](http://arxiv.org/abs/2505.07263)|null|
+|**2025-05-12**|**Incomplete In-context Learning**|机构待确认|[2505.07251](http://arxiv.org/abs/2505.07251)|null|
+|**2025-05-12**|**UAV-CodeAgents: Scalable UAV Mission Planning via Multi-Agent ReAct and Vision-Language Reasoning**|机构待确认|[2505.07236](http://arxiv.org/abs/2505.07236)|null|
+|**2025-05-12**|**Language-Driven Dual Style Mixing for Single-Domain Generalized Object Detection**|机构待确认|[2505.07219](http://arxiv.org/abs/2505.07219)|**[link](https://github.com/qinhongda8/ldds)**|
+|**2025-05-12**|**Internet of Agents: Fundamentals, Applications, and Challenges**|机构待确认|[2505.07176](http://arxiv.org/abs/2505.07176)|null|
+|**2025-05-12**|**Critique Before Thinking: Mitigating Hallucination through Rationale-Augmented Instruction Tuning**|机构待确认|[2505.07172](http://arxiv.org/abs/2505.07172)|null|
+|**2025-05-12**|**EmoVLM-KD: Fusing Distilled Expertise with Vision-Language Models for Visual Emotion Analysis**|机构待确认|[2505.07164](http://arxiv.org/abs/2505.07164)|**[link](https://github.com/sange1104/EmoVLM-KD)**|
+|**2025-05-11**|**A Vision-Language Foundation Model for Leaf Disease Identification**|机构待确认|[2505.07019](http://arxiv.org/abs/2505.07019)|null|
+|**2025-05-11**|**Hallucination-Aware Multimodal Benchmark for Gastrointestinal Image Analysis with Large Vision-Language Models**|机构待确认|[2505.07001](http://arxiv.org/abs/2505.07001)|**[link](https://github.com/bhattarailab/Hallucination-Aware-VLM)**|
+|**2025-05-11**|**UniDiffGrasp: A Unified Framework Integrating VLM Reasoning and VLM-Guided Part Diffusion for Open-Vocabulary Constrained Grasping with Dual Arms**|机构待确认|[2505.06832](http://arxiv.org/abs/2505.06832)|null|
+|**2025-05-10**|**STRIVE: Structured Representation Integrating VLM Reasoning for Efficient Object Navigation**|机构待确认|[2505.06729](http://arxiv.org/abs/2505.06729)|null|
+|**2025-05-10**|**METOR: A Unified Framework for Mutual Enhancement of Objects and Relationships in Open-vocabulary Video Visual Relationship Detection**|机构待确认|[2505.06663](http://arxiv.org/abs/2505.06663)|**[link](https://github.com/wangyongqi558/METOR)**|
+|**2025-05-10**|**Integrating Video and Text: A Balanced Approach to Multimodal Summary Generation and Evaluation**|机构待确认|[2505.06594](http://arxiv.org/abs/2505.06594)|null|
+|**2025-05-09**|**MM-Skin: Enhancing Dermatology Vision-Language Model with an Image-Text Dataset Derived from Textbooks**|机构待确认|[2505.06152](http://arxiv.org/abs/2505.06152)|**[link](https://github.com/zwq803/mm-skin)**|
+|**2025-05-09**|**Leveraging Vision-Language Models for Visual Grounding and Analysis of Automotive UI**|机构待确认|[2505.05895](http://arxiv.org/abs/2505.05895)|null|
+|**2025-05-09**|**Describe Anything in Medical Images**|机构待确认|[2505.05804](http://arxiv.org/abs/2505.05804)|null|
+|**2025-05-09**|**3D CAVLA: Leveraging Depth and 3D Context to Generalize Vision Language Action Models for Unseen Tasks**|机构待确认|[2505.05800](http://arxiv.org/abs/2505.05800)|null|
+|**2025-05-08**|**Fine-Tuning Video-Text Contrastive Model for Primate Behavior Retrieval from Unlabeled Raw Videos**|机构待确认|[2505.05681](http://arxiv.org/abs/2505.05681)|null|
+|**2025-05-08**|**X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP**|机构待确认|[2505.05528](http://arxiv.org/abs/2505.05528)|**[link](https://github.com/HanxunH/XTransferBench)**|
+|**2025-05-08**|**Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging**|机构待确认|[2505.05464](http://arxiv.org/abs/2505.05464)|**[link](https://github.com/shiqichen17/vlm_merging)**|
+|**2025-05-08**|**SITE: towards Spatial Intelligence Thorough Evaluation**|机构待确认|[2505.05456](http://arxiv.org/abs/2505.05456)|null|
+|**2025-05-08**|**DSDrive: Distilling Large Language Model for Lightweight End-to-End Autonomous Driving with Unified Reasoning and Planning**|机构待确认|[2505.05360](http://arxiv.org/abs/2505.05360)|null|
+|**2025-05-08**|**Hearing and Seeing Through CLIP: A Framework for Self-Supervised Sound Source Localization**|机构待确认|[2505.05343](http://arxiv.org/abs/2505.05343)|**[link](https://github.com/swimmiing/ACL-SSL)**|
+|**2025-05-08**|**Mapping User Trust in Vision Language Models: Research Landscape, Challenges, and Prospects**|机构待确认|[2505.05318](http://arxiv.org/abs/2505.05318)|null|
+|**2025-05-08**|**Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models**|机构待确认|[2505.05189](http://arxiv.org/abs/2505.05189)|**[link](https://github.com/Kanyooo/Biomed-DPT)**|
+|**2025-05-08**|**OpenworldAUC: Towards Unified Evaluation and Optimization for Open-world Prompt Tuning**|机构待确认|[2505.05180](http://arxiv.org/abs/2505.05180)|**[link](https://github.com/huacong/openworldauc)**|
+|**2025-05-08**|**Probabilistic Embeddings for Frozen Vision-Language Models: Uncertainty Quantification with Gaussian Process Latent Variable Models**|机构待确认|[2505.05163](http://arxiv.org/abs/2505.05163)|null|
+|**2025-05-08**|**CacheFL: Efficient Federated Cache Model Fine-Tuning for Vision-Language Models**|机构待确认|[2505.05130](http://arxiv.org/abs/2505.05130)|null|
+|**2025-05-08**|**X-Driver: Explainable Autonomous Driving with Vision-Language Models**|机构待确认|[2505.05098](http://arxiv.org/abs/2505.05098)|null|
+|**2025-05-08**|**Image-Text Relation Prediction for Multilingual Tweets**|机构待确认|[2505.05040](http://arxiv.org/abs/2505.05040)|null|
+|**2025-05-09**|**G-FOCUS: Towards a Robust Method for Assessing UI Design Persuasiveness**|机构待确认|[2505.05026](http://arxiv.org/abs/2505.05026)|**[link](https://github.com/jeochris/wiserui-bench)**|
+|**2025-05-08**|**Split Matching for Inductive Zero-shot Semantic Segmentation**|机构待确认|[2505.05023](http://arxiv.org/abs/2505.05023)|null|
+|**2025-05-08**|**LVLM-MPC Collaboration for Autonomous Driving: A Safety-Aware and Task-Scalable Control Architecture**|机构待确认|[2505.04980](http://arxiv.org/abs/2505.04980)|null|
+|**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|机构待确认|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
+|**2025-05-07**|**"I Can See Forever!": Evaluating Real-time VideoLLMs for Assisting Individuals with Visual Impairments**|机构待确认|[2505.04488](http://arxiv.org/abs/2505.04488)|null|
+|**2025-05-07**|**DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception**|机构待确认|[2505.04410](http://arxiv.org/abs/2505.04410)|**[link](https://github.com/xiaomoguhz/declip)**|
+|**2025-05-07**|**CM1 -- A Dataset for Evaluating Few-Shot Information Extraction with Large Vision Language Models**|机构待确认|[2505.04214](http://arxiv.org/abs/2505.04214)|null|
+|**2025-05-07**|**R^3-VQA: "Read the Room" by Video Social Reasoning**|机构待确认|[2505.04147](http://arxiv.org/abs/2505.04147)|null|
+|**2025-05-06**|**X-Reasoner: Towards Generalizable Reasoning Across Modalities and Domains**|机构待确认|[2505.03981](http://arxiv.org/abs/2505.03981)|null|
+|**2025-05-06**|**Fill the Gap: Quantifying and Reducing the Modality Gap in Image-Text Representation Learning**|机构待确认|[2505.03703](http://arxiv.org/abs/2505.03703)|null|
+|**2025-05-06**|**Distribution-Conditional Generation: From Class Distribution to Creative Generation**|机构待确认|[2505.03667](http://arxiv.org/abs/2505.03667)|null|
+|**2025-05-06**|**Learning Unknown Spoof Prompts for Generalized Face Anti-Spoofing Using Only Real Face Images**|机构待确认|[2505.03611](http://arxiv.org/abs/2505.03611)|null|
+|**2025-05-06**|**Learning Knowledge-based Prompts for Robust 3D Mask Presentation Attack Detection**|机构待确认|[2505.03610](http://arxiv.org/abs/2505.03610)|null|
+|**2025-05-06**|**Mitigating Image Captioning Hallucinations in Vision-Language Models**|机构待确认|[2505.03420](http://arxiv.org/abs/2505.03420)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 125 / 131 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-124.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-123.html">123</a>
+<a href="./page-124.html">124</a>
+<span aria-current="page">125</span>
+<a href="./page-126.html">126</a>
+<a href="./page-127.html">127</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-126.html" rel="next">下一页</a>
+</nav>
+

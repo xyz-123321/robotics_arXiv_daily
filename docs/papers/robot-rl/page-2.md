@@ -1,0 +1,100 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#robot-rl) · [使用说明](../../README.html#usage)
+
+<h1>Robot RL and Adaptation</h1>
+
+机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 371 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|机构待确认|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
+|**2026-11-24**|**Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation**|机构待确认|[2611.32238](https://arxiv.org/abs/2611.32238)|null|
+|**2026-11-24**|**SkillHarness: Execution-Aware Coordination with Plug-and-Play Skills for Long-Horizon Traversal**|机构待确认|[2611.32186](https://arxiv.org/abs/2611.32186)|null|
+|**2026-11-24**|**OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation**|机构待确认|[2611.32185](https://arxiv.org/abs/2611.32185)|null|
+|**2026-11-24**|**Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations**|机构待确认|[2611.32101](https://arxiv.org/abs/2611.32101)|null|
+|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|机构待确认|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
+|**2026-11-24**|**Learning When a Robot Should Ask For Help: Adaptive Intervention Requests in Human-Robot Teaming**|机构待确认|[2611.31925](https://arxiv.org/abs/2611.31925)|null|
+|**2026-11-24**|**Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction**|机构待确认|[2611.31863](https://arxiv.org/abs/2611.31863)|null|
+|**2026-11-24**|**Two-Stage Post-Training for Flow-Based Embodied Foundation Models**|机构待确认|[2611.31850](https://arxiv.org/abs/2611.31850)|null|
+|**2026-11-24**|**G0.7: Scaling Up a Fast World Action Model with Long Context**|机构待确认|[2611.31822](https://arxiv.org/abs/2611.31822)|null|
+|**2026-11-24**|**Beyond the Benchmark: Localizing Released Autonomous Driving Models to Real Vehicles**|机构待确认|[2611.31814](https://arxiv.org/abs/2611.31814)|null|
+|**2026-11-23**|**One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning**|机构待确认|[2611.31588](https://arxiv.org/abs/2611.31588)|null|
+|**2026-11-23**|**Self-Upgrading Embodied Agents**|机构待确认|[2611.31117](https://arxiv.org/abs/2611.31117)|null|
+|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|机构待确认|[2611.31098](https://arxiv.org/abs/2611.31098)|null|
+|**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|机构待确认|[2611.31002](https://arxiv.org/abs/2611.31002)|**[link](https://lab.einsia.ai/robo-universe/)**|
+|**2026-11-23**|**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**|机构待确认|[2611.30997](https://arxiv.org/abs/2611.30997)|null|
+|**2026-11-23**|**Personalization of a Commercial Powered Knee Prosthesis Under Clinically Realistic Conditions via Reinforcement Learning: A Feasibility Study**|机构待确认|[2611.30928](https://arxiv.org/abs/2611.30928)|null|
+|**2026-11-23**|**GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind**|机构待确认|[2611.30900](https://arxiv.org/abs/2611.30900)|null|
+|**2026-11-23**|**Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots**|机构待确认|[2611.30784](https://arxiv.org/abs/2611.30784)|null|
+|**2026-11-23**|**Object Count Generalization Is an Interface Problem: Warping a Frozen Skill Instead of Retraining It**|机构待确认|[2611.30765](https://arxiv.org/abs/2611.30765)|**[link](https://hhi-robot-learning.github.io/wave-website/)**|
+|**2026-11-23**|**Coordinating Perception and Planning for Test-Time Adaptation in End-to-End Driving under Distribution Shifts**|机构待确认|[2611.30739](https://arxiv.org/abs/2611.30739)|null|
+|**2026-11-23**|**ABI: Actor-Free Behavior-Induced Representations for Zero-Shot Test-Time Guidance**|机构待确认|[2611.30636](https://arxiv.org/abs/2611.30636)|**[link](https://securitycfs.github.io/ABI-demo/)**|
+|**2026-11-23**|**GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models**|机构待确认|[2611.30632](https://arxiv.org/abs/2611.30632)|null|
+|**2026-11-23**|**AXE: AlpaSim E2E Closed Loop Challenge Technical Report**|机构待确认|[2611.30511](https://arxiv.org/abs/2611.30511)|null|
+|**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|机构待确认|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
+|**2026-11-23**|**SGPC: Safety-Guiding Policy Constraint for Stable Off-Policy Safe Reinforcement Learning**|机构待确认|[2611.30265](https://arxiv.org/abs/2611.30265)|null|
+|**2026-11-23**|**RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See**|机构待确认|[2611.30209](https://arxiv.org/abs/2611.30209)|**[link](https://RoboAda.github.io/)**|
+|**2026-11-23**|**Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models**|机构待确认|[2611.30195](https://arxiv.org/abs/2611.30195)|null|
+|**2026-11-23**|**Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models**|机构待确认|[2611.30178](https://arxiv.org/abs/2611.30178)|**[link](https://github.com/ForeverBlue816/LoopQ)**|
+|**2026-11-23**|**Value function based Reward shaping for safety in quadrupeds**|机构待确认|[2611.30133](https://arxiv.org/abs/2611.30133)|null|
+|**2026-11-23**|**Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation**|机构待确认|[2611.30101](https://arxiv.org/abs/2611.30101)|null|
+|**2026-11-23**|**HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration**|机构待确认|[2611.30072](https://arxiv.org/abs/2611.30072)|null|
+|**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|机构待确认|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
+|**2026-11-23**|**MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators**|机构待确认|[2611.29913](https://arxiv.org/abs/2611.29913)|**[link](https://adamhkan.com/moma-nmp/)**|
+|**2026-11-23**|**Particle Belief Representations for Reinforcement Learning under Partial Observability**|机构待确认|[2611.29884](https://arxiv.org/abs/2611.29884)|null|
+|**2026-11-23**|**Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education**|机构待确认|[2611.29868](https://arxiv.org/abs/2611.29868)|**[link](https://arcadian-humanoid.github.io/)**|
+|**2026-11-23**|**Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video**|机构待确认|[2611.29850](https://arxiv.org/abs/2611.29850)|**[link](https://adonis-galaxy.github.io/Ego2Wrist/)**|
+|**2026-11-22**|**Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans**|机构待确认|[2611.29771](https://arxiv.org/abs/2611.29771)|null|
+|**2026-11-22**|**JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs**|机构待确认|[2611.29646](https://arxiv.org/abs/2611.29646)|null|
+|**2026-11-22**|**Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning**|机构待确认|[2611.29610](https://arxiv.org/abs/2611.29610)|null|
+|**2026-11-22**|**RSLaA: Self-Reconfiguring Roadside LiDARs as Agents for 3D Traffic Perception**|机构待确认|[2611.29294](https://arxiv.org/abs/2611.29294)|null|
+|**2026-11-22**|**FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping**|机构待确认|[2611.29195](https://arxiv.org/abs/2611.29195)|null|
+|**2026-11-22**|**Your Diffusion-Based Driving Planner Only Needs a Nudge**|机构待确认|[2611.29123](https://arxiv.org/abs/2611.29123)|null|
+|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|机构待确认|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
+|**2026-11-21**|**World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring**|机构待确认|[2611.28978](https://arxiv.org/abs/2611.28978)|null|
+|**2026-11-21**|**VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping**|机构待确认|[2611.28752](https://arxiv.org/abs/2611.28752)|null|
+|**2026-11-21**|**Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning**|机构待确认|[2611.28616](https://arxiv.org/abs/2611.28616)|null|
+|**2026-11-20**|**Neural Fidelity Calibration for Informative Sim-to-Real Adaptation**|机构待确认|[2611.28274](https://arxiv.org/abs/2611.28274)|**[link](https://www.youwei-yu.com/nfc/)**|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|机构待确认|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models**|机构待确认|[2611.27645](https://arxiv.org/abs/2611.27645)|null|
+
+</div>
+
+<p class="page-summary">共 371 篇 · 第 2 / 8 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+

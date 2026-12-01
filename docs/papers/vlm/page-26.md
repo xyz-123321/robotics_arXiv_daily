@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 26 / 131 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-25.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-24.html">24</a>
+<a href="./page-25.html">25</a>
+<span aria-current="page">26</span>
+<a href="./page-27.html">27</a>
+<a href="./page-28.html">28</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-27.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-08-18**|**Vision-Language Models for Analog Gauge Reading: An Empirical Study of Specialization, Transfer and Reliability**|机构待确认|[2608.17723](http://arxiv.org/abs/2608.17723)|null|
+|**2026-08-18**|**MemCatalyst: Amplifying Data Auditing on Vision-Language Models via Data Poisoning**|机构待确认|[2608.17722](http://arxiv.org/abs/2608.17722)|null|
+|**2026-08-19**|**OVIP-SG: Open-Vocabulary Instance-Preserving Scene Graphs for Mapping and Retrieval of Small, Fine-Grained Objects**|机构待确认|[2608.17633](http://arxiv.org/abs/2608.17633)|**[link](https://github.com/Agibot-Spatial-Intelligence/OVIP-SG)**|
+|**2026-08-18**|**GroupForward: Building Referable 3D Scenes via Instance-Grouped Feed-Forward Gaussian Splatting**|机构待确认|[2608.17535](http://arxiv.org/abs/2608.17535)|null|
+|**2026-08-18**|**SE-MoLoRA: Shared-Expert LoRA Adapters for Domain-Specific Photographic Assessment**|机构待确认|[2608.17514](http://arxiv.org/abs/2608.17514)|null|
+|**2026-08-18**|**Embodied-Navigator: Point, Think, Memorize, and Align for Efficient Navigation**|机构待确认|[2608.17512](http://arxiv.org/abs/2608.17512)|null|
+|**2026-08-18**|**EATR-Stereo: Embodiment-Aware Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control**|机构待确认|[2608.17453](http://arxiv.org/abs/2608.17453)|null|
+|**2026-08-18**|**Counterfactual Anatomy-guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs**|机构待确认|[2608.17427](http://arxiv.org/abs/2608.17427)|**[link](https://github.com/csyifan/CAST)**|
+|**2026-08-18**|**SemComp-Bench: Benchmarking Semantic Task Completion in Video Generation**|机构待确认|[2608.17426](http://arxiv.org/abs/2608.17426)|null|
+|**2026-08-18**|**MoE-ViE: Mixture of Experts Vision Encoder for Efficient Image and Video Understanding**|机构待确认|[2608.17402](http://arxiv.org/abs/2608.17402)|**[link](https://github.com/facebookresearch/moe_vie)**|
+|**2026-08-18**|**Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**|机构待确认|[2608.17306](http://arxiv.org/abs/2608.17306)|**[link](https://github.com/cheny02/ADAPT-ACMMM2026)**|
+|**2026-08-18**|**Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL**|机构待确认|[2608.17253](http://arxiv.org/abs/2608.17253)|**[link](https://github.com/DrStranded/Co-RL)**|
+|**2026-08-17**|**Which Source Wins? Task-Dependent Reliance in Vision-Language Models**|机构待确认|[2608.17205](http://arxiv.org/abs/2608.17205)|**[link](https://github.com/Ro-netizen004/multimodal-arbitration-artifact)**|
+|**2026-08-17**|**Expressivity In Multimodal Contrastive Learning**|机构待确认|[2608.17203](http://arxiv.org/abs/2608.17203)|null|
+|**2026-08-17**|**PDDL-ART: Autonomous Symbolic Abstraction From Demonstration For Long-Horizon Robotic Manipulation Using Vision-Language Models**|机构待确认|[2608.17146](http://arxiv.org/abs/2608.17146)|null|
+|**2026-08-17**|**PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents**|机构待确认|[2608.17129](http://arxiv.org/abs/2608.17129)|**[link](https://github.com/vineet2104/MG-VQA)**|
+|**2026-08-17**|**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**|机构待确认|[2608.16978](http://arxiv.org/abs/2608.16978)|null|
+|**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|机构待确认|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
+|**2026-08-17**|**Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models**|机构待确认|[2608.16805](http://arxiv.org/abs/2608.16805)|null|
+|**2026-08-17**|**Neurosymbolic Embodied Agents**|机构待确认|[2608.16794](http://arxiv.org/abs/2608.16794)|null|
+|**2026-08-17**|**TransAnyText: Translating Arbitrary Text in E-commerce Images via Structured Visual Generation**|机构待确认|[2608.16284](http://arxiv.org/abs/2608.16284)|null|
+|**2026-08-17**|**Seeing Before Answering: Training-Free Visual Layer Profiling for Vision-Language Models**|机构待确认|[2608.16263](http://arxiv.org/abs/2608.16263)|null|
+|**2026-08-17**|**AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts**|机构待确认|[2608.16188](http://arxiv.org/abs/2608.16188)|null|
+|**2026-08-17**|**SafeGesture: Evaluating Fine-Grained Hand Gesture Understanding in Vision-Language Models through Scenario-Conditioned Safety Interpretation**|机构待确认|[2608.16081](http://arxiv.org/abs/2608.16081)|**[link](https://github.com/The-Responsible-AI-Initiative/SafeGesture)**|
+|**2026-08-16**|**SEER: Long-Context Reasoning via Selective Visual-Text Compression**|机构待确认|[2608.15962](http://arxiv.org/abs/2608.15962)|**[link](https://github.com/jiaweixu98/SEER)**|
+|**2026-08-16**|**Conjunctive Poisoning in AI Supply-Chain Applications**|机构待确认|[2608.15913](http://arxiv.org/abs/2608.15913)|**[link](https://github.com/N-H-Arif/llm_temp)**|
+|**2026-08-16**|**ConceptFormer: Learning Adaptive Latent Concepts for Query-Document Alignment in Visual Document Retrieval**|机构待确认|[2608.15698](http://arxiv.org/abs/2608.15698)|**[link](https://github.com/Neuir/ConceptFormer)**|
+|**2026-08-16**|**AlloEgo-VLM: Disambiguating Allocentric and Egocentric Reference Frames in Vision-Language Models**|机构待确认|[2608.15605](http://arxiv.org/abs/2608.15605)|**[link](https://github.com/CKL9001/AlloEgo-VLM)**|
+|**2026-08-16**|**From Generalist to Specialist: A Context-Fusion Framework for Endoscopic Polyp Reporting with a Frozen VLM**|机构待确认|[2608.15580](http://arxiv.org/abs/2608.15580)|null|
+|**2026-08-16**|**Catching Hallucinated Citations in Video-LLM Question Answering: A Self-Verification Pipeline and Verifier Ablation Study**|机构待确认|[2608.15574](http://arxiv.org/abs/2608.15574)|**[link](https://github.com/yogesh-iitj/grounded-video-qa)**|
+|**2026-08-16**|**CrossView: Can Vision-Language Models Reason Across Cameras?**|机构待确认|[2608.15539](http://arxiv.org/abs/2608.15539)|null|
+|**2026-08-16**|**UniFed-VLM: Federated Instruction Tuning for Vision-Language Models with Multiple Heterogeneity**|机构待确认|[2608.15516](http://arxiv.org/abs/2608.15516)|**[link](https://github.com/wangpengyu2004/UniFed-VLM)**|
+|**2026-08-15**|**NumerosityVLM: A Cognitively Inspired Benchmark for Interpreting Numerosity Representations in Vision-Language Models**|机构待确认|[2608.15425](http://arxiv.org/abs/2608.15425)|**[link](https://github.com/fuy3/NumerosityVLM-Benchmark)**|
+|**2026-08-15**|**FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge**|机构待确认|[2608.15410](http://arxiv.org/abs/2608.15410)|null|
+|**2026-08-15**|**SA-GEM: Scale-Adaptive and Geospatial Evidence-Modulated Token Pruning for Efficient Remote Sensing Large Vision-Language Models**|机构待确认|[2608.15075](http://arxiv.org/abs/2608.15075)|null|
+|**2026-08-15**|**Do Visual Grounding Decoders Need Feed-Forward Networks? A Controlled Study over Frozen Vision-Language Features**|机构待确认|[2608.15061](http://arxiv.org/abs/2608.15061)|**[link](https://github.com/TarunTomar122/attention-is-all-you-need-for-vlms)**|
+|**2026-08-15**|**MOSS-VL Technical Report**|机构待确认|[2608.15045](http://arxiv.org/abs/2608.15045)|**[link](https://openmoss.ai/MOSS-VL/)**|
+|**2026-08-14**|**Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training**|机构待确认|[2608.14498](http://arxiv.org/abs/2608.14498)|null|
+|**2026-08-14**|**Seeing Red, Thinking Bad: Color Bias in Vision Language Models**|机构待确认|[2608.14286](http://arxiv.org/abs/2608.14286)|**[link](https://github.com/KohsukeIde/color-bias-vlm)**|
+|**2026-08-14**|**On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos**|机构待确认|[2608.14262](http://arxiv.org/abs/2608.14262)|null|
+|**2026-08-14**|**Personalized Digital Semantic Communication for Image Transmission with Vision-Language Models**|机构待确认|[2608.14260](http://arxiv.org/abs/2608.14260)|null|
+|**2026-08-14**|**RankT2I: A Submodular Framework for Discovering Interpretable and Diverse Semantics in Text-to-Image Models**|机构待确认|[2608.14226](http://arxiv.org/abs/2608.14226)|null|
+|**2026-08-14**|**Can Language Models Understand mmWave Data? Benchmarking Large Language Models for mmWave Radar-Based Human Understanding**|机构待确认|[2608.14179](http://arxiv.org/abs/2608.14179)|null|
+|**2026-08-14**|**Content Based Video Narration of Gameplay with Vision Language Models**|机构待确认|[2608.14016](http://arxiv.org/abs/2608.14016)|**[link](https://mathewvarghese.space/ai-powered-game-commentary-auto-narrating-gameplay-videos-with-gpt-4o/)**|
+|**2026-08-14**|**MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning**|机构待确认|[2608.14015](http://arxiv.org/abs/2608.14015)|null|
+|**2026-08-14**|**PPOM: Marginalizing Patch-Grid Phase for CLIP-Based Generalizable Vision-Language Prompt Tuning**|机构待确认|[2608.13969](http://arxiv.org/abs/2608.13969)|null|
+|**2026-08-13**|**VLM- and LLM-Driven Multi-Agent System for PET Image Denoising**|机构待确认|[2608.13791](http://arxiv.org/abs/2608.13791)|null|
+|**2026-08-13**|**ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning**|机构待确认|[2608.13766](http://arxiv.org/abs/2608.13766)|null|
+|**2026-08-13**|**MedPlex: Deep Vision-Language Co-Adaptation for Clinically Grounded Medical Segmentation**|机构待确认|[2608.13690](http://arxiv.org/abs/2608.13690)|**[link](https://github.com/rafiibnsultan/MedPlex)**|
+|**2026-08-13**|**MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification**|机构待确认|[2608.13463](http://arxiv.org/abs/2608.13463)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 26 / 131 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-25.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-24.html">24</a>
+<a href="./page-25.html">25</a>
+<span aria-current="page">26</span>
+<a href="./page-27.html">27</a>
+<a href="./page-28.html">28</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-27.html" rel="next">下一页</a>
+</nav>
+

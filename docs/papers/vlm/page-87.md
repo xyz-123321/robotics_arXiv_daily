@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-86.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-85.html">85</a>
+<a href="./page-86.html">86</a>
+<span aria-current="page">87</span>
+<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-88.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-11-28**|**Video-R2: Reinforcing Consistent and Grounded Reasoning in Multimodal Language Models**|机构待确认|[2511.23478](http://arxiv.org/abs/2511.23478)|**[link](https://github.com/mbzuai-oryx/Video-R2)**|
+|**2025-11-28**|**Video-CoM: Interactive Video Reasoning via Chain of Manipulations**|机构待确认|[2511.23477](http://arxiv.org/abs/2511.23477)|**[link](https://github.com/mbzuai-oryx/Video-CoM)**|
+|**2025-11-28**|**Visual Generation Tuning**|机构待确认|[2511.23469](http://arxiv.org/abs/2511.23469)|**[link](https://github.com/hustvl/VGT)**|
+|**2025-11-28**|**Hunyuan-GameCraft-2: Instruction-following Interactive Game World Model**|机构待确认|[2511.23429](http://arxiv.org/abs/2511.23429)|**[link](https://hunyuan-gamecraft-2.github.io/)**|
+|**2025-11-28**|**LFM2 Technical Report**|机构待确认|[2511.23404](http://arxiv.org/abs/2511.23404)|null|
+|**2025-11-28**|**DEAL-300K: Diffusion-based Editing Area Localization with a 300K-Scale Dataset and Frequency-Prompted Baseline**|机构待确认|[2511.23377](http://arxiv.org/abs/2511.23377)|**[link](https://github.com/ymhzyj/DEAL-300K)**|
+|**2025-11-28**|**Optimizing Multimodal Language Models through Attention-based Interpretability**|机构待确认|[2511.23375](http://arxiv.org/abs/2511.23375)|null|
+|**2025-11-28**|**Toward Automatic Safe Driving Instruction: A Large-Scale Vision Language Model Approach**|机构待确认|[2511.23311](http://arxiv.org/abs/2511.23311)|null|
+|**2025-11-28**|**SafeHumanoid: VLM-RAG-driven Control of Upper Body Impedance for Humanoid Robot**|机构待确认|[2511.23300](http://arxiv.org/abs/2511.23300)|null|
+|**2025-11-28**|**Transformer-Driven Triple Fusion Framework for Enhanced Multimodal Author Intent Classification in Low-Resource Bangla**|机构待确认|[2511.23287](http://arxiv.org/abs/2511.23287)|null|
+|**2025-11-28**|**OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning**|机构待确认|[2511.23269](http://arxiv.org/abs/2511.23269)|null|
+|**2025-11-28**|**Adapting Like Humans: A Metacognitive Agent with Test-time Reasoning**|机构待确认|[2511.23262](http://arxiv.org/abs/2511.23262)|null|
+|**2025-11-28**|**AgriCoT: A Chain-of-Thought Benchmark for Evaluating Reasoning in Vision-Language Models for Agriculture**|机构待确认|[2511.23253](http://arxiv.org/abs/2511.23253)|null|
+|**2025-11-28**|**Unlocking Multilingual Reasoning Capability of LLMs and LVLMs through Representation Engineering**|机构待确认|[2511.23231](http://arxiv.org/abs/2511.23231)|null|
+|**2025-11-28**|**TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies**|机构待确认|[2511.23225](http://arxiv.org/abs/2511.23225)|null|
+|**2025-11-28**|**Instruction Tuning of Large Language Models for Tabular Data Generation-in One Day**|机构待确认|[2511.23220](http://arxiv.org/abs/2511.23220)|null|
+|**2025-11-28**|**Obstruction reasoning for robotic grasping**|机构待确认|[2511.23186](http://arxiv.org/abs/2511.23186)|null|
+|**2025-11-28**|**Learning to Refuse: Refusal-Aware Reinforcement Fine-Tuning for Hard-Irrelevant Queries in Video Temporal Grounding**|机构待确认|[2511.23151](http://arxiv.org/abs/2511.23151)|**[link](https://github.com/JINSUBY/RA-RFT)**|
+|**2025-11-28**|**Analyzing Image Beyond Visual Aspect: Image Emotion Classification via Multiple-Affective Captioning**|机构待确认|[2511.23115](http://arxiv.org/abs/2511.23115)|null|
+|**2025-11-28**|**MathSight: A Benchmark Exploring Have Vision-Language Models Really Seen in University-Level Mathematical Reasoning?**|机构待确认|[2511.23112](http://arxiv.org/abs/2511.23112)|**[link](https://cnu-bot-group.github.io/MathSight/)**|
+|**2025-11-26**|**G $^2$ VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning**|机构待确认|[2511.21688](http://arxiv.org/abs/2511.21688)|**[link](https://github.com/InternRobotics/G2VLM)**|
+|**2025-11-26**|**Attention-Guided Patch-Wise Sparse Adversarial Attacks on Vision-Language-Action Models**|机构待确认|[2511.21663](http://arxiv.org/abs/2511.21663)|null|
+|**2025-11-26**|**Qwen3-VL Technical Report**|机构待确认|[2511.21631](http://arxiv.org/abs/2511.21631)|null|
+|**2025-11-26**|**Automated Protein Motif Localization using Concept Activation Vectors in Protein Language Model Embedding Space**|机构待确认|[2511.21614](http://arxiv.org/abs/2511.21614)|null|
+|**2025-11-26**|**VacuumVLA: Boosting VLA Capabilities via a Unified Suction and Gripping Tool for Complex Robotic Manipulation**|机构待确认|[2511.21557](http://arxiv.org/abs/2511.21557)|null|
+|**2025-11-26**|**$\mathcal{E}_0$ : Enhancing Generalization and Fine-Grained Control in VLA Models via Continuized Discrete Diffusion**|机构待确认|[2511.21542](http://arxiv.org/abs/2511.21542)|null|
+|**2025-11-26**|**Video Generation Models Are Good Latent Reward Models**|机构待确认|[2511.21541](http://arxiv.org/abs/2511.21541)|null|
+|**2025-11-26**|**EoS-FM: Can an Ensemble of Specialist Models act as a Generalist Feature Extractor?**|机构待确认|[2511.21523](http://arxiv.org/abs/2511.21523)|**[link](https://github.com/pierreadorni/EoS-FM)**|
+|**2025-11-26**|**IntAttention: A Fully Integer Attention Pipeline for Efficient Edge Inference**|机构待确认|[2511.21513](http://arxiv.org/abs/2511.21513)|**[link](https://github.com/WanliZhong/IntAttention)**|
+|**2025-11-26**|**From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings**|机构待确认|[2511.21428](http://arxiv.org/abs/2511.21428)|null|
+|**2025-11-26**|**SAM Guided Semantic and Motion Changed Region Mining for Remote Sensing Change Captioning**|机构待确认|[2511.21420](http://arxiv.org/abs/2511.21420)|**[link](https://github.com/Event-AHU/SAM_ChangeCaptioning)**|
+|**2025-11-26**|**Do Reasoning Vision-Language Models Inversely Scale in Test-Time Compute? A Distractor-centric Empirical Analysis**|机构待确认|[2511.21397](http://arxiv.org/abs/2511.21397)|null|
+|**2025-11-26**|**Monet: Reasoning in Latent Visual Space Beyond Images and Language**|机构待确认|[2511.21395](http://arxiv.org/abs/2511.21395)|**[link](https://github.com/NOVAglow646/Monet)**|
+|**2025-11-26**|**Thinking With Bounding Boxes: Enhancing Spatio-Temporal Video Grounding via Reinforcement Fine-Tuning**|机构待确认|[2511.21375](http://arxiv.org/abs/2511.21375)|null|
+|**2025-11-26**|**SurgMLLMBench: A Multimodal Large Language Model Benchmark Dataset for Surgical Scene Understanding**|机构待确认|[2511.21339](http://arxiv.org/abs/2511.21339)|null|
+|**2025-11-26**|**Co-Training Vision Language Models for Remote Sensing Multi-task Learning**|机构待确认|[2511.21272](http://arxiv.org/abs/2511.21272)|null|
+|**2025-11-26**|**Multi-Reward GRPO for Stable and Prosodic Single-Codebook TTS LLMs at Scale**|机构待确认|[2511.21270](http://arxiv.org/abs/2511.21270)|null|
+|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|机构待确认|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
+|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|机构待确认|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
+|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|机构待确认|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
+|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|机构待确认|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
+|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|机构待确认|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
+|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|机构待确认|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
+|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|机构待确认|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
+|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|机构待确认|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
+|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|机构待确认|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
+|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|机构待确认|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
+|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|机构待确认|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
+|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|机构待确认|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
+|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|机构待确认|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 87 / 131 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-86.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-85.html">85</a>
+<a href="./page-86.html">86</a>
+<span aria-current="page">87</span>
+<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-88.html" rel="next">下一页</a>
+</nav>
+

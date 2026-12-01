@@ -1,0 +1,102 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 3 / 131 页 · 显示 101–150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-2.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<a href="./page-2.html">2</a>
+<span aria-current="page">3</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-4.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|机构待确认|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|机构待确认|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
+|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|机构待确认|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
+|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|机构待确认|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
+|**2026-11-19**|**TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?**|机构待确认|[2611.26883](https://arxiv.org/abs/2611.26883)|null|
+|**2026-11-19**|**3D Open-Vocabulary Detection via Visual Alignment and Generative Captions**|机构待确认|[2611.26842](https://arxiv.org/abs/2611.26842)|null|
+|**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|机构待确认|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
+|**2026-11-19**|**Probing the "Conscious" Mind: Selective Access and Global Workspace in Vision-Language Models**|机构待确认|[2611.26590](http://arxiv.org/abs/2611.26590)|null|
+|**2026-11-19**|**ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents**|机构待确认|[2611.26519](https://arxiv.org/abs/2611.26519)|null|
+|**2026-11-19**|**ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain**|机构待确认|[2611.26414](http://arxiv.org/abs/2611.26414)|null|
+|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|机构待确认|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
+|**2026-11-19**|**ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning**|机构待确认|[2611.26318](http://arxiv.org/abs/2611.26318)|null|
+|**2026-11-19**|**SKILL.PNG: Learning Agent Skills in Pixel Space**|机构待确认|[2611.26296](http://arxiv.org/abs/2611.26296)|**[link](https://github.com/omseeth/skill.png)**|
+|**2026-11-19**|**Learning to Think with Images Faithfully via Adaptive Data Selection**|机构待确认|[2611.26199](http://arxiv.org/abs/2611.26199)|null|
+|**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|机构待确认|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
+|**2026-11-19**|**RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration**|机构待确认|[2611.26179](http://arxiv.org/abs/2611.26179)|null|
+|**2026-11-19**|**SpatialScout-V2: Can VLM Agents Actively Explore Real-World 3D Scenes and Localize Objects?**|机构待确认|[2611.26177](http://arxiv.org/abs/2611.26177)|null|
+|**2026-11-19**|**ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models**|机构待确认|[2611.26117](http://arxiv.org/abs/2611.26117)|null|
+|**2026-11-19**|**HiUni: Harmonizing Understanding and Generation in Shared Visual Space**|机构待确认|[2611.26107](http://arxiv.org/abs/2611.26107)|null|
+|**2026-11-19**|**SEOYUN: Refusal-Inducing Exam Documents for AI-Glasses Pipelines**|机构待确认|[2611.26033](http://arxiv.org/abs/2611.26033)|null|
+|**2026-11-19**|**Policy Improvement-Guided Replay for Continual Reinforcement Learning**|机构待确认|[2611.25989](http://arxiv.org/abs/2611.25989)|null|
+|**2026-11-19**|**SpatialMem: Building Quantitative Spatial Reasoning Agents with Hierarchical Memory**|机构待确认|[2611.25925](http://arxiv.org/abs/2611.25925)|null|
+|**2026-11-19**|**EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents**|机构待确认|[2611.25889](http://arxiv.org/abs/2611.25889)|null|
+|**2026-11-19**|**Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding**|机构待确认|[2611.25868](http://arxiv.org/abs/2611.25868)|null|
+|**2026-11-19**|**From Sequence to Space: Explicit Spatial Belief with Vision-Language Distillation for Active Geo-Localization**|机构待确认|[2611.25866](https://arxiv.org/abs/2611.25866)|null|
+|**2026-11-19**|**Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models**|机构待确认|[2611.25865](http://arxiv.org/abs/2611.25865)|null|
+|**2026-11-19**|**EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams**|机构待确认|[2611.25849](http://arxiv.org/abs/2611.25849)|**[link](https://github.com/egowitness/EgoWitness)**|
+|**2026-11-19**|**Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization**|机构待确认|[2611.25834](http://arxiv.org/abs/2611.25834)|null|
+|**2026-11-19**|**DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding**|机构待确认|[2611.25722](https://arxiv.org/abs/2611.25722)|**[link](https://github.com/liujia99/DACA)**|
+|**2026-11-19**|**A $^2$ -VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery**|机构待确认|[2611.25656](https://arxiv.org/abs/2611.25656)|null|
+|**2026-11-19**|**Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation**|机构待确认|[2611.25587](https://arxiv.org/abs/2611.25587)|**[link](https://github.com/phare111/chac)**|
+|**2026-11-19**|**Efficient Multimodal Agents for Auditing 3D Worlds**|机构待确认|[2611.25543](https://arxiv.org/abs/2611.25543)|null|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|机构待确认|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|机构待确认|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
+|**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|机构待确认|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
+|**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|机构待确认|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
+|**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|机构待确认|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
+|**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|机构待确认|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
+|**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|机构待确认|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
+|**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|机构待确认|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
+|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|机构待确认|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
+|**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|机构待确认|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
+|**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|机构待确认|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
+|**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|机构待确认|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
+|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|机构待确认|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
+|**2026-11-18**|**Recurrent Vision Language Models Solve the Shell Game**|机构待确认|[2611.25210](http://arxiv.org/abs/2611.25210)|null|
+|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|机构待确认|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
+|**2026-11-18**|**UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation**|机构待确认|[2611.24941](http://arxiv.org/abs/2611.24941)|**[link](https://ultratex.vercel.app/)**|
+|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|机构待确认|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
+|**2026-11-18**|**Read Together, Answer Apart: How Earlier Questions Help Vision-Language Models Look**|机构待确认|[2611.24785](http://arxiv.org/abs/2611.24785)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 3 / 131 页 · 显示 101–150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-2.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<a href="./page-2.html">2</a>
+<span aria-current="page">3</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-4.html" rel="next">下一页</a>
+</nav>
+

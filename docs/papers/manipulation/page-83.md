@@ -1,0 +1,100 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-82.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-81.html">81</a>
+<a href="./page-82.html">82</a>
+<span aria-current="page">83</span>
+<a href="./page-84.html">84</a>
+<a href="./page-84.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-04-17**|**Trajectory Adaptation using Large Language Models**|机构待确认|[2504.12755](http://arxiv.org/abs/2504.12755)|null|
+|**2025-04-17**|**Embodied Neuromorphic Control Applied on a 7-DOF Robotic Manipulator**|机构待确认|[2504.12702](http://arxiv.org/abs/2504.12702)|**[link](https://bitbucket.org/icubdataset/inverse-dynamic)**|
+|**2025-04-21**|**A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation**|机构待确认|[2504.12636](http://arxiv.org/abs/2504.12636)|null|
+|**2025-04-17**|**Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration**|机构待确认|[2504.12609](http://arxiv.org/abs/2504.12609)|null|
+|**2025-04-16**|**Adapting a World Model for Trajectory Following in a 3D Game**|机构待确认|[2504.12299](http://arxiv.org/abs/2504.12299)|null|
+|**2025-04-16**|**Towards Forceful Robotic Foundation Models: a Literature Survey**|机构待确认|[2504.11827](http://arxiv.org/abs/2504.11827)|null|
+|**2025-04-17**|**Toward Aligning Human and Robot Actions via Multi-Modal Demonstration Learning**|机构待确认|[2504.11493](http://arxiv.org/abs/2504.11493)|null|
+|**2025-04-15**|**Next-Future: Sample-Efficient Policy Learning for Robotic-Arm Tasks**|机构待确认|[2504.11247](http://arxiv.org/abs/2504.11247)|null|
+|**2025-04-17**|**CAP-Net: A Unified Network for 6D Pose and Size Estimation of Categorical Articulated Parts from a Single RGB-D Image**|机构待确认|[2504.11230](http://arxiv.org/abs/2504.11230)|null|
+|**2025-04-15**|**Superfast Configuration-Space Convex Set Computation on GPUs for Online Motion Planning**|机构待确认|[2504.10783](http://arxiv.org/abs/2504.10783)|**[link](https://github.com/wernerpe/csdecomp)**|
+|**2025-04-14**|**Improving In-Context Learning with Reasoning Distillation**|机构待确认|[2504.10647](http://arxiv.org/abs/2504.10647)|**[link](https://github.com/NafisSadeq/reasoning-distillation.git)**|
+|**2025-04-14**|**Flying Hand: End-Effector-Centric Framework for Versatile Aerial Manipulation Teleoperation and Policy Learning**|机构待确认|[2504.10334](http://arxiv.org/abs/2504.10334)|null|
+|**2025-04-14**|**Look-to-Touch: A Vision-Enhanced Proximity and Tactile Sensor for Distance and Geometry Perception in Robotic Manipulation**|机构待确认|[2504.10280](http://arxiv.org/abs/2504.10280)|null|
+|**2025-04-14**|**Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models**|机构待确认|[2504.10041](http://arxiv.org/abs/2504.10041)|**[link](https://github.com/hren20/naivibridger)**|
+|**2025-04-14**|**Efficient Task-specific Conditional Diffusion Policies: Shortcut Model Acceleration and SO(3) Optimization**|机构待确认|[2504.09927](http://arxiv.org/abs/2504.09927)|null|
+|**2025-04-12**|**Compliant Explicit Reference Governor for Contact Friendly Robotic Manipulators**|机构待确认|[2504.09188](http://arxiv.org/abs/2504.09188)|null|
+|**2025-04-11**|**BiFlex: A Passive Bimodal Stiffness Flexible Wrist for Manipulation in Unstructured Environments**|机构待确认|[2504.08706](http://arxiv.org/abs/2504.08706)|null|
+|**2025-04-11**|**Diffusion Models for Robotic Manipulation: A Survey**|机构待确认|[2504.08438](http://arxiv.org/abs/2504.08438)|null|
+|**2025-04-10**|**Echo: An Open-Source, Low-Cost Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|机构待确认|[2504.07939](http://arxiv.org/abs/2504.07939)|null|
+|**2025-04-10**|**TOCALib: Optimal control library with interpolation for bimanual manipulation and obstacles avoidance**|机构待确认|[2504.07708](http://arxiv.org/abs/2504.07708)|null|
+|**2025-04-10**|**Novel Diffusion Models for Multimodal 3D Hand Trajectory Prediction**|机构待确认|[2504.07375](http://arxiv.org/abs/2504.07375)|**[link](https://github.com/irmvlab/mmtwin)**|
+|**2025-04-09**|**Adaptive Vision-Guided Robotic Arm Control for Precision Pruning in Dynamic Orchard Environments**|机构待确认|[2504.07309](http://arxiv.org/abs/2504.07309)|null|
+|**2025-04-09**|**AssistanceZero: Scalably Solving Assistance Games**|机构待确认|[2504.07091](http://arxiv.org/abs/2504.07091)|**[link](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)**|
+|**2025-04-09**|**Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation**|机构待确认|[2504.06961](http://arxiv.org/abs/2504.06961)|null|
+|**2025-04-09**|**Developing Modular Grasping and Manipulation Pipeline Infrastructure to Streamline Performance Benchmarking**|机构待确认|[2504.06819](http://arxiv.org/abs/2504.06819)|null|
+|**2025-04-09**|**Interactive Expressive Motion Generation Using Dynamic Movement Primitives**|机构待确认|[2504.06735](http://arxiv.org/abs/2504.06735)|null|
+|**2025-04-09**|**Overcoming Dynamic Environments: A Hybrid Approach to Motion Planning for Manipulators**|机构待确认|[2504.06596](http://arxiv.org/abs/2504.06596)|null|
+|**2025-04-09**|**CAFE-AD: Cross-Scenario Adaptive Feature Enhancement for Trajectory Planning in Autonomous Driving**|机构待确认|[2504.06584](http://arxiv.org/abs/2504.06584)|**[link](https://github.com/alniyatrui/cafe-ad)**|
+|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|机构待确认|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
+|**2025-04-08**|**ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface**|机构待确认|[2504.06156](http://arxiv.org/abs/2504.06156)|null|
+|**2025-04-08**|**MAPLE: Encoding Dexterous Robotic Manipulation Priors Learned From Egocentric Videos**|机构待确认|[2504.06084](http://arxiv.org/abs/2504.06084)|null|
+|**2025-04-08**|**Learning-enhanced electronic skin for tactile sensing on deformable surface based on electrical impedance tomography**|机构待确认|[2504.05987](http://arxiv.org/abs/2504.05987)|null|
+|**2025-04-08**|**Stratified Expert Cloning with Adaptive Selection for User Retention in Large-Scale Recommender Systems**|机构待确认|[2504.05628](http://arxiv.org/abs/2504.05628)|null|
+|**2025-04-08**|**TW-CRL: Time-Weighted Contrastive Reward Learning for Efficient Inverse Reinforcement Learning**|机构待确认|[2504.05585](http://arxiv.org/abs/2504.05585)|null|
+|**2025-04-07**|**SPARK-Remote: A Cost-Effective System for Remote Bimanual Robot Teleoperation**|机构待确认|[2504.05488](http://arxiv.org/abs/2504.05488)|null|
+|**2025-04-07**|**RobustDexGrasp: Robust Dexterous Grasping of General Objects from Single-view Perception**|机构待确认|[2504.05287](http://arxiv.org/abs/2504.05287)|**[link](https://zdchan.github.io/Robust_DexGrasp/)**|
+|**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|机构待确认|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/ppjmchen/vlmpc)**|
+|**2025-04-07**|**Wavelet Policy: Imitation Policy Learning in Frequency Domain with Wavelet Transforms**|机构待确认|[2504.04991](http://arxiv.org/abs/2504.04991)|null|
+|**2025-04-07**|**Embodied Perception for Test-time Grasping Detection Adaptation with Knowledge Infusion**|机构待确认|[2504.04795](http://arxiv.org/abs/2504.04795)|null|
+|**2025-04-06**|**Tool-as-Interface: Learning Robot Policies from Human Tool Usage through Imitation Learning**|机构待确认|[2504.04612](http://arxiv.org/abs/2504.04612)|**[link](https://tool-as-interface.github.io)**|
+|**2025-04-06**|**Diffusion-Based Approximate MPC: Fast and Consistent Imitation of Multi-Modal Action Distributions**|机构待确认|[2504.04603](http://arxiv.org/abs/2504.04603)|null|
+|**2025-04-06**|**DexTOG: Learning Task-Oriented Dexterous Grasp with Language**|机构待确认|[2504.04573](http://arxiv.org/abs/2504.04573)|null|
+|**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|机构待确认|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
+|**2025-04-06**|**Human-Level Competitive Pokémon via Scalable Offline Reinforcement Learning with Transformers**|机构待确认|[2504.04395](http://arxiv.org/abs/2504.04395)|null|
+|**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|机构待确认|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
+|**2025-04-09**|**Digital Gene: Learning about the Physical World through Analytic Concepts**|机构待确认|[2504.04170](http://arxiv.org/abs/2504.04170)|null|
+|**2025-04-04**|**Dexterous Manipulation through Imitation Learning: A Survey**|机构待确认|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
+|**2025-04-04**|**GraphSeg: Segmented 3D Representations via Graph Edge Addition and Contraction**|机构待确认|[2504.03129](http://arxiv.org/abs/2504.03129)|**[link](https://github.com/tomtang502/graphseg.git)**|
+|**2025-04-03**|**Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets**|机构待确认|[2504.02792](http://arxiv.org/abs/2504.02792)|null|
+|**2025-04-03**|**Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision**|机构待确认|[2504.02477](http://arxiv.org/abs/2504.02477)|**[link](https://github.com/Xiaofeng-Han-Res/MF-RV)**|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 83 / 84 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-82.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-81.html">81</a>
+<a href="./page-82.html">82</a>
+<span aria-current="page">83</span>
+<a href="./page-84.html">84</a>
+<a href="./page-84.html" rel="next">下一页</a>
+</nav>
+

@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-126.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-125.html">125</a>
+<a href="./page-126.html">126</a>
+<span aria-current="page">127</span>
+<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-128.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-04-29**|**Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception**|机构待确认|[2504.20468](http://arxiv.org/abs/2504.20468)|null|
+|**2025-04-29**|**Plant Disease Detection through Multimodal Large Language Models and Convolutional Neural Networks**|机构待确认|[2504.20419](http://arxiv.org/abs/2504.20419)|null|
+|**2025-04-29**|**FiLA-Video: Spatio-Temporal Compression for Fine-Grained Long Video Understanding**|机构待确认|[2504.20384](http://arxiv.org/abs/2504.20384)|null|
+|**2025-04-28**|**A Multimodal Pipeline for Clinical Data Extraction: Applying Vision-Language Models to Scans of Transfusion Reaction Reports**|机构待确认|[2504.20220](http://arxiv.org/abs/2504.20220)|null|
+|**2025-04-28**|**Weaving Context Across Images: Improving Vision-Language Models through Focus-Centric Visual Chains**|机构待确认|[2504.20199](http://arxiv.org/abs/2504.20199)|null|
+|**2025-04-28**|**SpatialReasoner: Towards Explicit and Generalizable 3D Spatial Reasoning**|机构待确认|[2504.20024](http://arxiv.org/abs/2504.20024)|**[link](https://spatial-reasoner.github.io)**|
+|**2025-04-28**|**EcoWikiRS: Learning Ecological Representation of Satellite Images from Weak Supervision with Species Observations and Wikipedia**|机构待确认|[2504.19742](http://arxiv.org/abs/2504.19742)|**[link](https://github.com/eceo-epfl/EcoWikiRS)**|
+|**2025-04-28**|**Contrastive Language-Image Learning with Augmented Textual Prompts for 3D/4D FER Using Vision-Language Model**|机构待确认|[2504.19739](http://arxiv.org/abs/2504.19739)|null|
+|**2025-04-28**|**VCM: Vision Concept Modeling Based on Implicit Contrastive Learning with Vision-Language Instruction Fine-Tuning**|机构待确认|[2504.19627](http://arxiv.org/abs/2504.19627)|null|
+|**2025-04-28**|**LR-IAD:Mask-Free Industrial Anomaly Detection with Logical Reasoning**|机构待确认|[2504.19524](http://arxiv.org/abs/2504.19524)|**[link](https://github.com/LilaKen/LR-IAD)**|
+|**2025-04-27**|**DeepSPG: Exploring Deep Semantic Prior Guidance for Low-light Image Enhancement with Multimodal Learning**|机构待确认|[2504.19127](http://arxiv.org/abs/2504.19127)|**[link](https://github.com/Wenyuzhy/DeepSPG)**|
+|**2025-04-27**|**Boosting Single-domain Generalized Object Detection via Vision-Language Knowledge Interaction**|机构待确认|[2504.19086](http://arxiv.org/abs/2504.19086)|null|
+|**2025-04-26**|**Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation**|机构待确认|[2504.18856](http://arxiv.org/abs/2504.18856)|**[link](https://github.com/BasitAlawode/MR-PLIP)**|
+|**2025-04-26**|**Video CLIP Model for Multi-View Echocardiography Interpretation**|机构待确认|[2504.18800](http://arxiv.org/abs/2504.18800)|**[link](https://github.com/UTcardiology/video-echo-clip)**|
+|**2025-04-25**|**A Review of 3D Object Detection with Vision-Language Models**|机构待确认|[2504.18738](http://arxiv.org/abs/2504.18738)|null|
+|**2025-04-25**|**Proof-of-TBI -- Fine-Tuned Vision Language Model Consortium and OpenAI-o3 Reasoning LLM-Based Medical Diagnosis Support System for Mild Traumatic Brain Injury (TBI) Prediction**|机构待确认|[2504.18671](http://arxiv.org/abs/2504.18671)|null|
+|**2025-04-25**|**Generalization Capability for Imitation Learning**|机构待确认|[2504.18538](http://arxiv.org/abs/2504.18538)|null|
+|**2025-04-25**|**Fast-Slow Thinking for Large Vision-Language Model Reasoning**|机构待确认|[2504.18458](http://arxiv.org/abs/2504.18458)|null|
+|**2025-04-25**|**Reason Like a Radiologist: Chain-of-Thought and Reinforcement Learning for Verifiable Report Generation**|机构待确认|[2504.18453](http://arxiv.org/abs/2504.18453)|null|
+|**2025-04-25**|**Revisiting Data Auditing in Large Vision-Language Models**|机构待确认|[2504.18349](http://arxiv.org/abs/2504.18349)|null|
+|**2025-04-25**|**A Large Vision-Language Model based Environment Perception System for Visually Impaired People**|机构待确认|[2504.18027](http://arxiv.org/abs/2504.18027)|null|
+|**2025-04-24**|**CAMU: Context Augmentation for Meme Understanding**|机构待确认|[2504.17902](http://arxiv.org/abs/2504.17902)|null|
+|**2025-04-24**|**FashionM3: Multimodal, Multitask, and Multiround Fashion Assistant based on Unified Vision-Language Model**|机构待确认|[2504.17826](http://arxiv.org/abs/2504.17826)|null|
+|**2025-04-25**|**Data-Driven Calibration of Prediction Sets in Large Vision-Language Models Based on Inductive Conformal Prediction**|机构待确认|[2504.17671](http://arxiv.org/abs/2504.17671)|null|
+|**2025-04-24**|**SDVPT: Semantic-Driven Visual Prompt Tuning for Open-World Object Counting**|机构待确认|[2504.17395](http://arxiv.org/abs/2504.17395)|null|
+|**2025-04-24**|**M-MRE: Extending the Mutual Reinforcement Effect to Multimodal Information Extraction**|机构待确认|[2504.17353](http://arxiv.org/abs/2504.17353)|null|
+|**2025-04-24**|**DIMT25@ICDAR2025: HW-TSC's End-to-End Document Image Machine Translation System Leveraging Large Vision-Language Model**|机构待确认|[2504.17315](http://arxiv.org/abs/2504.17315)|null|
+|**2025-04-24**|**Cracking the Code of Action: a Generative Approach to Affordances for Reinforcement Learning**|机构待确认|[2504.17282](http://arxiv.org/abs/2504.17282)|null|
+|**2025-04-24**|**Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation**|机构待确认|[2504.17207](http://arxiv.org/abs/2504.17207)|**[link](https://apc-vlm.github.io/)**|
+|**2025-04-23**|**Distilling semantically aware orders for autoregressive image generation**|机构待确认|[2504.17069](http://arxiv.org/abs/2504.17069)|null|
+|**2025-04-23**|**DyMU: Dynamic Merging and Virtual Unmerging for Efficient VLMs**|机构待确认|[2504.17040](http://arxiv.org/abs/2504.17040)|null|
+|**2025-04-24**|**V $^2$ R-Bench: Holistically Evaluating LVLM Robustness to Fundamental Visual Variations**|机构待确认|[2504.16727](http://arxiv.org/abs/2504.16727)|null|
+|**2025-04-23**|**Streetscape Analysis with Generative AI (SAGAI): Vision-Language Assessment and Mapping of Urban Scenes**|机构待确认|[2504.16538](http://arxiv.org/abs/2504.16538)|null|
+|**2025-04-23**|**TraveLLaMA: Facilitating Multi-modal Large Language Models to Understand Urban Scenes and Provide Travel Assistance**|机构待确认|[2504.16505](http://arxiv.org/abs/2504.16505)|null|
+|**2025-04-23**|**FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing**|机构待确认|[2504.16433](http://arxiv.org/abs/2504.16433)|**[link](https://github.com/HariseetharamG/FrogDogNet)**|
+|**2025-04-22**|**CLIP-IT: CLIP-based Pairing for Histology Images Classification**|机构待确认|[2504.16181](http://arxiv.org/abs/2504.16181)|null|
+|**2025-04-22**|**MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention**|机构待确认|[2504.16083](http://arxiv.org/abs/2504.16083)|null|
+|**2025-04-22**|**MR. Video: "MapReduce" is the Principle for Long Video Understanding**|机构待确认|[2504.16082](http://arxiv.org/abs/2504.16082)|**[link](https://github.com/ziqipang/MR-Video)**|
+|**2025-04-22**|**Describe Anything: Detailed Localized Image and Video Captioning**|机构待确认|[2504.16072](http://arxiv.org/abs/2504.16072)|**[link](https://describe-anything.github.io/)**|
+|**2025-04-22**|**Vision language models are unreliable at trivial spatial cognition**|机构待确认|[2504.16061](http://arxiv.org/abs/2504.16061)|null|
+|**2025-04-22**|**Vision-Language Models Are Not Pragmatically Competent in Referring Expression Generation**|机构待确认|[2504.16060](http://arxiv.org/abs/2504.16060)|**[link](https://vlm-reg.github.io/)**|
+|**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|机构待确认|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
+|**2025-04-22**|**LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale**|机构待确认|[2504.16030](http://arxiv.org/abs/2504.16030)|null|
+|**2025-04-24**|**Meta-Entity Driven Triplet Mining for Aligning Medical Vision-Language Models**|机构待确认|[2504.15929](http://arxiv.org/abs/2504.15929)|null|
+|**2025-04-21**|**CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting**|机构待确认|[2504.15485](http://arxiv.org/abs/2504.15485)|**[link](https://github.com/atinpothiraj/CAPTURe)**|
+|**2025-04-21**|**Eagle 2.5: Boosting Long-Context Post-Training for Frontier Vision-Language Models**|机构待确认|[2504.15271](http://arxiv.org/abs/2504.15271)|null|
+|**2025-04-21**|**KGMEL: Knowledge Graph-Enhanced Multimodal Entity Linking**|机构待确认|[2504.15135](http://arxiv.org/abs/2504.15135)|**[link](https://github.com/juyeonnn/kgmel)**|
+|**2025-04-21**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation**|机构待确认|[2504.14988](http://arxiv.org/abs/2504.14988)|**[link](https://github.com/seu-vipgroup/fg-bmk)**|
+|**2025-04-21**|**VLM as Policy: Common-Law Content Moderation Framework for Short Video Platform**|机构待确认|[2504.14904](http://arxiv.org/abs/2504.14904)|null|
+|**2025-04-21**|**Object-Level Verbalized Confidence Calibration in Vision-Language Models via Semantic Perturbation**|机构待确认|[2504.14848](http://arxiv.org/abs/2504.14848)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 127 / 131 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-126.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-125.html">125</a>
+<a href="./page-126.html">126</a>
+<span aria-current="page">127</span>
+<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-128.html" rel="next">下一页</a>
+</nav>
+

@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#humanoid) · [使用说明](../../README.html#usage)
+
+<h1>Humanoid</h1>
+
+人形机器人、全身控制与移动操作。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 868 篇 · 第 6 / 18 页 · 显示 251–300 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-5.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span aria-current="page">6</span>
+<a href="./page-7.html">7</a>
+<a href="./page-8.html">8</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-7.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-09-09**|**PGMT: Perceptive General Motion Tracking for Humanoid Robots**|机构待确认|[2609.08511](http://arxiv.org/abs/2609.08511)|null|
+|**2026-09-07**|**SPOT: Spatial Perception-Oriented Long-Horizon Humanoid Teleoperation**|机构待确认|[2609.07933](http://arxiv.org/abs/2609.07933)|null|
+|**2026-09-07**|**Anti-Gravity Walking by a Flying Humanoid Robot via Thrust-Rate Input Whole-Body Model Predictive Control**|机构待确认|[2609.07544](http://arxiv.org/abs/2609.07544)|null|
+|**2026-09-04**|**Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction**|机构待确认|[2609.05361](http://arxiv.org/abs/2609.05361)|null|
+|**2026-09-03**|**BRIDGE: An Open-Source Humanoid Platform via Morphology-Control Co-Design for Physical AI**|机构待确认|[2609.03497](http://arxiv.org/abs/2609.03497)|null|
+|**2026-09-03**|**Establishing a Dynamic Multimodal HRI Dataset for Engagement Analysis with a Humanoid Robot**|机构待确认|[2609.03255](http://arxiv.org/abs/2609.03255)|null|
+|**2026-09-02**|**Humanoid Safe Stop via Learned Stoppability Value**|机构待确认|[2609.02358](http://arxiv.org/abs/2609.02358)|null|
+|**2026-09-02**|**Contact-Constrained Lower-Limb Joint-Offset Calibration for Humanoid Robots**|机构待确认|[2609.02306](http://arxiv.org/abs/2609.02306)|null|
+|**2026-09-07**|**Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence**|机构待确认|[2609.02134](http://arxiv.org/abs/2609.02134)|null|
+|**2026-09-01**|**A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots**|机构待确认|[2609.01518](http://arxiv.org/abs/2609.01518)|**[link](https://www.youtube.com/playlist?list=PLJK5CTyotYqsfgfnXb-09YNFeBose6uEY)**|
+|**2026-08-30**|**Learning Agile Perceptive Traversal of Sparse 3D Structures for Humanoids**|机构待确认|[2608.29769](http://arxiv.org/abs/2608.29769)|null|
+|**2026-09-01**|**AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization**|机构待确认|[2608.29242](http://arxiv.org/abs/2608.29242)|**[link](https://xpeng-robotics.github.io/anyworld/)**|
+|**2026-08-27**|**RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction**|机构待确认|[2608.28693](http://arxiv.org/abs/2608.28693)|**[link](https://RoboGesture.github.io)**|
+|**2026-08-28**|**PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots**|机构待确认|[2608.28213](http://arxiv.org/abs/2608.28213)|null|
+|**2026-08-28**|**Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters**|机构待确认|[2608.28090](http://arxiv.org/abs/2608.28090)|null|
+|**2026-08-26**|**EgoNav: Bridging Learned Waypoints and Geometry-Aware Local Control for Robust Indoor Navigation**|机构待确认|[2608.25642](http://arxiv.org/abs/2608.25642)|null|
+|**2026-08-23**|**DreamMimic: Learning Visuomotor Whole-Body Loco-Manipulation via World Model**|机构待确认|[2608.22278](http://arxiv.org/abs/2608.22278)|**[link](https://github.com/DreamMimic/DreamMimic}{DreamMimic)**|
+|**2026-08-21**|**GOLEM: Modular Humanoid Autonomy Towards Electric Vehicle Battery Disassembly**|机构待确认|[2608.21550](http://arxiv.org/abs/2608.21550)|null|
+|**2026-08-20**|**Humanoid Musical Robots as Experimental Interfaces for Music-Evoked Emotion**|机构待确认|[2608.20433](http://arxiv.org/abs/2608.20433)|null|
+|**2026-08-20**|**Towards Professional Tennis Styles for Humanoid Robots with Adaptive Motion Planning and Tracking**|机构待确认|[2608.20087](http://arxiv.org/abs/2608.20087)|null|
+|**2026-08-19**|**Hybrid Feedback Sampling for Sample-Efficient Model Predictive Control**|机构待确认|[2608.19443](http://arxiv.org/abs/2608.19443)|null|
+|**2026-08-20**|**HODAgent: Towards On-Demand, Responsive Humanoids for Physical World Human Interaction**|机构待确认|[2608.17584](http://arxiv.org/abs/2608.17584)|null|
+|**2026-08-17**|**HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL**|机构待确认|[2608.16837](http://arxiv.org/abs/2608.16837)|**[link](https://grange007.github.io/HAF)**|
+|**2026-08-17**|**Throwing a Tight Spiral American Football by a Humanoid Robot**|机构待确认|[2608.16642](http://arxiv.org/abs/2608.16642)|null|
+|**2026-08-17**|**RoboStriker: Latent-Space Strategic Games for Autonomous Humanoid Boxing**|机构待确认|[2608.16195](http://arxiv.org/abs/2608.16195)|null|
+|**2026-08-16**|**Tac4Loco: Learning Spatiotemporal Plantar Pressure Representations for Humanoid Locomotion**|机构待确认|[2608.15766](http://arxiv.org/abs/2608.15766)|null|
+|**2026-08-14**|**THRIVE: Therapeutic Humanoid Robot In Virtual Environment**|机构待确认|[2608.14462](http://arxiv.org/abs/2608.14462)|null|
+|**2026-08-13**|**HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments**|机构待确认|[2608.12860](http://arxiv.org/abs/2608.12860)|null|
+|**2026-08-10**|**Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition**|机构待确认|[2608.09762](http://arxiv.org/abs/2608.09762)|null|
+|**2026-08-07**|**A Haptic Robot Finger Designed for Guqin Instrument Playing**|机构待确认|[2608.07002](http://arxiv.org/abs/2608.07002)|null|
+|**2026-08-06**|**KILVO: Kinematic-Inertial-LiDAR-Visual Odometry with Robust Multimodal Adaptation for Humanoid Robots**|机构待确认|[2608.05647](http://arxiv.org/abs/2608.05647)|null|
+|**2026-08-05**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|机构待确认|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
+|**2026-08-14**|**PFM-HR: Pose Flow Matching for Humanoid Robots**|机构待确认|[2608.03227](http://arxiv.org/abs/2608.03227)|null|
+|**2026-08-03**|**Toward Certified Functional Safety for Industrial Humanoid Robots: The Fail-Passive Gap and a Feasibility Study**|机构待确认|[2608.02809](http://arxiv.org/abs/2608.02809)|null|
+|**2026-08-03**|**Perception-and-action system for humanoid robot task execution in construction**|机构待确认|[2608.01600](http://arxiv.org/abs/2608.01600)|null|
+|**2026-08-01**|**ORCESTRA: VLM-driven Visual Robot programming in Mixed Reality**|机构待确认|[2608.00775](http://arxiv.org/abs/2608.00775)|null|
+|**2026-07-31**|**Developing Combined Manipulation and Locomotion Skills with Interaction Representation and Skill Composition**|机构待确认|[2608.00208](http://arxiv.org/abs/2608.00208)|**[link](https://youtu.be/x-7x89fSJWY)**|
+|**2026-07-31**|**Balancing of Humanoid with Object Mass: Trade-off Analyses and Lifting Control**|机构待确认|[2607.29625](http://arxiv.org/abs/2607.29625)|null|
+|**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|机构待确认|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
+|**2026-07-27**|**Not Forgotten: Implementation and Evaluation of a Personalized Episodic Memory for the Humanoid Robot Head Kim**|机构待确认|[2607.24190](http://arxiv.org/abs/2607.24190)|null|
+|**2026-07-27**|**A Case Study on the Acceptance of a Humanoid Robotic Head Employed in Three Public Spaces**|机构待确认|[2607.24113](http://arxiv.org/abs/2607.24113)|null|
+|**2026-07-22**|**Learning Diverse Humanoid Tasks via Synthetic Video Scenarios without Real World Data**|机构待确认|[2607.21648](http://arxiv.org/abs/2607.21648)|null|
+|**2026-07-22**|**Towards Miniature Humanoid Tele-Loco-Manipulation Using Virtual Reality and Reinforcement Learning**|机构待确认|[2607.20399](http://arxiv.org/abs/2607.20399)|null|
+|**2026-07-22**|**Closing the Lab-to-Store Gap: A Data-Efficient Post-Training and Experience-Driven Learning VLA Framework for Retail Humanoids**|机构待确认|[2607.20345](http://arxiv.org/abs/2607.20345)|null|
+|**2026-07-22**|**ReferTrack: Referring Then Tracking for Embodied Visual Tracking**|机构待确认|[2607.20061](http://arxiv.org/abs/2607.20061)|**[link](https://github.com/MedlarTea/referTrack)**|
+|**2026-07-21**|**Motion Primitive Discovery in a Humanoid Robot via Self-Organising Maps for Phase Recognition**|机构待确认|[2607.18737](http://arxiv.org/abs/2607.18737)|null|
+|**2026-07-20**|**Optimization of sim-to-real transfer in the humanoid robot NICO**|机构待确认|[2607.18210](http://arxiv.org/abs/2607.18210)|null|
+|**2026-07-20**|**Imitation of Arm Gestures by the Semi-Humanoid Robot NICO**|机构待确认|[2607.18197](http://arxiv.org/abs/2607.18197)|null|
+|**2026-07-20**|**From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation**|机构待确认|[2607.17769](http://arxiv.org/abs/2607.17769)|null|
+|**2026-07-19**|**Articulated Humanoid Head for a Robot Receptionist Capable of Natural Human Interaction**|机构待确认|[2607.17042](http://arxiv.org/abs/2607.17042)|null|
+
+</div>
+
+<p class="page-summary">共 868 篇 · 第 6 / 18 页 · 显示 251–300 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-5.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span aria-current="page">6</span>
+<a href="./page-7.html">7</a>
+<a href="./page-8.html">8</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-7.html" rel="next">下一页</a>
+</nav>
+

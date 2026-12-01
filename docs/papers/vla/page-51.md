@@ -1,0 +1,86 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vla) · [使用说明](../../README.html#usage)
+
+<h1>VLA and Robot Policies</h1>
+
+视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 2540 篇 · 第 51 / 51 页 · 显示 2501–2540 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-50.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
+<span aria-current="page">51</span>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-05-06**|**OpenHelix: A Short Survey, Empirical Analysis, and Open-Source Dual-System VLA Model for Robotic Manipulation**|机构待确认|[2505.03912](http://arxiv.org/abs/2505.03912)|**[link](https://github.com/OpenHelix-robot/OpenHelix)**|
+|**2025-05-16**|**Task Reconstruction and Extrapolation for $π_0$ using Text Latent**|机构待确认|[2505.03500](http://arxiv.org/abs/2505.03500)|null|
+|**2025-05-06**|**GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data**|机构待确认|[2505.03233](http://arxiv.org/abs/2505.03233)|null|
+|**2025-05-06**|**Automated Data Curation Using GPS & NLP to Generate Instruction-Action Pairs for Autonomous Vehicle Vision-Language Navigation Datasets**|机构待确认|[2505.03174](http://arxiv.org/abs/2505.03174)|null|
+|**2025-05-04**|**CrayonRobo: Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2505.02166](http://arxiv.org/abs/2505.02166)|null|
+|**2025-05-04**|**Interleave-VLA: Enhancing Robot Manipulation with Interleaved Image-Text Instructions**|机构待确认|[2505.02152](http://arxiv.org/abs/2505.02152)|null|
+|**2025-04-28**|**NORA: A Small Open-Sourced Generalist Vision Language Action Model for Embodied Tasks**|机构待确认|[2504.19854](http://arxiv.org/abs/2504.19854)|null|
+|**2025-04-22**|**$π_{0.5}$ : a Vision-Language-Action Model with Open-World Generalization**|机构待确认|[2504.16054](http://arxiv.org/abs/2504.16054)|null|
+|**2025-04-22**|**Few-Shot Vision-Language Action-Incremental Policy Learning**|机构待确认|[2504.15517](http://arxiv.org/abs/2504.15517)|null|
+|**2025-04-18**|**GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents**|机构待确认|[2504.10458](http://arxiv.org/abs/2504.10458)|null|
+|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|机构待确认|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
+|**2025-04-02**|**Grounding Multimodal LLMs to Embodied Agents that Ask for Help with Reinforcement Learning**|机构待确认|[2504.00907](http://arxiv.org/abs/2504.00907)|null|
+|**2025-03-30**|**OpenDriveVLA: Towards End-to-end Autonomous Driving with Large Vision Language Action Model**|机构待确认|[2503.23463](http://arxiv.org/abs/2503.23463)|**[link](https://github.com/DriveVLA/OpenDriveVLA)**|
+|**2025-03-27**|**CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models**|机构待确认|[2503.22020](http://arxiv.org/abs/2503.22020)|**[link](https://cot-vla.github.io/)**|
+|**2025-04-14**|**MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation**|机构待确认|[2503.20384](http://arxiv.org/abs/2503.20384)|null|
+|**2025-03-25**|**Gemini Robotics: Bringing AI into the Physical World**|机构待确认|[2503.20020](http://arxiv.org/abs/2503.20020)|null|
+|**2025-03-25**|**Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy**|机构待确认|[2503.19757](http://arxiv.org/abs/2503.19757)|**[link](https://robodita.github.io)**|
+|**2025-03-25**|**DataPlatter: Boosting Robotic Manipulation Generalization with Minimal Costly Data**|机构待确认|[2503.19516](http://arxiv.org/abs/2503.19516)|null|
+|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|机构待确认|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
+|**2025-03-15**|**ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis**|机构待确认|[2503.14526](http://arxiv.org/abs/2503.14526)|**[link](https://yuffish.github.io/rebot/)**|
+|**2025-03-17**|**MoManipVLA: Transferring Vision-language-action Models for General Mobile Manipulation**|机构待确认|[2503.13446](http://arxiv.org/abs/2503.13446)|**[link](https://gary3410.github.io/momanipVLA/)**|
+|**2025-03-17**|**HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model**|机构待确认|[2503.10631](http://arxiv.org/abs/2503.10631)|null|
+|**2025-03-13**|**SimLingo: Vision-Only Closed-Loop Autonomous Driving with Language-Action Alignment**|机构待确认|[2503.09594](http://arxiv.org/abs/2503.09594)|null|
+|**2025-03-12**|**CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games**|机构待确认|[2503.09527](http://arxiv.org/abs/2503.09527)|null|
+|**2025-03-11**|**MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models**|机构待确认|[2503.08007](http://arxiv.org/abs/2503.08007)|null|
+|**2025-03-10**|**PointVLA: Injecting the 3D World into Vision-Language-Action Models**|机构待确认|[2503.07511](http://arxiv.org/abs/2503.07511)|null|
+|**2025-03-11**|**CLAD: Constrained Latent Action Diffusion for Vision-Language Procedure Planning**|机构待确认|[2503.06637](http://arxiv.org/abs/2503.06637)|null|
+|**2025-03-06**|**Refined Policy Distillation: From VLA Generalists to RL Experts**|机构待确认|[2503.05833](http://arxiv.org/abs/2503.05833)|null|
+|**2025-03-06**|**VLA Model-Expert Collaboration for Bi-directional Manipulation Learning**|机构待确认|[2503.04163](http://arxiv.org/abs/2503.04163)|null|
+|**2025-03-26**|**OTTER: A Vision-Language-Action Model with Text-Aware Visual Feature Extraction**|机构待确认|[2503.03734](http://arxiv.org/abs/2503.03734)|null|
+|**2025-03-05**|**SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Safe Reinforcement Learning**|机构待确认|[2503.03480](http://arxiv.org/abs/2503.03480)|null|
+|**2025-03-04**|**Accelerating Vision-Language-Action Model Integrated with Action Chunking via Parallel Decoding**|机构待确认|[2503.02310](http://arxiv.org/abs/2503.02310)|null|
+|**2025-03-03**|**CognitiveDrone: A VLA Model and Evaluation Benchmark for Real-Time Cognitive Task Solving and Reasoning in UAVs**|机构待确认|[2503.01378](http://arxiv.org/abs/2503.01378)|null|
+|**2025-10-15**|**CoVLA: Comprehensive Vision-Language-Action Dataset for Autonomous Driving**|机构待确认|[2408.10845](http://arxiv.org/abs/2408.10845)|**[link](https://turingmotors.github.io/covla-ad/)**|
+|**2024-07-23**|**Can VLMs be used on videos for action recognition? LLMs are Visual Reasoning Coordinators**|机构待确认|[2407.14834](http://arxiv.org/abs/2407.14834)|null|
+|**2024-03-15**|**3D-VLA: A 3D Vision-Language-Action Generative World Model**|机构待确认|[2403.09631](http://arxiv.org/abs/2403.09631)|**[link](https://vis-www.cs.umass.edu/3dvla/)**|
+|**2022-07-19**|**Zero-Shot Temporal Action Detection via Vision-Language Prompting**|机构待确认|[2207.08184](http://arxiv.org/abs/2207.08184)|**[link](https://github.com/sauradip/STALE)**|
+|**2022-06-01**|**ADAPT: Vision-Language Navigation with Modality-Aligned Action Prompts**|机构待确认|[2205.15509](http://arxiv.org/abs/2205.15509)|null|
+|**2022-08-16**|**A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility**|机构待确认|[2202.02312](http://arxiv.org/abs/2202.02312)|null|
+|**2017-04-25**|**An Analysis of Action Recognition Datasets for Language and Vision Tasks**|机构待确认|[1704.07129](http://arxiv.org/abs/1704.07129)|null|
+
+</div>
+
+<p class="page-summary">共 2540 篇 · 第 51 / 51 页 · 显示 2501–2540 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-50.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
+<span aria-current="page">51</span>
+</nav>
+

@@ -1,0 +1,102 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#robot-rl) · [使用说明](../../README.html#usage)
+
+<h1>Robot RL and Adaptation</h1>
+
+机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 371 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-2.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<a href="./page-2.html">2</a>
+<span aria-current="page">3</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-4.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-20**|**Synthesizing Expressive Human-Object Interactions via Test-time Latent Adaptation**|机构待确认|[2611.27603](https://arxiv.org/abs/2611.27603)|null|
+|**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|机构待确认|[2611.27499](https://arxiv.org/abs/2611.27499)|null|
+|**2026-11-20**|**Learning When to Ask: Advisor-Aware Post-Training for SLM Agents**|机构待确认|[2611.27443](https://arxiv.org/abs/2611.27443)|null|
+|**2026-11-20**|**$γ$ -Scape: An Agent-Centric World for Mobile Embodied Intelligence**|机构待确认|[2611.27306](https://arxiv.org/abs/2611.27306)|null|
+|**2026-11-20**|**Opto-Electronic Hybrid Reinforcement Learning Based on MZI for Robotic Manipulator Control**|机构待确认|[2611.27129](https://arxiv.org/abs/2611.27129)|null|
+|**2026-11-20**|**PACE: Policy Augmentation and Compensation With Explicit Disturbance Estimation for Robust Locomotion**|机构待确认|[2611.27061](https://arxiv.org/abs/2611.27061)|null|
+|**2026-11-20**|**FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models**|机构待确认|[2611.27011](https://arxiv.org/abs/2611.27011)|null|
+|**2026-11-19**|**AstronautBench: Measuring Agent Self-Improvement Across Episodes Through Knowledge, Evidence, and Progress**|机构待确认|[2611.26910](https://arxiv.org/abs/2611.26910)|null|
+|**2026-11-19**|**Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models**|机构待确认|[2611.26438](https://arxiv.org/abs/2611.26438)|null|
+|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|机构待确认|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
+|**2026-11-19**|**Actor-Predictor Architecture for Reinforcement Learning with Formal Specification Objectives**|机构待确认|[2611.26313](https://arxiv.org/abs/2611.26313)|null|
+|**2026-11-19**|**Exposure-Aware Informative Path Planning Using Deep Reinforcement Learning**|机构待确认|[2611.26302](https://arxiv.org/abs/2611.26302)|null|
+|**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|机构待确认|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
+|**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|机构待确认|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
+|**2026-11-19**|**Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network**|LAAS-GEPETTO, Nantes Univ - ECN<br>LAAS-GEPETTO <small>[来源](https://arxiv.org/abs/2611.26074)</small>|[2611.26074](https://arxiv.org/abs/2611.26074)|null|
+|**2026-11-19**|**Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning**|机构待确认|[2611.26054](https://arxiv.org/abs/2611.26054)|null|
+|**2026-11-19**|**Learning optimal gaits and styles for terrain-adaptive quadruped locomotion**|机构待确认|[2611.25958](https://arxiv.org/abs/2611.25958)|null|
+|**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|机构待确认|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
+|**2026-11-19**|**Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation**|机构待确认|[2611.25637](https://arxiv.org/abs/2611.25637)|null|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|机构待确认|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**Learning Ankle Exoskeleton Control for Reactive Standing Balance Through Neuromusculoskeletal Simulation**|机构待确认|[2611.25480](https://arxiv.org/abs/2611.25480)|null|
+|**2026-11-19**|**Demonstration-Free Skill Composition for Navigation and Manipulation**|机构待确认|[2611.25462](https://arxiv.org/abs/2611.25462)|**[link](https://madeleinenouri.github.io/acra-skill-composition)**|
+|**2026-11-19**|**Stuck in Place: Stall Diagnosis and Remedies for JEPA Planners**|机构待确认|[2611.25415](https://arxiv.org/abs/2611.25415)|**[link](https://github.com/jhlee0619/unstick)**|
+|**2026-11-19**|**Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation**|机构待确认|[2611.25400](https://arxiv.org/abs/2611.25400)|null|
+|**2026-11-19**|**Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation**|机构待确认|[2611.25320](https://arxiv.org/abs/2611.25320)|null|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|机构待确认|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
+|**2026-11-18**|**Ferrofluid Shape Control with Deep Reinforcement Learning**|机构待确认|[2611.25232](https://arxiv.org/abs/2611.25232)|null|
+|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|机构待确认|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
+|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|机构待确认|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
+|**2026-11-18**|**From Self-Play RL to Constrained Control: Distilling DiffMPC Students with DAgger**|机构待确认|[2611.25197](https://arxiv.org/abs/2611.25197)|null|
+|**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|机构待确认|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
+|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|机构待确认|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
+|**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|机构待确认|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
+|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|机构待确认|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
+|**2026-11-18**|**CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning**|机构待确认|[2611.24244](https://arxiv.org/abs/2611.24244)|null|
+|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|机构待确认|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
+|**2026-11-18**|**VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning**|机构待确认|[2611.24083](https://arxiv.org/abs/2611.24083)|null|
+|**2026-11-18**|**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**|机构待确认|[2611.24077](https://arxiv.org/abs/2611.24077)|**[link](https://github.com/starsholic/AeroRSI)**|
+|**2026-11-18**|**WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation**|机构待确认|[2611.24011](https://arxiv.org/abs/2611.24011)|**[link](https://github.com/AIGeeksGroup/WAM-Policy)**|
+|**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|机构待确认|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
+|**2026-11-18**|**Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games**|机构待确认|[2611.23825](https://arxiv.org/abs/2611.23825)|null|
+|**2026-11-18**|**Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation**|机构待确认|[2611.23774](https://arxiv.org/abs/2611.23774)|null|
+|**2026-11-18**|**Improving While Deployed: Learning Proactive End-to-End Driving from Imperfect Human Takeover Data**|机构待确认|[2611.23719](https://arxiv.org/abs/2611.23719)|null|
+|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|机构待确认|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
+|**2026-11-17**|**LoRN: Low-Rank Noise Steering for Generative Robot Policies**|机构待确认|[2611.23628](https://arxiv.org/abs/2611.23628)|null|
+|**2026-11-17**|**How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models**|机构待确认|[2611.23620](https://arxiv.org/abs/2611.23620)|null|
+|**2026-11-17**|**Learning and Control in Physically Coupled Dynamical Systems**|机构待确认|[2611.23502](https://arxiv.org/abs/2611.23502)|null|
+|**2026-11-17**|**CADENCE: Learning Acyclic Gaits for Model-Based Quadruped Locomotion**|机构待确认|[2611.23102](https://arxiv.org/abs/2611.23102)|null|
+|**2026-11-17**|**Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model**|机构待确认|[2611.22998](https://arxiv.org/abs/2611.22998)|null|
+|**2026-11-17**|**Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation**|机构待确认|[2611.22883](https://arxiv.org/abs/2611.22883)|null|
+
+</div>
+
+<p class="page-summary">共 371 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-2.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<a href="./page-2.html">2</a>
+<span aria-current="page">3</span>
+<a href="./page-4.html">4</a>
+<a href="./page-5.html">5</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-4.html" rel="next">下一页</a>
+</nav>
+

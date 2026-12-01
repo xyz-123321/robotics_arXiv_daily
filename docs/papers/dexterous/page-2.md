@@ -1,0 +1,100 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#dexterous) · [使用说明](../../README.html#usage)
+
+<h1>Dexterous</h1>
+
+灵巧手、接触密集操作与触觉辅助控制。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 721 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-15.html">15</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-11-16**|**MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space**|机构待确认|[2611.21060](http://arxiv.org/abs/2611.21060)|null|
+|**2026-11-15**|**DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping**|机构待确认|[2611.20273](https://arxiv.org/abs/2611.20273)|null|
+|**2026-11-15**|**DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use**|机构待确认|[2611.20202](https://arxiv.org/abs/2611.20202)|null|
+|**2026-11-15**|**DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics**|机构待确认|[2611.20196](https://arxiv.org/abs/2611.20196)|null|
+|**2026-11-15**|**JEPA4R: Embodied JEPA World Models with 4D Point Planning**|机构待确认|[2611.19771](https://arxiv.org/abs/2611.19771)|**[link](https://github.com/AIGeeksGroup/JEPA4R)**|
+|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|机构待确认|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
+|**2026-11-13**|**VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image**|机构待确认|[2611.17755](http://arxiv.org/abs/2611.17755)|null|
+|**2026-11-13**|**TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real**|机构待确认|[2611.17619](https://arxiv.org/abs/2611.17619)|null|
+|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|机构待确认|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
+|**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|机构待确认|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
+|**2026-11-11**|**Video-Action Models for Data-Efficient Industrial Manipulation**|机构待确认|[2611.15974](https://arxiv.org/abs/2611.15974)|**[link](https://www.mimicrobotics.com/blog/video-action-models-for-data-efficient-industrial-manipulation)**|
+|**2026-11-11**|**BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation**|机构待确认|[2611.15317](https://arxiv.org/abs/2611.15317)|**[link](https://github.com/Kchu/BiPOP)**|
+|**2026-11-10**|**LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning**|机构待确认|[2611.14048](http://arxiv.org/abs/2611.14048)|null|
+|**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|机构待确认|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
+|**2026-11-09**|**PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation**|机构待确认|[2611.12383](http://arxiv.org/abs/2611.12383)|null|
+|**2026-11-09**|**Embodied First Exam**|机构待确认|[2611.12177](http://arxiv.org/abs/2611.12177)|null|
+|**2026-11-09**|**GAP: Generalized Adaptation Prior for Dexterous Piano Playing**|机构待确认|[2611.12111](http://arxiv.org/abs/2611.12111)|**[link](https://www.bilibili.com/video/BV1hbWx6QE9u)**|
+|**2026-11-10**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|机构待确认|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
+|**2026-11-12**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|机构待确认|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-10**|**DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight**|机构待确认|[2611.11166](http://arxiv.org/abs/2611.11166)|null|
+|**2026-11-07**|**BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands**|机构待确认|[2611.10967](http://arxiv.org/abs/2611.10967)|null|
+|**2026-11-07**|**Which Taxels, Not How Many: Tactile Sensor Placement for Dexterous Policies**|机构待确认|[2611.10647](http://arxiv.org/abs/2611.10647)|null|
+|**2026-11-07**|**Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation**|机构待确认|[2611.10490](http://arxiv.org/abs/2611.10490)|null|
+|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|机构待确认|[2611.10410](http://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
+|**2026-11-07**|**GUARD: Anomaly-Informed Q-Steering for Generative Robot Policies in Dexterous Manipulation**|机构待确认|[2611.10343](http://arxiv.org/abs/2611.10343)|null|
+|**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|机构待确认|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
+|**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|机构待确认|[2611.08458](http://arxiv.org/abs/2611.08458)|null|
+|**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|机构待确认|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
+|**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|机构待确认|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
+|**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|机构待确认|[2611.05979](http://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
+|**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|机构待确认|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
+|**2026-11-06**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|机构待确认|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
+|**2026-11-03**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|机构待确认|[2611.02629](http://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
+|**2026-11-01**|**$TF^2$ -Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering**|机构待确认|[2611.01483](http://arxiv.org/abs/2611.01483)|**[link](https://yiming-cc.github.io/tf2-steering/)**|
+|**2026-10-30**|**HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos**|机构待确认|[2610.41336](http://arxiv.org/abs/2610.41336)|null|
+|**2026-10-29**|**Contact Imitation Interface: Transferring Dexterous Skills by Showing How Contact Unfolds**|机构待确认|[2610.41028](http://arxiv.org/abs/2610.41028)|**[link](https://nus-lins-lab.github.io/CIMIWeb/)**|
+|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|机构待确认|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
+|**2026-10-29**|**TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation**|机构待确认|[2610.40349](http://arxiv.org/abs/2610.40349)|null|
+|**2026-10-29**|**AcrossDEX 1.0: From Human Motion Pretraining to Bimanual Dexterous Manipulation across Hand Embodiments**|机构待确认|[2610.40210](http://arxiv.org/abs/2610.40210)|null|
+|**2026-10-29**|**Coupled Guidance for Flow Matching**|机构待确认|[2610.40109](http://arxiv.org/abs/2610.40109)|null|
+|**2026-10-29**|**Mastering Multi-State Dynamics: Continuum Damage and Viscoplastic MPM for RL-Based Dexterous Manipulation**|机构待确认|[2610.39975](http://arxiv.org/abs/2610.39975)|null|
+|**2026-10-29**|**Kinematic-Tactile Aligned Dexterous Retargeting with Contact Wrench Space Alignment**|机构待确认|[2610.39582](http://arxiv.org/abs/2610.39582)|null|
+|**2026-11-04**|**Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection**|机构待确认|[2610.39076](http://arxiv.org/abs/2610.39076)|null|
+|**2026-10-28**|**Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand**|机构待确认|[2610.39044](http://arxiv.org/abs/2610.39044)|null|
+|**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|机构待确认|[2610.37865](http://arxiv.org/abs/2610.37865)|null|
+|**2026-10-27**|**DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks**|机构待确认|[2610.37799](http://arxiv.org/abs/2610.37799)|**[link](https://dexsuiteorg.github.io)**|
+|**2026-11-03**|**Dexterous In-Hand Object Pose Reaching with Learned Safety Filters**|机构待确认|[2610.37652](http://arxiv.org/abs/2610.37652)|**[link](https://ian-chuang.github.io/dexsafe/)**|
+|**2026-10-27**|**A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation**|机构待确认|[2610.36789](http://arxiv.org/abs/2610.36789)|null|
+|**2026-10-27**|**CARD: Contact-Anchored Retargeting for Dexterous Manipulation**|机构待确认|[2610.36539](http://arxiv.org/abs/2610.36539)|**[link](https://card-retargeting.github.io/)**|
+|**2026-10-26**|**DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection**|机构待确认|[2610.35462](http://arxiv.org/abs/2610.35462)|null|
+
+</div>
+
+<p class="page-summary">共 721 篇 · 第 2 / 15 页 · 显示 51–100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-1.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span aria-current="page">2</span>
+<a href="./page-3.html">3</a>
+<a href="./page-4.html">4</a>
+<span class="page-gap">…</span>
+<a href="./page-15.html">15</a>
+<a href="./page-3.html" rel="next">下一页</a>
+</nav>
+

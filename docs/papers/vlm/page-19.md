@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-18.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-17.html">17</a>
+<a href="./page-18.html">18</a>
+<span aria-current="page">19</span>
+<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-20.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-09-16**|**Understanding Dynamic Scenes at Gigapixel Scale: Wide-Area Spatio-Temporal Perception from UAVs**|机构待确认|[2609.18210](http://arxiv.org/abs/2609.18210)|null|
+|**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|机构待确认|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
+|**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|机构待确认|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
+|**2026-09-15**|**Tables Decoded: DELTA for Structure, TARQA for Understanding**|机构待确认|[2609.17458](http://arxiv.org/abs/2609.17458)|**[link](https://github.com/Tihiitborg/Tables-Decoded)**|
+|**2026-09-15**|**BrainFocus: EEG-Guided ROI Selection for Efficient Vision-Language Models**|机构待确认|[2609.17443](http://arxiv.org/abs/2609.17443)|null|
+|**2026-09-15**|**Vroom-Vroom at SHROOM-Visions: A Multi-Judge Committee for Detecting Hallucinated Spans in Vision-Language Outputs**|机构待确认|[2609.17327](http://arxiv.org/abs/2609.17327)|null|
+|**2026-09-15**|**Probe-VAD: Ordinal Likelihood Probing for Training-Free Video Anomaly Detection**|机构待确认|[2609.17211](http://arxiv.org/abs/2609.17211)|**[link](https://github.com/yvestine/COVAS-VAD)**|
+|**2026-09-15**|**ResLRP: The Role of Residual Cancellation in Attribution Instability in Vision Transformers**|机构待确认|[2609.17152](http://arxiv.org/abs/2609.17152)|null|
+|**2026-09-15**|**sensVLA: Spatially-Grounded Vision-Language-Action Model for Autonomous Wheel Loader**|机构待确认|[2609.17021](http://arxiv.org/abs/2609.17021)|null|
+|**2026-09-15**|**Search-Based Metamorphic Testing of Vision-Language Models in Autonomous Underwater Robotic Software**|机构待确认|[2609.17007](http://arxiv.org/abs/2609.17007)|null|
+|**2026-09-15**|**Symmetry-Aware Likelihood-Orbit Aggregation for Selective Left-Right Claim Verification**|机构待确认|[2609.17004](http://arxiv.org/abs/2609.17004)|null|
+|**2026-09-15**|**Bridging Learned Visual Perception and Symbolic Belief-Space Planning**|机构待确认|[2609.16884](http://arxiv.org/abs/2609.16884)|null|
+|**2026-09-15**|**TecoPrompt: Temporal-Conservative Prompt Learning for Vision-Language Models**|机构待确认|[2609.16858](http://arxiv.org/abs/2609.16858)|**[link](https://github.com/haji-mimi/TecoPrompt)**|
+|**2026-09-15**|**StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection**|机构待确认|[2609.16841](http://arxiv.org/abs/2609.16841)|null|
+|**2026-09-15**|**Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models**|机构待确认|[2609.16689](http://arxiv.org/abs/2609.16689)|null|
+|**2026-09-15**|**Bridging the Perceptual Gap: Residual-Enhanced Downscaling and Manifold-Aware Perception Alignment Adaptation for NR-IQA**|机构待确认|[2609.16664](http://arxiv.org/abs/2609.16664)|null|
+|**2026-09-15**|**Mechanism-Level Evaluation for Vision-Language Models: Controlled Activation-Replacement Diagnosis of Gender Bias**|机构待确认|[2609.16651](http://arxiv.org/abs/2609.16651)|**[link](https://github.com/zhaozhipeng1997/CARD-GenderBias)**|
+|**2026-09-15**|**ViD: Vision-Dominant Gender Bias Mitigation for Large Vision-Language Models**|机构待确认|[2609.16647](http://arxiv.org/abs/2609.16647)|null|
+|**2026-09-15**|**What Do Hallucinations Reveal About Multimodal Reasoning? Diagnosing Visual Grounding Failures via Contrastive Decoding Probes**|机构待确认|[2609.16646](http://arxiv.org/abs/2609.16646)|**[link](https://github.com/zhaozhipeng1997/SAFE_public)**|
+|**2026-09-15**|**EgoPathBench: Evaluating Zero-Shot Egocentric Waypoint Decision-Making in Vision-Language Models**|机构待确认|[2609.16610](http://arxiv.org/abs/2609.16610)|null|
+|**2026-09-15**|**VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation**|机构待确认|[2609.16486](http://arxiv.org/abs/2609.16486)|**[link](https://github.com/quanweiliu/VPRef)**|
+|**2026-09-14**|**UDAV: Uncertainty-Driven Adaptive VLM Waypoint Planner**|机构待确认|[2609.16368](http://arxiv.org/abs/2609.16368)|null|
+|**2026-09-14**|**ProtoLIP: From Sentence-Level to Object-Level Evidence Disentanglement**|机构待确认|[2609.16284](http://arxiv.org/abs/2609.16284)|null|
+|**2026-09-14**|**Beyond Accuracy: Robustness, Cost, and Governance Trade-offs for Vision-Language Models in Templated Document Extraction**|机构待确认|[2609.15706](http://arxiv.org/abs/2609.15706)|null|
+|**2026-09-14**|**NoteVQA: Benchmarking VLMs on Real-Life Questions from Human Communities**|机构待确认|[2609.15695](http://arxiv.org/abs/2609.15695)|null|
+|**2026-09-14**|**Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models**|机构待确认|[2609.15671](http://arxiv.org/abs/2609.15671)|null|
+|**2026-09-14**|**From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning**|机构待确认|[2609.15649](http://arxiv.org/abs/2609.15649)|**[link](https://github.com/buptLwz/CLEAR)**|
+|**2026-09-14**|**Human-Grounded Calibration for Long-Text Image-Text Congruence in Vision-Language Models**|机构待确认|[2609.15640](http://arxiv.org/abs/2609.15640)|null|
+|**2026-09-14**|**ModaLens: Measuring Image Sensitivity in Report-Conditioned Medical VLMs**|机构待确认|[2609.15635](http://arxiv.org/abs/2609.15635)|**[link](https://github.com/criticaldata/MODALENS)**|
+|**2026-09-14**|**A Unified Vision-Language Model for PSMA PET/CT Report Generation, Visual Question Answering, and Lesion Segmentation**|机构待确认|[2609.15603](http://arxiv.org/abs/2609.15603)|null|
+|**2026-09-14**|**AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation**|机构待确认|[2609.15457](http://arxiv.org/abs/2609.15457)|null|
+|**2026-09-14**|**A Conservative OCR-Enabled Workflow for R214 Sodium Screening of South African Packaged Foods**|机构待确认|[2609.15427](http://arxiv.org/abs/2609.15427)|null|
+|**2026-09-14**|**Planning in the Backbone: DiffAdapterVLA for Native Continuous Trajectory Generation with Driving VLMs**|机构待确认|[2609.15322](http://arxiv.org/abs/2609.15322)|null|
+|**2026-09-14**|**Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders**|机构待确认|[2609.15229](http://arxiv.org/abs/2609.15229)|null|
+|**2026-09-14**|**Rethinking Correctness for Uncertainty Estimation in Clinical Prediction with Vision-Language Models**|机构待确认|[2609.15180](http://arxiv.org/abs/2609.15180)|null|
+|**2026-09-14**|**C $^2$ Nav: Compare Before You Commit for Zero-Shot Vision-and-Language Navigation**|机构待确认|[2609.15142](http://arxiv.org/abs/2609.15142)|null|
+|**2026-09-14**|**PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models**|机构待确认|[2609.14973](http://arxiv.org/abs/2609.14973)|**[link](https://deepcybo-physai.github.io/PhysBrain-1.5/)**|
+|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|机构待确认|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
+|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|机构待确认|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
+|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|机构待确认|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
+|**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|机构待确认|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
+|**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|机构待确认|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
+|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|机构待确认|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
+|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|机构待确认|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
+|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|机构待确认|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
+|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|机构待确认|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
+|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|机构待确认|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
+|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|机构待确认|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
+|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|机构待确认|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
+|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|机构待确认|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 19 / 131 页 · 显示 901–950 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-18.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-17.html">17</a>
+<a href="./page-18.html">18</a>
+<span aria-current="page">19</span>
+<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-20.html" rel="next">下一页</a>
+</nav>
+

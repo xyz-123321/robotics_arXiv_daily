@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-24.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-23.html">23</a>
+<a href="./page-24.html">24</a>
+<span aria-current="page">25</span>
+<a href="./page-26.html">26</a>
+<a href="./page-27.html">27</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-26.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-08-24**|**UniMem: Unifying Multimodal Memory and Control for Vision-Language-Action Models**|机构待确认|[2608.22869](http://arxiv.org/abs/2608.22869)|null|
+|**2026-08-24**|**SAVER: Selective Auditing of Verbal Evidence for Error Recovery in VLM Change Reasoning**|机构待确认|[2608.22857](http://arxiv.org/abs/2608.22857)|null|
+|**2026-08-21**|**VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences**|机构待确认|[2608.21357](http://arxiv.org/abs/2608.21357)|null|
+|**2026-08-21**|**ViTacPhys: Physical Property-Aware Grasping from Human Visual-Tactile Demonstrations**|机构待确认|[2608.21355](http://arxiv.org/abs/2608.21355)|**[link](https://vitacphys.github.io/ViTacPhys/)**|
+|**2026-08-21**|**Re $^3$ Cap: Retrieval-Guided Refinement for Image Captioning Enhancement via Reinforcement Learning**|机构待确认|[2608.21305](http://arxiv.org/abs/2608.21305)|null|
+|**2026-08-21**|**Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models**|机构待确认|[2608.21247](http://arxiv.org/abs/2608.21247)|null|
+|**2026-08-21**|**A VLM Answer Is Not an Anomaly Score: Rank Compression in Training-Free Video Anomaly Detection**|机构待确认|[2608.21244](http://arxiv.org/abs/2608.21244)|null|
+|**2026-08-21**|**Toward Vision Language Model-based Assessment of Clinical Quality and Usability of LGE-MR Images for Cardiac Ablation Planning**|机构待确认|[2608.21180](http://arxiv.org/abs/2608.21180)|null|
+|**2026-08-21**|**Is Visual Prompting All You Need? Studying VLM Spatial Reasoning under Progressive Visual Scaffolds**|机构待确认|[2608.21170](http://arxiv.org/abs/2608.21170)|null|
+|**2026-08-21**|**A Modular Agent for Reliable and Auditable Spatial Relation Verification in CT Scans**|机构待确认|[2608.21140](http://arxiv.org/abs/2608.21140)|null|
+|**2026-08-21**|**Llama-Mobile: Efficient 2.7-Bit Quantization of VLMs**|机构待确认|[2608.21134](http://arxiv.org/abs/2608.21134)|null|
+|**2026-08-21**|**Roadside-Cooperative Autonomous Driving: From Data Platform to Vision-Language End-to-End Reasoning**|机构待确认|[2608.21032](http://arxiv.org/abs/2608.21032)|null|
+|**2026-08-21**|**Belief Without Behavior: Measuring the Translation of Theory of Mind into Coordinated Social Action in Vision-Language Models**|机构待确认|[2608.20975](http://arxiv.org/abs/2608.20975)|null|
+|**2026-08-21**|**Identify, Locate, Link: End-to-End Key-Value Extraction from Document Images**|机构待确认|[2608.20868](http://arxiv.org/abs/2608.20868)|null|
+|**2026-08-21**|**CARD: Diagnosing Belief to Action Routing Failures in Vision Language Models**|机构待确认|[2608.20763](http://arxiv.org/abs/2608.20763)|null|
+|**2026-08-21**|**AffordAny: Open-World 3D Affordance Grounding from Monocular RGB Images via Vision-Language-Guided Geometric Reasoning**|机构待确认|[2608.20720](http://arxiv.org/abs/2608.20720)|**[link](https://github.com/lzlfwow/AffordAny.)**|
+|**2026-08-21**|**ArtiMo: Agent-Driven Articulated Mesh Animation**|机构待确认|[2608.20699](http://arxiv.org/abs/2608.20699)|null|
+|**2026-08-20**|**DARS: Dual-Level Credit Assignment RL with Structured Reasoning for Instruction-Based Image Editing**|机构待确认|[2608.20161](http://arxiv.org/abs/2608.20161)|null|
+|**2026-08-20**|**DPC-Net: Dual-Prior Collaborative Network for All-in-One Image Restoration**|机构待确认|[2608.20141](http://arxiv.org/abs/2608.20141)|null|
+|**2026-08-20**|**BeyondMasks: Evaluating Causal and Physical Consistency in Video Object Removal**|机构待确认|[2608.20107](http://arxiv.org/abs/2608.20107)|**[link](https://yigitekin.github.io/BeyondMasks/)**|
+|**2026-08-20**|**Evidence-Gated Task and Motion Planning with Vision-Language Models**|机构待确认|[2608.20084](http://arxiv.org/abs/2608.20084)|null|
+|**2026-08-20**|**From Street View Imagery to Street Quality Indicators: Vision Language Inference for the Suburban 15-minute City**|机构待确认|[2608.20026](http://arxiv.org/abs/2608.20026)|null|
+|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|机构待确认|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
+|**2026-08-20**|**DIFFCZSL: Compositional Zero-Shot Learning Regularized by Diffusion Representations**|机构待确认|[2608.19871](http://arxiv.org/abs/2608.19871)|null|
+|**2026-08-20**|**Towards Clinically Faithful Medical Image Captioning via Enhanced Vision-Language Alignment**|机构待确认|[2608.19825](http://arxiv.org/abs/2608.19825)|null|
+|**2026-08-20**|**Answer-Level Trust Selection for Physical Vision-Language Reasoning**|机构待确认|[2608.19807](http://arxiv.org/abs/2608.19807)|null|
+|**2026-08-20**|**A Fully Automated, Deployment-Aware Testing Pipeline for IoT-Based Automotive Applications**|机构待确认|[2608.19752](http://arxiv.org/abs/2608.19752)|null|
+|**2026-08-20**|**TempJail: Temporal Jailbreak Attack against Large Vision-Language Models via Subtitle Scheduling**|机构待确认|[2608.19737](http://arxiv.org/abs/2608.19737)|null|
+|**2026-08-20**|**SafeBranch: Branch-Pair Safety Alignment for Embodied Agents**|机构待确认|[2608.19729](http://arxiv.org/abs/2608.19729)|**[link](https://github.com/98hyunse/SafeBranch)**|
+|**2026-08-20**|**World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms**|机构待确认|[2608.19661](http://arxiv.org/abs/2608.19661)|null|
+|**2026-08-20**|**What Matters for Latent Actions in Robot Learning**|机构待确认|[2608.19613](http://arxiv.org/abs/2608.19613)|**[link](https://carldegio.github.io/latent_action.github.io)**|
+|**2026-08-20**|**Where Grounding Accuracy Lives on the IoU Curve: Label-Free Inference-Time Boundary Refinement**|机构待确认|[2608.19553](http://arxiv.org/abs/2608.19553)|null|
+|**2026-08-19**|**CAViAR: A Causal Video Dataset for Fine-Grained Accident Reasoning in Real-World Scenarios**|机构待确认|[2608.19380](http://arxiv.org/abs/2608.19380)|**[link](https://github.com/nec-labs-ma/CAViAR)**|
+|**2026-08-19**|**Does Marginal Coverage Guarantee Class-Conditional Safety for Zero-Shot VLMs Under Shift?**|机构待确认|[2608.19376](http://arxiv.org/abs/2608.19376)|null|
+|**2026-08-19**|**ReWEIGH the Evidence: Calibrating Token-Level Ordinal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models**|机构待确认|[2608.19075](http://arxiv.org/abs/2608.19075)|null|
+|**2026-08-19**|**ForeSightGuide: An Anticipatory Framework toward Accurate and Low-Redundancy Guidance for the Visually Impaired**|机构待确认|[2608.18993](http://arxiv.org/abs/2608.18993)|null|
+|**2026-08-19**|**Uncertainty-Aware Art-Historical Dating with Vision-Language Models**|机构待确认|[2608.18984](http://arxiv.org/abs/2608.18984)|null|
+|**2026-08-19**|**Breaking the weakest link to evade vision language models**|机构待确认|[2608.18938](http://arxiv.org/abs/2608.18938)|null|
+|**2026-08-19**|**DentAgent: Evidence-Centric Multi-Agent Coordination for Multimodal Dental Reasoning**|机构待确认|[2608.18878](http://arxiv.org/abs/2608.18878)|null|
+|**2026-08-19**|**EVADE: Evidence-Verified Agentic Diagnosis with Escape**|机构待确认|[2608.18833](http://arxiv.org/abs/2608.18833)|null|
+|**2026-08-19**|**CL4D: Contrastive Language-4D Pretraining for Vision-Language Reasoning in Dynamic Scenes**|机构待确认|[2608.18734](http://arxiv.org/abs/2608.18734)|null|
+|**2026-08-19**|**Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI**|机构待确认|[2608.18671](http://arxiv.org/abs/2608.18671)|null|
+|**2026-08-19**|**When Safety Overrides Vision: Exploring Dynamics between Vision Influence and Safety Alignment in Vision-Language Models**|机构待确认|[2608.18628](http://arxiv.org/abs/2608.18628)|null|
+|**2026-08-19**|**COSTA: A Cluster-Centric Paradigm for Annotation-Free Open-Set Semantic Segmentation of Aerial Point Clouds with Domain Shifts**|机构待确认|[2608.18479](http://arxiv.org/abs/2608.18479)|null|
+|**2026-08-19**|**Reducing Technician Search Burden: A Multimodal RAG for Cessna 172 Maintenance Manual**|机构待确认|[2608.18465](http://arxiv.org/abs/2608.18465)|null|
+|**2026-08-18**|**From Inference to Adaptation: A Unified Optimal Transport View of Vision Language Model**|机构待确认|[2608.18339](http://arxiv.org/abs/2608.18339)|null|
+|**2026-08-18**|**XRF-to-Optical Field-of-View Localization with Vision Language Models**|机构待确认|[2608.18309](http://arxiv.org/abs/2608.18309)|null|
+|**2026-08-18**|**Evaluating Structured Information Extraction with Open Models in a High Risk Public Sector Application**|机构待确认|[2608.18289](http://arxiv.org/abs/2608.18289)|null|
+|**2026-08-18**|**Memory Tree Guided Key Frame Querying for Efficient 3D Question Answering**|机构待确认|[2608.18009](http://arxiv.org/abs/2608.18009)|**[link](https://github.com/hsiangwei0903/MemTree3D)**|
+|**2026-08-18**|**PerFact: Perception-Derived Fact Prompting for 3D Brain MRI Report Generation**|机构待确认|[2608.17926](http://arxiv.org/abs/2608.17926)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-24.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-23.html">23</a>
+<a href="./page-24.html">24</a>
+<span aria-current="page">25</span>
+<a href="./page-26.html">26</a>
+<a href="./page-27.html">27</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-26.html" rel="next">下一页</a>
+</nav>
+

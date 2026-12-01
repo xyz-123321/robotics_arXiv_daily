@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-9.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span aria-current="page">10</span>
+<a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-11.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-10-22**|**DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination**|机构待确认|[2610.31511](http://arxiv.org/abs/2610.31511)|null|
+|**2026-10-22**|**AgentVQA: A Unified Benchmark for Agentic Visual Understanding**|机构待确认|[2610.31494](http://arxiv.org/abs/2610.31494)|**[link](https://zlab-princeton.github.io/AgentVQA)**|
+|**2026-10-22**|**MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models**|机构待确认|[2610.31478](http://arxiv.org/abs/2610.31478)|**[link](https://github.com/kdawoud91/MoG-VLM)**|
+|**2026-10-22**|**Ask About the Right Moment: Training-Free Object Identity Reasoning for Video-Language Models**|机构待确认|[2610.31471](http://arxiv.org/abs/2610.31471)|null|
+|**2026-10-22**|**WeVisOne-VL: Unified Visual Perception from Objects to Pixels**|机构待确认|[2610.31329](http://arxiv.org/abs/2610.31329)|null|
+|**2026-10-22**|**Data-Driven Vision-Language Models for Remote Sensing: A Survey**|机构待确认|[2610.31304](http://arxiv.org/abs/2610.31304)|null|
+|**2026-10-22**|**ReCoG: Relational Concept Graph for Training-Free Personalization**|机构待确认|[2610.31282](http://arxiv.org/abs/2610.31282)|null|
+|**2026-10-22**|**Diagnostic Loss: Asymmetric Supervision for Radiology Report Generation**|机构待确认|[2610.30980](http://arxiv.org/abs/2610.30980)|**[link](https://github.com/gmum/DLoss)**|
+|**2026-10-22**|**Watch and Learn: Teaching Visual In-Context Learning by Removing Textual Shortcuts**|机构待确认|[2610.30913](http://arxiv.org/abs/2610.30913)|null|
+|**2026-10-22**|**TwinStore: A Synthetic Consumer Platform Using Vision--Language Models**|机构待确认|[2610.30909](http://arxiv.org/abs/2610.30909)|null|
+|**2026-10-22**|**RECAP: Looking Once Is Not Enough for Vision-Language Reasoning**|机构待确认|[2610.30834](http://arxiv.org/abs/2610.30834)|null|
+|**2026-10-22**|**Loop to Look Better: Learning Adaptive Depth for Question-Guided Perception in Vision-Language Models**|机构待确认|[2610.30824](http://arxiv.org/abs/2610.30824)|null|
+|**2026-10-22**|**VLTest: Finding Joint Image-Text Failures in Vision-Language Models**|机构待确认|[2610.30794](http://arxiv.org/abs/2610.30794)|null|
+|**2026-10-22**|**Where Did the Light Come From? Diagnosing Cast-Shadow Reasoning in VLMs and Borrowing the Missing Shadow Prior from Image Generation Models**|机构待确认|[2610.30740](http://arxiv.org/abs/2610.30740)|null|
+|**2026-10-22**|**Zero-Shot Domain Generalization via Domain Prompt Learning**|机构待确认|[2610.30680](http://arxiv.org/abs/2610.30680)|**[link](https://github.com/shiming-chen/DoP)**|
+|**2026-10-22**|**FedBST: Bilateral Self-Training for Unsupervised Federated Classification**|机构待确认|[2610.30634](http://arxiv.org/abs/2610.30634)|null|
+|**2026-10-21**|**Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation**|机构待确认|[2610.30540](http://arxiv.org/abs/2610.30540)|null|
+|**2026-10-21**|**ViBMR: A Large-Scale Multi-Sequence Brain MRI Dataset and Comprehensive Evaluation for Vietnamese Radiology Report Generation**|机构待确认|[2610.29905](http://arxiv.org/abs/2610.29905)|null|
+|**2026-10-21**|**Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models**|机构待确认|[2610.29811](http://arxiv.org/abs/2610.29811)|**[link](https://github.com/nis-research/Compositionality-with-Primitives)**|
+|**2026-10-21**|**OMAR: Open-World Multi-Attribute Reasoning for Scene-Conditioned Shelf Organization**|机构待确认|[2610.29761](http://arxiv.org/abs/2610.29761)|null|
+|**2026-10-21**|**Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos**|机构待确认|[2610.29716](http://arxiv.org/abs/2610.29716)|**[link](https://spatial-dex.github.io/)**|
+|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|机构待确认|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
+|**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|机构待确认|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
+|**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|机构待确认|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
+|**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|机构待确认|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
+|**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|机构待确认|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
+|**2026-10-21**|**DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering**|机构待确认|[2610.29231](http://arxiv.org/abs/2610.29231)|null|
+|**2026-10-21**|**A Unified Evaluation Framework of Physical Adversarial Robustness in the Edge VLM Era**|机构待确认|[2610.29196](http://arxiv.org/abs/2610.29196)|**[link](https://github.com/ericliang1/physical-adversarial-robustness)**|
+|**2026-10-21**|**Resuming Vision-Language Inference across Onboard Interruptions**|机构待确认|[2610.29183](http://arxiv.org/abs/2610.29183)|null|
+|**2026-10-21**|**Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets**|机构待确认|[2610.29025](http://arxiv.org/abs/2610.29025)|**[link](https://github.com/yongshenglian/foodmass-transfer)**|
+|**2026-10-20**|**Can Quantum Layers offer Performance and Security Advantages in Vision-Language Models?**|机构待确认|[2610.28964](http://arxiv.org/abs/2610.28964)|**[link](https://github.com/TITANS-Lab-Artifacts/QuantumVLM)**|
+|**2026-10-20**|**UniWALM: Unified World Action Language Model for Embodied Robot Control**|机构待确认|[2610.28626](http://arxiv.org/abs/2610.28626)|null|
+|**2026-10-20**|**Agentic Ensemble with Vision-Language Models for Visual Anomaly Detection**|机构待确认|[2610.28560](http://arxiv.org/abs/2610.28560)|null|
+|**2026-10-20**|**GazeLens for Efficient Egocentric Video Question Answering with Simple Gaze-Driven Adaptive Token Reduction**|机构待确认|[2610.28502](http://arxiv.org/abs/2610.28502)|null|
+|**2026-10-20**|**CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation**|机构待确认|[2610.28476](http://arxiv.org/abs/2610.28476)|null|
+|**2026-10-20**|**Multimodal Reranking Is a System One Decision**|机构待确认|[2610.28435](http://arxiv.org/abs/2610.28435)|**[link](https://github.com/Ryenhails/rerank-as-decision)**|
+|**2026-10-20**|**A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis**|机构待确认|[2610.28410](http://arxiv.org/abs/2610.28410)|null|
+|**2026-10-20**|**VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning**|机构待确认|[2610.28386](http://arxiv.org/abs/2610.28386)|**[link](https://jiaweiwang-ai.github.io/VisualEvolve/)**|
+|**2026-10-20**|**Don't Skip the Baseline: A Controlled Comparison of Dynamic Expert Skipping in MoEs**|机构待确认|[2610.28369](http://arxiv.org/abs/2610.28369)|null|
+|**2026-10-20**|**Gated Prototype Transfer for Zero-Support Medical Vision Language Model**|机构待确认|[2610.28350](http://arxiv.org/abs/2610.28350)|**[link](https://github.com/sumaiyaafridi/GProtoT)**|
+|**2026-10-20**|**ABACUS: A Benchmark for Image Editing Models to Assess Object Category and Counting Under Scene Conservation**|机构待确认|[2610.28316](http://arxiv.org/abs/2610.28316)|**[link](https://github.com/CEA-LIST/ABACUS)**|
+|**2026-10-20**|**VGL-stGen: Learning a shared multimodal model for lung histology and spatial transcriptomics**|机构待确认|[2610.28266](http://arxiv.org/abs/2610.28266)|null|
+|**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|机构待确认|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
+|**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|机构待确认|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
+|**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|机构待确认|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
+|**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|机构待确认|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
+|**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|机构待确认|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
+|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|机构待确认|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
+|**2026-10-20**|**Gaze2HOI: Gaze-Aware Intention Disambiguation for Egocentric Hand-Object Interaction Forecasting**|机构待确认|[2610.27877](http://arxiv.org/abs/2610.27877)|**[link](https://gaze2hoi.github.io/)**|
+|**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|机构待确认|[2610.27829](http://arxiv.org/abs/2610.27829)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-9.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span aria-current="page">10</span>
+<a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-11.html" rel="next">下一页</a>
+</nav>
+

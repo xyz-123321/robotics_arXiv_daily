@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-57.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-56.html">56</a>
+<a href="./page-57.html">57</a>
+<span aria-current="page">58</span>
+<a href="./page-59.html">59</a>
+<a href="./page-60.html">60</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-59.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-11-20**|**Homogeneous Proportional-Integral-Derivative Controller in Mobile Robotic Manipulators**|机构待确认|[2511.16406](http://arxiv.org/abs/2511.16406)|null|
+|**2025-11-20**|**Robot Metacognition: Decision Making with Confidence for Tool Invention**|机构待确认|[2511.16390](http://arxiv.org/abs/2511.16390)|null|
+|**2025-11-20**|**Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning**|机构待确认|[2511.16333](http://arxiv.org/abs/2511.16333)|null|
+|**2025-11-20**|**Safe and Optimal Variable Impedance Control via Certified Reinforcement Learning**|机构待确认|[2511.16330](http://arxiv.org/abs/2511.16330)|null|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|机构待确认|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-20**|**DynaMimicGen: A Data Generation Framework for Robot Learning of Dynamic Tasks**|机构待确认|[2511.16223](http://arxiv.org/abs/2511.16223)|null|
+|**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|机构待确认|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
+|**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|机构待确认|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
+|**2025-11-20**|**EvoVLA: Self-Evolving Vision-Language-Action Model**|机构待确认|[2511.16166](http://arxiv.org/abs/2511.16166)|**[link](https://github.com/AIGeeksGroup/EvoVLA)**|
+|**2025-11-20**|**MagBotSim: Physics-Based Simulation and Reinforcement Learning Environments for Magnetic Robotics**|机构待确认|[2511.16158](http://arxiv.org/abs/2511.16158)|null|
+|**2025-11-20**|**Real-Time 3D Object Detection with Inference-Aligned Learning**|机构待确认|[2511.16140](http://arxiv.org/abs/2511.16140)|null|
+|**2025-11-20**|**Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers**|机构待确认|[2511.16050](http://arxiv.org/abs/2511.16050)|null|
+|**2025-11-20**|**PushingBots: Collaborative Pushing via Neural Accelerated Combinatorial Hybrid Optimization**|机构待确认|[2511.15995](http://arxiv.org/abs/2511.15995)|null|
+|**2025-11-19**|**Optimus-Q: Utilizing Federated Learning in Adaptive Robots for Intelligent Nuclear Power Plant Operations through Quantum Cryptography**|机构待确认|[2511.15614](http://arxiv.org/abs/2511.15614)|null|
+|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|机构待确认|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
+|**2025-11-19**|**Learning from Mistakes: Loss-Aware Memory Enhanced Continual Learning for LiDAR Place Recognition**|机构待确认|[2511.15597](http://arxiv.org/abs/2511.15597)|**[link](https://github.com/repo/KDF-plus)**|
+|**2025-11-19**|**NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**|机构待确认|[2511.15532](http://arxiv.org/abs/2511.15532)|null|
+|**2025-11-19**|**Decentralized Gaussian Process Classification and an Application in Subsea Robotics**|机构待确认|[2511.15529](http://arxiv.org/abs/2511.15529)|null|
+|**2025-11-19**|**Theoretical Closed-loop Stability Bounds for Dynamical System Coupled with Diffusion Policies**|机构待确认|[2511.15520](http://arxiv.org/abs/2511.15520)|null|
+|**2025-11-19**|**IPR-1: Interactive Physical Reasoner**|机构待确认|[2511.15407](http://arxiv.org/abs/2511.15407)|**[link](https://mybearyzhang.github.io/ipr-1)**|
+|**2025-11-19**|**Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention**|机构待确认|[2511.15358](http://arxiv.org/abs/2511.15358)|null|
+|**2025-11-19**|**Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation**|机构待确认|[2511.15292](http://arxiv.org/abs/2511.15292)|null|
+|**2025-11-19**|**Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments**|机构待确认|[2511.15284](http://arxiv.org/abs/2511.15284)|null|
+|**2025-11-19**|**Look, Zoom, Understand: The Robotic Eyeball for Embodied Perception**|机构待确认|[2511.15279](http://arxiv.org/abs/2511.15279)|null|
+|**2025-11-19**|**Behavior Trees vs Executable Ontologies: a Comparative Analysis of Robot Control Paradigms**|机构待确认|[2511.15274](http://arxiv.org/abs/2511.15274)|null|
+|**2025-11-19**|**Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy**|机构待确认|[2511.15239](http://arxiv.org/abs/2511.15239)|**[link](https://github.com/omron-sinicx/WNumMPC)**|
+|**2025-11-19**|**Efficient Transformer-Integrated Deep Neural Architectures for Robust EEG Decoding of Complex Visual Imagery**|机构待确认|[2511.15218](http://arxiv.org/abs/2511.15218)|null|
+|**2025-11-19**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|机构待确认|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
+|**2025-11-19**|**Eq.Bot: Enhance Robotic Manipulation Learning via Group Equivariant Canonicalization**|机构待确认|[2511.15194](http://arxiv.org/abs/2511.15194)|null|
+|**2025-11-19**|**Learning Depth from Past Selves: Self-Evolution Contrast for Robust Depth Estimation**|机构待确认|[2511.15167](http://arxiv.org/abs/2511.15167)|null|
+|**2025-11-19**|**An Alignment-Based Approach to Learning Motions from Demonstrations**|机构待确认|[2511.14988](http://arxiv.org/abs/2511.14988)|null|
+|**2025-11-18**|**Automated laboratory x-ray diffractometer and fluorescence spectrometer for high-throughput materials characterization**|机构待确认|[2511.14905](http://arxiv.org/abs/2511.14905)|**[link](https://doi.org/10.34863/e8bx-pk70)**|
+|**2025-11-19**|**$π^{*}_{0.6}$ : a VLA That Learns From Experience**|机构待确认|[2511.14759](http://arxiv.org/abs/2511.14759)|null|
+|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|机构待确认|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
+|**2025-11-18**|**Masked IRL: LLM-Guided Reward Disambiguation from Demonstrations and Language**|机构待确认|[2511.14565](http://arxiv.org/abs/2511.14565)|**[link](https://github.com/MIT-CLEAR-Lab/Masked-IRL)**|
+|**2025-11-18**|**A Neuro-Symbolic Framework for Reasoning under Perceptual Uncertainty: Bridging Continuous Perception and Discrete Symbolic Planning**|机构待确认|[2511.14533](http://arxiv.org/abs/2511.14533)|null|
+|**2025-11-18**|**Achieving Safe Control Online through Integration of Harmonic Control Lyapunov-Barrier Functions with Unsafe Object-Centric Action Policies**|机构待确认|[2511.14434](http://arxiv.org/abs/2511.14434)|null|
+|**2025-11-18**|**Self-Supervised Multisensory Pretraining for Contact-Rich Robot Reinforcement Learning**|机构待确认|[2511.14427](http://arxiv.org/abs/2511.14427)|null|
+|**2025-11-18**|**Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning**|机构待确认|[2511.14396](http://arxiv.org/abs/2511.14396)|**[link](https://qhemu.github.io/CCoL/)**|
+|**2025-11-18**|**MA-SLAM: Active SLAM in Large-Scale Unknown Environment using Map Aware Deep Reinforcement Learning**|机构待确认|[2511.14330](http://arxiv.org/abs/2511.14330)|null|
+|**2025-11-18**|**NeuralBoneReg: A Novel Self-Supervised Method for Robust and Accurate Multi-Modal Bone Surface Registration**|机构待确认|[2511.14286](http://arxiv.org/abs/2511.14286)|null|
+|**2025-11-18**|**Towards Deploying VLA without Fine-Tuning: Plug-and-Play Inference-Time VLA Policy Steering via Embodied Evolutionary Diffusion**|机构待确认|[2511.14178](http://arxiv.org/abs/2511.14178)|null|
+|**2025-11-18**|**RoboTidy : A 3D Gaussian Splatting Household Tidying Benchmark for Embodied Navigation and Action**|机构待确认|[2511.14161](http://arxiv.org/abs/2511.14161)|null|
+|**2025-11-18**|**AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models**|机构待确认|[2511.14148](http://arxiv.org/abs/2511.14148)|**[link](https://github.com/YuhuaJiang2002/AsyncVLA)**|
+|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|机构待确认|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
+|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|机构待确认|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
+|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|机构待确认|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
+|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|机构待确认|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
+|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|机构待确认|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
+|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|机构待确认|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 58 / 84 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-57.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-56.html">56</a>
+<a href="./page-57.html">57</a>
+<span aria-current="page">58</span>
+<a href="./page-59.html">59</a>
+<a href="./page-60.html">60</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-59.html" rel="next">下一页</a>
+</nav>
+

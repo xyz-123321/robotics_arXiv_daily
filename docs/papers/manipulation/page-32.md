@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-31.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-30.html">30</a>
+<a href="./page-31.html">31</a>
+<span aria-current="page">32</span>
+<a href="./page-33.html">33</a>
+<a href="./page-34.html">34</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-33.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-06-15**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|机构待确认|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
+|**2026-06-15**|**Geometric Action Model for Robot Policy Learning**|机构待确认|[2606.17046](http://arxiv.org/abs/2606.17046)|**[link](https://cvlab-kaist.github.io/Geometric-Action-Model/)**|
+|**2026-06-15**|**R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies**|机构待确认|[2606.17040](http://arxiv.org/abs/2606.17040)|**[link](https://r2rdreamer.github.io/)**|
+|**2026-06-16**|**Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation**|机构待确认|[2606.17030](http://arxiv.org/abs/2606.17030)|null|
+|**2026-06-16**|**Unified Motion-Action Modeling for Heterogeneous Robot Learning**|机构待确认|[2606.16917](http://arxiv.org/abs/2606.16917)|**[link](https://uma-manipulation.github.io/)**|
+|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|机构待确认|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
+|**2026-06-15**|**PATCH: Action-Chunk-Conditioned Latent Patch Innovation Monitoring for Robot Manipulation**|机构待确认|[2606.16690](http://arxiv.org/abs/2606.16690)|null|
+|**2026-06-15**|**APEX: Adaptive Policy Execution for Precise Manipulation**|机构待确认|[2606.16504](http://arxiv.org/abs/2606.16504)|null|
+|**2026-06-15**|**Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies**|机构待确认|[2606.16490](http://arxiv.org/abs/2606.16490)|null|
+|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|机构待确认|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
+|**2026-06-15**|**Training and Evaluating Diffusion Policies with Long Context Lengths**|机构待确认|[2606.16447](http://arxiv.org/abs/2606.16447)|null|
+|**2026-06-15**|**ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture**|机构待确认|[2606.16370](http://arxiv.org/abs/2606.16370)|null|
+|**2026-06-15**|**FlowMPC: Improving Flow Matching policies with World Models**|机构待确认|[2606.16286](http://arxiv.org/abs/2606.16286)|null|
+|**2026-06-15**|**ATHENA: Accelerated Multi-Task Heterogeneous Influence Functions for Robot Data Curation**|机构待确认|[2606.16208](http://arxiv.org/abs/2606.16208)|null|
+|**2026-06-15**|**Scaling Short-Term Memory of Visuomotor Policies for Long-Horizon Tasks**|机构待确认|[2606.16178](http://arxiv.org/abs/2606.16178)|null|
+|**2026-06-14**|**GeoTLM: Geometry-aware Tactile-Language Models for Contact Motion Orientation Reasoning of Dynamic Objects**|机构待确认|[2606.15909](http://arxiv.org/abs/2606.15909)|null|
+|**2026-06-14**|**Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments**|机构待确认|[2606.15587](http://arxiv.org/abs/2606.15587)|null|
+|**2026-06-14**|**SAPS: Shared Autonomy for Policy Steering by Blending Teleoperation with a Pretrained VLA**|机构待确认|[2606.15568](http://arxiv.org/abs/2606.15568)|null|
+|**2026-06-13**|**Reinforcement Learning-Guided Retrieval with Soft Fusion for Robust Multimodal Imitation Learning under Missing Modalities**|机构待确认|[2606.15514](http://arxiv.org/abs/2606.15514)|**[link](https://github.com/h-ismkhan/Reinforcement-Learning-via-kNN-for-Robotic-Learning-with-Missing-Camera)**|
+|**2026-06-13**|**Acting While Understanding: Asynchronous Semantic-Action Decoupling for Real-Time Vision-Language-Action Models**|机构待确认|[2606.15285](http://arxiv.org/abs/2606.15285)|null|
+|**2026-06-13**|**Rethinking Implicit Spatial Representation in Visuomotor Policy Learning**|机构待确认|[2606.15232](http://arxiv.org/abs/2606.15232)|null|
+|**2026-06-13**|**Seam-to-Graph Reconstruction for Garment Configuration Alignment**|机构待确认|[2606.15171](http://arxiv.org/abs/2606.15171)|null|
+|**2026-06-13**|**MimicIK: Real-Time Generative Inverse Kinematics from Teleoperation with FK Consistency**|机构待确认|[2606.15148](http://arxiv.org/abs/2606.15148)|null|
+|**2026-06-12**|**EgoGuide: Egocentric Guidance for Efficient Robot-Free Demonstration Collection and Learning**|机构待确认|[2606.14665](http://arxiv.org/abs/2606.14665)|null|
+|**2026-06-12**|**ORCA: A Platform for Open-Source Dexterity Research**|机构待确认|[2606.14561](http://arxiv.org/abs/2606.14561)|null|
+|**2026-06-12**|**Spatially Conditioned Diffusion Policy: Learning Precise and Robust Manipulation with a Single RGB Camera**|机构待确认|[2606.14535](http://arxiv.org/abs/2606.14535)|null|
+|**2026-06-12**|**Kine2Go: Kinematic dataset for the Unitree Go2 robot with diverse gaits and motions**|机构待确认|[2606.14433](http://arxiv.org/abs/2606.14433)|null|
+|**2026-06-12**|**Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack**|机构待确认|[2606.14409](http://arxiv.org/abs/2606.14409)|null|
+|**2026-06-12**|**Elastic Queries Reinforcement Learning: Self-Aware Policy Execution for VLA Models**|机构待确认|[2606.14375](http://arxiv.org/abs/2606.14375)|null|
+|**2026-06-12**|**More with LESS -- Local Scene Representations for Tactile Imaging**|机构待确认|[2606.14344](http://arxiv.org/abs/2606.14344)|null|
+|**2026-06-12**|**FloVerse: Floor Plan-Guided Multi-Modal Navigation**|机构待确认|[2606.14267](http://arxiv.org/abs/2606.14267)|null|
+|**2026-06-12**|**ReactVLA: Fast and Lightweight Reactive Robot Manipulation via Improved Mean Flow Action Generation**|机构待确认|[2606.14255](http://arxiv.org/abs/2606.14255)|null|
+|**2026-06-12**|**Environment-Aware Stable Neural Koopman Dynamics Learning for Input-Driven Systems under Environmental Constraints**|机构待确认|[2606.14136](http://arxiv.org/abs/2606.14136)|null|
+|**2026-06-12**|**Self-Improving VLA Policies: Selected Diffusion Noise for Spurious-Robust Action Smoothing**|机构待确认|[2606.14084](http://arxiv.org/abs/2606.14084)|null|
+|**2026-06-12**|**The N2D Haptic Glove: A Multi-Finger Glove for 2D Directional Force Feedback for Contact Rich Manipulation**|机构待确认|[2606.14083](http://arxiv.org/abs/2606.14083)|null|
+|**2026-06-11**|**An Attention-based Model for Robust Forecasting with Missing Modality**|机构待确认|[2606.13970](http://arxiv.org/abs/2606.13970)|null|
+|**2026-06-11**|**PhysVLA: Towards Physically-Grounded VLA for Embodied Robotic Manipulation**|机构待确认|[2606.13886](http://arxiv.org/abs/2606.13886)|null|
+|**2026-06-11**|**ContactWorld: What Matters in Vision-Tactile World Models for Contact-Rich Manipulation**|机构待确认|[2606.13877](http://arxiv.org/abs/2606.13877)|**[link](https://contact-world.github.io)**|
+|**2026-06-11**|**FlowMo-WM: A World Model with Object Momentum and Hidden Ambient Drift**|机构待确认|[2606.13817](http://arxiv.org/abs/2606.13817)|null|
+|**2026-06-11**|**$μ_0$ : A Scalable 3D Interaction-Trace World Model**|机构待确认|[2606.13769](http://arxiv.org/abs/2606.13769)|**[link](https://mu0-wm.github.io/)**|
+|**2026-06-11**|**$\texttt{WEAVER}$ , Better, Faster, Longer: An Effective World Model for Robotic Manipulation**|机构待确认|[2606.13672](http://arxiv.org/abs/2606.13672)|null|
+|**2026-06-11**|**GIVE: Grounding Human Gestures in Vision-Language-Action Models**|机构待确认|[2606.13435](http://arxiv.org/abs/2606.13435)|**[link](https://luis-cloud-sg.github.io/GIVE-project/)**|
+|**2026-06-11**|**Rarity-Gated Context Conditioning for Offline Imitation Learning-Based Maritime Anomaly Detection**|机构待确认|[2606.13311](http://arxiv.org/abs/2606.13311)|null|
+|**2026-06-11**|**See Selectively, Act Adaptively: Dual-Level Structural Decomposition for Bimanual Robot Manipulation**|机构待确认|[2606.13279](http://arxiv.org/abs/2606.13279)|null|
+|**2026-06-11**|**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**|机构待确认|[2606.13040](http://arxiv.org/abs/2606.13040)|null|
+|**2026-06-11**|**EmbodiSteer: Steering Embodiment-Agnostic Visuomotor Policies with Joint-Space Guidance for Zero-Shot Cross-Embodiment Deployment**|机构待确认|[2606.12965](http://arxiv.org/abs/2606.12965)|null|
+|**2026-06-11**|**Towards Reliable Sequential Object Picking in Clutter: The Runner-up Solution to RGMC 2025**|机构待确认|[2606.12954](http://arxiv.org/abs/2606.12954)|null|
+|**2026-06-11**|**An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics**|机构待确认|[2606.12936](http://arxiv.org/abs/2606.12936)|null|
+|**2026-06-10**|**Sparse2Act: Learning Action-Aligned Sparse 3D Representations for Cross-Domain Robot Manipulation**|机构待确认|[2606.12759](http://arxiv.org/abs/2606.12759)|null|
+|**2026-06-10**|**EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations**|机构待确认|[2606.12604](http://arxiv.org/abs/2606.12604)|null|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 32 / 84 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-31.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-30.html">30</a>
+<a href="./page-31.html">31</a>
+<span aria-current="page">32</span>
+<a href="./page-33.html">33</a>
+<a href="./page-34.html">34</a>
+<span class="page-gap">…</span>
+<a href="./page-84.html">84</a>
+<a href="./page-33.html" rel="next">下一页</a>
+</nav>
+

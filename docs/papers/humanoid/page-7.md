@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#humanoid) · [使用说明](../../README.html#usage)
+
+<h1>Humanoid</h1>
+
+人形机器人、全身控制与移动操作。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 868 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-6.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-5.html">5</a>
+<a href="./page-6.html">6</a>
+<span aria-current="page">7</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-8.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-07-13**|**Algorithmic Accuracy as a Motivational Driver in Robot-Mediated Learning: A Comparative Study of Cross-Correlation and CNN-Based Sound Detection in an Interactive Quiz Game**|机构待确认|[2607.16299](http://arxiv.org/abs/2607.16299)|null|
+|**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|机构待确认|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
+|**2026-07-21**|**PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction**|机构待确认|[2607.15579](http://arxiv.org/abs/2607.15579)|null|
+|**2026-07-16**|**Scaling Behavior Foundation Model for Humanoid Robots**|机构待确认|[2607.15163](http://arxiv.org/abs/2607.15163)|null|
+|**2026-07-16**|**An LLM-Based Automatic Sportscast Solution for Robot Soccer Matches**|机构待确认|[2607.14809](http://arxiv.org/abs/2607.14809)|null|
+|**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|机构待确认|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
+|**2026-07-15**|**EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal**|机构待确认|[2607.13472](http://arxiv.org/abs/2607.13472)|**[link](https://egohtr.github.io)**|
+|**2026-07-07**|**A Bayesian framework for the uncanny valley in humanoid robot design**|机构待确认|[2607.13060](http://arxiv.org/abs/2607.13060)|null|
+|**2026-07-14**|**Vision-Based Dribbling for Humanoid Soccer via Privileged Representation Learning**|机构待确认|[2607.12702](http://arxiv.org/abs/2607.12702)|null|
+|**2026-07-13**|**Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human-Robot Interaction**|机构待确认|[2607.11690](http://arxiv.org/abs/2607.11690)|null|
+|**2026-07-14**|**DA-Nav: Direction-Aware City-Scale Vision-Language Navigation**|机构待确认|[2607.11638](http://arxiv.org/abs/2607.11638)|null|
+|**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|机构待确认|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
+|**2026-07-13**|**WarpMPC: Large-Batch MPC on GPU via ADMM with Unrolled $LDL^\top$ Factorization**|机构待确认|[2607.11603](http://arxiv.org/abs/2607.11603)|null|
+|**2026-07-12**|**Learning Roller-Skating Motions of Humanoid Robots Based on Adversarial Motion Priors**|机构待确认|[2607.10815](http://arxiv.org/abs/2607.10815)|null|
+|**2026-07-10**|**Effects of Robotic Touch on Older Users During Walking Guidance by a Humanoid Robot**|机构待确认|[2607.09323](http://arxiv.org/abs/2607.09323)|null|
+|**2026-07-09**|**ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation**|机构待确认|[2607.08741](http://arxiv.org/abs/2607.08741)|null|
+|**2026-07-08**|**In vivo feasibility study of humanoid robots in surgery**|机构待确认|[2607.07972](http://arxiv.org/abs/2607.07972)|null|
+|**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|机构待确认|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
+|**2026-07-07**|**ThorArena: Benchmarking Humanoid Physical Interaction with Human Motion-Force Demonstrations**|机构待确认|[2607.06052](http://arxiv.org/abs/2607.06052)|null|
+|**2026-07-07**|**Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning**|机构待确认|[2607.02205](http://arxiv.org/abs/2607.02205)|null|
+|**2026-06-30**|**RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation**|机构待确认|[2606.31836](http://arxiv.org/abs/2606.31836)|null|
+|**2026-06-30**|**Reinforcement Learning-Based Control for an Inline Skating Humanoid Robot**|机构待确认|[2606.31807](http://arxiv.org/abs/2606.31807)|null|
+|**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|机构待确认|[2606.31037](http://arxiv.org/abs/2606.31037)|**[link](https://labimus.github.io/)**|
+|**2026-06-29**|**X-Morph: Human Motion Priors for Scalable Robot Learning Across Morphologies**|机构待确认|[2606.30290](http://arxiv.org/abs/2606.30290)|null|
+|**2026-06-26**|**FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control**|机构待确认|[2606.28476](http://arxiv.org/abs/2606.28476)|**[link](https://lecar-lab.github.io/FADA-humanoid/)**|
+|**2026-07-08**|**When May I Help You? On The Effect of Proactivity on Group Human-Robot Collaboration**|机构待确认|[2606.28469](http://arxiv.org/abs/2606.28469)|null|
+|**2026-06-26**|**Booster Lab: A Data-Centric Pipeline for Learning Deployable Humanoid Locomotion Policies**|机构待确认|[2606.27813](http://arxiv.org/abs/2606.27813)|null|
+|**2026-06-26**|**CWI: Composite Humanoid Whole-Body Imitation System for Loco-manipulation**|机构待确认|[2606.27676](http://arxiv.org/abs/2606.27676)|null|
+|**2026-07-07**|**HumanoidUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|机构待确认|[2606.27239](http://arxiv.org/abs/2606.27239)|null|
+|**2026-06-25**|**Identifying the Unknown: Prompt-Free Open Vocabulary Anomaly Recognition for Robot-Object Interaction**|机构待确认|[2606.26829](http://arxiv.org/abs/2606.26829)|null|
+|**2026-06-25**|**PressMimic: Pressure-Guided Motion Capture and Control for Humanoid Robot Imitation**|机构待确认|[2606.26741](http://arxiv.org/abs/2606.26741)|null|
+|**2026-06-24**|**A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots**|机构待确认|[2606.26425](http://arxiv.org/abs/2606.26425)|null|
+|**2026-06-24**|**TaskNPoint: How to Teach Your Humanoid to Hit a Backhand in Minutes**|机构待确认|[2606.26215](http://arxiv.org/abs/2606.26215)|null|
+|**2026-06-24**|**Learning Asynchronous Upper-body Task-space Trajectory Tracking Policy for Humanoid Robots**|机构待确认|[2606.25706](http://arxiv.org/abs/2606.25706)|null|
+|**2026-06-24**|**Self Capacitive Tactile Sensor System designed for Companion Robots**|机构待确认|[2606.25348](http://arxiv.org/abs/2606.25348)|null|
+|**2026-06-23**|**RGB: RL Guided Whole-Body MPPI for Humanoid Control**|机构待确认|[2606.25123](http://arxiv.org/abs/2606.25123)|null|
+|**2026-06-23**|**BFMTrack: Latent Sequence Optimization for Physics-Based Motion Tracking with Behavioral Foundation Models**|机构待确认|[2606.25056](http://arxiv.org/abs/2606.25056)|null|
+|**2026-06-23**|**Legible and Intuitive Multi-modal Robot State and Intent Communication Validated in Online and Real-world Studies**|机构待确认|[2606.24445](http://arxiv.org/abs/2606.24445)|null|
+|**2026-06-22**|**LP-NavOA: Integrated Local Navigation and Obstacle Avoidance for Humanoid Robots under Limited Perception**|机构待确认|[2606.23249](http://arxiv.org/abs/2606.23249)|null|
+|**2026-06-23**|**TEXEDO : Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation**|机构待确认|[2606.22998](http://arxiv.org/abs/2606.22998)|null|
+|**2026-06-22**|**Humanoid-OmniOcc: Stereo-Based Full-View Occupancy Dataset for Embodied AI**|机构待确认|[2606.22971](http://arxiv.org/abs/2606.22971)|null|
+|**2026-06-18**|**Toward Machine Risk Perception: Integrating Trust Calibration and Precursor-Based Risk Estimation for Humanoid**|机构待确认|[2606.20748](http://arxiv.org/abs/2606.20748)|null|
+|**2026-06-18**|**PhysDrift: Bridging the Embodiment Gap in Humanoid Co-Speech Motion Generation**|机构待确认|[2606.19935](http://arxiv.org/abs/2606.19935)|null|
+|**2026-06-18**|**Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI**|机构待确认|[2606.19769](http://arxiv.org/abs/2606.19769)|null|
+|**2026-06-18**|**Bidirectional Tutoring for Developmental Motor Learning in Robots: Co-Developed Interaction Dynamics Support Stable Learning**|机构待确认|[2606.19728](http://arxiv.org/abs/2606.19728)|null|
+|**2026-06-17**|**Proprioceptive Invariant State Estimation for Humanoid Robots on Non-Inertial Ground**|机构待确认|[2606.19512](http://arxiv.org/abs/2606.19512)|null|
+|**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|机构待确认|[2606.18772](http://arxiv.org/abs/2606.18772)|null|
+|**2026-06-17**|**Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs**|机构待确认|[2606.18747](http://arxiv.org/abs/2606.18747)|null|
+|**2026-06-16**|**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**|机构待确认|[2606.17833](http://arxiv.org/abs/2606.17833)|null|
+|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|机构待确认|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
+
+</div>
+
+<p class="page-summary">共 868 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-6.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-5.html">5</a>
+<a href="./page-6.html">6</a>
+<span aria-current="page">7</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span class="page-gap">…</span>
+<a href="./page-18.html">18</a>
+<a href="./page-8.html" rel="next">下一页</a>
+</nav>
+

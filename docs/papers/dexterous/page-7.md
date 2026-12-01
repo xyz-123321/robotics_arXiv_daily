@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#dexterous) · [使用说明](../../README.html#usage)
+
+<h1>Dexterous</h1>
+
+灵巧手、接触密集操作与触觉辅助控制。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 721 篇 · 第 7 / 15 页 · 显示 301–350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-6.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-5.html">5</a>
+<a href="./page-6.html">6</a>
+<span aria-current="page">7</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span class="page-gap">…</span>
+<a href="./page-15.html">15</a>
+<a href="./page-8.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-07-04**|**ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling**|机构待确认|[2607.03828](http://arxiv.org/abs/2607.03828)|null|
+|**2026-07-03**|**Cross-Embodiment Robot Manipulation via a Unified Hand Action Space**|机构待确认|[2607.03570](http://arxiv.org/abs/2607.03570)|null|
+|**2026-07-03**|**Current as Touch: Proprioceptive Contact Feedback for Compliant Dexterous Manipulation**|机构待确认|[2607.03529](http://arxiv.org/abs/2607.03529)|**[link](https://cat.chenyangma.com)**|
+|**2026-07-02**|**Biomechanics-aware Multi-view Markerless Motion Capture of Dexterous Hand Movements**|机构待确认|[2607.02796](http://arxiv.org/abs/2607.02796)|null|
+|**2026-06-22**|**Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration**|机构待确认|[2607.00033](http://arxiv.org/abs/2607.00033)|null|
+|**2026-06-30**|**RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation**|机构待确认|[2606.31836](http://arxiv.org/abs/2606.31836)|null|
+|**2026-06-30**|**UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models**|机构待确认|[2606.31723](http://arxiv.org/abs/2606.31723)|null|
+|**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|机构待确认|[2606.31037](http://arxiv.org/abs/2606.31037)|**[link](https://labimus.github.io/)**|
+|**2026-06-29**|**From Grasps to Dexterity: Large-Scale Grasp Pretraining for Dexterous Manipulation**|机构待确认|[2606.30749](http://arxiv.org/abs/2606.30749)|**[link](https://yingyuan0414.github.io/grasp2dexterity/)**|
+|**2026-06-26**|**DexCompose: Reusing Dexterous Policies for Multi-Task Manipulation with a Single Hand**|机构待确认|[2606.28323](http://arxiv.org/abs/2606.28323)|**[link](https://devon018.github.io/DexCompose-Webpage/)**|
+|**2026-06-26**|**Learning Stable In-Grasp Manipulation in a Non-Dropping Action Space**|机构待确认|[2606.28196](http://arxiv.org/abs/2606.28196)|null|
+|**2026-06-25**|**VibeAct: Vibration to Actions for Contact-Rich Reactive Robot Dexterity**|机构待确认|[2606.27344](http://arxiv.org/abs/2606.27344)|null|
+|**2026-06-24**|**Self Capacitive Tactile Sensor System designed for Companion Robots**|机构待确认|[2606.25348](http://arxiv.org/abs/2606.25348)|null|
+|**2026-06-23**|**NoContactNoWorries: Estimating Contact through Vision and Proprioception for In-Hand Dexterous Manipulation**|机构待确认|[2606.24450](http://arxiv.org/abs/2606.24450)|null|
+|**2026-06-23**|**PDS Joint: A Parametric Double-Spiral Joint Tailored for Dexterous Hands**|机构待确认|[2606.24377](http://arxiv.org/abs/2606.24377)|null|
+|**2026-06-22**|**Enforcing Human-like Kinematics in Dexterous Piano Playing via Adversarial Posture Regularization**|机构待确认|[2606.23848](http://arxiv.org/abs/2606.23848)|**[link](https://github.com/APRProject/APRPianist)**|
+|**2026-06-22**|**LaST-HD: Learning Latent Physical Reasoning from Scalable Human Data for Robot Manipulation**|机构待确认|[2606.23685](http://arxiv.org/abs/2606.23685)|null|
+|**2026-06-22**|**CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation**|机构待确认|[2606.23680](http://arxiv.org/abs/2606.23680)|**[link](https://skevinci.github.io/coordex/)**|
+|**2026-06-22**|**DexTeleop-0: Force-Aware Bimanual Dexterous Teleoperation with Ego-Centric Perception towards Shared Autonomy**|机构待确认|[2606.23431](http://arxiv.org/abs/2606.23431)|null|
+|**2026-06-29**|**Scalable Multi-Task Data Generation via Reinforcement Learning for Language-Conditioned Bimanual Dexterous Manipulation**|机构待确认|[2606.22471](http://arxiv.org/abs/2606.22471)|null|
+|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|机构待确认|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
+|**2026-06-23**|**Wh0: Generative World Models as Scalable Sources of Egocentric Human Hand Manipulation Data**|机构待确认|[2606.22136](http://arxiv.org/abs/2606.22136)|null|
+|**2026-06-20**|**KITE: Decoupling Kinematics and Interaction for Zero-Shot Cross-Embodiment Manipulation**|机构待确认|[2606.22113](http://arxiv.org/abs/2606.22113)|**[link](https://kite-manip.github.io/)**|
+|**2026-06-18**|**Belt-Finger: An Affordable Soft Belt-Driven Gripper for Dexterous In-Hand Manipulation**|机构待确认|[2606.20193](http://arxiv.org/abs/2606.20193)|null|
+|**2026-06-18**|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|机构待确认|[2606.19980](http://arxiv.org/abs/2606.19980)|null|
+|**2026-06-19**|**ZeroDex: Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|机构待确认|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
+|**2026-06-17**|**Do as I Do: Dexterous Manipulation Data from Everyday Human Videos**|机构待确认|[2606.19333](http://arxiv.org/abs/2606.19333)|**[link](https://do-as-i-do.com/)**|
+|**2026-06-17**|**HT-Bench: Benchmarking and Learning Dexterous Full-Hand Tactile Representations with Egocentric Vision**|机构待确认|[2606.19161](http://arxiv.org/abs/2606.19161)|null|
+|**2026-06-16**|**WireCraft: A Simulation Benchmark for Industrial DLO Manipulation**|机构待确认|[2606.18097](http://arxiv.org/abs/2606.18097)|null|
+|**2026-06-16**|**MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation**|机构待确认|[2606.17598](http://arxiv.org/abs/2606.17598)|**[link](https://github.com/microsoft/MuseVLA)**|
+|**2026-06-16**|**DexLink Hand: A Compact, Affordable, 16-DOF Linkage-Driven Hand with Human-Like Dexterity**|机构待确认|[2606.17418](http://arxiv.org/abs/2606.17418)|null|
+|**2026-06-15**|**Contrastive Action-Image Pre-training for Visuomotor Control**|机构待确认|[2606.17256](http://arxiv.org/abs/2606.17256)|null|
+|**2026-06-18**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|机构待确认|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
+|**2026-06-15**|**ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning**|机构待确认|[2606.17011](http://arxiv.org/abs/2606.17011)|null|
+|**2026-06-15**|**V2P-Manip: Learning Dexterous Manipulation from Monocular Human Videos**|机构待确认|[2606.16436](http://arxiv.org/abs/2606.16436)|null|
+|**2026-06-15**|**ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture**|机构待确认|[2606.16370](http://arxiv.org/abs/2606.16370)|null|
+|**2026-06-15**|**TopoRetarget: Interaction-Preserving Retargeting for Dexterous Manipulation**|机构待确认|[2606.16272](http://arxiv.org/abs/2606.16272)|**[link](https://toporetarget2026.github.io/TopoRetarget/)**|
+|**2026-06-17**|**Transferring Contact, Not Just Motion: Compliant Grasping Across Dexterous Hands**|机构待确认|[2606.15516](http://arxiv.org/abs/2606.15516)|null|
+|**2026-06-13**|**A Bilateral Teleoperation Framework for Dexterous Manipulation**|机构待确认|[2606.15434](http://arxiv.org/abs/2606.15434)|null|
+|**2026-06-13**|**DragMesh-2: Physically Plausible Dexterous Hand-Object Interaction with Articulated Objects**|机构待确认|[2606.15133](http://arxiv.org/abs/2606.15133)|**[link](https://github.com/AIGeeksGroup/DragMesh-2.)**|
+|**2026-06-12**|**Impedance MPC with Disturbance Estimation for Dexterous Hand Control**|机构待确认|[2606.14606](http://arxiv.org/abs/2606.14606)|null|
+|**2026-06-12**|**ORCA: A Platform for Open-Source Dexterity Research**|机构待确认|[2606.14561](http://arxiv.org/abs/2606.14561)|null|
+|**2026-06-12**|**SyLink Hand: A Synergy-Inspired Linkage-Driven Anthropomorphic Hand for Human-Like Dexterity**|机构待确认|[2606.14250](http://arxiv.org/abs/2606.14250)|null|
+|**2026-06-11**|**Mana: Dexterous Manipulation of Articulated Tools**|机构待确认|[2606.13677](http://arxiv.org/abs/2606.13677)|**[link](https://zhaohengyin.github.io/mana)**|
+|**2026-06-11**|**MCR-Bionic Hand: Anatomical Structural Priors for Dexterous Manipulation**|机构待确认|[2606.13601](http://arxiv.org/abs/2606.13601)|null|
+|**2026-06-10**|**EgoEngine: From Egocentric Human Videos to High-Fidelity Dexterous Robot Demonstrations**|机构待确认|[2606.12604](http://arxiv.org/abs/2606.12604)|null|
+|**2026-06-10**|**Bridging the Morphology Gap: Adapting VLA Models to Dexterous Manipulation via Intent-Conditioned Fine-Tuning**|机构待确认|[2606.12109](http://arxiv.org/abs/2606.12109)|null|
+|**2026-06-11**|**Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning**|机构待确认|[2606.11767](http://arxiv.org/abs/2606.11767)|null|
+|**2026-06-10**|**LUCID: Learning Embodiment-Agnostic Intent Models from Unstructured Human Videos for Scalable Dexterous Robot Skill Acquisition**|机构待确认|[2606.11628](http://arxiv.org/abs/2606.11628)|null|
+|**2026-06-09**|**PLUME: Probabilistic Latent Unified World Modeling and Parameter Estimation for Multi-Finger Manipulation**|机构待确认|[2606.11396](http://arxiv.org/abs/2606.11396)|null|
+
+</div>
+
+<p class="page-summary">共 721 篇 · 第 7 / 15 页 · 显示 301–350 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-6.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-5.html">5</a>
+<a href="./page-6.html">6</a>
+<span aria-current="page">7</span>
+<a href="./page-8.html">8</a>
+<a href="./page-9.html">9</a>
+<span class="page-gap">…</span>
+<a href="./page-15.html">15</a>
+<a href="./page-8.html" rel="next">下一页</a>
+</nav>
+

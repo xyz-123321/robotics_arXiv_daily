@@ -1,0 +1,106 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#vlm) · [使用说明](../../README.html#usage)
+
+<h1>Embodied Perception and Reasoning</h1>
+
+面向机器人的 VLM、空间推理、可供性与视觉指令落地。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 6509 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-31.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-30.html">30</a>
+<a href="./page-31.html">31</a>
+<span aria-current="page">32</span>
+<a href="./page-33.html">33</a>
+<a href="./page-34.html">34</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-33.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-07-28**|**Argus-Unified: Towards A Compact and Economical Unified Model for Image Understanding and Generation**|机构待确认|[2607.25527](http://arxiv.org/abs/2607.25527)|null|
+|**2026-07-28**|**Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering**|机构待确认|[2607.25479](http://arxiv.org/abs/2607.25479)|null|
+|**2026-07-28**|**Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based on Multimodal Expert-Guided Assessment**|机构待确认|[2607.25393](http://arxiv.org/abs/2607.25393)|**[link](https://github.com/SikangSHU/DMCoStain)**|
+|**2026-07-27**|**IMPRINT: Image-Conditioned Query Enrichment for Long-Tail Object Goal Navigation**|机构待确认|[2607.25106](http://arxiv.org/abs/2607.25106)|**[link](https://github.com/JelinR/IMPRINT)**|
+|**2026-07-27**|**Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model**|机构待确认|[2607.24904](http://arxiv.org/abs/2607.24904)|**[link](https://microsoft.github.io/Mage)**|
+|**2026-07-27**|**Harm is not Universal: Community-Specific Toxicity Detection is Urgently Needed**|机构待确认|[2607.24898](http://arxiv.org/abs/2607.24898)|null|
+|**2026-07-27**|**KANEx: Translating Kolmogorov-Arnold Networks' Interpretability to Medical Explainability**|机构待确认|[2607.24730](http://arxiv.org/abs/2607.24730)|null|
+|**2026-07-27**|**ERUnderstand: Evaluating Vision-Language Models on Structured ER Diagrams**|机构待确认|[2607.24707](http://arxiv.org/abs/2607.24707)|**[link](https://github.com/salinaria/ERUnderstand)**|
+|**2026-07-27**|**Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels**|机构待确认|[2607.24651](http://arxiv.org/abs/2607.24651)|**[link](https://github.com/Ryenhails/quote-and-retrieve)**|
+|**2026-07-27**|**Test-Time Adaptation via Dual Distillation for Videos Under Severe Distribution Shifts**|机构待确认|[2607.24611](http://arxiv.org/abs/2607.24611)|null|
+|**2026-07-27**|**CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding**|机构待确认|[2607.24582](http://arxiv.org/abs/2607.24582)|null|
+|**2026-07-27**|**DeCoRAG: Cognitive Decoupling and Semantic-Aware Cropping for Complex Document Understanding**|机构待确认|[2607.24554](http://arxiv.org/abs/2607.24554)|null|
+|**2026-07-27**|**DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes**|机构待确认|[2607.24516](http://arxiv.org/abs/2607.24516)|null|
+|**2026-07-27**|**Bigger or Cheaper? Scale and Quantization Effects on Uncertainty Signals in Vision-Language Models Under Image Degradation**|机构待确认|[2607.24440](http://arxiv.org/abs/2607.24440)|**[link](https://github.com/Asif-Ferdous/vlm-scale-quant)**|
+|**2026-07-27**|**MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning**|机构待确认|[2607.24424](http://arxiv.org/abs/2607.24424)|null|
+|**2026-07-27**|**Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization**|机构待确认|[2607.24354](http://arxiv.org/abs/2607.24354)|null|
+|**2026-07-27**|**Reasoning to Regulate: Chain-of-Thought for Traffic Rule Understanding**|机构待确认|[2607.24199](http://arxiv.org/abs/2607.24199)|null|
+|**2026-07-27**|**When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**|机构待确认|[2607.24077](http://arxiv.org/abs/2607.24077)|null|
+|**2026-07-27**|**MarineEVT: Advancing Event-Centric Marine Video Understanding via Visual Tool Reasoning**|机构待确认|[2607.24064](http://arxiv.org/abs/2607.24064)|null|
+|**2026-07-27**|**Development of Vision-Language Model-based GNSS Spoofing Detection for Autonomous Vehicle Navigation**|机构待确认|[2607.23962](http://arxiv.org/abs/2607.23962)|null|
+|**2026-07-27**|**GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models**|机构待确认|[2607.23913](http://arxiv.org/abs/2607.23913)|**[link](https://github.com/newLLing/GOTS)**|
+|**2026-07-27**|**WorldDiT: A Unified Diffusion Architecture for World and Action Modeling**|机构待确认|[2607.23909](http://arxiv.org/abs/2607.23909)|null|
+|**2026-07-26**|**Memory for Attention: Language-Conditioned Re-Perception with a Vision--Language--Motion Map**|机构待确认|[2607.23797](http://arxiv.org/abs/2607.23797)|null|
+|**2026-07-26**|**PathScale-R1: Cross-scale Reasoning for Pathological Image Analysis**|机构待确认|[2607.23794](http://arxiv.org/abs/2607.23794)|**[link](https://github.com/iMVR-PL/PathScale-R1)**|
+|**2026-07-26**|**Separating Clicks from Baits: Using Large Language Models to Detect Misleading YouTube Thumbnails**|机构待确认|[2607.23739](http://arxiv.org/abs/2607.23739)|null|
+|**2026-07-26**|**LabRobFail: A Benchmark for Robotic Failure Analysis in Chemical Self-driving Laboratories**|机构待确认|[2607.23704](http://arxiv.org/abs/2607.23704)|**[link](https://github.com/Su-ISE-2001/SciRobo)**|
+|**2026-07-24**|**SceneActBench: Can Agents Act on the 3D Scenes They See?**|机构待确认|[2607.22393](http://arxiv.org/abs/2607.22393)|null|
+|**2026-07-24**|**LayoutLite: Token-Level Implicit Layout Analysis for Efficient Document OCR**|机构待确认|[2607.22200](http://arxiv.org/abs/2607.22200)|null|
+|**2026-07-24**|**Scaling Native Multimodal Pre-Training From Scratch**|机构待确认|[2607.22043](http://arxiv.org/abs/2607.22043)|null|
+|**2026-07-24**|**Small Vision-Language Models Know When They Are Wrong But Cannot Say So: A Two-Model Study of Stated versus Internal Confidence Under Realistic Image Degradation**|机构待确认|[2607.22034](http://arxiv.org/abs/2607.22034)|null|
+|**2026-07-24**|**EVL-MCoT: Enhanced Vision-Language Multi-CoT for Harmful Meme Detection**|机构待确认|[2607.22016](http://arxiv.org/abs/2607.22016)|**[link](https://github.com/BGWH123/EVL-MCoT)**|
+|**2026-07-24**|**TextSLIP: Text Self-Supervised CLIP for Medical Report Generation**|机构待确认|[2607.21970](http://arxiv.org/abs/2607.21970)|null|
+|**2026-07-24**|**Low-Altitude Channel Multipath Prediction via Panoramic Perception and Vision-Language Model**|机构待确认|[2607.21953](http://arxiv.org/abs/2607.21953)|null|
+|**2026-07-23**|**Be Consistent! Enhancing Robust Visual Reasoning in LVLMs with Consistency Constraints**|机构待确认|[2607.21722](http://arxiv.org/abs/2607.21722)|null|
+|**2026-07-23**|**Pixels for Programs? A Cross-Provider Case Study of Input-Token Accounting for Source Code as Text and Images**|机构待确认|[2607.21672](http://arxiv.org/abs/2607.21672)|null|
+|**2026-07-23**|**Ordered Action Tokens for Visuomotor Policy Learning**|机构待确认|[2607.21670](http://arxiv.org/abs/2607.21670)|null|
+|**2026-07-23**|**3D-Aware VLMs with Implicit and Explicit Geometries**|机构待确认|[2607.21595](http://arxiv.org/abs/2607.21595)|**[link](https://github.com/Vegetebird/VLM-IE3D)**|
+|**2026-07-23**|**MIRROR: Learning from the Other View for Multi-Modal Reasoning**|机构待确认|[2607.21552](http://arxiv.org/abs/2607.21552)|null|
+|**2026-07-23**|**Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach**|机构待确认|[2607.21417](http://arxiv.org/abs/2607.21417)|null|
+|**2026-07-23**|**When Are Reasoning-Based Guardrails Not Efficient? ResponseGuard: A Fast Vision-Language Guard for Real-Time Moderation**|机构待确认|[2607.21401](http://arxiv.org/abs/2607.21401)|**[link](https://ndb796.github.io/ResponseGuard)**|
+|**2026-07-23**|**CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA**|机构待确认|[2607.21155](http://arxiv.org/abs/2607.21155)|null|
+|**2026-07-23**|**Do Pathology Vision-Language Models Truly See Pathology?**|机构待确认|[2607.21065](http://arxiv.org/abs/2607.21065)|null|
+|**2026-07-23**|**GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Models for Remote Sensing Image Interpretation**|机构待确认|[2607.21036](http://arxiv.org/abs/2607.21036)|**[link](https://github.com/fuyimin96/GeoThreat)**|
+|**2026-07-23**|**ZONDA: Zero-shot Object Navigation with Dynamic Avoidance in Multi-floor Environments**|机构待确认|[2607.21025](http://arxiv.org/abs/2607.21025)|null|
+|**2026-07-23**|**ProCap: Prominence-guided Object Rectification for Faithful and Comprehensive Video Captioning**|机构待确认|[2607.21022](http://arxiv.org/abs/2607.21022)|null|
+|**2026-07-23**|**Sparse Concept Channels in Frozen 3D CT Vision Encoders**|机构待确认|[2607.20993](http://arxiv.org/abs/2607.20993)|null|
+|**2026-07-23**|**DINO-VPT: Hierarchical Visual Prompt Tuning for Joint Physical-Digital Face Anti-Spoofing**|机构待确认|[2607.20900](http://arxiv.org/abs/2607.20900)|null|
+|**2026-07-22**|**Robostral Navigate**|机构待确认|[2607.20785](http://arxiv.org/abs/2607.20785)|null|
+|**2026-07-22**|**Rethinking Open-World Video Anomaly Detection: Diagnosing Definition Blindness**|机构待确认|[2607.20780](http://arxiv.org/abs/2607.20780)|null|
+|**2026-07-22**|**Learning to Detect UI Principle Violations via Reinforcement Learning**|机构待确认|[2607.20690](http://arxiv.org/abs/2607.20690)|null|
+
+</div>
+
+<p class="page-summary">共 6509 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-31.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-30.html">30</a>
+<a href="./page-31.html">31</a>
+<span aria-current="page">32</span>
+<a href="./page-33.html">33</a>
+<a href="./page-34.html">34</a>
+<span class="page-gap">…</span>
+<a href="./page-131.html">131</a>
+<a href="./page-33.html" rel="next">下一页</a>
+</nav>
+

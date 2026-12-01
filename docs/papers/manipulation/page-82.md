@@ -1,0 +1,102 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#manipulation) · [使用说明](../../README.html#usage)
+
+<h1>Manipulation</h1>
+
+机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
+
+最近成功抓取：2026-12-01 10:19（北京时间）。
+
+机构按论文署名顺序去重后最多显示前两个；完整署名请点击“来源”核对。无法提取的显示“机构待确认”。
+
+<p class="page-summary">共 4187 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-81.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-80.html">80</a>
+<a href="./page-81.html">81</a>
+<span aria-current="page">82</span>
+<a href="./page-83.html">83</a>
+<a href="./page-84.html">84</a>
+<a href="./page-83.html" rel="next">下一页</a>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions / 机构 | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2025-04-28**|**GPA-RAM: Grasp-Pretraining Augmented Robotic Attention Mamba for Spatial Task Learning**|机构待确认|[2504.19683](http://arxiv.org/abs/2504.19683)|null|
+|**2025-04-27**|**PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies**|机构待确认|[2504.19341](http://arxiv.org/abs/2504.19341)|null|
+|**2025-04-29**|**Learned Perceptive Forward Dynamics Model for Safe and Platform-aware Robotic Navigation**|机构待确认|[2504.19322](http://arxiv.org/abs/2504.19322)|**[link](https://github.com/leggedrobotics/fdm)**|
+|**2025-04-27**|**Learning to Drive from a World Model**|机构待确认|[2504.19077](http://arxiv.org/abs/2504.19077)|null|
+|**2025-04-26**|**RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning**|机构待确认|[2504.18904](http://arxiv.org/abs/2504.18904)|null|
+|**2025-04-26**|**Imitation Learning for Autonomous Driving: Insights from Real-World Testing**|机构待确认|[2504.18847](http://arxiv.org/abs/2504.18847)|null|
+|**2025-04-26**|**Hierarchical Reinforcement Learning in Multi-Goal Spatial Navigation with Autonomous Mobile Robots**|机构待确认|[2504.18794](http://arxiv.org/abs/2504.18794)|null|
+|**2025-04-26**|**STDArm: Transferring Visuomotor Policies From Static Data Training to Dynamic Robot Manipulation**|机构待确认|[2504.18792](http://arxiv.org/abs/2504.18792)|null|
+|**2025-04-25**|**Generalization Capability for Imitation Learning**|机构待确认|[2504.18538](http://arxiv.org/abs/2504.18538)|null|
+|**2025-04-25**|**Instrumentation for Better Demonstrations: A Case Study**|机构待确认|[2504.18481](http://arxiv.org/abs/2504.18481)|null|
+|**2025-04-25**|**Action Flow Matching for Continual Robot Learning**|机构待确认|[2504.18471](http://arxiv.org/abs/2504.18471)|**[link](https://github.com/AlejandroMllo/action_flow_matching)**|
+|**2025-04-25**|**Design and Evaluation of a UGV-Based Robotic Platform for Precision Soil Moisture Remote Sensing**|机构待确认|[2504.18284](http://arxiv.org/abs/2504.18284)|null|
+|**2025-04-28**|**Implementation Analysis of Collaborative Robot Digital Twins in Physics Engines**|机构待确认|[2504.18200](http://arxiv.org/abs/2504.18200)|null|
+|**2025-04-25**|**Offline Learning of Controllable Diverse Behaviors**|机构待确认|[2504.18160](http://arxiv.org/abs/2504.18160)|null|
+|**2025-04-24**|**CIVIL: Causal and Intuitive Visual Imitation Learning**|机构待确认|[2504.17959](http://arxiv.org/abs/2504.17959)|null|
+|**2025-04-24**|**Collaborating Action by Action: A Multi-agent LLM Framework for Embodied Reasoning**|机构待确认|[2504.17950](http://arxiv.org/abs/2504.17950)|null|
+|**2025-04-24**|**Learning Attentive Neural Processes for Planning with Pushing Actions**|机构待确认|[2504.17924](http://arxiv.org/abs/2504.17924)|null|
+|**2025-04-24**|**CaRL: Learning Scalable Planning Policies with Simple Rewards**|机构待确认|[2504.17838](http://arxiv.org/abs/2504.17838)|null|
+|**2025-04-23**|**Learning Underwater Active Perception in Simulation**|机构待确认|[2504.17817](http://arxiv.org/abs/2504.17817)|null|
+|**2025-04-24**|**Gripper Keypose and Object Pointflow as Interfaces for Bimanual Robotic Manipulation**|机构待确认|[2504.17784](http://arxiv.org/abs/2504.17784)|null|
+|**2025-04-24**|**Integrating Learning-Based Manipulation and Physics-Based Locomotion for Whole-Body Badminton Robot Control**|机构待确认|[2504.17771](http://arxiv.org/abs/2504.17771)|**[link](https://dreamstarring.github.io/HAMLET/)**|
+|**2025-04-24**|**Robotic Grinding Skills Learning Based on Geodesic Length Dynamic Motion Primitives**|机构待确认|[2504.17216](http://arxiv.org/abs/2504.17216)|null|
+|**2025-04-23**|**Geometric Formulation of Unified Force-Impedance Control on SE(3) for Robotic Manipulators**|机构待确认|[2504.17080](http://arxiv.org/abs/2504.17080)|**[link](https://github.com/Joohwan-Seo/GUFIC_mujoco)**|
+|**2025-04-23**|**A Systematic Approach to Design Real-World Human-in-the-Loop Deep Reinforcement Learning: Salient Features, Challenges and Trade-offs**|机构待确认|[2504.17006](http://arxiv.org/abs/2504.17006)|null|
+|**2025-04-23**|**Latent Diffusion Planning for Imitation Learning**|机构待确认|[2504.16925](http://arxiv.org/abs/2504.16925)|null|
+|**2025-04-23**|**MOSAIC: A Skill-Centric Algorithmic Framework for Long-Horizon Manipulation Planning**|机构待确认|[2504.16738](http://arxiv.org/abs/2504.16738)|**[link](https://skill-mosaic.github.io)**|
+|**2025-04-23**|**ManipDreamer: Boosting Robotic Manipulation World Model with Action Tree and Visual Guidance**|机构待确认|[2504.16464](http://arxiv.org/abs/2504.16464)|null|
+|**2025-04-22**|**Mass-Adaptive Admittance Control for Robotic Manipulators**|机构待确认|[2504.16224](http://arxiv.org/abs/2504.16224)|null|
+|**2025-04-22**|**$π_{0.5}$ : a Vision-Language-Action Model with Open-World Generalization**|机构待确认|[2504.16054](http://arxiv.org/abs/2504.16054)|null|
+|**2025-04-22**|**SPECI: Skill Prompts based Hierarchical Continual Imitation Learning for Robot Manipulation**|机构待确认|[2504.15561](http://arxiv.org/abs/2504.15561)|null|
+|**2025-04-22**|**VibeCheck: Using Active Acoustic Tactile Sensing for Contact-Rich Manipulation**|机构待确认|[2504.15535](http://arxiv.org/abs/2504.15535)|null|
+|**2025-04-22**|**Few-Shot Vision-Language Action-Incremental Policy Learning**|机构待确认|[2504.15517](http://arxiv.org/abs/2504.15517)|null|
+|**2025-04-21**|**LAPP: Large Language Model Feedback for Preference-Driven Reinforcement Learning**|机构待确认|[2504.15472](http://arxiv.org/abs/2504.15472)|null|
+|**2025-04-23**|**Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions**|机构待确认|[2504.15327](http://arxiv.org/abs/2504.15327)|null|
+|**2025-04-21**|**Immersive Teleoperation Framework for Locomanipulation Tasks**|机构待确认|[2504.15229](http://arxiv.org/abs/2504.15229)|null|
+|**2025-04-21**|**A Genetic Fuzzy-Enabled Framework on Robotic Manipulation for In-Space Servicing**|机构待确认|[2504.15226](http://arxiv.org/abs/2504.15226)|null|
+|**2025-04-21**|**A General Infrastructure and Workflow for Quadrotor Deep Reinforcement Learning and Reality Deployment**|机构待确认|[2504.15129](http://arxiv.org/abs/2504.15129)|null|
+|**2025-04-21**|**SuFIA-BC: Generating High Quality Demonstration Data for Visuomotor Policy Learning in Surgical Subtasks**|机构待确认|[2504.14857](http://arxiv.org/abs/2504.14857)|null|
+|**2025-04-20**|**Exposing the Copycat Problem of Imitation-based Planner: A Novel Closed-Loop Simulator, Causal Benchmark and Joint IL-RL Baseline**|机构待确认|[2504.14709](http://arxiv.org/abs/2504.14709)|null|
+|**2025-04-24**|**Latent Representations for Visual Proprioception in Inexpensive Robots**|机构待确认|[2504.14634](http://arxiv.org/abs/2504.14634)|null|
+|**2025-04-18**|**DiffOG: Differentiable Policy Trajectory Optimization with Generalizability**|机构待确认|[2504.13807](http://arxiv.org/abs/2504.13807)|null|
+|**2025-04-18**|**Imitation Learning with Precisely Labeled Human Demonstrations**|机构待确认|[2504.13803](http://arxiv.org/abs/2504.13803)|null|
+|**2025-04-21**|**SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM**|机构待确认|[2504.13713](http://arxiv.org/abs/2504.13713)|**[link](https://github.com/samuel-cerezo/SLAM-Render)**|
+|**2025-04-18**|**Self-Mixing Laser Interferometry: In Search of an Ambient Noise-Resilient Alternative to Acoustic Sensing**|机构待确认|[2504.13711](http://arxiv.org/abs/2504.13711)|**[link](https://github.com/RemkoPr/icra2025-SMI-tactile-sensing)**|
+|**2025-04-18**|**On the Importance of Tactile Sensing for Imitation Learning: A Case Study on Robotic Match Lighting**|机构待确认|[2504.13618](http://arxiv.org/abs/2504.13618)|null|
+|**2025-04-18**|**A Model-Based Approach to Imitation Learning through Multi-Step Predictions**|机构待确认|[2504.13413](http://arxiv.org/abs/2504.13413)|null|
+|**2025-04-17**|**RoboTwin: Dual-Arm Robot Benchmark with Generative Digital Twins**|机构待确认|[2504.13059](http://arxiv.org/abs/2504.13059)|**[link](https://robotwin-benchmark.github.io/)**|
+|**2025-04-17**|**Adaptive Task Space Non-Singular Terminal Super-Twisting Sliding Mode Control of a 7-DOF Robotic Manipulator**|机构待确认|[2504.13056](http://arxiv.org/abs/2504.13056)|null|
+|**2025-04-17**|**Krysalis Hand: A Lightweight, High-Payload, 18-DoF Anthropomorphic End-Effector for Robotic Learning and Dexterous Manipulation**|机构待确认|[2504.12967](http://arxiv.org/abs/2504.12967)|**[link](https://github.com/Soltanilara/Krysalis_Hand)**|
+|**2025-04-17**|**TSGS: Improving Gaussian Splatting for Transparent Surface Reconstruction via Normal and De-lighting Priors**|机构待确认|[2504.12799](http://arxiv.org/abs/2504.12799)|**[link](https://longxiang-ai.github.io/TSGS/)**|
+
+</div>
+
+<p class="page-summary">共 4187 篇 · 第 82 / 84 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-81.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-80.html">80</a>
+<a href="./page-81.html">81</a>
+<span aria-current="page">82</span>
+<a href="./page-83.html">83</a>
+<a href="./page-84.html">84</a>
+<a href="./page-83.html" rel="next">下一页</a>
+</nav>
+
