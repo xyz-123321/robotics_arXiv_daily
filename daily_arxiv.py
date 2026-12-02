@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 from paper_affiliations import author_affiliations, enrich_affiliations, institution_cell, institution_row
 import paper_pagination as pagination
 from paper_filters import driving_exclusion_reason, filter_driving_papers
+from robot_free_data import TOPIC as ROBOT_FREE_TOPIC, robot_free_data_evidence, collect_robot_free_papers
 
 logging.basicConfig(format='[%(asctime)s %(levelname)s] %(message)s',
                     datefmt='%m/%d/%Y %H:%M:%S',
@@ -49,6 +50,10 @@ def load_config(config_file:str) -> dict:
     excluded_ids = config.get('driving_excluded_ids', [])
     if not isinstance(excluded_ids, list) or any(not isinstance(value, str) or not re.fullmatch(r'\d{4}\.\d{4,5}', value) for value in excluded_ids):
         raise ValueError('driving_excluded_ids must be a list of unversioned arXiv IDs')
+    for definition in config['keywords'].values():
+        seeds = definition.get('seed_ids', [])
+        if not isinstance(seeds, list) or len(seeds) > 50 or any(not isinstance(value, str) or not re.fullmatch(r'\d{4}\.\d{4,5}', value) for value in seeds):
+            raise ValueError('seed_ids must contain at most 50 unversioned arXiv IDs')
     return config 
 
 
@@ -163,7 +168,7 @@ def extract_code_link(result):
   
 def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
                      end_date=None, metadata=None, filters=None, affiliations=None,
-                     exclude_driving=False, driving_excluded_ids=()):
+                     exclude_driving=False, driving_excluded_ids=(), paper_ids=None):
     """
     @param topic: str
     @param query: str
@@ -172,12 +177,13 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
     # output 
     content = dict() 
     content_to_web = dict()
-    if start_date is not None:
+    if start_date is not None and paper_ids is None:
         end_date = end_date or datetime.datetime.now(datetime.timezone.utc).date()
         query = (f'({query}) AND submittedDate:'
                  f'[{start_date:%Y%m%d}0000 TO {end_date:%Y%m%d}2359]')
     search_engine = arxiv.Search(
         query = query,
+        id_list = list(paper_ids or []),
         # One extra result detects truncation rather than silently losing papers.
         max_results = max_results + 1,
         sort_by = arxiv.SortCriterion.SubmittedDate
@@ -188,6 +194,8 @@ def get_daily_papers(topic,query="slam", max_results=2, start_date=None,
             raise RuntimeError(f"'{topic}' exceeded max_results={max_results}; increase the limit or narrow the date window")
         matched = matching_terms(result, filters) if filters is not None else []
         if filters is not None and not matched:
+            continue
+        if topic == ROBOT_FREE_TOPIC and not robot_free_data_evidence(result.title, result.summary):
             continue
 
         if exclude_driving:
@@ -399,6 +407,10 @@ def json_to_md(filename,md_filename,
         else:
             data = json.loads(content)
 
+    if ROBOT_FREE_TOPIC in topics:
+        # Include matching historical rows without changing their original topics.
+        data = {**data, ROBOT_FREE_TOPIC: collect_robot_free_papers(data, metadata)}
+
     if exclude_driving:
         data, excluded = filter_driving_papers(data, metadata, driving_excluded_ids)
         logging.info('Driving exclusions from rendered topics: %s',
@@ -568,6 +580,16 @@ def demo(**config):
                 affiliations=affiliations,
                 **content_filter,
             )
+            definition = config['keywords'].get(topic, {})
+            missing_seeds = [paper_id for paper_id in definition.get('seed_ids', [])
+                             if paper_id not in archive.get(topic, {}) and paper_id not in data[topic]]
+            if missing_seeds:
+                seed_data, seed_web = get_daily_papers(
+                    topic, query='', paper_ids=missing_seeds, max_results=len(missing_seeds),
+                    metadata=metadata, affiliations=affiliations, **content_filter,
+                )
+                data[topic].update(seed_data[topic])
+                data_web[topic].update(seed_web[topic])
             data_collector.append(data)
             data_collector_web.append(data_web)
             topic_status[topic] = {'fetched': len(data[topic]), 'since': start.isoformat()}

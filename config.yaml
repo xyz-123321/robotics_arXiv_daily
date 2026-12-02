@@ -60,6 +60,13 @@ keywords:
         label: "VLA and Robot Policies"
         description: "视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。"
         filters: ["Vision Language Action", "Vision-Language-Action", "VLA", "robot foundation model", "generalist robot", "diffusion policy", "flow matching policy"]
+    "Robot-Free Data":
+        group: "Research topics"
+        label: "Robot-Free Data for Robot Learning"
+        description: "利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。"
+        filters: ["egocentric", "ego-centric", "first-person", "human demonstration", "human data", "human motion", "human-to-robot", "robot-free", "tactile glove", "wearable", "motion capture", "EMG", "handheld", "hand-held", "universal manipulation interface", "UMI"]
+        # Foundational examples outside the rolling window; fetch once by ID.
+        seed_ids: ["2512.08920", "2609.30959"]
     "Robot RL":
         group: "Research topics"
         label: "Robot RL and Adaptation"

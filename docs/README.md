@@ -10,12 +10,25 @@
 | --- | --- |
 | Agentic Robotics | 任务规划、代码控制、工具与技能调用、记忆、闭环反馈和错误恢复 |
 | VLA and Robot Policies | 视觉语言动作模型、通用机器人策略、Diffusion / Flow Policy |
+| Robot-Free Data for Robot Learning | 第一视角人类演示、手部／身体动作、手套触觉与力、可穿戴多模态数据，用于机器人预训练、共训练或技能迁移 |
 | Robot RL and Adaptation | 强化学习、后训练、在线适应、自我改进与蒸馏 |
 | Embodied Perception and Reasoning | 面向机器人的 VLM、空间推理、可供性与视觉指令落地 |
 
 Manipulation、Humanoid、Dexterous 保留为任务／形态标签。原有 `#vla`、`#vlm`、`#manipulation`、`#humanoid`、`#dexterous` 链接继续有效。
 
 分类由标题、摘要中的关键词自动匹配，是供阅读筛选的候选索引；提到某个方法并不一定意味着该论文的主要贡献属于这个方向。Agent 与 VLA 可以协作，也有 Agent 直接生成控制代码或动作的路线。
+
+### Robot-Free Data for Robot Learning
+
+新增专题的稳定入口是 `#robot-free-data`，位于 VLA 后面。“Robot-free” 指**数据采集不依赖机器人本体**，不是人体没有本体，也不是训练全程必须零机器人数据。范围包括：
+
+- 人类第一视角／ego 演示、手部与物体交互、人体动作记录用于机器人策略学习。
+- 触觉手套、力／接触记录、动作捕捉、可穿戴 EMG 等多模态人类数据用于预训练、共训练、重定向和人到机器人技能迁移。
+- 手持或 UMI 类接口采集的数据，用于机器人学习。
+
+不是泛互联网视频栏目，也不恢复通用 Data and Evaluation 栏目。仅有 `egocentric`、`glove` 或 `human demonstration` 关键词不够：同时检查人类／便携采集来源及机器人学习用途。纯动作／手势识别、只描述潜在机器人应用的感知研究、医疗监测、纯遥操作机器人记录，以及只在背景中提到人类数据的论文不因此收录。与机器人数据共训练可以收录，智能驾驶仍统一排除。
+
+新抓取使用宽检索词加本地用途校验；首次回看 30 天，之后按常规 14 天窗口更新。`seed_ids` 从 arXiv 按 ID 补入少量经核对、超出时间窗的代表论文，例如 [OSMO](https://arxiv.org/abs/2512.08920)、[VisTacAlign](https://arxiv.org/abs/2609.30959)。历史内容从现有归档和已缓存摘要生成交叉索引，不搬走或删除原栏目中的论文；旧记录缺少摘要时，只有标题提供足够证据才收录，因此可能遗漏。新栏目沿用每页 50 篇、最多两个机构及英文机构栏。
 
 ## Usage
 
@@ -86,6 +99,7 @@ python daily_arxiv.py --update_affiliations --affiliation_limit 150
 - `config.yaml`：`keywords` 的键是稳定专题 ID；`label` 控制显示名称，`group` 控制目录分组，`description` 解释收录范围，`filters` 设置检索词。Agentic Robotics 放在首位。仅抓取和展示配置中的专题；移除专题后保留其历史 JSON 归档，但不再显示栏目或为该专题检索新论文。
 - `daily_arxiv.py`：检索、归档和 Markdown 渲染。
 - `paper_filters.py`：新抓取与历史页面共享的智能驾驶排除规则；仅过滤展示视图，不改写原始归档。
+- `robot_free_data.py`：无机器人本体采集数据的来源／用途筛选，以及非破坏性历史交叉索引。
 - `paper_affiliations.py`：机构署名提取、限速、缓存和机构列渲染。
 - `institution_display.py`：从已有署名中识别简洁机构名、合并院系与去重；不改动原始机构缓存。
 - `paper_pagination.py`：静态分页、页码导航和过期生成页面清理。
