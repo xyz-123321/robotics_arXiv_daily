@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-23**|**Vision-Free Retrieval: Rethinking Multimodal Search with Textual Scene Descriptions**|Unconfirmed|[2509.19203](http://arxiv.org/abs/2509.19203)|**[link](https://github.com/IoannaNti/LexiCLIP)**|
+|**2025-09-23**|**Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models**|Unconfirmed|[2509.19191](http://arxiv.org/abs/2509.19191)|null|
+|**2025-09-23**|**FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation**|Unconfirmed|[2509.19102](http://arxiv.org/abs/2509.19102)|**[link](https://sites.google.com/view/funcanon)**|
+|**2025-09-23**|**ColorBlindnessEval: Can Vision-Language Models Pass Color Blindness Tests?**|Unconfirmed|[2509.19070](http://arxiv.org/abs/2509.19070)|null|
+|**2025-09-23**|**Pure Vision Language Action (VLA) Models: A Comprehensive Survey**|Unconfirmed|[2509.19012](http://arxiv.org/abs/2509.19012)|null|
+|**2025-09-23**|**Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards**|Unconfirmed|[2509.19003](http://arxiv.org/abs/2509.19003)|**[link](https://github.com/baaivision/CoS)**|
+|**2025-09-23**|**No Labels Needed: Zero-Shot Image Classification with Collaborative Self-Learning**|Unconfirmed|[2509.18938](http://arxiv.org/abs/2509.18938)|null|
+|**2025-09-23**|**How Far are VLMs from Visual Spatial Intelligence? A Benchmark-Driven Perspective**|Unconfirmed|[2509.18905](http://arxiv.org/abs/2509.18905)|null|
+|**2025-09-23**|**Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography**|Unconfirmed|[2509.18839](http://arxiv.org/abs/2509.18839)|null|
+|**2025-09-23**|**Bi-VLM: Pushing Ultra-Low Precision Post-Training Quantization Boundaries in Vision-Language Models**|Unconfirmed|[2509.18763](http://arxiv.org/abs/2509.18763)|null|
+|**2025-09-23**|**Knowledge Transfer from Interaction Learning**|Unconfirmed|[2509.18733](http://arxiv.org/abs/2509.18733)|null|
+|**2025-09-23**|**What Makes You Unique? Attribute Prompt Composition for Object Re-Identification**|Unconfirmed|[2509.18715](http://arxiv.org/abs/2509.18715)|**[link](https://github.com/AWangYQ/APC)**|
+|**2025-09-23**|**RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images**|Unconfirmed|[2509.18711](http://arxiv.org/abs/2509.18711)|null|
+|**2025-09-23**|**NaviSense: A Multimodal Assistive Mobile application for Object Retrieval by Persons with Visual Impairment**|Unconfirmed|[2509.18672](http://arxiv.org/abs/2509.18672)|null|
+|**2025-09-23**|**Learning neuroimaging models from health system-scale data**|Unconfirmed|[2509.18638](http://arxiv.org/abs/2509.18638)|null|
+|**2025-09-23**|**SINGER: An Onboard Generalist Vision-Language Navigation Policy for Drones**|Unconfirmed|[2509.18610](http://arxiv.org/abs/2509.18610)|null|
+|**2025-09-23**|**VLN-Zero: Rapid Exploration and Cache-Enabled Neurosymbolic Vision-Language Planning for Zero-Shot Transfer in Robot Navigation**|Unconfirmed|[2509.18592](http://arxiv.org/abs/2509.18592)|**[link](https://vln-zero.github.io/)**|
+|**2025-09-22**|**Losing the Plot: How VLM responses degrade on imperfect charts**|Unconfirmed|[2509.18425](http://arxiv.org/abs/2509.18425)|null|
+|**2025-09-22**|**NeuS-QA: Grounding Long-Form Video Understanding in Temporal Logic and Neuro-Symbolic Reasoning**|Unconfirmed|[2509.18041](http://arxiv.org/abs/2509.18041)|null|
+|**2025-09-22**|**Robust and Resilient Soft Robotic Object Insertion with Compliance-Enabled Contact Formation and Failure Recovery**|Unconfirmed|[2509.17666](http://arxiv.org/abs/2509.17666)|null|
+|**2025-09-22**|**SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models**|Unconfirmed|[2509.17664](http://arxiv.org/abs/2509.17664)|**[link](https://github.com/cpystan/SD-VLM)**|
 |**2025-09-22**|**From Benchmarks to Reality: Advancing Visual Anomaly Detection by the VAND 3.0 Challenge**|Unconfirmed|[2509.17615](http://arxiv.org/abs/2509.17615)|null|
 |**2025-09-22**|**COLA: Context-aware Language-driven Test-time Adaptation**|Unconfirmed|[2509.17598](http://arxiv.org/abs/2509.17598)|**[link](https://github.com/NUDT-Bai-Group/COLA-TTA)**|
 |**2025-09-22**|**Interpreting Attention Heads for Image-to-Text Information Flow in Large Vision-Language Models**|Unconfirmed|[2509.17588](http://arxiv.org/abs/2509.17588)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-19**|**PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models**|Unconfirmed|[2509.15607](http://arxiv.org/abs/2509.15607)|null|
 |**2025-09-18**|**SmolRGPT: Efficient Spatial Reasoning for Warehouse Environments with 600M Parameters**|Unconfirmed|[2509.15490](http://arxiv.org/abs/2509.15490)|**[link](https://github.com/abtraore/SmolRGPT)**|
 |**2025-09-18**|**Comparing Computational Pathology Foundation Models using Representational Similarity Analysis**|Unconfirmed|[2509.15482](http://arxiv.org/abs/2509.15482)|null|
-|**2025-09-18**|**ORCA: Agentic Reasoning For Hallucination and Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2509.15435](http://arxiv.org/abs/2509.15435)|null|
-|**2025-09-18**|**SERVAL: Surprisingly Effective Zero-Shot Visual Document Retrieval Powered by Large Vision and Language Models**|Unconfirmed|[2509.15432](http://arxiv.org/abs/2509.15432)|null|
-|**2025-09-18**|**CoDoL: Conditional Domain Prompt Learning for Out-of-Distribution Generalization**|Unconfirmed|[2509.15330](http://arxiv.org/abs/2509.15330)|null|
-|**2025-09-18**|**Calibration-Aware Prompt Learning for Medical Vision-Language Models**|Unconfirmed|[2509.15226](http://arxiv.org/abs/2509.15226)|**[link](https://github.com/iabh1shekbasu/CalibPrompt)**|
-|**2025-09-19**|**ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data**|Unconfirmed|[2509.15221](http://arxiv.org/abs/2509.15221)|**[link](https://github.com/OpenGVLab/ScaleCUA)**|
-|**2025-09-18**|**What's the Best Way to Retrieve Slides? A Comparative Study of Multimodal, Caption-Based, and Hybrid Retrieval Techniques**|Unconfirmed|[2509.15211](http://arxiv.org/abs/2509.15211)|null|
-|**2025-09-18**|**MedFact-R1: Towards Factual Medical Reasoning via Pseudo-Label Augmentation**|Unconfirmed|[2509.15154](http://arxiv.org/abs/2509.15154)|**[link](https://github.com/Garfieldgengliang/MEDFACT-R1)**|
-|**2025-09-18**|**Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models**|Unconfirmed|[2509.15076](http://arxiv.org/abs/2509.15076)|null|
-|**2025-09-18**|**QuizRank: Picking Images by Quizzing VLMs**|Unconfirmed|[2509.15059](http://arxiv.org/abs/2509.15059)|null|
-|**2025-09-18**|**PRISM: Product Retrieval In Shopping Carts using Hybrid Matching**|Unconfirmed|[2509.14985](http://arxiv.org/abs/2509.14985)|null|
-|**2025-09-18**|**EchoVLM: Dynamic Mixture-of-Experts Vision-Language Model for Universal Ultrasound Intelligence**|Unconfirmed|[2509.14977](http://arxiv.org/abs/2509.14977)|**[link](https://github.com/Asunatan/EchoVLM)**|
-|**2025-09-19**|**Affordance-Based Disambiguation of Surgical Instructions for Collaborative Robot-Assisted Surgery**|Unconfirmed|[2509.14967](http://arxiv.org/abs/2509.14967)|null|
-|**2025-09-18**|**MARIC: Multi-Agent Reasoning for Image Classification**|Unconfirmed|[2509.14860](http://arxiv.org/abs/2509.14860)|null|
-|**2025-09-18**|**V-SEAM: Visual Semantic Editing and Attention Modulating for Causal Interpretability of Vision-Language Models**|Unconfirmed|[2509.14837](http://arxiv.org/abs/2509.14837)|**[link](https://github.com/petergit1/V-SEAM)**|
-|**2025-09-18**|**Frame Sampling Strategies Matter: A Benchmark for small vision language models**|Unconfirmed|[2509.14769](http://arxiv.org/abs/2509.14769)|null|
-|**2025-09-18**|**Do Vision-Language Models See Urban Scenes as People Do? An Urban Perception Benchmark**|Unconfirmed|[2509.14574](http://arxiv.org/abs/2509.14574)|null|
-|**2025-09-18**|**VisMoDAl: Visual Analytics for Evaluating and Improving Corruption Robustness of Vision-Language Models**|Unconfirmed|[2509.14571](http://arxiv.org/abs/2509.14571)|null|
-|**2025-09-17**|**CRAFT: Coaching Reinforcement Learning Autonomously using Foundation Models for Multi-Robot Coordination Tasks**|Unconfirmed|[2509.14380](http://arxiv.org/abs/2509.14380)|null|
-|**2025-09-17**|**Cinéaste: A Fine-grained Contextual Movie Question Answering Benchmark**|Unconfirmed|[2509.14227](http://arxiv.org/abs/2509.14227)|null|
-|**2025-09-19**|**TGPO: Tree-Guided Preference Optimization for Robust Web Agent Reinforcement Learning**|Unconfirmed|[2509.14172](http://arxiv.org/abs/2509.14172)|null|
-|**2025-09-17**|**VSE-MOT: Multi-Object Tracking in Low-Quality Video Scenes Guided by Visual Semantic Enhancement**|Unconfirmed|[2509.14060](http://arxiv.org/abs/2509.14060)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>

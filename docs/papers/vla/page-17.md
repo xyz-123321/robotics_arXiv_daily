@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2431 篇 · 第 17 / 49 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2460 篇 · 第 17 / 50 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-18.html">18</a>
 <a href="./page-19.html">19</a>
 <span class="page-gap">…</span>
-<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
 <a href="./page-18.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,35 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-21**|**Imagine-RL: Residual-Confidence-Guided Cross-Attention for World-Model-Augmented VLA Reinforcement Learning**|Unconfirmed|[2609.24033](http://arxiv.org/abs/2609.24033)|null|
+|**2026-09-21**|**Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation**|Unconfirmed|[2609.23968](http://arxiv.org/abs/2609.23968)|null|
+|**2026-09-20**|**Topology-Informed Visual Prompting For Vision Language Action Policies**|Unconfirmed|[2609.23944](http://arxiv.org/abs/2609.23944)|null|
+|**2026-09-20**|**ReVeal: A Reconstruction-Aware Real-to-Sim Framework for VLA Policy Evaluation**|Unconfirmed|[2609.23910](http://arxiv.org/abs/2609.23910)|null|
+|**2026-09-20**|**Grounded Action Model: 3D Grounding as a Foundation for Robotics**|Unconfirmed|[2609.23863](http://arxiv.org/abs/2609.23863)|null|
+|**2026-09-20**|**From Biological Precursors to Artificial Cognition: Consciousness, Embodiment, and the MEM Architecture**|Unconfirmed|[2609.23828](http://arxiv.org/abs/2609.23828)|null|
+|**2026-09-20**|**Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models**|Unconfirmed|[2609.23650](http://arxiv.org/abs/2609.23650)|**[link](https://nebulis-lab.com/Beyond-Appearance-Shifts)**|
+|**2026-09-20**|**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**|Unconfirmed|[2609.23614](http://arxiv.org/abs/2609.23614)|null|
+|**2026-09-20**|**TaskAnchor: Grounding Task State in Reactive VLAs for Long-Horizon Manipulation**|Unconfirmed|[2609.23580](http://arxiv.org/abs/2609.23580)|null|
+|**2026-09-20**|**AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation**|Unconfirmed|[2609.23578](http://arxiv.org/abs/2609.23578)|null|
+|**2026-09-20**|**MaskVLA: Visual Masking Against Trajectory Overfitting of Vision-Language-Action Model**|Unconfirmed|[2609.23565](http://arxiv.org/abs/2609.23565)|null|
+|**2026-09-20**|**HEARTH: An Object-Centric RGB-Thermal-3D Dataset for Temperature-Aware Robot Manipulation**|Unconfirmed|[2609.23418](http://arxiv.org/abs/2609.23418)|null|
+|**2026-09-20**|**SCULPT-VLA: Learning Structured Control through Staged Action Grounding**|Unconfirmed|[2609.23275](http://arxiv.org/abs/2609.23275)|null|
+|**2026-09-19**|**AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy**|Unconfirmed|[2609.23133](http://arxiv.org/abs/2609.23133)|null|
+|**2026-09-18**|**PRIME: Perception Feedback with Situational Memory Embeddings in VLA Models**|Unconfirmed|[2609.22040](http://arxiv.org/abs/2609.22040)|null|
+|**2026-09-18**|**GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments**|Unconfirmed|[2609.21948](http://arxiv.org/abs/2609.21948)|null|
+|**2026-09-18**|**CommitFlow: Semantic Commitment Verification and Local Correction for Long-Horizon Robot Manipulation VLA Execution**|Unconfirmed|[2609.21908](http://arxiv.org/abs/2609.21908)|null|
+|**2026-09-18**|**A Sim-to-Real Integration Pipeline for Training and Deployment of Chunk-Based VLA Manipulation Policies**|Unconfirmed|[2609.21817](http://arxiv.org/abs/2609.21817)|null|
+|**2026-09-18**|**PSR: Predictive Sensorimotor Representation Learning for Contact-Rich Manipulation**|Unconfirmed|[2609.21753](http://arxiv.org/abs/2609.21753)|null|
+|**2026-09-18**|**Outcome-Conditioned End-Effector Geometry Across Vision-Language-Action Policies**|Unconfirmed|[2609.21659](http://arxiv.org/abs/2609.21659)|null|
+|**2026-09-18**|**SynthDemo-RL: Breaking the Zero-Reward Barrier in VLA Adaptation with LLM-Guided Synthetic Demonstrations**|Unconfirmed|[2609.21650](http://arxiv.org/abs/2609.21650)|null|
+|**2026-09-18**|**AtomEgo: Exploring Ego-Robot Integration for Embodied Foundation Model Pretraining**|Unconfirmed|[2609.21461](http://arxiv.org/abs/2609.21461)|null|
+|**2026-09-18**|**FAN: Foresight Action Normalization for Continual Adaptation of Vision-Language-Action Models**|Unconfirmed|[2609.21358](http://arxiv.org/abs/2609.21358)|null|
+|**2026-09-18**|**VLA-Scope: Shift-Aware Failure Prediction for Vision-Language-Action Models**|Unconfirmed|[2609.21246](http://arxiv.org/abs/2609.21246)|null|
+|**2026-09-18**|**FOCAL-VLA: Subtask-Guided Geometry Distillation and Implicit World Modeling for Vision-Language-Action Models**|Unconfirmed|[2609.21228](http://arxiv.org/abs/2609.21228)|null|
+|**2026-09-18**|**SafeStage: Evaluating Safety Before, During, and After Vision-Language-Conditioned Robot Manipulation**|Unconfirmed|[2609.21223](http://arxiv.org/abs/2609.21223)|null|
+|**2026-09-18**|**Safe Real-Time Policy Steering via Noise-Space Trajectory Optimization for One-Step Generative Policies**|Unconfirmed|[2609.21220](http://arxiv.org/abs/2609.21220)|null|
+|**2026-09-18**|**Fewer Steps, Better Actions: Rethinking Flow-Matching Inference for VLA Policies**|Unconfirmed|[2609.21216](http://arxiv.org/abs/2609.21216)|null|
+|**2026-09-17**|**Catch Me If You Can: Real-Time Feedback Denoising for Responsive VLAs**|Unconfirmed|[2609.21022](http://arxiv.org/abs/2609.21022)|null|
 |**2026-09-17**|**ForeTac-VLA: A Forecasting-Based Tactile-Vision-Language-Action Model for Contact-Rich Robotic Manipulation**|Unconfirmed|[2609.20980](http://arxiv.org/abs/2609.20980)|null|
 |**2026-09-17**|**GeoAAC: Geometry-Based Adaptive Action Chunking from Denoising Trajectories in VLA Policies**|Unconfirmed|[2609.20776](http://arxiv.org/abs/2609.20776)|null|
 |**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Unconfirmed|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
@@ -56,39 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories**|Unconfirmed|[2609.18435](http://arxiv.org/abs/2609.18435)|**[link](https://github.com/tsudalab/WetRobo)**|
 |**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Unconfirmed|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
 |**2026-09-16**|**Decoupling Vision, Language, and Action for Efficient Multi-Task Robot Policies**|Unconfirmed|[2609.18374](http://arxiv.org/abs/2609.18374)|null|
-|**2026-09-16**|**${M}^2$ Tok: Multi-head Multi-codebook Discrete Action Tokenization for Vision-Language-Action Models**|Unconfirmed|[2609.18259](http://arxiv.org/abs/2609.18259)|**[link](https://github.com/cpaaax/M2Tok)**|
-|**2026-09-16**|**Acting in Meters: Learning Metric Interactions for Precise Robotic Manipulation**|Unconfirmed|[2609.18243](http://arxiv.org/abs/2609.18243)|null|
-|**2026-09-16**|**ForceDelta-VLA: Distilling Force-Conditioned ActionCorrections for Contact-Rich Manipulation**|Unconfirmed|[2609.18242](http://arxiv.org/abs/2609.18242)|null|
-|**2026-09-16**|**UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data**|Unconfirmed|[2609.18232](http://arxiv.org/abs/2609.18232)|**[link](https://umi-bridge.github.io/)**|
-|**2026-09-16**|**Reinforcement Learning for Real-Time Vision-Language-Action Policies**|Unconfirmed|[2609.18207](http://arxiv.org/abs/2609.18207)|null|
-|**2026-09-16**|**A Comprehensive Review of Generative Physical Artificial Intelligence**|Unconfirmed|[2609.18111](http://arxiv.org/abs/2609.18111)|null|
-|**2026-09-16**|**Technical Report: One-Step Drifting Action Heads for GR00T N1.7**|Unconfirmed|[2609.18108](http://arxiv.org/abs/2609.18108)|**[link](https://github.com/RealManShao/lerobot/tree/feat/drif-ov.)**|
-|**2026-09-16**|**Not All Layers Need Tuning: Diagnosing and Directing Adaptation in Vision-Language-Action Models**|Unconfirmed|[2609.18084](http://arxiv.org/abs/2609.18084)|null|
-|**2026-09-15**|**FluxVLA Engine: A One-Stop VLA Engineering Platform for Embodied Intelligence**|Unconfirmed|[2609.17210](http://arxiv.org/abs/2609.17210)|**[link](https://github.com/FluxVLA/FluxVLA)**|
-|**2026-09-15**|**Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement**|Unconfirmed|[2609.17115](http://arxiv.org/abs/2609.17115)|null|
-|**2026-09-15**|**SWIM: Vision-Language-Grounded Soft Whole-Body Interactive Manipulation**|Unconfirmed|[2609.17035](http://arxiv.org/abs/2609.17035)|null|
-|**2026-09-15**|**sensVLA: Spatially-Grounded Vision-Language-Action Model for Autonomous Wheel Loader**|Unconfirmed|[2609.17021](http://arxiv.org/abs/2609.17021)|null|
-|**2026-09-15**|**TEMPO: Learning Temporal Context for Dynamic Robot Manipulation**|Unconfirmed|[2609.16864](http://arxiv.org/abs/2609.16864)|**[link](https://tempo-robot.github.io/)**|
-|**2026-09-15**|**The Robot Data Factory**|Unconfirmed|[2609.16705](http://arxiv.org/abs/2609.16705)|null|
-|**2026-09-15**|**SAVLA: Symmetry-Aware Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2609.16641](http://arxiv.org/abs/2609.16641)|null|
-|**2026-09-15**|**Dense to MoE Adaptation for Compact Vision Language Action Policies**|Unconfirmed|[2609.16503](http://arxiv.org/abs/2609.16503)|null|
-|**2026-09-14**|**XRoboToolKit-T: Teleoperation with High Stability and Precision with Tactile Sensing for Contact-rich Manipulation**|Unconfirmed|[2609.16437](http://arxiv.org/abs/2609.16437)|null|
-|**2026-09-13**|**World-Action Models for Robot Learning and Control: A Survey**|Unconfirmed|[2609.16074](http://arxiv.org/abs/2609.16074)|null|
-|**2026-09-14**|**Beyond Single-Axis Testing: Paired Evaluation of Compound Robustness in Vision-Language-Action Policies**|Unconfirmed|[2609.15940](http://arxiv.org/abs/2609.15940)|null|
-|**2026-09-14**|**IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies**|Unconfirmed|[2609.15005](http://arxiv.org/abs/2609.15005)|null|
-|**2026-09-12**|**Visible Touch: Rendering Contact for Visuomotor Policies**|Unconfirmed|[2609.14156](http://arxiv.org/abs/2609.14156)|**[link](https://visibletouch.github.io/)**|
-|**2026-09-12**|**When Faster VLA Deployment Changes Closed-Loop Behavior: Task Success-Latency Analysis of SmolVLA Across PyTorch and ONNX Variants**|Unconfirmed|[2609.14146](http://arxiv.org/abs/2609.14146)|**[link](https://github.com/rafiqul713/smolvla-libero-onnx)**|
-|**2026-09-12**|**What Makes an Efficient VLA? Navigating Action-Head Design, Scaling, and Latency**|Unconfirmed|[2609.13984](http://arxiv.org/abs/2609.13984)|null|
-|**2026-09-12**|**ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting**|Unconfirmed|[2609.13851](http://arxiv.org/abs/2609.13851)|null|
-|**2026-09-12**|**GeomVLA: Unifying Scene, Motion, and Action in 3D**|Unconfirmed|[2609.13812](http://arxiv.org/abs/2609.13812)|**[link](https://ziyin-xiong.github.io/geomvla.io/)**|
-|**2026-09-12**|**GROOVE: Geometry-Guided Reduction of Operational-Space Jerk in VLA Execution**|Unconfirmed|[2609.13695](http://arxiv.org/abs/2609.13695)|**[link](https://devsangho.github.io/GROOVE-public/)**|
-|**2026-09-12**|**How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026**|Unconfirmed|[2609.13679](http://arxiv.org/abs/2609.13679)|null|
-|**2026-09-10**|**UniMPA: A Unified Memory-Prediction-Action Model via Action-Grounded Transition Modeling**|Unconfirmed|[2609.11875](http://arxiv.org/abs/2609.11875)|**[link](https://JiuTian-VL.github.io/UniMPA-page/)**|
-|**2026-09-10**|**ActSafeGuard: Differentiable and Training-Aligned Constraint Enforcement for Flow-Matching Policies**|Unconfirmed|[2609.11697](http://arxiv.org/abs/2609.11697)|null|
 
 </div>
 
-<p class="page-summary">共 2431 篇 · 第 17 / 49 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2460 篇 · 第 17 / 50 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-18.html">18</a>
 <a href="./page-19.html">19</a>
 <span class="page-gap">…</span>
-<a href="./page-49.html">49</a>
+<a href="./page-50.html">50</a>
 <a href="./page-18.html" rel="next">下一页</a>
 </nav>
 

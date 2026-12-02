@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 734 篇 · 第 11 / 15 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 747 篇 · 第 11 / 15 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-13**|**FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation**|Unconfirmed|[2602.13444](http://arxiv.org/abs/2602.13444)|**[link](https://huajian-zeng.github.io/projects/flowhoi/)**|
+|**2026-02-10**|**DexImit: Learning Bimanual Dexterous Manipulation from Monocular Human Videos**|Unconfirmed|[2602.10105](http://arxiv.org/abs/2602.10105)|null|
+|**2026-02-10**|**AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception**|Unconfirmed|[2602.09617](http://arxiv.org/abs/2602.09617)|null|
+|**2026-02-10**|**Sample-Efficient Real-World Dexterous Policy Fine-Tuning via Action-Chunked Critics and Normalizing Flows**|Unconfirmed|[2602.09580](http://arxiv.org/abs/2602.09580)|**[link](https://srl-ethz.github.io/SERNF/)**|
+|**2026-02-10**|**Certified Gradient-Based Contact-Rich Manipulation via Smoothing-Error Reachable Tubes**|Unconfirmed|[2602.09368](http://arxiv.org/abs/2602.09368)|null|
+|**2026-02-11**|**Dexterous Manipulation Policies from RGB Human Videos via 3D Hand-Object Trajectory Reconstruction**|Unconfirmed|[2602.09013](http://arxiv.org/abs/2602.09013)|null|
+|**2026-02-09**|**Mimic Intent, Not Just Trajectories**|Unconfirmed|[2602.08602](http://arxiv.org/abs/2602.08602)|null|
+|**2026-02-09**|**DexFormer: Cross-Embodied Dexterous Manipulation via History-Conditioned Transformer**|Unconfirmed|[2602.08278](http://arxiv.org/abs/2602.08278)|null|
+|**2026-02-10**|**Going with the Flow: Koopman Behavioral Models as Implicit Planners for Visuo-Motor Dexterity**|Unconfirmed|[2602.07413](http://arxiv.org/abs/2602.07413)|**[link](https://github.com/GT-STAR-Lab/K-UBM/)**|
+|**2026-02-05**|**DECO: Decoupled Multimodal Diffusion Transformer for Bimanual Dexterous Manipulation with a Plugin Tactile Adapter**|Unconfirmed|[2602.05513](http://arxiv.org/abs/2602.05513)|**[link](https://baai-humanoid.github.io/DECO-webpage/)**|
+|**2026-02-05**|**TaSA: Two-Phased Deep Predictive Learning of Tactile Sensory Attenuation for Improving In-Grasp Manipulation**|Unconfirmed|[2602.05468](http://arxiv.org/abs/2602.05468)|null|
+|**2026-02-07**|**RoboPaint: From Human Demonstration to Any Robot and Any View**|Unconfirmed|[2602.05325](http://arxiv.org/abs/2602.05325)|null|
+|**2026-02-05**|**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**|Unconfirmed|[2602.05233](http://arxiv.org/abs/2602.05233)|null|
 |**2026-02-04**|**AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation**|Unconfirmed|[2602.04672](http://arxiv.org/abs/2602.04672)|null|
 |**2026-02-03**|**CRL-VLA: Continual Vision-Language-Action Learning**|Unconfirmed|[2602.03445](http://arxiv.org/abs/2602.03445)|null|
 |**2026-02-02**|**FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation**|Unconfirmed|[2602.02142](http://arxiv.org/abs/2602.02142)|null|
@@ -72,23 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
 |**2025-12-01**|**Learning Dexterous Manipulation Skills from Imperfect Simulations**|Unconfirmed|[2512.02011](http://arxiv.org/abs/2512.02011)|null|
 |**2025-12-23**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|Unconfirmed|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
-|**2025-11-30**|**Tactile Robotics: Past and Future**|Unconfirmed|[2512.01106](http://arxiv.org/abs/2512.01106)|null|
-|**2025-11-30**|**CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding**|Unconfirmed|[2512.01022](http://arxiv.org/abs/2512.01022)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
-|**2025-12-19**|**MILE: A Mechanically Isomorphic Exoskeleton Data Collection System with Fingertip Visuotactile Sensing for Dexterous Manipulation**|Unconfirmed|[2512.00324](http://arxiv.org/abs/2512.00324)|null|
-|**2025-11-27**|**Design of an Adaptive Modular Anthropomorphic Dexterous Hand for Human-like Manipulation**|Unconfirmed|[2511.22100](http://arxiv.org/abs/2511.22100)|null|
-|**2025-11-26**|**Kinematics-Aware Multi-Policy Reinforcement Learning for Force-Capable Humanoid Loco-Manipulation**|Unconfirmed|[2511.21169](http://arxiv.org/abs/2511.21169)|null|
-|**2025-11-25**|**ACE-F: A Cross Embodiment Foldable System with Force Feedback for Dexterous Teleoperation**|Unconfirmed|[2511.20887](http://arxiv.org/abs/2511.20887)|null|
-|**2025-11-21**|**RoboCOIN: An Open-Sourced Bimanual Robotic Data COllection for INtegrated Manipulation**|Unconfirmed|[2511.17441](http://arxiv.org/abs/2511.17441)|null|
-|**2025-11-21**|**METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model**|Unconfirmed|[2511.17366](http://arxiv.org/abs/2511.17366)|null|
-|**2025-11-20**|**Dexterity from Smart Lenses: Multi-Fingered Robot Manipulation with In-the-Wild Human Demonstrations**|Unconfirmed|[2511.16661](http://arxiv.org/abs/2511.16661)|null|
-|**2025-11-20**|**InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy**|Unconfirmed|[2511.16651](http://arxiv.org/abs/2511.16651)|null|
-|**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
-|**2025-11-18**|**Toward Robust and Harmonious Adaptation for Cross-modal Retrieval**|Unconfirmed|[2511.14416](http://arxiv.org/abs/2511.14416)|null|
-|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|Unconfirmed|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
 
 </div>
 
-<p class="page-summary">共 734 篇 · 第 11 / 15 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 747 篇 · 第 11 / 15 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

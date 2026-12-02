@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 116 / 128 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 116 / 128 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-115.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-11**|**Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval**|Unconfirmed|[2506.10202](http://arxiv.org/abs/2506.10202)|null|
+|**2025-06-11**|**Improving Personalized Search with Regularized Low-Rank Parameter Updates**|Unconfirmed|[2506.10182](http://arxiv.org/abs/2506.10182)|**[link](http://github.com/adobe-research/polar-vl)**|
+|**2025-06-11**|**A Navigation Framework Utilizing Vision-Language Models**|Unconfirmed|[2506.10172](http://arxiv.org/abs/2506.10172)|null|
+|**2025-06-11**|**One Patient, Many Contexts: Scaling Medical AI Through Contextual Intelligence**|Unconfirmed|[2506.10157](http://arxiv.org/abs/2506.10157)|null|
+|**2025-06-11**|**ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual Perception in VLMs**|Unconfirmed|[2506.10128](http://arxiv.org/abs/2506.10128)|null|
+|**2025-06-11**|**Test-Time Adaptation for Generalizable Task Progress Estimation**|Unconfirmed|[2506.10085](http://arxiv.org/abs/2506.10085)|null|
+|**2025-06-11**|**Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing**|Unconfirmed|[2506.09965](http://arxiv.org/abs/2506.09965)|**[link](https://github.com/antresearchnlp/vilasr)**|
+|**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|Unconfirmed|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
+|**2025-06-11**|**3D-Aware Vision-Language Models Fine-Tuning with Geometric Distillation**|Unconfirmed|[2506.09883](http://arxiv.org/abs/2506.09883)|**[link](https://github.com/kaist-cvml/3d-vlm-gd)**|
+|**2025-06-11**|**Adding simple structure at inference improves Vision-Language Compositionality**|Unconfirmed|[2506.09691](http://arxiv.org/abs/2506.09691)|**[link](https://github.com/imirandam/structure-inference-compositionality)**|
+|**2025-06-11**|**FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models**|Unconfirmed|[2506.09638](http://arxiv.org/abs/2506.09638)|null|
+|**2025-06-11**|**Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs**|Unconfirmed|[2506.09522](http://arxiv.org/abs/2506.09522)|**[link](https://github.com/bscho333/ReVisiT)**|
+|**2025-06-11**|**Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning**|Unconfirmed|[2506.09473](http://arxiv.org/abs/2506.09473)|null|
+|**2025-06-11**|**TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision**|Unconfirmed|[2506.09445](http://arxiv.org/abs/2506.09445)|null|
+|**2025-06-11**|**DAVSP: Safety Alignment for Large Vision-Language Models via Deep Aligned Visual Safety Prompt**|Unconfirmed|[2506.09353](http://arxiv.org/abs/2506.09353)|**[link](https://github.com/zhangyitonggg/DAVSP)**|
+|**2025-06-10**|**UAD: Unsupervised Affordance Distillation for Generalization in Robotic Manipulation**|Unconfirmed|[2506.09284](http://arxiv.org/abs/2506.09284)|null|
+|**2025-06-10**|**MultiNet: An Open-Source Software Toolkit \& Benchmark Suite for the Evaluation and Adaptation of Multimodal Action Models**|Unconfirmed|[2506.09172](http://arxiv.org/abs/2506.09172)|null|
+|**2025-06-10**|**VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning**|Unconfirmed|[2506.09049](http://arxiv.org/abs/2506.09049)|**[link](https://faceong.github.io/VIKI-R/)**|
+|**2025-06-11**|**Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs**|Unconfirmed|[2506.09047](http://arxiv.org/abs/2506.09047)|null|
+|**2025-06-10**|**Autoregressive Semantic Visual Reconstruction Helps VLMs Understand Better**|Unconfirmed|[2506.09040](http://arxiv.org/abs/2506.09040)|**[link](https://github.com/AlenjandroWang/ASVR)**|
+|**2025-06-10**|**Efficient Medical Vision-Language Alignment Through Adapting Masked Vision Models**|Unconfirmed|[2506.08990](http://arxiv.org/abs/2506.08990)|**[link](https://github.com/DopamineLcy/ALTA)**|
 |**2025-06-10**|**Socratic-MCTS: Test-Time Visual Reasoning by Asking the Right Questions**|Unconfirmed|[2506.08927](http://arxiv.org/abs/2506.08927)|null|
 |**2025-06-12**|**Video-CoT: A Comprehensive Dataset for Spatiotemporal Understanding of Videos Based on Chain-of-Thought**|Unconfirmed|[2506.08817](http://arxiv.org/abs/2506.08817)|null|
 |**2025-06-10**|**Multimodal Representation Alignment for Cross-modal Information Retrieval**|Unconfirmed|[2506.08774](http://arxiv.org/abs/2506.08774)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-09**|**Event-Priori-Based Vision-Language Model for Efficient Visual Understanding**|Unconfirmed|[2506.07627](http://arxiv.org/abs/2506.07627)|null|
 |**2025-06-10**|**SAFEFLOW: A Principled Protocol for Trustworthy and Transactional Autonomous Agent Systems**|Unconfirmed|[2506.07564](http://arxiv.org/abs/2506.07564)|null|
 |**2025-06-10**|**GTR-CoT: Graph Traversal as Visual Chain of Thought for Molecular Structure Recognition**|Unconfirmed|[2506.07553](http://arxiv.org/abs/2506.07553)|null|
-|**2025-06-09**|**Taking Flight with Dialogue: Enabling Natural Language Control for PX4-based Drone Agent**|Unconfirmed|[2506.07509](http://arxiv.org/abs/2506.07509)|**[link](https://github.com/limshoonkit/ros2-agent-ws)**|
-|**2025-06-09**|**CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization**|Unconfirmed|[2506.07484](http://arxiv.org/abs/2506.07484)|**[link](https://github.com/url-kaist/CoCoA-Mix)**|
-|**2025-06-09**|**LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments**|Unconfirmed|[2506.07416](http://arxiv.org/abs/2506.07416)|null|
-|**2025-06-09**|**MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems**|Unconfirmed|[2506.07399](http://arxiv.org/abs/2506.07399)|null|
-|**2025-06-06**|**CoMemo: LVLMs Need Image Context with Image Memory**|Unconfirmed|[2506.06279](http://arxiv.org/abs/2506.06279)|null|
-|**2025-06-06**|**Movie Facts and Fibs (MF $^2$ ): A Benchmark for Long Movie Understanding**|Unconfirmed|[2506.06275](http://arxiv.org/abs/2506.06275)|null|
-|**2025-06-06**|**Challenging Vision-Language Models with Surgical Data: A New Dataset and Broad Benchmarking Study**|Unconfirmed|[2506.06232](http://arxiv.org/abs/2506.06232)|null|
-|**2025-06-06**|**GenIR: Generative Visual Feedback for Mental Image Retrieval**|Unconfirmed|[2506.06220](http://arxiv.org/abs/2506.06220)|null|
-|**2025-06-06**|**WisWheat: A Three-Tiered Vision-Language Dataset for Wheat Management**|Unconfirmed|[2506.06084](http://arxiv.org/abs/2506.06084)|null|
-|**2025-06-06**|**Full Conformal Adaptation of Medical Vision-Language Models**|Unconfirmed|[2506.06076](http://arxiv.org/abs/2506.06076)|**[link](https://github.com/jusiro/FCA)**|
-|**2025-06-06**|**BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning**|Unconfirmed|[2506.06072](http://arxiv.org/abs/2506.06072)|null|
-|**2025-06-06**|**MCA-Bench: A Multimodal Benchmark for Evaluating CAPTCHA Robustness Against VLM-based Attacks**|Unconfirmed|[2506.05982](http://arxiv.org/abs/2506.05982)|null|
-|**2025-06-06**|**Do Large Vision-Language Models Distinguish between the Actual and Apparent Features of Illusions?**|Unconfirmed|[2506.05765](http://arxiv.org/abs/2506.05765)|**[link](https://github.com/ynklab/FILM)**|
-|**2025-06-06**|**MoralCLIP: Contrastive Alignment of Vision-and-Language Representations with Moral Foundations Theory**|Unconfirmed|[2506.05696](http://arxiv.org/abs/2506.05696)|null|
-|**2025-06-05**|**MORSE-500: A Programmatically Controllable Video Benchmark to Stress-Test Multimodal Reasoning**|Unconfirmed|[2506.05523](http://arxiv.org/abs/2506.05523)|null|
-|**2025-06-05**|**Degradation-Aware Image Enhancement via Vision-Language Classification**|Unconfirmed|[2506.05450](http://arxiv.org/abs/2506.05450)|null|
-|**2025-06-09**|**Coordinated Robustness Evaluation Framework for Vision-Language Models**|Unconfirmed|[2506.05429](http://arxiv.org/abs/2506.05429)|null|
-|**2025-06-06**|**Does Your 3D Encoder Really Work? When Pretrain-SFT from 2D VLMs Meets 3D VLMs**|Unconfirmed|[2506.05318](http://arxiv.org/abs/2506.05318)|null|
-|**2025-06-05**|**MonkeyOCR: Document Parsing with a Structure-Recognition-Relation Triplet Paradigm**|Unconfirmed|[2506.05218](http://arxiv.org/abs/2506.05218)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
-|**2025-06-05**|**Quantifying Cross-Modality Memorization in Vision-Language Models**|Unconfirmed|[2506.05198](http://arxiv.org/abs/2506.05198)|null|
-|**2025-06-05**|**CIVET: Systematic Evaluation of Understanding in VLMs**|Unconfirmed|[2506.05146](http://arxiv.org/abs/2506.05146)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 116 / 128 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 116 / 128 页 · 显示 5751–5800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-115.html" rel="prev">上一页</a>

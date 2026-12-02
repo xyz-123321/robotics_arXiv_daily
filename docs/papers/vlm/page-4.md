@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
+|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|Unconfirmed|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
+|**2026-11-19**|**TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?**|Unconfirmed|[2611.26883](https://arxiv.org/abs/2611.26883)|null|
+|**2026-11-19**|**3D Open-Vocabulary Detection via Visual Alignment and Generative Captions**|Unconfirmed|[2611.26842](https://arxiv.org/abs/2611.26842)|null|
+|**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|Unconfirmed|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
+|**2026-11-19**|**Probing the "Conscious" Mind: Selective Access and Global Workspace in Vision-Language Models**|Unconfirmed|[2611.26590](http://arxiv.org/abs/2611.26590)|null|
+|**2026-11-19**|**ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents**|Unconfirmed|[2611.26519](https://arxiv.org/abs/2611.26519)|null|
+|**2026-11-19**|**ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain**|Unconfirmed|[2611.26414](http://arxiv.org/abs/2611.26414)|null|
+|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|Unconfirmed|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
+|**2026-11-19**|**ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning**|Unconfirmed|[2611.26318](http://arxiv.org/abs/2611.26318)|null|
+|**2026-11-19**|**SKILL.PNG: Learning Agent Skills in Pixel Space**|Unconfirmed|[2611.26296](http://arxiv.org/abs/2611.26296)|**[link](https://github.com/omseeth/skill.png)**|
+|**2026-11-19**|**Learning to Think with Images Faithfully via Adaptive Data Selection**|Unconfirmed|[2611.26199](http://arxiv.org/abs/2611.26199)|null|
+|**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|Unconfirmed|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
+|**2026-11-19**|**RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration**|Unconfirmed|[2611.26179](http://arxiv.org/abs/2611.26179)|null|
+|**2026-11-19**|**SpatialScout-V2: Can VLM Agents Actively Explore Real-World 3D Scenes and Localize Objects?**|Unconfirmed|[2611.26177](http://arxiv.org/abs/2611.26177)|null|
+|**2026-11-19**|**ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models**|Unconfirmed|[2611.26117](http://arxiv.org/abs/2611.26117)|null|
+|**2026-11-19**|**HiUni: Harmonizing Understanding and Generation in Shared Visual Space**|Unconfirmed|[2611.26107](http://arxiv.org/abs/2611.26107)|null|
+|**2026-11-19**|**SEOYUN: Refusal-Inducing Exam Documents for AI-Glasses Pipelines**|Unconfirmed|[2611.26033](http://arxiv.org/abs/2611.26033)|null|
+|**2026-11-19**|**Policy Improvement-Guided Replay for Continual Reinforcement Learning**|Unconfirmed|[2611.25989](http://arxiv.org/abs/2611.25989)|null|
+|**2026-11-19**|**SpatialMem: Building Quantitative Spatial Reasoning Agents with Hierarchical Memory**|Unconfirmed|[2611.25925](http://arxiv.org/abs/2611.25925)|null|
+|**2026-11-19**|**EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents**|Unconfirmed|[2611.25889](http://arxiv.org/abs/2611.25889)|null|
 |**2026-11-19**|**Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding**|Unconfirmed|[2611.25868](http://arxiv.org/abs/2611.25868)|null|
 |**2026-11-19**|**From Sequence to Space: Explicit Spatial Belief with Vision-Language Distillation for Active Geo-Localization**|Unconfirmed|[2611.25866](https://arxiv.org/abs/2611.25866)|null|
 |**2026-11-19**|**Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models**|Unconfirmed|[2611.25865](http://arxiv.org/abs/2611.25865)|null|
@@ -63,31 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**Read Together, Answer Apart: How Earlier Questions Help Vision-Language Models Look**|Unconfirmed|[2611.24785](http://arxiv.org/abs/2611.24785)|null|
 |**2026-11-18**|**Jeveration: System One Models Now Generate**|Unconfirmed|[2611.24738](http://arxiv.org/abs/2611.24738)|**[link](https://github.com/Carol-lyh/Jeveration)**|
 |**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Unconfirmed|[2611.24643](http://arxiv.org/abs/2611.24643)|null|
-|**2026-11-18**|**EgoJev: Finding Evidence in Egocentric Video by Reading VLM Decisions**|Unconfirmed|[2611.24616](http://arxiv.org/abs/2611.24616)|null|
-|**2026-11-18**|**Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models**|Unconfirmed|[2611.24327](https://arxiv.org/abs/2611.24327)|null|
-|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|Unconfirmed|[2611.24182](https://arxiv.org/abs/2611.24182)|**[link](https://derek0907.github.io/ART/)**|
-|**2026-11-18**|**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**|Unconfirmed|[2611.24146](https://arxiv.org/abs/2611.24146)|null|
-|**2026-11-18**|**Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?**|Unconfirmed|[2611.24076](https://arxiv.org/abs/2611.24076)|**[link](https://openreview.net/forum?id=b7wZqqQzON)**|
-|**2026-11-18**|**GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation**|Unconfirmed|[2611.23926](https://arxiv.org/abs/2611.23926)|null|
-|**2026-11-18**|**CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents**|Unconfirmed|[2611.23803](https://arxiv.org/abs/2611.23803)|**[link](https://github.com/jhz1192/CoT-WAM.git)**|
-|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Unconfirmed|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
-|**2026-11-17**|**Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models**|Unconfirmed|[2611.23228](https://arxiv.org/abs/2611.23228)|null|
-|**2026-11-17**|**VLM-guided Grounding Expert for Generalised Referring Expression Comprehension**|Unconfirmed|[2611.22625](https://arxiv.org/abs/2611.22625)|null|
-|**2026-11-17**|**CueClash: Frontier Vision-Language Models Judge 3-D Relations Close to the Picture Plane**|Unconfirmed|[2611.22180](https://arxiv.org/abs/2611.22180)|null|
-|**2026-11-17**|**ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space**|Unconfirmed|[2611.22077](https://arxiv.org/abs/2611.22077)|null|
-|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|Unconfirmed|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
-|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Unconfirmed|[2611.21607](https://arxiv.org/abs/2611.21607)|null|
-|**2026-11-16**|**How VLMs Plan What's Next**|Unconfirmed|[2611.21600](http://arxiv.org/abs/2611.21600)|null|
-|**2026-11-16**|**Wildfire-SSR: Geolocation-Aware Multimodal Fusion for Structure-Level Wildfire Risk Assessment**|Unconfirmed|[2611.21563](http://arxiv.org/abs/2611.21563)|null|
-|**2026-11-16**|**BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents**|Unconfirmed|[2611.21553](http://arxiv.org/abs/2611.21553)|null|
-|**2026-11-16**|**Seen but Unsaid: Locating and Repairing Cross-Image Comparison in Vision-Language Models**|Unconfirmed|[2611.21539](http://arxiv.org/abs/2611.21539)|null|
-|**2026-11-16**|**[CLS] and [EOS] Tokens are not Enough for CLIP-based Class-Incremental Learning**|Unconfirmed|[2611.21440](http://arxiv.org/abs/2611.21440)|**[link](https://github.com/LAMDA-CL/PACE)**|
-|**2026-11-16**|**Syllable- and Word-Level Evaluation of Tibetan OCR**|Unconfirmed|[2611.21303](http://arxiv.org/abs/2611.21303)|null|
-|**2026-11-16**|**AnachroBench: Evaluating Historical Consistency in Large Vision-Language Models**|Unconfirmed|[2611.21292](http://arxiv.org/abs/2611.21292)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

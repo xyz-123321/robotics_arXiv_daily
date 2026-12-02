@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 220 篇 · 第 3 / 5 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 238 篇 · 第 3 / 5 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -31,6 +31,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Unconfirmed|[2611.30777](https://arxiv.org/abs/2611.30777)|**[link](https://miraymen.github.io/avataranyone)**|
+|**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Unconfirmed|[2611.30179](https://arxiv.org/abs/2611.30179)|null|
+|**2026-11-23**|**RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?**|Unconfirmed|[2611.30047](https://arxiv.org/abs/2611.30047)|**[link](https://robolivemem.github.io/)**|
+|**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|Unconfirmed|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
+|**2026-11-23**|**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**|Unconfirmed|[2611.29912](https://arxiv.org/abs/2611.29912)|**[link](https://zju3dv.github.io/SuperNav-1.5/)**|
+|**2026-11-23**|**Active sensing as control over sensory acquisition**|Unconfirmed|[2611.29886](https://arxiv.org/abs/2611.29886)|null|
+|**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|Unconfirmed|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
+|**2026-11-22**|**InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning**|Unconfirmed|[2611.29230](https://arxiv.org/abs/2611.29230)|null|
+|**2026-11-21**|**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**|Unconfirmed|[2611.28756](https://arxiv.org/abs/2611.28756)|**[link](https://ceteris11.github.io/PSC-Gen/)**|
+|**2026-11-21**|**WorldWeave: Rethinking Embodied Navigation through Cross-Task World Modeling**|Unconfirmed|[2611.28553](https://arxiv.org/abs/2611.28553)|null|
+|**2026-11-20**|**EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection**|Unconfirmed|[2611.27797](https://arxiv.org/abs/2611.27797)|null|
+|**2026-11-20**|**Learning When to Ask: Advisor-Aware Post-Training for SLM Agents**|Unconfirmed|[2611.27443](https://arxiv.org/abs/2611.27443)|null|
+|**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
+|**2026-11-20**|**$γ$ -Scape: An Agent-Centric World for Mobile Embodied Intelligence**|Unconfirmed|[2611.27306](https://arxiv.org/abs/2611.27306)|null|
+|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|Unconfirmed|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
+|**2026-11-20**|**Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation**|Unconfirmed|[2611.27166](https://arxiv.org/abs/2611.27166)|**[link](https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X)**|
+|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|Unconfirmed|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
+|**2026-11-19**|**ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents**|Unconfirmed|[2611.26519](https://arxiv.org/abs/2611.26519)|null|
 |**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|Unconfirmed|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
 |**2026-11-19**|**Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation**|Unconfirmed|[2611.26341](https://arxiv.org/abs/2611.26341)|null|
 |**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|Unconfirmed|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
@@ -63,28 +81,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|Unconfirmed|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
 |**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Unconfirmed|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
 |**2026-11-12**|**XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction**|Unconfirmed|[2611.17160](https://arxiv.org/abs/2611.17160)|null|
-|**2026-11-12**|**ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience**|Unconfirmed|[2611.16872](https://arxiv.org/abs/2611.16872)|null|
-|**2026-11-12**|**AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents**|Unconfirmed|[2611.16590](https://arxiv.org/abs/2611.16590)|**[link](https://github.com/flyingView/AstroMemBench-v1)**|
-|**2026-11-12**|**HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse**|Unconfirmed|[2611.16487](https://arxiv.org/abs/2611.16487)|null|
-|**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|Unconfirmed|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
-|**2026-11-12**|**BWM-Forge: Agentic World Programming for Embodied Intelligence**|Unconfirmed|[2611.16221](https://arxiv.org/abs/2611.16221)|null|
-|**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|Unconfirmed|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
-|**2026-11-11**|**What World Model Does Active Object Search Need? A Study under Imperfect Detection**|Unconfirmed|[2611.15689](https://arxiv.org/abs/2611.15689)|**[link](https://github.com/gokyeongryeol/BAMOS)**|
-|**2026-11-11**|**IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision**|Unconfirmed|[2611.15429](https://arxiv.org/abs/2611.15429)|null|
-|**2026-11-10**|**LEASH: Stay Safe in Agentic Robotics**|Unconfirmed|[2611.14115](https://arxiv.org/abs/2611.14115)|null|
-|**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
-|**2026-11-10**|**Softness is something you also need! Why compliance helps control: information metrics of a passive walker with compliant ankle**|Unconfirmed|[2611.13779](https://arxiv.org/abs/2611.13779)|null|
-|**2026-11-09**|**PneuGen: Task-Driven Agentic Co-Design of Soft Pneumatic Robots**|Unconfirmed|[2611.13344](https://arxiv.org/abs/2611.13344)|null|
-|**2026-11-09**|**ASPIRE: An Agentic System-Identification Platform for Iterative Reasoning and Exploration**|Unconfirmed|[2611.13114](https://arxiv.org/abs/2611.13114)|null|
-|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
-|**2026-11-07**|**Embodied Science Agents: Making Embodied Experimental Design Learnable**|Unconfirmed|[2611.12958](https://arxiv.org/abs/2611.12958)|null|
-|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Unconfirmed|[2611.12885](https://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)**|
-|**2026-11-09**|**WanderBench: Can World Models Explore Dynamic Worlds from Video?**|Unconfirmed|[2611.12557](https://arxiv.org/abs/2611.12557)|null|
-|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
 
 </div>
 
-<p class="page-summary">共 220 篇 · 第 3 / 5 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 238 篇 · 第 3 / 5 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 5 / 128 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 5 / 128 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**EgoJev: Finding Evidence in Egocentric Video by Reading VLM Decisions**|Unconfirmed|[2611.24616](http://arxiv.org/abs/2611.24616)|null|
+|**2026-11-18**|**Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models**|Unconfirmed|[2611.24327](https://arxiv.org/abs/2611.24327)|null|
+|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|Unconfirmed|[2611.24182](https://arxiv.org/abs/2611.24182)|**[link](https://derek0907.github.io/ART/)**|
+|**2026-11-18**|**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**|Unconfirmed|[2611.24146](https://arxiv.org/abs/2611.24146)|null|
+|**2026-11-18**|**Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?**|Unconfirmed|[2611.24076](https://arxiv.org/abs/2611.24076)|**[link](https://openreview.net/forum?id=b7wZqqQzON)**|
+|**2026-11-18**|**GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation**|Unconfirmed|[2611.23926](https://arxiv.org/abs/2611.23926)|null|
+|**2026-11-18**|**CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents**|Unconfirmed|[2611.23803](https://arxiv.org/abs/2611.23803)|**[link](https://github.com/jhz1192/CoT-WAM.git)**|
+|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Unconfirmed|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
+|**2026-11-17**|**Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models**|Unconfirmed|[2611.23228](https://arxiv.org/abs/2611.23228)|null|
+|**2026-11-17**|**VLM-guided Grounding Expert for Generalised Referring Expression Comprehension**|Unconfirmed|[2611.22625](https://arxiv.org/abs/2611.22625)|null|
+|**2026-11-17**|**CueClash: Frontier Vision-Language Models Judge 3-D Relations Close to the Picture Plane**|Unconfirmed|[2611.22180](https://arxiv.org/abs/2611.22180)|null|
+|**2026-11-17**|**ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space**|Unconfirmed|[2611.22077](https://arxiv.org/abs/2611.22077)|null|
+|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|Unconfirmed|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
+|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Unconfirmed|[2611.21607](https://arxiv.org/abs/2611.21607)|null|
+|**2026-11-16**|**How VLMs Plan What's Next**|Unconfirmed|[2611.21600](http://arxiv.org/abs/2611.21600)|null|
+|**2026-11-16**|**Wildfire-SSR: Geolocation-Aware Multimodal Fusion for Structure-Level Wildfire Risk Assessment**|Unconfirmed|[2611.21563](http://arxiv.org/abs/2611.21563)|null|
+|**2026-11-16**|**BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents**|Unconfirmed|[2611.21553](http://arxiv.org/abs/2611.21553)|null|
+|**2026-11-16**|**Seen but Unsaid: Locating and Repairing Cross-Image Comparison in Vision-Language Models**|Unconfirmed|[2611.21539](http://arxiv.org/abs/2611.21539)|null|
+|**2026-11-16**|**[CLS] and [EOS] Tokens are not Enough for CLIP-based Class-Incremental Learning**|Unconfirmed|[2611.21440](http://arxiv.org/abs/2611.21440)|**[link](https://github.com/LAMDA-CL/PACE)**|
+|**2026-11-16**|**Syllable- and Word-Level Evaluation of Tibetan OCR**|Unconfirmed|[2611.21303](http://arxiv.org/abs/2611.21303)|null|
+|**2026-11-16**|**AnachroBench: Evaluating Historical Consistency in Large Vision-Language Models**|Unconfirmed|[2611.21292](http://arxiv.org/abs/2611.21292)|null|
 |**2026-11-16**|**ThinkWAM: Rethinking Latent Futures for Action Refinement**|Unconfirmed|[2611.21258](https://arxiv.org/abs/2611.21258)|**[link](https://thinkwam-project.github.io/)**|
 |**2026-11-16**|**How to Explain your Unexplainable Video Anomaly Detector**|Unconfirmed|[2611.21131](http://arxiv.org/abs/2611.21131)|null|
 |**2026-11-16**|**CivilBench: Benchmarking Vision-Language Models for Multimodal Information Integration in Civil Engineering**|Unconfirmed|[2611.21105](http://arxiv.org/abs/2611.21105)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents**|Unconfirmed|[2611.16744](http://arxiv.org/abs/2611.16744)|null|
 |**2026-11-12**|**NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning**|Unconfirmed|[2611.16671](https://arxiv.org/abs/2611.16671)|**[link](https://github.com/Xincheng-Tan/NSDL)**|
 |**2026-11-12**|**Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models**|Unconfirmed|[2611.16628](http://arxiv.org/abs/2611.16628)|null|
-|**2026-11-12**|**Do the Details Help the Whole? One-Way Transfer from Person Actions to Group Intent in VLMs on JRDB-Social**|Unconfirmed|[2611.16581](http://arxiv.org/abs/2611.16581)|null|
-|**2026-11-12**|**Can an LVLM Perceive Event Boundaries Like a Human?**|Unconfirmed|[2611.16452](http://arxiv.org/abs/2611.16452)|null|
-|**2026-11-12**|**I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History**|Unconfirmed|[2611.16419](https://arxiv.org/abs/2611.16419)|**[link](https://see-want.github.io/)**|
-|**2026-11-12**|**RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing**|Unconfirmed|[2611.16413](http://arxiv.org/abs/2611.16413)|**[link](https://github.com/Xldln/RICapBench)**|
-|**2026-11-12**|**Gravity and Flight: Learning to Navigate Fine-Grained Remote Sensing Scenes**|Unconfirmed|[2611.16408](http://arxiv.org/abs/2611.16408)|**[link](https://github.com/Z0ngL1ng/Gravity-and-Flight)**|
-|**2026-11-12**|**TransXplainRRG: A Radiologist-Evaluated LVLM for Chest Radiograph Report Generation**|Unconfirmed|[2611.16393](http://arxiv.org/abs/2611.16393)|null|
-|**2026-11-12**|**Description-Guided CLIP Adaptation with Local Evidence Calibration for Few-Shot Plant Disease Recognition**|Unconfirmed|[2611.16373](http://arxiv.org/abs/2611.16373)|null|
-|**2026-11-12**|**DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models**|Unconfirmed|[2611.16345](http://arxiv.org/abs/2611.16345)|null|
-|**2026-11-11**|**Pothole Risk Assessment with Geometrically Grounded Vision Language Models**|Unconfirmed|[2611.16061](http://arxiv.org/abs/2611.16061)|**[link](https://github.com/malekaburaddaha/Pothole_Assessment_Pipeline)**|
-|**2026-11-11**|**Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery**|Unconfirmed|[2611.16000](http://arxiv.org/abs/2611.16000)|**[link](https://github.com/ShreelekhaR/predicting-the-needle)**|
-|**2026-11-11**|**COMBS: Concealed Object Multi-modal Bayesian Search**|Unconfirmed|[2611.15964](https://arxiv.org/abs/2611.15964)|null|
-|**2026-11-11**|**Prior-as-Skill: Remember Outside and Read Inside with On-Policy Self-Distillation for Self-Evolving VLM Agents**|Unconfirmed|[2611.15766](http://arxiv.org/abs/2611.15766)|null|
-|**2026-11-11**|**How Far Can Frozen Vision-Language Models Go on Event Data? A Training-Free Study on EventBench**|Unconfirmed|[2611.15756](http://arxiv.org/abs/2611.15756)|null|
-|**2026-11-11**|**SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol**|Unconfirmed|[2611.15680](http://arxiv.org/abs/2611.15680)|null|
-|**2026-11-11**|**TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models**|Unconfirmed|[2611.15569](http://arxiv.org/abs/2611.15569)|**[link](https://github.com/AK-DREAM/TraceKV)**|
-|**2026-11-11**|**ActionCodec2: A Streaming Action Tokenizer**|Unconfirmed|[2611.15490](https://arxiv.org/abs/2611.15490)|null|
-|**2026-11-11**|**Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments**|Unconfirmed|[2611.15093](https://arxiv.org/abs/2611.15093)|null|
-|**2026-11-10**|**C $^2$ -Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference**|Unconfirmed|[2611.14469](http://arxiv.org/abs/2611.14469)|null|
-|**2026-11-10**|**Metric-Aligned Group Relative Policy Optimization for Explainable Deepfake Detection**|Unconfirmed|[2611.14436](http://arxiv.org/abs/2611.14436)|null|
-|**2026-11-10**|**Sckwoky at SHROOM-Visions: Character-Level Hallucination-Span Detection in Image-Conditioned VLMs via Dual-Prompted LoRA Decoders**|Unconfirmed|[2611.14100](http://arxiv.org/abs/2611.14100)|null|
-|**2026-11-10**|**ZoomGain: Mining Global-to-Zoom Perception Gaps for Fine-Grained Visual Supervision**|Unconfirmed|[2611.14076](http://arxiv.org/abs/2611.14076)|**[link](https://github.com/inclusionAI/ZoomGain)**|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 5 / 128 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 5 / 128 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

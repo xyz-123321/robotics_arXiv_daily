@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 734 篇 · 第 13 / 15 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 747 篇 · 第 13 / 15 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -33,6 +33,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-09**|**DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation via Joint-Wise Neural Dynamics Model**|Unconfirmed|[2510.08556](http://arxiv.org/abs/2510.08556)|**[link](https://meowuu7.github.io/DexNDM/)**|
+|**2025-10-09**|**DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos**|Unconfirmed|[2510.08475](http://arxiv.org/abs/2510.08475)|**[link](https://embodiedai-ntu.github.io/dexman/index.html)**|
+|**2025-10-08**|**AVO: Amortized Value Optimization for Contact Mode Switching in Multi-Finger Manipulation**|Unconfirmed|[2510.07548](http://arxiv.org/abs/2510.07548)|null|
+|**2025-10-07**|**Cross-Embodiment Dexterous Hand Articulation Generation via Morphology-Aware Learning**|Unconfirmed|[2510.06068](http://arxiv.org/abs/2510.06068)|null|
+|**2025-10-06**|**A multi-modal tactile fingertip design for robotic hands to enhance dexterous manipulation**|Unconfirmed|[2510.05382](http://arxiv.org/abs/2510.05382)|null|
+|**2025-10-01**|**ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm**|Unconfirmed|[2509.26236](http://arxiv.org/abs/2509.26236)|null|
+|**2025-09-28**|**DexFlyWheel: A Scalable and Self-improving Data Generation Framework for Dexterous Manipulation**|Unconfirmed|[2509.23829](http://arxiv.org/abs/2509.23829)|null|
+|**2025-09-26**|**DemoGrasp: Universal Dexterous Grasping from a Single Demonstration**|Unconfirmed|[2509.22149](http://arxiv.org/abs/2509.22149)|null|
+|**2025-09-25**|**Residual Off-Policy RL for Finetuning Behavior Cloning Policies**|Unconfirmed|[2509.19301](http://arxiv.org/abs/2509.19301)|**[link](https://residual-offpolicy-rl.github.io)**|
+|**2025-09-23**|**Lang2Morph: Language-Driven Morphological Design of Robotic Hands**|Unconfirmed|[2509.18937](http://arxiv.org/abs/2509.18937)|null|
+|**2025-10-07**|**Learning Geometry-Aware Nonprehensile Pushing and Pulling with Dexterous Hands**|Unconfirmed|[2509.18455](http://arxiv.org/abs/2509.18455)|null|
+|**2025-09-23**|**Learning Dexterous Manipulation with Quantized Hand State**|Unconfirmed|[2509.17450](http://arxiv.org/abs/2509.17450)|null|
+|**2025-09-18**|**A Novel Task-Driven Diffusion-Based Policy with Affordance Learning for Generalizable Manipulation of Articulated Objects**|Unconfirmed|[2509.14939](http://arxiv.org/abs/2509.14939)|null|
 |**2025-09-18**|**Learning to Pick: A Visuomotor Policy for Clustered Strawberry Picking**|Unconfirmed|[2509.14530](http://arxiv.org/abs/2509.14530)|null|
 |**2025-09-17**|**LeVR: A Modular VR Teleoperation Framework for Imitation Learning in Dexterous Manipulation**|Unconfirmed|[2509.14349](http://arxiv.org/abs/2509.14349)|null|
 |**2025-09-16**|**\textsc{Gen2Real}: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video**|Unconfirmed|[2509.14178](http://arxiv.org/abs/2509.14178)|null|
@@ -70,23 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-03**|**DexVLG: Dexterous Vision-Language-Grasp Model at Scale**|Unconfirmed|[2507.02747](http://arxiv.org/abs/2507.02747)|null|
 |**2025-07-03**|**TypeTele: Releasing Dexterity in Teleoperation by Dexterous Manipulation Types**|Unconfirmed|[2507.01857](http://arxiv.org/abs/2507.01857)|**[link](https://isee-laboratory.github.io/TypeTele)**|
 |**2025-07-01**|**HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning**|Unconfirmed|[2507.00833](http://arxiv.org/abs/2507.00833)|**[link](https://openhumanoidgen.github.io)**|
-|**2025-06-26**|**Lightweight Fingernail Haptic Device: Unobstructed Fingerpad Force and Vibration Feedback for Enhanced Virtual Dexterous Manipulation**|Unconfirmed|[2506.21417](http://arxiv.org/abs/2506.21417)|null|
-|**2025-06-24**|**Scaffolding Dexterous Manipulation with Vision-Language Models**|Unconfirmed|[2506.19212](http://arxiv.org/abs/2506.19212)|null|
-|**2025-06-24**|**The MOTIF Hand: A Robotic Hand for Multimodal Observations with Thermal, Inertial, and Force Sensors**|Unconfirmed|[2506.19201](http://arxiv.org/abs/2506.19201)|null|
-|**2025-06-21**|**VLA-OS: Structuring and Dissecting Planning Representations and Paradigms in Vision-Language-Action Models**|Unconfirmed|[2506.17561](http://arxiv.org/abs/2506.17561)|null|
-|**2025-06-20**|**Dex1B: Learning with 1B Demonstrations for Dexterous Manipulation**|Unconfirmed|[2506.17198](http://arxiv.org/abs/2506.17198)|**[link](https://jianglongye.com/dex1b)**|
-|**2025-06-19**|**ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation**|Unconfirmed|[2506.15953](http://arxiv.org/abs/2506.15953)|null|
-|**2025-06-17**|**Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation**|Unconfirmed|[2506.14754](http://arxiv.org/abs/2506.14754)|null|
-|**2025-06-16**|**CEED-VLA: Consistency Vision-Language-Action Model with Early-Exit Decoding**|Unconfirmed|[2506.13725](http://arxiv.org/abs/2506.13725)|null|
-|**2025-06-13**|**ViTaSCOPE: Visuo-tactile Implicit Representation for In-hand Pose and Extrinsic Contact Estimation**|Unconfirmed|[2506.12239](http://arxiv.org/abs/2506.12239)|**[link](https://jayjunlee.github.io/vitascope/)**|
-|**2025-06-13**|**ExoStart: Efficient learning for dexterous manipulation with sensorized exoskeleton demonstrations**|Unconfirmed|[2506.11775](http://arxiv.org/abs/2506.11775)|null|
-|**2025-06-30**|**Adaptive event-triggered robust tracking control of soft robots**|Unconfirmed|[2506.09523](http://arxiv.org/abs/2506.09523)|null|
-|**2025-06-11**|**Analyzing Key Objectives in Human-to-Robot Retargeting for Dexterous Manipulation**|Unconfirmed|[2506.09384](http://arxiv.org/abs/2506.09384)|null|
-|**2025-06-09**|**TensorTouch: Calibration of Tactile Sensors for High Resolution Stress Tensor and Deformation for Dexterous Manipulation**|Unconfirmed|[2506.08291](http://arxiv.org/abs/2506.08291)|null|
 
 </div>
 
-<p class="page-summary">共 734 篇 · 第 13 / 15 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 747 篇 · 第 13 / 15 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

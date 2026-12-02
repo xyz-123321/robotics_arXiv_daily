@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 21 / 128 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 21 / 128 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-08**|**VANTAGE-Bench: Evaluating the Infrastructure AI Gap in Vision-Language Models**|Unconfirmed|[2609.09396](http://arxiv.org/abs/2609.09396)|**[link](https://vantage-bench.org/)**|
+|**2026-09-08**|**Agentic Web Accessibility Auditing: Authoring and Evaluating Per-Criterion Worker Agents for WCAG**|Unconfirmed|[2609.09379](http://arxiv.org/abs/2609.09379)|null|
+|**2026-09-08**|**Canonical Color as a Lens into Concept Decodability in Vision Encoders and VLMs**|Unconfirmed|[2609.09124](http://arxiv.org/abs/2609.09124)|null|
+|**2026-09-08**|**GoDeep: Annotation-Free Open-Vocabulary 3D Scene Understanding via Language-Space Lifting**|Unconfirmed|[2609.09082](http://arxiv.org/abs/2609.09082)|null|
+|**2026-09-08**|**CASD: Chunk-Aligned Semantic Distillation for Multi-StageRobot Manipulation**|Unconfirmed|[2609.08638](http://arxiv.org/abs/2609.08638)|null|
+|**2026-09-08**|**CLAMP: Constrained Decoding for Vision-Language Embodied Planning**|Unconfirmed|[2609.08602](http://arxiv.org/abs/2609.08602)|null|
+|**2026-09-08**|**Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis**|Unconfirmed|[2609.08583](http://arxiv.org/abs/2609.08583)|null|
+|**2026-09-08**|**STSG-VQA: Evidence-Grounded Temporal Question Answering from Surgical Spatio-Temporal Scene Graphs**|Unconfirmed|[2609.08543](http://arxiv.org/abs/2609.08543)|null|
+|**2026-09-08**|**Safe Task Planning with Long-Term Graph Memory for Embodied Agents**|Unconfirmed|[2609.08444](http://arxiv.org/abs/2609.08444)|null|
+|**2026-09-08**|**Towards Embodied Air-Ground Cooperative Object Search: Benchmark, Dataset and Agentic Method**|Unconfirmed|[2609.08402](http://arxiv.org/abs/2609.08402)|**[link](https://github.com/Yomier/AGOS-Bench)**|
+|**2026-09-08**|**To Adapt or Not to Adapt? Selective Adaptation for Vision-Language Models**|Unconfirmed|[2609.08367](http://arxiv.org/abs/2609.08367)|**[link](https://github.com/sirujiang/selective-adaptation)**|
+|**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|null|
+|**2026-09-08**|**3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints**|Unconfirmed|[2609.08224](http://arxiv.org/abs/2609.08224)|**[link](https://github.com/ziqin-h/3DWay)**|
+|**2026-09-08**|**Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment**|Unconfirmed|[2609.08188](http://arxiv.org/abs/2609.08188)|null|
+|**2026-09-08**|**Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation**|Unconfirmed|[2609.08164](http://arxiv.org/abs/2609.08164)|null|
+|**2026-09-08**|**Observe Before You Alert: Adaptive Driver Alerting with Vision-Language Models**|Unconfirmed|[2609.08130](http://arxiv.org/abs/2609.08130)|null|
+|**2026-09-08**|**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**|Unconfirmed|[2609.08123](http://arxiv.org/abs/2609.08123)|null|
+|**2026-09-07**|**BanglaMemeX: Advancing Cultural Metaphoric Image Interpretation in Bangla with a Multimodal Explainable Dataset**|Unconfirmed|[2609.08029](http://arxiv.org/abs/2609.08029)|null|
+|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|Unconfirmed|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
+|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|Unconfirmed|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
+|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|Unconfirmed|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
 |**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|Unconfirmed|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
 |**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|Unconfirmed|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
 |**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|Unconfirmed|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-04**|**Knowing What Not to Answer: Selective Non-Compliance in Vision-Language Models**|Unconfirmed|[2609.04720](http://arxiv.org/abs/2609.04720)|**[link](https://github.com/mz-kim/KoNA)**|
 |**2026-09-04**|**Latent-Aligned Reasoning for Multimodal Recommendation**|Unconfirmed|[2609.04645](http://arxiv.org/abs/2609.04645)|null|
 |**2026-09-04**|**Open-Set 3D Scene Graphs for Field Robotics: An Outdoor Case Study**|Unconfirmed|[2609.04607](http://arxiv.org/abs/2609.04607)|null|
-|**2026-09-04**|**PetQA: Benchmarking Veterinary Knowledge and Clinical Reasoning**|Unconfirmed|[2609.04598](http://arxiv.org/abs/2609.04598)|null|
-|**2026-09-03**|**VISTA: Dense Multi-Label Classroom Coding with Vision-Language Models**|Unconfirmed|[2609.04550](http://arxiv.org/abs/2609.04550)|**[link](https://github.com/ajfranck/VISTA)**|
-|**2026-09-03**|**AdaptVPR: Route-Aware Hard Positive Generation for Robust Visual Place Recognition**|Unconfirmed|[2609.04369](http://arxiv.org/abs/2609.04369)|**[link](https://github.com/chenshunpeng/AdaptVPR)**|
-|**2026-09-03**|**MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering**|Unconfirmed|[2609.04336](http://arxiv.org/abs/2609.04336)|null|
-|**2026-09-03**|**Principia: Relational Physics Tests for Video Models**|Unconfirmed|[2609.04200](http://arxiv.org/abs/2609.04200)|**[link](https://principiabench.github.io/)**|
-|**2026-09-03**|**IchthyoNoma: Nomenclature and Context Sensitivity of Zero-Shot Biological Vision--Language Models for Bangladeshi Freshwater Fish Recognition**|Unconfirmed|[2609.03985](http://arxiv.org/abs/2609.03985)|null|
-|**2026-09-03**|**WorldReward: Reward Modeling for Camera-Conditioned World Models**|Unconfirmed|[2609.03952](http://arxiv.org/abs/2609.03952)|**[link](https://codegoat24.github.io/WorldReward)**|
-|**2026-09-03**|**When Vision Meets Graphs: A Survey on Graph Reasoning and Learning**|Unconfirmed|[2609.03816](http://arxiv.org/abs/2609.03816)|null|
-|**2026-09-03**|**SVG-Score: Human-Aligned Evaluation of Text-to-SVG Generation**|Unconfirmed|[2609.03806](http://arxiv.org/abs/2609.03806)|null|
-|**2026-09-03**|**A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval**|Unconfirmed|[2609.03788](http://arxiv.org/abs/2609.03788)|null|
-|**2026-09-03**|**Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning**|Unconfirmed|[2609.03729](http://arxiv.org/abs/2609.03729)|null|
-|**2026-09-03**|**MetaStructAtlas: A Grounded 3D Vision-Language Dataset and Benchmark for Functional and Structural Reasoning in Whole-Body PET/CT**|Unconfirmed|[2609.03690](http://arxiv.org/abs/2609.03690)|null|
-|**2026-09-03**|**CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding**|Unconfirmed|[2609.03675](http://arxiv.org/abs/2609.03675)|null|
-|**2026-09-03**|**FailBench: How Reliable are VLMs at Judging Robot Task Success?**|Unconfirmed|[2609.03611](http://arxiv.org/abs/2609.03611)|null|
-|**2026-09-03**|**SafeRI: Recognition and Intervention for Token-Level Safety Intervention in Large Vision Language Models**|Unconfirmed|[2609.03544](http://arxiv.org/abs/2609.03544)|null|
-|**2026-09-03**|**Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models**|Unconfirmed|[2609.03493](http://arxiv.org/abs/2609.03493)|null|
-|**2026-09-03**|**Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations**|Unconfirmed|[2609.03426](http://arxiv.org/abs/2609.03426)|null|
-|**2026-09-03**|**Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data**|Unconfirmed|[2609.03391](http://arxiv.org/abs/2609.03391)|null|
-|**2026-09-03**|**FPCO-Dialog: A Multi-Turn False-Premise Benchmark for Correction and Cooperation in Vision-Language Models**|Unconfirmed|[2609.03331](http://arxiv.org/abs/2609.03331)|**[link](https://github.com/lab-klc/FPCO-Dialog)**|
-|**2026-09-03**|**R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models**|Unconfirmed|[2609.03276](http://arxiv.org/abs/2609.03276)|null|
-|**2026-09-02**|**Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization**|Unconfirmed|[2609.03158](http://arxiv.org/abs/2609.03158)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 21 / 128 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 21 / 128 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

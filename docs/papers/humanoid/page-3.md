@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 890 篇 · 第 3 / 18 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 909 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -25,7 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-18.html">18</a>
+<a href="./page-19.html">19</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +33,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|Unconfirmed|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|Unconfirmed|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
+|**2026-11-18**|**Render the Robot, Generate the World: One Video World Model Across Embodiments**|Unconfirmed|[2611.24925](https://arxiv.org/abs/2611.24925)|**[link](https://doppelwm.github.io/)**|
+|**2026-11-18**|**QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots**|Unconfirmed|[2611.24279](https://arxiv.org/abs/2611.24279)|**[link](https://github.com/haraduka/qddmm)**|
+|**2026-11-18**|**SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models**|Unconfirmed|[2611.24074](https://arxiv.org/abs/2611.24074)|null|
+|**2026-11-18**|**ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors**|Unconfirmed|[2611.23916](https://arxiv.org/abs/2611.23916)|null|
+|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Unconfirmed|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
+|**2026-11-17**|**Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment**|Unconfirmed|[2611.22445](https://arxiv.org/abs/2611.22445)|null|
+|**2026-11-17**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|Unconfirmed|[2611.22275](https://arxiv.org/abs/2611.22275)|**[link](https://heaveho-humanoid.github.io/)**|
+|**2026-11-17**|**ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline**|Unconfirmed|[2611.22258](https://arxiv.org/abs/2611.22258)|null|
+|**2026-11-16**|**ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression**|Unconfirmed|[2611.20950](https://arxiv.org/abs/2611.20950)|null|
+|**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|Unconfirmed|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
+|**2026-11-16**|**QTOP: Scaling Humanoid Motion Tracking with Quantile Critics**|Unconfirmed|[2611.20791](https://arxiv.org/abs/2611.20791)|null|
+|**2026-11-16**|**SG-ODOM: Event-Driven Proprioceptive State Estimation with Stability-Gated Contact Updates for Legged Robots**|Unconfirmed|[2611.20710](https://arxiv.org/abs/2611.20710)|**[link](https://github.com/ori-drs/SG-ODOM)**|
+|**2026-11-16**|**XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute**|Unconfirmed|[2611.20452](https://arxiv.org/abs/2611.20452)|null|
+|**2026-11-15**|**MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams**|Unconfirmed|[2611.19998](https://arxiv.org/abs/2611.19998)|null|
+|**2026-11-14**|**Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots**|Unconfirmed|[2611.19616](https://arxiv.org/abs/2611.19616)|null|
+|**2026-11-14**|**ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation**|Unconfirmed|[2611.19153](https://arxiv.org/abs/2611.19153)|**[link](https://impedancemimic.github.io/ImpedanceMimic/)**|
+|**2026-11-14**|**Leaning Over to Reach Far-Away Objects**|Unconfirmed|[2611.19100](https://arxiv.org/abs/2611.19100)|**[link](https://h12leaner.github.io/)**|
 |**2026-11-14**|**Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies**|Unconfirmed|[2611.19047](https://arxiv.org/abs/2611.19047)|null|
 |**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Unconfirmed|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
 |**2026-11-13**|**When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners**|Unconfirmed|[2611.18491](https://arxiv.org/abs/2611.18491)|**[link](https://github.com/mkhoshnam/Selfplay-PPO-handover)**|
@@ -64,29 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](http://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
 |**2026-11-05**|**Social Humanoid: Socially Responsive Human-Humanoid Interaction**|Unconfirmed|[2611.08407](http://arxiv.org/abs/2611.08407)|**[link](https://von31.github.io/social-humanoid/)**|
 |**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
-|**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Unconfirmed|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
-|**2026-11-05**|**Whole-Body Elasto-Geometrical Calibration of Wheeled Humanoid Robots Using a Shared-Waist Dual-Chain Model**|Unconfirmed|[2611.07560](http://arxiv.org/abs/2611.07560)|null|
-|**2026-11-05**|**CRISP: Constraint-Resolved Interactions between Subsystems for Predictive Whole-Body Cooperation**|Unconfirmed|[2611.07268](http://arxiv.org/abs/2611.07268)|null|
-|**2026-11-04**|**Perceptive Humanoid Motion from Simulation**|Unconfirmed|[2611.06908](http://arxiv.org/abs/2611.06908)|**[link](https://apple-aiml-research.github.io/ml-halo/)**|
-|**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|Unconfirmed|[2611.06564](http://arxiv.org/abs/2611.06564)|null|
-|**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Unconfirmed|[2611.06523](http://arxiv.org/abs/2611.06523)|null|
-|**2026-11-04**|**Robots in the City: Persona-Based Perceptions of Urban Robots**|Unconfirmed|[2611.05954](http://arxiv.org/abs/2611.05954)|null|
-|**2026-11-03**|**Contact-Implicit Whole-Body Trajectory Optimization for Dynamic Humanoid Locomotion on Parameterizable Uneven Terrain**|Unconfirmed|[2611.05585](http://arxiv.org/abs/2611.05585)|null|
-|**2026-11-03**|**PACT: Pose-Robust Actuation Co-Design for Tendon-Driven Robotic Hands**|Unconfirmed|[2611.05302](http://arxiv.org/abs/2611.05302)|null|
-|**2026-11-03**|**ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control**|Unconfirmed|[2611.04424](http://arxiv.org/abs/2611.04424)|null|
-|**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|Unconfirmed|[2611.04255](http://arxiv.org/abs/2611.04255)|null|
-|**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|Unconfirmed|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
-|**2026-11-02**|**When will androids outnumber humans?**|Unconfirmed|[2611.03242](http://arxiv.org/abs/2611.03242)|null|
-|**2026-11-02**|**ReContact: Reconstruct and Retarget Human Contacts from Video for Contact-Rich Humanoid Manipulation**|Unconfirmed|[2611.02968](http://arxiv.org/abs/2611.02968)|null|
-|**2026-11-02**|**MAPO: Mixture of Experts with Alternating Policy Optimization for Universal Humanoid Motion Tracking**|Unconfirmed|[2611.02613](http://arxiv.org/abs/2611.02613)|null|
-|**2026-11-01**|**ODE Policy: Robot Learning via Action Dynamics, Not Actions**|Unconfirmed|[2611.01729](http://arxiv.org/abs/2611.01729)|null|
-|**2026-10-31**|**Learning Agile Humanoid Dodgeball with Onboard Monocular Vision**|Unconfirmed|[2611.01197](http://arxiv.org/abs/2611.01197)|null|
-|**2026-10-29**|**DyCraft: An Agentic System for Long-Horizon 4D Scene Generation**|Unconfirmed|[2610.40754](http://arxiv.org/abs/2610.40754)|**[link](https://dy-craft.github.io/)**|
-|**2026-10-31**|**ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning**|Unconfirmed|[2610.39429](http://arxiv.org/abs/2610.39429)|**[link](https://njawale42.github.io/ScheduleGen/)**|
 
 </div>
 
-<p class="page-summary">共 890 篇 · 第 3 / 18 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 909 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -96,7 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-18.html">18</a>
+<a href="./page-19.html">19</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 

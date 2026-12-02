@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 77 / 128 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 77 / 128 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-13**|**Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**|Unconfirmed|[2601.08192](http://arxiv.org/abs/2601.08192)|**[link](https://github.com/faiyazabdullah/MultimodalMedAgent)**|
+|**2026-01-13**|**Subspace Alignment for Vision-Language Model Test-time Adaptation**|Unconfirmed|[2601.08139](http://arxiv.org/abs/2601.08139)|**[link](https://github.com/zhichenz98/SubTTA_EMNLP26)**|
+|**2026-01-12**|**Rescind: Countering Image Misconduct in Biomedical Publications with Vision-Language and State-Space Modeling**|Unconfirmed|[2601.08040](http://arxiv.org/abs/2601.08040)|null|
+|**2026-01-12**|**A Highly Efficient Diversity-based Input Selection for DNN Improvement Using VLMs**|Unconfirmed|[2601.08024](http://arxiv.org/abs/2601.08024)|null|
+|**2026-01-12**|**Representations of Text and Images Align From Layer One**|Unconfirmed|[2601.08017](http://arxiv.org/abs/2601.08017)|null|
+|**2026-01-12**|**CASHEW: Stabilizing Multimodal Reasoning via Iterative Trajectory Aggregation**|Unconfirmed|[2601.08010](http://arxiv.org/abs/2601.08010)|null|
+|**2026-01-12**|**VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding**|Unconfirmed|[2601.07986](http://arxiv.org/abs/2601.07986)|**[link](https://github.com/yha9806/VULCA-Bench)**|
+|**2026-01-12**|**Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models**|Unconfirmed|[2601.07984](http://arxiv.org/abs/2601.07984)|**[link](https://github.com/yha9806/VULCA-Framework)**|
+|**2026-01-12**|**Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests**|Unconfirmed|[2601.07820](http://arxiv.org/abs/2601.07820)|null|
+|**2026-01-12**|**More Images, More Problems? A Controlled Analysis of VLM Failure Modes**|Unconfirmed|[2601.07812](http://arxiv.org/abs/2601.07812)|**[link](https://github.com/anurag-198/MIMIC)**|
+|**2026-01-12**|**Vision-Language Model for Accurate Crater Detection**|Unconfirmed|[2601.07795](http://arxiv.org/abs/2601.07795)|null|
+|**2026-01-12**|**OS-Symphony: A Holistic Framework for Robust and Generalist Computer-Using Agent**|Unconfirmed|[2601.07779](http://arxiv.org/abs/2601.07779)|null|
+|**2026-01-12**|**Video Evidence to Reasoning Efficient Video Understanding via Explicit Evidence Grounding**|Unconfirmed|[2601.07761](http://arxiv.org/abs/2601.07761)|null|
+|**2026-01-12**|**Smooth Operator: Smooth Verifiable Reward Activates Spatial Reasoning Ability of Vision-Language Model**|Unconfirmed|[2601.07695](http://arxiv.org/abs/2601.07695)|null|
+|**2026-01-12**|**VirtualEnv: A Platform for Embodied AI Research**|Unconfirmed|[2601.07553](http://arxiv.org/abs/2601.07553)|null|
+|**2026-01-12**|**Controlling Multimodal Conversational Agents with Coverage-Enhanced Latent Actions**|Unconfirmed|[2601.07516](http://arxiv.org/abs/2601.07516)|null|
+|**2026-01-12**|**VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing**|Unconfirmed|[2601.07315](http://arxiv.org/abs/2601.07315)|null|
+|**2026-01-12**|**A Visual Semantic Adaptive Watermark grounded by Prefix-Tuning for Large Vision-Language Model**|Unconfirmed|[2601.07291](http://arxiv.org/abs/2601.07291)|null|
+|**2026-01-12**|**MEDVISTAGYM: A Scalable Training Environment for Thinking with Medical Images via Tool-Integrated Reinforcement Learning**|Unconfirmed|[2601.07107](http://arxiv.org/abs/2601.07107)|null|
+|**2026-01-11**|**Measuring Social Bias in Vision-Language Models with Face-Only Counterfactuals from Real Photos**|Unconfirmed|[2601.06931](http://arxiv.org/abs/2601.06931)|null|
+|**2026-01-11**|**CLIMP: Contrastive Language-Image Mamba Pretraining**|Unconfirmed|[2601.06891](http://arxiv.org/abs/2601.06891)|**[link](https://github.com/NimrodShabtay/CLIMP)**|
 |**2026-01-11**|**MedGround: Bridging the Evidence Gap in Medical Vision-Language Models with Verified Grounding Data**|Unconfirmed|[2601.06847](http://arxiv.org/abs/2601.06847)|null|
 |**2026-01-11**|**Forest Before Trees: Latent Superposition for Efficient Visual Reasoning**|Unconfirmed|[2601.06803](http://arxiv.org/abs/2601.06803)|null|
 |**2026-01-10**|**ArrowGEV: Grounding Events in Video via Learning the Arrow of Time**|Unconfirmed|[2601.06559](http://arxiv.org/abs/2601.06559)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-08**|**Vision-Language Agents for Interactive Forest Change Analysis**|Unconfirmed|[2601.04497](http://arxiv.org/abs/2601.04497)|**[link](https://github.com/JamesBrockUoB/ForestChat)**|
 |**2026-01-07**|**Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization**|Unconfirmed|[2601.04442](http://arxiv.org/abs/2601.04442)|null|
 |**2026-01-07**|**3D-Agent:Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation**|Unconfirmed|[2601.04404](http://arxiv.org/abs/2601.04404)|null|
-|**2026-01-07**|**Scanner-Induced Domain Shifts Undermine the Robustness of Pathology Foundation Models**|Unconfirmed|[2601.04163](http://arxiv.org/abs/2601.04163)|null|
-|**2026-01-07**|**Diffusion-DRF: Differentiable Reward Flow for Video Diffusion Fine-Tuning**|Unconfirmed|[2601.04153](http://arxiv.org/abs/2601.04153)|**[link](https://snap-research.github.io/diffusion-drf/)**|
-|**2026-01-08**|**GeoReason: Aligning Thinking And Answering In Remote Sensing Vision-Language Models Via Logical Consistency Reinforcement Learning**|Unconfirmed|[2601.04118](http://arxiv.org/abs/2601.04118)|null|
-|**2026-01-07**|**CoINS: Counterfactual Interactive Navigation via Skill-Aware VLM**|Unconfirmed|[2601.03956](http://arxiv.org/abs/2601.03956)|null|
-|**2026-01-07**|**FocusUI: Efficient UI Grounding via Position-Preserving Visual Token Selection**|Unconfirmed|[2601.03928](http://arxiv.org/abs/2601.03928)|null|
-|**2026-01-07**|**Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models**|Unconfirmed|[2601.03926](http://arxiv.org/abs/2601.03926)|null|
-|**2026-01-07**|**HemBLIP: A Vision-Language Model for Interpretable Leukemia Cell Morphology Analysis**|Unconfirmed|[2601.03915](http://arxiv.org/abs/2601.03915)|null|
-|**2026-01-07**|**Current Agents Fail to Leverage World Model as Tool for Foresight**|Unconfirmed|[2601.03905](http://arxiv.org/abs/2601.03905)|null|
-|**2026-01-07**|**RadDiff: Describing Differences in Radiology Image Sets with Natural Language**|Unconfirmed|[2601.03733](http://arxiv.org/abs/2601.03733)|null|
-|**2026-01-07**|**BREATH-VL: Vision-Language-Guided 6-DoF Bronchoscopy Localization via Semantic-Geometric Fusion**|Unconfirmed|[2601.03713](http://arxiv.org/abs/2601.03713)|null|
-|**2026-01-07**|**e5-omni: Explicit Cross-modal Alignment for Omni-modal Embeddings**|Unconfirmed|[2601.03666](http://arxiv.org/abs/2601.03666)|**[link](https://huggingface.co/Haon-Chen/e5-omni-7B)**|
-|**2026-01-07**|**Jailbreaking LLMs & VLMs: Mechanisms, Evaluation, and Unified Defense**|Unconfirmed|[2601.03594](http://arxiv.org/abs/2601.03594)|null|
-|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|Unconfirmed|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
-|**2026-01-07**|**Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach**|Unconfirmed|[2601.03534](http://arxiv.org/abs/2601.03534)|null|
-|**2026-01-07**|**SDCD: Structure-Disrupted Contrastive Decoding for Mitigating Hallucinations in Large Vision-Language Models**|Unconfirmed|[2601.03500](http://arxiv.org/abs/2601.03500)|null|
-|**2026-01-06**|**FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin**|Unconfirmed|[2601.03449](http://arxiv.org/abs/2601.03449)|null|
-|**2026-01-06**|**Eye-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning**|Unconfirmed|[2601.03400](http://arxiv.org/abs/2601.03400)|null|
-|**2026-01-06**|**MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models**|Unconfirmed|[2601.03331](http://arxiv.org/abs/2601.03331)|null|
-|**2026-01-06**|**ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios**|Unconfirmed|[2601.03011](http://arxiv.org/abs/2601.03011)|null|
-|**2026-01-06**|**Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning**|Unconfirmed|[2601.02918](http://arxiv.org/abs/2601.02918)|**[link](https://ethanliang99.github.io/ZOOMIQA-Projectpage)**|
-|**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|Unconfirmed|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 77 / 128 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 77 / 128 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>

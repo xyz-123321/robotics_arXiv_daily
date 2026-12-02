@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 80 / 128 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 80 / 128 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-25**|**Hierarchy-Aware Fine-Tuning of Vision-Language Models**|Unconfirmed|[2512.21529](http://arxiv.org/abs/2512.21529)|null|
+|**2025-12-25**|**Fixed-Budget Parameter-Efficient Training with Frozen Encoders Improves Multimodal Chest X-Ray Classification**|Unconfirmed|[2512.21508](http://arxiv.org/abs/2512.21508)|null|
+|**2025-12-25**|**RLLaVA: An RL-central Framework for Language and Vision Assistants**|Unconfirmed|[2512.21450](http://arxiv.org/abs/2512.21450)|**[link](https://github.com/TinyLoopX/RLLaVA)**|
+|**2025-12-24**|**A Tool Bottleneck Framework for Clinically-Informed and Interpretable Medical Image Understanding**|Unconfirmed|[2512.21414](http://arxiv.org/abs/2512.21414)|null|
+|**2025-12-24**|**Beyond Memorization: A Multi-Modal Ordinal Regression Benchmark to Expose Popularity Bias in Vision-Language Models**|Unconfirmed|[2512.21337](http://arxiv.org/abs/2512.21337)|**[link](https://sytwu.github.io/BeyondMemo/)**|
+|**2025-12-24**|**Your Reasoning Benchmark May Not Test Reasoning: Revealing Perception Bottleneck in Abstract Reasoning Benchmarks**|Unconfirmed|[2512.21329](http://arxiv.org/abs/2512.21329)|null|
+|**2025-12-24**|**LookPlanGraph: Embodied Instruction Following Method with VLM Graph Augmentation**|Unconfirmed|[2512.21243](http://arxiv.org/abs/2512.21243)|null|
+|**2025-12-24**|**Leveraging Lightweight Entity Extraction for Scalable Event-Based Image Retrieval**|Unconfirmed|[2512.21221](http://arxiv.org/abs/2512.21221)|**[link](https://github.com/PhamPhuHoa-23/Event-Based-Image-Retrieval)**|
+|**2025-12-24**|**RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic**|Unconfirmed|[2512.21220](http://arxiv.org/abs/2512.21220)|null|
+|**2025-12-24**|**VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs**|Unconfirmed|[2512.21194](http://arxiv.org/abs/2512.21194)|null|
+|**2025-12-24**|**MarineEval: Assessing the Marine Intelligence of Vision-Language Models**|Unconfirmed|[2512.21126](http://arxiv.org/abs/2512.21126)|null|
+|**2025-12-24**|**UniRec-0.1B: Unified Text and Formula Recognition with 0.1B Parameters**|Unconfirmed|[2512.21095](http://arxiv.org/abs/2512.21095)|**[link](https://github.com/Topdu/OpenOCR)**|
+|**2025-12-24**|**GateBreaker: Gate-Guided Attacks on Mixture-of-Expert LLMs**|Unconfirmed|[2512.21008](http://arxiv.org/abs/2512.21008)|null|
+|**2025-12-24**|**ETP-R1: Evolving Topological Planning with Reinforcement Fine-tuning for Vision-Language Navigation in Continuous Environments**|Unconfirmed|[2512.20940](http://arxiv.org/abs/2512.20940)|**[link](https://github.com/Cepillar/ETP-R1)**|
+|**2025-12-24**|**Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning**|Unconfirmed|[2512.20934](http://arxiv.org/abs/2512.20934)|**[link](https://transductive-visualprogram.github.io/)**|
+|**2025-12-24**|**PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding**|Unconfirmed|[2512.20907](http://arxiv.org/abs/2512.20907)|null|
+|**2025-12-24**|**Benchmarking and Enhancing VLM for Compressed Image Understanding**|Unconfirmed|[2512.20901](http://arxiv.org/abs/2512.20901)|**[link](https://github.com/bblgbr/CompressVLMBench)**|
+|**2025-12-24**|**Proprioception Enhances Vision Language Model in Generating Captions and Subtask Segmentations for Robot Task**|Unconfirmed|[2512.20876](http://arxiv.org/abs/2512.20876)|null|
+|**2025-12-23**|**Input-Adaptive Visual Preprocessing for Efficient Fast Vision-Language Model Inference**|Unconfirmed|[2512.20839](http://arxiv.org/abs/2512.20839)|**[link](https://github.com/kmdavidds/mlfastlm)**|
+|**2025-12-23**|**Soft Filtering: Guiding Zero-shot Composed Image Retrieval with Prescriptive and Proscriptive Constraints**|Unconfirmed|[2512.20781](http://arxiv.org/abs/2512.20781)|null|
+|**2025-12-23**|**VL4Gaze: Unleashing Vision-Language Models for Gaze Following**|Unconfirmed|[2512.20735](http://arxiv.org/abs/2512.20735)|null|
 |**2025-12-23**|**LightTact: A Visual-Tactile Fingertip Sensor for Deformation-Independent Contact Sensing**|Unconfirmed|[2512.20591](http://arxiv.org/abs/2512.20591)|**[link](https://linchangyi1.github.io/LightTact)**|
 |**2025-12-23**|**FlashVLM: Text-Guided Visual Token Selection for Large Multimodal Models**|Unconfirmed|[2512.20561](http://arxiv.org/abs/2512.20561)|null|
 |**2025-12-23**|**Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models**|Unconfirmed|[2512.20557](http://arxiv.org/abs/2512.20557)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-21**|**SimpleCall: A Lightweight Image Restoration Agent in Label-Free Environments with MLLM Perceptual Feedback**|Unconfirmed|[2512.18599](http://arxiv.org/abs/2512.18599)|null|
 |**2025-12-21**|**Enhancing Medical Large Vision-Language Models via Alignment Distillation**|Unconfirmed|[2512.18554](http://arxiv.org/abs/2512.18554)|null|
 |**2025-12-20**|**GTMA: Dynamic Representation Optimization for OOD Vision-Language Models**|Unconfirmed|[2512.18504](http://arxiv.org/abs/2512.18504)|null|
-|**2025-12-20**|**Adaptive-VoCo: Complexity-Aware Visual Token Compression for Vision-Language Models**|Unconfirmed|[2512.18496](http://arxiv.org/abs/2512.18496)|null|
-|**2025-12-20**|**AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning**|Unconfirmed|[2512.18411](http://arxiv.org/abs/2512.18411)|null|
-|**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|Unconfirmed|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
-|**2025-12-19**|**AdaptPrompt: Parameter-Efficient Adaptation of VLMs for Generalizable Deepfake Detection**|Unconfirmed|[2512.17730](http://arxiv.org/abs/2512.17730)|null|
-|**2025-12-19**|**PathFLIP: Fine-grained Language-Image Pretraining for Versatile Computational Pathology**|Unconfirmed|[2512.17621](http://arxiv.org/abs/2512.17621)|null|
-|**2025-12-19**|**Xiaomi MiMo-VL-Miloco Technical Report**|Unconfirmed|[2512.17436](http://arxiv.org/abs/2512.17436)|**[link](https://github.com/XiaoMi/xiaomi-mimo-vl-miloco)**|
-|**2025-12-19**|**ImagineNav++: Prompting Vision-Language Models as Embodied Navigator through Scene Imagination**|Unconfirmed|[2512.17435](http://arxiv.org/abs/2512.17435)|null|
-|**2025-12-19**|**RadImageNet-VQA: A Large-Scale CT and MRI Dataset for Radiologic Visual Question Answering**|Unconfirmed|[2512.17396](http://arxiv.org/abs/2512.17396)|null|
-|**2025-12-19**|**Are Vision Language Models Cross-Cultural Theory of Mind Reasoners?**|Unconfirmed|[2512.17394](http://arxiv.org/abs/2512.17394)|null|
-|**2025-12-19**|**Democratizing Pathology Co-Pilots: An Open Pipeline and Dataset for Whole-Slide Vision-Language Modelling**|Unconfirmed|[2512.17326](http://arxiv.org/abs/2512.17326)|null|
-|**2025-12-19**|**A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs**|Unconfirmed|[2512.17319](http://arxiv.org/abs/2512.17319)|**[link](https://github.com/Yunkaidang/RSHR)**|
-|**2025-12-19**|**Auxiliary Descriptive Knowledge for Few-Shot Adaptation of Vision-Language Model**|Unconfirmed|[2512.17313](http://arxiv.org/abs/2512.17313)|null|
-|**2025-12-19**|**Deep But Reliable: Advancing Multi-turn Reasoning for Thinking with Images**|Unconfirmed|[2512.17306](http://arxiv.org/abs/2512.17306)|null|
-|**2025-12-19**|**Vision-Language Model Guided Image Restoration**|Unconfirmed|[2512.17292](http://arxiv.org/abs/2512.17292)|null|
-|**2025-12-19**|**LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition**|Unconfirmed|[2512.17228](http://arxiv.org/abs/2512.17228)|null|
-|**2025-12-19**|**DAVE: A VLM Vision Encoder for Document Understanding and Web Agents**|Unconfirmed|[2512.17221](http://arxiv.org/abs/2512.17221)|null|
-|**2025-12-19**|**CheXPO-v2: Preference Optimization for Chest X-ray VLMs with Knowledge Graph Consistency**|Unconfirmed|[2512.17213](http://arxiv.org/abs/2512.17213)|**[link](https://github.com/ecoxial2007/CheX-Phi4MM)**|
-|**2025-12-19**|**Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs**|Unconfirmed|[2512.17206](http://arxiv.org/abs/2512.17206)|null|
-|**2025-12-19**|**Anatomical Region-Guided Contrastive Decoding: A Plug-and-Play Strategy for Mitigating Hallucinations in Medical VLMs**|Unconfirmed|[2512.17189](http://arxiv.org/abs/2512.17189)|null|
-|**2025-12-19**|**Can Synthetic Images Serve as Effective and Efficient Class Prototypes?**|Unconfirmed|[2512.17160](http://arxiv.org/abs/2512.17160)|null|
-|**2025-12-18**|**The Effect of Negation on CLIP in Medical Imaging: Limitations of Contrastive Language-Image Pretraining**|Unconfirmed|[2512.17121](http://arxiv.org/abs/2512.17121)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 80 / 128 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 80 / 128 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>

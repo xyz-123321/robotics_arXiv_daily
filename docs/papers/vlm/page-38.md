@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 38 / 128 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 38 / 128 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-01**|**Selective Test-Time Debiasing for CLIP via Reward Gating**|Unconfirmed|[2607.00423](http://arxiv.org/abs/2607.00423)|null|
+|**2026-07-01**|**ReShift: Aha-Moment-Driven Reasoning-Level Backdoor Attacks on Vision-Language Models**|Unconfirmed|[2607.00361](http://arxiv.org/abs/2607.00361)|null|
+|**2026-07-01**|**Personalized Object Identification and Localization via In-Context Inference with Vision-Language Models**|Unconfirmed|[2607.00357](http://arxiv.org/abs/2607.00357)|null|
+|**2026-07-01**|**DroneFINE: Domain-Aware Parameter-Efficient Fine-Tuning of Vision-Language Detectors for Drone Images**|Unconfirmed|[2607.00338](http://arxiv.org/abs/2607.00338)|null|
+|**2026-06-30**|**TreeAgent: A Generalizable Multi-Agent Framework for Automated Bias Labeling in Forestry via Compiled Expert Rules and Vision-Language Models**|Unconfirmed|[2606.31976](http://arxiv.org/abs/2606.31976)|null|
+|**2026-06-30**|**InstanceControl: Controllable Complex Image Generation without Instance Labeling**|Unconfirmed|[2606.31924](http://arxiv.org/abs/2606.31924)|null|
+|**2026-06-30**|**CoDex: Learning Compositional Dexterous Functional Manipulation without Demonstrations**|Unconfirmed|[2606.31909](http://arxiv.org/abs/2606.31909)|**[link](https://robin-lab.cs.utexas.edu/CoDex/)**|
+|**2026-06-30**|**Seeing Is Not Sharing: Some Vision-Language Models Overestimate Common Ground in Asymmetric Dialogue**|Unconfirmed|[2606.31719](http://arxiv.org/abs/2606.31719)|null|
+|**2026-06-30**|**Technical Report of RoboSpatial Challenge at CVPR 2026: Selective Reasoning Activation and Reference-Frame Disambiguation for Embodied Spatial Reasoning**|Unconfirmed|[2606.31645](http://arxiv.org/abs/2606.31645)|**[link](https://github.com/YuxiangXie2003/RoboSpatialBrain)**|
+|**2026-06-30**|**Token-Sparse Medical Multimodal Reasoning via Dual-Stream Reinforcement Learning**|Unconfirmed|[2606.31599](http://arxiv.org/abs/2606.31599)|null|
+|**2026-06-30**|**Localized Conformal Prediction for Image Classification with Vision-Language Models**|Unconfirmed|[2606.31577](http://arxiv.org/abs/2606.31577)|**[link](https://github.com/cfuchs2023/lcp-vlm/)**|
+|**2026-06-30**|**MV-GEL: Language-Driven Multi-View Geometric Entity Localization on Meshes**|Unconfirmed|[2606.31533](http://arxiv.org/abs/2606.31533)|**[link](https://github.com/kbali1297/MV-GEL)**|
+|**2026-06-30**|**Surprise as a Signal for Plasticity and Metacognition**|Unconfirmed|[2606.31495](http://arxiv.org/abs/2606.31495)|null|
+|**2026-06-30**|**Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs**|Unconfirmed|[2606.31471](http://arxiv.org/abs/2606.31471)|**[link](https://denizbickici.github.io/thinkgraphs/)**|
+|**2026-06-30**|**Xiaomi-GUI-0 Technical Report**|Unconfirmed|[2606.31410](http://arxiv.org/abs/2606.31410)|null|
+|**2026-06-30**|**Visual Semantic Entropy: Do Vision Language Models Recognize Visual Ambiguity?**|Unconfirmed|[2606.31407](http://arxiv.org/abs/2606.31407)|null|
+|**2026-06-30**|**ReGRPO: Reflection-Augmented Policy Optimization for Tool-Using Agents**|Unconfirmed|[2606.31392](http://arxiv.org/abs/2606.31392)|**[link](https://github.com/showlab/ReGRPO)**|
+|**2026-06-30**|**One Video, One World: Turning Monocular Video into Physical 4D Scenes**|Unconfirmed|[2606.31388](http://arxiv.org/abs/2606.31388)|**[link](https://OneVideoOneWorld.github.io/)**|
+|**2026-06-30**|**Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation**|Unconfirmed|[2606.31382](http://arxiv.org/abs/2606.31382)|null|
+|**2026-06-30**|**Language-Assisted Super-Resolution from Real-World Low-Resolution Patches**|Unconfirmed|[2606.31363](http://arxiv.org/abs/2606.31363)|null|
+|**2026-06-30**|**3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance**|Unconfirmed|[2606.31329](http://arxiv.org/abs/2606.31329)|**[link](https://github.com/DAVIAN-Robotics/3D_HAMSTER.)**|
 |**2026-06-30**|**Decodable Is Not Grounded: A Vision-Ablation Arbiter for VLM Spatial Reasoning**|Unconfirmed|[2606.31257](http://arxiv.org/abs/2606.31257)|null|
 |**2026-06-30**|**AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation**|Unconfirmed|[2606.31204](http://arxiv.org/abs/2606.31204)|**[link](https://ac3s.cvmlgroup.web.illinois.edu/)**|
 |**2026-06-30**|**Agentic RAG-VLM: Affordance-Aware Retrieval-Augmented Generation with Self-Reflective Planning for Robotic Grasping**|Unconfirmed|[2606.31200](http://arxiv.org/abs/2606.31200)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-28**|**Dynamic Parsing and Updating Natural Language Specification using VLMs for Robust Vision-Language Tracking**|Unconfirmed|[2606.29357](http://arxiv.org/abs/2606.29357)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
 |**2026-06-28**|**Fast Enough to Act: Spatio-Temporal Visual Token Merging for Low-Latency Robotic VLMs and VLAs**|Unconfirmed|[2606.29350](http://arxiv.org/abs/2606.29350)|null|
 |**2026-06-26**|**Vision-Default, Prior-Override: Causal Mechanisms of Perception-Knowledge Conflict in Vision-Language Models**|Unconfirmed|[2606.28273](http://arxiv.org/abs/2606.28273)|null|
-|**2026-06-26**|**RSICCLLM: A Multimodal Large Language Model for Remote Sensing Image Change Captioning**|Unconfirmed|[2606.28266](http://arxiv.org/abs/2606.28266)|**[link](https://github.com/keaill/RSICCLLM)**|
-|**2026-06-26**|**EchoSonar-R: A Multi-View Reasoning-Enabled Model for Disease Classification and Report Generation in Echocardiography**|Unconfirmed|[2606.28164](http://arxiv.org/abs/2606.28164)|null|
-|**2026-06-26**|**ReScene: Structured Indoor Scene Reconstruction from Multi-View Captures**|Unconfirmed|[2606.28060](http://arxiv.org/abs/2606.28060)|null|
-|**2026-06-26**|**Phase Matters: Characterizing Heterogeneous Vision-Language Inference on a Mobile SoC**|Unconfirmed|[2606.27906](http://arxiv.org/abs/2606.27906)|null|
-|**2026-06-26**|**SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion**|Unconfirmed|[2606.27876](http://arxiv.org/abs/2606.27876)|**[link](https://github.com/Hyu-Zhang/SpatialUAV)**|
-|**2026-06-26**|**LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation**|Unconfirmed|[2606.27871](http://arxiv.org/abs/2606.27871)|null|
-|**2026-06-26**|**VLM-Aware Meta-Optic Front-End Design for Frozen Vision-Language Models**|Unconfirmed|[2606.27646](http://arxiv.org/abs/2606.27646)|null|
-|**2026-06-25**|**Qwen-Image-2.0-RL Technical Report**|Unconfirmed|[2606.27608](http://arxiv.org/abs/2606.27608)|null|
-|**2026-06-25**|**Dismantling Pathological Shortcuts: A Causal Framework for Faithful LVLM Decoding**|Unconfirmed|[2606.27596](http://arxiv.org/abs/2606.27596)|**[link](https://github.com/Cc2021start/Fox)**|
-|**2026-06-25**|**Large Language Model Teaches Visual Students: Cross-Modality Transfer of Fine-Grained Conceptual Knowledge**|Unconfirmed|[2606.27527](http://arxiv.org/abs/2606.27527)|**[link](https://github.com/lliangthomas/lavid)**|
-|**2026-06-25**|**Aloe-Vision: Robust Vision-Language Models for Healthcare**|Unconfirmed|[2606.27500](http://arxiv.org/abs/2606.27500)|null|
-|**2026-06-25**|**HarmVideoBench: Benchmarking Harmful Video Understanding in Large Multimodal Models**|Unconfirmed|[2606.27187](http://arxiv.org/abs/2606.27187)|null|
-|**2026-06-25**|**Automating Potential-based Reward Shaping with Vision Language Model Guidance**|Unconfirmed|[2606.27180](http://arxiv.org/abs/2606.27180)|null|
-|**2026-06-25**|**GAVEL: Grounded Caption Error Verification and Localization**|Unconfirmed|[2606.26923](http://arxiv.org/abs/2606.26923)|null|
-|**2026-06-25**|**Risk-Aware Selective Multimodal Driver Monitoring with Driver-State World Modeling**|Unconfirmed|[2606.26922](http://arxiv.org/abs/2606.26922)|null|
-|**2026-06-25**|**Adversarial Diffusion Across Modalities: A Fusion Survey of Attacks, Defenses, and Evaluation for Text, Vision, and Vision-Language Models**|Unconfirmed|[2606.26566](http://arxiv.org/abs/2606.26566)|null|
-|**2026-06-24**|**WatchAct: A Benchmark for Behavior-Grounded Robot Manipulation**|Unconfirmed|[2606.26443](http://arxiv.org/abs/2606.26443)|null|
-|**2026-06-24**|**GeMoE: Gating Entropy is All You Need for Uncertainty-aware Adaptive Routing in MoE-based Large Vision-Language Models**|Unconfirmed|[2606.26287](http://arxiv.org/abs/2606.26287)|null|
-|**2026-06-24**|**RMTL: Reinforced Micro-task Learning for Long-Horizon Manipulation with VLM Rewards**|Unconfirmed|[2606.26175](http://arxiv.org/abs/2606.26175)|null|
-|**2026-06-24**|**Learning Action Priors for Cross-embodiment Robot Manipulation**|Unconfirmed|[2606.26095](http://arxiv.org/abs/2606.26095)|null|
-|**2026-06-24**|**How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations**|Unconfirmed|[2606.26041](http://arxiv.org/abs/2606.26041)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 38 / 128 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 38 / 128 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

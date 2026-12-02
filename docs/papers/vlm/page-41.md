@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 41 / 128 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 41 / 128 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|Unconfirmed|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
+|**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|Unconfirmed|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
+|**2026-06-17**|**SAFE-Cascade: Cost-Adaptive Vision-Language Routing for Chart Question Answering**|Unconfirmed|[2606.19646](http://arxiv.org/abs/2606.19646)|null|
+|**2026-06-17**|**VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions**|Unconfirmed|[2606.19627](http://arxiv.org/abs/2606.19627)|null|
+|**2026-06-17**|**Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification**|Unconfirmed|[2606.19598](http://arxiv.org/abs/2606.19598)|null|
+|**2026-06-17**|**Language-Instructed Vision Embeddings for Controllable and Generalizable Perception**|Unconfirmed|[2606.19584](http://arxiv.org/abs/2606.19584)|null|
+|**2026-06-17**|**Concept Flow Models: Anchoring Concept-Based Reasoning with Hierarchical Bottlenecks**|Unconfirmed|[2606.19489](http://arxiv.org/abs/2606.19489)|null|
+|**2026-06-17**|**Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|Unconfirmed|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
+|**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|Unconfirmed|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
+|**2026-06-17**|**A Multi-Domain Benchmark for Detecting AI-Generated Text-Rich Images from GPT-Image-2**|Unconfirmed|[2606.19259](http://arxiv.org/abs/2606.19259)|null|
+|**2026-06-17**|**OneCanvas: 3D Scene Understanding via Panoramic Reprojection**|Unconfirmed|[2606.19253](http://arxiv.org/abs/2606.19253)|**[link](https://baranowskibrt.github.io/onecanvas/)**|
+|**2026-06-17**|**ReSiReg: Towards Spatially Consistent Semantics in Language-Conditioned Robotic Tasks**|Unconfirmed|[2606.19088](http://arxiv.org/abs/2606.19088)|null|
+|**2026-06-17**|**DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval**|Unconfirmed|[2606.19062](http://arxiv.org/abs/2606.19062)|null|
+|**2026-06-17**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: From Evaluation to Diagnosis**|Unconfirmed|[2606.19053](http://arxiv.org/abs/2606.19053)|null|
+|**2026-06-17**|**RTSGameBench: An RTS Benchmark for Strategic Reasoning by Vision-Language Models**|Unconfirmed|[2606.18950](http://arxiv.org/abs/2606.18950)|**[link](https://dcahn12.github.io/projects/rtsbench/)**|
+|**2026-06-17**|**From Bounding Boxes to Visual Reasoning: An On-Policy Data Annotation Tool for Vision-Language Models**|Unconfirmed|[2606.18846](http://arxiv.org/abs/2606.18846)|**[link](https://github.com/WnQinm/Annotator)**|
+|**2026-06-17**|**Semantic Robustness Certification for Vision-Language Models**|Unconfirmed|[2606.18839](http://arxiv.org/abs/2606.18839)|null|
+|**2026-06-17**|**GRIDEX: Grid-Grounded Forensic Explanations for Deepfake Spectrogram Analysis**|Unconfirmed|[2606.18738](http://arxiv.org/abs/2606.18738)|null|
+|**2026-06-17**|**Moving Beyond Diversity: Visual Token Pruning as Subspace Reconstruction for Efficient VLMs**|Unconfirmed|[2606.18681](http://arxiv.org/abs/2606.18681)|null|
+|**2026-06-17**|**LandslideAgent with Multimodal LandslideBench: A Domain-Rule-Augmented Agent for Autonomous Landslide Identification and Analysis**|Unconfirmed|[2606.18661](http://arxiv.org/abs/2606.18661)|null|
+|**2026-06-17**|**Hallucination Detection and Correction in Medical VLMs via Counter-Evidence Verification**|Unconfirmed|[2606.18609](http://arxiv.org/abs/2606.18609)|null|
 |**2026-06-16**|**Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning**|Unconfirmed|[2606.18472](http://arxiv.org/abs/2606.18472)|null|
 |**2026-06-16**|**CaVe-VLM-CoT: An Interpretable Vision-Language Model Framework**|Unconfirmed|[2606.18385](http://arxiv.org/abs/2606.18385)|null|
 |**2026-06-16**|**Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients**|Unconfirmed|[2606.18216](http://arxiv.org/abs/2606.18216)|**[link](https://byungkwanlee.github.io/ZPPO-page/)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-15**|**Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment**|Unconfirmed|[2606.16799](http://arxiv.org/abs/2606.16799)|**[link](https://github.com/YMlinfeng/MST-CLIPIQA)**|
 |**2026-06-15**|**Look Again Before You Abstain:Budgeted Conformal Evidence Acquisition for Reliable Vision-Language Model**|Unconfirmed|[2606.16667](http://arxiv.org/abs/2606.16667)|null|
 |**2026-06-15**|**Vision-Language Models as Zero-Annotation Oracles in Histopathology**|Unconfirmed|[2606.16658](http://arxiv.org/abs/2606.16658)|**[link](https://github.com/VishalJ99/vlm-wsi-auto-context)**|
-|**2026-06-15**|**Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?**|Unconfirmed|[2606.16583](http://arxiv.org/abs/2606.16583)|null|
-|**2026-06-15**|**PROSE: Training-Free Egocentric Scene Registration with Vision-Language Models**|Unconfirmed|[2606.16569](http://arxiv.org/abs/2606.16569)|**[link](https://rckola.github.io/prose/)**|
-|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|Unconfirmed|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
-|**2026-06-15**|**Chronological Blindness: Benchmarking Temporal Reasoning in Vision-Language Models with CHRONOSIGHT**|Unconfirmed|[2606.16334](http://arxiv.org/abs/2606.16334)|null|
-|**2026-06-15**|**VisualClaw: A Real-Time, Personalized Agent for the Physical World**|Unconfirmed|[2606.16295](http://arxiv.org/abs/2606.16295)|null|
-|**2026-06-15**|**KeepLoRA++: Continual Learning with Layer-Scaled Residual Gradient Adaptation**|Unconfirmed|[2606.16256](http://arxiv.org/abs/2606.16256)|null|
-|**2026-06-15**|**Closed-Loop Triplet Synergistic Generation for Long-Form Video**|Unconfirmed|[2606.16184](http://arxiv.org/abs/2606.16184)|null|
-|**2026-06-15**|**TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting**|Unconfirmed|[2606.16173](http://arxiv.org/abs/2606.16173)|null|
-|**2026-06-15**|**Training-Free Open-Vocabulary Visual Grounding for Remote Sensing Images and Videos**|Unconfirmed|[2606.16124](http://arxiv.org/abs/2606.16124)|null|
-|**2026-06-15**|**Thinking with Visual Grounding**|Unconfirmed|[2606.16122](http://arxiv.org/abs/2606.16122)|null|
-|**2026-06-15**|**Tool-IQA: Augmenting Image Quality Assessment with Simple Tools**|Unconfirmed|[2606.16082](http://arxiv.org/abs/2606.16082)|null|
-|**2026-06-14**|**Calibrated Triage, Not Autonomy: Confidence Estimation for Medical Vision-Language Models**|Unconfirmed|[2606.15910](http://arxiv.org/abs/2606.15910)|null|
-|**2026-06-14**|**VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI**|Unconfirmed|[2606.15898](http://arxiv.org/abs/2606.15898)|null|
-|**2026-06-12**|**Gaze Heads: How VLMs Look at What They Describe**|Unconfirmed|[2606.14703](http://arxiv.org/abs/2606.14703)|null|
-|**2026-06-12**|**Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control**|Unconfirmed|[2606.14699](http://arxiv.org/abs/2606.14699)|**[link](https://instruct-particulate.github.io/)**|
-|**2026-06-12**|**CORA: Analyzing and bridging thinking-answer gap in Multimodal RLVR via Consistency-Oriented Reasoning Alignment**|Unconfirmed|[2606.14691](http://arxiv.org/abs/2606.14691)|null|
-|**2026-06-12**|**Dense Coordinate-List Fine-Tuning Induces a Controllable Interference Surface in Vision-Language Models**|Unconfirmed|[2606.14507](http://arxiv.org/abs/2606.14507)|null|
-|**2026-06-12**|**CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation**|Unconfirmed|[2606.14317](http://arxiv.org/abs/2606.14317)|**[link](https://zhuangsh0713.github.io/CausalMotion/)**|
-|**2026-06-12**|**What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from an Update Perspective**|Unconfirmed|[2606.14299](http://arxiv.org/abs/2606.14299)|**[link](https://github.com/walawalagoose/TTABC)**|
-|**2026-06-12**|**One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs**|Unconfirmed|[2606.14277](http://arxiv.org/abs/2606.14277)|null|
-|**2026-06-11**|**Self-Evolving Visual Questioner**|Unconfirmed|[2606.13929](http://arxiv.org/abs/2606.13929)|**[link](https://joliang17.github.io/SelfEvolvingVQG/)**|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 41 / 128 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 41 / 128 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

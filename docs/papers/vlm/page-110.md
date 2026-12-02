@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-15**|**Assessing Color Vision Test in Large Vision-language Models**|Unconfirmed|[2507.11153](http://arxiv.org/abs/2507.11153)|null|
+|**2025-07-15**|**MSA at ImageCLEF 2025 Multimodal Reasoning: Multilingual Multimodal Reasoning With Ensemble Vision Language Models**|Unconfirmed|[2507.11114](http://arxiv.org/abs/2507.11114)|null|
+|**2025-07-15**|**Tactical Decision for Multi-UGV Confrontation with a Vision-Language Model-Based Commander**|Unconfirmed|[2507.11079](http://arxiv.org/abs/2507.11079)|null|
+|**2025-07-15**|**Bridge Feature Matching and Cross-Modal Alignment with Mutual-filtering for Zero-shot Anomaly Detection**|Unconfirmed|[2507.11003](http://arxiv.org/abs/2507.11003)|null|
+|**2025-07-14**|**EmbRACE-3K: Embodied Reasoning and Action in Complex Environments**|Unconfirmed|[2507.10548](http://arxiv.org/abs/2507.10548)|**[link](https://mxllc.github.io/EmbRACE-3K/)**|
+|**2025-07-14**|**CoralVQA: A Large-Scale Visual Question Answering Dataset for Coral Reef Image Understanding**|Unconfirmed|[2507.10449](http://arxiv.org/abs/2507.10449)|null|
+|**2025-07-14**|**Beyond Graph Model: Reliable VLM Fine-Tuning via Random Graph Adapter**|Unconfirmed|[2507.10355](http://arxiv.org/abs/2507.10355)|null|
+|**2025-07-14**|**Synthesizing Near-Boundary OOD Samples for Out-of-Distribution Detection**|Unconfirmed|[2507.10225](http://arxiv.org/abs/2507.10225)|**[link](https://github.com/Jarvisgivemeasuit/SynOOD)**|
+|**2025-07-14**|**BlueGlass: A Framework for Composite AI Safety**|Unconfirmed|[2507.10106](http://arxiv.org/abs/2507.10106)|null|
+|**2025-07-14**|**Foundation Model Driven Robotics: A Comprehensive Review**|Unconfirmed|[2507.10087](http://arxiv.org/abs/2507.10087)|null|
+|**2025-07-14**|**LayLens: Improving Deepfake Understanding through Simplified Explanations**|Unconfirmed|[2507.10066](http://arxiv.org/abs/2507.10066)|null|
+|**2025-07-14**|**CoSMo: A Multimodal Transformer for Page Stream Segmentation in Comic Books**|Unconfirmed|[2507.10053](http://arxiv.org/abs/2507.10053)|null|
+|**2025-07-14**|**Text-Driven Causal Representation Learning for Source-Free Domain Generalization**|Unconfirmed|[2507.09961](http://arxiv.org/abs/2507.09961)|null|
+|**2025-07-13**|**NegRefine: Refining Negative Label-Based Zero-Shot OOD Detection**|Unconfirmed|[2507.09795](http://arxiv.org/abs/2507.09795)|**[link](https://github.com/ah-ansari/NegRefine)**|
+|**2025-07-13**|**Towards Fine-Grained Adaptation of CLIP via a Self-Trained Alignment Score**|Unconfirmed|[2507.09615](http://arxiv.org/abs/2507.09615)|null|
+|**2025-07-13**|**Advancing Reliable Test-Time Adaptation of Vision-Language Models under Visual Variations**|Unconfirmed|[2507.09500](http://arxiv.org/abs/2507.09500)|**[link](https://github.com/Evelyn1ywliang/ReTA)**|
+|**2025-07-13**|**GLIMPSE: Do Large Vision-Language Models Truly Think With Videos or Just Glimpse at Them?**|Unconfirmed|[2507.09491](http://arxiv.org/abs/2507.09491)|null|
+|**2025-07-12**|**Uncertainty-Driven Expert Control: Enhancing the Reliability of Medical Vision-Language Models**|Unconfirmed|[2507.09209](http://arxiv.org/abs/2507.09209)|null|
+|**2025-07-12**|**MCA-LLaVA: Manhattan Causal Attention for Reducing Hallucination in Large Vision-Language Models**|Unconfirmed|[2507.09184](http://arxiv.org/abs/2507.09184)|**[link](https://github.com/ErikZ719/MCA-LLaVA)**|
+|**2025-07-12**|**OPENXRD: A Comprehensive Benchmark and Enhancement Framework for LLM/MLLM XRD Question Answering**|Unconfirmed|[2507.09155](http://arxiv.org/abs/2507.09155)|null|
+|**2025-07-12**|**RadEyeVideo: Enhancing general-domain Large Vision Language Model for chest X-ray analysis with video representations of eye gaze**|Unconfirmed|[2507.09097](http://arxiv.org/abs/2507.09097)|null|
 |**2025-07-11**|**BlindSight: Harnessing Sparsity for Efficient VLMs**|Unconfirmed|[2507.09071](http://arxiv.org/abs/2507.09071)|null|
 |**2025-07-11**|**Beyond vividness: Content analysis of induced hallucinations reveals the hidden structure of individual differences in visual imagery**|Unconfirmed|[2507.09011](http://arxiv.org/abs/2507.09011)|null|
 |**2025-07-11**|**VIP: Visual Information Protection through Adversarial Attacks on Vision-Language Models**|Unconfirmed|[2507.08982](http://arxiv.org/abs/2507.08982)|**[link](https://github.com/hbrachemi/Vlm_defense-attack)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-14**|**Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation from Diffusion Models**|Unconfirmed|[2507.07104](http://arxiv.org/abs/2507.07104)|**[link](https://lambert-x.github.io/Vision-Language-Vision/)**|
 |**2025-07-09**|**Evaluating Attribute Confusion in Fashion Text-to-Image Generation**|Unconfirmed|[2507.07079](http://arxiv.org/abs/2507.07079)|**[link](https://intelligolabs.github.io/L-VQAScore/)**|
 |**2025-07-09**|**Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM**|Unconfirmed|[2507.06973](http://arxiv.org/abs/2507.06973)|null|
-|**2025-07-09**|**CheXPO: Preference Optimization for Chest X-ray VLMs with Counterfactual Rationale**|Unconfirmed|[2507.06959](http://arxiv.org/abs/2507.06959)|null|
-|**2025-07-09**|**VisualTrap: A Stealthy Backdoor Attack on GUI Agents via Visual Grounding Manipulation**|Unconfirmed|[2507.06899](http://arxiv.org/abs/2507.06899)|null|
-|**2025-07-09**|**HVI-CIDNet+: Beyond Extreme Darkness for Low-Light Image Enhancement**|Unconfirmed|[2507.06814](http://arxiv.org/abs/2507.06814)|null|
-|**2025-07-09**|**Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu**|Unconfirmed|[2507.06761](http://arxiv.org/abs/2507.06761)|**[link](https://github.com/mic7ch1/ManchuAI-OCR)**|
-|**2025-07-09**|**Text-promptable Object Counting via Quantity Awareness Enhancement**|Unconfirmed|[2507.06679](http://arxiv.org/abs/2507.06679)|**[link](https://github.com/viscom-tongji/QUANet)**|
-|**2025-07-09**|**Cross-Modal Dual-Causal Learning for Long-Term Action Recognition**|Unconfirmed|[2507.06603](http://arxiv.org/abs/2507.06603)|**[link](https://github.com/xushaowu/CMDCL)**|
-|**2025-07-09**|**Bilateral Collaboration with Large Vision-Language Models for Open Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2507.06510](http://arxiv.org/abs/2507.06510)|null|
-|**2025-07-09**|**3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds**|Unconfirmed|[2507.06484](http://arxiv.org/abs/2507.06484)|**[link](https://ai.stanford.edu/~sunfanyun/3d-generalist/)**|
-|**2025-07-08**|**VisioPath: Vision-Language Enhanced Model Predictive Control for Safe Autonomous Navigation in Mixed Traffic**|Unconfirmed|[2507.06441](http://arxiv.org/abs/2507.06441)|null|
-|**2025-07-08**|**CultureCLIP: Empowering CLIP with Cultural Awareness through Synthetic Images and Contextualized Captions**|Unconfirmed|[2507.06210](http://arxiv.org/abs/2507.06210)|null|
-|**2025-07-08**|**Enhancing Scientific Visual Question Answering through Multimodal Reasoning and Ensemble Modeling**|Unconfirmed|[2507.06183](http://arxiv.org/abs/2507.06183)|null|
-|**2025-07-10**|**Skywork-R1V3 Technical Report**|Unconfirmed|[2507.06167](http://arxiv.org/abs/2507.06167)|null|
-|**2025-07-08**|**LangMamba: A Language-driven Mamba Framework for Low-dose CT Denoising with Vision-language Models**|Unconfirmed|[2507.06140](http://arxiv.org/abs/2507.06140)|**[link](https://github.com/hao1635/LangMamba)**|
-|**2025-07-08**|**GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing**|Unconfirmed|[2507.05887](http://arxiv.org/abs/2507.05887)|null|
-|**2025-07-08**|**Bridging Perception and Language: A Systematic Benchmark for LVLMs' Understanding of Amodal Completion Reports**|Unconfirmed|[2507.05799](http://arxiv.org/abs/2507.05799)|null|
-|**2025-07-08**|**SPADE: Spatial-Aware Denoising Network for Open-vocabulary Panoptic Scene Graph Generation with Long- and Local-range Context Reasoning**|Unconfirmed|[2507.05798](http://arxiv.org/abs/2507.05798)|null|
-|**2025-07-08**|**A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation**|Unconfirmed|[2507.05731](http://arxiv.org/abs/2507.05731)|null|
-|**2025-07-09**|**Integrated Structural Prompt Learning for Vision-Language Models**|Unconfirmed|[2507.05677](http://arxiv.org/abs/2507.05677)|null|
-|**2025-07-08**|**R-VLM: Region-Aware Vision Language Model for Precise GUI Grounding**|Unconfirmed|[2507.05673](http://arxiv.org/abs/2507.05673)|null|
-|**2025-07-08**|**Dynamic Rank Adaptation for Vision-Language Models**|Unconfirmed|[2507.05668](http://arxiv.org/abs/2507.05668)|null|
-|**2025-07-08**|**Structured Task Solving via Modular Embodied Intelligence: A Case Study on Rubik's Cube**|Unconfirmed|[2507.05607](http://arxiv.org/abs/2507.05607)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 110 / 128 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>

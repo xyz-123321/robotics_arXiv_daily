@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 31 / 128 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 31 / 128 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-02**|**MonitorVLM-v2: A Deployed Vision-Language Framework for Real-Time Safety Violation Detection**|Unconfirmed|[2608.00975](http://arxiv.org/abs/2608.00975)|null|
+|**2026-08-01**|**MIDAL: Math Image Descriptions for Accessible Learning**|Unconfirmed|[2608.00868](http://arxiv.org/abs/2608.00868)|null|
+|**2026-08-01**|**ORCESTRA: VLM-driven Visual Robot programming in Mixed Reality**|Unconfirmed|[2608.00775](http://arxiv.org/abs/2608.00775)|null|
+|**2026-08-01**|**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**|Unconfirmed|[2608.00736](http://arxiv.org/abs/2608.00736)|null|
+|**2026-08-01**|**Coverage-Driven Adaptive Keyframe Selection for Video Understanding**|Unconfirmed|[2608.00714](http://arxiv.org/abs/2608.00714)|null|
+|**2026-08-01**|**Element-Aware Group Learning for E-Commerce Image Generation**|Unconfirmed|[2608.00584](http://arxiv.org/abs/2608.00584)|null|
+|**2026-08-01**|**Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations**|Unconfirmed|[2608.00561](http://arxiv.org/abs/2608.00561)|null|
+|**2026-08-01**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|Unconfirmed|[2608.00518](http://arxiv.org/abs/2608.00518)|null|
+|**2026-08-01**|**SpatialAfford: Teaching Compact VLMs Where to Look and Where to Ground for Affordance**|Unconfirmed|[2608.00502](http://arxiv.org/abs/2608.00502)|null|
+|**2026-08-01**|**CrossProjection: Geometric Grounding Beyond Viewpoint Change in Architectural Drawings**|Unconfirmed|[2608.00473](http://arxiv.org/abs/2608.00473)|null|
+|**2026-08-01**|**Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds**|Unconfirmed|[2608.00463](http://arxiv.org/abs/2608.00463)|**[link](https://masaki-lmd.github.io/scene2sound/)**|
+|**2026-07-31**|**ORCA: ORgan-Centroid Aggregation for Training-Free 3D CT Visual Token Compression**|Unconfirmed|[2608.00345](http://arxiv.org/abs/2608.00345)|**[link](https://github.com/renjie-liang/ORCA-3DCT)**|
+|**2026-07-31**|**Hybrid Attention Estimation Pipeline for Adaptive HRI Using an Expressive Robotic Head**|Unconfirmed|[2608.00284](http://arxiv.org/abs/2608.00284)|null|
+|**2026-07-31**|**Learning to See Locally and Align Clinically with Pathology Semantics for Radiology Report Generation**|Unconfirmed|[2608.00279](http://arxiv.org/abs/2608.00279)|null|
+|**2026-07-31**|**Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind**|Unconfirmed|[2608.00261](http://arxiv.org/abs/2608.00261)|null|
+|**2026-07-31**|**Sycophancy Undermines Epistemic Vigilance in Cooperative Vision-Language Tasks**|Unconfirmed|[2607.29585](http://arxiv.org/abs/2607.29585)|null|
+|**2026-07-31**|**MoRoute: Dynamic Routing for In-Context Multimodal Video Generation**|Unconfirmed|[2607.29545](http://arxiv.org/abs/2607.29545)|**[link](https://orange-3dv-team.github.io/MoRoute/)**|
+|**2026-07-31**|**QR-Structured Thermal Triggers for Targeted Semantic Attacks on Infrared Vision-Language Models**|Unconfirmed|[2607.29445](http://arxiv.org/abs/2607.29445)|null|
+|**2026-07-31**|**Role-Break in Attention Heads: Understanding and Detecting Hallucinations in VLMs**|Unconfirmed|[2607.29412](http://arxiv.org/abs/2607.29412)|null|
+|**2026-07-31**|**SAGP: Semantic Affordance-Guided Grasp Planning via Coarse-Zone VLM Reasoning**|Unconfirmed|[2607.29374](http://arxiv.org/abs/2607.29374)|null|
+|**2026-07-31**|**SatEdit: Mask-Conditioned Image Editing via VLM-Guided Segment Annotation**|Unconfirmed|[2607.29367](http://arxiv.org/abs/2607.29367)|null|
 |**2026-07-31**|**When Model Priors Conflict with Visual Evidence: Mitigating Commonsense-Driven Hallucinations by Selective Prior Calibration**|Unconfirmed|[2607.29240](http://arxiv.org/abs/2607.29240)|null|
 |**2026-07-31**|**Locally Consistent Transductive Information Maximization for Few-Shot Remote Sensing Scene Classification**|Unconfirmed|[2607.29192](http://arxiv.org/abs/2607.29192)|**[link](https://github.com/elkhouryk/LC-TIM)**|
 |**2026-07-31**|**SciFigPlag-Bench: A Benchmark for Provenance-Aware Scientific Figure Plagiarism Detection**|Unconfirmed|[2607.29124](http://arxiv.org/abs/2607.29124)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-30**|**Calibrate Before Reason: Robust Visual Token Reduction against Semantic Drift in VLMs**|Unconfirmed|[2607.27700](http://arxiv.org/abs/2607.27700)|null|
 |**2026-07-30**|**JigShape: Evaluating Visual-Geometric Reasoning in VLMs through Jigsaw Puzzles**|Unconfirmed|[2607.27670](http://arxiv.org/abs/2607.27670)|null|
 |**2026-07-30**|**World Action Planner: Generalizable Decision-Making with Action-Conditioned World Models**|Unconfirmed|[2607.27599](http://arxiv.org/abs/2607.27599)|null|
-|**2026-07-30**|**A Systems Engineering Framework for Vision-Language-Enabled UAV Triage and Disaster Response**|Unconfirmed|[2607.27597](http://arxiv.org/abs/2607.27597)|null|
-|**2026-07-29**|**AHA-Memes: A Fine-Grained Multimodal Benchmark for Understanding Hate in Arabic Memes**|Unconfirmed|[2607.27393](http://arxiv.org/abs/2607.27393)|null|
-|**2026-07-29**|**Position, Not Provenance: Separating Reasoning Mediation from Sycophancy in Medical Vision-Language Models**|Unconfirmed|[2607.27304](http://arxiv.org/abs/2607.27304)|null|
-|**2026-07-29**|**HumanCLAW: Can Vision-Language Models Act Through a Body?**|Unconfirmed|[2607.27180](http://arxiv.org/abs/2607.27180)|**[link](https://human-claw.github.io/)**|
-|**2026-07-29**|**Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs**|Unconfirmed|[2607.27122](http://arxiv.org/abs/2607.27122)|null|
-|**2026-07-29**|**Prior Directions: Why GUI Grounding Gets Locked in the Past**|Unconfirmed|[2607.26913](http://arxiv.org/abs/2607.26913)|**[link](https://github.com/phare111/prior-directions)**|
-|**2026-07-29**|**Hearsay: Vision-Language Medical Diagnoses Without an Image**|Unconfirmed|[2607.26886](http://arxiv.org/abs/2607.26886)|null|
-|**2026-07-29**|**Dual Inversion for Text-to-Image Diffusion Models: From Both Prompt and Noise Perspectives**|Unconfirmed|[2607.26735](http://arxiv.org/abs/2607.26735)|null|
-|**2026-07-29**|**Level, Sharpness, and Corpus: Why Zero-Shot OOD Detector Rankings Do Not Transfer**|Unconfirmed|[2607.26582](http://arxiv.org/abs/2607.26582)|null|
-|**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|Unconfirmed|[2607.26579](http://arxiv.org/abs/2607.26579)|null|
-|**2026-07-29**|**Recover, Decode, Reguard: Guard-Agnostic Defense Amplification againstEncoded VLM Jailbreaks**|Unconfirmed|[2607.26574](http://arxiv.org/abs/2607.26574)|null|
-|**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|Unconfirmed|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
-|**2026-07-29**|**MedARC: Training-Free Adaptive Redundancy Compression of Visual Tokens for 3D Medical Vision-Language Models**|Unconfirmed|[2607.26554](http://arxiv.org/abs/2607.26554)|null|
-|**2026-07-29**|**TPCD: Tone-Pressure Contrastive Decoding and the Label-Free Gating Bottleneck in Vision-Language Models**|Unconfirmed|[2607.26536](http://arxiv.org/abs/2607.26536)|null|
-|**2026-07-29**|**EgoSafe: A First-Person Mobile-Captured Benchmark for Visual Safety Understanding**|Unconfirmed|[2607.26518](http://arxiv.org/abs/2607.26518)|null|
-|**2026-07-28**|**Rethinking Clinical Relevance in Chest X-ray Machine Learning: How Evaluation References Define Performance**|Unconfirmed|[2607.26333](http://arxiv.org/abs/2607.26333)|null|
-|**2026-07-28**|**VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening**|Unconfirmed|[2607.26042](http://arxiv.org/abs/2607.26042)|null|
-|**2026-07-28**|**MODUS: Decoder-Only Any-to-Any Modeling of Diverse Modalities**|Unconfirmed|[2607.25948](http://arxiv.org/abs/2607.25948)|**[link](https://modus-multimodal.epfl.ch)**|
-|**2026-07-28**|**Evaluating VLMs for Autonomous Agent-Driven Geometry Clipping Detection in Video Game QA**|Unconfirmed|[2607.25921](http://arxiv.org/abs/2607.25921)|null|
-|**2026-07-28**|**Fine-Grained Food Image Understanding via Target-Aware Data Alignment**|Unconfirmed|[2607.25794](http://arxiv.org/abs/2607.25794)|null|
-|**2026-07-28**|**Instruction-based Image Editing: A Survey on Data, Models, Evaluation, and Applications**|Unconfirmed|[2607.25642](http://arxiv.org/abs/2607.25642)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 31 / 128 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 31 / 128 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>

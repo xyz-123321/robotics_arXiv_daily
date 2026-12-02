@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 108 / 128 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 108 / 128 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-07**|**ETTA: Efficient Test-Time Adaptation for Vision-Language Models through Dynamic Embedding Updates**|Unconfirmed|[2508.05898](http://arxiv.org/abs/2508.05898)|**[link](https://github.com/hamidreza-dastmalchi/ETTA)**|
+|**2025-08-07**|**Follow-Your-Instruction: A Comprehensive MLLM Agent for World Data Synthesis**|Unconfirmed|[2508.05580](http://arxiv.org/abs/2508.05580)|null|
+|**2025-08-07**|**Adapting Vision-Language Models Without Labels: A Comprehensive Survey**|Unconfirmed|[2508.05547](http://arxiv.org/abs/2508.05547)|**[link](https://github.com/tim-learn/Awesome-LabelFree-VLMs})**|
+|**2025-08-07**|**Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions**|Unconfirmed|[2508.05430](http://arxiv.org/abs/2508.05430)|**[link](https://github.com/hbaniecki/fixlip)**|
+|**2025-08-07**|**From Detection to Correction: Backdoor-Resilient Face Recognition via Vision-Language Trigger Detection and Noise-Based Neutralization**|Unconfirmed|[2508.05409](http://arxiv.org/abs/2508.05409)|null|
+|**2025-08-07**|**DeepPHY: Benchmarking Agentic VLMs on Physical Reasoning**|Unconfirmed|[2508.05405](http://arxiv.org/abs/2508.05405)|null|
+|**2025-08-07**|**StructVRM: Aligning Multimodal Reasoning with Structured and Verifiable Reward Models**|Unconfirmed|[2508.05383](http://arxiv.org/abs/2508.05383)|null|
+|**2025-08-07**|**Textual Inversion for Efficient Adaptation of Open-Vocabulary Object Detectors Without Forgetting**|Unconfirmed|[2508.05323](http://arxiv.org/abs/2508.05323)|null|
+|**2025-08-07**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
+|**2025-08-07**|**RegionMed-CLIP: A Region-Aware Multimodal Contrastive Learning Pre-trained Model for Medical Image Understanding**|Unconfirmed|[2508.05244](http://arxiv.org/abs/2508.05244)|null|
+|**2025-08-07**|**Navigating the Trade-off: A Synthesis of Defensive Strategies for Zero-Shot Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2508.05237](http://arxiv.org/abs/2508.05237)|null|
+|**2025-08-07**|**ReasoningTrack: Chain-of-Thought Reasoning for Long-term Vision-Language Tracking**|Unconfirmed|[2508.05221](http://arxiv.org/abs/2508.05221)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
+|**2025-08-07**|**SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images**|Unconfirmed|[2508.05202](http://arxiv.org/abs/2508.05202)|**[link](https://github.com/MiliLab/SPEX)**|
+|**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|Unconfirmed|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
+|**2025-08-07**|**Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation**|Unconfirmed|[2508.05008](http://arxiv.org/abs/2508.05008)|null|
+|**2025-08-07**|**Attribute Guidance With Inherent Pseudo-label For Occluded Person Re-identification**|Unconfirmed|[2508.04998](http://arxiv.org/abs/2508.04998)|null|
+|**2025-08-07**|**Unified modality separation: A vision-language framework for unsupervised domain adaptation**|Unconfirmed|[2508.04987](http://arxiv.org/abs/2508.04987)|null|
+|**2025-08-07**|**Accelerating Conditional Prompt Learning via Masked Image Modeling for Vision-Language Models**|Unconfirmed|[2508.04942](http://arxiv.org/abs/2508.04942)|null|
+|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|Unconfirmed|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
+|**2025-08-06**|**Automated Bug Frame Retrieval from Gameplay Videos Using Vision-Language Models**|Unconfirmed|[2508.04895](http://arxiv.org/abs/2508.04895)|null|
+|**2025-08-06**|**Dual-Stream Attention with Multi-Modal Queries for Object Detection in Transportation Applications**|Unconfirmed|[2508.04868](http://arxiv.org/abs/2508.04868)|**[link](https://github.com/DET-LIP/DAMM}{GitHub)**|
 |**2025-08-01**|**MMRAG-DocQA: A Multi-Modal Retrieval-Augmented Generation Method for Document Question-Answering with Hierarchical Index and Multi-Granularity Retrieval**|Unconfirmed|[2508.00579](http://arxiv.org/abs/2508.00579)|null|
 |**2025-08-01**|**Training-Free Class Purification for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2508.00557](http://arxiv.org/abs/2508.00557)|null|
 |**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|Unconfirmed|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-23**|**HySafe-AI: Hybrid Safety Architectural Analysis Framework for AI Systems: A Case Study**|Unconfirmed|[2507.17118](http://arxiv.org/abs/2507.17118)|null|
 |**2025-07-23**|**FedVLM: Scalable Personalized Vision-Language Models through Federated Learning**|Unconfirmed|[2507.17088](http://arxiv.org/abs/2507.17088)|null|
 |**2025-07-22**|**VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings**|Unconfirmed|[2507.17080](http://arxiv.org/abs/2507.17080)|null|
-|**2025-07-22**|**Controllable Hybrid Captioner for Improved Long-form Video Understanding**|Unconfirmed|[2507.17047](http://arxiv.org/abs/2507.17047)|null|
-|**2025-07-22**|**Semi-off-Policy Reinforcement Learning for Vision-Language Slow-thinking Reasoning**|Unconfirmed|[2507.16814](http://arxiv.org/abs/2507.16814)|null|
-|**2025-07-22**|**Cooling Matters: Benchmarking Large Language Models and Vision-Language Models on Liquid-Cooled Versus Air-Cooled H100 GPU Systems**|Unconfirmed|[2507.16781](http://arxiv.org/abs/2507.16781)|null|
-|**2025-07-22**|**Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation**|Unconfirmed|[2507.16716](http://arxiv.org/abs/2507.16716)|**[link](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)**|
-|**2025-07-22**|**Experience is the Best Teacher: Grounding VLMs for Robotics through Self-Generated Memory**|Unconfirmed|[2507.16713](http://arxiv.org/abs/2507.16713)|null|
-|**2025-07-22**|**Spatial 3D-LLM: Exploring Spatial Awareness in 3D Vision-Language Models**|Unconfirmed|[2507.16524](http://arxiv.org/abs/2507.16524)|**[link](https://github.com/bjshuyuan/Spatial-3D-LLM)**|
-|**2025-07-22**|**SceneLoom: Communicating Data with Scene Context**|Unconfirmed|[2507.16466](http://arxiv.org/abs/2507.16466)|null|
-|**2025-07-22**|**Quality Text, Robust Vision: The Role of Language in Enhancing Visual Robustness of Vision-Language Models**|Unconfirmed|[2507.16257](http://arxiv.org/abs/2507.16257)|**[link](https://github.com/futakw/QTAFT)**|
-|**2025-07-22**|**SeC: Advancing Complex Video Object Segmentation via Progressive Concept Construction**|Unconfirmed|[2507.15852](http://arxiv.org/abs/2507.15852)|**[link](https://github.com/OpenIXCLab/SeC)**|
-|**2025-07-21**|**Can Your Model Separate Yolks with a Water Bottle? Benchmarking Physical Commonsense Understanding in Video Generation Models**|Unconfirmed|[2507.15824](http://arxiv.org/abs/2507.15824)|null|
-|**2025-07-23**|**Visual-Language Model Knowledge Distillation Method for Image Quality Assessment**|Unconfirmed|[2507.15680](http://arxiv.org/abs/2507.15680)|null|
-|**2025-07-21**|**Smart Eyes for Silent Threats: VLMs and In-Context Learning for THz Imaging**|Unconfirmed|[2507.15576](http://arxiv.org/abs/2507.15576)|**[link](https://github.com/Nicolas-Poggi/Project_THz_Classification/tree/main}{GitHub)**|
-|**2025-07-21**|**HOLa: Zero-Shot HOI Detection with Low-Rank Decomposed VLM Feature Adaptation**|Unconfirmed|[2507.15542](http://arxiv.org/abs/2507.15542)|**[link](https://github.com/ChelsieLei/HOLa)**|
-|**2025-07-21**|**Chart-R1: Chain-of-Thought Supervision and Reinforcement for Advanced Chart Reasoner**|Unconfirmed|[2507.15509](http://arxiv.org/abs/2507.15509)|null|
-|**2025-07-21**|**One Last Attention for Your Vision-Language Model**|Unconfirmed|[2507.15480](http://arxiv.org/abs/2507.15480)|**[link](https://github.com/khufia/RAda/tree/main}{github.com/khufia/RAda)**|
-|**2025-07-21**|**EgoPrune: Efficient Token Pruning for Egomotion Video Reasoning in Embodied Agent**|Unconfirmed|[2507.15428](http://arxiv.org/abs/2507.15428)|null|
-|**2025-07-21**|**In-context Learning of Vision Language Models for Detection of Physical and Digital Attacks against Face Recognition Systems**|Unconfirmed|[2507.15285](http://arxiv.org/abs/2507.15285)|null|
-|**2025-07-20**|**Survey of GenAI for Automotive Software Development: From Requirements to Executable Code**|Unconfirmed|[2507.15025](http://arxiv.org/abs/2507.15025)|null|
-|**2025-07-20**|**Hierarchical Cross-modal Prompt Learning for Vision-Language Models**|Unconfirmed|[2507.14976](http://arxiv.org/abs/2507.14976)|**[link](https://github.com/zzeoZheng/HiCroPL)**|
-|**2025-07-20**|**FinChart-Bench: Benchmarking Financial Chart Comprehension in Vision-Language Models**|Unconfirmed|[2507.14823](http://arxiv.org/abs/2507.14823)|null|
-|**2025-07-19**|**IRGPT: Understanding Real-world Infrared Image with Bi-cross-modal Curriculum on Large-scale Benchmark**|Unconfirmed|[2507.14449](http://arxiv.org/abs/2507.14449)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 108 / 128 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 108 / 128 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>

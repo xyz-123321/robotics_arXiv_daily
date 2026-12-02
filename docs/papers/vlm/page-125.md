@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 125 / 128 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 125 / 128 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>
@@ -34,6 +34,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-28**|**SpatialReasoner: Towards Explicit and Generalizable 3D Spatial Reasoning**|Unconfirmed|[2504.20024](http://arxiv.org/abs/2504.20024)|**[link](https://spatial-reasoner.github.io)**|
+|**2025-04-28**|**EcoWikiRS: Learning Ecological Representation of Satellite Images from Weak Supervision with Species Observations and Wikipedia**|Unconfirmed|[2504.19742](http://arxiv.org/abs/2504.19742)|**[link](https://github.com/eceo-epfl/EcoWikiRS)**|
+|**2025-04-28**|**Contrastive Language-Image Learning with Augmented Textual Prompts for 3D/4D FER Using Vision-Language Model**|Unconfirmed|[2504.19739](http://arxiv.org/abs/2504.19739)|null|
+|**2025-04-28**|**VCM: Vision Concept Modeling Based on Implicit Contrastive Learning with Vision-Language Instruction Fine-Tuning**|Unconfirmed|[2504.19627](http://arxiv.org/abs/2504.19627)|null|
+|**2025-04-28**|**LR-IAD:Mask-Free Industrial Anomaly Detection with Logical Reasoning**|Unconfirmed|[2504.19524](http://arxiv.org/abs/2504.19524)|**[link](https://github.com/LilaKen/LR-IAD)**|
+|**2025-04-27**|**DeepSPG: Exploring Deep Semantic Prior Guidance for Low-light Image Enhancement with Multimodal Learning**|Unconfirmed|[2504.19127](http://arxiv.org/abs/2504.19127)|**[link](https://github.com/Wenyuzhy/DeepSPG)**|
+|**2025-04-27**|**Boosting Single-domain Generalized Object Detection via Vision-Language Knowledge Interaction**|Unconfirmed|[2504.19086](http://arxiv.org/abs/2504.19086)|null|
+|**2025-04-26**|**Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation**|Unconfirmed|[2504.18856](http://arxiv.org/abs/2504.18856)|**[link](https://github.com/BasitAlawode/MR-PLIP)**|
+|**2025-04-26**|**Video CLIP Model for Multi-View Echocardiography Interpretation**|Unconfirmed|[2504.18800](http://arxiv.org/abs/2504.18800)|**[link](https://github.com/UTcardiology/video-echo-clip)**|
+|**2025-04-25**|**A Review of 3D Object Detection with Vision-Language Models**|Unconfirmed|[2504.18738](http://arxiv.org/abs/2504.18738)|null|
+|**2025-04-25**|**Proof-of-TBI -- Fine-Tuned Vision Language Model Consortium and OpenAI-o3 Reasoning LLM-Based Medical Diagnosis Support System for Mild Traumatic Brain Injury (TBI) Prediction**|Unconfirmed|[2504.18671](http://arxiv.org/abs/2504.18671)|null|
+|**2025-04-25**|**Generalization Capability for Imitation Learning**|Unconfirmed|[2504.18538](http://arxiv.org/abs/2504.18538)|null|
+|**2025-04-25**|**Fast-Slow Thinking for Large Vision-Language Model Reasoning**|Unconfirmed|[2504.18458](http://arxiv.org/abs/2504.18458)|null|
+|**2025-04-25**|**Reason Like a Radiologist: Chain-of-Thought and Reinforcement Learning for Verifiable Report Generation**|Unconfirmed|[2504.18453](http://arxiv.org/abs/2504.18453)|null|
+|**2025-04-25**|**Revisiting Data Auditing in Large Vision-Language Models**|Unconfirmed|[2504.18349](http://arxiv.org/abs/2504.18349)|null|
+|**2025-04-25**|**A Large Vision-Language Model based Environment Perception System for Visually Impaired People**|Unconfirmed|[2504.18027](http://arxiv.org/abs/2504.18027)|null|
+|**2025-04-24**|**CAMU: Context Augmentation for Meme Understanding**|Unconfirmed|[2504.17902](http://arxiv.org/abs/2504.17902)|null|
+|**2025-04-24**|**FashionM3: Multimodal, Multitask, and Multiround Fashion Assistant based on Unified Vision-Language Model**|Unconfirmed|[2504.17826](http://arxiv.org/abs/2504.17826)|null|
+|**2025-04-25**|**Data-Driven Calibration of Prediction Sets in Large Vision-Language Models Based on Inductive Conformal Prediction**|Unconfirmed|[2504.17671](http://arxiv.org/abs/2504.17671)|null|
+|**2025-04-24**|**SDVPT: Semantic-Driven Visual Prompt Tuning for Open-World Object Counting**|Unconfirmed|[2504.17395](http://arxiv.org/abs/2504.17395)|null|
+|**2025-04-24**|**M-MRE: Extending the Mutual Reinforcement Effect to Multimodal Information Extraction**|Unconfirmed|[2504.17353](http://arxiv.org/abs/2504.17353)|null|
 |**2025-04-24**|**DIMT25@ICDAR2025: HW-TSC's End-to-End Document Image Machine Translation System Leveraging Large Vision-Language Model**|Unconfirmed|[2504.17315](http://arxiv.org/abs/2504.17315)|null|
 |**2025-04-24**|**Cracking the Code of Action: a Generative Approach to Affordances for Reinforcement Learning**|Unconfirmed|[2504.17282](http://arxiv.org/abs/2504.17282)|null|
 |**2025-04-24**|**Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation**|Unconfirmed|[2504.17207](http://arxiv.org/abs/2504.17207)|**[link](https://apc-vlm.github.io/)**|
@@ -63,31 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-20**|**LGD: Leveraging Generative Descriptions for Zero-Shot Referring Image Segmentation**|Unconfirmed|[2504.14467](http://arxiv.org/abs/2504.14467)|null|
 |**2025-04-20**|**Neglected Risks: The Disturbing Reality of Children's Images in Datasets and the Urgent Call for Accountability**|Unconfirmed|[2504.14446](http://arxiv.org/abs/2504.14446)|null|
 |**2025-04-19**|**Hydra: An Agentic Reasoning Approach for Enhancing Adversarial Robustness and Mitigating Hallucinations in Vision-Language Models**|Unconfirmed|[2504.14395](http://arxiv.org/abs/2504.14395)|null|
-|**2025-04-19**|**How Well Can General Vision-Language Models Learn Medicine By Watching Public Educational Videos?**|Unconfirmed|[2504.14391](http://arxiv.org/abs/2504.14391)|null|
-|**2025-04-19**|**A Multimodal Recaptioning Framework to Account for Perceptual Diversity in Multilingual Vision-Language Modeling**|Unconfirmed|[2504.14359](http://arxiv.org/abs/2504.14359)|null|
-|**2025-04-19**|**Diffusion-based Dynamic Contract for Federated AI Agent Construction in Mobile Metaverses**|Unconfirmed|[2504.14326](http://arxiv.org/abs/2504.14326)|null|
-|**2025-04-19**|**Enhancing Multimodal In-Context Learning for Image Classification through Coreset Optimization**|Unconfirmed|[2504.14200](http://arxiv.org/abs/2504.14200)|null|
-|**2025-04-19**|**Bayesian Principles Improve Prompt Learning In Vision-Language Models**|Unconfirmed|[2504.14123](http://arxiv.org/abs/2504.14123)|null|
-|**2025-04-19**|**PEFT A2Z: Parameter-Efficient Fine-Tuning Survey for Large Language and Vision Models**|Unconfirmed|[2504.14117](http://arxiv.org/abs/2504.14117)|null|
-|**2025-04-21**|**Analysing the Robustness of Vision-Language-Models to Common Corruptions**|Unconfirmed|[2504.13690](http://arxiv.org/abs/2504.13690)|null|
-|**2025-04-18**|**EyecareGPT: Boosting Comprehensive Ophthalmology Understanding with Tailored Dataset, Benchmark and Model**|Unconfirmed|[2504.13650](http://arxiv.org/abs/2504.13650)|**[link](https://github.com/dcdmllm/eyecaregpt)**|
-|**2025-04-18**|**PV-VLM: A Multimodal Vision-Language Approach Incorporating Sky Images for Intra-Hour Photovoltaic Power Forecasting**|Unconfirmed|[2504.13624](http://arxiv.org/abs/2504.13624)|null|
-|**2025-04-18**|**Chain-of-Thought Textual Reasoning for Few-shot Temporal Action Localization**|Unconfirmed|[2504.13460](http://arxiv.org/abs/2504.13460)|**[link](https://github.com/MICLAB-BUPT/VAL-VLM)**|
-|**2025-04-17**|**VLLFL: A Vision-Language Model Based Lightweight Federated Learning Framework for Smart Agriculture**|Unconfirmed|[2504.13365](http://arxiv.org/abs/2504.13365)|null|
-|**2025-04-17**|**Chain-of-Modality: Learning Manipulation Programs from Multimodal Human Videos with Vision-Language-Models**|Unconfirmed|[2504.13351](http://arxiv.org/abs/2504.13351)|null|
-|**2025-04-17**|**WildFireCan-MMD: A Multimodal dataset for Classification of User-generated Content During Wildfires in Canada**|Unconfirmed|[2504.13231](http://arxiv.org/abs/2504.13231)|null|
-|**2025-04-17**|**PerceptionLM: Open-Access Data and Models for Detailed Visual Understanding**|Unconfirmed|[2504.13180](http://arxiv.org/abs/2504.13180)|**[link](https://github.com/facebookresearch/perception_models)**|
-|**2025-04-17**|**Generate, but Verify: Reducing Hallucination in Vision-Language Models with Retrospective Resampling**|Unconfirmed|[2504.13169](http://arxiv.org/abs/2504.13169)|**[link](https://github.com/tsunghan-wu/reverse_vlm)**|
-|**2025-04-17**|**Low-hallucination Synthetic Captions for Large-Scale Vision-Language Model Pre-training**|Unconfirmed|[2504.13123](http://arxiv.org/abs/2504.13123)|null|
-|**2025-04-17**|**Probing and Inducing Combinational Creativity in Vision-Language Models**|Unconfirmed|[2504.13120](http://arxiv.org/abs/2504.13120)|**[link](https://ppyyqq.github.io/aicc/)**|
-|**2025-04-17**|**Object-Driven Narrative in AR: A Scenario-Metaphor Framework with VLM Integration**|Unconfirmed|[2504.13119](http://arxiv.org/abs/2504.13119)|null|
-|**2025-04-17**|**Early Accessibility: Automating Alt-Text Generation for UI Icons During App Development**|Unconfirmed|[2504.13069](http://arxiv.org/abs/2504.13069)|null|
-|**2025-04-17**|**NoisyRollout: Reinforcing Visual Reasoning with Data Augmentation**|Unconfirmed|[2504.13055](http://arxiv.org/abs/2504.13055)|null|
-|**2025-04-17**|**Embodied-R: Collaborative Framework for Activating Embodied Spatial Reasoning in Foundation Models via Reinforcement Learning**|Unconfirmed|[2504.12680](http://arxiv.org/abs/2504.12680)|**[link](https://github.com/embodiedcity/embodied-r.code)**|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 125 / 128 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 125 / 128 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>

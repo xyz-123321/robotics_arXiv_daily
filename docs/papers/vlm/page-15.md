@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
+|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
+|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
+|**2026-10-01**|**Token-Level Video Reinforcement Learning**|Unconfirmed|[2610.01973](http://arxiv.org/abs/2610.01973)|null|
+|**2026-10-01**|**SIEVE: Selective attention-value Suppression for Vision-Language Models Unlearning**|Unconfirmed|[2610.01962](http://arxiv.org/abs/2610.01962)|null|
+|**2026-10-01**|**Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models**|Unconfirmed|[2610.01944](http://arxiv.org/abs/2610.01944)|**[link](https://github.com/iabh1shekbasu/anti-persona)**|
+|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
+|**2026-10-01**|**MoLE: Mixture of Latent Experts for Complementary Visual Reasoning**|Unconfirmed|[2610.01917](http://arxiv.org/abs/2610.01917)|null|
+|**2026-10-01**|**LineupRL: Verifiable Reinforcement Learning for Time Series Captioning via Caption-to-Series Identification**|Unconfirmed|[2610.01800](http://arxiv.org/abs/2610.01800)|null|
+|**2026-10-01**|**VETO: Video Efficient Token Optimization for Vision Language Models**|Unconfirmed|[2610.01785](http://arxiv.org/abs/2610.01785)|null|
+|**2026-10-01**|**Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding**|Unconfirmed|[2610.01754](http://arxiv.org/abs/2610.01754)|null|
+|**2026-10-01**|**Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models**|Unconfirmed|[2610.01687](http://arxiv.org/abs/2610.01687)|null|
+|**2026-10-01**|**Not All Error Yields to Scale: Where Scaling Stops in Vision-Language Inference**|Unconfirmed|[2610.01640](http://arxiv.org/abs/2610.01640)|null|
+|**2026-10-01**|**Beyond Domain-Level Adaptation: Margin-Oriented Semantic-Appearance Interaction Correction for Personalized Federated Vision-Language Models**|Unconfirmed|[2610.01625](http://arxiv.org/abs/2610.01625)|null|
+|**2026-10-01**|**AiSearch: Interactive Multi-Modal Search with VLMs**|Unconfirmed|[2610.01389](http://arxiv.org/abs/2610.01389)|null|
+|**2026-10-01**|**Dyna3: VLM-Guided Training-Free 4D Reconstruction via Depth Foundation Models**|Unconfirmed|[2610.01286](http://arxiv.org/abs/2610.01286)|null|
+|**2026-09-30**|**WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents**|Unconfirmed|[2609.40325](http://arxiv.org/abs/2609.40325)|null|
+|**2026-09-30**|**STARS: From Spatiotemporal Dynamics to Social Representations in Human-Robot Interaction**|Unconfirmed|[2609.40245](http://arxiv.org/abs/2609.40245)|**[link](https://larg.github.io/stars/)**|
+|**2026-09-30**|**Less Data, Better Timing: Student-Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding**|Unconfirmed|[2609.40055](http://arxiv.org/abs/2609.40055)|null|
+|**2026-09-30**|**CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding**|Unconfirmed|[2609.39924](http://arxiv.org/abs/2609.39924)|**[link](https://github.com/ernie-research/CoVisco.git)**|
+|**2026-09-30**|**MCD: Causal Distillation of Multimodal In-Context Learning in Large Vision-Language Models**|Unconfirmed|[2609.39920](http://arxiv.org/abs/2609.39920)|null|
 |**2026-09-30**|**Learning Where to Look: Anatomical Grounding and Guided Attention for Cardiac MRI Vision-Language Models**|Unconfirmed|[2609.39899](http://arxiv.org/abs/2609.39899)|null|
 |**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|Unconfirmed|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
 |**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|Unconfirmed|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
 |**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
 |**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|Unconfirmed|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
-|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|Unconfirmed|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
-|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|Unconfirmed|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
-|**2026-09-29**|**LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension**|Unconfirmed|[2609.37426](http://arxiv.org/abs/2609.37426)|null|
-|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|Unconfirmed|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
-|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|Unconfirmed|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
-|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|Unconfirmed|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
-|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|Unconfirmed|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
-|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|Unconfirmed|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
-|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|Unconfirmed|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
-|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|Unconfirmed|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
-|**2026-09-28**|**From internal representations to model improvement through prediction errors**|Unconfirmed|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
-|**2026-09-28**|**Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models**|Unconfirmed|[2609.35294](http://arxiv.org/abs/2609.35294)|null|
-|**2026-09-28**|**Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment**|Unconfirmed|[2609.35291](http://arxiv.org/abs/2609.35291)|null|
-|**2026-09-28**|**When Words Speak Louder than Images: Towards Understanding Language Bias in Vision-Language Models**|Unconfirmed|[2609.35272](http://arxiv.org/abs/2609.35272)|null|
-|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|Unconfirmed|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
-|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|Unconfirmed|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
-|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|Unconfirmed|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
-|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|Unconfirmed|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
-|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|Unconfirmed|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
-|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
-|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|Unconfirmed|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

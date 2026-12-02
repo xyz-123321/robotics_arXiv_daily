@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 53 / 128 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 53 / 128 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-12**|**BareBones: Benchmarking Zero-Shot Geometric Comprehension in VLMs**|Unconfirmed|[2604.10528](http://arxiv.org/abs/2604.10528)|null|
+|**2026-04-12**|**From Perception to Planning: Evolving Ego-Centric Task-Oriented Spatiotemporal Reasoning via Curriculum Learning**|Unconfirmed|[2604.10517](http://arxiv.org/abs/2604.10517)|null|
+|**2026-04-12**|**A Progressive Training Strategy for Vision-Language Models to Counteract Spatio-Temporal Hallucinations in Embodied Reasoning**|Unconfirmed|[2604.10506](http://arxiv.org/abs/2604.10506)|null|
+|**2026-04-12**|**Enhancing Fine-Grained Spatial Grounding in 3D CT Report Generation via Discriminative Guidance**|Unconfirmed|[2604.10437](http://arxiv.org/abs/2604.10437)|null|
+|**2026-04-12**|**SignReasoner: Compositional Reasoning for Complex Traffic Sign Understanding via Functional Structure Units**|Unconfirmed|[2604.10436](http://arxiv.org/abs/2604.10436)|null|
+|**2026-04-12**|**DiningBench: A Hierarchical Multi-view Benchmark for Perception and Reasoning in the Dietary Domain**|Unconfirmed|[2604.10425](http://arxiv.org/abs/2604.10425)|**[link](https://github.com/meituan/DiningBench)**|
+|**2026-04-11**|**Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking**|Unconfirmed|[2604.10299](http://arxiv.org/abs/2604.10299)|**[link](https://github.com/Landsayy/AttentionJailbreak)**|
+|**2026-04-11**|**SVSR: A Self-Verification and Self-Rectification Paradigm for Multimodal Reasoning**|Unconfirmed|[2604.10228](http://arxiv.org/abs/2604.10228)|null|
+|**2026-04-11**|**Edu-MMBias: A Three-Tier Multimodal Benchmark for Auditing Social Bias in Vision-Language Models under Educational Contexts**|Unconfirmed|[2604.10200](http://arxiv.org/abs/2604.10200)|null|
+|**2026-04-11**|**Radiology Report Generation for Low-Quality X-Ray Images**|Unconfirmed|[2604.10188](http://arxiv.org/abs/2604.10188)|null|
+|**2026-04-11**|**JARVIS: A Just-in-Time AR Visual Instruction System for Cross-Reality Task Guidance**|Unconfirmed|[2604.10108](http://arxiv.org/abs/2604.10108)|null|
+|**2026-04-11**|**On The Application of Linear Attention in Multimodal Transformers**|Unconfirmed|[2604.10064](http://arxiv.org/abs/2604.10064)|null|
+|**2026-04-11**|**Mosaic: Cross-Modal Clustering for Efficient Video Understanding**|Unconfirmed|[2604.10060](http://arxiv.org/abs/2604.10060)|null|
+|**2026-04-11**|**Counting to Four is still a Chore for VLMs**|Unconfirmed|[2604.10039](http://arxiv.org/abs/2604.10039)|**[link](https://github.com/leduy99/-CVPRW26-Modality-Attention-Share)**|
+|**2026-04-10**|**Cross-Cultural Value Awareness in Large Vision-Language Models**|Unconfirmed|[2604.09945](http://arxiv.org/abs/2604.09945)|null|
+|**2026-04-10**|**BLPR: Robust License Plate Recognition under Viewpoint and Illumination Variations via Confidence-Driven VLM Fallback**|Unconfirmed|[2604.09927](http://arxiv.org/abs/2604.09927)|null|
+|**2026-04-10**|**From UAV Imagery to Agronomic Reasoning: A Multimodal LLM Benchmark for Plant Phenotyping**|Unconfirmed|[2604.09907](http://arxiv.org/abs/2604.09907)|null|
+|**2026-04-10**|**What do your logits know? (The answer may surprise you!)**|Unconfirmed|[2604.09885](http://arxiv.org/abs/2604.09885)|null|
+|**2026-04-10**|**Is There Knowledge Left to Extract? Evidence of Fragility in Medically Fine-Tuned Vision-Language Models**|Unconfirmed|[2604.09841](http://arxiv.org/abs/2604.09841)|null|
+|**2026-04-10**|**Text-Guided 6D Object Pose Rearrangement via Closed-Loop VLM Agents**|Unconfirmed|[2604.09781](http://arxiv.org/abs/2604.09781)|null|
+|**2026-04-10**|**Seeing is Believing: Robust Vision-Guided Cross-Modal Prompt Learning under Label Noise**|Unconfirmed|[2604.09532](http://arxiv.org/abs/2604.09532)|**[link](https://github.com/gezbww/Vis_Prompt)**|
 |**2026-04-10**|**VisionFoundry: Teaching VLMs Visual Perception with Synthetic Images**|Unconfirmed|[2604.09531](http://arxiv.org/abs/2604.09531)|**[link](https://zlab-princeton.github.io/VisionFoundry/)**|
 |**2026-04-10**|**VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning**|Unconfirmed|[2604.09529](http://arxiv.org/abs/2604.09529)|**[link](https://github.com/Mr-Loevan/VL-Calibration)**|
 |**2026-04-10**|**VISOR: Agentic Visual Retrieval-Augmented Generation via Iterative Search and Over-horizon Reasoning**|Unconfirmed|[2604.09508](http://arxiv.org/abs/2604.09508)|**[link](https://github.com/syc1336/VISOR)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-09**|**Can Vision Language Models Judge Action Quality? An Empirical Evaluation**|Unconfirmed|[2604.08294](http://arxiv.org/abs/2604.08294)|null|
 |**2026-04-09**|**EditCaption: Human-Aligned Instruction Synthesis for Image Editing via Supervised Fine-Tuning and Direct Preference Optimization**|Unconfirmed|[2604.08213](http://arxiv.org/abs/2604.08213)|null|
 |**2026-04-09**|**Vision-Language Foundation Models for Comprehensive Automated Pavement Condition Assessment**|Unconfirmed|[2604.08212](http://arxiv.org/abs/2604.08212)|null|
-|**2026-04-09**|**MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning**|Unconfirmed|[2604.08203](http://arxiv.org/abs/2604.08203)|null|
-|**2026-04-09**|**A Statistical-AI Framework for Detecting Transient Flares in SDSS Stripe 82 Quasar Light Curves**|Unconfirmed|[2604.08196](http://arxiv.org/abs/2604.08196)|null|
-|**2026-04-09**|**ViVa: A Video-Generative Value Model for Robot Reinforcement Learning**|Unconfirmed|[2604.08168](http://arxiv.org/abs/2604.08168)|null|
-|**2026-04-09**|**T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation**|Unconfirmed|[2604.08167](http://arxiv.org/abs/2604.08167)|null|
-|**2026-04-09**|**Small Vision-Language Models are Smart Compressors for Long Video Understanding**|Unconfirmed|[2604.08120](http://arxiv.org/abs/2604.08120)|**[link](https://FeiElysia.github.io/tempo-page/)**|
-|**2026-04-09**|**OV-Stitcher: A Global Context-Aware Framework for Training-Free Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2604.08110](http://arxiv.org/abs/2604.08110)|null|
-|**2026-04-09**|**AtlasOCR: Building the First Open-Source Darija OCR Model with Vision Language Models**|Unconfirmed|[2604.08070](http://arxiv.org/abs/2604.08070)|null|
-|**2026-04-09**|**Few-Shot Incremental 3D Object Detection in Dynamic Indoor Environments**|Unconfirmed|[2604.07997](http://arxiv.org/abs/2604.07997)|**[link](https://github.com/zyrant/FI3Det)**|
-|**2026-04-09**|**DSCA: Dynamic Subspace Concept Alignment for Lifelong VLM Editing**|Unconfirmed|[2604.07965](http://arxiv.org/abs/2604.07965)|null|
-|**2026-04-09**|**WorldMAP: Bootstrapping Vision-Language Navigation Trajectory Prediction with Generative World Models**|Unconfirmed|[2604.07957](http://arxiv.org/abs/2604.07957)|null|
-|**2026-04-09**|**Mitigating Entangled Steering in Large Vision-Language Models for Hallucination Reduction**|Unconfirmed|[2604.07914](http://arxiv.org/abs/2604.07914)|null|
-|**2026-04-09**|**ParkSense: Where Should a Delivery Driver Park? Leveraging Idle AV Compute and Vision-Language Models**|Unconfirmed|[2604.07912](http://arxiv.org/abs/2604.07912)|null|
-|**2026-04-09**|**AgriChain Visually Grounded Expert Verified Reasoning for Interpretable Agricultural Vision Language Models**|Unconfirmed|[2604.07814](http://arxiv.org/abs/2604.07814)|**[link](https://github.com/hazzanabeel12-netizen/agrichain)**|
-|**2026-04-09**|**Latent Anomaly Knowledge Excavation: Unveiling Sparse Sensitive Neurons in Vision-Language Models**|Unconfirmed|[2604.07802](http://arxiv.org/abs/2604.07802)|null|
-|**2026-04-09**|**RoboAgent: Chaining Basic Capabilities for Embodied Task Planning**|Unconfirmed|[2604.07774](http://arxiv.org/abs/2604.07774)|**[link](https://github.com/woyut/RoboAgent_CVPR26)**|
-|**2026-04-09**|**Towards Knowledgeable Deep Research: Framework and Benchmark**|Unconfirmed|[2604.07720](http://arxiv.org/abs/2604.07720)|null|
-|**2026-04-09**|**Vision-Language Navigation for Aerial Robots: Towards the Era of Large Language Models**|Unconfirmed|[2604.07705](http://arxiv.org/abs/2604.07705)|null|
-|**2026-04-08**|**Appear2Meaning: A Cross-Cultural Benchmark for Structured Cultural Metadata Inference from Images**|Unconfirmed|[2604.07338](http://arxiv.org/abs/2604.07338)|null|
-|**2026-04-08**|**Learning to Search: A Decision-Based Agent for Knowledge-Based Visual Question Answering**|Unconfirmed|[2604.07146](http://arxiv.org/abs/2604.07146)|null|
-|**2026-04-08**|**A Utility-preserving De-identification Pipeline for Cross-hospital Radiology Data Sharing**|Unconfirmed|[2604.07128](http://arxiv.org/abs/2604.07128)|null|
-|**2026-04-08**|**KITE: Keyframe-Indexed Tokenized Evidence for VLM-Based Robot Failure Analysis**|Unconfirmed|[2604.07034](http://arxiv.org/abs/2604.07034)|**[link](https://m80hz.github.io/kite/)**|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 53 / 128 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 53 / 128 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

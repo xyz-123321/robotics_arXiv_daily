@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 22 / 128 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 22 / 128 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-04**|**PetQA: Benchmarking Veterinary Knowledge and Clinical Reasoning**|Unconfirmed|[2609.04598](http://arxiv.org/abs/2609.04598)|null|
+|**2026-09-03**|**VISTA: Dense Multi-Label Classroom Coding with Vision-Language Models**|Unconfirmed|[2609.04550](http://arxiv.org/abs/2609.04550)|**[link](https://github.com/ajfranck/VISTA)**|
+|**2026-09-03**|**AdaptVPR: Route-Aware Hard Positive Generation for Robust Visual Place Recognition**|Unconfirmed|[2609.04369](http://arxiv.org/abs/2609.04369)|**[link](https://github.com/chenshunpeng/AdaptVPR)**|
+|**2026-09-03**|**MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering**|Unconfirmed|[2609.04336](http://arxiv.org/abs/2609.04336)|null|
+|**2026-09-03**|**Principia: Relational Physics Tests for Video Models**|Unconfirmed|[2609.04200](http://arxiv.org/abs/2609.04200)|**[link](https://principiabench.github.io/)**|
+|**2026-09-03**|**IchthyoNoma: Nomenclature and Context Sensitivity of Zero-Shot Biological Vision--Language Models for Bangladeshi Freshwater Fish Recognition**|Unconfirmed|[2609.03985](http://arxiv.org/abs/2609.03985)|null|
+|**2026-09-03**|**WorldReward: Reward Modeling for Camera-Conditioned World Models**|Unconfirmed|[2609.03952](http://arxiv.org/abs/2609.03952)|**[link](https://codegoat24.github.io/WorldReward)**|
+|**2026-09-03**|**When Vision Meets Graphs: A Survey on Graph Reasoning and Learning**|Unconfirmed|[2609.03816](http://arxiv.org/abs/2609.03816)|null|
+|**2026-09-03**|**SVG-Score: Human-Aligned Evaluation of Text-to-SVG Generation**|Unconfirmed|[2609.03806](http://arxiv.org/abs/2609.03806)|null|
+|**2026-09-03**|**A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval**|Unconfirmed|[2609.03788](http://arxiv.org/abs/2609.03788)|null|
+|**2026-09-03**|**Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning**|Unconfirmed|[2609.03729](http://arxiv.org/abs/2609.03729)|null|
+|**2026-09-03**|**MetaStructAtlas: A Grounded 3D Vision-Language Dataset and Benchmark for Functional and Structural Reasoning in Whole-Body PET/CT**|Unconfirmed|[2609.03690](http://arxiv.org/abs/2609.03690)|null|
+|**2026-09-03**|**CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding**|Unconfirmed|[2609.03675](http://arxiv.org/abs/2609.03675)|null|
+|**2026-09-03**|**FailBench: How Reliable are VLMs at Judging Robot Task Success?**|Unconfirmed|[2609.03611](http://arxiv.org/abs/2609.03611)|null|
+|**2026-09-03**|**SafeRI: Recognition and Intervention for Token-Level Safety Intervention in Large Vision Language Models**|Unconfirmed|[2609.03544](http://arxiv.org/abs/2609.03544)|null|
+|**2026-09-03**|**Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models**|Unconfirmed|[2609.03493](http://arxiv.org/abs/2609.03493)|null|
+|**2026-09-03**|**Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations**|Unconfirmed|[2609.03426](http://arxiv.org/abs/2609.03426)|null|
+|**2026-09-03**|**Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data**|Unconfirmed|[2609.03391](http://arxiv.org/abs/2609.03391)|null|
+|**2026-09-03**|**FPCO-Dialog: A Multi-Turn False-Premise Benchmark for Correction and Cooperation in Vision-Language Models**|Unconfirmed|[2609.03331](http://arxiv.org/abs/2609.03331)|**[link](https://github.com/lab-klc/FPCO-Dialog)**|
+|**2026-09-03**|**R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models**|Unconfirmed|[2609.03276](http://arxiv.org/abs/2609.03276)|null|
+|**2026-09-02**|**Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization**|Unconfirmed|[2609.03158](http://arxiv.org/abs/2609.03158)|null|
 |**2026-09-02**|**Solving the Needle-in-a-Haystack Problem in Mammography Vision-Language Model with Differentiable Subset Sampling**|Unconfirmed|[2609.03085](http://arxiv.org/abs/2609.03085)|**[link](https://github.com/Youngseok0001/TopKSigLIP)**|
 |**2026-09-02**|**Sparse concept attribution for histomorphological hypothesis generation from whole-slide classifiers**|Unconfirmed|[2609.02985](http://arxiv.org/abs/2609.02985)|null|
 |**2026-09-02**|**RVSD: Retrieval Vision Sparse Decoding for Mitigating Visual Hallucinations in Large Vision-Language Models**|Unconfirmed|[2609.02731](http://arxiv.org/abs/2609.02731)|**[link](https://github.com/canjie-liu/RVSD)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-01**|**Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation**|Unconfirmed|[2609.00866](http://arxiv.org/abs/2609.00866)|null|
 |**2026-09-01**|**Towards Generalizable Visually Grounded Exploration of Household Devices**|Unconfirmed|[2609.00845](http://arxiv.org/abs/2609.00845)|null|
 |**2026-09-01**|**Visual Attention Faithfulness in Vision-Language Models is Heterogeneous**|Unconfirmed|[2609.00830](http://arxiv.org/abs/2609.00830)|null|
-|**2026-09-01**|**Text Capability Loss in Vision-Language Adaptation: An Attention-Sink Diagnosis**|Unconfirmed|[2609.00746](http://arxiv.org/abs/2609.00746)|**[link](https://github.com/minsik-choi126/sink-strength.)**|
-|**2026-09-01**|**Controllable Image Captioning with Prompt-Conditioned Scene Rewards**|Unconfirmed|[2609.00709](http://arxiv.org/abs/2609.00709)|**[link](https://focus-emnlp2026.github.io/)**|
-|**2026-09-01**|**From Saliency to Discriminability: Rank-Preserving Visual Token Pruning for VLM Rerankers**|Unconfirmed|[2609.00667](http://arxiv.org/abs/2609.00667)|null|
-|**2026-09-01**|**Separating perception from reasoning in vision-language models: a model-free render ceiling for crystal structures**|Unconfirmed|[2609.00663](http://arxiv.org/abs/2609.00663)|null|
-|**2026-09-01**|**Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning**|Unconfirmed|[2609.00658](http://arxiv.org/abs/2609.00658)|null|
-|**2026-09-01**|**You Cannot Photograph the Same Street Twice: Reliability Limits in Vision-Language Measurement of Urban Change**|Unconfirmed|[2609.00649](http://arxiv.org/abs/2609.00649)|null|
-|**2026-09-01**|**ExpArt-KG: Artwork Image Description Generation through Iterative Exploration of Knowledge Graphs**|Unconfirmed|[2609.00629](http://arxiv.org/abs/2609.00629)|null|
-|**2026-09-01**|**Restrict, Don't Retrain: Inference-Time VLM Guidance for Zero-Shot Aerial Segmentation**|Unconfirmed|[2609.00628](http://arxiv.org/abs/2609.00628)|null|
-|**2026-09-01**|**A Glance Is All You Need: Single-Pass Fine-Grained Image Captioning with SimLoss**|Unconfirmed|[2609.00591](http://arxiv.org/abs/2609.00591)|null|
-|**2026-08-31**|**Less Is More: Balancing Positive and Negative Space in Visual Concept Blending**|Unconfirmed|[2609.00476](http://arxiv.org/abs/2609.00476)|null|
-|**2026-08-31**|**SlideMix: Enhancing Whole Slide Image Analysis via Multimodal Shuffling**|Unconfirmed|[2609.00396](http://arxiv.org/abs/2609.00396)|**[link](https://github.com/Xia-Research-Lab/SlideMix)**|
-|**2026-08-31**|**FoldingAgent: Inferring Parametric Origami Procedures from Demonstration Videos**|Unconfirmed|[2609.00377](http://arxiv.org/abs/2609.00377)|**[link](https://maya-moriya.github.io/origami-page/)**|
-|**2026-08-31**|**Vision Is Not Overhead: One-Pass Block Drafting for Lossless Speculative Decoding in Vision-Language Models**|Unconfirmed|[2609.00355](http://arxiv.org/abs/2609.00355)|**[link](https://github.com/js-lee-AI/GLANCE)**|
-|**2026-08-31**|**Multi-View Reflective Surface Inspection via Semantic-Saliency Cross-Verification**|Unconfirmed|[2608.30997](http://arxiv.org/abs/2608.30997)|null|
-|**2026-08-31**|**LOCI: A Locator-Critic with Refinement Loop**|Unconfirmed|[2608.30959](http://arxiv.org/abs/2608.30959)|null|
-|**2026-08-31**|**LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation**|Unconfirmed|[2608.30935](http://arxiv.org/abs/2608.30935)|null|
-|**2026-08-31**|**Channel Gains to Captions: Task-Unified Multi-Level RF Sensing with Vision-Language Models**|Unconfirmed|[2608.30836](http://arxiv.org/abs/2608.30836)|null|
-|**2026-08-31**|**Do VLMs Share Safety Neurons Across Modalities?**|Unconfirmed|[2608.30750](http://arxiv.org/abs/2608.30750)|null|
-|**2026-08-31**|**BiG-SURE - Bipartite Graph for Semantic Uncertainty and Reliability Estimation of LLMs**|Unconfirmed|[2608.30646](http://arxiv.org/abs/2608.30646)|null|
-|**2026-08-31**|**GarmentWeaver: Schema-Aware Structured Synthesis for Multimodal Sewing Patterns**|Unconfirmed|[2608.30550](http://arxiv.org/abs/2608.30550)|null|
-|**2026-08-31**|**Lot Machine: Multimodal Lot Extraction from Auction Catalogs**|Unconfirmed|[2608.30510](http://arxiv.org/abs/2608.30510)|**[link](https://github.com/mathiaszinnen/auction-lot-extraction)**|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 22 / 128 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 22 / 128 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

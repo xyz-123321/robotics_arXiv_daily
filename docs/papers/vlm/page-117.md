@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-09**|**Taking Flight with Dialogue: Enabling Natural Language Control for PX4-based Drone Agent**|Unconfirmed|[2506.07509](http://arxiv.org/abs/2506.07509)|**[link](https://github.com/limshoonkit/ros2-agent-ws)**|
+|**2025-06-09**|**CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization**|Unconfirmed|[2506.07484](http://arxiv.org/abs/2506.07484)|**[link](https://github.com/url-kaist/CoCoA-Mix)**|
+|**2025-06-09**|**LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments**|Unconfirmed|[2506.07416](http://arxiv.org/abs/2506.07416)|null|
+|**2025-06-09**|**MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems**|Unconfirmed|[2506.07399](http://arxiv.org/abs/2506.07399)|null|
+|**2025-06-06**|**CoMemo: LVLMs Need Image Context with Image Memory**|Unconfirmed|[2506.06279](http://arxiv.org/abs/2506.06279)|null|
+|**2025-06-06**|**Movie Facts and Fibs (MF $^2$ ): A Benchmark for Long Movie Understanding**|Unconfirmed|[2506.06275](http://arxiv.org/abs/2506.06275)|null|
+|**2025-06-06**|**Challenging Vision-Language Models with Surgical Data: A New Dataset and Broad Benchmarking Study**|Unconfirmed|[2506.06232](http://arxiv.org/abs/2506.06232)|null|
+|**2025-06-06**|**GenIR: Generative Visual Feedback for Mental Image Retrieval**|Unconfirmed|[2506.06220](http://arxiv.org/abs/2506.06220)|null|
+|**2025-06-06**|**WisWheat: A Three-Tiered Vision-Language Dataset for Wheat Management**|Unconfirmed|[2506.06084](http://arxiv.org/abs/2506.06084)|null|
+|**2025-06-06**|**Full Conformal Adaptation of Medical Vision-Language Models**|Unconfirmed|[2506.06076](http://arxiv.org/abs/2506.06076)|**[link](https://github.com/jusiro/FCA)**|
+|**2025-06-06**|**BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning**|Unconfirmed|[2506.06072](http://arxiv.org/abs/2506.06072)|null|
+|**2025-06-06**|**MCA-Bench: A Multimodal Benchmark for Evaluating CAPTCHA Robustness Against VLM-based Attacks**|Unconfirmed|[2506.05982](http://arxiv.org/abs/2506.05982)|null|
+|**2025-06-06**|**Do Large Vision-Language Models Distinguish between the Actual and Apparent Features of Illusions?**|Unconfirmed|[2506.05765](http://arxiv.org/abs/2506.05765)|**[link](https://github.com/ynklab/FILM)**|
+|**2025-06-06**|**MoralCLIP: Contrastive Alignment of Vision-and-Language Representations with Moral Foundations Theory**|Unconfirmed|[2506.05696](http://arxiv.org/abs/2506.05696)|null|
+|**2025-06-05**|**MORSE-500: A Programmatically Controllable Video Benchmark to Stress-Test Multimodal Reasoning**|Unconfirmed|[2506.05523](http://arxiv.org/abs/2506.05523)|null|
+|**2025-06-05**|**Degradation-Aware Image Enhancement via Vision-Language Classification**|Unconfirmed|[2506.05450](http://arxiv.org/abs/2506.05450)|null|
+|**2025-06-09**|**Coordinated Robustness Evaluation Framework for Vision-Language Models**|Unconfirmed|[2506.05429](http://arxiv.org/abs/2506.05429)|null|
+|**2025-06-06**|**Does Your 3D Encoder Really Work? When Pretrain-SFT from 2D VLMs Meets 3D VLMs**|Unconfirmed|[2506.05318](http://arxiv.org/abs/2506.05318)|null|
+|**2025-06-05**|**MonkeyOCR: Document Parsing with a Structure-Recognition-Relation Triplet Paradigm**|Unconfirmed|[2506.05218](http://arxiv.org/abs/2506.05218)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
+|**2025-06-05**|**Quantifying Cross-Modality Memorization in Vision-Language Models**|Unconfirmed|[2506.05198](http://arxiv.org/abs/2506.05198)|null|
+|**2025-06-05**|**CIVET: Systematic Evaluation of Understanding in VLMs**|Unconfirmed|[2506.05146](http://arxiv.org/abs/2506.05146)|null|
 |**2025-06-05**|**PixCell: A generative foundation model for digital histopathology images**|Unconfirmed|[2506.05127](http://arxiv.org/abs/2506.05127)|**[link](https://histodiffusion.github.io/docs/projects/pixcell)**|
 |**2025-06-05**|**A Survey on Vietnamese Document Analysis and Recognition: Challenges and Future Directions**|Unconfirmed|[2506.05061](http://arxiv.org/abs/2506.05061)|null|
 |**2025-06-05**|**Hierarchical Language Models for Semantic Navigation and Manipulation in an Aerial-Ground Robotic System**|Unconfirmed|[2506.05020](http://arxiv.org/abs/2506.05020)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-03**|**Robustness in Both Domains: CLIP Needs a Robust Text Encoder**|Unconfirmed|[2506.03355](http://arxiv.org/abs/2506.03355)|**[link](https://github.com/LIONS-EPFL/LEAF)**|
 |**2025-06-03**|**Grounded Vision-Language Interpreter for Integrated Task and Motion Planning**|Unconfirmed|[2506.03270](http://arxiv.org/abs/2506.03270)|null|
 |**2025-06-03**|**OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models**|Unconfirmed|[2506.03135](http://arxiv.org/abs/2506.03135)|null|
-|**2025-06-03**|**EgoVLM: Policy Optimization for Egocentric Video Understanding**|Unconfirmed|[2506.03097](http://arxiv.org/abs/2506.03097)|**[link](https://github.com/adityavavre/VidEgoVLM)**|
-|**2025-06-03**|**DPO Learning with LLMs-Judge Signal for Computer Use Agents**|Unconfirmed|[2506.03095](http://arxiv.org/abs/2506.03095)|null|
-|**2025-06-03**|**From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit**|Unconfirmed|[2506.03093](http://arxiv.org/abs/2506.03093)|null|
-|**2025-06-03**|**Text-guided Generation of Efficient Personalized Inspection Plans**|Unconfirmed|[2506.02917](http://arxiv.org/abs/2506.02917)|null|
-|**2025-06-04**|**FlySearch: Exploring how vision-language models explore**|Unconfirmed|[2506.02896](http://arxiv.org/abs/2506.02896)|null|
-|**2025-06-03**|**Surfer-H Meets Holo1: Cost-Efficient Web Agent Powered by Open Weights**|Unconfirmed|[2506.02865](http://arxiv.org/abs/2506.02865)|null|
-|**2025-06-03**|**SemVink: Advancing VLMs' Semantic Understanding of Optical Illusions via Visual Global Thinking**|Unconfirmed|[2506.02803](http://arxiv.org/abs/2506.02803)|null|
-|**2025-06-04**|**Open-PMC-18M: A High-Fidelity Large Scale Medical Dataset for Multimodal Representation Learning**|Unconfirmed|[2506.02738](http://arxiv.org/abs/2506.02738)|null|
-|**2025-06-03**|**Iterative Self-Improvement of Vision Language Models for Image Scoring and Self-Explanation**|Unconfirmed|[2506.02708](http://arxiv.org/abs/2506.02708)|null|
-|**2025-06-03**|**Small Aid, Big Leap: Efficient Test-Time Adaptation for Vision-Language Models with AdaptNet**|Unconfirmed|[2506.02671](http://arxiv.org/abs/2506.02671)|**[link](https://github.com/walawalagoose/TTD)**|
-|**2025-06-03**|**Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models**|Unconfirmed|[2506.02557](http://arxiv.org/abs/2506.02557)|null|
-|**2025-06-03**|**Sign Language: Towards Sign Understanding for Robot Autonomy**|Unconfirmed|[2506.02556](http://arxiv.org/abs/2506.02556)|null|
-|**2025-06-03**|**SurgVLM: A Large Vision-Language Model and Systematic Evaluation Benchmark for Surgical Intelligence**|Unconfirmed|[2506.02555](http://arxiv.org/abs/2506.02555)|null|
-|**2025-06-03**|**Rethinking Post-Unlearning Behavior of Large Vision-Language Models**|Unconfirmed|[2506.02541](http://arxiv.org/abs/2506.02541)|null|
-|**2025-06-04**|**MemoryOut: Learning Principal Features via Multimodal Sparse Filtering Network for Semi-supervised Video Anomaly Detection**|Unconfirmed|[2506.02535](http://arxiv.org/abs/2506.02535)|null|
-|**2025-06-03**|**VS-Bench: Evaluating VLMs for Strategic Reasoning and Decision-Making in Multi-Agent Environments**|Unconfirmed|[2506.02387](http://arxiv.org/abs/2506.02387)|null|
-|**2025-06-03**|**Auto-Labeling Data for Object Detection**|Unconfirmed|[2506.02359](http://arxiv.org/abs/2506.02359)|null|
-|**2025-06-03**|**RATE-Nav: Region-Aware Termination Enhancement for Zero-shot Object Navigation with Vision-Language Models**|Unconfirmed|[2506.02354](http://arxiv.org/abs/2506.02354)|null|
-|**2025-05-30**|**ReasonGen-R1: CoT for Autoregressive Image generation models through SFT and RL**|Unconfirmed|[2505.24875](http://arxiv.org/abs/2505.24875)|null|
-|**2025-05-30**|**ProxyThinker: Test-Time Guidance through Small Visual Reasoners**|Unconfirmed|[2505.24872](http://arxiv.org/abs/2505.24872)|**[link](https://github.com/MrZilinXiao/ProxyThinker)**|
-|**2025-05-30**|**GenSpace: Benchmarking Spatially-Aware Image Generation**|Unconfirmed|[2505.24870](http://arxiv.org/abs/2505.24870)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 65 / 128 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 65 / 128 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-06**|**K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging**|Unconfirmed|[2603.06340](http://arxiv.org/abs/2603.06340)|null|
+|**2026-03-06**|**WMoE-CLIP: Wavelet-Enhanced Mixture-of-Experts Prompt Learning for Zero-Shot Anomaly Detection**|Unconfirmed|[2603.06313](http://arxiv.org/abs/2603.06313)|null|
+|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Unconfirmed|[2603.06302](http://arxiv.org/abs/2603.06302)|**[link](https://walidbousselham.com/DEX-AR)**|
+|**2026-03-06**|**HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models**|Unconfirmed|[2603.06270](http://arxiv.org/abs/2603.06270)|null|
+|**2026-03-06**|**GazeMoE: Perception of Gaze Target with Mixture-of-Experts**|Unconfirmed|[2603.06256](http://arxiv.org/abs/2603.06256)|null|
+|**2026-03-06**|**A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement**|Unconfirmed|[2603.06167](http://arxiv.org/abs/2603.06167)|null|
+|**2026-03-06**|**VLM-RobustBench: A Comprehensive Benchmark for Robustness of Vision-Language Models**|Unconfirmed|[2603.06148](http://arxiv.org/abs/2603.06148)|null|
+|**2026-03-06**|**Spatial Colour Mixing Illusions as a Perception Stress Test for Vision-Language Models**|Unconfirmed|[2603.06141](http://arxiv.org/abs/2603.06141)|null|
+|**2026-03-06**|**Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning**|Unconfirmed|[2603.06084](http://arxiv.org/abs/2603.06084)|null|
+|**2026-03-06**|**ViewFusion: Structured Spatial Thinking Chains for Multi-View Reasoning**|Unconfirmed|[2603.06024](http://arxiv.org/abs/2603.06024)|null|
+|**2026-03-06**|**Energy-Driven Adaptive Visual Token Pruning for Efficient Vision-Language Models**|Unconfirmed|[2603.05950](http://arxiv.org/abs/2603.05950)|null|
+|**2026-03-06**|**Learning Next Action Predictors from Human-Computer Interaction**|Unconfirmed|[2603.05923](http://arxiv.org/abs/2603.05923)|**[link](https://generalusermodels.github.io/nap)**|
+|**2026-03-06**|**PatchCue: Enhancing Vision-Language Model Reasoning with Patch-Based Visual Cues**|Unconfirmed|[2603.05869](http://arxiv.org/abs/2603.05869)|null|
+|**2026-03-05**|**EmboAlign: Aligning Video Generation with Compositional Constraints for Zero-Shot Manipulation**|Unconfirmed|[2603.05757](http://arxiv.org/abs/2603.05757)|null|
+|**2026-03-05**|**Rethinking Concept Bottleneck Models: From Pitfalls to Solutions**|Unconfirmed|[2603.05629](http://arxiv.org/abs/2603.05629)|null|
+|**2026-03-05**|**Thinking with Spatial Code for Physical-World Video Reasoning**|Unconfirmed|[2603.05591](http://arxiv.org/abs/2603.05591)|**[link](https://github.com/Beckschen/spatialcode)**|
+|**2026-03-05**|**HALP: Detecting Hallucinations in Vision-Language Models without Generating a Single Token**|Unconfirmed|[2603.05465](http://arxiv.org/abs/2603.05465)|null|
+|**2026-03-05**|**ORMOT: A Dataset and Framework for Omnidirectional Referring Multi-Object Tracking**|Unconfirmed|[2603.05384](http://arxiv.org/abs/2603.05384)|**[link](https://github.com/chen-si-jia/ORMOT)**|
+|**2026-03-05**|**Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation**|Unconfirmed|[2603.05185](http://arxiv.org/abs/2603.05185)|null|
+|**2026-03-05**|**Logi-PAR: Logic-Infused Patient Activity Recognition via Differentiable Rule**|Unconfirmed|[2603.05184](http://arxiv.org/abs/2603.05184)|**[link](https://github.com/zararkhan985/Logi-PAR.git)**|
+|**2026-03-05**|**Mario: Multimodal Graph Reasoning with Large Language Models**|Unconfirmed|[2603.05181](http://arxiv.org/abs/2603.05181)|**[link](https://github.com/sunyuanfu/Mario)**|
 |**2026-03-05**|**Direct Contact-Tolerant Motion Planning With Vision Language Models**|Unconfirmed|[2603.05017](http://arxiv.org/abs/2603.05017)|**[link](https://github.com/ChrisLeeUM/DCT)**|
 |**2026-03-05**|**AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM**|Unconfirmed|[2603.04908](http://arxiv.org/abs/2603.04908)|null|
 |**2026-03-05**|**Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs**|Unconfirmed|[2603.04896](http://arxiv.org/abs/2603.04896)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-03**|**VLMFusionOcc3D: VLM Assisted Multi-Modal 3D Semantic Occupancy Prediction**|Unconfirmed|[2603.02609](http://arxiv.org/abs/2603.02609)|null|
 |**2026-03-03**|**CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment**|Unconfirmed|[2603.02557](http://arxiv.org/abs/2603.02557)|**[link](https://github.com/greatest-gourmet/CAPT)**|
 |**2026-03-03**|**Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs**|Unconfirmed|[2603.02556](http://arxiv.org/abs/2603.02556)|**[link](https://github.com/zhiyupan42/VC-STaR)**|
-|**2026-03-03**|**Give me scissors: Collision-Free Dual-Arm Surgical Assistive Robot for Instrument Delivery**|Unconfirmed|[2603.02553](http://arxiv.org/abs/2603.02553)|null|
-|**2026-03-03**|**Agentic Mixed-Source Multi-Modal Misinformation Detection with Adaptive Test-Time Scaling**|Unconfirmed|[2603.02519](http://arxiv.org/abs/2603.02519)|null|
-|**2026-03-02**|**Video TokenCom: Textual Intent-Guided Multi-Rate Video Token Communications with UEP-Based Adaptive Source-Channel Coding**|Unconfirmed|[2603.02470](http://arxiv.org/abs/2603.02470)|null|
-|**2026-03-02**|**ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering**|Unconfirmed|[2603.02438](http://arxiv.org/abs/2603.02438)|null|
-|**2026-03-02**|**OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens**|Unconfirmed|[2603.02138](http://arxiv.org/abs/2603.02138)|**[link](https://openvglab.github.io/OmniLottie/)**|
-|**2026-03-02**|**Recursive Think-Answer Process for LLMs and VLMs**|Unconfirmed|[2603.02099](http://arxiv.org/abs/2603.02099)|**[link](https://litcoderr.github.io/rtap_page/)**|
-|**2026-03-02**|**Learning to Read Where to Look: Disease-Aware Vision-Language Pretraining for 3D CT**|Unconfirmed|[2603.02026](http://arxiv.org/abs/2603.02026)|null|
-|**2026-03-02**|**Semantic Similarity is a Spurious Measure of Comic Understanding: Lessons Learned from Hallucinations in a Benchmarking Experiment**|Unconfirmed|[2603.01950](http://arxiv.org/abs/2603.01950)|null|
-|**2026-03-02**|**FireRed-OCR Technical Report**|Unconfirmed|[2603.01840](http://arxiv.org/abs/2603.01840)|null|
-|**2026-03-02**|**SSMG-Nav: Enhancing Lifelong Object Navigation with Semantic Skeleton Memory Graph**|Unconfirmed|[2603.01813](http://arxiv.org/abs/2603.01813)|null|
-|**2026-03-02**|**Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning**|Unconfirmed|[2603.01696](http://arxiv.org/abs/2603.01696)|null|
-|**2026-03-02**|**MVR: Multi-view Video Reward Shaping for Reinforcement Learning**|Unconfirmed|[2603.01694](http://arxiv.org/abs/2603.01694)|null|
-|**2026-03-02**|**Learning Structured Reasoning via Tractable Trajectory Control**|Unconfirmed|[2603.01641](http://arxiv.org/abs/2603.01641)|null|
-|**2026-03-02**|**Measuring What VLMs Don't Say: Validation Metrics Hide Clinical Terminology Erasure in Radiology Report Generation**|Unconfirmed|[2603.01625](http://arxiv.org/abs/2603.01625)|null|
-|**2026-03-02**|**Sparse View Distractor-Free Gaussian Splatting**|Unconfirmed|[2603.01603](http://arxiv.org/abs/2603.01603)|null|
-|**2026-03-02**|**Retrieval, Refinement, and Ranking for Text-to-Video Generation via Prompt Optimization and Test-Time Scaling**|Unconfirmed|[2603.01509](http://arxiv.org/abs/2603.01509)|null|
-|**2026-03-02**|**SFCo-Nav: Efficient Zero-Shot Visual Language Navigation via Collaboration of Slow LLM and Fast Attributed Graph Alignment**|Unconfirmed|[2603.01477](http://arxiv.org/abs/2603.01477)|null|
-|**2026-03-02**|**Securing the Floor and Raising the Ceiling: A Merging-based Paradigm for Multi-modal Search Agents**|Unconfirmed|[2603.01416](http://arxiv.org/abs/2603.01416)|null|
-|**2026-03-01**|**When Does RL Help Medical VLMs? Disentangling Vision, SFT, and RL Gains**|Unconfirmed|[2603.01301](http://arxiv.org/abs/2603.01301)|null|
-|**2026-03-01**|**MOSAIC: A Unified Platform for Cross-Paradigm Comparison and Evaluation of Homogeneous and Heterogeneous Multi-Agent RL, LLM, VLM, and Human Decision-Makers**|Unconfirmed|[2603.01260](http://arxiv.org/abs/2603.01260)|null|
-|**2026-03-01**|**AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in Large Vision-Language Models**|Unconfirmed|[2603.01236](http://arxiv.org/abs/2603.01236)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 65 / 128 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 65 / 128 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 68 / 128 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 68 / 128 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-23**|**Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery**|Unconfirmed|[2602.19910](http://arxiv.org/abs/2602.19910)|null|
+|**2026-02-23**|**ApET: Approximation-Error Guided Token Compression for Efficient VLMs**|Unconfirmed|[2602.19870](http://arxiv.org/abs/2602.19870)|**[link](https://github.com/MaQianKun0/ApET)**|
+|**2026-02-23**|**TraceVision: Trajectory-Aware Vision-Language Model for Human-Like Spatial Understanding**|Unconfirmed|[2602.19768](http://arxiv.org/abs/2602.19768)|null|
+|**2026-02-23**|**Seeing Clearly, Reasoning Confidently: Plug-and-Play Remedies for Vision Language Model Blindness**|Unconfirmed|[2602.19615](http://arxiv.org/abs/2602.19615)|null|
+|**2026-02-23**|**VALD: Multi-Stage Vision Attack Detection for Efficient LVLM Defense**|Unconfirmed|[2602.19570](http://arxiv.org/abs/2602.19570)|null|
+|**2026-02-23**|**Can a Teenager Fool an AI? Evaluating Low-Cost Cosmetic Attacks on Age Estimation Systems**|Unconfirmed|[2602.19539](http://arxiv.org/abs/2602.19539)|null|
+|**2026-02-23**|**ORION: ORthonormal Text Encoding for Universal VLM AdaptatION**|Unconfirmed|[2602.19530](http://arxiv.org/abs/2602.19530)|null|
+|**2026-02-23**|**Forgetting-Resistant and Lesion-Aware Source-Free Domain Adaptive Fundus Image Analysis with Vision-Language Model**|Unconfirmed|[2602.19471](http://arxiv.org/abs/2602.19471)|null|
+|**2026-02-23**|**Decoupling Vision and Language: Codebook Anchored Visual Adaptation**|Unconfirmed|[2602.19449](http://arxiv.org/abs/2602.19449)|null|
+|**2026-02-23**|**UrbanAlign: Post-hoc Semantic Calibration for VLM-Human Preference Alignment**|Unconfirmed|[2602.19442](http://arxiv.org/abs/2602.19442)|null|
+|**2026-02-23**|**PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention**|Unconfirmed|[2602.19418](http://arxiv.org/abs/2602.19418)|**[link](https://github.com/hefeimei06/PA-Attack)**|
+|**2026-02-22**|**Seeing Farther and Smarter: Value-Guided Multi-Path Reflection for VLM Policy Optimization**|Unconfirmed|[2602.19372](http://arxiv.org/abs/2602.19372)|null|
+|**2026-02-22**|**MentalBlackboard: Evaluating Spatial Visualization via Mathematical Transformations**|Unconfirmed|[2602.19357](http://arxiv.org/abs/2602.19357)|null|
+|**2026-02-22**|**TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics**|Unconfirmed|[2602.19313](http://arxiv.org/abs/2602.19313)|null|
+|**2026-02-20**|**CapNav: Benchmarking Vision Language Models on Capability-conditioned Indoor Navigation**|Unconfirmed|[2602.18424](http://arxiv.org/abs/2602.18424)|**[link](https://github.com/makeabilitylab/CapNav)**|
+|**2026-02-20**|**Zero-shot Interactive Perception**|Unconfirmed|[2602.18374](http://arxiv.org/abs/2602.18374)|**[link](https://openreview.net/forum?id=7MhpFcr5Nx)**|
+|**2026-02-20**|**Simplifying Outcomes of Language Model Component Analyses with ELIA**|Unconfirmed|[2602.18262](http://arxiv.org/abs/2602.18262)|**[link](https://github.com/aaron0eidt/ELIA)**|
+|**2026-02-20**|**FENCE: A Financial and Multimodal Jailbreak Detection Dataset**|Unconfirmed|[2602.18154](http://arxiv.org/abs/2602.18154)|null|
+|**2026-02-20**|**OODBench: Out-of-Distribution Benchmark for Large Vision-Language Models**|Unconfirmed|[2602.18094](http://arxiv.org/abs/2602.18094)|null|
+|**2026-02-20**|**UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models**|Unconfirmed|[2602.18020](http://arxiv.org/abs/2602.18020)|null|
+|**2026-02-19**|**Understanding the Fine-Grained Knowledge Capabilities of Vision-Language Models**|Unconfirmed|[2602.17871](http://arxiv.org/abs/2602.17871)|null|
 |**2026-02-19**|**Enabling Training-Free Text-Based Remote Sensing Segmentation**|Unconfirmed|[2602.17799](http://arxiv.org/abs/2602.17799)|**[link](https://github.com/josesosajs/trainfree-rs-segmentation)**|
 |**2026-02-19**|**CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild**|Unconfirmed|[2602.17770](http://arxiv.org/abs/2602.17770)|**[link](https://balamuruganthambiraja.github.io/CLUTCH/)**|
 |**2026-02-19**|**Pushing the Frontier of Black-Box LVLM Attacks via Fine-Grained Detail Targeting**|Unconfirmed|[2602.17645](http://arxiv.org/abs/2602.17645)|**[link](https://github.com/vila-lab/M-Attack-V2)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-17**|**Selective Perception for Robot: Task-Aware Attention in Multimodal VLA**|Unconfirmed|[2602.15543](http://arxiv.org/abs/2602.15543)|null|
 |**2026-02-17**|**Semantic-Guided 3D Gaussian Splatting for Transient Object Removal**|Unconfirmed|[2602.15516](http://arxiv.org/abs/2602.15516)|null|
 |**2026-02-17**|**On the Out-of-Distribution Generalization of Reasoning in Multimodal LLMs for Simple Visual Planning Tasks**|Unconfirmed|[2602.15460](http://arxiv.org/abs/2602.15460)|null|
-|**2026-02-17**|**ActionCodec: What Makes for Good Action Tokenizers**|Unconfirmed|[2602.15397](http://arxiv.org/abs/2602.15397)|null|
-|**2026-02-17**|**The Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems**|Unconfirmed|[2602.15382](http://arxiv.org/abs/2602.15382)|null|
-|**2026-02-17**|**GMAIL: Generative Modality Alignment for generated Image Learning**|Unconfirmed|[2602.15368](http://arxiv.org/abs/2602.15368)|null|
-|**2026-02-17**|**Sparrow: Text-Anchored Window Attention with Visual-Semantic Glimpsing for Speculative Decoding in Video LLMs**|Unconfirmed|[2602.15318](http://arxiv.org/abs/2602.15318)|null|
-|**2026-02-17**|**Training-Free Zero-Shot Anomaly Detection in 3D Brain MRI with 2D Foundation Models**|Unconfirmed|[2602.15315](http://arxiv.org/abs/2602.15315)|null|
-|**2026-02-17**|**EAA: Automating materials characterization with vision language model agents**|Unconfirmed|[2602.15294](http://arxiv.org/abs/2602.15294)|null|
-|**2026-02-17**|**Visual Persuasion: What Influences Decisions of Vision-Language Models?**|Unconfirmed|[2602.15278](http://arxiv.org/abs/2602.15278)|null|
-|**2026-02-16**|**How to Train Your Long-Context Visual Document Model**|Unconfirmed|[2602.15257](http://arxiv.org/abs/2602.15257)|null|
-|**2026-02-16**|**Ground-Truth Depth in Vision Language Models: Spatial Context Understanding in Conversational AI for XR-Robotic Support in Emergency First Response**|Unconfirmed|[2602.15237](http://arxiv.org/abs/2602.15237)|null|
-|**2026-02-16**|**Seeing to Generalize: How Visual Data Corrects Binding Shortcuts**|Unconfirmed|[2602.15183](http://arxiv.org/abs/2602.15183)|null|
-|**2026-02-16**|**Zero-shot HOI Detection with MLLM-based Detector-agnostic Interaction Recognition**|Unconfirmed|[2602.15124](http://arxiv.org/abs/2602.15124)|**[link](https://github.com/SY-Xuan/DA-HOI)**|
-|**2026-02-16**|**BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames**|Unconfirmed|[2602.15010](http://arxiv.org/abs/2602.15010)|null|
-|**2026-02-16**|**ThermEval: A Structured Benchmark for Evaluation of Vision-Language Models on Thermal Imagery**|Unconfirmed|[2602.14989](http://arxiv.org/abs/2602.14989)|null|
-|**2026-02-16**|**DM0: An Embodied-Native Vision-Language-Action Model towards Physical AI**|Unconfirmed|[2602.14974](http://arxiv.org/abs/2602.14974)|**[link](https://github.com/Dexmal/dexbotic)**|
-|**2026-02-16**|**MATEO: A Multimodal Benchmark for Temporal Reasoning and Planning in LVLMs**|Unconfirmed|[2602.14589](http://arxiv.org/abs/2602.14589)|null|
-|**2026-02-16**|**Replanning Human-Robot Collaborative Tasks with Vision-Language Models via Semantic and Physical Dual-Correction**|Unconfirmed|[2602.14551](http://arxiv.org/abs/2602.14551)|null|
-|**2026-02-16**|**Error Patterns in Historical OCR: A Comparative Analysis of TrOCR and a Vision-Language Model**|Unconfirmed|[2602.14524](http://arxiv.org/abs/2602.14524)|null|
-|**2026-02-16**|**S2D: Selective Spectral Decay for Quantization-Friendly Conditioning of Neural Activations**|Unconfirmed|[2602.14432](http://arxiv.org/abs/2602.14432)|null|
-|**2026-02-16**|**Multi-Turn Adaptive Prompting Attack on Large Vision-Language Models**|Unconfirmed|[2602.14399](http://arxiv.org/abs/2602.14399)|**[link](https://github.com/thomaschoi143/MAPA)**|
-|**2026-02-15**|**Moving Beyond Sparse Grounding with Complete Screen Parsing Supervision**|Unconfirmed|[2602.14276](http://arxiv.org/abs/2602.14276)|null|
-|**2026-02-15**|**Dual-Signal Adaptive KV-Cache Optimization for Long-Form Video Understanding in Vision-Language Models**|Unconfirmed|[2602.14236](http://arxiv.org/abs/2602.14236)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 68 / 128 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 68 / 128 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

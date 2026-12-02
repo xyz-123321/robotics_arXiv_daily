@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-02 00:00（北京时间）。
+最近成功抓取：2026-12-03 05:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6377 篇 · 第 19 / 128 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 19 / 128 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-17**|**Perception, Layout, and Validation: Calibrated Confidence for Reliable Straight-Through Processing of Financial Documents**|Unconfirmed|[2609.20110](http://arxiv.org/abs/2609.20110)|null|
+|**2026-09-17**|**A Free Lunch? Adapting PP-OCRv6 for Historical Text Recognition**|Unconfirmed|[2609.20064](http://arxiv.org/abs/2609.20064)|null|
+|**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
+|**2026-09-17**|**TADreamer: Zero-Shot Language-Guided 3D Navigation for Terrestrial-Aerial Bimodal Robots via Video Imagination**|Unconfirmed|[2609.19824](http://arxiv.org/abs/2609.19824)|null|
+|**2026-09-17**|**SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes**|Unconfirmed|[2609.19815](http://arxiv.org/abs/2609.19815)|null|
+|**2026-09-17**|**Absence is Presence: Understanding Visual Scene Negative Events Under Safety Cognitive Constraint**|Unconfirmed|[2609.19812](http://arxiv.org/abs/2609.19812)|null|
+|**2026-09-17**|**IMFD: End-to-end Multi-Face Forgery Detection through Instruction-based Large Vision-Language Models**|Unconfirmed|[2609.19693](http://arxiv.org/abs/2609.19693)|null|
+|**2026-09-17**|**MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration**|Unconfirmed|[2609.19683](http://arxiv.org/abs/2609.19683)|null|
+|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
+|**2026-09-17**|**TacSushi: Tactile-Grounded World-Action Modeling for Dexterous Sushi Manipulation**|Unconfirmed|[2609.19613](http://arxiv.org/abs/2609.19613)|null|
+|**2026-09-17**|**Learning from Success and Failure: Acquiring Adaptive Dialogue Strategies for Social Robots**|Unconfirmed|[2609.19570](http://arxiv.org/abs/2609.19570)|null|
+|**2026-09-16**|**SCOUT: Sim-to-Real Text-Based Person Retrieval by Embedding-Space Prediction over Frozen Video Features**|Unconfirmed|[2609.19483](http://arxiv.org/abs/2609.19483)|**[link](https://github.com/abtraore/SCOUT-ECCV)**|
+|**2026-09-16**|**Pose-aware Legged Robot Semantic Exploration with Omnidirectional Perception in Confined Unknown Environments**|Unconfirmed|[2609.19460](http://arxiv.org/abs/2609.19460)|null|
+|**2026-09-16**|**From Wizard-of-Oz Human-Robot Dialogue Collection to a Taxonomy of Robot Response Decisions: A Retrospective Analysis of Assistive Pilot Interactions**|Unconfirmed|[2609.19447](http://arxiv.org/abs/2609.19447)|null|
+|**2026-09-16**|**Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment**|Unconfirmed|[2609.19354](http://arxiv.org/abs/2609.19354)|**[link](https://github.com/hvelesaca/olympic)**|
+|**2026-09-16**|**PANORAMA: Panoptic Grounded Captioning via Mask Proposal Selection**|Unconfirmed|[2609.19143](http://arxiv.org/abs/2609.19143)|null|
+|**2026-09-16**|**In-Context Robot Learning with VLM Agents**|Unconfirmed|[2609.19138](http://arxiv.org/abs/2609.19138)|**[link](https://cheng-haha.github.io/GPT-Policy)**|
+|**2026-09-16**|**MUSE: Benchmarking Large Vision-Language Models on Multi-Modal Understanding in Situated Education**|Unconfirmed|[2609.19088](http://arxiv.org/abs/2609.19088)|null|
+|**2026-09-16**|**PhysVGGT: Feed-Forward Dense Physical Property Estimation from A Single Image**|Unconfirmed|[2609.18920](http://arxiv.org/abs/2609.18920)|null|
+|**2026-09-16**|**KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation**|Unconfirmed|[2609.18869](http://arxiv.org/abs/2609.18869)|null|
+|**2026-09-16**|**Decodable but Misrouted: Sparse Features Uncover a Readout Gap in Vision-Language Models for Harmful Meme Detection**|Unconfirmed|[2609.18860](http://arxiv.org/abs/2609.18860)|null|
 |**2026-09-16**|**Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter**|Unconfirmed|[2609.18718](http://arxiv.org/abs/2609.18718)|null|
 |**2026-09-16**|**RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection**|Unconfirmed|[2609.18690](http://arxiv.org/abs/2609.18690)|null|
 |**2026-09-16**|**GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation**|Unconfirmed|[2609.18581](http://arxiv.org/abs/2609.18581)|**[link](https://github.com/Teacher-Tom/GroundingVLN](https://github.com/Teacher-Tom/GroundingVLN)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-15**|**Bridging the Perceptual Gap: Residual-Enhanced Downscaling and Manifold-Aware Perception Alignment Adaptation for NR-IQA**|Unconfirmed|[2609.16664](http://arxiv.org/abs/2609.16664)|null|
 |**2026-09-15**|**Mechanism-Level Evaluation for Vision-Language Models: Controlled Activation-Replacement Diagnosis of Gender Bias**|Unconfirmed|[2609.16651](http://arxiv.org/abs/2609.16651)|**[link](https://github.com/zhaozhipeng1997/CARD-GenderBias)**|
 |**2026-09-15**|**ViD: Vision-Dominant Gender Bias Mitigation for Large Vision-Language Models**|Unconfirmed|[2609.16647](http://arxiv.org/abs/2609.16647)|null|
-|**2026-09-15**|**What Do Hallucinations Reveal About Multimodal Reasoning? Diagnosing Visual Grounding Failures via Contrastive Decoding Probes**|Unconfirmed|[2609.16646](http://arxiv.org/abs/2609.16646)|**[link](https://github.com/zhaozhipeng1997/SAFE_public)**|
-|**2026-09-15**|**EgoPathBench: Evaluating Zero-Shot Egocentric Waypoint Decision-Making in Vision-Language Models**|Unconfirmed|[2609.16610](http://arxiv.org/abs/2609.16610)|null|
-|**2026-09-15**|**VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation**|Unconfirmed|[2609.16486](http://arxiv.org/abs/2609.16486)|**[link](https://github.com/quanweiliu/VPRef)**|
-|**2026-09-14**|**UDAV: Uncertainty-Driven Adaptive VLM Waypoint Planner**|Unconfirmed|[2609.16368](http://arxiv.org/abs/2609.16368)|null|
-|**2026-09-14**|**ProtoLIP: From Sentence-Level to Object-Level Evidence Disentanglement**|Unconfirmed|[2609.16284](http://arxiv.org/abs/2609.16284)|null|
-|**2026-09-14**|**Beyond Accuracy: Robustness, Cost, and Governance Trade-offs for Vision-Language Models in Templated Document Extraction**|Unconfirmed|[2609.15706](http://arxiv.org/abs/2609.15706)|null|
-|**2026-09-14**|**NoteVQA: Benchmarking VLMs on Real-Life Questions from Human Communities**|Unconfirmed|[2609.15695](http://arxiv.org/abs/2609.15695)|null|
-|**2026-09-14**|**Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models**|Unconfirmed|[2609.15671](http://arxiv.org/abs/2609.15671)|null|
-|**2026-09-14**|**From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning**|Unconfirmed|[2609.15649](http://arxiv.org/abs/2609.15649)|**[link](https://github.com/buptLwz/CLEAR)**|
-|**2026-09-14**|**Human-Grounded Calibration for Long-Text Image-Text Congruence in Vision-Language Models**|Unconfirmed|[2609.15640](http://arxiv.org/abs/2609.15640)|null|
-|**2026-09-14**|**ModaLens: Measuring Image Sensitivity in Report-Conditioned Medical VLMs**|Unconfirmed|[2609.15635](http://arxiv.org/abs/2609.15635)|**[link](https://github.com/criticaldata/MODALENS)**|
-|**2026-09-14**|**A Unified Vision-Language Model for PSMA PET/CT Report Generation, Visual Question Answering, and Lesion Segmentation**|Unconfirmed|[2609.15603](http://arxiv.org/abs/2609.15603)|null|
-|**2026-09-14**|**AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation**|Unconfirmed|[2609.15457](http://arxiv.org/abs/2609.15457)|null|
-|**2026-09-14**|**A Conservative OCR-Enabled Workflow for R214 Sodium Screening of South African Packaged Foods**|Unconfirmed|[2609.15427](http://arxiv.org/abs/2609.15427)|null|
-|**2026-09-14**|**Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders**|Unconfirmed|[2609.15229](http://arxiv.org/abs/2609.15229)|null|
-|**2026-09-14**|**Rethinking Correctness for Uncertainty Estimation in Clinical Prediction with Vision-Language Models**|Unconfirmed|[2609.15180](http://arxiv.org/abs/2609.15180)|null|
-|**2026-09-14**|**C $^2$ Nav: Compare Before You Commit for Zero-Shot Vision-and-Language Navigation**|Unconfirmed|[2609.15142](http://arxiv.org/abs/2609.15142)|null|
-|**2026-09-14**|**PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models**|Unconfirmed|[2609.14973](http://arxiv.org/abs/2609.14973)|**[link](https://deepcybo-physai.github.io/PhysBrain-1.5/)**|
-|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|Unconfirmed|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
-|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|Unconfirmed|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
-|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Unconfirmed|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
 
 </div>
 
-<p class="page-summary">共 6377 篇 · 第 19 / 128 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6398 篇 · 第 19 / 128 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
