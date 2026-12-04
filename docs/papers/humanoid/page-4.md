@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 909 篇 · 第 4 / 19 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 4 / 19 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-10**|**Personalized Affective Perception via Continual Learning in Human-Agent Negotiation**|Unconfirmed|[2611.14247](http://arxiv.org/abs/2611.14247)|null|
+|**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|Unconfirmed|[2611.13929](http://arxiv.org/abs/2611.13929)|null|
+|**2026-11-16**|**AHEADance: Anticipatory Humanoid Dance from Streaming Audio**|Unconfirmed|[2611.13370](http://arxiv.org/abs/2611.13370)|null|
+|**2026-11-09**|**Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation**|Unconfirmed|[2611.12409](http://arxiv.org/abs/2611.12409)|null|
+|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|Unconfirmed|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
+|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|Unconfirmed|[2611.10994](http://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
+|**2026-11-06**|**Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors**|Unconfirmed|[2611.10169](http://arxiv.org/abs/2611.10169)|null|
+|**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|Unconfirmed|[2611.09266](http://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Unconfirmed|[2611.08857](http://arxiv.org/abs/2611.08857)|null|
+|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](http://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
+|**2026-11-05**|**Social Humanoid: Socially Responsive Human-Humanoid Interaction**|Unconfirmed|[2611.08407](http://arxiv.org/abs/2611.08407)|**[link](https://von31.github.io/social-humanoid/)**|
+|**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
 |**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Unconfirmed|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
 |**2026-11-05**|**Whole-Body Elasto-Geometrical Calibration of Wheeled Humanoid Robots Using a Shared-Waist Dual-Chain Model**|Unconfirmed|[2611.07560](http://arxiv.org/abs/2611.07560)|null|
 |**2026-11-05**|**CRISP: Constraint-Resolved Interactions between Subsystems for Predictive Whole-Body Cooperation**|Unconfirmed|[2611.07268](http://arxiv.org/abs/2611.07268)|null|
@@ -72,22 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning**|Unconfirmed|[2610.28470](http://arxiv.org/abs/2610.28470)|null|
 |**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Unconfirmed|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
 |**2026-10-20**|**EchoNav: Evidential BEV Completion from Historical Observations for Visual Navigation**|Unconfirmed|[2610.27616](http://arxiv.org/abs/2610.27616)|null|
-|**2026-10-19**|**Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder**|Unconfirmed|[2610.27162](http://arxiv.org/abs/2610.27162)|null|
-|**2026-10-19**|**HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control**|Unconfirmed|[2610.26584](http://arxiv.org/abs/2610.26584)|null|
-|**2026-10-19**|**RoboMMT: Learning Stable Tracking of Modulated Expressive and Interactive Robot Motion**|Unconfirmed|[2610.26414](http://arxiv.org/abs/2610.26414)|null|
-|**2026-10-19**|**Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection**|Unconfirmed|[2610.26170](http://arxiv.org/abs/2610.26170)|null|
-|**2026-10-19**|**SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance**|Unconfirmed|[2610.25711](http://arxiv.org/abs/2610.25711)|**[link](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/)**|
-|**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Unconfirmed|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
-|**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Unconfirmed|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
-|**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|Unconfirmed|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
-|**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|Unconfirmed|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
-|**2026-10-16**|**Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids**|Unconfirmed|[2610.24312](http://arxiv.org/abs/2610.24312)|null|
-|**2026-10-19**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Unconfirmed|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
-|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Unconfirmed|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
 
 </div>
 
-<p class="page-summary">共 909 篇 · 第 4 / 19 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 4 / 19 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

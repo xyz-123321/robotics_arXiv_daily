@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 4 / 129 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -26,7 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +34,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Unconfirmed|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
+|**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Unconfirmed|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
+|**2026-11-22**|**SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence**|Unconfirmed|[2611.29168](https://arxiv.org/abs/2611.29168)|null|
+|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|Unconfirmed|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
+|**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|Unconfirmed|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
+|**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|Unconfirmed|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Unconfirmed|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|Unconfirmed|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
+|**2026-11-20**|**StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning**|Unconfirmed|[2611.27915](https://arxiv.org/abs/2611.27915)|**[link](https://xpeng-robotics.github.io/stereovlm/)**|
+|**2026-11-20**|**An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory**|Unconfirmed|[2611.27782](https://arxiv.org/abs/2611.27782)|null|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Unconfirmed|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|Unconfirmed|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
+|**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
+|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Unconfirmed|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
+|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|Unconfirmed|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
 |**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
 |**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|Unconfirmed|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
 |**2026-11-19**|**TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?**|Unconfirmed|[2611.26883](https://arxiv.org/abs/2611.26883)|null|
@@ -68,26 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|Unconfirmed|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
 |**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Unconfirmed|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
 |**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|Unconfirmed|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
-|**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
-|**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Unconfirmed|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
-|**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
-|**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|Unconfirmed|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
-|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Unconfirmed|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
-|**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|Unconfirmed|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
-|**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|Unconfirmed|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
-|**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|Unconfirmed|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
-|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|Unconfirmed|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
-|**2026-11-18**|**Recurrent Vision Language Models Solve the Shell Game**|Unconfirmed|[2611.25210](http://arxiv.org/abs/2611.25210)|null|
-|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Unconfirmed|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
-|**2026-11-18**|**UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation**|Unconfirmed|[2611.24941](http://arxiv.org/abs/2611.24941)|**[link](https://ultratex.vercel.app/)**|
-|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|Unconfirmed|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
-|**2026-11-18**|**Read Together, Answer Apart: How Earlier Questions Help Vision-Language Models Look**|Unconfirmed|[2611.24785](http://arxiv.org/abs/2611.24785)|null|
-|**2026-11-18**|**Jeveration: System One Models Now Generate**|Unconfirmed|[2611.24738](http://arxiv.org/abs/2611.24738)|**[link](https://github.com/Carol-lyh/Jeveration)**|
-|**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Unconfirmed|[2611.24643](http://arxiv.org/abs/2611.24643)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 4 / 128 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 4 / 129 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -98,7 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 417 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -33,6 +33,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents**|Unconfirmed|[2611.11509](https://arxiv.org/abs/2611.11509)|null|
+|**2026-11-08**|**From Festival Video to the Stage: A Sim-to-Real Ladder for Long-Horizon Expressive Whole-Body Dance on a Commercial Humanoid**|Unconfirmed|[2611.11127](https://arxiv.org/abs/2611.11127)|null|
+|**2026-11-07**|**BRACE: Belief-guided Residual Adaptive Control for Safe Navigation under Unknown Disturbances**|Unconfirmed|[2611.10938](https://arxiv.org/abs/2611.10938)|null|
+|**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|Unconfirmed|[2611.10872](https://arxiv.org/abs/2611.10872)|null|
+|**2026-11-07**|**Learning When to Think: Adaptive Internal Computation for Reinforcement Learning**|Unconfirmed|[2611.10822](https://arxiv.org/abs/2611.10822)|null|
+|**2026-11-07**|**ReSkill: Selective Self-Improvement for Robot Manipulation**|Unconfirmed|[2611.10510](https://arxiv.org/abs/2611.10510)|null|
+|**2026-11-07**|**Grip, Trace, Write: Force-Aware Imitation and Reinforcement Learning for High-DoF Robotic Handwriting**|Unconfirmed|[2611.10451](https://arxiv.org/abs/2611.10451)|null|
+|**2026-11-07**|**Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners**|Unconfirmed|[2611.10430](https://arxiv.org/abs/2611.10430)|null|
+|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Unconfirmed|[2611.10410](https://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
+|**2026-11-06**|**Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation**|Unconfirmed|[2611.09864](https://arxiv.org/abs/2611.09864)|null|
+|**2026-11-06**|**Autonomous Particle Image Velocimetry Using Zero-Shot Sim-to-Real Reinforcement Learning**|Unconfirmed|[2611.09679](https://arxiv.org/abs/2611.09679)|null|
+|**2026-11-06**|**DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control**|Unconfirmed|[2611.09605](https://arxiv.org/abs/2611.09605)|null|
+|**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|Unconfirmed|[2611.09266](https://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
+|**2026-11-06**|**FASTFUNNELS: Agile Multi Robot Navigation in Narrow Spaces via Adaptive Dynamic Funnels**|Unconfirmed|[2611.09005](https://arxiv.org/abs/2611.09005)|null|
+|**2026-11-06**|**Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents**|Unconfirmed|[2611.08946](https://arxiv.org/abs/2611.08946)|**[link](https://flex-rsi.github.io)**|
+|**2026-11-06**|**Lodos: A Lightweight Simulator Designed for Contact-Rich Interactions with Detailed Meshes**|Unconfirmed|[2611.08872](https://arxiv.org/abs/2611.08872)|**[link](https://github.com/martius-lab/lodos)**|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Unconfirmed|[2611.08857](https://arxiv.org/abs/2611.08857)|null|
+|**2026-11-06**|**It Takes Two to Tangram: Multi-Agent Object Centric Reinforcement Learning for Assembly**|Unconfirmed|[2611.08814](https://arxiv.org/abs/2611.08814)|null|
+|**2026-11-05**|**VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models**|Unconfirmed|[2611.08698](https://arxiv.org/abs/2611.08698)|**[link](https://ai4ce.github.io/VICTR/)**|
+|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](https://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
+|**2026-11-05**|**Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation**|Unconfirmed|[2611.08577](https://arxiv.org/abs/2611.08577)|**[link](https://github.com/Meituan-Robotics/Meituan-Robotics-0)**|
 |**2026-11-05**|**Q-OIL: Optimistic Exploration in Learning from Human Interventions**|Unconfirmed|[2611.08576](https://arxiv.org/abs/2611.08576)|**[link](https://weirdlabuw.github.io/qoil)**|
 |**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|Unconfirmed|[2611.08458](https://arxiv.org/abs/2611.08458)|null|
 |**2026-11-05**|**SLA: Scaling Spatial-Language-Action Model via Continual Pre-training**|Unconfirmed|[2611.08373](https://arxiv.org/abs/2611.08373)|**[link](https://github.com/OpenHelix-Team/Spatial-Forcing/tree/master/SLA)**|
@@ -62,31 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Unconfirmed|[2611.05667](https://arxiv.org/abs/2611.05667)|null|
 |**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|Unconfirmed|[2611.05372](https://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
 |**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|Unconfirmed|[2611.05295](https://arxiv.org/abs/2611.05295)|null|
-|**2026-11-03**|**WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation**|Unconfirmed|[2611.05129](https://arxiv.org/abs/2611.05129)|null|
-|**2026-11-03**|**LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models**|Unconfirmed|[2611.05093](https://arxiv.org/abs/2611.05093)|null|
-|**2026-11-03**|**CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2611.05080](https://arxiv.org/abs/2611.05080)|null|
-|**2026-11-03**|**LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation**|Unconfirmed|[2611.04974](https://arxiv.org/abs/2611.04974)|null|
-|**2026-11-03**|**Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training**|Unconfirmed|[2611.04873](https://arxiv.org/abs/2611.04873)|null|
-|**2026-11-03**|**CANDO: Conservative Action-Noise Directional Optimization for Residual Reinforcement Learning**|Unconfirmed|[2611.04543](https://arxiv.org/abs/2611.04543)|null|
-|**2026-11-03**|**RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training**|Unconfirmed|[2611.04368](https://arxiv.org/abs/2611.04368)|null|
-|**2026-11-02**|**AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data**|Unconfirmed|[2611.03815](https://arxiv.org/abs/2611.03815)|**[link](https://a-0.airoa.io)**|
-|**2026-11-02**|**EgoActionBench: Benchmarking Dense Action Captioning for Egocentric Human Videos**|Unconfirmed|[2611.03646](https://arxiv.org/abs/2611.03646)|**[link](https://egoaction-bench.github.io)**|
-|**2026-11-02**|**D&amp;A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models**|Unconfirmed|[2611.03622](https://arxiv.org/abs/2611.03622)|**[link](https://weirdlabuw.github.io/dna)**|
-|**2026-11-02**|**When Robots Outweigh Objects: How Inertia Mismatch Shapes Robot Policy Learning**|Unconfirmed|[2611.03501](https://arxiv.org/abs/2611.03501)|**[link](https://younghyopark.me/inertia-mismatch/)**|
-|**2026-11-02**|**SNAP: Semantic Navigation Among Pedestrians**|Unconfirmed|[2611.03498](https://arxiv.org/abs/2611.03498)|null|
-|**2026-11-02**|**KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent RL**|Unconfirmed|[2611.03138](https://arxiv.org/abs/2611.03138)|**[link](https://github.com/IDSCETHZurich/klask_software)**|
-|**2026-11-02**|**KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge**|Unconfirmed|[2611.03091](https://arxiv.org/abs/2611.03091)|null|
-|**2026-11-02**|**Networked AI: Architecture, Theory, and Applications**|Unconfirmed|[2611.03063](https://arxiv.org/abs/2611.03063)|null|
-|**2026-11-02**|**BeyondContact: A Reinforcement Learning Framework for Airflow-Based Non-Contact Manipulation**|Unconfirmed|[2611.03059](https://arxiv.org/abs/2611.03059)|**[link](https://github.com/iit-DLSLab/BeyondContact)**|
-|**2026-11-02**|**Positive Safety Margins from Artificial Potential Field Reward Augmentation for Size-Robust Obstacle Avoidance under Partial Observability**|Unconfirmed|[2611.02947](https://arxiv.org/abs/2611.02947)|**[link](https://github.com/Hao-Ziyi/apf-reward-margin)**|
-|**2026-11-02**|**An intelligent satellite must do nothing well**|Unconfirmed|[2611.02922](https://arxiv.org/abs/2611.02922)|null|
-|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|Unconfirmed|[2611.02777](https://arxiv.org/abs/2611.02777)|null|
-|**2026-11-02**|**Beyond $L_\infty$ -Norm Sets: Synthesizing Interpretable Non-Uniform Uncertainty Sets for Evaluation-Time State-Adversarial Robustness**|Unconfirmed|[2611.02576](https://arxiv.org/abs/2611.02576)|null|
-|**2026-11-02**|**Neuro Inspired Robotics: What Robot Learning Can Borrow from the Sensorimotor Brain**|Unconfirmed|[2611.02510](https://arxiv.org/abs/2611.02510)|null|
 
 </div>
 
-<p class="page-summary">共 417 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

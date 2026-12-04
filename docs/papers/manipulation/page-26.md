@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4179 篇 · 第 26 / 84 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 26 / 85 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,30 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-31**|**Diagnosing Compositional Generalization in Sequential Robot Tasks**|Unconfirmed|[2607.29687](http://arxiv.org/abs/2607.29687)|null|
+|**2026-07-31**|**RayViT: Ray-Conditioned Visual Representations for Viewpoint-Robust Imitation Learning**|Unconfirmed|[2607.29622](http://arxiv.org/abs/2607.29622)|null|
+|**2026-07-31**|**When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning**|Unconfirmed|[2607.29617](http://arxiv.org/abs/2607.29617)|null|
+|**2026-07-31**|**WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning**|Unconfirmed|[2607.29613](http://arxiv.org/abs/2607.29613)|null|
+|**2026-07-31**|**Safe Vision Language Action Models via Barrier Enhanced Flow Matching**|Unconfirmed|[2607.29569](http://arxiv.org/abs/2607.29569)|null|
+|**2026-07-31**|**Temporal Policy: History-Initialized Action Generation for Robotic Learning from Demonstration**|Unconfirmed|[2607.29482](http://arxiv.org/abs/2607.29482)|**[link](https://github.com/dmiller12/TemporalPolicy)**|
+|**2026-07-31**|**BWM: A Low-Cost High-Fidelity World Simulator for Robot Learning**|Unconfirmed|[2607.29302](http://arxiv.org/abs/2607.29302)|null|
+|**2026-07-31**|**TRACT: Temporally Routed Action Chunks with Chronological Phase Authority for Contact-Rich Manipulation**|Unconfirmed|[2607.29285](http://arxiv.org/abs/2607.29285)|null|
+|**2026-07-31**|**ActFovea: Runtime Safeguarding for VLA Policies via Spatiotemporal Visual-Action Consistency**|Unconfirmed|[2607.29169](http://arxiv.org/abs/2607.29169)|**[link](https://github.com/SunnyYWD/ActFovea.git)**|
+|**2026-07-30**|**Mirror Learning**|Unconfirmed|[2607.28737](http://arxiv.org/abs/2607.28737)|null|
+|**2026-07-30**|**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**|Unconfirmed|[2607.28625](http://arxiv.org/abs/2607.28625)|**[link](https://ace-data-engine.github.io/ACE-Data-0/)**|
+|**2026-07-30**|**QuantWAMs: Calibrating at the Right Granularity for World Action Models**|Unconfirmed|[2607.28405](http://arxiv.org/abs/2607.28405)|null|
+|**2026-08-01**|**Hand-Object Interaction in the Age of Large Foundation Models:Reconstruction, Generation, and Embodied Transfer**|Unconfirmed|[2607.28394](http://arxiv.org/abs/2607.28394)|null|
+|**2026-07-30**|**SemAnCorr: Semantic Anchored Correspondence for Zero-Shot Manipulation Skill Transfer**|Unconfirmed|[2607.28382](http://arxiv.org/abs/2607.28382)|null|
+|**2026-07-30**|**LM-GRASP: Instance-Specific Language Models for Combinatorial Construction via Online Imitation Learning**|Unconfirmed|[2607.28135](http://arxiv.org/abs/2607.28135)|null|
+|**2026-07-30**|**RoboBRIDGE: A Modular Framework for Bridging Policies to Robust Real-World Robotic Agents**|Unconfirmed|[2607.27881](http://arxiv.org/abs/2607.27881)|null|
+|**2026-07-30**|**DexDirect: Direct Kinesthetic Arm Guidance for Efficient Dexterous Demonstration Collection**|Unconfirmed|[2607.27784](http://arxiv.org/abs/2607.27784)|null|
+|**2026-07-30**|**RedFlow: Redirect Failure into Action-Level Corrections for Flow-matching VLA Policy**|Unconfirmed|[2607.27782](http://arxiv.org/abs/2607.27782)|null|
+|**2026-07-30**|**World Action Planner: Generalizable Decision-Making with Action-Conditioned World Models**|Unconfirmed|[2607.27599](http://arxiv.org/abs/2607.27599)|null|
+|**2026-07-30**|**Cross-Embodiment Transfer via Behavior-Aligned Representations**|Unconfirmed|[2607.27549](http://arxiv.org/abs/2607.27549)|**[link](https://ajaysridhar.com/barx/)**|
+|**2026-07-29**|**Failure Detection for Surgical Robot Imitation Policies via Flow-Matching World Modeling**|Unconfirmed|[2607.27511](http://arxiv.org/abs/2607.27511)|null|
+|**2026-07-29**|**It's Not Just More Demos: Counterfactual Action Sensitivity Coverage for Data-Efficient Robust Robot Imitation**|Unconfirmed|[2607.27261](http://arxiv.org/abs/2607.27261)|null|
+|**2026-07-29**|**TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM**|Unconfirmed|[2607.27205](http://arxiv.org/abs/2607.27205)|**[link](https://github.com/H-EmbodVis/TurboVLA)**|
+|**2026-07-30**|**RL $^2$ -VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models**|Unconfirmed|[2607.26991](http://arxiv.org/abs/2607.26991)|**[link](https://rl2-vla.github.io)**|
 |**2026-07-29**|**SymmGrid: Super-Scaling On-Robot Learning with Parallelized Symmetries and Egocentric-Exocentric Visual Perception**|Unconfirmed|[2607.26985](http://arxiv.org/abs/2607.26985)|null|
 |**2026-07-29**|**Beyond Action Imitation: Learning a Decision-Aware User Simulator for Online Advertising**|Unconfirmed|[2607.26893](http://arxiv.org/abs/2607.26893)|null|
 |**2026-07-29**|**Practice Makes Policies: Bootstrapping and Consolidating Robotic Capabilities from Zero Human Demonstrations**|Unconfirmed|[2607.26809](http://arxiv.org/abs/2607.26809)|null|
@@ -61,34 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-25**|**The Curse of Precision: A Data Scaling Law for High-Precision Robotic Manipulation**|Unconfirmed|[2607.23108](http://arxiv.org/abs/2607.23108)|null|
 |**2026-07-24**|**Robot-Factored World Models via Robot Rendering**|Unconfirmed|[2607.22535](http://arxiv.org/abs/2607.22535)|**[link](https://bjkim95.github.io/rofacto/)**|
 |**2026-07-24**|**ViTacWorld: Scaling Visuo-Tactile World Models for Contact-Rich Robot Manipulation**|Unconfirmed|[2607.22530](http://arxiv.org/abs/2607.22530)|**[link](https://vitacworld.github.io/)**|
-|**2026-07-24**|**Robot Learning to Communicate through Projected Visual Abstractions**|Unconfirmed|[2607.22434](http://arxiv.org/abs/2607.22434)|**[link](https://generalroboticslab.com/shadow)**|
-|**2026-07-24**|**Design and Human Evaluation of Tactile Withdrawal Reflexes for a Skin-Covered Robot Arm**|Unconfirmed|[2607.22249](http://arxiv.org/abs/2607.22249)|null|
-|**2026-07-24**|**One Hand Watches The Other: Dynamic Multi-Agent Cooperation for Sample-Efficient Bimanual Manipulation in Dynamic Environments**|Unconfirmed|[2607.22119](http://arxiv.org/abs/2607.22119)|null|
-|**2026-07-23**|**Addressing the Orchestration Gap in Generalist Robots via Physical Agency**|Unconfirmed|[2607.21725](http://arxiv.org/abs/2607.21725)|null|
-|**2026-07-22**|**Progress Reward Modeling for Robotic Learning: A Comprehensive Survey**|Unconfirmed|[2607.21655](http://arxiv.org/abs/2607.21655)|**[link](https://github.com/sterzhang/Awesome-Progress-Models)**|
-|**2026-07-23**|**AXIS: A Growable Community-Driven Data Engine for Scalable Robot Manipulation**|Unconfirmed|[2607.21588](http://arxiv.org/abs/2607.21588)|**[link](https://axisaiorg.github.io/AXIS-V1/)**|
-|**2026-07-23**|**Scale Up Strategically: Learning Compositional Generalization via Bias-Aware Evaluation and Data Collection for Robotic Manipulation**|Unconfirmed|[2607.21582](http://arxiv.org/abs/2607.21582)|null|
-|**2026-07-23**|**TransBiolab: A Real-World Multi-View Dataset of Cluttered Transparent Biomedical Objects**|Unconfirmed|[2607.21071](http://arxiv.org/abs/2607.21071)|null|
-|**2026-07-24**|**GuidedAttention: Interpretable and Correctable Visual Attention for OOD-Robust Robot Manipulation via Imitation Learning**|Unconfirmed|[2607.21049](http://arxiv.org/abs/2607.21049)|null|
-|**2026-07-23**|**TableVerse: A Large-scale Tabletop Dataset with Real-world Grounded Layouts for Generalizable Manipulation**|Unconfirmed|[2607.21017](http://arxiv.org/abs/2607.21017)|null|
-|**2026-07-22**|**PhysCoRe: Physics-Corrected Residual World Models for Material-Aware Deformable Dynamics**|Unconfirmed|[2607.20653](http://arxiv.org/abs/2607.20653)|**[link](https://lunarlab-gatech.github.io/PhysCoRe-website/)**|
-|**2026-07-22**|**Courteous Anticipation: Improving Long-Lived Task Planning in Persistent Shared Environments**|Unconfirmed|[2607.20289](http://arxiv.org/abs/2607.20289)|null|
-|**2026-07-22**|**EA-Nav: Learning Safe Visual Navigation Policies with Embodiment Awareness**|Unconfirmed|[2607.19880](http://arxiv.org/abs/2607.19880)|null|
-|**2026-07-22**|**LENS: LLM-guided Environment Simplification for Planning and Control in Clutter**|Unconfirmed|[2607.19633](http://arxiv.org/abs/2607.19633)|null|
-|**2026-07-21**|**WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory**|Unconfirmed|[2607.18840](http://arxiv.org/abs/2607.18840)|null|
-|**2026-07-22**|**RoboInter1.5: A Holistic Intermediate Representation Suite for Embodied World Modeling and Robotic Manipulation**|Unconfirmed|[2607.18709](http://arxiv.org/abs/2607.18709)|null|
-|**2026-07-21**|**End-to-end Conditional Diffusion for Realistic and Controllable Visual Traffic Scenario Generation**|Unconfirmed|[2607.18637](http://arxiv.org/abs/2607.18637)|null|
-|**2026-07-20**|**Patch Policy: Efficient Embodied Control via Dense Visual Representations**|Unconfirmed|[2607.18236](http://arxiv.org/abs/2607.18236)|null|
-|**2026-07-20**|**FM-VLA: Force-based Memory for Vision-Language-Action Models in Contact-Rich Manipulation**|Unconfirmed|[2607.18231](http://arxiv.org/abs/2607.18231)|null|
-|**2026-07-20**|**RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model**|Unconfirmed|[2607.17977](http://arxiv.org/abs/2607.17977)|**[link](https://alibaba-damo-academy.github.io/RynnBrain)**|
-|**2026-07-20**|**MEVION: Low-Cost Open-Source Data Collection System for Powerful and High-Speed Dual-Arm Manipulation**|Unconfirmed|[2607.17970](http://arxiv.org/abs/2607.17970)|**[link](https://haraduka.github.io/mevion-hardware/)**|
-|**2026-07-20**|**ConceptTree: Bringing Semantic Transparency to Black-Box Decision Making for Robotic Manipulation**|Unconfirmed|[2607.17861](http://arxiv.org/abs/2607.17861)|null|
-|**2026-07-20**|**DA-Fusion: Deformable Attention-Based RGB-D Fusion Transformer for Unseen Object Instance Segmentation**|Unconfirmed|[2607.17754](http://arxiv.org/abs/2607.17754)|null|
-|**2026-07-20**|**HCPG-Flow:Hierarchical Contact-Progress Guidance for Flow-Policy Robot Manipulation**|Unconfirmed|[2607.17651](http://arxiv.org/abs/2607.17651)|null|
 
 </div>
 
-<p class="page-summary">共 4179 篇 · 第 26 / 84 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 26 / 85 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 

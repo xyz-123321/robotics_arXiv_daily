@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 909 篇 · 第 10 / 19 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 10 / 19 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-07**|**Multi-Robot Coordination in V2X Environments**|Unconfirmed|[2605.06662](http://arxiv.org/abs/2605.06662)|null|
+|**2026-05-05**|**Constraint-Enhanced Reinforcement Learning Based on Dynamic Decoupled Spherical Radial Squashing**|Unconfirmed|[2605.04185](http://arxiv.org/abs/2605.04185)|null|
+|**2026-05-05**|**BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|Unconfirmed|[2605.03452](http://arxiv.org/abs/2605.03452)|null|
+|**2026-05-06**|**RLDX-1 Technical Report**|Unconfirmed|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
+|**2026-05-04**|**Natural Gradient Bayesian Filtering: Geometry-Aware Filter for Dynamical Systems**|Unconfirmed|[2605.02306](http://arxiv.org/abs/2605.02306)|null|
+|**2026-05-06**|**Stability of Control Lyapunov Function Guided Reinforcement Learning**|Unconfirmed|[2605.01978](http://arxiv.org/abs/2605.01978)|null|
+|**2026-05-06**|**VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids**|Unconfirmed|[2605.01518](http://arxiv.org/abs/2605.01518)|**[link](https://amrl.cs.utexas.edu/VOFA)**|
+|**2026-05-02**|**SixthSense: Task-Agnostic Proprioception-Only Whole-Body Wrench Estimation for Humanoids**|Unconfirmed|[2605.01427](http://arxiv.org/abs/2605.01427)|null|
+|**2026-04-30**|**Simulating Infant First-Person Sensorimotor Experience via Motion Retargeting from Babies to Humanoids**|Unconfirmed|[2604.27583](http://arxiv.org/abs/2604.27583)|**[link](https://github.com/ctu-vras/motion-retargeting/)**|
+|**2026-04-27**|**MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives**|Unconfirmed|[2604.24833](http://arxiv.org/abs/2604.24833)|**[link](https://nvlabs.github.io/motionbricks/)**|
+|**2026-04-26**|**QuietWalk: Physics-Informed Reinforcement Learning for Ground Reaction Force-Aware Humanoid Locomotion Under Diverse Footwear**|Unconfirmed|[2604.23702](http://arxiv.org/abs/2604.23702)|null|
+|**2026-04-24**|**RecoverFormer: End-to-End Contact-Aware Recovery for Humanoid Robots**|Unconfirmed|[2604.22911](http://arxiv.org/abs/2604.22911)|null|
 |**2026-04-23**|**X2-N: A Transformable Wheel-legged Humanoid Robot with Dual-mode Locomotion and Manipulation**|Unconfirmed|[2604.21541](http://arxiv.org/abs/2604.21541)|null|
 |**2026-04-23**|**A Replicable Robotics Awareness Method Using LLM-Enabled Robotics Interaction: Evidence from a Corporate Challenge**|Unconfirmed|[2604.21377](http://arxiv.org/abs/2604.21377)|null|
 |**2026-04-23**|**RPG: Robust Policy Gating for Smooth Multi-Skill Transitions in Humanoid Fighting**|Unconfirmed|[2604.21355](http://arxiv.org/abs/2604.21355)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-24**|**A Multimodal Framework for Human-Multi-Agent Interaction**|Unconfirmed|[2603.23271](http://arxiv.org/abs/2603.23271)|null|
 |**2026-03-24**|**Human vs. NAO: A Computational-Behavioral Framework for Quantifying Social Orienting in Autism and Typical Development**|Unconfirmed|[2603.22759](http://arxiv.org/abs/2603.22759)|null|
 |**2026-03-24**|**Learning Safe-Stoppability Monitors for Humanoid Robots**|Unconfirmed|[2603.22703](http://arxiv.org/abs/2603.22703)|null|
-|**2026-03-23**|**Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control**|Unconfirmed|[2603.22201](http://arxiv.org/abs/2603.22201)|**[link](https://nju3dv-humanoidgroup.github.io/nmr.github.io)**|
-|**2026-03-27**|**Can a Robot Walk the Robotic Dog: Triple-Zero Collaborative Navigation for Heterogeneous Multi-Agent Systems**|Unconfirmed|[2603.21723](http://arxiv.org/abs/2603.21723)|**[link](https://github.com/triple-zeropp/Triple-zero-robot-agent)**|
-|**2026-03-24**|**Morphology-Consistent Humanoid Interaction through Robot-Centric Video Synthesis**|Unconfirmed|[2603.19709](http://arxiv.org/abs/2603.19709)|null|
-|**2026-03-13**|**PhyGile: Physics-Prefix Guided Motion Generation for Agile General Humanoid Motion Tracking**|Unconfirmed|[2603.19305](http://arxiv.org/abs/2603.19305)|null|
-|**2026-03-19**|**Empathetic Motion Generation for Humanoid Educational Robots via Reasoning-Guided Vision--Language--Motion Diffusion Architecture**|Unconfirmed|[2603.18771](http://arxiv.org/abs/2603.18771)|null|
-|**2026-03-19**|**RoboForge: Physically Optimized Text-guided Whole-Body Locomotion for Humanoids**|Unconfirmed|[2603.17927](http://arxiv.org/abs/2603.17927)|null|
-|**2026-03-17**|**ECHO: Edge-Cloud Humanoid Orchestration for Language-to-Motion Control**|Unconfirmed|[2603.16188](http://arxiv.org/abs/2603.16188)|null|
-|**2026-03-20**|**Task-Specified Compliance Bounds for Humanoids via Lipschitz-Constrained Policies**|Unconfirmed|[2603.16180](http://arxiv.org/abs/2603.16180)|null|
-|**2026-03-16**|**HSImul3R: Physics-in-the-Loop Reconstruction of Simulation-Ready Human-Scene Interactions**|Unconfirmed|[2603.15612](http://arxiv.org/abs/2603.15612)|**[link](https://yukangcao.github.io/HSImul3R/)**|
-|**2026-03-16**|**HALO:Closing Sim-to-Real Gap for Heavy-loaded Humanoid Agile Motion Skills via Differentiable Simulation**|Unconfirmed|[2603.15084](http://arxiv.org/abs/2603.15084)|null|
-|**2026-03-16**|**Exploring the dynamic properties and motion reproducibility of a small upper-body humanoid robot with 13-DOF pneumatic actuation for data-driven control**|Unconfirmed|[2603.14787](http://arxiv.org/abs/2603.14787)|null|
-|**2026-03-15**|**CyboRacket: A Perception-to-Action Framework for Humanoid Racket Sports**|Unconfirmed|[2603.14605](http://arxiv.org/abs/2603.14605)|null|
 
 </div>
 
-<p class="page-summary">共 909 篇 · 第 10 / 19 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 10 / 19 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

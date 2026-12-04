@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 747 篇 · 第 6 / 15 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-17**|**DEXTERA: From a Single Image to Deployable Dexterous Manipulation via Real-to-Sim-to-Real**|Unconfirmed|[2609.21045](http://arxiv.org/abs/2609.21045)|null|
+|**2026-09-18**|**DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation**|Unconfirmed|[2609.20649](http://arxiv.org/abs/2609.20649)|null|
+|**2026-09-17**|**AnyViewDex: View-Invariant Dexterous Manipulation from RGB Observations**|Unconfirmed|[2609.20107](http://arxiv.org/abs/2609.20107)|null|
+|**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Unconfirmed|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
+|**2026-09-16**|**Grasping by interconnection: robust closing motions from coarse object templates**|Unconfirmed|[2609.19228](http://arxiv.org/abs/2609.19228)|null|
+|**2026-09-16**|**Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation**|Unconfirmed|[2609.18763](http://arxiv.org/abs/2609.18763)|null|
+|**2026-09-15**|**Residual Fault Adaptation for Dexterous In-Hand Manipulation Under Runtime Joint Faults**|Unconfirmed|[2609.17404](http://arxiv.org/abs/2609.17404)|null|
 |**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|Unconfirmed|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
 |**2026-09-15**|**ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation**|Unconfirmed|[2609.16586](http://arxiv.org/abs/2609.16586)|**[link](https://proxidex.github.io/)**|
 |**2026-09-15**|**UniDex-ViTac: Learning Unified Visuo-Tactile Dexterous Manipulation Policy from Human Video Data**|Unconfirmed|[2609.16504](http://arxiv.org/abs/2609.16504)|**[link](https://unidex-vitac.github.io/)**|
@@ -78,17 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-14**|**AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning**|Unconfirmed|[2608.14028](http://arxiv.org/abs/2608.14028)|null|
 |**2026-08-13**|**NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation**|Unconfirmed|[2608.13362](http://arxiv.org/abs/2608.13362)|**[link](https://aus.bot/research/nestdex)**|
 |**2026-08-12**|**HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing**|Unconfirmed|[2608.12122](http://arxiv.org/abs/2608.12122)|**[link](https://handedit.github.io/)**|
-|**2026-08-07**|**C2Dex: Contact-Consistent Reconstruction and Retargeting for Dexterous Manipulation from Monocular Video**|Unconfirmed|[2608.07045](http://arxiv.org/abs/2608.07045)|**[link](https://k-jie.github.io/C2Dex/)**|
-|**2026-08-07**|**A Haptic Robot Finger Designed for Guqin Instrument Playing**|Unconfirmed|[2608.07002](http://arxiv.org/abs/2608.07002)|null|
-|**2026-08-05**|**RORA: Realistic Object Reconstruction with Articulation**|Unconfirmed|[2608.04842](http://arxiv.org/abs/2608.04842)|null|
-|**2026-08-04**|**SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation**|Unconfirmed|[2608.04196](http://arxiv.org/abs/2608.04196)|**[link](https://lin-nie.github.io/SiMDex/)**|
-|**2026-08-05**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
-|**2026-08-03**|**Semantic Haptic Feedback Enhances Dexterous Robotic Teleoperation**|Unconfirmed|[2608.02780](http://arxiv.org/abs/2608.02780)|null|
-|**2026-08-03**|**Teleopit: A Full-Embodiment Humanoid Teleoperation System**|Unconfirmed|[2608.01834](http://arxiv.org/abs/2608.01834)|**[link](https://botrunner64.github.io/teleopit-page)**|
 
 </div>
 
-<p class="page-summary">共 747 篇 · 第 6 / 15 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 

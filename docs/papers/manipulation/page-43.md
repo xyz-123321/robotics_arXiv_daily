@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4179 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 43 / 85 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-44.html">44</a>
 <a href="./page-45.html">45</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-44.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,30 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-19**|**Safety-Guaranteed Imitation Learning from Nonlinear Model Predictive Control for Spacecraft Close Proximity Operations**|Unconfirmed|[2603.18910](http://arxiv.org/abs/2603.18910)|null|
+|**2026-03-19**|**V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors**|Unconfirmed|[2603.18811](http://arxiv.org/abs/2603.18811)|null|
+|**2026-03-19**|**ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing**|Unconfirmed|[2603.18784](http://arxiv.org/abs/2603.18784)|null|
+|**2026-03-19**|**MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy for Robotic Manipulation**|Unconfirmed|[2603.18494](http://arxiv.org/abs/2603.18494)|null|
+|**2026-03-19**|**Contact Status Recognition and Slip Detection with a Bio-inspired Tactile Hand**|Unconfirmed|[2603.18370](http://arxiv.org/abs/2603.18370)|null|
+|**2026-03-18**|**ManiDreams: An Open-Source Library for Robust Object Manipulation via Uncertainty-aware Task-specific Intuitive Physics**|Unconfirmed|[2603.18336](http://arxiv.org/abs/2603.18336)|**[link](https://manidreams.github.io)**|
+|**2026-03-18**|**Approximate Subgraph Matching with Neural Graph Representations and Reinforcement Learning**|Unconfirmed|[2603.18314](http://arxiv.org/abs/2603.18314)|**[link](https://github.com/KaiyangLi1992/RL-ASM)**|
+|**2026-03-18**|**Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads**|Unconfirmed|[2603.18284](http://arxiv.org/abs/2603.18284)|null|
+|**2026-03-18**|**DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation**|Unconfirmed|[2603.17851](http://arxiv.org/abs/2603.17851)|**[link](https://xitong-c.github.io/DexViTac/)**|
+|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
+|**2026-03-18**|**Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control**|Unconfirmed|[2603.17834](http://arxiv.org/abs/2603.17834)|null|
+|**2026-03-18**|**VolumeDP: Modeling Volumetric Representation for Manipulation Policy Learning**|Unconfirmed|[2603.17720](http://arxiv.org/abs/2603.17720)|null|
+|**2026-03-18**|**DexEXO: A Wearability-First Dexterous Exoskeleton for Operator-Agnostic Demonstration and Learning**|Unconfirmed|[2603.17323](http://arxiv.org/abs/2603.17323)|**[link](https://dexexo-research.github.io/)**|
+|**2026-03-17**|**Influence of Gripper Design on Human Demonstration Quality for Robot Learning**|Unconfirmed|[2603.17189](http://arxiv.org/abs/2603.17189)|null|
+|**2026-03-17**|**TeleDex: Accessible Dexterous Teleoperation**|Unconfirmed|[2603.17065](http://arxiv.org/abs/2603.17065)|**[link](https://www.orayyan.com/teledex)**|
+|**2026-03-17**|**Efficient and Reliable Teleoperation through Real-to-Sim-to-Real Shared Autonomy**|Unconfirmed|[2603.17016](http://arxiv.org/abs/2603.17016)|**[link](https://residual-copilot.github.io/)**|
+|**2026-03-17**|**Rewarding DINO: Predicting Dense Rewards with Vision Foundation Models**|Unconfirmed|[2603.16978](http://arxiv.org/abs/2603.16978)|null|
+|**2026-03-17**|**ManiTwin: Scaling Data-Generation-Ready Digital Object Dataset to 100K**|Unconfirmed|[2603.16866](http://arxiv.org/abs/2603.16866)|**[link](https://manitwin.github.io/)**|
+|**2026-03-17**|**MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation**|Unconfirmed|[2603.16861](http://arxiv.org/abs/2603.16861)|null|
+|**2026-03-17**|**DreamPlan: Efficient Reinforcement Fine-Tuning of Vision-Language Planners via Video World Models**|Unconfirmed|[2603.16860](http://arxiv.org/abs/2603.16860)|null|
+|**2026-03-17**|**BrickSim: A Physics-Based Simulator for Manipulating Interlocking Brick Assemblies**|Unconfirmed|[2603.16853](http://arxiv.org/abs/2603.16853)|**[link](https://github.com/intelligent-control-lab/BrickSim)**|
+|**2026-03-17**|**CABTO: Context-Aware Behavior Tree Grounding for Robot Manipulation**|Unconfirmed|[2603.16809](http://arxiv.org/abs/2603.16809)|null|
+|**2026-03-18**|**MG-Grasp: Metric-Scale Geometric 6-DoF Grasping Framework with Sparse RGB Observations**|Unconfirmed|[2603.16270](http://arxiv.org/abs/2603.16270)|null|
+|**2026-03-17**|**Enabling Dynamic Tracking in Vision-Language-Action Models via Time-Discrete and Time-Continuous Velocity Feedforward**|Unconfirmed|[2603.16218](http://arxiv.org/abs/2603.16218)|null|
 |**2026-03-18**|**S-VAM: Shortcut Video-Action Model by Self-Distilling Geometric and Semantic Foresight**|Unconfirmed|[2603.16195](http://arxiv.org/abs/2603.16195)|null|
 |**2026-03-17**|**Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models**|Unconfirmed|[2603.16065](http://arxiv.org/abs/2603.16065)|null|
 |**2026-03-16**|**Emergent Dexterity via Diverse Resets and Large-Scale Reinforcement Learning**|Unconfirmed|[2603.15789](http://arxiv.org/abs/2603.15789)|null|
@@ -61,34 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-14**|**SmoothVLA: Aligning Vision-Language-Action Models with Physical Constraints via Intrinsic Smoothness Optimization**|Unconfirmed|[2603.13925](http://arxiv.org/abs/2603.13925)|null|
 |**2026-03-14**|**GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization**|Unconfirmed|[2603.13832](http://arxiv.org/abs/2603.13832)|null|
 |**2026-03-14**|**ST-VLA: Enabling 4D-Aware Spatiotemporal Understanding for General Robot Manipulation**|Unconfirmed|[2603.13788](http://arxiv.org/abs/2603.13788)|null|
-|**2026-03-14**|**KoopmanFlow: Spectrally Decoupled Generative Control Policy via Koopman Structural Bias**|Unconfirmed|[2603.13781](http://arxiv.org/abs/2603.13781)|null|
-|**2026-03-14**|**Exploration-assisted Bottleneck Transition Toward Robust and Data-efficient Deformable Object Manipulation**|Unconfirmed|[2603.13756](http://arxiv.org/abs/2603.13756)|null|
-|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|Unconfirmed|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
-|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|Unconfirmed|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
-|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|Unconfirmed|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
-|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|Unconfirmed|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
-|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|Unconfirmed|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
-|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
-|**2026-03-13**|**Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies**|Unconfirmed|[2603.12868](http://arxiv.org/abs/2603.12868)|null|
-|**2026-03-13**|**Easy-IIL: Reducing Human Operational Burden in Interactive Imitation Learning via Assistant Experts**|Unconfirmed|[2603.12769](http://arxiv.org/abs/2603.12769)|null|
-|**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
-|**2026-03-13**|**Altered Thoughts, Altered Actions: Probing Chain-of-Thought Vulnerabilities in VLA Robotic Manipulation**|Unconfirmed|[2603.12717](http://arxiv.org/abs/2603.12717)|null|
-|**2026-03-13**|**TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation**|Unconfirmed|[2603.12665](http://arxiv.org/abs/2603.12665)|null|
-|**2026-03-13**|**Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation**|Unconfirmed|[2603.12553](http://arxiv.org/abs/2603.12553)|null|
-|**2026-03-12**|**COAD: Constant-Time Planning for Continuous Goal Manipulation with Compressed Library and Online Adaptation**|Unconfirmed|[2603.12488](http://arxiv.org/abs/2603.12488)|**[link](https://github.com/elpis-lab/CoAd)**|
-|**2026-03-12**|**Beyond Motion Imitation: Is Human Motion Data Alone Sufficient to Explain Gait Control and Biomechanics?**|Unconfirmed|[2603.12408](http://arxiv.org/abs/2603.12408)|null|
-|**2026-03-12**|**OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams**|Unconfirmed|[2603.12265](http://arxiv.org/abs/2603.12265)|**[link](https://go2heart.github.io/omnistream/)**|
-|**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|Unconfirmed|[2603.12260](http://arxiv.org/abs/2603.12260)|**[link](https://github.com/physical-superintelligence-lab/humdex)**|
-|**2026-03-12**|**EgoIntent: An Egocentric Step-level Benchmark for Understanding What, Why, and Next**|Unconfirmed|[2603.12147](http://arxiv.org/abs/2603.12147)|null|
-|**2026-03-12**|**Ada3Drift: Adaptive Training-Time Drifting for One-Step 3D Visuomotor Robotic Manipulation**|Unconfirmed|[2603.11984](http://arxiv.org/abs/2603.11984)|null|
-|**2026-03-12**|**RADAR: Closed-Loop Robotic Data Generation via Semantic Planning and Autonomous Causal Environment Reset**|Unconfirmed|[2603.11811](http://arxiv.org/abs/2603.11811)|**[link](https://radar-iros.netlify.app/)**|
-|**2026-03-12**|**Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks**|Unconfirmed|[2603.11655](http://arxiv.org/abs/2603.11655)|null|
-|**2026-03-12**|**Diversity You Can Actually Measure: A Fast, Model-Free Diversity Metric for Robotics Datasets**|Unconfirmed|[2603.11634](http://arxiv.org/abs/2603.11634)|null|
-|**2026-03-12**|**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**|Unconfirmed|[2603.11558](http://arxiv.org/abs/2603.11558)|**[link](https://github.com/RoboClaw-Robotics/RoboClaw)**|
 
 </div>
 
-<p class="page-summary">共 4179 篇 · 第 43 / 84 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 43 / 85 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-44.html">44</a>
 <a href="./page-45.html">45</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-44.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 35 / 128 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 35 / 129 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-36.html">36</a>
 <a href="./page-37.html">37</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-36.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-16**|**An Intelligent-Cloud Edge Multimodal Interaction System for Robots**|Unconfirmed|[2607.14675](http://arxiv.org/abs/2607.14675)|null|
+|**2026-07-16**|**Knowing You at First Glance: Inferring Apparent Personality from Faces**|Unconfirmed|[2607.14631](http://arxiv.org/abs/2607.14631)|**[link](https://github.com/MrHuan3/GlanceFace)**|
+|**2026-07-16**|**SportD: Can VLMs Physically Strategize?**|Unconfirmed|[2607.14616](http://arxiv.org/abs/2607.14616)|null|
+|**2026-07-16**|**SoftNav: Injecting 3D Scene Tokens into VLMs for Embodied Navigation**|Unconfirmed|[2607.14586](http://arxiv.org/abs/2607.14586)|null|
+|**2026-07-16**|**Multi-LLM Collaborative MRI Report Generation for Visual Instruction Tuning in Brain Oncology**|Unconfirmed|[2607.14581](http://arxiv.org/abs/2607.14581)|null|
+|**2026-07-16**|**SafeRelBench: A Spatial-Relation-Aware Benchmark for Process-Level Safety in VLM-Driven Embodied Agents**|Unconfirmed|[2607.14543](http://arxiv.org/abs/2607.14543)|null|
+|**2026-07-16**|**VTM-Nav: Hierarchical Visual-Topological Memory for Cross-Episode Object-Goal Navigation**|Unconfirmed|[2607.14514](http://arxiv.org/abs/2607.14514)|null|
+|**2026-07-16**|**Contextualized Evaluation of Vision Language Models through Dynamic, Multi-turn Interactions**|Unconfirmed|[2607.14499](http://arxiv.org/abs/2607.14499)|null|
+|**2026-07-15**|**SD-MAR: Multi-image Analytical Reasoning via Synthetic Data and Reinforcement Learning**|Unconfirmed|[2607.14333](http://arxiv.org/abs/2607.14333)|null|
+|**2026-07-15**|**DiMaS: Distribution Matching for Steering Vision-Language-Action Models**|Unconfirmed|[2607.14280](http://arxiv.org/abs/2607.14280)|**[link](https://github.com/pegah-kh/dimas)**|
+|**2026-07-15**|**RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination**|Unconfirmed|[2607.14187](http://arxiv.org/abs/2607.14187)|null|
+|**2026-07-15**|**SIVA-RL: Sensitivity-Invariance Visual Alignment for Multimodal Reinforcement Learning**|Unconfirmed|[2607.13931](http://arxiv.org/abs/2607.13931)|null|
+|**2026-07-15**|**Fine-grained CLIP fine-tuning with self-annotated region alignment**|Unconfirmed|[2607.13661](http://arxiv.org/abs/2607.13661)|null|
+|**2026-07-15**|**Semantic Anchoring for Robotic Action Representations**|Unconfirmed|[2607.13597](http://arxiv.org/abs/2607.13597)|**[link](https://xy02-05.github.io/SemanticMN)**|
+|**2026-07-15**|**GHR-VLM: Making Zero-Shot Transit Video Analytics Realizable with Grounded Hybrid Reasoning**|Unconfirmed|[2607.13569](http://arxiv.org/abs/2607.13569)|null|
+|**2026-07-15**|**ThinkBLOX: 3D Indoor Scene Generation with Progressive Reasoning**|Unconfirmed|[2607.13539](http://arxiv.org/abs/2607.13539)|null|
 |**2026-07-15**|**Attention-Free and Lightweight Token Reduction for Efficient Vision-Language Models**|Unconfirmed|[2607.13500](http://arxiv.org/abs/2607.13500)|null|
 |**2026-07-15**|**Joint On-and-Off Policy Learning for Vision-and-Language Navigation**|Unconfirmed|[2607.13461](http://arxiv.org/abs/2607.13461)|null|
 |**2026-07-15**|**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**|Unconfirmed|[2607.13429](http://arxiv.org/abs/2607.13429)|**[link](https://github.com/dwipddalal/Anchor-Align)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-12**|**3D-DefectBench: A Controlled Factorial Study of Vision-Language Model Evaluation Pipelines for Fine-Grained 3D Generation Defects**|Unconfirmed|[2607.10826](http://arxiv.org/abs/2607.10826)|null|
 |**2026-07-12**|**Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos**|Unconfirmed|[2607.10797](http://arxiv.org/abs/2607.10797)|null|
 |**2026-07-12**|**Mixture of Cognitive Experts in Large Vision-Language Models**|Unconfirmed|[2607.10796](http://arxiv.org/abs/2607.10796)|null|
-|**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
-|**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
-|**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
-|**2026-07-12**|**Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models**|Unconfirmed|[2607.10640](http://arxiv.org/abs/2607.10640)|**[link](https://github.com/Lzy-dot/SpecFlow)**|
-|**2026-07-10**|**Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models**|Unconfirmed|[2607.09654](http://arxiv.org/abs/2607.09654)|null|
-|**2026-07-10**|**TCLA: Training-Free Class-wise Logit Adaptation for Medical Vision-Language Models**|Unconfirmed|[2607.09562](http://arxiv.org/abs/2607.09562)|null|
-|**2026-07-10**|**The Count Is There, but Misaligned: Understanding and Correcting Counting Failures in VLMs**|Unconfirmed|[2607.09544](http://arxiv.org/abs/2607.09544)|null|
-|**2026-07-10**|**Seeing is Free, Speaking is Not: Uncovering the True Energy Bottleneck in Edge VLM Inference**|Unconfirmed|[2607.09520](http://arxiv.org/abs/2607.09520)|**[link](https://github.com/Junfei-Z/seeing-is-free)**|
-|**2026-07-10**|**Robustifying Vision-Language Models via Test-Time Prompt Adaptation**|Unconfirmed|[2607.09450](http://arxiv.org/abs/2607.09450)|null|
-|**2026-07-10**|**Parameter-Efficient Vision-Language Adaptation with Continuous Metadata Conditioning for Animal Re-Identification**|Unconfirmed|[2607.09443](http://arxiv.org/abs/2607.09443)|**[link](https://github.com/AnilOsmanTur/MetaPrompt-ReID)**|
-|**2026-07-10**|**Test-Time Scaling for Small VLMs on Multilingual Visual MCQ**|Unconfirmed|[2607.09438](http://arxiv.org/abs/2607.09438)|null|
-|**2026-07-10**|**AnythingReality: Robust Online Gaussian Splatting SLAM for Open-Vocabulary VR Scene Exploration**|Unconfirmed|[2607.09260](http://arxiv.org/abs/2607.09260)|null|
-|**2026-07-10**|**Integrating Large Language Models and Graph Convolutional Networks for Semi-Supervised Image Classification**|Unconfirmed|[2607.09104](http://arxiv.org/abs/2607.09104)|null|
-|**2026-07-10**|**Learning More from Less: Reinforcement Learning from Hindsight**|Unconfirmed|[2607.09042](http://arxiv.org/abs/2607.09042)|null|
-|**2026-07-10**|**MOSAIC: Adaptive Inter-layer Composition for Efficient Heterogeneous Vision-Language Models**|Unconfirmed|[2607.09029](http://arxiv.org/abs/2607.09029)|null|
-|**2026-07-10**|**C-GAP: Class-Aware and Online Prompting Improves Vision-Language Models on Imbalanced Classes**|Unconfirmed|[2607.09008](http://arxiv.org/abs/2607.09008)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 35 / 128 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 35 / 129 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-36.html">36</a>
 <a href="./page-37.html">37</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-36.html" rel="next">下一页</a>
 </nav>
 

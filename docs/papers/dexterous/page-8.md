@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 747 篇 · 第 8 / 15 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-22**|**CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation**|Unconfirmed|[2606.23680](http://arxiv.org/abs/2606.23680)|**[link](https://skevinci.github.io/coordex/)**|
+|**2026-06-22**|**DexTeleop-0: Force-Aware Bimanual Dexterous Teleoperation with Ego-Centric Perception towards Shared Autonomy**|Unconfirmed|[2606.23431](http://arxiv.org/abs/2606.23431)|null|
+|**2026-06-29**|**Scalable Multi-Task Data Generation via Reinforcement Learning for Language-Conditioned Bimanual Dexterous Manipulation**|Unconfirmed|[2606.22471](http://arxiv.org/abs/2606.22471)|null|
+|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|Unconfirmed|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
+|**2026-06-23**|**Wh0: Generative World Models as Scalable Sources of Egocentric Human Hand Manipulation Data**|Unconfirmed|[2606.22136](http://arxiv.org/abs/2606.22136)|null|
+|**2026-06-20**|**KITE: Decoupling Kinematics and Interaction for Zero-Shot Cross-Embodiment Manipulation**|Unconfirmed|[2606.22113](http://arxiv.org/abs/2606.22113)|**[link](https://kite-manip.github.io/)**|
+|**2026-06-18**|**Belt-Finger: An Affordable Soft Belt-Driven Gripper for Dexterous In-Hand Manipulation**|Unconfirmed|[2606.20193](http://arxiv.org/abs/2606.20193)|null|
 |**2026-06-18**|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|Unconfirmed|[2606.19980](http://arxiv.org/abs/2606.19980)|null|
 |**2026-06-19**|**ZeroDex: Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|Unconfirmed|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
 |**2026-06-17**|**Do as I Do: Dexterous Manipulation Data from Everyday Human Videos**|Unconfirmed|[2606.19333](http://arxiv.org/abs/2606.19333)|**[link](https://do-as-i-do.com/)**|
@@ -78,17 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-31**|**Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies**|Unconfirmed|[2606.01151](http://arxiv.org/abs/2606.01151)|null|
 |**2026-05-29**|**Surface Constraint Policy for Learning Surface-Constrained and Dynamically Feasible Robot Skills**|Unconfirmed|[2605.31321](http://arxiv.org/abs/2605.31321)|null|
 |**2026-06-06**|**BORA: Bridging Offline Reinforcement Learning and Online Residual Adaptation for Real-World Dexterous VLA Models**|Unconfirmed|[2605.30226](http://arxiv.org/abs/2605.30226)|null|
-|**2026-05-27**|**Beyond Binary: Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation**|Unconfirmed|[2605.28812](http://arxiv.org/abs/2605.28812)|**[link](https://mpan31415.github.io/tactile_rep/)**|
-|**2026-05-28**|**VR-DAgger: Immersive VR for Dexterous Data Collection and Uncertainty-Guided On-Policy Correction**|Unconfirmed|[2605.27114](http://arxiv.org/abs/2605.27114)|null|
-|**2026-05-26**|**Efficient On-policy Visual-RL via Stochastic Decoupled Policy Gradient**|Unconfirmed|[2605.26478](http://arxiv.org/abs/2605.26478)|null|
-|**2026-05-24**|**X-DiffVLA: X-Embodied Diffusion Action Heads for Vision-Language-Action Models**|Unconfirmed|[2605.25044](http://arxiv.org/abs/2605.25044)|null|
-|**2026-05-23**|**DexSIM: Real-time Dexterous Simulation with Unified Causal Video Diffusion**|Unconfirmed|[2605.24630](http://arxiv.org/abs/2605.24630)|null|
-|**2026-05-23**|**IsaacIPC: Coupling High-Fidelity Simulation and Realistic Rendering for Contact-Rich Robotic Systems**|Unconfirmed|[2605.24339](http://arxiv.org/abs/2605.24339)|null|
-|**2026-05-20**|**Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation**|Unconfirmed|[2605.21811](http://arxiv.org/abs/2605.21811)|**[link](https://tml.stanford.edu/safe-pbds)**|
 
 </div>
 
-<p class="page-summary">共 747 篇 · 第 8 / 15 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 

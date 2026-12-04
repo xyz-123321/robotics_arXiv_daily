@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 81 / 128 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 81 / 129 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-82.html">82</a>
 <a href="./page-83.html">83</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-82.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-22**|**CASA: Cross-Attention via Self-Attention for Efficient Vision-Language Fusion**|Unconfirmed|[2512.19535](http://arxiv.org/abs/2512.19535)|null|
+|**2025-12-22**|**QuantiPhy: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models**|Unconfirmed|[2512.19526](http://arxiv.org/abs/2512.19526)|null|
+|**2025-12-22**|**MaP-AVR: A Meta-Action Planner for Agents Leveraging Vision Language Models and Retrieval-Augmented Generation**|Unconfirmed|[2512.19453](http://arxiv.org/abs/2512.19453)|null|
+|**2025-12-22**|**EchoTrail-GUI: Building Actionable Memory for GUI Agents via Critic-Guided Self-Exploration**|Unconfirmed|[2512.19396](http://arxiv.org/abs/2512.19396)|null|
+|**2025-12-22**|**SafeMed-R1: Adversarial Reinforcement Learning for Generalizable and Robust Medical Reasoning in Vision-Language Models**|Unconfirmed|[2512.19317](http://arxiv.org/abs/2512.19317)|null|
+|**2025-12-22**|**Bridging Semantics and Geometry: A Decoupled LVLM-SAM Framework for Reasoning Segmentation in Remote Sensing**|Unconfirmed|[2512.19302](http://arxiv.org/abs/2512.19302)|null|
+|**2025-12-22**|**Towards Minimal Fine-Tuning of VLMs**|Unconfirmed|[2512.19219](http://arxiv.org/abs/2512.19219)|null|
+|**2025-12-22**|**Vision-Language-Policy Model for Dynamic Robot Task Planning**|Unconfirmed|[2512.19178](http://arxiv.org/abs/2512.19178)|null|
+|**2025-12-22**|**Watch Closely: Mitigating Object Hallucinations in Large Vision-Language Models with Disentangled Decoding**|Unconfirmed|[2512.19070](http://arxiv.org/abs/2512.19070)|**[link](https://github.com/rickeyhhh/Hallucination-Disentangled-Decoding)**|
+|**2025-12-21**|**Delta-LLaVA: Base-then-Specialize Alignment for Token-Efficient Vision-Language Models**|Unconfirmed|[2512.18910](http://arxiv.org/abs/2512.18910)|null|
+|**2025-12-21**|**Thinking Beyond Labels: Vocabulary-Free Fine-Grained Recognition using Reasoning-Augmented LMMs**|Unconfirmed|[2512.18897](http://arxiv.org/abs/2512.18897)|null|
+|**2025-12-21**|**Revealing Perception and Generation Dynamics in LVLMs: Mitigating Hallucinations via Validated Dominance Correction**|Unconfirmed|[2512.18813](http://arxiv.org/abs/2512.18813)|null|
+|**2025-12-21**|**ChronoDreamer: Action-Conditioned World Model as an Online Simulator for Robotic Planning**|Unconfirmed|[2512.18619](http://arxiv.org/abs/2512.18619)|null|
+|**2025-12-21**|**SimpleCall: A Lightweight Image Restoration Agent in Label-Free Environments with MLLM Perceptual Feedback**|Unconfirmed|[2512.18599](http://arxiv.org/abs/2512.18599)|null|
+|**2025-12-21**|**Enhancing Medical Large Vision-Language Models via Alignment Distillation**|Unconfirmed|[2512.18554](http://arxiv.org/abs/2512.18554)|null|
+|**2025-12-20**|**GTMA: Dynamic Representation Optimization for OOD Vision-Language Models**|Unconfirmed|[2512.18504](http://arxiv.org/abs/2512.18504)|null|
 |**2025-12-20**|**Adaptive-VoCo: Complexity-Aware Visual Token Compression for Vision-Language Models**|Unconfirmed|[2512.18496](http://arxiv.org/abs/2512.18496)|null|
 |**2025-12-20**|**AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning**|Unconfirmed|[2512.18411](http://arxiv.org/abs/2512.18411)|null|
 |**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|Unconfirmed|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-18**|**Scaling Spatial Reasoning in MLLMs through Programmatic Data Synthesis**|Unconfirmed|[2512.16237](http://arxiv.org/abs/2512.16237)|null|
 |**2025-12-18**|**Visual Alignment of Medical Vision-Language Models for Grounded Radiology Report Generation**|Unconfirmed|[2512.16201](http://arxiv.org/abs/2512.16201)|null|
 |**2025-12-18**|**C-DGPA: Class-Centric Dual-Alignment Generative Prompt Adaptation**|Unconfirmed|[2512.16164](http://arxiv.org/abs/2512.16164)|null|
-|**2025-12-18**|**MRG-R1: Reinforcement Learning for Clinically Aligned Medical Report Generation**|Unconfirmed|[2512.16145](http://arxiv.org/abs/2512.16145)|null|
-|**2025-12-18**|**Auto-Vocabulary 3D Object Detection**|Unconfirmed|[2512.16077](http://arxiv.org/abs/2512.16077)|null|
-|**2025-12-17**|**Are vision-language models ready to zero-shot replace supervised classification models in agriculture?**|Unconfirmed|[2512.15977](http://arxiv.org/abs/2512.15977)|null|
-|**2025-12-17**|**From Words to Wavelengths: VLMs for Few-Shot Multispectral Object Detection**|Unconfirmed|[2512.15971](http://arxiv.org/abs/2512.15971)|null|
-|**2025-12-17**|**Seeing is Believing (and Predicting): Context-Aware Multi-Human Behavior Prediction with Vision Language Models**|Unconfirmed|[2512.15957](http://arxiv.org/abs/2512.15957)|null|
-|**2025-12-17**|**R4: Retrieval-Augmented Reasoning for Vision-Language Models in 4D Spatio-Temporal Space**|Unconfirmed|[2512.15940](http://arxiv.org/abs/2512.15940)|null|
-|**2025-12-17**|**DSO: Direct Steering Optimization for Bias Mitigation**|Unconfirmed|[2512.15926](http://arxiv.org/abs/2512.15926)|null|
-|**2025-12-17**|**DiffusionVL: Translating Any Autoregressive Models into Diffusion Vision Language Models**|Unconfirmed|[2512.15713](http://arxiv.org/abs/2512.15713)|**[link](https://github.com/hustvl/DiffusionVL)**|
-|**2025-12-17**|**VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image Compression**|Unconfirmed|[2512.15701](http://arxiv.org/abs/2512.15701)|null|
-|**2025-12-17**|**VTCBench: Can Vision-Language Models Understand Long Context with Vision-Text Compression?**|Unconfirmed|[2512.15649](http://arxiv.org/abs/2512.15649)|null|
-|**2025-12-17**|**Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models**|Unconfirmed|[2512.15372](http://arxiv.org/abs/2512.15372)|null|
-|**2025-12-17**|**SynthSeg-Agents: Multi-Agent Synthetic Data Generation for Zero-Shot Weakly Supervised Semantic Segmentation**|Unconfirmed|[2512.15310](http://arxiv.org/abs/2512.15310)|null|
-|**2025-12-17**|**Assessing the Visual Enumeration Abilities of Specialized Counting Architectures and Vision-Language Models**|Unconfirmed|[2512.15254](http://arxiv.org/abs/2512.15254)|null|
-|**2025-12-17**|**Intersectional Fairness in Vision-Language Models for Medical Image Disease Classification**|Unconfirmed|[2512.15249](http://arxiv.org/abs/2512.15249)|null|
-|**2025-12-17**|**EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence**|Unconfirmed|[2512.15160](http://arxiv.org/abs/2512.15160)|null|
-|**2025-12-16**|**Puzzle Curriculum GRPO for Vision-Centric Reasoning**|Unconfirmed|[2512.14944](http://arxiv.org/abs/2512.14944)|**[link](https://pcgrpo.github.io)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 81 / 128 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 81 / 129 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-82.html">82</a>
 <a href="./page-83.html">83</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-82.html" rel="next">下一页</a>
 </nav>
 

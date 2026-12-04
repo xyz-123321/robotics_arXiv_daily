@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 67 / 129 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-68.html">68</a>
 <a href="./page-69.html">69</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-68.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-27**|**Suppressing Prior-Comparison Hallucinations in Radiology Report Generation via Semantically Decoupled Latent Steering**|Unconfirmed|[2602.23676](http://arxiv.org/abs/2602.23676)|null|
+|**2026-02-27**|**ProtoDCS: Towards Robust and Efficient Open-Set Test-Time Adaptation for Vision-Language Models**|Unconfirmed|[2602.23653](http://arxiv.org/abs/2602.23653)|**[link](https://github.com/O-YangF/ProtoDCS)**|
+|**2026-02-27**|**3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection**|Unconfirmed|[2602.23652](http://arxiv.org/abs/2602.23652)|**[link](https://github.com/RomantiDr/MedMAP)**|
+|**2026-02-27**|**Pseudo Contrastive Learning for Diagram Comprehension in Multimodal Models**|Unconfirmed|[2602.23589](http://arxiv.org/abs/2602.23589)|null|
+|**2026-02-26**|**DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation**|Unconfirmed|[2602.23438](http://arxiv.org/abs/2602.23438)|null|
+|**2026-02-26**|**Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning**|Unconfirmed|[2602.23351](http://arxiv.org/abs/2602.23351)|null|
+|**2026-02-26**|**Retrieve and Segment: Are a Few Examples Enough to Bridge the Supervision Gap in Open-Vocabulary Segmentation?**|Unconfirmed|[2602.23339](http://arxiv.org/abs/2602.23339)|null|
+|**2026-02-26**|**CXReasonAgent: Evidence-Grounded Diagnostic Reasoning Agent for Chest X-rays**|Unconfirmed|[2602.23276](http://arxiv.org/abs/2602.23276)|null|
+|**2026-02-26**|**Large Multimodal Models as General In-Context Classifiers**|Unconfirmed|[2602.23229](http://arxiv.org/abs/2602.23229)|**[link](https://circle-lmm.github.io/)**|
+|**2026-02-26**|**MovieTeller: Tool-augmented Movie Synopsis with ID Consistent Progressive Abstraction**|Unconfirmed|[2602.23228](http://arxiv.org/abs/2602.23228)|null|
+|**2026-02-26**|**Cytoarchitecture in Words: Weakly Supervised Vision-Language Modeling for Human Brain Microscopy**|Unconfirmed|[2602.23088](http://arxiv.org/abs/2602.23088)|null|
+|**2026-02-26**|**SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling**|Unconfirmed|[2602.23013](http://arxiv.org/abs/2602.23013)|**[link](https://github.com/CLendering/SubspaceAD)**|
+|**2026-02-26**|**Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models**|Unconfirmed|[2602.22918](http://arxiv.org/abs/2602.22918)|null|
+|**2026-02-26**|**TrajTok: Learning Trajectory Tokens enables better Video Understanding**|Unconfirmed|[2602.22779](http://arxiv.org/abs/2602.22779)|null|
+|**2026-02-26**|**HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models**|Unconfirmed|[2602.22727](http://arxiv.org/abs/2602.22727)|null|
+|**2026-02-26**|**SoPE: Spherical Coordinate-Based Positional Embedding for Enhancing Spatial Perception of 3D LVLMs**|Unconfirmed|[2602.22716](http://arxiv.org/abs/2602.22716)|null|
 |**2026-02-26**|**Enhancing Geometric Perception in VLMs via Translator-Guided Reinforcement Learning**|Unconfirmed|[2602.22703](http://arxiv.org/abs/2602.22703)|**[link](https://github.com/Longin-Yu/GeoPerceive)**|
 |**2026-02-26**|**No Caption, No Problem: Caption-Free Membership Inference via Model-Fitted Embeddings**|Unconfirmed|[2602.22689](http://arxiv.org/abs/2602.22689)|null|
 |**2026-02-26**|**SUPERGLASSES: Benchmarking Vision Language Models as Intelligent Agents for AI Smart Glasses**|Unconfirmed|[2602.22683](http://arxiv.org/abs/2602.22683)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-24**|**OCR-Agent: Agentic OCR with Capability and Memory Reflection**|Unconfirmed|[2602.21053](http://arxiv.org/abs/2602.21053)|**[link](https://github.com/AIGeeksGroup/OCR-Agent)**|
 |**2026-02-24**|**Not Just What's There: Enabling CLIP to Comprehend Negated Visual Descriptions Without Fine-tuning**|Unconfirmed|[2602.21035](http://arxiv.org/abs/2602.21035)|null|
 |**2026-02-24**|**From Perception to Action: An Interactive Benchmark for Vision Reasoning**|Unconfirmed|[2602.21015](http://arxiv.org/abs/2602.21015)|**[link](https://social-ai-studio.github.io/CHAIN/)**|
-|**2026-02-24**|**SpatiaLQA: A Benchmark for Evaluating Spatial Logical Reasoning in Vision-Language Models**|Unconfirmed|[2602.20901](http://arxiv.org/abs/2602.20901)|**[link](https://github.com/xieyc99/SpatiaLQA)**|
-|**2026-02-24**|**Diagnosing Causal Reasoning in Vision-Language Models via Structured Relevance Graphs**|Unconfirmed|[2602.20878](http://arxiv.org/abs/2602.20878)|null|
-|**2026-02-24**|**MUSE: Harnessing Precise and Diverse Semantics for Few-Shot Whole Slide Image Classification**|Unconfirmed|[2602.20873](http://arxiv.org/abs/2602.20873)|**[link](https://github.com/JiahaoXu-god/CVPR2026_MUSE)**|
-|**2026-02-24**|**On the Explainability of Vision-Language Models in Art History**|Unconfirmed|[2602.20853](http://arxiv.org/abs/2602.20853)|null|
-|**2026-02-24**|**GatedCLIP: Gated Multimodal Fusion for Hateful Memes Detection**|Unconfirmed|[2602.20818](http://arxiv.org/abs/2602.20818)|null|
-|**2026-02-24**|**NGL-Prompter: Training-Free Sewing Pattern Estimation from a Single Image**|Unconfirmed|[2602.20700](http://arxiv.org/abs/2602.20700)|null|
-|**2026-02-24**|**PromptCD: Test-Time Behavior Enhancement via Polarity-Prompt Contrastive Decoding**|Unconfirmed|[2602.20696](http://arxiv.org/abs/2602.20696)|null|
-|**2026-02-24**|**How Foundational Skills Influence VLM-based Embodied Agents:A Native Perspective**|Unconfirmed|[2602.20687](http://arxiv.org/abs/2602.20687)|null|
-|**2026-02-24**|**Recursive Belief Vision Language Model**|Unconfirmed|[2602.20659](http://arxiv.org/abs/2602.20659)|null|
-|**2026-02-24**|**Vision-Language Models for Ergonomic Assessment of Manual Lifting Tasks: Estimating Horizontal and Vertical Hand Distances from RGB Video**|Unconfirmed|[2602.20658](http://arxiv.org/abs/2602.20658)|null|
-|**2026-02-23**|**NovaPlan: Zero-Shot Long-Horizon Manipulation via Closed-Loop Video Language Planning**|Unconfirmed|[2602.20119](http://arxiv.org/abs/2602.20119)|**[link](https://nova-plan.github.io/)**|
-|**2026-02-23**|**StructXLIP: Enhancing Vision-language Models with Multimodal Structural Cues**|Unconfirmed|[2602.20089](http://arxiv.org/abs/2602.20089)|**[link](https://github.com/intelligolabs/StructXLIP)**|
-|**2026-02-23**|**Do Large Language Models Understand Data Visualization Principles?**|Unconfirmed|[2602.20084](http://arxiv.org/abs/2602.20084)|null|
-|**2026-02-23**|**HeatPrompt: Zero-Shot Vision-Language Modeling of Urban Heat Demand from Satellite Images**|Unconfirmed|[2602.20066](http://arxiv.org/abs/2602.20066)|null|
-|**2026-02-23**|**Contextual Safety Reasoning and Grounding for Open-World Robots**|Unconfirmed|[2602.19983](http://arxiv.org/abs/2602.19983)|null|
-|**2026-02-23**|**BeamVLM for Low-altitude Economy: Generative Beam Prediction via Vision-language Models**|Unconfirmed|[2602.19929](http://arxiv.org/abs/2602.19929)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 67 / 128 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 67 / 129 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-68.html">68</a>
 <a href="./page-69.html">69</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-68.html" rel="next">下一页</a>
 </nav>
 

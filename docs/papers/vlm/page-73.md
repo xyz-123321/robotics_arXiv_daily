@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 73 / 128 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 73 / 129 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-03**|**Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors**|Unconfirmed|[2602.03119](http://arxiv.org/abs/2602.03119)|null|
+|**2026-02-03**|**IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning**|Unconfirmed|[2602.03060](http://arxiv.org/abs/2602.03060)|**[link](https://github.com/FireRedTeam/IVC-Prune)**|
+|**2026-02-03**|**Bongards at the Boundary of Perception and Reasoning: Programs or Language?**|Unconfirmed|[2602.03038](http://arxiv.org/abs/2602.03038)|null|
+|**2026-02-02**|**Relationship-Aware Hierarchical 3D Scene Graph for Task Reasoning**|Unconfirmed|[2602.02456](http://arxiv.org/abs/2602.02456)|null|
+|**2026-02-02**|**World-Gymnast: Training Robots with Reinforcement Learning in a World Model**|Unconfirmed|[2602.02454](http://arxiv.org/abs/2602.02454)|**[link](https://world-gymnast.github.io/)**|
+|**2026-02-02**|**ReasonEdit: Editing Vision-Language Models using Human Reasoning**|Unconfirmed|[2602.02408](http://arxiv.org/abs/2602.02408)|null|
+|**2026-02-02**|**LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization**|Unconfirmed|[2602.02341](http://arxiv.org/abs/2602.02341)|null|
+|**2026-02-02**|**See2Refine: Vision-Language Feedback Improves LLM-Based eHMI Action Designers**|Unconfirmed|[2602.02063](http://arxiv.org/abs/2602.02063)|null|
+|**2026-02-02**|**Auto-Comp: An Automated Pipeline for Scalable Compositional Probing of Contrastive Vision-Language Models**|Unconfirmed|[2602.02043](http://arxiv.org/abs/2602.02043)|null|
+|**2026-02-02**|**Rethinking Genomic Modeling Through Optical Character Recognition**|Unconfirmed|[2602.02014](http://arxiv.org/abs/2602.02014)|null|
+|**2026-02-02**|**Enhancing Multi-Image Understanding through Delimiter Token Scaling**|Unconfirmed|[2602.01984](http://arxiv.org/abs/2602.01984)|null|
+|**2026-02-02**|**VLM-Guided Experience Replay**|Unconfirmed|[2602.01915](http://arxiv.org/abs/2602.01915)|null|
+|**2026-02-02**|**CodeOCR: On the Effectiveness of Vision Language Models in Code Understanding**|Unconfirmed|[2602.01785](http://arxiv.org/abs/2602.01785)|**[link](https://github.com/YerbaPage/CodeOCR)**|
+|**2026-02-02**|**Simplicity Prevails: The Emergence of Generalizable AIGI Detection in Visual Foundation Models**|Unconfirmed|[2602.01738](http://arxiv.org/abs/2602.01738)|null|
+|**2026-02-02**|**AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act**|Unconfirmed|[2602.01662](http://arxiv.org/abs/2602.01662)|null|
+|**2026-02-02**|**ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval**|Unconfirmed|[2602.01639](http://arxiv.org/abs/2602.01639)|**[link](https://github.com/RemRico/Recall)**|
 |**2026-02-02**|**PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards**|Unconfirmed|[2602.01624](http://arxiv.org/abs/2602.01624)|**[link](https://roar-ai.github.io/pisces/)**|
 |**2026-02-02**|**Generative Visual Code Mobile World Models**|Unconfirmed|[2602.01576](http://arxiv.org/abs/2602.01576)|null|
 |**2026-02-02**|**SGHA-Attack: Semantic-Guided Hierarchical Alignment for Transferable Targeted Attacks on Vision-Language Models**|Unconfirmed|[2602.01574](http://arxiv.org/abs/2602.01574)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-29**|**MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods**|Unconfirmed|[2601.21821](http://arxiv.org/abs/2601.21821)|null|
 |**2026-01-29**|**Moral Outrage Shapes Commitments Beyond Attention: Multimodal Moral Emotions on YouTube in Korea and the US**|Unconfirmed|[2601.21815](http://arxiv.org/abs/2601.21815)|null|
 |**2026-01-29**|**Knowledge Vector Weakening: Efficient Training-free Unlearning for Large Vision-Language Models**|Unconfirmed|[2601.21794](http://arxiv.org/abs/2601.21794)|null|
-|**2026-01-29**|**Epistemic Uncertainty Quantification for Pre-trained VLMs via Riemannian Flow Matching**|Unconfirmed|[2601.21662](http://arxiv.org/abs/2601.21662)|null|
-|**2026-01-29**|**OCRVerse: Towards Holistic OCR in End-to-End Vision-Language Models**|Unconfirmed|[2601.21639](http://arxiv.org/abs/2601.21639)|null|
-|**2026-01-29**|**PathReasoner-R1: Instilling Structured Reasoning into Pathology Vision-Language Model via Knowledge-Guided Policy Optimization**|Unconfirmed|[2601.21617](http://arxiv.org/abs/2601.21617)|**[link](https://github.com/cyclexfy/PathReasoner-R1)**|
-|**2026-01-29**|**WMVLM: Evaluating Diffusion Model Image Watermarking via Vision-Language Models**|Unconfirmed|[2601.21610](http://arxiv.org/abs/2601.21610)|null|
-|**2026-01-29**|**On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression**|Unconfirmed|[2601.21531](http://arxiv.org/abs/2601.21531)|null|
-|**2026-01-29**|**IROS: A Dual-Process Architecture for Real-Time VLM-Based Indoor Navigation**|Unconfirmed|[2601.21506](http://arxiv.org/abs/2601.21506)|null|
-|**2026-01-29**|**DSCD-Nav: Dual-Stance Cooperative Debate for Object Navigation**|Unconfirmed|[2601.21409](http://arxiv.org/abs/2601.21409)|null|
-|**2026-01-29**|**GeoRC: A Benchmark for Geolocation Reasoning Chains**|Unconfirmed|[2601.21278](http://arxiv.org/abs/2601.21278)|null|
-|**2026-01-29**|**Thinker: A vision-language foundation model for embodied intelligence**|Unconfirmed|[2601.21199](http://arxiv.org/abs/2601.21199)|null|
-|**2026-01-29**|**FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision-Language Models**|Unconfirmed|[2601.21187](http://arxiv.org/abs/2601.21187)|null|
-|**2026-01-28**|**Towards Mitigating Modality Bias in Vision-Language Models for Temporal Action Localization**|Unconfirmed|[2601.21078](http://arxiv.org/abs/2601.21078)|**[link](https://github.com/JiaqiLi404/ActionVLM)**|
-|**2026-01-28**|**Thinking in Frames: How Visual Context and Test-Time Scaling Empower Video Reasoning**|Unconfirmed|[2601.21037](http://arxiv.org/abs/2601.21037)|null|
-|**2026-01-28**|**Open-Vocabulary Functional 3D Human-Scene Interaction Generation**|Unconfirmed|[2601.20835](http://arxiv.org/abs/2601.20835)|null|
-|**2026-01-28**|**bi-modal textual prompt learning for vision-language models in remote sensing**|Unconfirmed|[2601.20675](http://arxiv.org/abs/2601.20675)|**[link](https://github.com/ipankhi/BiMoRS)**|
-|**2026-01-28**|**Investigating the Development of Task-Oriented Communication in Vision-Language Models**|Unconfirmed|[2601.20641](http://arxiv.org/abs/2601.20641)|null|
-|**2026-01-28**|**SketchDynamics: Exploring Free-Form Sketches for Dynamic Intent Expression in Animation Generation**|Unconfirmed|[2601.20622](http://arxiv.org/abs/2601.20622)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 73 / 128 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 73 / 129 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 

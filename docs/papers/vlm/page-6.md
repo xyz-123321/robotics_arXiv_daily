@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 6 / 128 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 6 / 129 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-16**|**UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization**|Unconfirmed|[2611.20767](https://arxiv.org/abs/2611.20767)|null|
+|**2026-11-16**|**ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers**|Unconfirmed|[2611.20719](https://arxiv.org/abs/2611.20719)|null|
+|**2026-11-16**|**VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling**|Unconfirmed|[2611.20507](https://arxiv.org/abs/2611.20507)|**[link](https://github.com/MengfeiD/VoxSAOR)**|
+|**2026-11-15**|**The Flip Test: Video World Models Fail to Learn the World State**|Unconfirmed|[2611.19822](https://arxiv.org/abs/2611.19822)|**[link](https://flip-test.github.io/)**|
+|**2026-11-15**|**Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning**|Unconfirmed|[2611.19803](https://arxiv.org/abs/2611.19803)|**[link](https://pros4d.github.io/)**|
+|**2026-11-13**|**Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging**|Unconfirmed|[2611.18891](https://arxiv.org/abs/2611.18891)|null|
+|**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|Unconfirmed|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
+|**2026-11-13**|**VLAN: Vision-Language Accessible Navigation**|Unconfirmed|[2611.18346](https://arxiv.org/abs/2611.18346)|**[link](https://github.com/InSAI-Lab/VLAN)**|
+|**2026-11-13**|**Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation**|Unconfirmed|[2611.18298](https://arxiv.org/abs/2611.18298)|**[link](https://zihaolu001.github.io/oap-project/)**|
+|**2026-11-13**|**A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space**|Unconfirmed|[2611.18026](https://arxiv.org/abs/2611.18026)|null|
+|**2026-11-12**|**Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety**|Unconfirmed|[2611.17566](https://arxiv.org/abs/2611.17566)|null|
+|**2026-11-12**|**Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling**|Unconfirmed|[2611.17105](http://arxiv.org/abs/2611.17105)|**[link](https://github.com/Advanced-Vision-and-Learning-Lab/ALD_VLM)**|
+|**2026-11-12**|**Report of the 8th LSVOS Challenge: Mobile Unified Multimodal Understanding**|Unconfirmed|[2611.16925](http://arxiv.org/abs/2611.16925)|**[link](https://lsvos.github.io/mumu)**|
+|**2026-11-12**|**Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents**|Unconfirmed|[2611.16744](http://arxiv.org/abs/2611.16744)|null|
+|**2026-11-12**|**NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning**|Unconfirmed|[2611.16671](https://arxiv.org/abs/2611.16671)|**[link](https://github.com/Xincheng-Tan/NSDL)**|
+|**2026-11-12**|**Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models**|Unconfirmed|[2611.16628](http://arxiv.org/abs/2611.16628)|null|
 |**2026-11-12**|**Do the Details Help the Whole? One-Way Transfer from Person Actions to Group Intent in VLMs on JRDB-Social**|Unconfirmed|[2611.16581](http://arxiv.org/abs/2611.16581)|null|
 |**2026-11-12**|**Can an LVLM Perceive Event Boundaries Like a Human?**|Unconfirmed|[2611.16452](http://arxiv.org/abs/2611.16452)|null|
 |**2026-11-12**|**I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History**|Unconfirmed|[2611.16419](https://arxiv.org/abs/2611.16419)|**[link](https://see-want.github.io/)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**How Hyperbolic Are Hyperbolic Vision-Language Models?**|Unconfirmed|[2611.13384](http://arxiv.org/abs/2611.13384)|**[link](https://github.com/fbyrman/hyperbolic-vlms)**|
 |**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|Unconfirmed|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
 |**2026-11-09**|**STAR: Semantic-Criticality Tiered Allocation of Radio Resources via Zero-Shot Learning**|Unconfirmed|[2611.13238](http://arxiv.org/abs/2611.13238)|null|
-|**2026-11-09**|**Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood**|Unconfirmed|[2611.13213](http://arxiv.org/abs/2611.13213)|**[link](https://laubravo.github.io/nest_website/}{this)**|
-|**2026-11-09**|**Image Quality and the Reliability of Fabric-Density Measurement: Counting Threads from Smartphone Photos Through a Pick Glass**|Unconfirmed|[2611.13200](http://arxiv.org/abs/2611.13200)|null|
-|**2026-11-09**|**Multimodal Road Closure Mapping via Cross-Modal Graph Attention**|Unconfirmed|[2611.13192](http://arxiv.org/abs/2611.13192)|null|
-|**2026-11-09**|**Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis**|Unconfirmed|[2611.12869](http://arxiv.org/abs/2611.12869)|**[link](https://github.com/ExplainableML/prh-closer-look)**|
-|**2026-11-09**|**OptiCover: A Scalable and Multi-Surface Framework for Cold-Start Visual Optimization under Semantic Constraints**|Unconfirmed|[2611.12727](http://arxiv.org/abs/2611.12727)|null|
-|**2026-11-09**|**GeoScope: Training-Free Program Execution beyond the Counting Horizon for Ultra-High-Resolution Remote Sensing Question Answering**|Unconfirmed|[2611.12699](http://arxiv.org/abs/2611.12699)|**[link](https://avalon-s.github.io/GeoScope/)**|
-|**2026-11-09**|**Evaluating Cross-Signal Coherence in Mammography Vision-Language Models**|Unconfirmed|[2611.12574](http://arxiv.org/abs/2611.12574)|null|
-|**2026-11-09**|**GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery**|Unconfirmed|[2611.12564](http://arxiv.org/abs/2611.12564)|null|
-|**2026-11-09**|**EditJudge-Bench: Auditing VLM Image-Edit Judges with Synthetic Ground Truth**|Unconfirmed|[2611.12524](http://arxiv.org/abs/2611.12524)|**[link](https://jenspars.github.io/EditJudge-Bench/)**|
-|**2026-11-09**|**TMT: Adapting CLIP to Infrared Imagery via Text-Derived Modality Knowledge Transfer**|Unconfirmed|[2611.12345](http://arxiv.org/abs/2611.12345)|null|
-|**2026-11-09**|**Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition**|Unconfirmed|[2611.12187](http://arxiv.org/abs/2611.12187)|null|
-|**2026-11-09**|**Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models**|Unconfirmed|[2611.12085](http://arxiv.org/abs/2611.12085)|null|
-|**2026-11-09**|**ExCritique: An Interactive Visual Interface to Evaluate AI-Generated Explanations at Scale**|Unconfirmed|[2611.11932](http://arxiv.org/abs/2611.11932)|null|
-|**2026-11-09**|**Where Does Proposal Selection Fail? Diagnosing Frozen Vision-Language Queries over Detector Proposals**|Unconfirmed|[2611.11873](http://arxiv.org/abs/2611.11873)|null|
-|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|Unconfirmed|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
-|**2026-11-09**|**Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI**|Unconfirmed|[2611.11833](http://arxiv.org/abs/2611.11833)|**[link](https://github.com/amir-sbg/VLM-Answer-or-Defer)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 6 / 128 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 6 / 129 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 

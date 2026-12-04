@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 106 / 128 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 106 / 129 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-107.html">107</a>
 <a href="./page-108.html">108</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-107.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-20**|**MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs**|Unconfirmed|[2508.15036](http://arxiv.org/abs/2508.15036)|null|
+|**2025-08-20**|**WISE-FUSE: Efficient Whole Slide Image Encoding via Coarse-to-Fine Patch Selection with VLM and LLM Knowledge Fusion**|Unconfirmed|[2508.14537](http://arxiv.org/abs/2508.14537)|null|
+|**2025-08-19**|**Multi-Rationale Explainable Object Recognition via Contrastive Conditional Inference**|Unconfirmed|[2508.14280](http://arxiv.org/abs/2508.14280)|null|
+|**2025-08-19**|**CLIPSym: Delving into Symmetry Detection with CLIP**|Unconfirmed|[2508.14197](http://arxiv.org/abs/2508.14197)|**[link](https://github.com/timyoung2333/CLIPSym)**|
+|**2025-08-19**|**LENS: Learning to Segment Anything with Unified Reinforced Reasoning**|Unconfirmed|[2508.14153](http://arxiv.org/abs/2508.14153)|**[link](https://github.com/hustvl/LENS)**|
+|**2025-08-19**|**Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation**|Unconfirmed|[2508.13998](http://arxiv.org/abs/2508.13998)|null|
+|**2025-08-19**|**Mitigating Cross-Image Information Leakage in LVLMs for Multi-Image Tasks**|Unconfirmed|[2508.13744](http://arxiv.org/abs/2508.13744)|**[link](https://github.com/yejipark-m/FOCUS)**|
+|**2025-08-19**|**Enhancing Targeted Adversarial Attacks on Large Vision-Language Models through Intermediate Projector Guidance**|Unconfirmed|[2508.13739](http://arxiv.org/abs/2508.13739)|null|
+|**2025-08-19**|**Hierarchical Vision-Language Retrieval of Educational Metaverse Content in Agriculture**|Unconfirmed|[2508.13713](http://arxiv.org/abs/2508.13713)|**[link](https://github.com/aliabdari/Agricultural_Metaverse_Retrieval)**|
+|**2025-08-19**|**ViExam: Are Vision Language Models Better than Humans on Vietnamese Multimodal Exam Questions?**|Unconfirmed|[2508.13680](http://arxiv.org/abs/2508.13680)|null|
+|**2025-08-19**|**Breaking the SFT Plateau: Multimodal Structured Reinforcement Learning for Chart-to-Code Generation**|Unconfirmed|[2508.13587](http://arxiv.org/abs/2508.13587)|null|
+|**2025-08-21**|**DictAS: A Framework for Class-Generalizable Few-Shot Anomaly Segmentation via Dictionary Lookup**|Unconfirmed|[2508.13560](http://arxiv.org/abs/2508.13560)|**[link](https://github.com/xiaozhen228/DictAS)**|
+|**2025-08-19**|**Evaluating Open-Source Vision Language Models for Facial Emotion Recognition against Traditional Deep Learning Models**|Unconfirmed|[2508.13524](http://arxiv.org/abs/2508.13524)|null|
+|**2025-08-19**|**STER-VLM: Spatio-Temporal With Enhanced Reference Vision-Language Models**|Unconfirmed|[2508.13470](http://arxiv.org/abs/2508.13470)|null|
+|**2025-08-19**|**CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models**|Unconfirmed|[2508.13446](http://arxiv.org/abs/2508.13446)|null|
+|**2025-08-19**|**Structured Prompting and Multi-Agent Knowledge Distillation for Traffic Video Interpretation and Risk Inference**|Unconfirmed|[2508.13439](http://arxiv.org/abs/2508.13439)|null|
 |**2025-08-19**|**Mitigating Easy Option Bias in Multiple-Choice Question Answering**|Unconfirmed|[2508.13428](http://arxiv.org/abs/2508.13428)|null|
 |**2025-08-18**|**CardAIc-Agents: A Multimodal Framework with Hierarchical Adaptation for Cardiac Care Support**|Unconfirmed|[2508.13256](http://arxiv.org/abs/2508.13256)|null|
 |**2025-08-18**|**Large VLM-based Vision-Language-Action Models for Robotic Manipulation: A Survey**|Unconfirmed|[2508.13073](http://arxiv.org/abs/2508.13073)|**[link](https://github.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-14**|**Are Large Pre-trained Vision Language Models Effective Construction Safety Inspectors?**|Unconfirmed|[2508.11011](http://arxiv.org/abs/2508.11011)|null|
 |**2025-08-14**|**Not There Yet: Evaluating Vision Language Models in Simulating the Visual Perception of People with Low Vision**|Unconfirmed|[2508.10972](http://arxiv.org/abs/2508.10972)|null|
 |**2025-08-14**|**AEGIS: Authenticity Evaluation Benchmark for AI-Generated Video Sequences**|Unconfirmed|[2508.10771](http://arxiv.org/abs/2508.10771)|null|
-|**2025-08-14**|**From Diagnosis to Improvement: Probing Spatio-Physical Reasoning in Vision Language Models**|Unconfirmed|[2508.10770](http://arxiv.org/abs/2508.10770)|null|
-|**2025-08-14**|**IADGPT: Unified LVLM for Few-Shot Industrial Anomaly Detection, Localization, and Reasoning via In-Context Learning**|Unconfirmed|[2508.10681](http://arxiv.org/abs/2508.10681)|null|
-|**2025-08-14**|**AddressVLM: Cross-view Alignment Tuning for Image Address Localization using Large Vision-Language Models**|Unconfirmed|[2508.10667](http://arxiv.org/abs/2508.10667)|null|
-|**2025-08-14**|**SemPT: Semantic Prompt Tuning for Vision-Language Models**|Unconfirmed|[2508.10645](http://arxiv.org/abs/2508.10645)|null|
-|**2025-08-14**|**ChatENV: An Interactive Vision-Language Model for Sensor-Guided Environmental Monitoring and Scenario Simulation**|Unconfirmed|[2508.10635](http://arxiv.org/abs/2508.10635)|null|
-|**2025-08-14**|**Retrieval-Augmented Prompt for OOD Detection**|Unconfirmed|[2508.10556](http://arxiv.org/abs/2508.10556)|null|
-|**2025-08-14**|**DiFaR: Enhancing Multimodal Misinformation Detection with Diverse, Factual, and Relevant Rationales**|Unconfirmed|[2508.10444](http://arxiv.org/abs/2508.10444)|null|
-|**2025-08-14**|**MM-Food-100K: A 100,000-Sample Multimodal Food Intelligence Dataset with Verifiable Provenance**|Unconfirmed|[2508.10429](http://arxiv.org/abs/2508.10429)|**[link](https://huggingface.co/datasets/Codatta/MM-Food-100K)**|
-|**2025-08-14**|**PQ-DAF: Pose-driven Quality-controlled Data Augmentation for Data-scarce Driver Distraction Detection**|Unconfirmed|[2508.10397](http://arxiv.org/abs/2508.10397)|null|
-|**2025-08-14**|**Contrast Sensitivity Function of Multimodal Vision-Language Models**|Unconfirmed|[2508.10367](http://arxiv.org/abs/2508.10367)|null|
-|**2025-08-14**|**JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics**|Unconfirmed|[2508.10287](http://arxiv.org/abs/2508.10287)|null|
-|**2025-08-14**|**MRFD: Multi-Region Fusion Decoding with Self-Consistency for Mitigating Hallucinations in LVLMs**|Unconfirmed|[2508.10264](http://arxiv.org/abs/2508.10264)|null|
-|**2025-08-13**|**Efficient Forward-Only Data Valuation for Pretrained LLMs and VLMs**|Unconfirmed|[2508.10180](http://arxiv.org/abs/2508.10180)|null|
-|**2025-08-13**|**SynSpill: Improved Industrial Spill Detection With Synthetic Data**|Unconfirmed|[2508.10171](http://arxiv.org/abs/2508.10171)|null|
-|**2025-08-13**|**Interpretable Oracle Bone Script Decipherment through Radical and Pictographic Analysis with LVLMs**|Unconfirmed|[2508.10113](http://arxiv.org/abs/2508.10113)|**[link](https://github.com/PKXX1943/PD-OBS)**|
-|**2025-08-13**|**LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit**|Unconfirmed|[2508.09981](http://arxiv.org/abs/2508.09981)|**[link](https://github.com/ModelTC/LightCompress)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 106 / 128 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 106 / 129 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-107.html">107</a>
 <a href="./page-108.html">108</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-107.html" rel="next">下一页</a>
 </nav>
 

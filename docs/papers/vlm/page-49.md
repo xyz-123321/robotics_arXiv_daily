@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 49 / 128 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 49 / 129 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-50.html">50</a>
 <a href="./page-51.html">51</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-50.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
+|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
+|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
+|**2026-04-28**|**Instruction-Evidence Contrastive Dual-Stream Decoding for Grounded Vision-Language Reasoning**|Unconfirmed|[2604.25809](http://arxiv.org/abs/2604.25809)|null|
+|**2026-04-28**|**Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.25642](http://arxiv.org/abs/2604.25642)|**[link](https://github.com/huaiyi66/PTI)**|
+|**2026-04-28**|**SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents**|Unconfirmed|[2604.25562](http://arxiv.org/abs/2604.25562)|null|
+|**2026-04-28**|**HuM-Eval: A Coarse-to-Fine Framework for Human-Centric Video Evaluation**|Unconfirmed|[2604.25361](http://arxiv.org/abs/2604.25361)|null|
+|**2026-04-29**|**VLM Judges Can Rank but Cannot Score: Task-Dependent Uncertainty in Multimodal Evaluation**|Unconfirmed|[2604.25235](http://arxiv.org/abs/2604.25235)|**[link](https://github.com/divake/VLM-Judge-Uncertainty)**|
+|**2026-04-28**|**DRAGON: A Benchmark for Evidence-Grounded Visual Reasoning over Diagrams**|Unconfirmed|[2604.25231](http://arxiv.org/abs/2604.25231)|null|
+|**2026-04-28**|**One Perturbation, Two Failure Modes: Probing VLM Safety via Embedding-Guided Typographic Perturbations**|Unconfirmed|[2604.25102](http://arxiv.org/abs/2604.25102)|null|
+|**2026-04-27**|**Dynamic Decision Learning: Test-Time Evolution for Abnormality Grounding in Rare Diseases**|Unconfirmed|[2604.24972](http://arxiv.org/abs/2604.24972)|null|
+|**2026-04-27**|**Agentic AI for Remote Sensing: Technical Challenges and Research Directions**|Unconfirmed|[2604.24919](http://arxiv.org/abs/2604.24919)|null|
+|**2026-04-27**|**Interactive Episodic Memory with User Feedback**|Unconfirmed|[2604.24893](http://arxiv.org/abs/2604.24893)|**[link](https://nsubedi11.github.io/refocus)**|
+|**2026-04-27**|**World-R1: Reinforcing 3D Constraints for Text-to-Video Generation**|Unconfirmed|[2604.24764](http://arxiv.org/abs/2604.24764)|**[link](https://aka.ms/world-r1)**|
+|**2026-04-27**|**Majorization-Guided Test-Time Adaptation for Vision-Language Models under Modality-Specific Shift**|Unconfirmed|[2604.24602](http://arxiv.org/abs/2604.24602)|null|
+|**2026-04-27**|**A systematic evaluation of vision-language models for observational astronomical reasoning tasks**|Unconfirmed|[2604.24589](http://arxiv.org/abs/2604.24589)|null|
 |**2026-04-27**|**Improving Vision-language Models with Perception-centric Process Reward Models**|Unconfirmed|[2604.24583](http://arxiv.org/abs/2604.24583)|**[link](https://github.com/RUCAIBox/Perceval)**|
 |**2026-04-27**|**Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data**|Unconfirmed|[2604.24479](http://arxiv.org/abs/2604.24479)|null|
 |**2026-04-27**|**PhysNote: Self-Knowledge Notes for Evolvable Physical Reasoning in Vision-Language Model**|Unconfirmed|[2604.24443](http://arxiv.org/abs/2604.24443)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-23**|**Prototype-Based Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2604.21360](http://arxiv.org/abs/2604.21360)|null|
 |**2026-04-23**|**Symbolic Grounding Reveals Representational Bottlenecks in Abstract Visual Reasoning**|Unconfirmed|[2604.21346](http://arxiv.org/abs/2604.21346)|null|
 |**2026-04-23**|**Reasoning About Traversability: Language-Guided Off-Road 3D Trajectory Planning**|Unconfirmed|[2604.21249](http://arxiv.org/abs/2604.21249)|null|
-|**2026-04-23**|**Reinforcing 3D Understanding in Point-VLMs via Geometric Reward Credit Assignment**|Unconfirmed|[2604.21160](http://arxiv.org/abs/2604.21160)|null|
-|**2026-04-22**|**Beyond Pixels: Introspective and Interactive Grounding for Visualization Agents**|Unconfirmed|[2604.21134](http://arxiv.org/abs/2604.21134)|null|
-|**2026-04-22**|**Weighting What Matters: Boosting Sample Efficiency in Medical Report Generation via Token Reweighting**|Unconfirmed|[2604.21082](http://arxiv.org/abs/2604.21082)|null|
-|**2026-04-22**|**Foveated Reasoning: Stateful, Action-based Visual Focusing for Vision-Language Models**|Unconfirmed|[2604.21079](http://arxiv.org/abs/2604.21079)|null|
-|**2026-04-22**|**InVitroVision: a Multi-Modal AI Model for Automated Description of Embryo Development using Natural Language**|Unconfirmed|[2604.21061](http://arxiv.org/abs/2604.21061)|null|
-|**2026-04-22**|**Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry**|Unconfirmed|[2604.20983](http://arxiv.org/abs/2604.20983)|null|
-|**2026-04-22**|**PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance**|Unconfirmed|[2604.20834](http://arxiv.org/abs/2604.20834)|null|
-|**2026-04-22**|**OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Model**|Unconfirmed|[2604.20806](http://arxiv.org/abs/2604.20806)|null|
-|**2026-04-22**|**R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs**|Unconfirmed|[2604.20696](http://arxiv.org/abs/2604.20696)|**[link](https://github.com/Jiahao000/R-CoV)**|
-|**2026-04-22**|**The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm**|Unconfirmed|[2604.20665](http://arxiv.org/abs/2604.20665)|null|
-|**2026-04-22**|**Evian: Towards Explainable Visual Instruction-tuning Data Auditing**|Unconfirmed|[2604.20544](http://arxiv.org/abs/2604.20544)|null|
-|**2026-04-22**|**Fast-then-Fine: A Two-Stage Framework with Multi-Granular Representation for Cross-Modal Retrieval in Remote Sensing**|Unconfirmed|[2604.20429](http://arxiv.org/abs/2604.20429)|null|
-|**2026-04-22**|**Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation**|Unconfirmed|[2604.20366](http://arxiv.org/abs/2604.20366)|null|
-|**2026-04-22**|**Object Referring-Guided Scanpath Prediction with Perception-Enhanced Vision-Language Models**|Unconfirmed|[2604.20361](http://arxiv.org/abs/2604.20361)|null|
-|**2026-04-22**|**From Scene to Object: Text-Guided Dual-Gaze Prediction**|Unconfirmed|[2604.20191](http://arxiv.org/abs/2604.20191)|null|
-|**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|Unconfirmed|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 49 / 128 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 49 / 129 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-50.html">50</a>
 <a href="./page-51.html">51</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-50.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 747 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 14 / 16 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -25,6 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-13.html">13</a>
 <span aria-current="page">14</span>
 <a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-15.html" rel="next">下一页</a>
 </nav>
 
@@ -32,6 +33,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-14**|**Demonstrating the Octopi-1.5 Visual-Tactile-Language Model**|Unconfirmed|[2507.09985](http://arxiv.org/abs/2507.09985)|**[link](https://github.com/clear-nus/octopi-1.5)**|
+|**2025-07-09**|**Hierarchical Reinforcement Learning for Articulated Tool Manipulation with Multifingered Hand**|Unconfirmed|[2507.06822](http://arxiv.org/abs/2507.06822)|null|
+|**2025-07-07**|**A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulation**|Unconfirmed|[2507.05331](http://arxiv.org/abs/2507.05331)|null|
+|**2025-07-06**|**SimLauncher: Launching Sample-Efficient Real-world Robotic Reinforcement Learning via Simulation Pre-training**|Unconfirmed|[2507.04452](http://arxiv.org/abs/2507.04452)|null|
+|**2025-07-03**|**DexVLG: Dexterous Vision-Language-Grasp Model at Scale**|Unconfirmed|[2507.02747](http://arxiv.org/abs/2507.02747)|null|
+|**2025-07-03**|**TypeTele: Releasing Dexterity in Teleoperation by Dexterous Manipulation Types**|Unconfirmed|[2507.01857](http://arxiv.org/abs/2507.01857)|**[link](https://isee-laboratory.github.io/TypeTele)**|
+|**2025-07-01**|**HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning**|Unconfirmed|[2507.00833](http://arxiv.org/abs/2507.00833)|**[link](https://openhumanoidgen.github.io)**|
 |**2025-06-26**|**Lightweight Fingernail Haptic Device: Unobstructed Fingerpad Force and Vibration Feedback for Enhanced Virtual Dexterous Manipulation**|Unconfirmed|[2506.21417](http://arxiv.org/abs/2506.21417)|null|
 |**2025-06-24**|**Scaffolding Dexterous Manipulation with Vision-Language Models**|Unconfirmed|[2506.19212](http://arxiv.org/abs/2506.19212)|null|
 |**2025-06-24**|**The MOTIF Hand: A Robotic Hand for Multimodal Observations with Thermal, Inertial, and Force Sensors**|Unconfirmed|[2506.19201](http://arxiv.org/abs/2506.19201)|null|
@@ -75,17 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-08**|**Morphologically Symmetric Reinforcement Learning for Ambidextrous Bimanual Manipulation**|Unconfirmed|[2505.05287](http://arxiv.org/abs/2505.05287)|null|
 |**2025-05-04**|**Prompt-responsive Object Retrieval with Memory-augmented Student-Teacher Learning**|Unconfirmed|[2505.02232](http://arxiv.org/abs/2505.02232)|null|
 |**2025-05-04**|**KineDex: Learning Tactile-Informed Visuomotor Policies via Kinesthetic Teaching for Dexterous Manipulation**|Unconfirmed|[2505.01974](http://arxiv.org/abs/2505.01974)|null|
-|**2025-05-02**|**DexFlow: A Unified Approach for Dexterous Hand Pose Retargeting and Interaction**|Unconfirmed|[2505.01083](http://arxiv.org/abs/2505.01083)|null|
-|**2025-05-02**|**DexCtrl: Towards Sim-to-Real Dexterity with Adaptive Controller Learning**|Unconfirmed|[2505.00991](http://arxiv.org/abs/2505.00991)|null|
-|**2025-05-01**|**Multi-Goal Dexterous Hand Manipulation using Probabilistic Model-based Reinforcement Learning**|Unconfirmed|[2504.21585](http://arxiv.org/abs/2504.21585)|null|
-|**2025-04-27**|**PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies**|Unconfirmed|[2504.19341](http://arxiv.org/abs/2504.19341)|null|
-|**2025-04-23**|**PP-Tac: Paper Picking Using Tactile Feedback in Dexterous Robotic Hands**|Unconfirmed|[2504.16649](http://arxiv.org/abs/2504.16649)|**[link](https://peilin-666.github.io/projects/PP-Tac/)**|
-|**2025-04-22**|**$π_{0.5}$ : a Vision-Language-Action Model with Open-World Generalization**|Unconfirmed|[2504.16054](http://arxiv.org/abs/2504.16054)|null|
-|**2025-04-21**|**LAPP: Large Language Model Feedback for Preference-Driven Reinforcement Learning**|Unconfirmed|[2504.15472](http://arxiv.org/abs/2504.15472)|null|
 
 </div>
 
-<p class="page-summary">共 747 篇 · 第 14 / 15 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 14 / 16 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -95,6 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-13.html">13</a>
 <span aria-current="page">14</span>
 <a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-15.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-118.html">118</a>
 <a href="./page-119.html">119</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-118.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-09**|**CuRe: Cultural Gaps in the Long Tail of Text-to-Image Systems**|Unconfirmed|[2506.08071](http://arxiv.org/abs/2506.08071)|null|
+|**2025-06-10**|**Vision Transformers Don't Need Trained Registers**|Unconfirmed|[2506.08010](http://arxiv.org/abs/2506.08010)|**[link](https://avdravid.github.io/test-time-registers)**|
+|**2025-06-09**|**Hidden in plain sight: VLMs overlook their visual representations**|Unconfirmed|[2506.08008](http://arxiv.org/abs/2506.08008)|**[link](https://hidden-plain-sight.github.io/)**|
+|**2025-06-09**|**BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models**|Unconfirmed|[2506.07961](http://arxiv.org/abs/2506.07961)|null|
+|**2025-06-09**|**Decoupling the Image Perception and Multimodal Reasoning for Reasoning Segmentation with Digital Twin Representations**|Unconfirmed|[2506.07943](http://arxiv.org/abs/2506.07943)|null|
+|**2025-06-09**|**Mimicking or Reasoning: Rethinking Multi-Modal In-Context Learning in Vision-Language Models**|Unconfirmed|[2506.07936](http://arxiv.org/abs/2506.07936)|null|
+|**2025-06-09**|**SAM2Auto: Auto Annotation Using FLASH**|Unconfirmed|[2506.07850](http://arxiv.org/abs/2506.07850)|null|
+|**2025-06-09**|**Image Reconstruction as a Tool for Feature Analysis**|Unconfirmed|[2506.07803](http://arxiv.org/abs/2506.07803)|null|
+|**2025-06-09**|**Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger**|Unconfirmed|[2506.07785](http://arxiv.org/abs/2506.07785)|**[link](https://github.com/yannqi/RCTS-RAG)**|
+|**2025-06-09**|**Language-Vision Planner and Executor for Text-to-Visual Reasoning**|Unconfirmed|[2506.07778](http://arxiv.org/abs/2506.07778)|null|
+|**2025-06-10**|**ArchiLense: A Framework for Quantitative Analysis of Architectural Styles Based on Vision Large Language Models**|Unconfirmed|[2506.07739](http://arxiv.org/abs/2506.07739)|null|
+|**2025-06-09**|**OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting**|Unconfirmed|[2506.07697](http://arxiv.org/abs/2506.07697)|null|
+|**2025-06-09**|**Unblocking Fine-Grained Evaluation of Detailed Captions: An Explaining AutoRater and Critic-and-Revise Pipeline**|Unconfirmed|[2506.07631](http://arxiv.org/abs/2506.07631)|null|
+|**2025-06-09**|**Event-Priori-Based Vision-Language Model for Efficient Visual Understanding**|Unconfirmed|[2506.07627](http://arxiv.org/abs/2506.07627)|null|
+|**2025-06-10**|**SAFEFLOW: A Principled Protocol for Trustworthy and Transactional Autonomous Agent Systems**|Unconfirmed|[2506.07564](http://arxiv.org/abs/2506.07564)|null|
+|**2025-06-10**|**GTR-CoT: Graph Traversal as Visual Chain of Thought for Molecular Structure Recognition**|Unconfirmed|[2506.07553](http://arxiv.org/abs/2506.07553)|null|
 |**2025-06-09**|**Taking Flight with Dialogue: Enabling Natural Language Control for PX4-based Drone Agent**|Unconfirmed|[2506.07509](http://arxiv.org/abs/2506.07509)|**[link](https://github.com/limshoonkit/ros2-agent-ws)**|
 |**2025-06-09**|**CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization**|Unconfirmed|[2506.07484](http://arxiv.org/abs/2506.07484)|**[link](https://github.com/url-kaist/CoCoA-Mix)**|
 |**2025-06-09**|**LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments**|Unconfirmed|[2506.07416](http://arxiv.org/abs/2506.07416)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-04**|**RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2506.04308](http://arxiv.org/abs/2506.04308)|**[link](https://zhoues.github.io/RoboRefer/)**|
 |**2025-06-04**|**Image Editing As Programs with Diffusion Models**|Unconfirmed|[2506.04158](http://arxiv.org/abs/2506.04158)|**[link](https://github.com/YujiaHu1109/IEAP)**|
 |**2025-06-04**|**Recent Advances in Medical Image Classification**|Unconfirmed|[2506.04129](http://arxiv.org/abs/2506.04129)|null|
-|**2025-06-04**|**LaF-GRPO: In-Situ Navigation Instruction Generation for the Visually Impaired via GRPO with LLM-as-Follower Reward**|Unconfirmed|[2506.04070](http://arxiv.org/abs/2506.04070)|null|
-|**2025-06-04**|**Mitigating Hallucinations in Large Vision-Language Models via Entity-Centric Multimodal Preference Optimization**|Unconfirmed|[2506.04039](http://arxiv.org/abs/2506.04039)|null|
-|**2025-06-04**|**Vocabulary-free few-shot learning for Vision-Language Models**|Unconfirmed|[2506.04005](http://arxiv.org/abs/2506.04005)|**[link](https://github.com/MaxZanella/vocabulary-free-FSL)**|
-|**2025-06-04**|**DiffCAP: Diffusion-based Cumulative Adversarial Purification for Vision Language Models**|Unconfirmed|[2506.03933](http://arxiv.org/abs/2506.03933)|**[link](https://github.com/JasonFu1998/DiffCAP)**|
-|**2025-06-04**|**Zero-Shot Temporal Interaction Localization for Egocentric Videos**|Unconfirmed|[2506.03662](http://arxiv.org/abs/2506.03662)|**[link](https://github.com/IRMVLab/EgoLoc)**|
-|**2025-06-04**|**Spatial Understanding from Videos: Structured Prompts Meet Simulation Data**|Unconfirmed|[2506.03642](http://arxiv.org/abs/2506.03642)|null|
-|**2025-06-04**|**VLMs Can Aggregate Scattered Training Patches**|Unconfirmed|[2506.03614](http://arxiv.org/abs/2506.03614)|**[link](https://github.com/ZHZisZZ/visual-stitching)**|
-|**2025-06-04**|**BiMa: Towards Biases Mitigation for Text-Video Retrieval via Scene Element Guidance**|Unconfirmed|[2506.03589](http://arxiv.org/abs/2506.03589)|null|
-|**2025-06-04**|**MiMo-VL Technical Report**|Unconfirmed|[2506.03569](http://arxiv.org/abs/2506.03569)|**[link](https://github.com/XiaomiMiMo/MiMo-VL)**|
-|**2025-06-04**|**Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation**|Unconfirmed|[2506.03521](http://arxiv.org/abs/2506.03521)|null|
-|**2025-06-04**|**DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models**|Unconfirmed|[2506.03517](http://arxiv.org/abs/2506.03517)|**[link](https://snap-research.github.io/DenseDPO/)**|
-|**2025-06-04**|**POLARIS: A High-contrast Polarimetric Imaging Benchmark Dataset for Exoplanetary Disk Representation Learning**|Unconfirmed|[2506.03511](http://arxiv.org/abs/2506.03511)|**[link](https://github.com/astraeus999/POLARIS_img_analysis)**|
-|**2025-06-03**|**Toward Reliable VLM: A Fine-Grained Benchmark and Framework for Exposure, Bias, and Inference in Korean Street Views**|Unconfirmed|[2506.03371](http://arxiv.org/abs/2506.03371)|null|
-|**2025-06-03**|**Robustness in Both Domains: CLIP Needs a Robust Text Encoder**|Unconfirmed|[2506.03355](http://arxiv.org/abs/2506.03355)|**[link](https://github.com/LIONS-EPFL/LEAF)**|
-|**2025-06-03**|**Grounded Vision-Language Interpreter for Integrated Task and Motion Planning**|Unconfirmed|[2506.03270](http://arxiv.org/abs/2506.03270)|null|
-|**2025-06-03**|**OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models**|Unconfirmed|[2506.03135](http://arxiv.org/abs/2506.03135)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 117 / 128 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-118.html">118</a>
 <a href="./page-119.html">119</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-118.html" rel="next">下一页</a>
 </nav>
 

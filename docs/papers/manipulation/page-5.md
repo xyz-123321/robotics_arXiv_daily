@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4179 篇 · 第 5 / 84 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 5 / 85 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-6.html">6</a>
 <a href="./page-7.html">7</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-6.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,30 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|Unconfirmed|[2611.30041](https://arxiv.org/abs/2611.30041)|null|
+|**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Unconfirmed|[2611.29873](https://arxiv.org/abs/2611.29873)|null|
+|**2026-11-23**|**Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video**|Unconfirmed|[2611.29850](https://arxiv.org/abs/2611.29850)|**[link](https://adonis-galaxy.github.io/Ego2Wrist/)**|
+|**2026-11-22**|**Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning**|Unconfirmed|[2611.29610](https://arxiv.org/abs/2611.29610)|null|
+|**2026-11-22**|**Action Windows Are Inherently Temporal: A Benchmark for Time-Sensitive Robotic Manipulation**|Unconfirmed|[2611.29558](https://arxiv.org/abs/2611.29558)|null|
+|**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|Unconfirmed|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
+|**2026-11-22**|**ClothCast: Generative Cloth World Modeling under Partial Observability**|Unconfirmed|[2611.29369](https://arxiv.org/abs/2611.29369)|null|
+|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Unconfirmed|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
+|**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Unconfirmed|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
+|**2026-11-22**|**Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**|Unconfirmed|[2611.29240](https://arxiv.org/abs/2611.29240)|null|
+|**2026-11-22**|**Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation**|Unconfirmed|[2611.29208](https://arxiv.org/abs/2611.29208)|null|
+|**2026-11-21**|**T-Tac: A Soft and Thin Active Thermal Tactile Sensor for Robotic In-Grasp Material Identification**|Unconfirmed|[2611.28939](https://arxiv.org/abs/2611.28939)|null|
+|**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|Unconfirmed|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
+|**2026-11-21**|**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**|Unconfirmed|[2611.28756](https://arxiv.org/abs/2611.28756)|**[link](https://ceteris11.github.io/PSC-Gen/)**|
+|**2026-11-21**|**Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts**|Unconfirmed|[2611.28732](https://arxiv.org/abs/2611.28732)|**[link](https://entangle-robotics.github.io/)**|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Unconfirmed|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-20**|**Scalable Beckmann Maps Improve One-step Generation**|Unconfirmed|[2611.28286](https://arxiv.org/abs/2611.28286)|**[link](https://tullebulle.github.io/projects/sbm/)**|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Unconfirmed|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Unconfirmed|[2611.27513](https://arxiv.org/abs/2611.27513)|null|
+|**2026-11-20**|**Ego2Ego: Generative Visual Perspective Taking Across Collaborators**|Unconfirmed|[2611.27459](https://arxiv.org/abs/2611.27459)|**[link](https://chuhan-jiao.github.io/ego2ego/)**|
+|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|Unconfirmed|[2611.27446](https://arxiv.org/abs/2611.27446)|**[link](https://deng-zian.github.io/GenPA-website/)**|
+|**2026-11-20**|**ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation**|Unconfirmed|[2611.27305](https://arxiv.org/abs/2611.27305)|null|
+|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Unconfirmed|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|**2026-11-20**|**TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics**|Unconfirmed|[2611.27136](https://arxiv.org/abs/2611.27136)|**[link](https://purplehihi.github.io/TrajRealm/)**|
 |**2026-11-20**|**EgoSurgHands: An Egocentric 3D Hand Pose Dataset &amp; Benchmark for Open Surgery Training**|Unconfirmed|[2611.27101](https://arxiv.org/abs/2611.27101)|**[link](https://egosurghands.github.io)**|
 |**2026-11-20**|**ViewDreamer: A Robot World Model beyond Fixed Camera Setups**|Unconfirmed|[2611.26981](https://arxiv.org/abs/2611.26981)|**[link](https://matchlab-imperial.github.io/ViewDreamer/)**|
 |**2026-11-20**|**RoboPRO: A Perturbation-Resilient and Obstacle-Aware Benchmark for Robotic Manipulation**|Unconfirmed|[2611.26971](https://arxiv.org/abs/2611.26971)|**[link](https://robopro-bench.github.io/RoboPRO/)**|
@@ -61,34 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation**|Unconfirmed|[2611.24926](https://arxiv.org/abs/2611.24926)|**[link](https://research.nvidia.com/labs/gear/grana/)**|
 |**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|Unconfirmed|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
 |**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|Unconfirmed|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
-|**2026-11-18**|**TinyARM-X: A Series of Open-Source, Configurable, and Transparent Torque-Controlled Desktop-Scale Robotic Manipulators**|Unconfirmed|[2611.24554](https://arxiv.org/abs/2611.24554)|null|
-|**2026-11-18**|**Single-Controller Teleoperation and Multimodal Dataset Generation for a Mobile Manipulator**|Unconfirmed|[2611.24499](https://arxiv.org/abs/2611.24499)|null|
-|**2026-11-18**|**Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning**|Unconfirmed|[2611.24273](https://arxiv.org/abs/2611.24273)|null|
-|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|Unconfirmed|[2611.24182](https://arxiv.org/abs/2611.24182)|**[link](https://derek0907.github.io/ART/)**|
-|**2026-11-18**|**LAGR: Language-Aware Grasp Re-Ranking for Task Oriented Grasping**|Unconfirmed|[2611.23858](https://arxiv.org/abs/2611.23858)|null|
-|**2026-11-18**|**RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models**|Unconfirmed|[2611.23843](https://arxiv.org/abs/2611.23843)|null|
-|**2026-11-18**|**CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents**|Unconfirmed|[2611.23803](https://arxiv.org/abs/2611.23803)|**[link](https://github.com/jhz1192/CoT-WAM.git)**|
-|**2026-11-18**|**RecallFlow: Episodic Memory as the Source Distribution of Generative Robot Policies**|Unconfirmed|[2611.23731](https://arxiv.org/abs/2611.23731)|**[link](https://xujizhang.github.io/RecallFlow/)**|
-|**2026-11-18**|**ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models**|Unconfirmed|[2611.23714](https://arxiv.org/abs/2611.23714)|null|
-|**2026-11-17**|**LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning**|Unconfirmed|[2611.23575](https://arxiv.org/abs/2611.23575)|**[link](https://luxtac.github.io)**|
-|**2026-11-17**|**Learning the Dynamics of Deformable Linear Objects Through Coupled Oscillators for Bimanual Robotic Manipulation**|Unconfirmed|[2611.23563](https://arxiv.org/abs/2611.23563)|null|
-|**2026-11-17**|**Neural Circuit Architectural Priors for Rat Locomotion**|Unconfirmed|[2611.23364](https://arxiv.org/abs/2611.23364)|**[link](https://rat-ncap.github.io/)**|
-|**2026-11-17**|**TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation**|Unconfirmed|[2611.23143](https://arxiv.org/abs/2611.23143)|**[link](https://livioni.github.io/TCP4D/)**|
-|**2026-11-17**|**Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects**|Unconfirmed|[2611.22990](https://arxiv.org/abs/2611.22990)|null|
-|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Unconfirmed|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
-|**2026-11-17**|**VLM-guided Grounding Expert for Generalised Referring Expression Comprehension**|Unconfirmed|[2611.22625](https://arxiv.org/abs/2611.22625)|null|
-|**2026-11-17**|**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**|Unconfirmed|[2611.22584](https://arxiv.org/abs/2611.22584)|null|
-|**2026-11-17**|**Progress Predicts Policy**|Unconfirmed|[2611.22491](https://arxiv.org/abs/2611.22491)|null|
-|**2026-11-17**|**CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation**|Unconfirmed|[2611.22395](https://arxiv.org/abs/2611.22395)|null|
-|**2026-11-17**|**FailureGen: Scalable Robot Failure Data Generation with World Models**|Unconfirmed|[2611.22367](https://arxiv.org/abs/2611.22367)|null|
-|**2026-11-17**|**Inertial Video World Models**|Unconfirmed|[2611.22314](https://arxiv.org/abs/2611.22314)|**[link](https://github.com/YuanGao-YG/InertialWorld)**|
-|**2026-11-17**|**PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular Videos**|Unconfirmed|[2611.22244](https://arxiv.org/abs/2611.22244)|**[link](https://phyvggt.github.io)**|
-|**2026-11-17**|**DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions**|Unconfirmed|[2611.22132](https://arxiv.org/abs/2611.22132)|**[link](https://spatialagentlab.github.io/DailyBrick.github.io/)**|
-|**2026-11-16**|**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**|Unconfirmed|[2611.22001](https://arxiv.org/abs/2611.22001)|**[link](https://www.yimingdou.com/DreamFAR/)**|
 
 </div>
 
-<p class="page-summary">共 4179 篇 · 第 5 / 84 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4203 篇 · 第 5 / 85 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-6.html">6</a>
 <a href="./page-7.html">7</a>
 <span class="page-gap">…</span>
-<a href="./page-84.html">84</a>
+<a href="./page-85.html">85</a>
 <a href="./page-6.html" rel="next">下一页</a>
 </nav>
 

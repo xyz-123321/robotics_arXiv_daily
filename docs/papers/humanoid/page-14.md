@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 909 篇 · 第 14 / 19 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 14 / 19 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
+|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|Unconfirmed|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
+|**2025-11-15**|**Learning Adaptive Neural Teleoperation for Humanoid Robots: From Inverse Kinematics to End-to-End Control**|Unconfirmed|[2511.12390](http://arxiv.org/abs/2511.12390)|null|
+|**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|Unconfirmed|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
+|**2025-11-13**|**DecARt Leg: Design and Evaluation of a Novel Humanoid Robot Leg with Decoupled Actuation for Agile Locomotion**|Unconfirmed|[2511.10021](http://arxiv.org/abs/2511.10021)|null|
+|**2025-11-12**|**SPIDER: Scalable Physics-Informed Dexterous Retargeting**|Unconfirmed|[2511.09484](http://arxiv.org/abs/2511.09484)|**[link](https://jc-bao.github.io/spider-project/)**|
+|**2025-11-12**|**Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots**|Unconfirmed|[2511.09241](http://arxiv.org/abs/2511.09241)|null|
+|**2025-11-12**|**RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation**|Unconfirmed|[2511.09141](http://arxiv.org/abs/2511.09141)|null|
+|**2025-11-10**|**Unified Humanoid Fall-Safety Policy from a Few Demonstrations**|Unconfirmed|[2511.07407](http://arxiv.org/abs/2511.07407)|null|
+|**2025-11-10**|**Human-Level Actuation for Humanoids**|Unconfirmed|[2511.06796](http://arxiv.org/abs/2511.06796)|null|
+|**2025-11-11**|**Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning**|Unconfirmed|[2511.06371](http://arxiv.org/abs/2511.06371)|null|
 |**2025-11-08**|**Towards Human-AI-Robot Collaboration and AI-Agent based Digital Twins for Parkinson's Disease Management: Review and Outlook**|Unconfirmed|[2511.06036](http://arxiv.org/abs/2511.06036)|null|
 |**2025-11-06**|**ScheduleStream: Temporal Planning with Samplers for GPU-Accelerated Multi-Arm Task and Motion Planning & Scheduling**|Unconfirmed|[2511.04758](http://arxiv.org/abs/2511.04758)|**[link](https://schedulestream.github.io)**|
 |**2025-11-06**|**GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction**|Unconfirmed|[2511.04679](http://arxiv.org/abs/2511.04679)|**[link](https://gentle-humanoid.axell.top)**|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-09**|**Reliability of Single-Level Equality-Constrained Inverse Optimal Control**|Unconfirmed|[2510.08406](http://arxiv.org/abs/2510.08406)|null|
 |**2025-10-15**|**Towards Proprioception-Aware Embodied Planning for Dual-Arm Humanoid Robots**|Unconfirmed|[2510.07882](http://arxiv.org/abs/2510.07882)|null|
 |**2025-10-10**|**DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction**|Unconfirmed|[2510.07152](http://arxiv.org/abs/2510.07152)|null|
-|**2025-10-07**|**A Co-Design Framework for Energy-Aware Monoped Jumping with Detailed Actuator Modeling**|Unconfirmed|[2510.05923](http://arxiv.org/abs/2510.05923)|null|
-|**2025-10-06**|**Walking, Rolling, and Beyond: First-Principles and RL Locomotion on a TARS-Inspired Robot**|Unconfirmed|[2510.05001](http://arxiv.org/abs/2510.05001)|null|
-|**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|Unconfirmed|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
-|**2025-10-03**|**LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy**|Unconfirmed|[2510.03529](http://arxiv.org/abs/2510.03529)|null|
-|**2025-10-03**|**Embracing Evolution: A Call for Body-Control Co-Design in Embodied Humanoid Robot**|Unconfirmed|[2510.03081](http://arxiv.org/abs/2510.03081)|null|
-|**2025-10-03**|**HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton**|Unconfirmed|[2510.03022](http://arxiv.org/abs/2510.03022)|null|
-|**2025-10-02**|**Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking**|Unconfirmed|[2510.02252](http://arxiv.org/abs/2510.02252)|**[link](https://github.com/YanjieZe/GMR)**|
-|**2025-10-02**|**Stand Up, NAO! Increasing the Reliability of Stand-Up Motions Through Error Compensation in Position Control**|Unconfirmed|[2510.02129](http://arxiv.org/abs/2510.02129)|null|
-|**2025-10-02**|**Like Playing a Video Game: Spatial-Temporal Optimization of Foot Trajectories for Controlled Football Kicking in Bipedal Robots**|Unconfirmed|[2510.01843](http://arxiv.org/abs/2510.01843)|null|
-|**2025-09-30**|**Learning Human Reaching Optimality Principles from Minimal Observation Inverse Reinforcement Learning**|Unconfirmed|[2510.00329](http://arxiv.org/abs/2510.00329)|null|
-|**2025-10-08**|**OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction**|Unconfirmed|[2509.26633](http://arxiv.org/abs/2509.26633)|**[link](https://omniretarget.github.io)**|
-|**2025-09-30**|**ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm**|Unconfirmed|[2509.26236](http://arxiv.org/abs/2509.26236)|null|
 
 </div>
 
-<p class="page-summary">共 909 篇 · 第 14 / 19 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 14 / 19 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

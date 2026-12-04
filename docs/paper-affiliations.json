@@ -5482,5 +5482,1623 @@
     "status": "found",
     "checked_at": "2026-12-02T21:40:29.599653+00:00",
     "parser_version": 1
+  },
+  "2612.03452": {
+    "institutions": [
+      "Beihang University",
+      "The Hong Kong University of Science and Technology"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.03452",
+    "method": "arxiv_api_author_affiliation",
+    "status": "found",
+    "checked_at": "2026-12-04T01:04:42.284288+00:00"
+  },
+  "2612.03074": {
+    "institutions": [
+      "University of Virginia"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.03074",
+    "method": "arxiv_api_author_affiliation",
+    "status": "found",
+    "checked_at": "2026-12-04T01:16:07.041166+00:00"
+  },
+  "2612.04361": {
+    "institutions": [
+      "University of Michigan, Ann Arbor"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04361",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04360": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.04360",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04358": {
+    "institutions": [
+      "Shanghang ZhangPeking University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04358",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04354": {
+    "institutions": [
+      "NVIDIA",
+      "Nanyang Technological University",
+      "A*STAR"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04354",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04352": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.04352",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04330": {
+    "institutions": [
+      "Colab, Beihang University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04330",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04188": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.04188",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04162": {
+    "institutions": [
+      "NVIDIA"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04162",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04141": {
+    "institutions": [
+      "[6pt] Texas A&M University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04141",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04135": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.04135",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04110": {
+    "institutions": [
+      "Shanghai Jiao Tong University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "Beihang University",
+      "Northwestern Polytechnical University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04110",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04108": {
+    "institutions": [
+      "Shenzhen International Graduate School, Tsinghua University",
+      "Department of Computer Science and Technology, Tsinghua University",
+      "Beijing Normal University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04108",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04051": {
+    "institutions": [
+      "MVP Lab, Imperial College London",
+      "King’s College London"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04051",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.04008": {
+    "institutions": [
+      "Lab for Brain-Inspired Embodied Intelligence, EBKernel Technologies Co., Ltd",
+      "Northeastern University",
+      "University of Chinese Academy of Sciences",
+      "Carnegie Mellon University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.04008",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03963": {
+    "institutions": [
+      "Faculty of Information and Communication Technology, Universiti Tunku Abdul Rahman (UTAR), Malaysia",
+      "Nanning Normal University, Nanning, Guangxi, China"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03963",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03961": {
+    "institutions": [
+      "Tsinghua University",
+      "Tongji University",
+      "Beijing Normal University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03961",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03948": {
+    "institutions": [
+      "Southeast University",
+      "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03948",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03897": {
+    "institutions": [
+      "Harbin Institute of Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03897",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03855": {
+    "institutions": [
+      "Department of AI, Gwangju Institute of Science and Technology (GIST)"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03855",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03827": {
+    "institutions": [
+      "Peking University",
+      "Xi’an University of Electronic Science and Technology",
+      "China University of Mining Technology - Xuzhou",
+      "Tianjin University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03827",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03794": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03794",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03777": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03777",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03747": {
+    "institutions": [
+      "Menlo Research"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03747",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03729": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03729",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03702": {
+    "institutions": [
+      "Bingjie WANG",
+      "Shenzhen Knowin Intelligence Co., Ltd.",
+      "Southern University of Science and Technology",
+      "Sun Yat-sen University",
+      "The Hong Kong Polytechnic University",
+      "The Chinese University of Hong Kong",
+      "The Hong Kong University of Science and Technology",
+      "The University of Hong Kong These authors"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03702",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03699": {
+    "institutions": [
+      "StackAV",
+      "University of Toronto"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03699",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03669": {
+    "institutions": [
+      "Department of Aeronautics",
+      "Imperial College London"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03669",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03667": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03667",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03665": {
+    "institutions": [
+      "KAIST",
+      "MongooseAI"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03665",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03543": {
+    "institutions": [
+      "NTT, Inc.",
+      "Keio University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03543",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03534": {
+    "institutions": [
+      "Stanford University"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03534",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03522": {
+    "institutions": [
+      "National Taiwan University",
+      "NVIDIA"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03522",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03496": {
+    "institutions": [
+      "HKUST",
+      "SCUT"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03496",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03472": {
+    "institutions": [
+      "Tsinghua University",
+      "Northeastern University",
+      "Zhongguancun Academy"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03472",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03427": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03427",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03426": {
+    "institutions": [
+      "Tsinghua University",
+      "Spirit AI",
+      "University of Science and Technology of China",
+      "Shanghai Jiao Tong University",
+      "University of Manchester"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03426",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03411": {
+    "institutions": [
+      "NVIDIA",
+      "NTU",
+      "PKU This work was conducted during an internship at NVIDIA."
+    ],
+    "source_url": "https://arxiv.org/html/2612.03411",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03374": {
+    "institutions": [
+      "Fudan University",
+      "Hefei University of Technology",
+      "Southeast University",
+      "Beijing University of Posts and Telecommunications",
+      "Rimbot Inc."
+    ],
+    "source_url": "https://arxiv.org/html/2612.03374",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03337": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03337",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03325": {
+    "institutions": [
+      "SIGS, Tsinghua University, China",
+      "Shanghai Jiao Tong University, China",
+      "Wuhan University of Technology, China",
+      "Spring Fall Technologies, UK",
+      "City University of Hong Kong, Hong Kong SAR, China"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03325",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03306": {
+    "institutions": [
+      "POSTECH, GSAI",
+      "POSTECH, IME"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03306",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03293": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03293",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03290": {
+    "institutions": [
+      "Tsinghua University",
+      "Shanghai Jiao Tong University",
+      "Wuhan University of Technology",
+      "Harbin Institute of Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03290",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03276": {
+    "institutions": [
+      "Spatial Intelligence Group, The Hong Kong Polytechnic University",
+      "XPENG Robotics"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03276",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03264": {
+    "institutions": [
+      "Zhejiang University, China",
+      "Jiayi Junao (Shanghai) Technology Co., Ltd., China"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03264",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03242": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03242",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03235": {
+    "institutions": [
+      "Peking University",
+      "Physis AI"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03235",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03218": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03218",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03212": {
+    "institutions": [
+      "Tsinghua University",
+      "Chongqing University",
+      "Zhejiang University",
+      "Dalian University of Technology",
+      "Huazhong University of Science and Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03212",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03209": {
+    "institutions": [
+      "Sehee KweonSeoul National University",
+      "Wooyul JungSeoul National University",
+      "Geunhee KimKorea Institute of Science and Technology",
+      "Byoung-Tak ZhangSeoul National University",
+      "Frank C. ParkSeoul National University",
+      "Ali PesaranghaderLG Electronics, Toronto AI Lab"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03209",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03204": {
+    "institutions": [
+      "UC Berkeley"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03204",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03186": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03186",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03166": {
+    "institutions": [
+      "Department of Medical and Robotic Engineering Design, Tokyo University of Science, Tokyo, Japan.",
+      "CNRS–AIST (JRL) Joint Robotics Laboratory, National Institute of Advanced Industrial Science and Technology (AIST), Ibaraki, Japan.",
+      "Kawasaki Heavy Industries, Ltd."
+    ],
+    "source_url": "https://arxiv.org/html/2612.03166",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03165": {
+    "institutions": [
+      "ACE Robotics",
+      "CUHK, MMLab",
+      "CPII under InnoHK",
+      "University of Science and Technology of China"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03165",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03153": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03153",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03110": {
+    "institutions": [
+      "UNSW Sydney"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03110",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03087": {
+    "institutions": [
+      "Amazon FAR",
+      "Stanford University",
+      "NVIDIA Research",
+      "UC Berkeley"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03087",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03077": {
+    "institutions": [
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "Zhejiang CreateLink Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03077",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03019": {
+    "institutions": [
+      "University of Maryland, College Park"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03019",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03011": {
+    "institutions": [
+      "Tsinghua University",
+      "Manifold AI"
+    ],
+    "source_url": "https://arxiv.org/html/2612.03011",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.03001": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.03001",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02981": {
+    "institutions": [
+      "Purdue University, West Lafayette, IN, USA",
+      "Cisco Systems, Inc., San Jose, CA, USA"
+    ],
+    "source_url": "https://arxiv.org/html/2612.02981",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02971": {
+    "institutions": [
+      "University of California, Merced",
+      "Qualcomm Technologies, Inc."
+    ],
+    "source_url": "https://arxiv.org/html/2612.02971",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02952": {
+    "institutions": [
+      "CSIRO Technology, Australia",
+      "The University of Adelaide, Australia",
+      "Responsible AI Research Centre, Australia",
+      "The University of Queensland, Australia"
+    ],
+    "source_url": "https://arxiv.org/html/2612.02952",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02941": {
+    "institutions": [
+      "University of Florida",
+      "Duke University",
+      "NVIDIA"
+    ],
+    "source_url": "https://arxiv.org/html/2612.02941",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02930": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02930",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02921": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02921",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02910": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02910",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02847": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02847",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02846": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02846",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02807": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02807",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02787": {
+    "institutions": [
+      "College of Engineering and Science, Florida Institute of Technology, Melbourne, FL, 32901",
+      "Note: Undergraduate Researcher, Department of Mathematics and Systems Engineering, AIAA Student Member.",
+      "Note: Graduate Researcher, Department of Mathematics and Systems Engineering, AIAA Student Member.",
+      "Note: Associate Professor, Department of Mathematics and Systems Engineering, AIAA Member."
+    ],
+    "source_url": "https://arxiv.org/html/2612.02787",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02746": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02746",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02685": {
+    "institutions": [
+      "Colorado School of Mines",
+      "University of Pennsylvania."
+    ],
+    "source_url": "https://arxiv.org/html/2612.02685",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02557": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2612.02557",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2612.02556": {
+    "institutions": [
+      "Shanghai AI Laboratory"
+    ],
+    "source_url": "https://arxiv.org/html/2612.02556",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31901": {
+    "institutions": [
+      "Tongji University",
+      "Xi’an University of Electronic Science and Technology",
+      "Southeast University",
+      "Tsinghua University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31901",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31894": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31894",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31863": {
+    "institutions": [
+      "Fudan University",
+      "Shanghai Artificial Intelligence Laboratory",
+      "The Chinese University of Hong Kong Zhejiang University",
+      "Shanghai Jiao Tong University",
+      "Southeast University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31863",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31850": {
+    "institutions": [
+      "Department of Mathematical Sciences, Tsinghua University, Beijing, 100084, China",
+      "School of Vehicle and Mobility, Tsinghua University, Beijing, 100084, China",
+      "School of Vehicle and Mobility & College of AI, Tsinghua University, Beijing, 100084, China"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31850",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31843": {
+    "institutions": [
+      "School of Mechatronics Engineering, Harbin Institute of Technology, Harbin 150001, China."
+    ],
+    "source_url": "https://arxiv.org/html/2611.31843",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31822": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31822",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31782": {
+    "institutions": [
+      "National Key Laboratory of Human-Machine Hybrid Augmented Intelligence",
+      "Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31782",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31740": {
+    "institutions": [
+      "University of Michigan"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31740",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31715": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31715",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31694": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31694",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31689": {
+    "institutions": [
+      "Huawei Noah’s Ark Lab",
+      "University of Waterloo"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31689",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31588": {
+    "institutions": [
+      "Massachusetts Institute of Technology",
+      "Improbable AI Lab"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31588",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31577": {
+    "institutions": [
+      "Shanghai Jiao Tong University",
+      "Horizon Robotics",
+      "Style3D ResearchThese authors"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31577",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31535": {
+    "institutions": [
+      "Inria, École normale supérieure, CNRS, PSL Research University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31535",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31511": {
+    "institutions": [
+      "KU Leuven",
+      "Computer Vision Center",
+      "Universitat Autònoma de Barcelona",
+      "IDEAS Research Institute"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31511",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31488": {
+    "institutions": [
+      "Bosch Center for Artificial Intelligence, Pittsburgh, PA, USA.",
+      "Carnegie Mellon University, Pittsburgh, PA, USA."
+    ],
+    "source_url": "https://arxiv.org/html/2611.31488",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31452": {
+    "institutions": [
+      "University of Science and Technology of China"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31452",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31239": {
+    "institutions": [
+      "University of Pennsylvania",
+      "NVIDIA"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31239",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31237": {
+    "institutions": [
+      "NAVER Cloud, Korea Advanced Institute of Science and Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31237",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31215": {
+    "institutions": [
+      "Mohamed bin Zayed University of Artificial Intelligence",
+      "The Chinese University of Hong Kong",
+      "University of Liverpool Website Code Benchmark"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31215",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31201": {
+    "institutions": [
+      "S-Lab, Nanyang Technological University",
+      "ACE Robotics",
+      "SenseTime Research",
+      "Xiamen University",
+      "Lenovo Robotics Lab",
+      "University of Connecticut"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31201",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31173": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31173",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31129": {
+    "institutions": [
+      "Radboud University",
+      "University of Amsterdam",
+      "Masaryk University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31129",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31126": {
+    "institutions": [
+      "The Hong Kong University of Science and Technology",
+      "Hong Kong Polytechnic University",
+      "Xidian University",
+      "Zhejiang University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31126",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31117": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31117",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31115": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31115",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31099": {
+    "institutions": [
+      "Johns Hopkins University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31099",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31098": {
+    "institutions": [
+      "University of Illinois Urbana-Champaign",
+      "Carnegie Mellon University",
+      "University of California, Berkeley",
+      "NVIDIA",
+      "Lead author at NVIDIA."
+    ],
+    "source_url": "https://arxiv.org/html/2611.31098",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31038": {
+    "institutions": [
+      "Beijing QBoson Quantum Technology Co., Ltd.",
+      "Beihang University",
+      "Nanyang Technological University",
+      "The Hong Kong University of Science and Technology (Guangzhou)",
+      "The Hong Kong University of Science and Technology"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31038",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31037": {
+    "institutions": [
+      "Department of Biomedical Informatics, Harvard Medical School, Boston, MA, USA Correspondence:"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31037",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31022": {
+    "institutions": [
+      "Shanghai Jiao Tong University, Shanghai, China",
+      "Beijing University of Technology, Beijing, China",
+      "Tsinghua University, Beijing, China{ylyl.yl, huiyuduan, gaoyixuan, sirui_liu_116, lettieliu, minxiongkuo"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31022",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31021": {
+    "institutions": [
+      "Harvard University",
+      "Nanyang Technological University",
+      "University of Toronto",
+      "New York University",
+      "Tufts University",
+      "University of Maryland, College Park",
+      "Northwestern University",
+      "The University of TokyoCo-first authors"
+    ],
+    "source_url": "https://arxiv.org/html/2611.31021",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.31002": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.31002",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30997": {
+    "institutions": [
+      "University of Central Florida",
+      "University of Southern California"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30997",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30989": {
+    "institutions": [
+      "xML Lab, National University of Singapore"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30989",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30983": {
+    "institutions": [
+      "The State Key Laboratory of Blockchain and Data Security, Zhejiang University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30983",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30963": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30963",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30957": {
+    "institutions": [
+      "Convergent Robotics"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30957",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30928": {
+    "institutions": [
+      "Lampe Joint Department of Biomedical Engineering, University of North Carolina at Chapel Hill and North Carolina State University, Raleigh, NC, USA."
+    ],
+    "source_url": "https://arxiv.org/html/2611.30928",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30909": {
+    "institutions": [
+      "Tsinghua University, China",
+      "Shanghai Jiao Tong University, China Second-Look Prompting"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30909",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30907": {
+    "institutions": [
+      "Embodied Dexterity Lab (DexLab)",
+      "Imperial College London"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30907",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30900": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30900",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30898": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30898",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30889": {
+    "institutions": [
+      "School of Artificial Intelligence, Nanjing University",
+      "National Key Laboratory for Novel Software Technology, Nanjing University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30889",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30836": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30836",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30813": {
+    "institutions": [
+      "{HIVEaffiliationblock}\\affitem1The Hong Kong University of Science and Technology (Guangzhou)",
+      "\\affitem2Xense Robotics \\affitem3Institute of Automation, Chinese Academy of Sciences",
+      "\\affitem4Zhongguancun Academy",
+      "\\affitem5Shanghai Jiao Tong University \\affitem6Nanyang Technological University",
+      "\\affitem7The University of Hong Kong",
+      "\\affitem8Peking University",
+      "\\affitem9Tsinghua University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30813",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30784": {
+    "institutions": [
+      "Humanoids and Human-Centered Mechatronics Research Line, Istituto Italiano di Tecnologia (IIT), 16163 Genova, Italy.",
+      "LimX Dynamics, 518055 Shenzhen, China.",
+      "School of Automation and Intelligent Manufacturing (AIM), Southern University of Science and Technology, 518055 Shenzhen, China."
+    ],
+    "source_url": "https://arxiv.org/html/2611.30784",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30778": {
+    "institutions": [
+      "Farmer School of Business, Miami University, Oxford, OH 45056, USA",
+      "College of Arts and Sciences, University of Dayton, Dayton, OH 45469, USA",
+      "Trinity College, University of Cambridge, Cambridge CB2 1TQ, United Kingdom",
+      "School of Business Administration, University of Dayton, OH 45469, USA",
+      "School of Engineering, University of Dayton, Dayton, OH 45469, USA",
+      "Department of Applied Computing and Engineering Technology, Miami University, Hamilton, OH 45011, USA",
+      "Amsterdam Business School, University of Amsterdam, Amsterdam, The Netherlands"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30778",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30777": {
+    "institutions": [
+      "Imperial College London",
+      "KAUST"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30777",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30765": {
+    "institutions": [
+      "Fraunhofer Heinrich Hertz Institute, Berlin, Germany",
+      "Technische Universität Berlin, Germany",
+      "BIFOLD – Berlin Institute for the Foundations of Learning and Data, Germany",
+      "Robotics Institute Germany"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30765",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30673": {
+    "institutions": [
+      "Australian Institute for Machine Learning, University of Adelaide"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30673",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30667": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30667",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30659": {
+    "institutions": [
+      "Hong Kong Polytechnic University",
+      "Nanyang Technological University",
+      "University of the Chinese Academy of Sciences",
+      "Zhejiang Lab",
+      "[0.2em] Zhejiang University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30659",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30658": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30658",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30637": {
+    "institutions": [
+      "The University of Tokyo, Japan"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30637",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30636": {
+    "institutions": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "Shanghai Jiao Tong University",
+      "Fudan University",
+      "Zhejiang University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30636",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30632": {
+    "institutions": [
+      "Sun Yat-sen University",
+      "City University of Hong Kong",
+      "The Hong Kong University of Science and Technology (Guangzhou)"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30632",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30603": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30603",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30600": {
+    "institutions": [
+      "Singapore Management University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30600",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30597": {
+    "institutions": [
+      "Nanyang Technological University",
+      "Shanghai Jiao Tong University",
+      "Wuhan University",
+      "The Chinese University of Hong Kong"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30597",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30557": {
+    "institutions": [
+      "Sungkyunkwan University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30557",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30555": {
+    "institutions": [
+      "Tongji University",
+      "Shanghai Jiao Tong University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30555",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30550": {
+    "institutions": [
+      "Polyadic Research Group",
+      "SAGA Lab, The Chinese University of Hong Kong, Shenzhen",
+      "The Hong Kong University of Science and Technology",
+      "NVIDIA"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30550",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30534": {
+    "institutions": [
+      "Korea Advanced Institute of Science and Technology (KAIST)",
+      "Sungkyunkwan University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30534",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30516": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30516",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30495": {
+    "institutions": [
+      "Mohamed bin Zayed University of Artificial Intelligence"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30495",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30490": {
+    "institutions": [
+      "Tsinghua University",
+      "Shanghai Qi Zhi Institute",
+      "Shanghai Jiao Tong University",
+      "HKUST (GZ)"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30490",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30477": {
+    "institutions": [
+      "State Key Lab of Processors, Institute of Computing TechnologyChinese Academy of Sciences, Beijing, China",
+      "University of Chinese Academy of Sciences",
+      "University of Science and Technology of China",
+      "Institute of AI for Industries, Chinese Academy of Sciences",
+      "Intelligent Software Research Center, Institute of SoftwareChinese Academy of Sciences, Beijing, China"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30477",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30458": {
+    "institutions": [
+      "DAMO Academy, Alibaba Group",
+      "Hupan Lab, Hangzhou, China",
+      "Department of Radiology, Ningbo No. 2 Hospital, Ningbo, Zhejiang, China",
+      "Jiangsu Key Laboratory of Multimodal Digital Twin Technology, Suzhou, Jiangsu, China"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30458",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30449": {
+    "institutions": [
+      "D-Robotics",
+      "Institute of Automation, Chinese Academy of Sciences"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30449",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30363": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30363",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30310": {
+    "institutions": [],
+    "source_url": "https://arxiv.org/html/2611.30310",
+    "method": "arxiv_html_byline",
+    "status": "not_found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30308": {
+    "institutions": [
+      "Xidian University",
+      "Beihang University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30308",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
+  },
+  "2611.30291": {
+    "institutions": [
+      "Xidian University"
+    ],
+    "source_url": "https://arxiv.org/html/2611.30291",
+    "method": "arxiv_html_byline",
+    "status": "found",
+    "checked_at": "2026-12-04T01:17:00.468753+00:00",
+    "parser_version": 1
   }
 }

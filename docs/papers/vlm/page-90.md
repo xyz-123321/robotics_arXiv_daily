@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 90 / 128 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-91.html">91</a>
 <a href="./page-92.html">92</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-91.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-14**|**DocLens : A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding**|Unconfirmed|[2511.11552](http://arxiv.org/abs/2511.11552)|null|
+|**2025-11-14**|**Bridging Hidden States in Vision-Language Models**|Unconfirmed|[2511.11526](http://arxiv.org/abs/2511.11526)|**[link](https://github.com/jfeinashley/BRIDGE)**|
+|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
+|**2025-11-14**|**PAS : Prelim Attention Score for Detecting Object Hallucinations in Large Vision--Language Models**|Unconfirmed|[2511.11502](http://arxiv.org/abs/2511.11502)|null|
+|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
+|**2025-11-14**|**Benchmarking Visual LLMs Resilience to Unanswerable Questions on Visually Rich Documents**|Unconfirmed|[2511.11468](http://arxiv.org/abs/2511.11468)|null|
+|**2025-11-14**|**VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation**|Unconfirmed|[2511.11450](http://arxiv.org/abs/2511.11450)|**[link](https://www.github.com/MIC-DKFZ/VoxTell)**|
+|**2025-11-14**|**From Synthetic Scenes to Real Performance: Enhancing Spatial Reasoning in VLMs**|Unconfirmed|[2511.11440](http://arxiv.org/abs/2511.11440)|null|
+|**2025-11-14**|**VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models**|Unconfirmed|[2511.11438](http://arxiv.org/abs/2511.11438)|null|
+|**2025-11-14**|**Comprehension of Multilingual Expressions Referring to Target Objects in Visual Inputs**|Unconfirmed|[2511.11427](http://arxiv.org/abs/2511.11427)|null|
+|**2025-11-14**|**BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2511.11421](http://arxiv.org/abs/2511.11421)|null|
+|**2025-11-14**|**Q-Doc: Benchmarking Document Image Quality Assessment Capabilities in Multi-modal Large Language Models**|Unconfirmed|[2511.11410](http://arxiv.org/abs/2511.11410)|**[link](https://github.com/cydxf/Q-Doc)**|
+|**2025-11-14**|**MicroVQA++: High-Quality Microscopy Reasoning Dataset with Weakly Supervised Graphs for Multimodal Large Language Model**|Unconfirmed|[2511.11407](http://arxiv.org/abs/2511.11407)|null|
+|**2025-11-14**|**DocSLM: A Small Vision-Language Model for Long Multimodal Document Understanding**|Unconfirmed|[2511.11313](http://arxiv.org/abs/2511.11313)|**[link](https://github.com/Tanveer81/DocSLM.git)**|
+|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|Unconfirmed|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
+|**2025-11-14**|**AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models**|Unconfirmed|[2511.11299](http://arxiv.org/abs/2511.11299)|**[link](https://github.com/HaokunChen245/AUVIC)**|
 |**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
 |**2025-11-14**|**Discovering Meaningful Units with Visually Grounded Semantics from Image Captions**|Unconfirmed|[2511.11262](http://arxiv.org/abs/2511.11262)|null|
 |**2025-11-14**|**CountSteer: Steering Attention for Object Counting in Diffusion Models**|Unconfirmed|[2511.11253](http://arxiv.org/abs/2511.11253)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-10**|**HiMo-CLIP: Modeling Semantic Hierarchy and Monotonicity in Vision-Language Alignment**|Unconfirmed|[2511.06653](http://arxiv.org/abs/2511.06653)|**[link](https://github.com/UnicomAI/HiMo-CLIP)**|
 |**2025-11-10**|**NOVO: Bridging LLaVA and SAM with Visual-only Prompts for Reasoning Segmentation**|Unconfirmed|[2511.06651](http://arxiv.org/abs/2511.06651)|null|
 |**2025-11-10**|**How Do VLAs Effectively Inherit from VLMs?**|Unconfirmed|[2511.06619](http://arxiv.org/abs/2511.06619)|null|
-|**2025-11-09**|**Zooming into Comics: Region-Aware RL Improves Fine-Grained Comic Understanding in Vision-Language Models**|Unconfirmed|[2511.06490](http://arxiv.org/abs/2511.06490)|null|
-|**2025-11-09**|**GazeVLM: A Vision-Language Model for Multi-Task Gaze Understanding**|Unconfirmed|[2511.06348](http://arxiv.org/abs/2511.06348)|null|
-|**2025-11-09**|**ALIGN: A Vision-Language Framework for High-Accuracy Accident Location Inference through Geo-Spatial Neural Reasoning**|Unconfirmed|[2511.06316](http://arxiv.org/abs/2511.06316)|null|
-|**2025-11-09**|**TinyChemVL: Advancing Chemical Vision-Language Models via Efficient Visual Token Reduction and Complex Reaction Tasks**|Unconfirmed|[2511.06283](http://arxiv.org/abs/2511.06283)|null|
-|**2025-11-09**|**WebVIA: A Web-based Vision-Language Agentic Framework for Interactive and Verifiable UI-to-Code Generation**|Unconfirmed|[2511.06251](http://arxiv.org/abs/2511.06251)|null|
-|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|Unconfirmed|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
-|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|Unconfirmed|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
-|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|Unconfirmed|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
-|**2025-11-07**|**Visual Spatial Tuning**|Unconfirmed|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
-|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|Unconfirmed|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
-|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|Unconfirmed|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
-|**2025-11-07**|**iFlyBot-VLM Technical Report**|Unconfirmed|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
-|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|Unconfirmed|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
-|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|Unconfirmed|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
-|**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|Unconfirmed|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
-|**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|Unconfirmed|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 90 / 128 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-91.html">91</a>
 <a href="./page-92.html">92</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-91.html" rel="next">下一页</a>
 </nav>
 

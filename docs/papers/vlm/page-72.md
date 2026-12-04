@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 72 / 128 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 72 / 129 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-73.html">73</a>
 <a href="./page-74.html">74</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-73.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-05**|**Ethology of Latent Spaces**|Unconfirmed|[2602.05710](http://arxiv.org/abs/2602.05710)|**[link](https://paragraphe.univ-paris8.fr/IMG/pdf/programme_colloque_his9_campuscondorcet_v3.pdf)**|
+|**2026-02-05**|**LoGoSeg: Integrating Local and Global Features for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2602.05578](http://arxiv.org/abs/2602.05578)|null|
+|**2026-02-05**|**TangramSR: Can Vision-Language Models Reason in Continuous Geometric Space?**|Unconfirmed|[2602.05570](http://arxiv.org/abs/2602.05570)|null|
+|**2026-02-05**|**VLN-Pilot: Large Vision-Language Model as an Autonomous Indoor Drone Operator**|Unconfirmed|[2602.05552](http://arxiv.org/abs/2602.05552)|null|
+|**2026-02-05**|**Detecting Misbehaviors of Large Vision-Language Models by Evidential Uncertainty Quantification**|Unconfirmed|[2602.05535](http://arxiv.org/abs/2602.05535)|**[link](https://github.com/HT86159/EUQ)**|
+|**2026-02-05**|**Once Correct, Still Wrong: Counterfactual Hallucination in Multilingual Vision-Language Models**|Unconfirmed|[2602.05437](http://arxiv.org/abs/2602.05437)|null|
+|**2026-02-05**|**Dolphin-v2: Universal Document Parsing via Scalable Anchor Prompting**|Unconfirmed|[2602.05384](http://arxiv.org/abs/2602.05384)|null|
+|**2026-02-05**|**VRIQ: Benchmarking and Analyzing Visual-Reasoning IQ of VLMs**|Unconfirmed|[2602.05382](http://arxiv.org/abs/2602.05382)|null|
+|**2026-02-05**|**Affordance-Aware Interactive Decision-Making and Execution for Ambiguous Instructions**|Unconfirmed|[2602.05273](http://arxiv.org/abs/2602.05273)|null|
+|**2026-02-05**|**Length-Unbiased Sequence Policy Optimization: Revealing and Controlling Response Length Variation in RLVR**|Unconfirmed|[2602.05261](http://arxiv.org/abs/2602.05261)|null|
+|**2026-02-05**|**GT-SVJ: Generative-Transformer-Based Self-Supervised Video Judge For Efficient Video Reward Modeling**|Unconfirmed|[2602.05202](http://arxiv.org/abs/2602.05202)|null|
+|**2026-02-04**|**ARGaze: Autoregressive Transformers for Online Egocentric Gaze Estimation**|Unconfirmed|[2602.05132](http://arxiv.org/abs/2602.05132)|null|
+|**2026-02-04**|**VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models**|Unconfirmed|[2602.05049](http://arxiv.org/abs/2602.05049)|**[link](https://vista-vla.github.io/)**|
+|**2026-02-04**|**Do Vision-Language Models Respect Contextual Integrity in Location Disclosure?**|Unconfirmed|[2602.05023](http://arxiv.org/abs/2602.05023)|**[link](https://github.com/99starman/VLM-GeoPrivacyBench)**|
+|**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Unconfirmed|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
+|**2026-02-04**|**El Agente Estructural: An Artificially Intelligent Molecular Editor**|Unconfirmed|[2602.04849](http://arxiv.org/abs/2602.04849)|null|
 |**2026-02-04**|**VISTA-Bench: Do Vision-Language Models Really Understand Visualized Text as Well as Pure Text?**|Unconfirmed|[2602.04802](http://arxiv.org/abs/2602.04802)|**[link](https://github.com/QingAnLiu/VISTA-Bench)**|
 |**2026-02-04**|**Annotation Free Spacecraft Detection and Segmentation using Vision Language Models**|Unconfirmed|[2602.04699](http://arxiv.org/abs/2602.04699)|**[link](https://github.com/giddyyupp/annotation-free-spacecraft-segmentation)**|
 |**2026-02-04**|**AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation**|Unconfirmed|[2602.04672](http://arxiv.org/abs/2602.04672)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-03**|**Enhancing Foundation VLM Robustness to Missing Modality: Scalable Diffusion for Bi-directional Feature Restoration**|Unconfirmed|[2602.03151](http://arxiv.org/abs/2602.03151)|null|
 |**2026-02-03**|**SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass**|Unconfirmed|[2602.03134](http://arxiv.org/abs/2602.03134)|null|
 |**2026-02-03**|**FinMTM: A Multi-Turn Multimodal Benchmark for Financial Reasoning and Agent Evaluation**|Unconfirmed|[2602.03130](http://arxiv.org/abs/2602.03130)|null|
-|**2026-02-03**|**Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors**|Unconfirmed|[2602.03119](http://arxiv.org/abs/2602.03119)|null|
-|**2026-02-03**|**IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning**|Unconfirmed|[2602.03060](http://arxiv.org/abs/2602.03060)|**[link](https://github.com/FireRedTeam/IVC-Prune)**|
-|**2026-02-03**|**Bongards at the Boundary of Perception and Reasoning: Programs or Language?**|Unconfirmed|[2602.03038](http://arxiv.org/abs/2602.03038)|null|
-|**2026-02-02**|**Relationship-Aware Hierarchical 3D Scene Graph for Task Reasoning**|Unconfirmed|[2602.02456](http://arxiv.org/abs/2602.02456)|null|
-|**2026-02-02**|**World-Gymnast: Training Robots with Reinforcement Learning in a World Model**|Unconfirmed|[2602.02454](http://arxiv.org/abs/2602.02454)|**[link](https://world-gymnast.github.io/)**|
-|**2026-02-02**|**ReasonEdit: Editing Vision-Language Models using Human Reasoning**|Unconfirmed|[2602.02408](http://arxiv.org/abs/2602.02408)|null|
-|**2026-02-02**|**LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization**|Unconfirmed|[2602.02341](http://arxiv.org/abs/2602.02341)|null|
-|**2026-02-02**|**See2Refine: Vision-Language Feedback Improves LLM-Based eHMI Action Designers**|Unconfirmed|[2602.02063](http://arxiv.org/abs/2602.02063)|null|
-|**2026-02-02**|**Auto-Comp: An Automated Pipeline for Scalable Compositional Probing of Contrastive Vision-Language Models**|Unconfirmed|[2602.02043](http://arxiv.org/abs/2602.02043)|null|
-|**2026-02-02**|**Rethinking Genomic Modeling Through Optical Character Recognition**|Unconfirmed|[2602.02014](http://arxiv.org/abs/2602.02014)|null|
-|**2026-02-02**|**Enhancing Multi-Image Understanding through Delimiter Token Scaling**|Unconfirmed|[2602.01984](http://arxiv.org/abs/2602.01984)|null|
-|**2026-02-02**|**VLM-Guided Experience Replay**|Unconfirmed|[2602.01915](http://arxiv.org/abs/2602.01915)|null|
-|**2026-02-02**|**CodeOCR: On the Effectiveness of Vision Language Models in Code Understanding**|Unconfirmed|[2602.01785](http://arxiv.org/abs/2602.01785)|**[link](https://github.com/YerbaPage/CodeOCR)**|
-|**2026-02-02**|**Simplicity Prevails: The Emergence of Generalizable AIGI Detection in Visual Foundation Models**|Unconfirmed|[2602.01738](http://arxiv.org/abs/2602.01738)|null|
-|**2026-02-02**|**AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act**|Unconfirmed|[2602.01662](http://arxiv.org/abs/2602.01662)|null|
-|**2026-02-02**|**ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval**|Unconfirmed|[2602.01639](http://arxiv.org/abs/2602.01639)|**[link](https://github.com/RemRico/Recall)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 72 / 128 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 72 / 129 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-73.html">73</a>
 <a href="./page-74.html">74</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-73.html" rel="next">下一页</a>
 </nav>
 

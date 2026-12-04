@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 89 / 128 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 89 / 129 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-90.html">90</a>
 <a href="./page-91.html">91</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-90.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
+|**2025-11-19**|**AVATAAR: Agentic Video Answering via Temporal Adaptive Alignment and Reasoning**|Unconfirmed|[2511.15578](http://arxiv.org/abs/2511.15578)|null|
+|**2025-11-19**|**Computer-Use Agents as Judges for Generative User Interface**|Unconfirmed|[2511.15567](http://arxiv.org/abs/2511.15567)|**[link](https://showlab.github.io/AUI)**|
+|**2025-11-19**|**Multimodal Evaluation of Russian-language Architectures**|Unconfirmed|[2511.15552](http://arxiv.org/abs/2511.15552)|null|
+|**2025-11-19**|**Learning to Expand Images for Efficient Visual Autoregressive Modeling**|Unconfirmed|[2511.15499](http://arxiv.org/abs/2511.15499)|null|
+|**2025-11-19**|**SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome**|Unconfirmed|[2511.15464](http://arxiv.org/abs/2511.15464)|null|
+|**2025-11-19**|**D4C: Data-free Quantization for Contrastive Language-Image Pre-training Models**|Unconfirmed|[2511.15411](http://arxiv.org/abs/2511.15411)|null|
+|**2025-11-19**|**Breaking Expert Knowledge Limits: Self-Pruning for Large Language Models**|Unconfirmed|[2511.15390](http://arxiv.org/abs/2511.15390)|null|
+|**2025-11-19**|**Zero-Shot Open-Vocabulary Human Motion Grounding with Test-Time Training**|Unconfirmed|[2511.15379](http://arxiv.org/abs/2511.15379)|null|
+|**2025-11-19**|**C2F-Space: Coarse-to-Fine Space Grounding for Spatial Instructions using Vision-Language Models**|Unconfirmed|[2511.15333](http://arxiv.org/abs/2511.15333)|null|
+|**2025-11-19**|**What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs**|Unconfirmed|[2511.15316](http://arxiv.org/abs/2511.15316)|null|
+|**2025-11-19**|**Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models**|Unconfirmed|[2511.15311](http://arxiv.org/abs/2511.15311)|null|
+|**2025-11-19**|**Text2Loc++: Generalizing 3D Point Cloud Localization from Natural Language**|Unconfirmed|[2511.15308](http://arxiv.org/abs/2511.15308)|null|
+|**2025-11-18**|**ARC Is a Vision Problem!**|Unconfirmed|[2511.14761](http://arxiv.org/abs/2511.14761)|**[link](https://github.com/lillian039/VARC)**|
+|**2025-11-18**|**UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning**|Unconfirmed|[2511.14760](http://arxiv.org/abs/2511.14760)|null|
+|**2025-11-18**|**$π^{*}_{0.6}$ : a VLA That Learns From Experience**|Unconfirmed|[2511.14759](http://arxiv.org/abs/2511.14759)|null|
 |**2025-11-18**|**Vision Large Language Models Are Good Noise Handlers in Engagement Analysis**|Unconfirmed|[2511.14749](http://arxiv.org/abs/2511.14749)|null|
 |**2025-11-18**|**Measuring AI Progress in Drug Discovery: A Reproducible Leaderboard for the Tox21 Challenge**|Unconfirmed|[2511.14744](http://arxiv.org/abs/2511.14744)|null|
 |**2025-11-18**|**Attention via Synaptic Plasticity is All You Need: A Biologically Inspired Spiking Neuromorphic Transformer**|Unconfirmed|[2511.14691](http://arxiv.org/abs/2511.14691)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-17**|**Tab-PET: Graph-Based Positional Encodings for Tabular Transformers**|Unconfirmed|[2511.13338](http://arxiv.org/abs/2511.13338)|null|
 |**2025-11-17**|**TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing**|Unconfirmed|[2511.13283](http://arxiv.org/abs/2511.13283)|null|
 |**2025-11-17**|**Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation**|Unconfirmed|[2511.13269](http://arxiv.org/abs/2511.13269)|**[link](https://github.com/linglingxiansen/SpatialSKy)**|
-|**2025-11-14**|**DocLens : A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding**|Unconfirmed|[2511.11552](http://arxiv.org/abs/2511.11552)|null|
-|**2025-11-14**|**Bridging Hidden States in Vision-Language Models**|Unconfirmed|[2511.11526](http://arxiv.org/abs/2511.11526)|**[link](https://github.com/jfeinashley/BRIDGE)**|
-|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
-|**2025-11-14**|**PAS : Prelim Attention Score for Detecting Object Hallucinations in Large Vision--Language Models**|Unconfirmed|[2511.11502](http://arxiv.org/abs/2511.11502)|null|
-|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
-|**2025-11-14**|**Benchmarking Visual LLMs Resilience to Unanswerable Questions on Visually Rich Documents**|Unconfirmed|[2511.11468](http://arxiv.org/abs/2511.11468)|null|
-|**2025-11-14**|**VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation**|Unconfirmed|[2511.11450](http://arxiv.org/abs/2511.11450)|**[link](https://www.github.com/MIC-DKFZ/VoxTell)**|
-|**2025-11-14**|**From Synthetic Scenes to Real Performance: Enhancing Spatial Reasoning in VLMs**|Unconfirmed|[2511.11440](http://arxiv.org/abs/2511.11440)|null|
-|**2025-11-14**|**VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models**|Unconfirmed|[2511.11438](http://arxiv.org/abs/2511.11438)|null|
-|**2025-11-14**|**Comprehension of Multilingual Expressions Referring to Target Objects in Visual Inputs**|Unconfirmed|[2511.11427](http://arxiv.org/abs/2511.11427)|null|
-|**2025-11-14**|**BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2511.11421](http://arxiv.org/abs/2511.11421)|null|
-|**2025-11-14**|**Q-Doc: Benchmarking Document Image Quality Assessment Capabilities in Multi-modal Large Language Models**|Unconfirmed|[2511.11410](http://arxiv.org/abs/2511.11410)|**[link](https://github.com/cydxf/Q-Doc)**|
-|**2025-11-14**|**MicroVQA++: High-Quality Microscopy Reasoning Dataset with Weakly Supervised Graphs for Multimodal Large Language Model**|Unconfirmed|[2511.11407](http://arxiv.org/abs/2511.11407)|null|
-|**2025-11-14**|**DocSLM: A Small Vision-Language Model for Long Multimodal Document Understanding**|Unconfirmed|[2511.11313](http://arxiv.org/abs/2511.11313)|**[link](https://github.com/Tanveer81/DocSLM.git)**|
-|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|Unconfirmed|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
-|**2025-11-14**|**AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models**|Unconfirmed|[2511.11299](http://arxiv.org/abs/2511.11299)|**[link](https://github.com/HaokunChen245/AUVIC)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 89 / 128 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 89 / 129 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-90.html">90</a>
 <a href="./page-91.html">91</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-90.html" rel="next">下一页</a>
 </nav>
 

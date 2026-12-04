@@ -11,18 +11,18 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 1 / 128 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 1 / 129 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 
@@ -30,6 +30,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|\[6pt\] Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.04141)</small>|[2612.04141](https://arxiv.org/abs/2612.04141)|null|
+|**2026-12-02**|**KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration**|Southern University of Science and Technology<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2612.03702)</small>|[2612.03702](https://arxiv.org/abs/2612.03702)|null|
+|**2026-12-02**|**Robot Control Does Not Make Agents More Robust to Visual Attacks**|Beihang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/abs/2612.03452)</small>|[2612.03452](https://arxiv.org/abs/2612.03452)|null|
+|**2026-12-02**|**Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models**|SIGS<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.03325)</small>|[2612.03325](https://arxiv.org/abs/2612.03325)|null|
+|**2026-12-02**|**Rethinking Active Perception with Passive VLMs**|POSTECH<br>GSAI <small>[Source](https://arxiv.org/html/2612.03306)</small>|[2612.03306](https://arxiv.org/abs/2612.03306)|**[link](https://leesangoh.github.io/rethinking-active-perception/)**|
+|**2026-12-02**|**MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation**|Tsinghua University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.03290)</small>|[2612.03290](https://arxiv.org/abs/2612.03290)|null|
+|**2026-12-02**|**Measuring Agentic Physical Reasoning**|UC Berkeley <small>[Source](https://arxiv.org/html/2612.03204)</small>|[2612.03204](https://arxiv.org/abs/2612.03204)|**[link](https://kyunnilee.github.io/blog/2026/apro/)**|
+|**2026-12-02**|**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**|The Hong Kong University of Science and Technology (Guangzhou)<br>Zhejiang CreateLink Technology <small>[Source](https://arxiv.org/html/2612.03077)</small>|[2612.03077](https://arxiv.org/abs/2612.03077)|**[link](https://github.com/LilRodriguez/opd4phyAgent)**|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
+|**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2612.02981)</small>|[2612.02981](https://arxiv.org/abs/2612.02981)|null|
+|**2026-12-02**|**PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects**|Unconfirmed|[2612.02921](https://arxiv.org/abs/2612.02921)|null|
+|**2026-12-01**|**Judging the Robot Arena: Cheap Video-Language Models versus Human A/B Votes**|Unconfirmed|[2612.02846](https://arxiv.org/abs/2612.02846)|null|
+|**2026-12-01**|**RACE: Real-Time Adaptive Camera Calibration via Control Theory**|Unconfirmed|[2612.02807](https://arxiv.org/abs/2612.02807)|null|
+|**2026-12-01**|**Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection**|College of Engineering and Science<br>Florida Institute of Technology <small>[Source](https://arxiv.org/html/2612.02787)</small>|[2612.02787](https://arxiv.org/abs/2612.02787)|null|
+|**2026-12-01**|**Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.02685)</small>|[2612.02685](https://arxiv.org/abs/2612.02685)|null|
+|**2026-12-01**|**SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation**|Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2612.02556)</small>|[2612.02556](https://arxiv.org/abs/2612.02556)|null|
 |**2026-12-01**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Machine Learning Lab<br>Max Planck Institute for Intelligent Systems <small>[Source](https://arxiv.org/abs/2612.02234)</small>|[2612.02234](https://arxiv.org/abs/2612.02234)|**[link](https://sreeharirajan.github.io/projects/ENACT/)**|
 |**2026-12-01**|**UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing**|Tsinghua University<br>Peking University <small>[Source](https://arxiv.org/html/2612.02100)</small>|[2612.02100](https://arxiv.org/abs/2612.02100)|null|
 |**2026-12-01**|**Do Large VLMs Understand Spatial Relations? Benchmarking Omni-relation Spatial Understanding**|Harbin Institute of Technology (hit.edu.cn)<br>The Chinese University of Hong Kong Shenzhen (cuhk.edu.cn) The Hong Kong <small>[Source](https://arxiv.org/html/2612.02015)</small>|[2612.02015](https://arxiv.org/abs/2612.02015)|**[link](https://github.com/zhouzjj/CoSpatial-Bench)**|
@@ -64,33 +80,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**GT-VLM: Learning to Reason and Act with Geometry Tokens**|Nanyang Technological University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.41145)</small>|[2611.41145](https://arxiv.org/abs/2611.41145)|null|
 |**2026-11-30**|**ForeSay: Reading World-Model Predictions with Language**|Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.41120)</small>|[2611.41120](https://arxiv.org/abs/2611.41120)|null|
 |**2026-11-30**|**Four Logged Interactions for Control of New Shapes: A Frozen Vision-Language Model Meets Latent World Models**|Sun Yat-sen University<br>Tianjin University <small>[Source](https://arxiv.org/html/2611.41017)</small>|[2611.41017](https://arxiv.org/abs/2611.41017)|**[link](https://github.com/HCPLab-SYSU/PREP)**|
-|**2026-11-30**|**TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation**|University of Sydney<br>Microsoft Research Asia <small>[Source](https://arxiv.org/html/2611.41005)</small>|[2611.41005](https://arxiv.org/abs/2611.41005)|null|
-|**2026-11-30**|**RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success**|Unconfirmed|[2611.40931](https://arxiv.org/abs/2611.40931)|null|
-|**2026-11-30**|**VLA $^3$ : Towards Native Spatial Super-Sensing in Vision Language Action Model**|Unconfirmed|[2611.40705](https://arxiv.org/abs/2611.40705)|null|
-|**2026-11-30**|**Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation**|Capital Normal University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40348)</small>|[2611.40348](https://arxiv.org/abs/2611.40348)|null|
-|**2026-11-30**|**Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation**|University of North Carolina at Chapel Hill <small>[Source](https://arxiv.org/html/2611.40343)</small>|[2611.40343](https://arxiv.org/abs/2611.40343)|null|
-|**2026-11-29**|**EmbodiedBrain: 3D Visual Harness for Embodied Agents**|Zhejiang University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.39655)</small>|[2611.39655](https://arxiv.org/abs/2611.39655)|**[link](https://aim-uofa.github.io/EmbodiedBrain/)**|
-|**2026-11-29**|**Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies**|The University of Hong Kong (HKU) <small>[Source](https://arxiv.org/html/2611.39508)</small>|[2611.39508](https://arxiv.org/abs/2611.39508)|null|
-|**2026-11-29**|**KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks**|University of Oxford<br>C. Hori and D. Romeres are research scientists at MERL. Email: <small>[Source](https://arxiv.org/html/2611.39507)</small>|[2611.39507](https://arxiv.org/abs/2611.39507)|null|
-|**2026-11-29**|**Alt-UAV: Altitude-Aware Agent for UAV Navigation**|KAIST <small>[Source](https://arxiv.org/html/2611.39376)</small>|[2611.39376](https://arxiv.org/abs/2611.39376)|null|
-|**2026-11-29**|**RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory**|The Hong Kong Polytechnic University<br>DeepRobotics <small>[Source](https://arxiv.org/html/2611.39306)</small>|[2611.39306](https://arxiv.org/abs/2611.39306)|null|
-|**2026-11-29**|**Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.39249)</small>|[2611.39249](https://arxiv.org/abs/2611.39249)|**[link](https://berkegokmen1.github.io/contrastive-direction-steering/)**|
-|**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Unconfirmed|[2611.39194](https://arxiv.org/abs/2611.39194)|**[link](https://atlas-humanoid.github.io)**|
-|**2026-11-29**|**ESSbots, a Social Network that Jumps out of the Screen: Could Embodied Social Swarms Foster Empathy and Connection in Remote Teen Groups?**|University of British Columbia<br>Simon Fraser University <small>[Source](https://arxiv.org/abs/2611.39178)</small>|[2611.39178](https://arxiv.org/abs/2611.39178)|null|
-|**2026-11-28**|**Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks**|University of Massachusetts Amherst <small>[Source](https://arxiv.org/html/2611.39127)</small>|[2611.39127](https://arxiv.org/abs/2611.39127)|**[link](https://github.com/umass-aisec/Huddle)**|
-|**2026-11-28**|**RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step**|Zhejiang University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.39097)</small>|[2611.39097](https://arxiv.org/abs/2611.39097)|null|
-|**2026-11-28**|**O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs**|Unconfirmed|[2611.39028](https://arxiv.org/abs/2611.39028)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 1 / 128 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 1 / 129 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 

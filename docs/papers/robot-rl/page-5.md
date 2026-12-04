@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 417 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control**|Unconfirmed|[2611.25778](https://arxiv.org/abs/2611.25778)|**[link](https://mwondering.github.io/echo-bfm/)**|
+|**2026-11-19**|**Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation**|Unconfirmed|[2611.25637](https://arxiv.org/abs/2611.25637)|null|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**Learning Ankle Exoskeleton Control for Reactive Standing Balance Through Neuromusculoskeletal Simulation**|Unconfirmed|[2611.25480](https://arxiv.org/abs/2611.25480)|null|
+|**2026-11-19**|**Demonstration-Free Skill Composition for Navigation and Manipulation**|Unconfirmed|[2611.25462](https://arxiv.org/abs/2611.25462)|**[link](https://madeleinenouri.github.io/acra-skill-composition)**|
+|**2026-11-19**|**Stuck in Place: Stall Diagnosis and Remedies for JEPA Planners**|Unconfirmed|[2611.25415](https://arxiv.org/abs/2611.25415)|**[link](https://github.com/jhlee0619/unstick)**|
+|**2026-11-19**|**Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation**|Unconfirmed|[2611.25400](https://arxiv.org/abs/2611.25400)|null|
+|**2026-11-19**|**Improving Imitation Policies for Multi-Phase Tasks through Residual Learning Allocation**|Unconfirmed|[2611.25320](https://arxiv.org/abs/2611.25320)|null|
+|**2026-11-18**|**WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation**|Unconfirmed|[2611.25251](https://arxiv.org/abs/2611.25251)|null|
+|**2026-11-18**|**Ferrofluid Shape Control with Deep Reinforcement Learning**|Unconfirmed|[2611.25232](https://arxiv.org/abs/2611.25232)|null|
+|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|Unconfirmed|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
+|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Unconfirmed|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
+|**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Unconfirmed|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
+|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|Unconfirmed|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
+|**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|Unconfirmed|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
+|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|Unconfirmed|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
+|**2026-11-18**|**CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning**|Unconfirmed|[2611.24244](https://arxiv.org/abs/2611.24244)|null|
+|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Unconfirmed|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
+|**2026-11-18**|**VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning**|Unconfirmed|[2611.24083](https://arxiv.org/abs/2611.24083)|null|
+|**2026-11-18**|**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**|Unconfirmed|[2611.24077](https://arxiv.org/abs/2611.24077)|**[link](https://github.com/starsholic/AeroRSI)**|
+|**2026-11-18**|**WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation**|Unconfirmed|[2611.24011](https://arxiv.org/abs/2611.24011)|**[link](https://github.com/AIGeeksGroup/WAM-Policy)**|
 |**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|Unconfirmed|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
 |**2026-11-18**|**Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games**|Unconfirmed|[2611.23825](https://arxiv.org/abs/2611.23825)|null|
 |**2026-11-18**|**Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation**|Unconfirmed|[2611.23774](https://arxiv.org/abs/2611.23774)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-15**|**Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning**|Unconfirmed|[2611.19825](https://arxiv.org/abs/2611.19825)|**[link](https://github.com/FibonacciRabbit/FP2)**|
 |**2026-11-14**|**Toward Planning Representations That Separate Task Structure from Visual Content**|Unconfirmed|[2611.19621](https://arxiv.org/abs/2611.19621)|null|
 |**2026-11-14**|**Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots**|Unconfirmed|[2611.19616](https://arxiv.org/abs/2611.19616)|null|
-|**2026-11-14**|**MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation**|Unconfirmed|[2611.19324](https://arxiv.org/abs/2611.19324)|null|
-|**2026-11-14**|**Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer**|Unconfirmed|[2611.19318](https://arxiv.org/abs/2611.19318)|null|
-|**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|Unconfirmed|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
-|**2026-11-14**|**Distilling Safety Filters for Filter-free Multi-agent RL**|Unconfirmed|[2611.19190](https://arxiv.org/abs/2611.19190)|null|
-|**2026-11-14**|**ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation**|Unconfirmed|[2611.19153](https://arxiv.org/abs/2611.19153)|**[link](https://impedancemimic.github.io/ImpedanceMimic/)**|
-|**2026-11-14**|**Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI**|Unconfirmed|[2611.19131](https://arxiv.org/abs/2611.19131)|null|
-|**2026-11-14**|**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**|Unconfirmed|[2611.19081](https://arxiv.org/abs/2611.19081)|null|
-|**2026-11-13**|**Correcting Persistent Failures in Point-Cloud Grasping Policies using Human Demonstrations in Virtual Reality**|Unconfirmed|[2611.18919](https://arxiv.org/abs/2611.18919)|null|
-|**2026-11-13**|**Training Reasoning Models in Simulation to Natively Use Real Robots**|Unconfirmed|[2611.18562](https://arxiv.org/abs/2611.18562)|null|
-|**2026-11-13**|**Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**|Unconfirmed|[2611.18397](https://arxiv.org/abs/2611.18397)|null|
-|**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|Unconfirmed|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
-|**2026-11-13**|**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**|Unconfirmed|[2611.18176](https://arxiv.org/abs/2611.18176)|**[link](https://github.com/ZERITH-ZLab/ESI)**|
-|**2026-11-13**|**A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space**|Unconfirmed|[2611.18026](https://arxiv.org/abs/2611.18026)|null|
-|**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|Unconfirmed|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
-|**2026-11-13**|**When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning**|Unconfirmed|[2611.17917](https://arxiv.org/abs/2611.17917)|null|
-|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Unconfirmed|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
-|**2026-11-12**|**UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight**|Unconfirmed|[2611.17163](https://arxiv.org/abs/2611.17163)|null|
-|**2026-11-12**|**SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models**|Unconfirmed|[2611.17110](https://arxiv.org/abs/2611.17110)|null|
-|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Unconfirmed|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
-|**2026-11-12**|**Memory-Efficient Parallel Policy Learning for Collapse-Reactive Retreat via Hybrid Terrain Modeling**|Unconfirmed|[2611.16337](https://arxiv.org/abs/2611.16337)|null|
-|**2026-11-11**|**Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators**|Unconfirmed|[2611.16020](https://arxiv.org/abs/2611.16020)|null|
 
 </div>
 
-<p class="page-summary">共 417 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

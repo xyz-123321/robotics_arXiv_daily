@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 44 / 128 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 44 / 129 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-08**|**ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification**|Unconfirmed|[2606.09360](http://arxiv.org/abs/2606.09360)|null|
+|**2026-06-08**|**MAGIS: Evidence-Based Multi-Agent Reasoning for Interpretable Strabismus Clinical Decision-Making**|Unconfirmed|[2606.09249](http://arxiv.org/abs/2606.09249)|null|
+|**2026-06-08**|**Explicit Representation Alignment for Multimodal Sentiment Analysis**|Unconfirmed|[2606.09148](http://arxiv.org/abs/2606.09148)|null|
+|**2026-06-08**|**Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models**|Unconfirmed|[2606.09142](http://arxiv.org/abs/2606.09142)|null|
+|**2026-06-08**|**Vision Language Model Helps Private Information De-Identification in Vision Data**|Unconfirmed|[2606.09132](http://arxiv.org/abs/2606.09132)|null|
+|**2026-06-08**|**Stage-1 Controls the Entropy Regime, Not the Outcome**|Unconfirmed|[2606.09059](http://arxiv.org/abs/2606.09059)|null|
+|**2026-06-08**|**An Effective Router for Vision-Language Model Selection**|Unconfirmed|[2606.08970](http://arxiv.org/abs/2606.08970)|null|
+|**2026-06-08**|**ChinaHeritaQA: A Culturally-Grounded Visual Question Answering Dataset for World Heritage Sites in China**|Unconfirmed|[2606.08959](http://arxiv.org/abs/2606.08959)|null|
+|**2026-06-08**|**NutriMLLM: Multimodal Large Language Models for Dietary Micronutrient Analysis**|Unconfirmed|[2606.08948](http://arxiv.org/abs/2606.08948)|null|
+|**2026-06-08**|**Failure-Aware Refinement of Vision-Language Model for Lithography Defect Detection**|Unconfirmed|[2606.08908](http://arxiv.org/abs/2606.08908)|null|
+|**2026-06-05**|**MemDreamer: Decoupling Perception and Reasoning for Long Video Understanding via Hierarchical Graph Memory and Agentic Retrieval Mechanism**|Unconfirmed|[2606.07512](http://arxiv.org/abs/2606.07512)|null|
+|**2026-06-05**|**TEVI: Text-Conditioned Editing of Visual Representations via Sparse Autoencoders for Improved Vision-Language Alignment**|Unconfirmed|[2606.07451](http://arxiv.org/abs/2606.07451)|**[link](https://github.com/neuroexplicit-saar/TEVI)**|
+|**2026-06-05**|**Defending Jailbreak Attacks on Large Language Models via Manifold Trajectory Kinetics**|Unconfirmed|[2606.07335](http://arxiv.org/abs/2606.07335)|**[link](https://github.com/Rookie143/mtk)**|
+|**2026-06-05**|**Textual Supervision Enhances Geospatial Representations in Vision-Language Models**|Unconfirmed|[2606.07172](http://arxiv.org/abs/2606.07172)|null|
+|**2026-06-05**|**TraRA: Trajectory-level Recognition Aggregation for Video Text Spotting in Urban Surveillance**|Unconfirmed|[2606.07161](http://arxiv.org/abs/2606.07161)|**[link](https://github.com/trid2912/TraRA)**|
+|**2026-06-05**|**GP-Adapter: Gaussian Process CLIP-Adapter for Few-Shot Out-of-Distribution Detection**|Unconfirmed|[2606.07102](http://arxiv.org/abs/2606.07102)|**[link](https://github.com/tms-byte/GP-Adapter)**|
 |**2026-06-05**|**Teaching the Way, Not the Answer: Privileged Tutoring Distillation for Multimodal Policy Optimization**|Unconfirmed|[2606.07000](http://arxiv.org/abs/2606.07000)|null|
 |**2026-06-05**|**SS-TPT: Stability and Suitability-Guided Test-Time Prompt Tuning for Adversarially Robust Vision-Language Models**|Unconfirmed|[2606.06943](http://arxiv.org/abs/2606.06943)|**[link](https://github.com/sunoh-kim/SS-TPT)**|
 |**2026-06-05**|**When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness**|Unconfirmed|[2606.06938](http://arxiv.org/abs/2606.06938)|**[link](https://github.com/sunoh-kim/MAC)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-14**|**On the Cultural Anachronism and Temporal Reasoning in Vision Language Models**|Unconfirmed|[2605.15071](http://arxiv.org/abs/2605.15071)|**[link](https://khushboo0012.github.io/tab-vlm-webpage/)**|
 |**2026-05-14**|**LATERN: Test-Time Context-Aware Explainable Video Anomaly Detection**|Unconfirmed|[2605.15054](http://arxiv.org/abs/2605.15054)|null|
 |**2026-05-14**|**MHSA: A Lightweight Framework for Mitigating Hallucinations via Steered Attention in LVLMs**|Unconfirmed|[2605.14966](http://arxiv.org/abs/2605.14966)|null|
-|**2026-05-14**|**Chain-of-Procedure: Hierarchical Visual-Language Reasoning for Procedural QA**|Unconfirmed|[2605.14928](http://arxiv.org/abs/2605.14928)|null|
-|**2026-05-14**|**SteerSeg: Attention Steering for Reasoning Video Segmentation**|Unconfirmed|[2605.14908](http://arxiv.org/abs/2605.14908)|**[link](https://steerseg.github.io)**|
-|**2026-05-14**|**MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models**|Unconfirmed|[2605.14906](http://arxiv.org/abs/2605.14906)|**[link](https://github.com/xrenaf/MEMLENS)**|
-|**2026-05-14**|**Your CLIP has 164 dimensions of noise: Exploring the embeddings covariance eigenspectrum of contrastively pretrained vision-language transformers**|Unconfirmed|[2605.14893](http://arxiv.org/abs/2605.14893)|null|
-|**2026-05-14**|**Exploring Vision-Language Models for Online Signature Verification: A Zero-Shot Capability Study**|Unconfirmed|[2605.14845](http://arxiv.org/abs/2605.14845)|null|
-|**2026-05-14**|**Exploring Bottlenecks in VLM-LLM Navigation: How 3D Scene Understanding Capability Impacts Zero-Shot VLN**|Unconfirmed|[2605.14801](http://arxiv.org/abs/2605.14801)|null|
-|**2026-05-14**|**Can Visual Mamba Improve AI-Generated Image Detection? An In-Depth Investigation**|Unconfirmed|[2605.14799](http://arxiv.org/abs/2605.14799)|null|
-|**2026-05-14**|**EVA: Editing for Versatile Alignment against Jailbreaks**|Unconfirmed|[2605.14750](http://arxiv.org/abs/2605.14750)|null|
-|**2026-05-14**|**SceneFunRI: Reasoning the Invisible for Task-Driven Functional Object Localization**|Unconfirmed|[2605.14704](http://arxiv.org/abs/2605.14704)|null|
-|**2026-05-14**|**Do We Really Need External Tools to Mitigate Hallucinations? SIRA: Shared-Prefix Internal Reconstruction of Attribution**|Unconfirmed|[2605.14621](http://arxiv.org/abs/2605.14621)|null|
-|**2026-05-14**|**Mitigating Mask Prior Drift and Positional Attention Collapse in Large Diffusion Vision-Language Models**|Unconfirmed|[2605.14530](http://arxiv.org/abs/2605.14530)|null|
-|**2026-05-14**|**GeoVista: Visually Grounded Active Perception for Ultra-High-Resolution Remote Sensing Understanding**|Unconfirmed|[2605.14475](http://arxiv.org/abs/2605.14475)|**[link](https://github.com/ryan6073/GeoVista)**|
-|**2026-05-14**|**CoRDS: Coreset-based Representative and Diverse Selection for Streaming Video Understanding**|Unconfirmed|[2605.14310](http://arxiv.org/abs/2605.14310)|null|
-|**2026-05-14**|**ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition**|Unconfirmed|[2605.14309](http://arxiv.org/abs/2605.14309)|null|
-|**2026-05-14**|**To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model**|Unconfirmed|[2605.14291](http://arxiv.org/abs/2605.14291)|null|
-|**2026-05-13**|**CurveBench: A Benchmark for Exact Topological Reasoning over Nested Jordan Curves**|Unconfirmed|[2605.14068](http://arxiv.org/abs/2605.14068)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 44 / 128 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 44 / 129 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 

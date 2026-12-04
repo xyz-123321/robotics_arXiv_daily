@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 63 / 128 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 63 / 129 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
+|**2026-03-13**|**MotionAnymesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins**|Unconfirmed|[2603.12936](http://arxiv.org/abs/2603.12936)|null|
+|**2026-03-13**|**Rethinking VLMs for Image Forgery Detection and Localization**|Unconfirmed|[2603.12930](http://arxiv.org/abs/2603.12930)|**[link](https://github.com/sha0fengGuo/IFDL-VLM)**|
+|**2026-03-13**|**Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models**|Unconfirmed|[2603.12893](http://arxiv.org/abs/2603.12893)|**[link](https://github.com/NVlabs/finite-difference-flow-optimization)**|
+|**2026-03-13**|**NanoVDR: Distilling a 2B Vision-Language Retriever into a 70M Text-Only Encoder for Visual Document Retrieval**|Unconfirmed|[2603.12824](http://arxiv.org/abs/2603.12824)|null|
+|**2026-03-13**|**Adaptive Vision-Language Model Routing for Computer Use Agents**|Unconfirmed|[2603.12823](http://arxiv.org/abs/2603.12823)|**[link](https://github.com/vllm-project/semantic-router)**|
+|**2026-03-13**|**What Makes VLMs Robust? Towards Reconciling Robustness and Accuracy in Vision-Language Models**|Unconfirmed|[2603.12799](http://arxiv.org/abs/2603.12799)|null|
+|**2026-03-13**|**Generalized Recognition of Basic Surgical Actions Enables Skill Assessment and Vision-Language-Model-based Surgical Planning**|Unconfirmed|[2603.12787](http://arxiv.org/abs/2603.12787)|null|
+|**2026-03-13**|**Empowering Semantic-Sensitive Underwater Image Enhancement with VLM**|Unconfirmed|[2603.12773](http://arxiv.org/abs/2603.12773)|null|
+|**2026-03-13**|**Vision Verification Enhanced Fusion of VLMs for Efficient Visual Reasoning**|Unconfirmed|[2603.12669](http://arxiv.org/abs/2603.12669)|**[link](https://github.com/sftekin/v3fusion)**|
+|**2026-03-13**|**AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network**|Unconfirmed|[2603.12659](http://arxiv.org/abs/2603.12659)|null|
+|**2026-03-12**|**SceneAssistant: A Visual Feedback Agent for Open-Vocabulary 3D Scene Generation**|Unconfirmed|[2603.12238](http://arxiv.org/abs/2603.12238)|**[link](https://github.com/ROUJINN/SceneAssistant)**|
+|**2026-03-12**|**ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models**|Unconfirmed|[2603.12208](http://arxiv.org/abs/2603.12208)|null|
+|**2026-03-12**|**BehaviorVLM: Unified Finetuning-Free Behavioral Understanding with Vision-Language Reasoning**|Unconfirmed|[2603.12176](http://arxiv.org/abs/2603.12176)|null|
+|**2026-03-12**|**HATS: Hardness-Aware Trajectory Synthesis for GUI Agents**|Unconfirmed|[2603.12138](http://arxiv.org/abs/2603.12138)|null|
+|**2026-03-12**|**EmbTracker: Traceable Black-box Watermarking for Federated Language Models**|Unconfirmed|[2603.12089](http://arxiv.org/abs/2603.12089)|null|
 |**2026-03-12**|**Paper Title: LoV3D: Grounding Cognitive Prognosis Reasoning in Longitudinal 3D Brain MRI via Regional Volume Assessments**|Unconfirmed|[2603.12071](http://arxiv.org/abs/2603.12071)|**[link](https://github.com/Anonymous-TEVC/LoV-3D)**|
 |**2026-03-12**|**Continual Learning with Vision-Language Models via Semantic-Geometry Preservation**|Unconfirmed|[2603.12055](http://arxiv.org/abs/2603.12055)|**[link](https://github.com/chiyuan-IVIPLab/SeGP-CL)**|
 |**2026-03-12**|**HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios**|Unconfirmed|[2603.11975](http://arxiv.org/abs/2603.11975)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-11**|**COHORT: Hybrid RL for Collaborative Large DNN Inference on Multi-Robot Systems Under Real-Time Constraints**|Unconfirmed|[2603.10436](http://arxiv.org/abs/2603.10436)|null|
 |**2026-03-11**|**From Imitation to Intuition: Intrinsic Reasoning for Open-Instance Video Classification**|Unconfirmed|[2603.10300](http://arxiv.org/abs/2603.10300)|null|
 |**2026-03-11**|**Hybrid Self-evolving Structured Memory for GUI Agents**|Unconfirmed|[2603.10291](http://arxiv.org/abs/2603.10291)|null|
-|**2026-03-10**|**Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation**|Unconfirmed|[2603.10210](http://arxiv.org/abs/2603.10210)|null|
-|**2026-03-10**|**BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion**|Unconfirmed|[2603.09961](http://arxiv.org/abs/2603.09961)|**[link](https://xin-yu-gao.github.io/beacon)**|
-|**2026-03-10**|**MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems**|Unconfirmed|[2603.09909](http://arxiv.org/abs/2603.09909)|**[link](https://github.com/NUS-Project/MedMASLab/)**|
-|**2026-03-10**|**Stepping VLMs onto the Court: Benchmarking Spatial Intelligence in Sports**|Unconfirmed|[2603.09896](http://arxiv.org/abs/2603.09896)|null|
-|**2026-03-10**|**VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models**|Unconfirmed|[2603.09826](http://arxiv.org/abs/2603.09826)|**[link](https://github.com/MCG-NKU/nku-3d-vision}{repository)**|
-|**2026-03-11**|**Ego: Embedding-Guided Personalization of Vision-Language Models**|Unconfirmed|[2603.09771](http://arxiv.org/abs/2603.09771)|null|
-|**2026-03-10**|**X-GS: An Extensible Open Framework Unifying 3DGS Architectures with Downstream Multimodal Models**|Unconfirmed|[2603.09632](http://arxiv.org/abs/2603.09632)|**[link](https://github.com/yueen-ma/X-GS)**|
-|**2026-03-10**|**Speech-Omni-Lite: Portable Speech Interfaces for Vision-Language Models**|Unconfirmed|[2603.09627](http://arxiv.org/abs/2603.09627)|null|
-|**2026-03-10**|**More than the Sum: Panorama-Language Models for Adverse Omni-Scenes**|Unconfirmed|[2603.09573](http://arxiv.org/abs/2603.09573)|**[link](https://github.com/InSAI-Lab/PanoVQA)**|
-|**2026-03-10**|**GeoSolver: Scaling Test-Time Reasoning in Remote Sensing with Fine-Grained Process Supervision**|Unconfirmed|[2603.09551](http://arxiv.org/abs/2603.09551)|**[link](https://github.com/yourname/GeoSolver)**|
-|**2026-03-10**|**Towards Unified Multimodal Interleaved Generation via Group Relative Policy Optimization**|Unconfirmed|[2603.09538](http://arxiv.org/abs/2603.09538)|null|
-|**2026-03-10**|**Evolving Prompt Adaptation for Vision-Language Models**|Unconfirmed|[2603.09493](http://arxiv.org/abs/2603.09493)|null|
-|**2026-03-10**|**Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity**|Unconfirmed|[2603.09480](http://arxiv.org/abs/2603.09480)|**[link](https://github.com/ZhengyaoFang/PruneSID)**|
-|**2026-03-10**|**MORE-R1: Guiding LVLM for Multimodal Object-Entity Relation Extraction via Stepwise Reasoning with Reinforcement Learning**|Unconfirmed|[2603.09478](http://arxiv.org/abs/2603.09478)|null|
-|**2026-03-10**|**OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks**|Unconfirmed|[2603.09471](http://arxiv.org/abs/2603.09471)|null|
-|**2026-03-10**|**Open-World Motion Forecasting**|Unconfirmed|[2603.09420](http://arxiv.org/abs/2603.09420)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 63 / 128 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 63 / 129 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 

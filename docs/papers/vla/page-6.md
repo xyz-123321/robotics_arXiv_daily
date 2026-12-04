@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2460 篇 · 第 6 / 50 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2488 篇 · 第 6 / 50 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,34 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-21**|**NAT: Scaling Causal Neural Action Tokenizers Across Embodiments**|Unconfirmed|[2611.28873](https://arxiv.org/abs/2611.28873)|null|
+|**2026-11-21**|**KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics**|Unconfirmed|[2611.28871](https://arxiv.org/abs/2611.28871)|null|
+|**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|Unconfirmed|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
+|**2026-11-21**|**Spatially Grounded Latent Lookahead for Vision-Language-Action Models**|Unconfirmed|[2611.28839](https://arxiv.org/abs/2611.28839)|null|
+|**2026-11-21**|**DeRail: Escaping Trajectory Priors via Counterfactual Action Steering for Mid-Execution Instruction Switching**|Unconfirmed|[2611.28803](https://arxiv.org/abs/2611.28803)|null|
+|**2026-11-21**|**VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping**|Unconfirmed|[2611.28752](https://arxiv.org/abs/2611.28752)|null|
+|**2026-11-21**|**AsyncMixVLA: Runtime Asynchronous Robot Policy Switching for Adaptation to Dynamic Environments**|Unconfirmed|[2611.28585](https://arxiv.org/abs/2611.28585)|null|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Unconfirmed|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|Unconfirmed|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
+|**2026-11-20**|**Defending Vision-Language-Action Models against Transferable Attacks via Visual-Proprioceptive Consistency**|Unconfirmed|[2611.28346](https://arxiv.org/abs/2611.28346)|null|
+|**2026-11-20**|**Probing Invisible Actuation Shifts for Test-time Calibration of Visuomotor Policies**|Unconfirmed|[2611.28308](https://arxiv.org/abs/2611.28308)|null|
+|**2026-11-20**|**Intervention-Robust VLA: Diverse Demonstrations for Robot Deployment with Safety Filters**|Unconfirmed|[2611.28289](https://arxiv.org/abs/2611.28289)|null|
+|**2026-11-20**|**FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference**|Unconfirmed|[2611.28256](https://arxiv.org/abs/2611.28256)|null|
+|**2026-11-20**|**Efficient VLA Reinforcement Learning via Subchunk Rollouts in Latent World Models**|Unconfirmed|[2611.27645](https://arxiv.org/abs/2611.27645)|null|
+|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|Unconfirmed|[2611.27446](https://arxiv.org/abs/2611.27446)|**[link](https://deng-zian.github.io/GenPA-website/)**|
+|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Unconfirmed|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
+|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|Unconfirmed|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
+|**2026-11-20**|**Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies**|Unconfirmed|[2611.27171](https://arxiv.org/abs/2611.27171)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
+|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
+|**2026-11-20**|**FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models**|Unconfirmed|[2611.27011](https://arxiv.org/abs/2611.27011)|null|
+|**2026-11-20**|**RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics**|Unconfirmed|[2611.26969](https://arxiv.org/abs/2611.26969)|**[link](https://robodyna.github.io/robodyna/)**|
+|**2026-11-20**|**Analysis of Multi-Client Inference Techniques for Vision-Language-Action Models**|Unconfirmed|[2611.26944](https://arxiv.org/abs/2611.26944)|null|
+|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|Unconfirmed|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
+|**2026-11-19**|**FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing**|Unconfirmed|[2611.26744](https://arxiv.org/abs/2611.26744)|**[link](https://github.com/Jordanlllll/FORTH)**|
+|**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Unconfirmed|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
+|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|Unconfirmed|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
+|**2026-11-19**|**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**|Unconfirmed|[2611.26444](https://arxiv.org/abs/2611.26444)|null|
 |**2026-11-19**|**Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models**|Unconfirmed|[2611.26438](https://arxiv.org/abs/2611.26438)|null|
 |**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|Unconfirmed|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
 |**2026-11-19**|**TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action**|Unconfirmed|[2611.26405](https://arxiv.org/abs/2611.26405)|**[link](https://tacinno.github.io)**|
@@ -57,38 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation**|Unconfirmed|[2611.25105](https://arxiv.org/abs/2611.25105)|null|
 |**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|Unconfirmed|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
 |**2026-11-18**|**NereidVLA: Learning to Understand and Navigate the Underwater World**|Unconfirmed|[2611.24864](https://arxiv.org/abs/2611.24864)|null|
-|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|Unconfirmed|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
-|**2026-11-18**|**RoboMorpher: Scaling Robot Morphology Representations for Cross-Embodiment Action Prediction**|Unconfirmed|[2611.24816](https://arxiv.org/abs/2611.24816)|**[link](https://robomorpher.github.io/)**|
-|**2026-11-18**|**SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data**|Unconfirmed|[2611.24585](https://arxiv.org/abs/2611.24585)|**[link](https://li-yaping.github.io/SHAPE/)**|
-|**2026-11-18**|**RECLAIM: Robot-Vision-Informed Adversarial Patch Defense via Embodied Attention Feedback**|Unconfirmed|[2611.24494](https://arxiv.org/abs/2611.24494)|null|
-|**2026-11-18**|**Homeward: No Place Like the Training View**|Unconfirmed|[2611.24455](https://arxiv.org/abs/2611.24455)|null|
-|**2026-11-18**|**Towards Pose-Robust Few-Shot Vision-Language-Action Models**|Unconfirmed|[2611.24360](https://arxiv.org/abs/2611.24360)|**[link](https://peacelwh.github.io/WACO/)**|
-|**2026-11-18**|**Old Experience, New Lessons: Relabeling Autonomous Robot Rollouts in Interactive Imitation Learning**|Unconfirmed|[2611.24273](https://arxiv.org/abs/2611.24273)|null|
-|**2026-11-18**|**Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation**|Unconfirmed|[2611.24247](https://arxiv.org/abs/2611.24247)|null|
-|**2026-11-18**|**Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps**|Unconfirmed|[2611.24234](http://arxiv.org/abs/2611.24234)|null|
-|**2026-11-18**|**Adaptive Action Horizon Selection via Flow-Field Uncertainty**|Unconfirmed|[2611.24178](https://arxiv.org/abs/2611.24178)|null|
-|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Unconfirmed|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
-|**2026-11-18**|**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**|Unconfirmed|[2611.24077](https://arxiv.org/abs/2611.24077)|**[link](https://github.com/starsholic/AeroRSI)**|
-|**2026-11-18**|**Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?**|Unconfirmed|[2611.24076](https://arxiv.org/abs/2611.24076)|**[link](https://openreview.net/forum?id=b7wZqqQzON)**|
-|**2026-11-18**|**JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control**|Unconfirmed|[2611.24062](https://arxiv.org/abs/2611.24062)|null|
-|**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|Unconfirmed|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
-|**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|Unconfirmed|[2611.23961](https://arxiv.org/abs/2611.23961)|null|
-|**2026-11-18**|**GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation**|Unconfirmed|[2611.23926](https://arxiv.org/abs/2611.23926)|null|
-|**2026-11-18**|**RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models**|Unconfirmed|[2611.23843](https://arxiv.org/abs/2611.23843)|null|
-|**2026-11-18**|**ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models**|Unconfirmed|[2611.23714](https://arxiv.org/abs/2611.23714)|null|
-|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Unconfirmed|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
-|**2026-11-17**|**SPICE: Stochastic Policy for Interaction in Cluttered Environments**|Unconfirmed|[2611.23585](https://arxiv.org/abs/2611.23585)|null|
-|**2026-11-17**|**RageVLA: Augmentation-Trained Perception and Action for State-of-the-Art Robustness on LIBERO**|Unconfirmed|[2611.23517](https://arxiv.org/abs/2611.23517)|null|
-|**2026-11-17**|**BiCAT: Bimanual Coordination Action Tokenization**|Unconfirmed|[2611.23499](https://arxiv.org/abs/2611.23499)|null|
-|**2026-11-17**|**PAIR: Bringing Household Robots into the Smart Home**|Unconfirmed|[2611.23070](https://arxiv.org/abs/2611.23070)|null|
-|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Unconfirmed|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
-|**2026-11-17**|**VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**|Unconfirmed|[2611.22666](https://arxiv.org/abs/2611.22666)|null|
-|**2026-11-17**|**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**|Unconfirmed|[2611.22584](https://arxiv.org/abs/2611.22584)|null|
-|**2026-11-17**|**VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models**|Unconfirmed|[2611.22453](https://arxiv.org/abs/2611.22453)|null|
 
 </div>
 
-<p class="page-summary">共 2460 篇 · 第 6 / 50 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2488 篇 · 第 6 / 50 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

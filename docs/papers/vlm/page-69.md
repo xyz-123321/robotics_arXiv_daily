@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 69 / 128 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 69 / 129 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-70.html">70</a>
 <a href="./page-71.html">71</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-70.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-18**|**Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing**|Unconfirmed|[2602.16455](http://arxiv.org/abs/2602.16455)|null|
+|**2026-02-18**|**Designing Production-Scale OCR for India: Multilingual and Domain-Specific Systems**|Unconfirmed|[2602.16430](http://arxiv.org/abs/2602.16430)|null|
+|**2026-02-18**|**Peeking Ahead of the Field Study: Exploring VLM Personas as Support Tools for Embodied Studies in HCI**|Unconfirmed|[2602.16157](http://arxiv.org/abs/2602.16157)|null|
+|**2026-02-18**|**Evaluating Demographic Misrepresentation in Image-to-Image Portrait Editing**|Unconfirmed|[2602.16149](http://arxiv.org/abs/2602.16149)|null|
+|**2026-02-18**|**IRIS: Intent Resolution via Inference-time Saccades for Open-Ended VQA in Large Vision-Language Models**|Unconfirmed|[2602.16138](http://arxiv.org/abs/2602.16138)|null|
+|**2026-02-18**|**OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis**|Unconfirmed|[2602.16110](http://arxiv.org/abs/2602.16110)|**[link](https://github.com/ZJU4HealthCare/OmniCT)**|
+|**2026-02-17**|**MedProbCLIP: Probabilistic Adaptation of Vision-Language Foundation Model for Reliable Radiograph-Report Retrieval**|Unconfirmed|[2602.16019](http://arxiv.org/abs/2602.16019)|null|
+|**2026-02-17**|**BTReport: A Framework for Brain Tumor Radiology Report Generation with Clinically Relevant Features**|Unconfirmed|[2602.16006](http://arxiv.org/abs/2602.16006)|**[link](https://github.com/KurtLabUW/BTReport)**|
+|**2026-02-17**|**Can Vision-Language Models See Squares? Text-Recognition Mediates Spatial Reasoning Across Three Model Families**|Unconfirmed|[2602.15950](http://arxiv.org/abs/2602.15950)|null|
+|**2026-02-17**|**Visual Memory Injection Attacks for Multi-Turn Conversations**|Unconfirmed|[2602.15927](http://arxiv.org/abs/2602.15927)|**[link](https://github.com/chs20/visual-memory-injection)**|
+|**2026-02-17**|**Concept-Enhanced Multimodal RAG: Towards Interpretable and Accurate Radiology Report Generation**|Unconfirmed|[2602.15650](http://arxiv.org/abs/2602.15650)|null|
+|**2026-02-17**|**Req2Road: A GenAI Pipeline for SDV Test Artifact Generation and On-Vehicle Execution**|Unconfirmed|[2602.15591](http://arxiv.org/abs/2602.15591)|null|
+|**2026-02-17**|**VLM-DEWM: Dynamic External World Model for Verifiable and Resilient Vision-Language Planning in Manufacturing**|Unconfirmed|[2602.15549](http://arxiv.org/abs/2602.15549)|null|
+|**2026-02-17**|**Selective Perception for Robot: Task-Aware Attention in Multimodal VLA**|Unconfirmed|[2602.15543](http://arxiv.org/abs/2602.15543)|null|
+|**2026-02-17**|**Semantic-Guided 3D Gaussian Splatting for Transient Object Removal**|Unconfirmed|[2602.15516](http://arxiv.org/abs/2602.15516)|null|
+|**2026-02-17**|**On the Out-of-Distribution Generalization of Reasoning in Multimodal LLMs for Simple Visual Planning Tasks**|Unconfirmed|[2602.15460](http://arxiv.org/abs/2602.15460)|null|
 |**2026-02-17**|**ActionCodec: What Makes for Good Action Tokenizers**|Unconfirmed|[2602.15397](http://arxiv.org/abs/2602.15397)|null|
 |**2026-02-17**|**The Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems**|Unconfirmed|[2602.15382](http://arxiv.org/abs/2602.15382)|null|
 |**2026-02-17**|**GMAIL: Generative Modality Alignment for generated Image Learning**|Unconfirmed|[2602.15368](http://arxiv.org/abs/2602.15368)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-13**|**Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control**|Unconfirmed|[2602.13193](http://arxiv.org/abs/2602.13193)|null|
 |**2026-02-13**|**Implicit-Scale 3D Reconstruction for Multi-Food Volume Estimation from Monocular Images**|Unconfirmed|[2602.13041](http://arxiv.org/abs/2602.13041)|**[link](https://www.kaggle.com/competitions/3d-reconstruction-from-monocular-multi-food-images/data)**|
 |**2026-02-13**|**Training-Free Acceleration for Document Parsing Vision-Language Model with Hierarchical Speculative Decoding**|Unconfirmed|[2602.12957](http://arxiv.org/abs/2602.12957)|**[link](https://github.com/whlscut/HSD)**|
-|**2026-02-13**|**HoRAMA: Holistic Reconstruction with Automated Material Assignment for Ray Tracing using NYURay**|Unconfirmed|[2602.12942](http://arxiv.org/abs/2602.12942)|null|
-|**2026-02-13**|**RoadscapesQA: A Multitask, Multimodal Dataset for Visual Question Answering on Indian Roads**|Unconfirmed|[2602.12877](http://arxiv.org/abs/2602.12877)|null|
-|**2026-02-13**|**Thinking Like a Radiologist: A Dataset for Anatomy-Guided Interleaved Vision Language Reasoning in Chest X-ray Interpretation**|Unconfirmed|[2602.12843](http://arxiv.org/abs/2602.12843)|null|
-|**2026-02-13**|**X-SYS: A Reference Architecture for Interactive Explanation Systems**|Unconfirmed|[2602.12748](http://arxiv.org/abs/2602.12748)|null|
-|**2026-02-13**|**SignScene: Visual Sign Grounding for Mapless Navigation**|Unconfirmed|[2602.12686](http://arxiv.org/abs/2602.12686)|null|
-|**2026-02-13**|**IndicFairFace: Balanced Indian Face Dataset for Auditing and Mitigating Geographical Bias in Vision-Language Models**|Unconfirmed|[2602.12659](http://arxiv.org/abs/2602.12659)|null|
-|**2026-02-13**|**PISHYAR: A Socially Intelligent Smart Cane for Indoor Social Navigation and Multimodal Human-Robot Interaction for Visually Impaired People**|Unconfirmed|[2602.12597](http://arxiv.org/abs/2602.12597)|null|
-|**2026-02-13**|**On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs**|Unconfirmed|[2602.12506](http://arxiv.org/abs/2602.12506)|null|
-|**2026-02-13**|**Layer-Specific Fine-Tuning for Improved Negation Handling in Medical Vision-Language Models**|Unconfirmed|[2602.12498](http://arxiv.org/abs/2602.12498)|**[link](https://github.com/healthylaife/NAST)**|
-|**2026-02-12**|**Self-Refining Vision Language Model for Robotic Failure Detection and Reasoning**|Unconfirmed|[2602.12405](http://arxiv.org/abs/2602.12405)|null|
-|**2026-02-12**|**What does RL improve for Visual Reasoning? A Frankenstein-Style Analysis**|Unconfirmed|[2602.12395](http://arxiv.org/abs/2602.12395)|null|
-|**2026-02-12**|**Synthetic Image Detection with CLIP: Understanding and Assessing Predictive Cues**|Unconfirmed|[2602.12381](http://arxiv.org/abs/2602.12381)|null|
-|**2026-02-12**|**ForeAct: Steering Your VLA with Efficient Visual Foresight Planning**|Unconfirmed|[2602.12322](http://arxiv.org/abs/2602.12322)|null|
-|**2026-02-12**|**LatentAM: Real-Time, Large-Scale Latent Gaussian Attention Mapping via Online Dictionary Learning**|Unconfirmed|[2602.12314](http://arxiv.org/abs/2602.12314)|**[link](https://github.com/UMich-SSI-Lab/latentam)**|
-|**2026-02-12**|**Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment**|Unconfirmed|[2602.12281](http://arxiv.org/abs/2602.12281)|null|
-|**2026-02-12**|**ExStrucTiny: A Benchmark for Schema-Variable Structured Information Extraction from Document Images**|Unconfirmed|[2602.12203](http://arxiv.org/abs/2602.12203)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 69 / 128 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 69 / 129 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-70.html">70</a>
 <a href="./page-71.html">71</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-70.html" rel="next">下一页</a>
 </nav>
 

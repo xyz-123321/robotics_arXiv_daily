@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 747 篇 · 第 3 / 15 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -25,7 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +33,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-10**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Unconfirmed|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
+|**2026-11-12**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|Unconfirmed|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-10**|**DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight**|Unconfirmed|[2611.11166](http://arxiv.org/abs/2611.11166)|null|
+|**2026-11-07**|**BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands**|Unconfirmed|[2611.10967](http://arxiv.org/abs/2611.10967)|null|
+|**2026-11-07**|**Which Taxels, Not How Many: Tactile Sensor Placement for Dexterous Policies**|Unconfirmed|[2611.10647](http://arxiv.org/abs/2611.10647)|null|
+|**2026-11-07**|**Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation**|Unconfirmed|[2611.10490](http://arxiv.org/abs/2611.10490)|null|
+|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Unconfirmed|[2611.10410](http://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
 |**2026-11-07**|**GUARD: Anomaly-Informed Q-Steering for Generative Robot Policies in Dexterous Manipulation**|Unconfirmed|[2611.10343](http://arxiv.org/abs/2611.10343)|null|
 |**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|Unconfirmed|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
 |**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|Unconfirmed|[2611.08458](http://arxiv.org/abs/2611.08458)|null|
@@ -76,17 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-21**|**Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives**|Unconfirmed|[2610.30438](http://arxiv.org/abs/2610.30438)|**[link](https://www.annualreviews.org)**|
 |**2026-10-21**|**PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits**|Unconfirmed|[2610.29030](http://arxiv.org/abs/2610.29030)|**[link](https://lnkd.in/p/er-NRfMn)**|
 |**2026-10-20**|**COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation**|Unconfirmed|[2610.28948](http://arxiv.org/abs/2610.28948)|**[link](https://cowboy-manip.com)**|
-|**2026-10-20**|**T-WLA: Bridging Slow Vision and Fast Touch**|Unconfirmed|[2610.28814](http://arxiv.org/abs/2610.28814)|null|
-|**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Unconfirmed|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
-|**2026-10-20**|**Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data**|Unconfirmed|[2610.27995](http://arxiv.org/abs/2610.27995)|null|
-|**2026-10-20**|**Frontier LLMs Enter the World of Robotics: A Cross-Model Evaluation on RoboColiseum**|Unconfirmed|[2610.27865](http://arxiv.org/abs/2610.27865)|null|
-|**2026-10-20**|**RoboJudge: Multimodal Language Models as Judges for Embodied Video Generation**|Unconfirmed|[2610.27782](http://arxiv.org/abs/2610.27782)|**[link](https://spherelab.ai/RoboJudge)**|
-|**2026-10-19**|**EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation**|Unconfirmed|[2610.27242](http://arxiv.org/abs/2610.27242)|null|
-|**2026-10-21**|**Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation**|Unconfirmed|[2610.26854](http://arxiv.org/abs/2610.26854)|null|
 
 </div>
 
-<p class="page-summary">共 747 篇 · 第 3 / 15 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 754 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -96,7 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-15.html">15</a>
+<a href="./page-16.html">16</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 

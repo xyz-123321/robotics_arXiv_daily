@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 95 / 128 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 95 / 129 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-94.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-96.html">96</a>
 <a href="./page-97.html">97</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-96.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-17**|**BiomedXPro: Prompt Optimization for Explainable Diagnosis with Biomedical Vision Language Models**|Unconfirmed|[2510.15866](http://arxiv.org/abs/2510.15866)|null|
+|**2025-10-17**|**Neuro-Symbolic Spatial Reasoning in Segmentation**|Unconfirmed|[2510.15841](http://arxiv.org/abs/2510.15841)|null|
+|**2025-10-17**|**Learning to Detect Unknown Jailbreak Attacks in Large Vision-Language Models**|Unconfirmed|[2510.15430](http://arxiv.org/abs/2510.15430)|null|
+|**2025-10-17**|**Fine-Tuning MedGemma for Clinical Captioning to Enhance Multimodal RAG over Malaysia CPGs**|Unconfirmed|[2510.15418](http://arxiv.org/abs/2510.15418)|null|
+|**2025-10-17**|**Infinity Parser: Layout Aware Reinforcement Learning for Scanned Document Parsing**|Unconfirmed|[2510.15349](http://arxiv.org/abs/2510.15349)|null|
+|**2025-10-16**|**From Pixels to Words -- Towards Native Vision-Language Primitives at Scale**|Unconfirmed|[2510.14979](http://arxiv.org/abs/2510.14979)|**[link](https://github.com/EvolvingLMMs-Lab/NEO)**|
+|**2025-10-16**|**Learning an Image Editing Model without Image Editing Pairs**|Unconfirmed|[2510.14978](http://arxiv.org/abs/2510.14978)|**[link](https://nupurkmr9.github.io/npedit/)**|
+|**2025-10-16**|**RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks**|Unconfirmed|[2510.14968](http://arxiv.org/abs/2510.14968)|null|
+|**2025-10-16**|**RoboGPT-R1: Enhancing Robot Planning with Reinforcement Learning**|Unconfirmed|[2510.14828](http://arxiv.org/abs/2510.14828)|null|
+|**2025-10-16**|**CoT-PL: Visual Chain-of-Thought Reasoning Meets Pseudo-Labeling for Open-Vocabulary Object Detection**|Unconfirmed|[2510.14792](http://arxiv.org/abs/2510.14792)|**[link](https://github.com/hchoi256/mspl)**|
+|**2025-10-16**|**Free-Grained Hierarchical Recognition**|Unconfirmed|[2510.14737](http://arxiv.org/abs/2510.14737)|null|
+|**2025-10-16**|**Efficient Video Sampling: Pruning Temporally Redundant Tokens for Faster VLM Inference**|Unconfirmed|[2510.14624](http://arxiv.org/abs/2510.14624)|null|
+|**2025-10-16**|**Talking Points: Describing and Localizing Pixels**|Unconfirmed|[2510.14583](http://arxiv.org/abs/2510.14583)|**[link](https://github.com/matanr/Talking_Points)**|
+|**2025-10-16**|**Exploring Cross-Modal Flows for Few-Shot Learning**|Unconfirmed|[2510.14543](http://arxiv.org/abs/2510.14543)|null|
+|**2025-10-17**|**PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model**|Unconfirmed|[2510.14528](http://arxiv.org/abs/2510.14528)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
+|**2025-10-16**|**Noise Projection: Closing the Prompt-Agnostic Gap Behind Text-to-Image Misalignment in Diffusion Models**|Unconfirmed|[2510.14526](http://arxiv.org/abs/2510.14526)|null|
 |**2025-10-16**|**Hi-Agent: Hierarchical Vision-Language Agents for Mobile Device Control**|Unconfirmed|[2510.14388](http://arxiv.org/abs/2510.14388)|null|
 |**2025-10-16**|**Watermarking for Factuality: Guiding Vision-Language Models Toward Truth via Tri-layer Contrastive Decoding**|Unconfirmed|[2510.14304](http://arxiv.org/abs/2510.14304)|**[link](https://github.com/KR-0822/TCD)**|
 |**2025-10-15**|**Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models**|Unconfirmed|[2510.13993](http://arxiv.org/abs/2510.13993)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**Learning Dynamics of VLM Finetuning**|Unconfirmed|[2510.11978](http://arxiv.org/abs/2510.11978)|null|
 |**2025-10-13**|**Evaluating Open-Source Vision-Language Models for Multimodal Sarcasm Detection**|Unconfirmed|[2510.11852](http://arxiv.org/abs/2510.11852)|**[link](https://icdmw25mmai.github.io/)**|
 |**2025-10-13**|**Data or Language Supervision: What Makes CLIP Better than DINO?**|Unconfirmed|[2510.11835](http://arxiv.org/abs/2510.11835)|null|
-|**2025-10-13**|**CodePlot-CoT: Mathematical Visual Reasoning by Thinking with Code-Driven Images**|Unconfirmed|[2510.11718](http://arxiv.org/abs/2510.11718)|**[link](https://github.com/HKU-MMLab/Math-VR-CodePlot-CoT)**|
-|**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|Unconfirmed|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
-|**2025-10-13**|**EvoCAD: Evolutionary CAD Code Generation with Vision Language Models**|Unconfirmed|[2510.11631](http://arxiv.org/abs/2510.11631)|null|
-|**2025-10-13**|**mmWalk: Towards Multi-modal Multi-view Walking Assistance**|Unconfirmed|[2510.11520](http://arxiv.org/abs/2510.11520)|**[link](https://github.com/KediYing/mmWalk)**|
-|**2025-10-13**|**Coupled Degradation Modeling and Fusion: A VLM-Guided Degradation-Coupled Network for Degradation-Aware Infrared and Visible Image Fusion**|Unconfirmed|[2510.11456](http://arxiv.org/abs/2510.11456)|**[link](https://github.com/Lmmh058/VGDCFusion)**|
-|**2025-10-13**|**Template-Based Text-to-Image Alignment for Language Accessibility: A Study on Visualizing Text Simplifications**|Unconfirmed|[2510.11314](http://arxiv.org/abs/2510.11314)|null|
-|**2025-10-13**|**When Does Supervised Training Pay Off? The Hidden Economics of Object Detection in the Era of Vision-Language Models**|Unconfirmed|[2510.11302](http://arxiv.org/abs/2510.11302)|null|
-|**2025-10-13**|**$Δ\mathrm{Energy}$ : Optimizing Energy Change During Vision-Language Alignment Improves both OOD Detection and OOD Generalization**|Unconfirmed|[2510.11296](http://arxiv.org/abs/2510.11296)|null|
-|**2025-10-13**|**Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering**|Unconfirmed|[2510.11295](http://arxiv.org/abs/2510.11295)|null|
-|**2025-10-13**|**Evaluating Reasoning Faithfulness in Medical Vision-Language Models using Multimodal Perturbations**|Unconfirmed|[2510.11196](http://arxiv.org/abs/2510.11196)|null|
-|**2025-10-13**|**BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models**|Unconfirmed|[2510.11178](http://arxiv.org/abs/2510.11178)|**[link](https://github.com/Social-AI-Studio/BLEnD-Vis)**|
-|**2025-10-13**|**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**|Unconfirmed|[2510.11027](http://arxiv.org/abs/2510.11027)|null|
-|**2025-10-13**|**GeoVLMath: Enhancing Geometry Reasoning in Vision-Language Models via Cross-Modal Reward for Auxiliary Line Creation**|Unconfirmed|[2510.11020](http://arxiv.org/abs/2510.11020)|null|
-|**2025-10-13**|**COCO-Tree: Compositional Hierarchical Concept Trees for Enhanced Reasoning in Vision Language Models**|Unconfirmed|[2510.11012](http://arxiv.org/abs/2510.11012)|null|
-|**2025-10-13**|**Catch-Only-One: Non-Transferable Examples for Model-Specific Authorization**|Unconfirmed|[2510.10982](http://arxiv.org/abs/2510.10982)|null|
-|**2025-10-13**|**Chart-RVR: Reinforcement Learning with Verifiable Rewards for Explainable Chart Reasoning**|Unconfirmed|[2510.10973](http://arxiv.org/abs/2510.10973)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 95 / 128 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 95 / 129 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-94.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-96.html">96</a>
 <a href="./page-97.html">97</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-96.html" rel="next">下一页</a>
 </nav>
 

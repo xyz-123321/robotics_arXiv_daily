@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 909 篇 · 第 15 / 19 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 15 / 19 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-07**|**A Co-Design Framework for Energy-Aware Monoped Jumping with Detailed Actuator Modeling**|Unconfirmed|[2510.05923](http://arxiv.org/abs/2510.05923)|null|
+|**2025-10-06**|**Walking, Rolling, and Beyond: First-Principles and RL Locomotion on a TARS-Inspired Robot**|Unconfirmed|[2510.05001](http://arxiv.org/abs/2510.05001)|null|
+|**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|Unconfirmed|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
+|**2025-10-03**|**LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy**|Unconfirmed|[2510.03529](http://arxiv.org/abs/2510.03529)|null|
+|**2025-10-03**|**Embracing Evolution: A Call for Body-Control Co-Design in Embodied Humanoid Robot**|Unconfirmed|[2510.03081](http://arxiv.org/abs/2510.03081)|null|
+|**2025-10-03**|**HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton**|Unconfirmed|[2510.03022](http://arxiv.org/abs/2510.03022)|null|
+|**2025-10-02**|**Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking**|Unconfirmed|[2510.02252](http://arxiv.org/abs/2510.02252)|**[link](https://github.com/YanjieZe/GMR)**|
+|**2025-10-02**|**Stand Up, NAO! Increasing the Reliability of Stand-Up Motions Through Error Compensation in Position Control**|Unconfirmed|[2510.02129](http://arxiv.org/abs/2510.02129)|null|
+|**2025-10-02**|**Like Playing a Video Game: Spatial-Temporal Optimization of Foot Trajectories for Controlled Football Kicking in Bipedal Robots**|Unconfirmed|[2510.01843](http://arxiv.org/abs/2510.01843)|null|
+|**2025-09-30**|**Learning Human Reaching Optimality Principles from Minimal Observation Inverse Reinforcement Learning**|Unconfirmed|[2510.00329](http://arxiv.org/abs/2510.00329)|null|
+|**2025-10-08**|**OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction**|Unconfirmed|[2509.26633](http://arxiv.org/abs/2509.26633)|**[link](https://omniretarget.github.io)**|
+|**2025-09-30**|**ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm**|Unconfirmed|[2509.26236](http://arxiv.org/abs/2509.26236)|null|
 |**2025-09-30**|**Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance**|Unconfirmed|[2509.26082](http://arxiv.org/abs/2509.26082)|null|
 |**2025-10-06**|**CoTaP: Compliant Task Pipeline and Reinforcement Learning of Its Controller with Compliance Modulation**|Unconfirmed|[2509.25443](http://arxiv.org/abs/2509.25443)|null|
 |**2025-09-29**|**Stabilizing Humanoid Robot Trajectory Generation via Physics-Informed Learning and Control-Informed Steering**|Unconfirmed|[2509.24697](http://arxiv.org/abs/2509.24697)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-08**|**Hierarchical Reduced-Order Model Predictive Control for Robust Locomotion on Humanoid Robots**|Unconfirmed|[2509.04722](http://arxiv.org/abs/2509.04722)|null|
 |**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
 |**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
-|**2025-09-04**|**HITTER: A HumanoId Table TEnnis Robot via Hierarchical Planning and Learning**|Unconfirmed|[2508.21043](http://arxiv.org/abs/2508.21043)|null|
-|**2025-09-16**|**Traversing the Narrow Path: A Two-Stage Reinforcement Learning Framework for Humanoid Beam Walking**|Unconfirmed|[2508.20661](http://arxiv.org/abs/2508.20661)|**[link](https://huangtc233.github.io/Traversing-the-Narrow-Path/)**|
-|**2025-08-26**|**HuBE: Cross-Embodiment Human-like Behavior Execution for Humanoid Robots**|Unconfirmed|[2508.19002](http://arxiv.org/abs/2508.19002)|null|
-|**2025-08-21**|**PriorFormer: A Transformer for Real-time Monocular 3D Human Pose Estimation with Versatile Geometric Priors**|Unconfirmed|[2508.18238](http://arxiv.org/abs/2508.18238)|null|
-|**2025-09-01**|**SoK: Cybersecurity Assessment of Humanoid Ecosystem**|Unconfirmed|[2508.17481](http://arxiv.org/abs/2508.17481)|null|
-|**2025-08-20**|**LookOut: Real-World Humanoid Egocentric Navigation**|Unconfirmed|[2508.14466](http://arxiv.org/abs/2508.14466)|null|
-|**2025-08-18**|**Scaling Whole-body Multi-contact Manipulation with Contact Optimization**|Unconfirmed|[2508.12980](http://arxiv.org/abs/2508.12980)|null|
-|**2025-08-18**|**Foundation Model for Skeleton-Based Human Action Understanding**|Unconfirmed|[2508.12586](http://arxiv.org/abs/2508.12586)|**[link](https://github.com/wengwanjiang/FoundSkelModel)**|
-|**2025-08-27**|**Robot Trains Robot: Automatic Real-World Policy Adaptation and Learning for Humanoids**|Unconfirmed|[2508.12252](http://arxiv.org/abs/2508.12252)|null|
-|**2025-08-17**|**Humanoid Motion Scripting with Postural Synergies**|Unconfirmed|[2508.12184](http://arxiv.org/abs/2508.12184)|null|
-|**2025-08-16**|**Contact-Rich and Deformable Foot Modeling for Locomotion Control of the Human Musculoskeletal System**|Unconfirmed|[2508.11885](http://arxiv.org/abs/2508.11885)|null|
-|**2025-08-16**|**From Screen to Stage: Kid Cosmo, A Life-Like, Torque-Controlled Humanoid for Entertainment Robotics**|Unconfirmed|[2508.11884](http://arxiv.org/abs/2508.11884)|null|
 
 </div>
 
-<p class="page-summary">共 909 篇 · 第 15 / 19 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 15 / 19 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

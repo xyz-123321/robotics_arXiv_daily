@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 36 / 128 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-37.html">37</a>
 <a href="./page-38.html">38</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-37.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
+|**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
+|**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
+|**2026-07-12**|**Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models**|Unconfirmed|[2607.10640](http://arxiv.org/abs/2607.10640)|**[link](https://github.com/Lzy-dot/SpecFlow)**|
+|**2026-07-10**|**Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models**|Unconfirmed|[2607.09654](http://arxiv.org/abs/2607.09654)|null|
+|**2026-07-10**|**TCLA: Training-Free Class-wise Logit Adaptation for Medical Vision-Language Models**|Unconfirmed|[2607.09562](http://arxiv.org/abs/2607.09562)|null|
+|**2026-07-10**|**The Count Is There, but Misaligned: Understanding and Correcting Counting Failures in VLMs**|Unconfirmed|[2607.09544](http://arxiv.org/abs/2607.09544)|null|
+|**2026-07-10**|**Seeing is Free, Speaking is Not: Uncovering the True Energy Bottleneck in Edge VLM Inference**|Unconfirmed|[2607.09520](http://arxiv.org/abs/2607.09520)|**[link](https://github.com/Junfei-Z/seeing-is-free)**|
+|**2026-07-10**|**Robustifying Vision-Language Models via Test-Time Prompt Adaptation**|Unconfirmed|[2607.09450](http://arxiv.org/abs/2607.09450)|null|
+|**2026-07-10**|**Parameter-Efficient Vision-Language Adaptation with Continuous Metadata Conditioning for Animal Re-Identification**|Unconfirmed|[2607.09443](http://arxiv.org/abs/2607.09443)|**[link](https://github.com/AnilOsmanTur/MetaPrompt-ReID)**|
+|**2026-07-10**|**Test-Time Scaling for Small VLMs on Multilingual Visual MCQ**|Unconfirmed|[2607.09438](http://arxiv.org/abs/2607.09438)|null|
+|**2026-07-10**|**AnythingReality: Robust Online Gaussian Splatting SLAM for Open-Vocabulary VR Scene Exploration**|Unconfirmed|[2607.09260](http://arxiv.org/abs/2607.09260)|null|
+|**2026-07-10**|**Integrating Large Language Models and Graph Convolutional Networks for Semi-Supervised Image Classification**|Unconfirmed|[2607.09104](http://arxiv.org/abs/2607.09104)|null|
+|**2026-07-10**|**Learning More from Less: Reinforcement Learning from Hindsight**|Unconfirmed|[2607.09042](http://arxiv.org/abs/2607.09042)|null|
+|**2026-07-10**|**MOSAIC: Adaptive Inter-layer Composition for Efficient Heterogeneous Vision-Language Models**|Unconfirmed|[2607.09029](http://arxiv.org/abs/2607.09029)|null|
+|**2026-07-10**|**C-GAP: Class-Aware and Online Prompting Improves Vision-Language Models on Imbalanced Classes**|Unconfirmed|[2607.09008](http://arxiv.org/abs/2607.09008)|null|
 |**2026-07-09**|**TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning**|Unconfirmed|[2607.08940](http://arxiv.org/abs/2607.08940)|**[link](https://github.com/tianyi-lab/TSRouter)**|
 |**2026-07-09**|**Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models**|Unconfirmed|[2607.08891](http://arxiv.org/abs/2607.08891)|**[link](https://github.com/AdityaJoglekar/Ortho2CAD)**|
 |**2026-07-09**|**Prompt-Driven Exploration**|Unconfirmed|[2607.08837](http://arxiv.org/abs/2607.08837)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-07**|**UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation**|Unconfirmed|[2607.06306](http://arxiv.org/abs/2607.06306)|null|
 |**2026-07-07**|**Exploring Image-Text Alignment for Radio Galaxy Morphologies**|Unconfirmed|[2607.06305](http://arxiv.org/abs/2607.06305)|null|
 |**2026-07-07**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Unconfirmed|[2607.06256](http://arxiv.org/abs/2607.06256)|null|
-|**2026-07-07**|**VendorBench-100: A Unified Cross-Paradigm Benchmark for Deepfake Image Detection**|Unconfirmed|[2607.06254](http://arxiv.org/abs/2607.06254)|**[link](https://github.com/sharayu-20/vendorbench-100)**|
-|**2026-07-07**|**Pluralis v0.1: Towards a Multicultural, Multimodal, Multilingual Benchmark for AI Risk and Reliability**|Unconfirmed|[2607.06196](http://arxiv.org/abs/2607.06196)|null|
-|**2026-07-07**|**Calf-Integrated Arms for Bimanual Quadruped Loco-Manipulation**|Unconfirmed|[2607.06186](http://arxiv.org/abs/2607.06186)|null|
-|**2026-07-07**|**Structured-Condensed Prompt Tuning in Vision-Language Models for Fine-grained Image Recognition**|Unconfirmed|[2607.06185](http://arxiv.org/abs/2607.06185)|null|
-|**2026-07-07**|**EAGOR: Embodied Reasoning in Omni-direction**|Unconfirmed|[2607.06165](http://arxiv.org/abs/2607.06165)|null|
-|**2026-07-07**|**DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control**|Unconfirmed|[2607.05883](http://arxiv.org/abs/2607.05883)|null|
-|**2026-07-07**|**AVA-VLM: Adaptive Visual Attention-Vision Language Model for In-the-Wild Construction Site Monitoring**|Unconfirmed|[2607.05859](http://arxiv.org/abs/2607.05859)|null|
-|**2026-07-07**|**SAMPLe: SAM-based Optimizer for Prompt Learning in VLMs**|Unconfirmed|[2607.05727](http://arxiv.org/abs/2607.05727)|null|
-|**2026-07-07**|**Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding**|Unconfirmed|[2607.05722](http://arxiv.org/abs/2607.05722)|null|
-|**2026-07-06**|**Cross-Contextual Vision-Language Adaptation with LoRA for Personalized Severe Adverse Event Detection in Clinical Wound Monitoring**|Unconfirmed|[2607.05625](http://arxiv.org/abs/2607.05625)|null|
-|**2026-07-06**|**Foundation Models for Automatic CAD Generation**|Unconfirmed|[2607.05573](http://arxiv.org/abs/2607.05573)|null|
-|**2026-07-06**|**Harnessing Generative Image Models for Training-Free Primitive Shape Abstraction**|Unconfirmed|[2607.05568](http://arxiv.org/abs/2607.05568)|null|
-|**2026-07-06**|**Beyond Isolated Objects: Relationship-aware Open Vocabulary Scene Understanding via 3D Scene Graph Analysis**|Unconfirmed|[2607.05348](http://arxiv.org/abs/2607.05348)|**[link](https://cxavireh.github.io/relgraphov-projectpage)**|
-|**2026-07-06**|**Evaluating and Understanding Model Editing for Medical Vision Language Models**|Unconfirmed|[2607.05310](http://arxiv.org/abs/2607.05310)|**[link](https://github.com/BioMed-AI-Lab-U-Michgan/M3Bench)**|
-|**2026-07-06**|**Is the Geometry Doing the Work? An Operating-Point Audit of Hierarchy in Hyperbolic Vision-Language Models**|Unconfirmed|[2607.05268](http://arxiv.org/abs/2607.05268)|**[link](https://openreview.net/forum?id=Rj5ewBz62j)**|
-|**2026-07-06**|**SteelBench: Evaluating Vision-Language Models in Real-World Industrial Environments**|Unconfirmed|[2607.05264](http://arxiv.org/abs/2607.05264)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 36 / 128 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-37.html">37</a>
 <a href="./page-38.html">38</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-37.html" rel="next">下一页</a>
 </nav>
 

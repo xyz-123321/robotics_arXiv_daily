@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 417 篇 · 第 9 / 9 页 · 显示 401–417 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 9 / 9 页 · 显示 401–438 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -30,6 +30,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-29**|**Cheap Retrieval and Observation Credit Assignment from One Quantity: The Value of Information**|Unconfirmed|[2610.40030](https://arxiv.org/abs/2610.40030)|**[link](https://corl2026-memory.github.io/)**|
+|**2026-10-29**|**Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids**|Unconfirmed|[2610.40003](https://arxiv.org/abs/2610.40003)|null|
+|**2026-10-29**|**Event2Reward: Learning Robotic Rewards from Progress Relations**|Unconfirmed|[2610.39212](https://arxiv.org/abs/2610.39212)|null|
+|**2026-10-28**|**Robotic Data Inoculation**|Unconfirmed|[2610.39054](https://arxiv.org/abs/2610.39054)|null|
+|**2026-10-28**|**Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models**|Unconfirmed|[2610.38661](https://arxiv.org/abs/2610.38661)|**[link](https://github.com/jiuyixu25/QbD-VLA}{)**|
+|**2026-10-28**|**Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation**|Unconfirmed|[2610.38657](https://arxiv.org/abs/2610.38657)|null|
+|**2026-10-28**|**Force-Driven Hook Disassembly via Constraint-Aware Object-Centric Reinforcement Learning**|Unconfirmed|[2610.38513](https://arxiv.org/abs/2610.38513)|null|
+|**2026-10-28**|**ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation**|Unconfirmed|[2610.38388](https://arxiv.org/abs/2610.38388)|**[link](https://agentic-quad-elevate.github.io/public/)**|
+|**2026-10-28**|**CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization**|Unconfirmed|[2610.38357](https://arxiv.org/abs/2610.38357)|null|
+|**2026-10-28**|**Recursive Self-Improvement in Physical AI: Mechanisms, Evidence, and Evaluation**|Unconfirmed|[2610.38266](https://arxiv.org/abs/2610.38266)|**[link](https://github.com/nkd-lkz/physical-ai-rsi-survey)**|
+|**2026-10-28**|**MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment**|Unconfirmed|[2610.38248](https://arxiv.org/abs/2610.38248)|null|
+|**2026-10-27**|**Learning from Relative Action Credit for Escaping Local Minima**|Unconfirmed|[2610.38034](https://arxiv.org/abs/2610.38034)|null|
+|**2026-10-27**|**GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning**|Unconfirmed|[2610.37926](https://arxiv.org/abs/2610.37926)|**[link](https://github.com/DoganUrgun/GARDEN)**|
+|**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|Unconfirmed|[2610.37865](https://arxiv.org/abs/2610.37865)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|Unconfirmed|[2610.37666](https://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
+|**2026-10-27**|**When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies**|Unconfirmed|[2610.37547](https://arxiv.org/abs/2610.37547)|null|
+|**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|Unconfirmed|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
+|**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|Unconfirmed|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
+|**2026-10-27**|**Autonomous fixed-wing interception using reinforcement learning**|Unconfirmed|[2610.37470](https://arxiv.org/abs/2610.37470)|null|
+|**2026-10-27**|**Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction**|Unconfirmed|[2610.37441](https://arxiv.org/abs/2610.37441)|null|
+|**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|Unconfirmed|[2610.37378](https://arxiv.org/abs/2610.37378)|null|
 |**2026-10-27**|**Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration**|Unconfirmed|[2610.37203](https://arxiv.org/abs/2610.37203)|null|
 |**2026-10-27**|**Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision**|Unconfirmed|[2610.36968](https://arxiv.org/abs/2610.36968)|null|
 |**2026-10-27**|**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**|Unconfirmed|[2610.36791](https://arxiv.org/abs/2610.36791)|**[link](https://github.com/alibaba-damo-academy/RynnWorld-Latent)**|
@@ -50,7 +71,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 417 篇 · 第 9 / 9 页 · 显示 401–417 篇 · 每页 50 篇</p>
+<p class="page-summary">共 438 篇 · 第 9 / 9 页 · 显示 401–438 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

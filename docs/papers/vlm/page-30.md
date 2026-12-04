@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 30 / 128 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 30 / 129 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-05**|**Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection**|Unconfirmed|[2608.04935](http://arxiv.org/abs/2608.04935)|null|
+|**2026-08-05**|**Evaluating the Diagnostic Robustness of Vision-Language Models Under Visual and Textual Perturbations**|Unconfirmed|[2608.04885](http://arxiv.org/abs/2608.04885)|null|
+|**2026-08-05**|**On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing**|Unconfirmed|[2608.04791](http://arxiv.org/abs/2608.04791)|null|
+|**2026-08-05**|**Explicit Language Memory for Long-Horizon Planning in Vision-Language-Action Models**|Unconfirmed|[2608.04765](http://arxiv.org/abs/2608.04765)|null|
+|**2026-08-05**|**HiSC: Hierarchical Spatial Clustering Token Compression for Efficient 3D Scene Understanding**|Unconfirmed|[2608.04610](http://arxiv.org/abs/2608.04610)|**[link](https://github.com/elecreak/HiSC)**|
+|**2026-08-05**|**COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation**|Unconfirmed|[2608.04604](http://arxiv.org/abs/2608.04604)|null|
+|**2026-08-05**|**PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning**|Unconfirmed|[2608.04575](http://arxiv.org/abs/2608.04575)|**[link](https://physmind.github.io/)**|
+|**2026-08-05**|**Representing Visual Evidence for Item Difficulty Prediction: Visual Textualization and Image-Native Modeling**|Unconfirmed|[2608.04554](http://arxiv.org/abs/2608.04554)|null|
+|**2026-08-05**|**GUARD: Grounding Uncertainty and Ablation-Based Risk Detection for Diffusion-Based VLAs**|Unconfirmed|[2608.04510](http://arxiv.org/abs/2608.04510)|null|
+|**2026-08-05**|**CARGO-VL: Counterfactual Arbitration with Risk-Constrained Group Optimization for Vision-Language Models**|Unconfirmed|[2608.04509](http://arxiv.org/abs/2608.04509)|null|
+|**2026-08-05**|**GeoReward: Mitigating Contextual Variable Overestimation in Vision-Language Models for Cross-Market Preference Prediction**|Unconfirmed|[2608.04504](http://arxiv.org/abs/2608.04504)|null|
+|**2026-08-05**|**DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models**|Unconfirmed|[2608.04496](http://arxiv.org/abs/2608.04496)|**[link](https://github.com/Zhong-Chenchen/DIVE.git)**|
+|**2026-08-05**|**Not All Redundant Tokens Are Alike: Analyzing Visual Token Pruning through Token Roles**|Unconfirmed|[2608.04483](http://arxiv.org/abs/2608.04483)|**[link](https://github.com/jaykim9870/Not_All_Redundant_Tokens_Are_Alike)**|
+|**2026-08-05**|**REZE: Recognition-Based Zero-Shot Extraction for Video Temporal Grounding**|Unconfirmed|[2608.04480](http://arxiv.org/abs/2608.04480)|null|
+|**2026-08-05**|**Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models**|Unconfirmed|[2608.04454](http://arxiv.org/abs/2608.04454)|null|
+|**2026-08-05**|**ReGround: Restoring Visual Grounding in Multi-Step Reasoning through Self-Diagnosis and Visual Re-Examination**|Unconfirmed|[2608.04385](http://arxiv.org/abs/2608.04385)|**[link](https://github.com/sespoir/ReGround)**|
 |**2026-08-04**|**TriCLE: Tri-Modal Vision-Language Reasoning for Edge-Deployed Fine-Grained Clustering**|Unconfirmed|[2608.04175](http://arxiv.org/abs/2608.04175)|null|
 |**2026-08-04**|**RUTA: Principled Visual Token Allocation via Rate-Utility Optimization**|Unconfirmed|[2608.04132](http://arxiv.org/abs/2608.04132)|null|
 |**2026-08-04**|**When and Where to Look: Adaptive Visual Evidence Scheduling for Efficient Long Video Understanding**|Unconfirmed|[2608.03918](http://arxiv.org/abs/2608.03918)|**[link](https://github.com/AK-DREAM/EcoFrame)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-03**|**PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs**|Unconfirmed|[2608.02218](http://arxiv.org/abs/2608.02218)|**[link](https://github.com/Shannon4Science/PosterMELD)**|
 |**2026-08-03**|**Local Margin Restoration for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.02216](http://arxiv.org/abs/2608.02216)|**[link](https://github.com/DennisHuangYan/LMR)**|
 |**2026-08-03**|**Two Sides of the Same Coin: Co-Evolving Search for Cross-Task Attacks on Vision-Language Models**|Unconfirmed|[2608.02137](http://arxiv.org/abs/2608.02137)|null|
-|**2026-08-03**|**Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression**|Unconfirmed|[2608.02134](http://arxiv.org/abs/2608.02134)|null|
-|**2026-08-03**|**HAFI-VLM: A Frequency Perspective for Diagnosing and Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2608.02124](http://arxiv.org/abs/2608.02124)|null|
-|**2026-08-03**|**CAVE: Competence-Aware Visual Boundary Evidence Alignment for Video Temporal Grounding**|Unconfirmed|[2608.02078](http://arxiv.org/abs/2608.02078)|null|
-|**2026-08-03**|**RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?**|Unconfirmed|[2608.02039](http://arxiv.org/abs/2608.02039)|**[link](https://github.com/HongjieZhou0329/RSVideo)**|
-|**2026-08-03**|**DiffPrune: differentiable information throttling for token pruning in vision-language models**|Unconfirmed|[2608.01985](http://arxiv.org/abs/2608.01985)|null|
-|**2026-08-03**|**Roomer: Reflective Object-Grounded Model Editing and Repair for 3D Indoor Layout Synthesis**|Unconfirmed|[2608.01973](http://arxiv.org/abs/2608.01973)|null|
-|**2026-08-03**|**Recompute or Reuse? Diagnosing and Mitigating Textual Shortcuts in VLM Self-Reflection**|Unconfirmed|[2608.01930](http://arxiv.org/abs/2608.01930)|null|
-|**2026-08-03**|**Assessing the Benefits of Combining Advanced Deep Learning Techniques for Post-Disaster Building Damage Assessment from UAV Imagery**|Unconfirmed|[2608.01906](http://arxiv.org/abs/2608.01906)|**[link](https://github.com/ungquanghuy-kddi/VLM_GDINO.git)**|
-|**2026-08-03**|**PhotoHOI: Synthesizing 3D Hand-Object Interactions from a Single RGB Photograph**|Unconfirmed|[2608.01905](http://arxiv.org/abs/2608.01905)|null|
-|**2026-08-03**|**SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models**|Unconfirmed|[2608.01899](http://arxiv.org/abs/2608.01899)|**[link](https://github.com/xiaomi-research/spatio-lm}{)**|
-|**2026-08-03**|**DAVET: Denoising-Aware Visual Evidence Trajectory Allocation for Diffusion Vision-Language Models**|Unconfirmed|[2608.01821](http://arxiv.org/abs/2608.01821)|null|
-|**2026-08-03**|**Can You Trust the Confidence? ConfBench for Vision-Language Models on Document Extraction**|Unconfirmed|[2608.01792](http://arxiv.org/abs/2608.01792)|null|
-|**2026-08-02**|**ReACT-CLIP: Response-Aware Test-Time Defense for Vision--Language Models**|Unconfirmed|[2608.01067](http://arxiv.org/abs/2608.01067)|null|
-|**2026-08-02**|**Decoy Images Amplify Caption-Mediated Defenses Against Encoded Jailbreaks**|Unconfirmed|[2608.01043](http://arxiv.org/abs/2608.01043)|null|
-|**2026-08-02**|**Inverting the Hidden: Unveiling Multimodal Privacy Leakage in Collaborative LVLM Inference**|Unconfirmed|[2608.01020](http://arxiv.org/abs/2608.01020)|null|
-|**2026-08-02**|**Location-Aware Fine-Grained Representation Learning for Medical Vision Foundation Models**|Unconfirmed|[2608.00976](http://arxiv.org/abs/2608.00976)|**[link](https://github.com/myeongkyunkang/lofi-medg)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 30 / 128 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 30 / 129 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 

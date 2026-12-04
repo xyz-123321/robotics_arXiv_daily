@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 100 / 129 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-101.html">101</a>
 <a href="./page-102.html">102</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-101.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|Unconfirmed|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
+|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|Unconfirmed|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
+|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|Unconfirmed|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
+|**2025-09-24**|**A Simple Data Augmentation Strategy for Text-in-Image Scientific VQA**|Unconfirmed|[2509.20119](http://arxiv.org/abs/2509.20119)|null|
+|**2025-09-24**|**Queryable 3D Scene Representation: A Multi-Modal Framework for Semantic Reasoning and Robotic Task Planning**|Unconfirmed|[2509.20077](http://arxiv.org/abs/2509.20077)|null|
+|**2025-09-24**|**Generalist Robot Manipulation beyond Action Labeled Data**|Unconfirmed|[2509.19958](http://arxiv.org/abs/2509.19958)|null|
+|**2025-09-24**|**Benchmarking Gaslighting Attacks Against Speech Large Language Models**|Unconfirmed|[2509.19858](http://arxiv.org/abs/2509.19858)|null|
+|**2025-09-24**|**CHURRO: Making History Readable with an Open-Weight Large Vision-Language Model for High-Accuracy, Low-Cost Historical Text Recognition**|Unconfirmed|[2509.19768](http://arxiv.org/abs/2509.19768)|null|
+|**2025-09-24**|**Logics-Parsing Technical Report**|Unconfirmed|[2509.19760](http://arxiv.org/abs/2509.19760)|**[link](https://github.com/alibaba/Logics-Parsing)**|
+|**2025-09-24**|**Formal Safety Verification and Refinement for Generative Motion Planners via Certified Local Stabilization**|Unconfirmed|[2509.19688](http://arxiv.org/abs/2509.19688)|null|
+|**2025-09-24**|**Bias in the Picture: Benchmarking VLMs with Social-Cue News Images and LLM-as-Judge Assessment**|Unconfirmed|[2509.19659](http://arxiv.org/abs/2509.19659)|null|
+|**2025-09-23**|**Anatomy of a Feeling: Narrating Embodied Emotions via Large Vision-Language Models**|Unconfirmed|[2509.19595](http://arxiv.org/abs/2509.19595)|null|
+|**2025-09-23**|**iFinder: Structured Zero-Shot Vision-Based LLM Grounding for Dash-Cam Video Reasoning**|Unconfirmed|[2509.19552](http://arxiv.org/abs/2509.19552)|null|
+|**2025-09-23**|**Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation**|Unconfirmed|[2509.19524](http://arxiv.org/abs/2509.19524)|null|
+|**2025-09-23**|**DRISHTIKON: A Multimodal Multilingual Benchmark for Testing Language Models' Understanding on Indian Culture**|Unconfirmed|[2509.19274](http://arxiv.org/abs/2509.19274)|null|
+|**2025-09-23**|**Long Story Short: Disentangling Compositionality and Long-Caption Understanding in VLMs**|Unconfirmed|[2509.19207](http://arxiv.org/abs/2509.19207)|null|
 |**2025-09-23**|**Vision-Free Retrieval: Rethinking Multimodal Search with Textual Scene Descriptions**|Unconfirmed|[2509.19203](http://arxiv.org/abs/2509.19203)|**[link](https://github.com/IoannaNti/LexiCLIP)**|
 |**2025-09-23**|**Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models**|Unconfirmed|[2509.19191](http://arxiv.org/abs/2509.19191)|null|
 |**2025-09-23**|**FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation**|Unconfirmed|[2509.19102](http://arxiv.org/abs/2509.19102)|**[link](https://sites.google.com/view/funcanon)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-22**|**OpenGVL - Benchmarking Visual Temporal Progress for Data Curation**|Unconfirmed|[2509.17321](http://arxiv.org/abs/2509.17321)|null|
 |**2025-09-21**|**FlagEval Findings Report: A Preliminary Evaluation of Large Reasoning Models on Automatically Verifiable Textual and Visual Questions**|Unconfirmed|[2509.17177](http://arxiv.org/abs/2509.17177)|**[link](https://flageval-baai.github.io/LRM-Eval/)**|
 |**2025-09-21**|**MoCLIP-Lite: Efficient Video Recognition by Fusing CLIP with Motion Vectors**|Unconfirmed|[2509.17084](http://arxiv.org/abs/2509.17084)|**[link](https://github.com/microa/MoCLIP-Lite)**|
-|**2025-09-21**|**CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner**|Unconfirmed|[2509.17065](http://arxiv.org/abs/2509.17065)|**[link](https://github.com/xmed-lab/CardiacCLIP)**|
-|**2025-09-21**|**AgriDoctor: A Multimodal Intelligent Assistant for Agriculture**|Unconfirmed|[2509.17044](http://arxiv.org/abs/2509.17044)|null|
-|**2025-09-21**|**When Color-Space Decoupling Meets Diffusion for Adverse-Weather Image Restoration**|Unconfirmed|[2509.17024](http://arxiv.org/abs/2509.17024)|**[link](https://github.com/fiwy0527/LCDiff)**|
-|**2025-09-19**|**Robust Vision-Language Models via Tensor Decomposition: A Defense Against Adversarial Attacks**|Unconfirmed|[2509.16163](http://arxiv.org/abs/2509.16163)|null|
-|**2025-09-19**|**Randomized Smoothing Meets Vision-Language Models**|Unconfirmed|[2509.16088](http://arxiv.org/abs/2509.16088)|null|
-|**2025-09-19**|**I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models**|Unconfirmed|[2509.16072](http://arxiv.org/abs/2509.16072)|null|
-|**2025-09-19**|**Compose by Focus: Scene Graph-based Atomic Skills**|Unconfirmed|[2509.16053](http://arxiv.org/abs/2509.16053)|**[link](https://computationalrobotics.seas.harvard.edu/SkillComposition/)**|
-|**2025-09-19**|**CIDER: A Causal Cure for Brand-Obsessed Text-to-Image Models**|Unconfirmed|[2509.15803](http://arxiv.org/abs/2509.15803)|null|
-|**2025-09-19**|**Vision-Language Models as Differentiable Semantic and Spatial Rewards for Text-to-3D Generation**|Unconfirmed|[2509.15772](http://arxiv.org/abs/2509.15772)|null|
-|**2025-09-19**|**GUI-ReWalk: Massive Data Generation for GUI Agent via Stochastic Exploration and Intent-Aware Reasoning**|Unconfirmed|[2509.15738](http://arxiv.org/abs/2509.15738)|null|
-|**2025-09-19**|**Training-Free Pyramid Token Pruning for Efficient Large Vision-Language Models via Region, Token, and Instruction-Guided Importance**|Unconfirmed|[2509.15704](http://arxiv.org/abs/2509.15704)|null|
-|**2025-09-19**|**ORIC: Benchmarking Object Recognition in Incongruous Context for Large Vision-Language Models**|Unconfirmed|[2509.15695](http://arxiv.org/abs/2509.15695)|**[link](https://github.com/ZhaoyangLi-1/ORIC)**|
-|**2025-09-19**|**SightSound-R1: Cross-Modal Reasoning Distillation from Vision to Audio Language Models**|Unconfirmed|[2509.15661](http://arxiv.org/abs/2509.15661)|null|
-|**2025-09-19**|**PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models**|Unconfirmed|[2509.15607](http://arxiv.org/abs/2509.15607)|null|
-|**2025-09-18**|**SmolRGPT: Efficient Spatial Reasoning for Warehouse Environments with 600M Parameters**|Unconfirmed|[2509.15490](http://arxiv.org/abs/2509.15490)|**[link](https://github.com/abtraore/SmolRGPT)**|
-|**2025-09-18**|**Comparing Computational Pathology Foundation Models using Representational Similarity Analysis**|Unconfirmed|[2509.15482](http://arxiv.org/abs/2509.15482)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 100 / 128 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 100 / 129 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-101.html">101</a>
 <a href="./page-102.html">102</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-101.html" rel="next">下一页</a>
 </nav>
 

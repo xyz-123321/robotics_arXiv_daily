@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 11 / 128 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Unconfirmed|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
+|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Unconfirmed|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
+|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Unconfirmed|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
+|**2026-10-22**|**Progress Probes $P^2$ : Lightweight Runtime Monitoring for Vision-Language-Action Models**|Unconfirmed|[2610.31613](http://arxiv.org/abs/2610.31613)|null|
+|**2026-10-22**|**CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models**|Unconfirmed|[2610.31566](http://arxiv.org/abs/2610.31566)|**[link](https://github.com/royerlab/celltrack-bench)**|
+|**2026-10-22**|**DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination**|Unconfirmed|[2610.31511](http://arxiv.org/abs/2610.31511)|null|
+|**2026-10-22**|**AgentVQA: A Unified Benchmark for Agentic Visual Understanding**|Unconfirmed|[2610.31494](http://arxiv.org/abs/2610.31494)|**[link](https://zlab-princeton.github.io/AgentVQA)**|
+|**2026-10-22**|**MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models**|Unconfirmed|[2610.31478](http://arxiv.org/abs/2610.31478)|**[link](https://github.com/kdawoud91/MoG-VLM)**|
+|**2026-10-22**|**Ask About the Right Moment: Training-Free Object Identity Reasoning for Video-Language Models**|Unconfirmed|[2610.31471](http://arxiv.org/abs/2610.31471)|null|
+|**2026-10-22**|**WeVisOne-VL: Unified Visual Perception from Objects to Pixels**|Unconfirmed|[2610.31329](http://arxiv.org/abs/2610.31329)|null|
+|**2026-10-22**|**Data-Driven Vision-Language Models for Remote Sensing: A Survey**|Unconfirmed|[2610.31304](http://arxiv.org/abs/2610.31304)|null|
+|**2026-10-22**|**ReCoG: Relational Concept Graph for Training-Free Personalization**|Unconfirmed|[2610.31282](http://arxiv.org/abs/2610.31282)|null|
+|**2026-10-22**|**Diagnostic Loss: Asymmetric Supervision for Radiology Report Generation**|Unconfirmed|[2610.30980](http://arxiv.org/abs/2610.30980)|**[link](https://github.com/gmum/DLoss)**|
+|**2026-10-22**|**Watch and Learn: Teaching Visual In-Context Learning by Removing Textual Shortcuts**|Unconfirmed|[2610.30913](http://arxiv.org/abs/2610.30913)|null|
+|**2026-10-22**|**TwinStore: A Synthetic Consumer Platform Using Vision--Language Models**|Unconfirmed|[2610.30909](http://arxiv.org/abs/2610.30909)|null|
+|**2026-10-22**|**RECAP: Looking Once Is Not Enough for Vision-Language Reasoning**|Unconfirmed|[2610.30834](http://arxiv.org/abs/2610.30834)|null|
 |**2026-10-22**|**Loop to Look Better: Learning Adaptive Depth for Question-Guided Perception in Vision-Language Models**|Unconfirmed|[2610.30824](http://arxiv.org/abs/2610.30824)|null|
 |**2026-10-22**|**VLTest: Finding Joint Image-Text Failures in Vision-Language Models**|Unconfirmed|[2610.30794](http://arxiv.org/abs/2610.30794)|null|
 |**2026-10-22**|**Where Did the Light Come From? Diagnosing Cast-Shadow Reasoning in VLMs and Borrowing the Missing Shadow Prior from Image Generation Models**|Unconfirmed|[2610.30740](http://arxiv.org/abs/2610.30740)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|Unconfirmed|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
 |**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|Unconfirmed|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
 |**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|Unconfirmed|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
-|**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|Unconfirmed|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
-|**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|Unconfirmed|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
-|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Unconfirmed|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
-|**2026-10-20**|**Gaze2HOI: Gaze-Aware Intention Disambiguation for Egocentric Hand-Object Interaction Forecasting**|Unconfirmed|[2610.27877](http://arxiv.org/abs/2610.27877)|**[link](https://gaze2hoi.github.io/)**|
-|**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|Unconfirmed|[2610.27829](http://arxiv.org/abs/2610.27829)|null|
-|**2026-10-20**|**Give the Model a Finger: Developmentally Aligned Evaluation of Counting in Vision-Language Models**|Unconfirmed|[2610.27756](http://arxiv.org/abs/2610.27756)|null|
-|**2026-10-16**|**FedRAPP: Federated Test-Time Prompt Tuning for Vision-Language Models with Reliability-Aware Prompt Personalization**|Unconfirmed|[2610.23705](http://arxiv.org/abs/2610.23705)|null|
-|**2026-10-16**|**FlexPart: Text-Controlled Semantics-Aware 3D Part Segmentation at Flexible Granularity**|Unconfirmed|[2610.23659](http://arxiv.org/abs/2610.23659)|null|
-|**2026-10-16**|**A Language-Informed Loss for Visual Generation**|Unconfirmed|[2610.23653](http://arxiv.org/abs/2610.23653)|**[link](https://suchiragarwal.com/lilie)**|
-|**2026-10-16**|**Not Every Mention Is a Claim: Rethinking Object Hallucination Detection in Vision-Language Models**|Unconfirmed|[2610.23610](http://arxiv.org/abs/2610.23610)|null|
-|**2026-10-16**|**Enhancing RAG-based Medical VQA with Gated Multimodal Representations**|Unconfirmed|[2610.23588](http://arxiv.org/abs/2610.23588)|null|
-|**2026-10-16**|**HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents**|Unconfirmed|[2610.23479](http://arxiv.org/abs/2610.23479)|**[link](https://github.com/HexaFuture/HexaShell)**|
-|**2026-10-16**|**When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models**|Unconfirmed|[2610.23469](http://arxiv.org/abs/2610.23469)|null|
-|**2026-10-16**|**HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models**|Unconfirmed|[2610.23455](http://arxiv.org/abs/2610.23455)|null|
-|**2026-10-16**|**mmPencil: Toward Writing-Style-Independent In-Air Handwriting Recognition via mmWave Radar and Large Vision-Language Model**|Unconfirmed|[2610.23419](http://arxiv.org/abs/2610.23419)|null|
-|**2026-10-16**|**FloodVLM-Pix: Language-Guided Pixel-Level Flood Understanding**|Unconfirmed|[2610.23377](http://arxiv.org/abs/2610.23377)|**[link](https://github.com/Haomiaoyanmeng/FloodPix)**|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 11 / 128 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 

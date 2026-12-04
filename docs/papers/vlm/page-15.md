@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 15 / 129 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-16.html">16</a>
 <a href="./page-17.html">17</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-16.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|Unconfirmed|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
+|**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|Unconfirmed|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
+|**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|Unconfirmed|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
+|**2026-10-05**|**ReMem: Streaming Video Understanding With Long Context Retention**|Unconfirmed|[2610.05940](http://arxiv.org/abs/2610.05940)|null|
+|**2026-10-05**|**Fitting Vision Adapters at Frontier Scales**|Unconfirmed|[2610.05897](http://arxiv.org/abs/2610.05897)|null|
+|**2026-10-05**|**Imagine to Act: High-Fidelity Data Synthesis via Image Editing World Model for Scalable GUI Agent Training**|Unconfirmed|[2610.05861](http://arxiv.org/abs/2610.05861)|**[link](https://github.com/swaydy-n/Infinite-Dreamer)**|
+|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Unconfirmed|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
+|**2026-10-05**|**Implementation of Zero-shot Semantic Communication on Software Defined Radio**|Unconfirmed|[2610.05764](http://arxiv.org/abs/2610.05764)|**[link](https://github.com/thanhlexyz/zsscsdr)**|
+|**2026-10-05**|**Rotated, but How Far? Diagnosing and Improving Object-Rotation Reasoning in VLMs**|Unconfirmed|[2610.05715](http://arxiv.org/abs/2610.05715)|null|
+|**2026-10-05**|**StageVLN: Spatial and Trajectory Auxiliary Guidance for Efficient Vision-Language Navigation**|Unconfirmed|[2610.05664](http://arxiv.org/abs/2610.05664)|null|
+|**2026-10-05**|**Visual Grounding Safety in Vision-Language Models**|Unconfirmed|[2610.05637](http://arxiv.org/abs/2610.05637)|null|
+|**2026-10-04**|**Atomic Visual Entailment: Enhancing Zero-Shot Vision-Language Reasoning through Atomic Fact Decomposition and Learned Selection**|Unconfirmed|[2610.05630](http://arxiv.org/abs/2610.05630)|null|
+|**2026-10-04**|**Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants**|Unconfirmed|[2610.05526](http://arxiv.org/abs/2610.05526)|null|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Unconfirmed|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
+|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
 |**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
 |**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
 |**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
 |**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
 |**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
-|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
-|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
-|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|Unconfirmed|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
-|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
-|**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
-|**2026-09-29**|**It's Not What the Image Shows: Irrelevant Context Destabilises VLM Judges Without Informing Them**|Unconfirmed|[2609.37863](http://arxiv.org/abs/2609.37863)|null|
-|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|Unconfirmed|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
-|**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|Unconfirmed|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
-|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Unconfirmed|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
-|**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Unconfirmed|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
-|**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Unconfirmed|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
-|**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|Unconfirmed|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
-|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
-|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
-|**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|Unconfirmed|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 15 / 128 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 15 / 129 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-16.html">16</a>
 <a href="./page-17.html">17</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-16.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 24 / 128 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-25.html">25</a>
 <a href="./page-26.html">26</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-25.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-30**|**SpanCalib-VLM: Calibrated Hallucination Span Detection in Vision-Language Models**|Unconfirmed|[2608.29974](http://arxiv.org/abs/2608.29974)|null|
+|**2026-08-30**|**RIDGE: Region-Informed Derivative-Guided Evidence Selection for Long Video Understanding**|Unconfirmed|[2608.29958](http://arxiv.org/abs/2608.29958)|null|
+|**2026-08-30**|**Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization**|Unconfirmed|[2608.29924](http://arxiv.org/abs/2608.29924)|null|
+|**2026-08-30**|**Towards Continual Test-Time Adaptation of Vision-Language Models in Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2608.29923](http://arxiv.org/abs/2608.29923)|**[link](https://github.com/chandlerbing65nm/DAF.git)**|
+|**2026-08-28**|**GeBDA: Building Damage Assessment as Text-Based Sequence Prediction**|Unconfirmed|[2608.28567](http://arxiv.org/abs/2608.28567)|null|
+|**2026-08-28**|**Synth-JDoc: Synthesizing a Japanese Document Image Dataset for OCR with Diverse Layouts and Embedded Images**|Unconfirmed|[2608.28248](http://arxiv.org/abs/2608.28248)|**[link](https://github.com/llm-jp/synth-jdoc)**|
+|**2026-08-28**|**Training-free Suction Grasp Detection for Deformed Aseptic Cartons Using Vision-Language Models and Geometric Surface Scoring**|Unconfirmed|[2608.28246](http://arxiv.org/abs/2608.28246)|null|
+|**2026-08-28**|**Focus Where It Counts: A Salience-Driven Vision-Language Model for Low Vision Assistance**|Unconfirmed|[2608.28218](http://arxiv.org/abs/2608.28218)|**[link](https://github.com/topo-focus/Topofocus)**|
+|**2026-08-28**|**WALDO: One-Shot Exemplar-Conditioned Object Detection in Cluttered Scenes**|Unconfirmed|[2608.28216](http://arxiv.org/abs/2608.28216)|null|
+|**2026-08-28**|**Dual-Stream Semantic Guidance with Prototype Anchor Calibration for Source-Fully-Free Adaptation of Vision-Language Models**|Unconfirmed|[2608.28145](http://arxiv.org/abs/2608.28145)|**[link](https://github.com/mrmenand/DSSG)**|
+|**2026-08-28**|**Token-Budget Distillation: Transferring Full-Token Semantics to Compressed Video Vision-Language Models**|Unconfirmed|[2608.28138](http://arxiv.org/abs/2608.28138)|**[link](https://github.com/Seele77/TBD)**|
+|**2026-08-28**|**Dynamic Alignment Compensation for Hallucination Mitigation in Large Vision-Language Models**|Unconfirmed|[2608.28058](http://arxiv.org/abs/2608.28058)|null|
+|**2026-08-28**|**Training-Free Temporal Abstraction for General Video Understanding**|Unconfirmed|[2608.27929](http://arxiv.org/abs/2608.27929)|null|
+|**2026-08-28**|**CommerceVibe: Learning to Design E-Commerce Creatives as Executable Visual Code via Dual-Feedback Reinforcement Learning**|Unconfirmed|[2608.27893](http://arxiv.org/abs/2608.27893)|null|
+|**2026-08-28**|**StreamEMS: Streaming Video Understanding with Self-Evolving Memory Scheme for Vision-Language Models**|Unconfirmed|[2608.27881](http://arxiv.org/abs/2608.27881)|null|
+|**2026-08-28**|**CAVE-NAV: VLM-Based Autonomous 3D Navigation in Underwater Cave Environments**|Unconfirmed|[2608.27793](http://arxiv.org/abs/2608.27793)|null|
 |**2026-08-27**|**What Can Low Resource Languages Learn From Each Other?**|Unconfirmed|[2608.27753](http://arxiv.org/abs/2608.27753)|null|
 |**2026-08-27**|**Report Supervision**|Unconfirmed|[2608.27668](http://arxiv.org/abs/2608.27668)|null|
 |**2026-08-27**|**Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning**|Unconfirmed|[2608.27549](http://arxiv.org/abs/2608.27549)|**[link](https://mirros-lab.github.io/code-as-world)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|Unconfirmed|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
 |**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|Unconfirmed|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
 |**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|Unconfirmed|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
-|**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|Unconfirmed|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
-|**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|Unconfirmed|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
-|**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|Unconfirmed|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
-|**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|Unconfirmed|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
-|**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|Unconfirmed|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
-|**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|Unconfirmed|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
-|**2026-08-26**|**Not All Attention Heads Contribute to Critical Visual Token Selection: Head-Aware Pruning Matters More**|Unconfirmed|[2608.25332](http://arxiv.org/abs/2608.25332)|null|
-|**2026-08-26**|**PointRL: Learning Point-Level Vision-Language Grounding from Verifiable Annotation Evidence**|Unconfirmed|[2608.25299](http://arxiv.org/abs/2608.25299)|null|
-|**2026-08-25**|**X-MULTI: VLM-based Imaging Factor Disentanglement for Factor-Aware Image Synthesis**|Unconfirmed|[2608.24563](http://arxiv.org/abs/2608.24563)|null|
-|**2026-08-25**|**DoublesEval: Diagnosing Multi-Agent Tactical Reasoning in Vision-Language Models via Professional Doubles Badminton**|Unconfirmed|[2608.24439](http://arxiv.org/abs/2608.24439)|**[link](https://github.com/Chengjt1999/DoublesEval}{)**|
-|**2026-08-25**|**Vision Language Model Fusion for Explainable Face Recognition**|Unconfirmed|[2608.24430](http://arxiv.org/abs/2608.24430)|null|
-|**2026-08-25**|**VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models**|Unconfirmed|[2608.24302](http://arxiv.org/abs/2608.24302)|null|
-|**2026-08-25**|**Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing**|Unconfirmed|[2608.24263](http://arxiv.org/abs/2608.24263)|null|
-|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|Unconfirmed|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
-|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|Unconfirmed|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
-|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|Unconfirmed|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 24 / 128 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-25.html">25</a>
 <a href="./page-26.html">26</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-25.html" rel="next">下一页</a>
 </nav>
 

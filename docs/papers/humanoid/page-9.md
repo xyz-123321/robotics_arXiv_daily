@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 909 篇 · 第 9 / 19 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 9 / 19 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-17**|**Proprioceptive Invariant State Estimation for Humanoid Robots on Non-Inertial Ground**|Unconfirmed|[2606.19512](http://arxiv.org/abs/2606.19512)|null|
+|**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|Unconfirmed|[2606.18772](http://arxiv.org/abs/2606.18772)|null|
+|**2026-06-17**|**Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs**|Unconfirmed|[2606.18747](http://arxiv.org/abs/2606.18747)|null|
+|**2026-06-16**|**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**|Unconfirmed|[2606.17833](http://arxiv.org/abs/2606.17833)|null|
+|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|Unconfirmed|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
+|**2026-06-15**|**WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots**|Unconfirmed|[2606.16600](http://arxiv.org/abs/2606.16600)|**[link](https://github.com/pairs-lab/WaveSync}{WaveSync)**|
+|**2026-06-14**|**$λ$ -Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety**|Unconfirmed|[2606.16022](http://arxiv.org/abs/2606.16022)|null|
+|**2026-06-14**|**Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models**|Unconfirmed|[2606.15918](http://arxiv.org/abs/2606.15918)|null|
+|**2026-06-14**|**Identification of a Physics-Based Electrical Power Consumption Model for the Unitree G1 Humanoid Arm**|Unconfirmed|[2606.15915](http://arxiv.org/abs/2606.15915)|null|
+|**2026-06-11**|**Proprioceptive-visual correspondence enables self-other distinction in humanoid robots**|Unconfirmed|[2606.13222](http://arxiv.org/abs/2606.13222)|null|
+|**2026-06-11**|**GenHOI: Contact-Aware Humanoid-Object Interaction by Imitating Generated Videos without Task-Specific Training**|Unconfirmed|[2606.12995](http://arxiv.org/abs/2606.12995)|null|
+|**2026-06-10**|**Critic Architecture Matters: Dual vs. Unified Critics for Humanoid Loco-Manipulation**|Unconfirmed|[2606.11891](http://arxiv.org/abs/2606.11891)|**[link](https://mturan33.github.io/critic-architecture-matters/)**|
 |**2026-06-09**|**EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots**|Unconfirmed|[2606.11109](http://arxiv.org/abs/2606.11109)|null|
 |**2026-06-09**|**A Spiking Neural Architecture for Coordinating Arm and Locomotor Control**|Unconfirmed|[2606.11034](http://arxiv.org/abs/2606.11034)|null|
 |**2026-06-13**|**GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains**|Unconfirmed|[2606.10449](http://arxiv.org/abs/2606.10449)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-12**|**Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation**|Unconfirmed|[2605.12347](http://arxiv.org/abs/2605.12347)|null|
 |**2026-05-12**|**Cooperative Robotics Reinforced by Collective Perception for Traffic Moderation**|Unconfirmed|[2605.11972](http://arxiv.org/abs/2605.11972)|null|
 |**2026-05-12**|**Mapping Embodied Affective Touch Strategies on a Humanoid Robot**|Unconfirmed|[2605.11825](http://arxiv.org/abs/2605.11825)|null|
-|**2026-05-07**|**Multi-Robot Coordination in V2X Environments**|Unconfirmed|[2605.06662](http://arxiv.org/abs/2605.06662)|null|
-|**2026-05-05**|**Constraint-Enhanced Reinforcement Learning Based on Dynamic Decoupled Spherical Radial Squashing**|Unconfirmed|[2605.04185](http://arxiv.org/abs/2605.04185)|null|
-|**2026-05-05**|**BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|Unconfirmed|[2605.03452](http://arxiv.org/abs/2605.03452)|null|
-|**2026-05-06**|**RLDX-1 Technical Report**|Unconfirmed|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
-|**2026-05-04**|**Natural Gradient Bayesian Filtering: Geometry-Aware Filter for Dynamical Systems**|Unconfirmed|[2605.02306](http://arxiv.org/abs/2605.02306)|null|
-|**2026-05-06**|**Stability of Control Lyapunov Function Guided Reinforcement Learning**|Unconfirmed|[2605.01978](http://arxiv.org/abs/2605.01978)|null|
-|**2026-05-06**|**VOFA: Visual Object Goal Pushing with Force-Adaptive Control for Humanoids**|Unconfirmed|[2605.01518](http://arxiv.org/abs/2605.01518)|**[link](https://amrl.cs.utexas.edu/VOFA)**|
-|**2026-05-02**|**SixthSense: Task-Agnostic Proprioception-Only Whole-Body Wrench Estimation for Humanoids**|Unconfirmed|[2605.01427](http://arxiv.org/abs/2605.01427)|null|
-|**2026-04-30**|**Simulating Infant First-Person Sensorimotor Experience via Motion Retargeting from Babies to Humanoids**|Unconfirmed|[2604.27583](http://arxiv.org/abs/2604.27583)|**[link](https://github.com/ctu-vras/motion-retargeting/)**|
-|**2026-04-27**|**MotionBricks: Scalable Real-Time Motions with Modular Latent Generative Model and Smart Primitives**|Unconfirmed|[2604.24833](http://arxiv.org/abs/2604.24833)|**[link](https://nvlabs.github.io/motionbricks/)**|
-|**2026-04-26**|**QuietWalk: Physics-Informed Reinforcement Learning for Ground Reaction Force-Aware Humanoid Locomotion Under Diverse Footwear**|Unconfirmed|[2604.23702](http://arxiv.org/abs/2604.23702)|null|
-|**2026-04-24**|**RecoverFormer: End-to-End Contact-Aware Recovery for Humanoid Robots**|Unconfirmed|[2604.22911](http://arxiv.org/abs/2604.22911)|null|
 
 </div>
 
-<p class="page-summary">共 909 篇 · 第 9 / 19 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 921 篇 · 第 9 / 19 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

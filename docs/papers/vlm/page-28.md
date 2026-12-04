@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 28 / 128 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-29.html">29</a>
 <a href="./page-30.html">30</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-29.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-13**|**TRAPSBench: Vision-Language Models Encode but Fail to Express Epistemic Restraint**|Unconfirmed|[2608.13167](http://arxiv.org/abs/2608.13167)|null|
+|**2026-08-13**|**QuISE: Defense against Typographic Attacks on VLMs via Query-Irrelevant Semantic Editing**|Unconfirmed|[2608.13119](http://arxiv.org/abs/2608.13119)|null|
+|**2026-08-13**|**Polish Medical Visual Question Answering: Vision-Language Models Underutilize Visual Evidence**|Unconfirmed|[2608.12928](http://arxiv.org/abs/2608.12928)|null|
+|**2026-08-13**|**NaviDC-OCR: Navigating Document Parsing Across Digital and Camera-Captured Documents**|Unconfirmed|[2608.12898](http://arxiv.org/abs/2608.12898)|null|
+|**2026-08-13**|**The Role of Natural Language Understanding in Multimodal Video-Based Dengue Diagnosis**|Unconfirmed|[2608.12677](http://arxiv.org/abs/2608.12677)|null|
+|**2026-08-12**|**StrAD: A Streaming Method and Benchmark for Audio Description Generation for Long-form Videos**|Unconfirmed|[2608.12549](http://arxiv.org/abs/2608.12549)|null|
+|**2026-08-12**|**MASCOT: Model-Aware Submodular Coverage for Composite-Attribute Text-to-Image Retrieval**|Unconfirmed|[2608.12532](http://arxiv.org/abs/2608.12532)|null|
+|**2026-08-12**|**Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?**|Unconfirmed|[2608.12515](http://arxiv.org/abs/2608.12515)|null|
+|**2026-08-12**|**SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward**|Unconfirmed|[2608.12220](http://arxiv.org/abs/2608.12220)|null|
+|**2026-08-12**|**Look What the Probes Dragged In! Real-World Chest X-ray Shortcuts in MedCLIP**|Unconfirmed|[2608.12086](http://arxiv.org/abs/2608.12086)|**[link](https://github.com/nikodice4/MedCLIP_shortcuts)**|
+|**2026-08-12**|**Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models**|Unconfirmed|[2608.11907](http://arxiv.org/abs/2608.11907)|null|
+|**2026-08-12**|**LookBack: Where and How to Score LVLM Responses via Visual Reference Usage**|Unconfirmed|[2608.11847](http://arxiv.org/abs/2608.11847)|**[link](https://github.com/bscho333/LookBack)**|
+|**2026-08-12**|**How China-Origin Vision-Language Models Move from Refusal to Reframing in State Alignment**|Unconfirmed|[2608.11816](http://arxiv.org/abs/2608.11816)|null|
+|**2026-08-12**|**HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting**|Unconfirmed|[2608.11692](http://arxiv.org/abs/2608.11692)|null|
+|**2026-08-12**|**Learning from Multimodal Pseudo-Labels for Robust Open-Vocabulary Instance and Panoptic Segmentation**|Unconfirmed|[2608.11681](http://arxiv.org/abs/2608.11681)|null|
+|**2026-08-12**|**Low-Interaction-Rank Learning: Unifying Multiplicative Dual-Encoder Heads**|Unconfirmed|[2608.11661](http://arxiv.org/abs/2608.11661)|**[link](https://github.com/RS2002/Mul-Net)**|
 |**2026-08-12**|**CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications**|Unconfirmed|[2608.11588](http://arxiv.org/abs/2608.11588)|null|
 |**2026-08-12**|**CT- $Δ$ Bench: A Benchmark for Longitudinal 3D Medical Imaging Difference Reporting with Vision-Language Models**|Unconfirmed|[2608.11534](http://arxiv.org/abs/2608.11534)|null|
 |**2026-08-11**|**Test-Time Hallucination Control in Large Vision-Language Models**|Unconfirmed|[2608.11474](http://arxiv.org/abs/2608.11474)|**[link](https://github.com/Mehran-TAM/TTH)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-10**|**Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning**|Unconfirmed|[2608.09682](http://arxiv.org/abs/2608.09682)|null|
 |**2026-08-10**|**HarnessWAM: Bridging Prediction and Deliberation in World Action Models**|Unconfirmed|[2608.09516](http://arxiv.org/abs/2608.09516)|null|
 |**2026-08-10**|**GeoRoute: Geometry-Aware Hybrid Inference for Traffic Future-Frame Prediction**|Unconfirmed|[2608.09493](http://arxiv.org/abs/2608.09493)|null|
-|**2026-08-10**|**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**|Unconfirmed|[2608.09435](http://arxiv.org/abs/2608.09435)|null|
-|**2026-08-10**|**Beyond Global Editing: Per-Instance Disentangled Subspaces for Training-Free Hallucination Mitigation in LVLMs**|Unconfirmed|[2608.09344](http://arxiv.org/abs/2608.09344)|null|
-|**2026-08-10**|**Bootstrapping Vision-Language Model for Hysteroscopic Surgical Scene Segmentation**|Unconfirmed|[2608.09302](http://arxiv.org/abs/2608.09302)|**[link](https://github.com/viscom-tongji/VLM-hyster)**|
-|**2026-08-10**|**SafeSceneReason: A Multimodal Reasoning Benchmark Connecting Industrial Hazards with Accident Knowledge**|Unconfirmed|[2608.09230](http://arxiv.org/abs/2608.09230)|null|
-|**2026-08-10**|**Not All Visual Tokens Are Equally Safe to Remove:Consequence-Sensitive Visual Token Compression**|Unconfirmed|[2608.09176](http://arxiv.org/abs/2608.09176)|null|
-|**2026-08-10**|**RefineAny3D: Depth Refinement as Semantic Alignment for Monocular 3D Detection**|Unconfirmed|[2608.09147](http://arxiv.org/abs/2608.09147)|**[link](https://github.com/alanzhangcs/RefineAny3D)**|
-|**2026-08-10**|**Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition**|Unconfirmed|[2608.09100](http://arxiv.org/abs/2608.09100)|null|
-|**2026-08-10**|**Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning**|Unconfirmed|[2608.09011](http://arxiv.org/abs/2608.09011)|null|
-|**2026-08-09**|**Gradient Under Microscope: Benchmarking Resource Utilization of Memory-Efficient Gradient Computation Methods**|Unconfirmed|[2608.08961](http://arxiv.org/abs/2608.08961)|null|
-|**2026-08-09**|**Integrated Multimodal AI System for Retrieval-Augmented Reasoning, Object Sensing, and Damage Analysis**|Unconfirmed|[2608.08935](http://arxiv.org/abs/2608.08935)|null|
-|**2026-08-07**|**SABRE: Scalable and Automated Benchmarking of VLMs under Stress**|Unconfirmed|[2608.07435](http://arxiv.org/abs/2608.07435)|**[link](https://zesearch.github.io/vlm-SABRE/)**|
-|**2026-08-07**|**A Picture is Worth a Thousand Tokens: How Vision Language Models Cut AI Energy Costs While Improving Accuracy**|Unconfirmed|[2608.07427](http://arxiv.org/abs/2608.07427)|null|
-|**2026-08-07**|**Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination**|Unconfirmed|[2608.07302](http://arxiv.org/abs/2608.07302)|null|
-|**2026-08-07**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Unconfirmed|[2608.07267](http://arxiv.org/abs/2608.07267)|null|
-|**2026-08-07**|**Human-AI Perceptual Alignment by Playing Hues and Cues**|Unconfirmed|[2608.07141](http://arxiv.org/abs/2608.07141)|null|
-|**2026-08-07**|**Beyond Fluency: A Clinical Benchmark and Anomaly-Enhanced Baseline for Spine MRI Report Generation**|Unconfirmed|[2608.07117](http://arxiv.org/abs/2608.07117)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 28 / 128 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-29.html">29</a>
 <a href="./page-30.html">30</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-29.html" rel="next">下一页</a>
 </nav>
 

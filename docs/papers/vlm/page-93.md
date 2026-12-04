@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-03 05:36（北京时间）。
+最近成功抓取：2026-12-04 09:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6398 篇 · 第 93 / 128 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 93 / 129 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-94.html">94</a>
 <a href="./page-95.html">95</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-94.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-28**|**Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks**|Unconfirmed|[2510.24010](http://arxiv.org/abs/2510.24010)|null|
+|**2025-10-28**|**Reasoning Visual Language Model for Chest X-Ray Analysis**|Unconfirmed|[2510.23968](http://arxiv.org/abs/2510.23968)|null|
+|**2025-10-27**|**Latent Chain-of-Thought for Visual Reasoning**|Unconfirmed|[2510.23925](http://arxiv.org/abs/2510.23925)|null|
+|**2025-10-27**|**Explainable Detection of AI-Generated Images with Artifact Localization Using Faster-Than-Lies and Vision-Language Models for Edge Devices**|Unconfirmed|[2510.23775](http://arxiv.org/abs/2510.23775)|null|
+|**2025-10-27**|**RobotArena $\infty$ : Scalable Robot Benchmarking via Real-to-Sim Translation**|Unconfirmed|[2510.23571](http://arxiv.org/abs/2510.23571)|**[link](https://robotarenainf.github.io)**|
+|**2025-10-28**|**VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation**|Unconfirmed|[2510.23497](http://arxiv.org/abs/2510.23497)|null|
+|**2025-10-27**|**On the Faithfulness of Visual Thinking: Measurement and Enhancement**|Unconfirmed|[2510.23482](http://arxiv.org/abs/2510.23482)|**[link](https://github.com/EugeneLiu01/Faithful_Thinking_with_Image)**|
+|**2025-10-27**|**A Video Is Not Worth a Thousand Words**|Unconfirmed|[2510.23253](http://arxiv.org/abs/2510.23253)|**[link](https://github.com/sjpollard/a-video-is-not-worth-a-thousand-words)**|
+|**2025-10-27**|**Process Reward Models for Sentence-Level Verification of LVLM Radiology Reports**|Unconfirmed|[2510.23217](http://arxiv.org/abs/2510.23217)|null|
+|**2025-10-27**|**DecoDINO: 3D Human-Scene Contact Prediction with Semantic Classification**|Unconfirmed|[2510.23203](http://arxiv.org/abs/2510.23203)|**[link](https://github.com/DavidePasero/deco/tree/main)**|
+|**2025-10-27**|**Evaluation of Vision-LLMs in Surveillance Video**|Unconfirmed|[2510.23190](http://arxiv.org/abs/2510.23190)|**[link](https://github.com/pascalbenschopTU/VLLM_AnomalyRecognition)**|
+|**2025-10-27**|**Finding 3D Scene Analogies with Multimodal Foundation Models**|Unconfirmed|[2510.23184](http://arxiv.org/abs/2510.23184)|null|
+|**2025-10-27**|**Revisiting Multimodal Positional Encoding in Vision-Language Models**|Unconfirmed|[2510.23095](http://arxiv.org/abs/2510.23095)|**[link](https://github.com/JJJYmmm/Multimodal-RoPEs)**|
+|**2025-10-27**|**Multi-Stage Field Extraction of Financial Documents with OCR and Compact Vision-Language Models**|Unconfirmed|[2510.23066](http://arxiv.org/abs/2510.23066)|null|
+|**2025-10-27**|**VoMP: Predicting Volumetric Mechanical Property Fields**|Unconfirmed|[2510.22975](http://arxiv.org/abs/2510.22975)|**[link](https://research.nvidia.com/labs/sil/projects/vomp)**|
+|**2025-10-28**|**HyPerNav: Hybrid Perception for Object-Oriented Navigation in Unknown Environment**|Unconfirmed|[2510.22917](http://arxiv.org/abs/2510.22917)|null|
 |**2025-10-26**|**Seeing the Unseen: Towards Zero-Shot Inspection for Wind Turbine Blades using Knowledge-Augmented Vision Language Models**|Unconfirmed|[2510.22868](http://arxiv.org/abs/2510.22868)|null|
 |**2025-10-26**|**Semantic-Preserving Cross-Style Visual Reasoning for Robust Multi-Modal Understanding in Large Vision-Language Models**|Unconfirmed|[2510.22838](http://arxiv.org/abs/2510.22838)|null|
 |**2025-10-26**|**VEHME: A Vision-Language Model For Evaluating Handwritten Mathematics Expressions**|Unconfirmed|[2510.22798](http://arxiv.org/abs/2510.22798)|**[link](https://vehme.github.io/)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-24**|**Surfer 2: The Next Generation of Cross-Platform Computer Use Agents**|Unconfirmed|[2510.19949](http://arxiv.org/abs/2510.19949)|null|
 |**2025-10-22**|**Semantic World Models**|Unconfirmed|[2510.19818](http://arxiv.org/abs/2510.19818)|null|
 |**2025-10-22**|**olmOCR 2: Unit Test Rewards for Document OCR**|Unconfirmed|[2510.19817](http://arxiv.org/abs/2510.19817)|**[link](https://olmocr.allen.ai/)**|
-|**2025-10-22**|**Class-Aware Prototype Learning with Negative Contrast for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2510.19802](http://arxiv.org/abs/2510.19802)|null|
-|**2025-10-22**|**MedReason-R1: Learning to Reason for CT Diagnosis with Reinforcement Learning and Local Zoom**|Unconfirmed|[2510.19626](http://arxiv.org/abs/2510.19626)|**[link](https://github.com/Leevan001/MedReason-R1)**|
-|**2025-10-22**|**XBench: A Comprehensive Benchmark for Visual-Language Explanations in Chest Radiography**|Unconfirmed|[2510.19599](http://arxiv.org/abs/2510.19599)|**[link](https://github.com/Roypic/Benchmarkingattention)**|
-|**2025-10-22**|**Can You Trust What You See? Alpha Channel No-Box Attacks on Video Object Detection**|Unconfirmed|[2510.19574](http://arxiv.org/abs/2510.19574)|null|
-|**2025-10-22**|**A Matter of Time: Revealing the Structure of Time in Vision-Language Models**|Unconfirmed|[2510.19559](http://arxiv.org/abs/2510.19559)|null|
-|**2025-10-22**|**[De&#124;Re]constructing VLMs' Reasoning in Counting**|Unconfirmed|[2510.19555](http://arxiv.org/abs/2510.19555)|
-|**2025-10-22**|**CARES: Context-Aware Resolution Selector for VLMs**|Unconfirmed|[2510.19496](http://arxiv.org/abs/2510.19496)|**[link](https://github.com/mkimhi/CARES)**|
-|**2025-10-22**|**Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes**|Unconfirmed|[2510.19400](http://arxiv.org/abs/2510.19400)|**[link](https://github.com/microsoft/MV-RoboBench)**|
-|**2025-10-22**|**A Training-Free Framework for Open-Vocabulary Image Segmentation and Recognition with EfficientNet and CLIP**|Unconfirmed|[2510.19333](http://arxiv.org/abs/2510.19333)|null|
-|**2025-10-22**|**Unified Reinforcement and Imitation Learning for Vision-Language Models**|Unconfirmed|[2510.19307](http://arxiv.org/abs/2510.19307)|**[link](https://byungkwanlee.github.io/RIL-page)**|
-|**2025-10-22**|**Hierarchical DLO Routing with Reinforcement Learning and In-Context Vision-language Models**|Unconfirmed|[2510.19268](http://arxiv.org/abs/2510.19268)|null|
-|**2025-10-22**|**Preliminary Use of Vision Language Model Driven Extraction of Mouse Behavior Towards Understanding Fear Expression**|Unconfirmed|[2510.19160](http://arxiv.org/abs/2510.19160)|null|
-|**2025-10-21**|**PoSh: Using Scene Graphs To Guide LLMs-as-a-Judge For Detailed Image Descriptions**|Unconfirmed|[2510.19060](http://arxiv.org/abs/2510.19060)|**[link](https://github.com/amith-ananthram/posh)**|
-|**2025-10-21**|**DSI-Bench: A Benchmark for Dynamic Spatial Intelligence**|Unconfirmed|[2510.18873](http://arxiv.org/abs/2510.18873)|null|
-|**2025-10-21**|**FedDEAP: Adaptive Dual-Prompt Tuning for Multi-Domain Federated Learning**|Unconfirmed|[2510.18837](http://arxiv.org/abs/2510.18837)|null|
-|**2025-10-21**|**Seg the HAB: Language-Guided Geospatial Algae Bloom Reasoning and Segmentation**|Unconfirmed|[2510.18751](http://arxiv.org/abs/2510.18751)|null|
 
 </div>
 
-<p class="page-summary">共 6398 篇 · 第 93 / 128 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6414 篇 · 第 93 / 129 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-94.html">94</a>
 <a href="./page-95.html">95</a>
 <span class="page-gap">…</span>
-<a href="./page-128.html">128</a>
+<a href="./page-129.html">129</a>
 <a href="./page-94.html" rel="next">下一页</a>
 </nav>
 
