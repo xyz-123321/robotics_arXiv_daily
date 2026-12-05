@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4203 篇 · 第 64 / 85 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4232 篇 · 第 64 / 85 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,35 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-22**|**VO-DP: Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation**|Unconfirmed|[2510.15530](http://arxiv.org/abs/2510.15530)|null|
+|**2025-10-17**|**Exploring Conditions for Diffusion models in Robotic Control**|Unconfirmed|[2510.15510](http://arxiv.org/abs/2510.15510)|**[link](https://orca-rc.github.io/)**|
+|**2025-10-17**|**Learning to Answer from Correct Demonstrations**|Unconfirmed|[2510.15464](http://arxiv.org/abs/2510.15464)|null|
+|**2025-10-17**|**GaussGym: An open-source real-to-sim framework for learning locomotion from pixels**|Unconfirmed|[2510.15352](http://arxiv.org/abs/2510.15352)|null|
+|**2025-10-16**|**RM-RL: Role-Model Reinforcement Learning for Precise Robot Manipulation**|Unconfirmed|[2510.15189](http://arxiv.org/abs/2510.15189)|null|
+|**2025-10-18**|**VT-Refine: Learning Bimanual Assembly with Visuo-Tactile Feedback via Simulation Fine-Tuning**|Unconfirmed|[2510.14930](http://arxiv.org/abs/2510.14930)|**[link](https://binghao-huang.github.io/vt_refine/)**|
+|**2025-10-16**|**SADCHER: Scheduling using Attention-based Dynamic Coalitions of Heterogeneous Robots in Real-Time**|Unconfirmed|[2510.14851](http://arxiv.org/abs/2510.14851)|**[link](https://autonomousrobots.nl/paper_websites/sadcher_MRTA/)**|
+|**2025-10-16**|**RL-100: Performant Robotic Manipulation with Real-World Reinforcement Learning**|Unconfirmed|[2510.14830](http://arxiv.org/abs/2510.14830)|**[link](https://lei-kun.github.io/RL-100/)**|
+|**2025-10-16**|**Open TeleDex: A Hardware-Agnostic Teleoperation System for Imitation Learning based Dexterous Manipulation**|Unconfirmed|[2510.14771](http://arxiv.org/abs/2510.14771)|null|
+|**2025-10-16**|**Accelerated Multi-Modal Motion Planning Using Context-Conditioned Diffusion Models**|Unconfirmed|[2510.14615](http://arxiv.org/abs/2510.14615)|null|
+|**2025-10-16**|**Restoring Noisy Demonstration for Imitation Learning With Diffusion Models**|Unconfirmed|[2510.14467](http://arxiv.org/abs/2510.14467)|null|
+|**2025-10-16**|**Expertise need not monopolize: Action-Specialized Mixture of Experts for Vision-Language-Action Learning**|Unconfirmed|[2510.14300](http://arxiv.org/abs/2510.14300)|null|
+|**2025-10-15**|**ViTacGen: Robotic Pushing with Vision-to-Touch Generation**|Unconfirmed|[2510.14117](http://arxiv.org/abs/2510.14117)|null|
+|**2025-10-15**|**Optimistic Reinforcement Learning-Based Skill Insertions for Task and Motion Planning**|Unconfirmed|[2510.14065](http://arxiv.org/abs/2510.14065)|null|
+|**2025-10-17**|**CausalVerse: Benchmarking Causal Representation Learning with Configurable High-Fidelity Simulations**|Unconfirmed|[2510.14049](http://arxiv.org/abs/2510.14049)|null|
+|**2025-10-15**|**LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models**|Unconfirmed|[2510.13626](http://arxiv.org/abs/2510.13626)|null|
+|**2025-10-15**|**Efficient Force and Stiffness Prediction in Robotic Produce Handling with a Piezoresistive Pressure Sensor**|Unconfirmed|[2510.13616](http://arxiv.org/abs/2510.13616)|**[link](https://drive.google.com/drive/folders/1jol-_z6gaUfjpL1Qi7EG420usTbVSodv?usp=sharing)**|
+|**2025-10-15**|**Active Tactile Exploration for Rigid Body Pose and Shape Estimation**|Unconfirmed|[2510.13595](http://arxiv.org/abs/2510.13595)|null|
+|**2025-10-15**|**Tactile-Conditioned Diffusion Policy for Force-Aware Robotic Manipulation**|Unconfirmed|[2510.13324](http://arxiv.org/abs/2510.13324)|null|
+|**2025-10-15**|**Model-agnostic Adversarial Attack and Defense for Vision-Language-Action Models**|Unconfirmed|[2510.13237](http://arxiv.org/abs/2510.13237)|null|
+|**2025-10-15**|**Beyond Static LLM Policies: Imitation-Enhanced Reinforcement Learning for Recommendation**|Unconfirmed|[2510.13229](http://arxiv.org/abs/2510.13229)|**[link](https://github.com/ArronDZhang/IL-Rec)**|
+|**2025-10-15**|**VLA-0: Building State-of-the-Art VLAs with Zero Modification**|Unconfirmed|[2510.13054](http://arxiv.org/abs/2510.13054)|null|
+|**2025-10-14**|**Development of a Linear Guide-Rail Testbed for Physically Emulating ISAM Operations**|Unconfirmed|[2510.13005](http://arxiv.org/abs/2510.13005)|null|
+|**2025-10-14**|**Actron3D: Learning Actionable Neural Functions from Videos for Transferable Robotic Manipulation**|Unconfirmed|[2510.12971](http://arxiv.org/abs/2510.12971)|null|
+|**2025-10-14**|**Learning to Grasp Anything by Playing with Random Toys**|Unconfirmed|[2510.12866](http://arxiv.org/abs/2510.12866)|null|
+|**2025-10-14**|**Automated Behavior Planning for Fruit Tree Pruning via Redundant Robot Manipulators: Addressing the Behavior Planning Challenge**|Unconfirmed|[2510.12509](http://arxiv.org/abs/2510.12509)|null|
+|**2025-10-14**|**Fast Visuomotor Policy for Robotic Manipulation**|Unconfirmed|[2510.12483](http://arxiv.org/abs/2510.12483)|null|
+|**2025-10-14**|**Robot Learning: A Tutorial**|Unconfirmed|[2510.12403](http://arxiv.org/abs/2510.12403)|null|
+|**2025-10-14**|**Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking**|Unconfirmed|[2510.12392](http://arxiv.org/abs/2510.12392)|**[link](https://github.com/junhyukso/SGAC)**|
 |**2025-10-14**|**Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications**|Unconfirmed|[2510.12215](http://arxiv.org/abs/2510.12215)|**[link](https://chanwookim971024.github.io/PioneeR/)**|
 |**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|Unconfirmed|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
 |**2025-10-14**|**ManiAgent: An Agentic Framework for General Robotic Manipulation**|Unconfirmed|[2510.11660](http://arxiv.org/abs/2510.11660)|null|
@@ -56,39 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**Failure Prediction at Runtime for Generative Robot Policies**|Unconfirmed|[2510.09459](http://arxiv.org/abs/2510.09459)|**[link](https://tum-lsy.github.io/fiper_website.)**|
 |**2025-10-10**|**Rate optimal learning of equilibria from data**|Unconfirmed|[2510.09325](http://arxiv.org/abs/2510.09325)|null|
 |**2025-10-10**|**Glovity: Learning Dexterous Contact-Rich Manipulation via Spatial Wrench Feedback Teleoperation System**|Unconfirmed|[2510.09229](http://arxiv.org/abs/2510.09229)|null|
-|**2025-10-10**|**FM-IRL: Flow-Matching for Reward Modeling and Policy Regularization in Reinforcement Learning**|Unconfirmed|[2510.09222](http://arxiv.org/abs/2510.09222)|null|
-|**2025-10-10**|**When a Robot is More Capable than a Human: Learning from Constrained Demonstrators**|Unconfirmed|[2510.09096](http://arxiv.org/abs/2510.09096)|null|
-|**2025-10-10**|**iMoWM: Taming Interactive Multi-Modal World Model for Robotic Manipulation**|Unconfirmed|[2510.09036](http://arxiv.org/abs/2510.09036)|null|
-|**2025-10-09**|**Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation**|Unconfirmed|[2510.08807](http://arxiv.org/abs/2510.08807)|null|
-|**2025-10-09**|**Geometry-aware Policy Imitation**|Unconfirmed|[2510.08787](http://arxiv.org/abs/2510.08787)|null|
-|**2025-10-09**|**Point and Go: Intuitive Reference Frame Reallocation in Mode Switching for Assistive Robotics**|Unconfirmed|[2510.08753](http://arxiv.org/abs/2510.08753)|null|
-|**2025-10-09**|**Agent Learning via Early Experience**|Unconfirmed|[2510.08558](http://arxiv.org/abs/2510.08558)|null|
-|**2025-10-09**|**R2RGEN: Real-to-Real 3D Data Generation for Spatially Generalized Manipulation**|Unconfirmed|[2510.08547](http://arxiv.org/abs/2510.08547)|**[link](https://r2rgen.github.io/)**|
-|**2025-10-09**|**Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge**|Unconfirmed|[2510.08316](http://arxiv.org/abs/2510.08316)|null|
-|**2025-10-09**|**FastUMI-100K: Advancing Data-driven Robotic Manipulation with a Large-scale UMI-style Dataset**|Unconfirmed|[2510.08022](http://arxiv.org/abs/2510.08022)|**[link](https://github.com/MrKeee/FastUMI-100K)**|
-|**2025-10-09**|**DM1: MeanFlow with Dispersive Regularization for 1-Step Robotic Manipulation**|Unconfirmed|[2510.07865](http://arxiv.org/abs/2510.07865)|**[link](https://guowei-zou.github.io/dm1/)**|
-|**2025-10-09**|**Trajectory Conditioned Cross-embodiment Skill Transfer**|Unconfirmed|[2510.07773](http://arxiv.org/abs/2510.07773)|null|
-|**2025-10-11**|**Differentiable Particle Optimization for Fast Sequential Manipulation**|Unconfirmed|[2510.07674](http://arxiv.org/abs/2510.07674)|null|
-|**2025-10-08**|**WristWorld: Generating Wrist-Views via 4D World Models for Robotic Manipulation**|Unconfirmed|[2510.07313](http://arxiv.org/abs/2510.07313)|null|
-|**2025-10-09**|**TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2510.07181](http://arxiv.org/abs/2510.07181)|null|
-|**2025-10-08**|**DecompGAIL: Learning Realistic Traffic Behaviors with Decomposed Multi-Agent Generative Adversarial Imitation Learning**|Unconfirmed|[2510.06913](http://arxiv.org/abs/2510.06913)|null|
-|**2025-10-07**|**Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels**|Unconfirmed|[2510.06499](http://arxiv.org/abs/2510.06499)|null|
-|**2025-10-07**|**EmbodiedCoder: Parameterized Embodied Mobile Manipulation via Modern Coding Model**|Unconfirmed|[2510.06207](http://arxiv.org/abs/2510.06207)|**[link](https://anonymous.4open.science/w/Embodied-Coder/)**|
-|**2025-10-07**|**Differentiable Model Predictive Control on the GPU**|Unconfirmed|[2510.06179](http://arxiv.org/abs/2510.06179)|null|
-|**2025-10-07**|**Towards Autonomous Tape Handling for Robotic Wound Redressing**|Unconfirmed|[2510.06127](http://arxiv.org/abs/2510.06127)|null|
-|**2025-10-07**|**Learning to Crawl: Latent Model-Based Reinforcement Learning for Soft Robotic Adaptive Locomotion**|Unconfirmed|[2510.05957](http://arxiv.org/abs/2510.05957)|null|
-|**2025-10-07**|**VCoT-Grasp: Grasp Foundation Models with Visual Chain-of-Thought Reasoning for Language-driven Grasp Generation**|Unconfirmed|[2510.05827](http://arxiv.org/abs/2510.05827)|null|
-|**2025-10-07**|**DeLTa: Demonstration and Language-Guided Novel Transparent Object Manipulation**|Unconfirmed|[2510.05662](http://arxiv.org/abs/2510.05662)|**[link](https://sites.google.com/view/DeLTa25/)**|
-|**2025-10-07**|**Teaching Machines to Speak Using Articulatory Control**|Unconfirmed|[2510.05619](http://arxiv.org/abs/2510.05619)|null|
-|**2025-10-07**|**Correlation-Aware Dual-View Pose and Velocity Estimation for Dynamic Robotic Manipulation**|Unconfirmed|[2510.05536](http://arxiv.org/abs/2510.05536)|null|
-|**2025-10-06**|**VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing**|Unconfirmed|[2510.05213](http://arxiv.org/abs/2510.05213)|null|
-|**2025-10-06**|**Curiosity-Driven Co-Development of Action and Language in Robots Through Self-Exploration**|Unconfirmed|[2510.05013](http://arxiv.org/abs/2510.05013)|null|
-|**2025-10-06**|**Hands-Free Heritage: Automated 3D Scanning for Cultural Heritage Digitization**|Unconfirmed|[2510.04781](http://arxiv.org/abs/2510.04781)|null|
-|**2025-10-06**|**MobRT: A Digital Twin-Based Framework for Scalable Learning in Mobile Manipulation**|Unconfirmed|[2510.04592](http://arxiv.org/abs/2510.04592)|null|
 
 </div>
 
-<p class="page-summary">共 4203 篇 · 第 64 / 85 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4232 篇 · 第 64 / 85 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

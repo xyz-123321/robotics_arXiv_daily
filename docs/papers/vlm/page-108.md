@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 108 / 129 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 108 / 129 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-12**|**3DFroMLLM: 3D Prototype Generation only from Pretrained Multimodal LLMs**|Unconfirmed|[2508.08821](http://arxiv.org/abs/2508.08821)|null|
+|**2025-08-12**|**SafeFix: Targeted Model Repair via Controlled Image Generation**|Unconfirmed|[2508.08701](http://arxiv.org/abs/2508.08701)|**[link](https://github.com/oxu2/SafeFix)**|
+|**2025-08-12**|**STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision**|Unconfirmed|[2508.08688](http://arxiv.org/abs/2508.08688)|null|
+|**2025-08-12**|**AME: Aligned Manifold Entropy for Robust Vision-Language Distillation**|Unconfirmed|[2508.08644](http://arxiv.org/abs/2508.08644)|null|
+|**2025-08-13**|**Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization**|Unconfirmed|[2508.08604](http://arxiv.org/abs/2508.08604)|null|
+|**2025-08-12**|**Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation**|Unconfirmed|[2508.08570](http://arxiv.org/abs/2508.08570)|null|
+|**2025-08-11**|**VISOR: Visual Input-based Steering for Output Redirection in Vision-Language Models**|Unconfirmed|[2508.08521](http://arxiv.org/abs/2508.08521)|null|
+|**2025-08-11**|**Re:Verse -- Can Your VLM Read a Manga?**|Unconfirmed|[2508.08508](http://arxiv.org/abs/2508.08508)|null|
+|**2025-08-11**|**ODYSSEY: Open-World Quadrupeds Exploration and Manipulation for Long-Horizon Tasks**|Unconfirmed|[2508.08240](http://arxiv.org/abs/2508.08240)|null|
+|**2025-08-11**|**Spatial-ORMLLM: Improve Spatial Relation Understanding in the Operating Room with Multimodal Large Language Model**|Unconfirmed|[2508.08199](http://arxiv.org/abs/2508.08199)|null|
+|**2025-08-11**|**BadPromptFL: A Novel Backdoor Threat to Prompt-based Federated Learning in Multimodal Models**|Unconfirmed|[2508.08040](http://arxiv.org/abs/2508.08040)|null|
+|**2025-08-11**|**TRIDE: A Text-assisted Radar-Image weather-aware fusion network for Depth Estimation**|Unconfirmed|[2508.08038](http://arxiv.org/abs/2508.08038)|**[link](https://github.com/harborsarah/TRIDE)**|
+|**2025-08-11**|**TAG: A Simple Yet Effective Temporal-Aware Approach for Zero-Shot Video Temporal Grounding**|Unconfirmed|[2508.07925](http://arxiv.org/abs/2508.07925)|**[link](https://github.com/Nuetee/TAG)**|
+|**2025-08-11**|**RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering**|Unconfirmed|[2508.07918](http://arxiv.org/abs/2508.07918)|null|
+|**2025-08-11**|**CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning**|Unconfirmed|[2508.07871](http://arxiv.org/abs/2508.07871)|null|
+|**2025-08-11**|**Effortless Vision-Language Model Specialization in Histopathology without Annotation**|Unconfirmed|[2508.07835](http://arxiv.org/abs/2508.07835)|**[link](https://github.com/DeepMicroscopy/Annotation-free-VLM-specialization)**|
+|**2025-08-11**|**MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization**|Unconfirmed|[2508.07833](http://arxiv.org/abs/2508.07833)|**[link](https://anaekin.github.io/MIMIC)**|
+|**2025-08-11**|**Architectural Co-Design for Zero-Shot Anomaly Detection: Decoupling Representation and Dynamically Fusing Features in CLIP**|Unconfirmed|[2508.07819](http://arxiv.org/abs/2508.07819)|**[link](https://github.com/cockmake/ACD-CLIP)**|
+|**2025-08-11**|**SwarmVLM: VLM-Guided Impedance Control for Autonomous Navigation of Heterogeneous Robots in Dynamic Warehousing**|Unconfirmed|[2508.07814](http://arxiv.org/abs/2508.07814)|null|
+|**2025-08-11**|**Grasp-HGN: Grasping the Unexpected**|Unconfirmed|[2508.07648](http://arxiv.org/abs/2508.07648)|null|
+|**2025-08-11**|**Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents**|Unconfirmed|[2508.07642](http://arxiv.org/abs/2508.07642)|null|
+|**2025-08-11**|**InterChart: Benchmarking Visual Reasoning Across Decomposed and Distributed Chart Information**|Unconfirmed|[2508.07630](http://arxiv.org/abs/2508.07630)|null|
+|**2025-08-11**|**AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning**|Unconfirmed|[2508.07626](http://arxiv.org/abs/2508.07626)|null|
 |**2025-08-11**|**Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2508.07570](http://arxiv.org/abs/2508.07570)|null|
 |**2025-08-10**|**FormCoach: Lift Smarter, Not Harder**|Unconfirmed|[2508.07501](http://arxiv.org/abs/2508.07501)|null|
 |**2025-08-10**|**Freeze and Reveal: Exposing Modality Bias in Vision-Language Models**|Unconfirmed|[2508.07432](http://arxiv.org/abs/2508.07432)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-07**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
 |**2025-08-07**|**RegionMed-CLIP: A Region-Aware Multimodal Contrastive Learning Pre-trained Model for Medical Image Understanding**|Unconfirmed|[2508.05244](http://arxiv.org/abs/2508.05244)|null|
 |**2025-08-07**|**Navigating the Trade-off: A Synthesis of Defensive Strategies for Zero-Shot Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2508.05237](http://arxiv.org/abs/2508.05237)|null|
-|**2025-08-07**|**ReasoningTrack: Chain-of-Thought Reasoning for Long-term Vision-Language Tracking**|Unconfirmed|[2508.05221](http://arxiv.org/abs/2508.05221)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
-|**2025-08-07**|**SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images**|Unconfirmed|[2508.05202](http://arxiv.org/abs/2508.05202)|**[link](https://github.com/MiliLab/SPEX)**|
-|**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|Unconfirmed|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
-|**2025-08-07**|**Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation**|Unconfirmed|[2508.05008](http://arxiv.org/abs/2508.05008)|null|
-|**2025-08-07**|**Attribute Guidance With Inherent Pseudo-label For Occluded Person Re-identification**|Unconfirmed|[2508.04998](http://arxiv.org/abs/2508.04998)|null|
-|**2025-08-07**|**Unified modality separation: A vision-language framework for unsupervised domain adaptation**|Unconfirmed|[2508.04987](http://arxiv.org/abs/2508.04987)|null|
-|**2025-08-07**|**Accelerating Conditional Prompt Learning via Masked Image Modeling for Vision-Language Models**|Unconfirmed|[2508.04942](http://arxiv.org/abs/2508.04942)|null|
-|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|Unconfirmed|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
-|**2025-08-06**|**Automated Bug Frame Retrieval from Gameplay Videos Using Vision-Language Models**|Unconfirmed|[2508.04895](http://arxiv.org/abs/2508.04895)|null|
-|**2025-08-06**|**Dual-Stream Attention with Multi-Modal Queries for Object Detection in Transportation Applications**|Unconfirmed|[2508.04868](http://arxiv.org/abs/2508.04868)|**[link](https://github.com/DET-LIP/DAMM}{GitHub)**|
-|**2025-08-01**|**MMRAG-DocQA: A Multi-Modal Retrieval-Augmented Generation Method for Document Question-Answering with Hierarchical Index and Multi-Granularity Retrieval**|Unconfirmed|[2508.00579](http://arxiv.org/abs/2508.00579)|null|
-|**2025-08-01**|**Training-Free Class Purification for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2508.00557](http://arxiv.org/abs/2508.00557)|null|
-|**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|Unconfirmed|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
-|**2025-08-01**|**Your other Left! Vision-Language Models Fail to Identify Relative Positions in Medical Images**|Unconfirmed|[2508.00549](http://arxiv.org/abs/2508.00549)|null|
-|**2025-08-01**|**EFlat-LoRA: Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond**|Unconfirmed|[2508.00522](http://arxiv.org/abs/2508.00522)|null|
-|**2025-08-01**|**When Vision-Language Model (VLM) Meets Beam Prediction: A Multimodal Contrastive Learning Framework**|Unconfirmed|[2508.00456](http://arxiv.org/abs/2508.00456)|null|
-|**2025-08-01**|**CLIPTime: Time-Aware Multimodal Representation Learning from Images and Text**|Unconfirmed|[2508.00447](http://arxiv.org/abs/2508.00447)|null|
-|**2025-08-01**|**AutoDebias: Automated Framework for Debiasing Text-to-Image Models**|Unconfirmed|[2508.00445](http://arxiv.org/abs/2508.00445)|null|
-|**2025-08-01**|**Sari Sandbox: A Virtual Retail Store Environment for Embodied AI Agents**|Unconfirmed|[2508.00400](http://arxiv.org/abs/2508.00400)|**[link](https://github.com/upeee/sari-sandbox-env)**|
-|**2025-08-01**|**iSafetyBench: A video-language benchmark for safety in industrial environment**|Unconfirmed|[2508.00399](http://arxiv.org/abs/2508.00399)|**[link](https://github.com/iSafetyBench/data)**|
-|**2025-08-01**|**Decouple before Align: Visual Disentanglement Enhances Prompt Tuning**|Unconfirmed|[2508.00395](http://arxiv.org/abs/2508.00395)|**[link](https://github.com/Ferenas/DAPT)**|
-|**2025-08-01**|**SA-GCS: Semantic-Aware Gaussian Curriculum Scheduling for UAV Vision-Language Navigation**|Unconfirmed|[2508.00390](http://arxiv.org/abs/2508.00390)|null|
-|**2025-08-01**|**CoRGI: Verified Chain-of-Thought Reasoning with Visual Grounding**|Unconfirmed|[2508.00378](http://arxiv.org/abs/2508.00378)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 108 / 129 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 108 / 129 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>

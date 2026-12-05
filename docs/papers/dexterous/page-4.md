@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 754 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-22**|**EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions**|Unconfirmed|[2610.31845](http://arxiv.org/abs/2610.31845)|**[link](https://lin-shan.com/EgoForesight)**|
+|**2026-10-22**|**PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning**|Unconfirmed|[2610.31299](http://arxiv.org/abs/2610.31299)|**[link](https://virtualhumans.mpi-inf.mpg.de/PiHand/)**|
+|**2026-10-22**|**DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models**|Unconfirmed|[2610.30781](http://arxiv.org/abs/2610.30781)|**[link](https://dexplicit.github.io)**|
+|**2026-10-21**|**Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives**|Unconfirmed|[2610.30438](http://arxiv.org/abs/2610.30438)|**[link](https://www.annualreviews.org)**|
+|**2026-10-21**|**PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits**|Unconfirmed|[2610.29030](http://arxiv.org/abs/2610.29030)|**[link](https://lnkd.in/p/er-NRfMn)**|
+|**2026-10-20**|**COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation**|Unconfirmed|[2610.28948](http://arxiv.org/abs/2610.28948)|**[link](https://cowboy-manip.com)**|
 |**2026-10-20**|**T-WLA: Bridging Slow Vision and Fast Touch**|Unconfirmed|[2610.28814](http://arxiv.org/abs/2610.28814)|null|
 |**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Unconfirmed|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
 |**2026-10-20**|**Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data**|Unconfirmed|[2610.27995](http://arxiv.org/abs/2610.27995)|null|
@@ -78,16 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**OmniDex: Scaling Dexterous Hand Grasping to Diverse Cluttered Scenes**|Unconfirmed|[2610.11194](http://arxiv.org/abs/2610.11194)|null|
 |**2026-10-07**|**OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video**|Unconfirmed|[2610.10855](http://arxiv.org/abs/2610.10855)|**[link](https://hydrofoooil.github.io/OmniHOI/)**|
 |**2026-10-07**|**Cross-Embodiment Robot Foundation World Models with Latent Actions**|Unconfirmed|[2610.10846](http://arxiv.org/abs/2610.10846)|null|
-|**2026-10-07**|**Temporal Visuo-Tactile Learning for Dexterous Grasp Stability**|Unconfirmed|[2610.10283](http://arxiv.org/abs/2610.10283)|**[link](https://lasr-lab.github.io/dexterous-grasp-stability/)**|
-|**2026-10-07**|**Co ${}^{2}$ Skill: Whole-Body Control via Skill Composition for Long-Horizon Human-Environment Interaction**|Unconfirmed|[2610.09291](http://arxiv.org/abs/2610.09291)|**[link](https://canoneod.github.io/projects/coskill/)**|
-|**2026-10-06**|**EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation**|Unconfirmed|[2610.07969](http://arxiv.org/abs/2610.07969)|null|
-|**2026-10-06**|**EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors**|Unconfirmed|[2610.07681](http://arxiv.org/abs/2610.07681)|**[link](https://eigendexplore.github.io/)**|
-|**2026-10-05**|**ReDex: Repairing Sim-to-Real Dexterous Policies by Finger-Level Compliant Interaction**|Unconfirmed|[2610.07525](http://arxiv.org/abs/2610.07525)|null|
-|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
 
 </div>
 
-<p class="page-summary">共 754 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

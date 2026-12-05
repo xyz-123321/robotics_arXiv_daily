@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 438 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 460 篇 · 第 7 / 10 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -26,6 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">7</span>
 <a href="./page-8.html">8</a>
 <a href="./page-9.html">9</a>
+<a href="./page-10.html">10</a>
 <a href="./page-8.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +34,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-10**|**Koopman Model-Based Reinforcement Learning**|Unconfirmed|[2611.14186](https://arxiv.org/abs/2611.14186)|null|
+|**2026-11-10**|**Model-Free Runtime Measurement of Task-Relevant Information**|Unconfirmed|[2611.14111](https://arxiv.org/abs/2611.14111)|null|
+|**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
+|**2026-11-10**|**DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments**|Unconfirmed|[2611.13499](https://arxiv.org/abs/2611.13499)|null|
+|**2026-11-10**|**ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control**|Unconfirmed|[2611.13482](https://arxiv.org/abs/2611.13482)|null|
+|**2026-11-09**|**Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation**|Unconfirmed|[2611.13382](https://arxiv.org/abs/2611.13382)|null|
+|**2026-11-09**|**Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics**|Unconfirmed|[2611.13161](https://arxiv.org/abs/2611.13161)|null|
+|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
+|**2026-11-09**|**DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander**|Unconfirmed|[2611.12824](https://arxiv.org/abs/2611.12824)|null|
+|**2026-11-09**|**Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation**|Unconfirmed|[2611.12818](https://arxiv.org/abs/2611.12818)|null|
+|**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|Unconfirmed|[2611.12676](https://arxiv.org/abs/2611.12676)|null|
+|**2026-11-09**|**Simulation-aided Reinforcement Learning with Control Variates**|Unconfirmed|[2611.12643](https://arxiv.org/abs/2611.12643)|**[link](https://github.com/OmerHemo/Simulation-Aided-Reinforcement-Learning-with-Control-Variates)**|
+|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
+|**2026-11-09**|**RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies**|Unconfirmed|[2611.12251](https://arxiv.org/abs/2611.12251)|null|
+|**2026-11-09**|**Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs**|Unconfirmed|[2611.12205](https://arxiv.org/abs/2611.12205)|null|
+|**2026-11-09**|**SPARK: Simple Post-training for Adapting pRetrained Knowledge to Robot Control**|Unconfirmed|[2611.12102](https://arxiv.org/abs/2611.12102)|null|
+|**2026-11-09**|**OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation**|Unconfirmed|[2611.11996](https://arxiv.org/abs/2611.11996)|null|
+|**2026-11-09**|**An Evaluation of Tabular Foundation Models as Training-Free World Models**|Unconfirmed|[2611.11921](https://arxiv.org/abs/2611.11921)|null|
+|**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Unconfirmed|[2611.11868](https://arxiv.org/abs/2611.11868)|null|
+|**2026-11-09**|**Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years**|Unconfirmed|[2611.11718](https://arxiv.org/abs/2611.11718)|null|
+|**2026-11-09**|**Data-Driven Precision Control of Soft Helicoid Robots**|Unconfirmed|[2611.11709](https://arxiv.org/abs/2611.11709)|null|
+|**2026-11-08**|**Qubit-to-Motion: Traceable Action Provenance in Hybrid QRL for Robotic Bin-Packing Sequencing**|Unconfirmed|[2611.11580](https://arxiv.org/abs/2611.11580)|null|
 |**2026-11-08**|**Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents**|Unconfirmed|[2611.11509](https://arxiv.org/abs/2611.11509)|null|
 |**2026-11-08**|**From Festival Video to the Stage: A Sim-to-Real Ladder for Long-Horizon Expressive Whole-Body Dance on a Commercial Humanoid**|Unconfirmed|[2611.11127](https://arxiv.org/abs/2611.11127)|null|
 |**2026-11-07**|**BRACE: Belief-guided Residual Adaptive Control for Safe Navigation under Unknown Disturbances**|Unconfirmed|[2611.10938](https://arxiv.org/abs/2611.10938)|null|
@@ -61,32 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-05**|**Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement**|Unconfirmed|[2611.08318](https://arxiv.org/abs/2611.08318)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge)**|
 |**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](https://arxiv.org/abs/2611.08308)|null|
 |**2026-11-05**|**Detecting Silent Faults at the Environment-Trainer Boundary in Reinforcement Learning**|Unconfirmed|[2611.08144](https://arxiv.org/abs/2611.08144)|**[link](https://github.com/PlugRL)**|
-|**2026-11-05**|**TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation**|Unconfirmed|[2611.07881](https://arxiv.org/abs/2611.07881)|null|
-|**2026-11-05**|**Learning Robotic World Models with Semantic and Visual Feedback**|Unconfirmed|[2611.07850](https://arxiv.org/abs/2611.07850)|**[link](https://github.com/Alexander-wu/RoboImagine)**|
-|**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|Unconfirmed|[2611.07532](https://arxiv.org/abs/2611.07532)|null|
-|**2026-11-05**|**Dynamic Watermarking and Action-Conditioned Latent Dynamics for Secure Vision-Based Controllers**|Unconfirmed|[2611.07403](https://arxiv.org/abs/2611.07403)|null|
-|**2026-11-05**|**Efficient Diffusion Policy Fine Tuning with Latent Noise Representation Bridging**|Unconfirmed|[2611.07275](https://arxiv.org/abs/2611.07275)|null|
-|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Unconfirmed|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
-|**2026-11-04**|**Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement**|Unconfirmed|[2611.06905](https://arxiv.org/abs/2611.06905)|null|
-|**2026-11-04**|**Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models**|Unconfirmed|[2611.06817](https://arxiv.org/abs/2611.06817)|**[link](https://github.com/DAGroup-PKU/HumanNet/tree/Open-HumanWAM)**|
-|**2026-11-04**|**PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World**|Unconfirmed|[2611.06768](https://arxiv.org/abs/2611.06768)|null|
-|**2026-11-04**|**Compounding Physical RSI: Turning Execution Failure into Inherited Capability**|Unconfirmed|[2611.06654](https://arxiv.org/abs/2611.06654)|null|
-|**2026-11-04**|**Dynamic Shape Control of Soft Trunk Robots**|Unconfirmed|[2611.06625](https://arxiv.org/abs/2611.06625)|null|
-|**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|Unconfirmed|[2611.06564](https://arxiv.org/abs/2611.06564)|null|
-|**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Unconfirmed|[2611.06523](https://arxiv.org/abs/2611.06523)|null|
-|**2026-11-04**|**TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics**|Unconfirmed|[2611.06442](https://arxiv.org/abs/2611.06442)|null|
-|**2026-11-04**|**Beyond Terminal Constraints: Reliable Robot Control with Learned Safe Sets**|Unconfirmed|[2611.06196](https://arxiv.org/abs/2611.06196)|null|
-|**2026-11-04**|**Online Adaptation to Latent Physical Properties for Learning from Demonstration**|Unconfirmed|[2611.06118](https://arxiv.org/abs/2611.06118)|null|
-|**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](https://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
-|**2026-11-04**|**Diversity-Aware Experience Replay via Statistical Leverage Scores**|Unconfirmed|[2611.05929](https://arxiv.org/abs/2611.05929)|null|
-|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|Unconfirmed|[2611.05738](https://arxiv.org/abs/2611.05738)|null|
-|**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Unconfirmed|[2611.05667](https://arxiv.org/abs/2611.05667)|null|
-|**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|Unconfirmed|[2611.05372](https://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
-|**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|Unconfirmed|[2611.05295](https://arxiv.org/abs/2611.05295)|null|
 
 </div>
 
-<p class="page-summary">共 438 篇 · 第 7 / 9 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 460 篇 · 第 7 / 10 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -97,6 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">7</span>
 <a href="./page-8.html">8</a>
 <a href="./page-9.html">9</a>
+<a href="./page-10.html">10</a>
 <a href="./page-8.html" rel="next">下一页</a>
 </nav>
 

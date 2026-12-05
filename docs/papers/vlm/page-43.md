@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 43 / 129 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 43 / 129 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-14**|**Calibrated Triage, Not Autonomy: Confidence Estimation for Medical Vision-Language Models**|Unconfirmed|[2606.15910](http://arxiv.org/abs/2606.15910)|null|
+|**2026-06-14**|**VL2Spike: Spike-driven Distillation from VLMs for Low-Power Visual Perception in Embodied AI**|Unconfirmed|[2606.15898](http://arxiv.org/abs/2606.15898)|null|
+|**2026-06-12**|**Gaze Heads: How VLMs Look at What They Describe**|Unconfirmed|[2606.14703](http://arxiv.org/abs/2606.14703)|null|
+|**2026-06-12**|**Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control**|Unconfirmed|[2606.14699](http://arxiv.org/abs/2606.14699)|**[link](https://instruct-particulate.github.io/)**|
+|**2026-06-12**|**CORA: Analyzing and bridging thinking-answer gap in Multimodal RLVR via Consistency-Oriented Reasoning Alignment**|Unconfirmed|[2606.14691](http://arxiv.org/abs/2606.14691)|null|
+|**2026-06-12**|**Dense Coordinate-List Fine-Tuning Induces a Controllable Interference Surface in Vision-Language Models**|Unconfirmed|[2606.14507](http://arxiv.org/abs/2606.14507)|null|
+|**2026-06-12**|**CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation**|Unconfirmed|[2606.14317](http://arxiv.org/abs/2606.14317)|**[link](https://zhuangsh0713.github.io/CausalMotion/)**|
+|**2026-06-12**|**What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from an Update Perspective**|Unconfirmed|[2606.14299](http://arxiv.org/abs/2606.14299)|**[link](https://github.com/walawalagoose/TTABC)**|
+|**2026-06-12**|**One Layer's Trash is Another Layer's Treasure: Adaptive Layer-wise Visual Token Selection in LVLMs**|Unconfirmed|[2606.14277](http://arxiv.org/abs/2606.14277)|null|
+|**2026-06-11**|**Self-Evolving Visual Questioner**|Unconfirmed|[2606.13929](http://arxiv.org/abs/2606.13929)|**[link](https://joliang17.github.io/SelfEvolvingVQG/)**|
+|**2026-06-11**|**Guided Diffusion with Distilled Vision-Language Reliability for Aerial Navigation**|Unconfirmed|[2606.13883](http://arxiv.org/abs/2606.13883)|null|
+|**2026-06-11**|**AnyGoal: Vision-Language Guided Multi-Agent Exploration for Training-Free Lifelong Navigation**|Unconfirmed|[2606.13878](http://arxiv.org/abs/2606.13878)|null|
+|**2026-06-11**|**Mirage Probes: How Vision Models Fake Visual Understanding**|Unconfirmed|[2606.13870](http://arxiv.org/abs/2606.13870)|null|
+|**2026-06-12**|**Improving Robotic Generalist Policies via Flow Reversal Steering**|Unconfirmed|[2606.13675](http://arxiv.org/abs/2606.13675)|null|
+|**2026-06-11**|**SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning**|Unconfirmed|[2606.13673](http://arxiv.org/abs/2606.13673)|**[link](https://spatialclaw.github.io/)**|
+|**2026-06-12**|**Dense Supervision, Sparse Updates: On the Sparsity and Geometry of On-Policy Distillation**|Unconfirmed|[2606.13657](http://arxiv.org/abs/2606.13657)|**[link](https://github.com/SydCS/OPD-Param-Analysis)**|
+|**2026-06-11**|**From Traditional Automation to Embodied Wireless Intelligence: Vision-Language-Action Empowered Physics-Aware Communication Networks**|Unconfirmed|[2606.13458](http://arxiv.org/abs/2606.13458)|null|
+|**2026-06-11**|**Cross-Modal Masked Compositional Concept Modeling for Enhancing Visio-Linguistic Compositionality**|Unconfirmed|[2606.13288](http://arxiv.org/abs/2606.13288)|**[link](https://github.com/hiker-lw/MACCO)**|
+|**2026-06-11**|**Iterative Visual Thinking: Teaching Vision-Language Models Spatial Self-Correction through Visual Feedback**|Unconfirmed|[2606.13156](http://arxiv.org/abs/2606.13156)|null|
+|**2026-06-11**|**PP-OCRv6: From 1.5M to 34.5M Parameters, Surpassing Billion-Scale VLMs on OCR Tasks**|Unconfirmed|[2606.13108](http://arxiv.org/abs/2606.13108)|null|
+|**2026-06-11**|**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**|Unconfirmed|[2606.13040](http://arxiv.org/abs/2606.13040)|null|
+|**2026-06-12**|**DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation**|Unconfirmed|[2606.12994](http://arxiv.org/abs/2606.12994)|null|
+|**2026-06-11**|**OpenMedQ: Broad Open Pretraining for Medical Vision-Language Models**|Unconfirmed|[2606.12953](http://arxiv.org/abs/2606.12953)|null|
 |**2026-06-11**|**Multi-Label Test-Time Adaptation with Bayesian Conditional Priors**|Unconfirmed|[2606.12925](http://arxiv.org/abs/2606.12925)|null|
 |**2026-06-11**|**Bounding Boxes as Goals: Language-Conditioned Grasping via Neuro-Symbolic Planning**|Unconfirmed|[2606.12910](http://arxiv.org/abs/2606.12910)|**[link](https://allisonandreyev.github.io/grasp.github.io/)**|
 |**2026-06-11**|**Magnifying What Matters: Attention-Guided Adaptive Rendering for Visual Text Comprehension**|Unconfirmed|[2606.12898](http://arxiv.org/abs/2606.12898)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-09**|**FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model**|Unconfirmed|[2606.11106](http://arxiv.org/abs/2606.11106)|**[link](https://github.com/mahmoodphd/FADA)**|
 |**2026-06-10**|**Modeling Complex Behaviors: Multi-Personality Composition and Dynamic Switching in Vision-Language Models**|Unconfirmed|[2606.11074](http://arxiv.org/abs/2606.11074)|null|
 |**2026-06-09**|**What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents**|Unconfirmed|[2606.11045](http://arxiv.org/abs/2606.11045)|null|
-|**2026-06-09**|**Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans**|Unconfirmed|[2606.10953](http://arxiv.org/abs/2606.10953)|null|
-|**2026-06-09**|**Task Robustness via Re-Labelling Vision-Action Robot Data**|Unconfirmed|[2606.10918](http://arxiv.org/abs/2606.10918)|**[link](https://akuramshin.github.io/tread)**|
-|**2026-06-09**|**Do VLMs Reason Like Engineers? A Benchmark and a Stage-wise Evaluation**|Unconfirmed|[2606.10833](http://arxiv.org/abs/2606.10833)|null|
-|**2026-06-09**|**MemVenom: Triggered Poisoning of Multimodal Memories in Web Agents**|Unconfirmed|[2606.10742](http://arxiv.org/abs/2606.10742)|null|
-|**2026-06-09**|**AgenticNav: Zero-Shot Vision-and-Language Navigation as a Tool-Calling Harness**|Unconfirmed|[2606.10577](http://arxiv.org/abs/2606.10577)|null|
-|**2026-06-09**|**One Token per Multimodal Evidence: Latent Memory for Resource-Constrained QA**|Unconfirmed|[2606.10572](http://arxiv.org/abs/2606.10572)|**[link](https://github.com/zz1358m/Latent-Memory-Master)**|
-|**2026-06-09**|**Geometric Coastline Localization using Vision-Language Models**|Unconfirmed|[2606.10468](http://arxiv.org/abs/2606.10468)|null|
-|**2026-06-09**|**Do Vision-Language Models See or Guess? Measuring and Reducing Textual-Prior Reliance with a Phrasing-Controlled Benchmark**|Unconfirmed|[2606.10400](http://arxiv.org/abs/2606.10400)|null|
-|**2026-06-09**|**Rethinking Embodied Navigation via Relational Inductive Bias**|Unconfirmed|[2606.10348](http://arxiv.org/abs/2606.10348)|null|
-|**2026-06-09**|**SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation**|Unconfirmed|[2606.10305](http://arxiv.org/abs/2606.10305)|null|
-|**2026-06-08**|**Multi-channel Optical Vision Model**|Unconfirmed|[2606.10253](http://arxiv.org/abs/2606.10253)|null|
-|**2026-06-08**|**Density Ridge Selective Prediction for LLM and VLM Hallucination Detection under Calibration Label Scarcity**|Unconfirmed|[2606.10198](http://arxiv.org/abs/2606.10198)|null|
-|**2026-06-08**|**DB-3DME: From Dataset to Benchmark for Human-aligned Automatic 3D Mesh Evaluation**|Unconfirmed|[2606.10142](http://arxiv.org/abs/2606.10142)|null|
-|**2026-06-08**|**A Controlled Audit of Pretraining Contamination in Public Medical Vision-Language Benchmarks**|Unconfirmed|[2606.10066](http://arxiv.org/abs/2606.10066)|null|
-|**2026-06-08**|**OmniGameArena: A Unified UE5 Benchmark for VLM Game Agents with Improvement Dynamics**|Unconfirmed|[2606.09826](http://arxiv.org/abs/2606.09826)|null|
-|**2026-06-08**|**Your Model Already Knows: Attention-Guided Safety Filter for Vision-Language-Action Models**|Unconfirmed|[2606.09749](http://arxiv.org/abs/2606.09749)|null|
-|**2026-06-08**|**ReCoVLA: VLM-Guided Reward Compilation for Failure Recovery in Vision-Language-Action Policies**|Unconfirmed|[2606.09630](http://arxiv.org/abs/2606.09630)|null|
-|**2026-06-08**|**Popcorn: A Configurable Benchmark for Visual Evidence in Multimodal Movie Recommendation**|Unconfirmed|[2606.09595](http://arxiv.org/abs/2606.09595)|**[link](https://github.com/RecSys-lab/Popcorn)**|
-|**2026-06-08**|**TABVERSE: Benchmarking Cross-Format Table Understanding in LLMs and VLMs**|Unconfirmed|[2606.09578](http://arxiv.org/abs/2606.09578)|null|
-|**2026-06-08**|**LangRetrieval: Language-Guided Self-Evolving Satellite-to-Radar Retrieval via CSI-Driven Reward**|Unconfirmed|[2606.09486](http://arxiv.org/abs/2606.09486)|null|
-|**2026-06-08**|**MUDIDI: A Two-Stage Framework for Multilingual Dictionary Digitization with Language Models**|Unconfirmed|[2606.09435](http://arxiv.org/abs/2606.09435)|**[link](https://github.com/naarm-nlp/mudidi)**|
-|**2026-06-08**|**Guide Me Out: A Framework to Benchmark VLM Operators Communication in Crisis Scenarios**|Unconfirmed|[2606.09428](http://arxiv.org/abs/2606.09428)|null|
-|**2026-06-08**|**CapRL++: Unified Reinforcement Learning with Verifiable Rewards for Dense Image and Video Captioning**|Unconfirmed|[2606.09393](http://arxiv.org/abs/2606.09393)|**[link](https://github.com/InternLM/CapRL.)**|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 43 / 129 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 43 / 129 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

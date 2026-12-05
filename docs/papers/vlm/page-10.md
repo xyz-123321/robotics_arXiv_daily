@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 10 / 129 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 10 / 129 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-29**|**Mobilizing the Archive: Bitext Extraction at Scale from Archival Documents for Extremely Low-resource Languages**|Unconfirmed|[2610.40233](http://arxiv.org/abs/2610.40233)|null|
+|**2026-10-29**|**It Takes Two to Probe, Thousands to Retrieve: Putting Vision--Language Probes to the Retrieval Test**|Unconfirmed|[2610.40124](http://arxiv.org/abs/2610.40124)|null|
+|**2026-10-29**|**How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs**|Unconfirmed|[2610.40039](http://arxiv.org/abs/2610.40039)|null|
+|**2026-10-29**|**Greenscapes: Optimized Vegetation Configurations in Cities**|Unconfirmed|[2610.40007](http://arxiv.org/abs/2610.40007)|**[link](https://github.com/greenscapes-project/greenscapes)**|
+|**2026-10-29**|**M-PFT: Angular Margin for Calibrated Prompt-Tuning of Fine-Tuned Vision-Language Models**|Unconfirmed|[2610.39861](http://arxiv.org/abs/2610.39861)|null|
+|**2026-10-29**|**Aligning Medical Vision Language Models at the Capability Boundary with Entropy Adaptive Rubric Grounding**|Unconfirmed|[2610.39835](http://arxiv.org/abs/2610.39835)|null|
+|**2026-10-29**|**Surrogate Uncertainty for Black-box Visual Grounding**|Unconfirmed|[2610.39798](http://arxiv.org/abs/2610.39798)|null|
+|**2026-10-29**|**Look at Where You Think: Localization-Head Alignment for Fine-Grained Perception in Thinking VLMs**|Unconfirmed|[2610.39649](http://arxiv.org/abs/2610.39649)|null|
+|**2026-10-29**|**Where Do Vision Language Models Fail at 3D Reasoning?**|Unconfirmed|[2610.39639](http://arxiv.org/abs/2610.39639)|**[link](https://github.com/leduckhai/BedBench)**|
+|**2026-10-29**|**Evaluating Cultural Knowledge Editing in Vision-Language Models**|Unconfirmed|[2610.39602](http://arxiv.org/abs/2610.39602)|null|
+|**2026-10-29**|**From Reasoning to Action: Consequence-Grounded Alignment for Vision-Language-Action Models**|Unconfirmed|[2610.39543](http://arxiv.org/abs/2610.39543)|**[link](https://onlyxingxingzyx.github.io/CoRAct/)**|
+|**2026-10-29**|**Timbre: Reliability-aware harmonic consensus for label-free multimodal test-time rexinforcement learning**|Unconfirmed|[2610.39439](http://arxiv.org/abs/2610.39439)|null|
+|**2026-10-29**|**Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction**|Unconfirmed|[2610.39416](http://arxiv.org/abs/2610.39416)|null|
+|**2026-10-29**|**Telling Is Not Seeing: Textual Personas Rarely Make Vision-Language Models Answer Like the People They Describe**|Unconfirmed|[2610.39331](http://arxiv.org/abs/2610.39331)|null|
+|**2026-10-29**|**MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents**|Unconfirmed|[2610.39324](http://arxiv.org/abs/2610.39324)|null|
+|**2026-10-29**|**What Does "Now" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click**|Unconfirmed|[2610.39282](http://arxiv.org/abs/2610.39282)|**[link](https://github.com/multimodal-ai-engineering/preflight-bench)**|
+|**2026-10-27**|**Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video**|Unconfirmed|[2610.37619](http://arxiv.org/abs/2610.37619)|**[link](https://tennis-vision.csail.mit.edu/)**|
+|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Unconfirmed|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
+|**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|Unconfirmed|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
+|**2026-10-27**|**TimeLineXR: An Interactive Exploration of Time in Vision-Language Models**|Unconfirmed|[2610.37349](http://arxiv.org/abs/2610.37349)|**[link](https://github.com/sterngefeuert/timeline-xr)**|
+|**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|Unconfirmed|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
+|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|Unconfirmed|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
+|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|Unconfirmed|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
 |**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|Unconfirmed|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
 |**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|Unconfirmed|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
 |**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|Unconfirmed|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-26**|**PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds**|Unconfirmed|[2610.34921](http://arxiv.org/abs/2610.34921)|null|
 |**2026-10-26**|**LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation**|Unconfirmed|[2610.34901](http://arxiv.org/abs/2610.34901)|**[link](https://github.com/pavodi-NM/le-gda)**|
 |**2026-10-26**|**DecoyCount: Evaluating Visual-Reasoning Misalignment in Counting**|Unconfirmed|[2610.34855](http://arxiv.org/abs/2610.34855)|**[link](https://github.com/elorian-ai/DecoyCount)**|
-|**2026-10-26**|**Seeing Before Naming: Context-Grounded Learning of Novel Visual Concepts**|Unconfirmed|[2610.34846](http://arxiv.org/abs/2610.34846)|null|
-|**2026-10-26**|**Good Rankings, Poor Choices? Rethinking Language-Only Vision-Language Model Selection**|Unconfirmed|[2610.34685](http://arxiv.org/abs/2610.34685)|null|
-|**2026-10-26**|**Video World Models Need Predictable Latents**|Unconfirmed|[2610.34663](http://arxiv.org/abs/2610.34663)|**[link](https://github.com/mattia-scardecchia/predictable-latents)**|
-|**2026-10-26**|**StreamVibe: Proactive Video Agents for Evolving User Intent**|Unconfirmed|[2610.34662](http://arxiv.org/abs/2610.34662)|null|
-|**2026-10-25**|**Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks**|Unconfirmed|[2610.34609](http://arxiv.org/abs/2610.34609)|null|
-|**2026-10-23**|**MiD-VLM: Detecting and Grounding Global Semantic Misinformation in Image-Caption Pairs**|Unconfirmed|[2610.32967](http://arxiv.org/abs/2610.32967)|null|
-|**2026-10-23**|**Beyond Discrete Tokens: Preserving Numerical Continuity in Medical Vision-Language Models**|Unconfirmed|[2610.32948](http://arxiv.org/abs/2610.32948)|null|
-|**2026-10-23**|**Multimodal Generative AI Assists Comprehensive Echocardiographic Interpretation**|Unconfirmed|[2610.32880](http://arxiv.org/abs/2610.32880)|null|
-|**2026-10-23**|**Predictive Long-Horizon Progress Modeling with Action-Aware Quantification**|Unconfirmed|[2610.32776](http://arxiv.org/abs/2610.32776)|null|
-|**2026-10-23**|**OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation**|Unconfirmed|[2610.32596](http://arxiv.org/abs/2610.32596)|null|
-|**2026-10-23**|**UAV-SwarmAgent: Scalable Multi-UAV Reconnaissance and Task Allocation via Code Generation and Vision-Language Reasoning**|Unconfirmed|[2610.32559](http://arxiv.org/abs/2610.32559)|null|
-|**2026-10-23**|**Efficient Zero-Shot Video Anomaly Detection via Signal-Aware Adaptive Fusion (SAAF)**|Unconfirmed|[2610.32486](http://arxiv.org/abs/2610.32486)|**[link](https://github.com/kdawoud91/SAAF)**|
-|**2026-10-23**|**PCFBench: How Far Can Large Vision-Language Models Go in Physics-aware Photonic Inverse Design?**|Unconfirmed|[2610.32485](http://arxiv.org/abs/2610.32485)|null|
-|**2026-10-23**|**PathJev: Decision-Native Vision-Language Modelling for Histopathology**|Unconfirmed|[2610.32478](http://arxiv.org/abs/2610.32478)|**[link](https://github.com/CosmoIknosLab/PathJev)**|
-|**2026-10-23**|**Reading Between the Layers: Cross-Modal Alignment and Representational Hierarchy in Vision Transformers**|Unconfirmed|[2610.32463](http://arxiv.org/abs/2610.32463)|null|
-|**2026-10-23**|**PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models**|Unconfirmed|[2610.32440](http://arxiv.org/abs/2610.32440)|null|
-|**2026-10-23**|**When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning**|Unconfirmed|[2610.32431](http://arxiv.org/abs/2610.32431)|null|
-|**2026-10-23**|**Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images**|Unconfirmed|[2610.32423](http://arxiv.org/abs/2610.32423)|null|
-|**2026-10-23**|**Search-Based Testing of Modality Sensitivity in Vision Language Models**|Unconfirmed|[2610.32360](http://arxiv.org/abs/2610.32360)|null|
-|**2026-10-23**|**LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners**|Unconfirmed|[2610.32348](http://arxiv.org/abs/2610.32348)|null|
-|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Unconfirmed|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
-|**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|Unconfirmed|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
-|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 10 / 129 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 10 / 129 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

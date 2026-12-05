@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|null|
+|**2026-09-08**|**3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints**|Unconfirmed|[2609.08224](http://arxiv.org/abs/2609.08224)|**[link](https://github.com/ziqin-h/3DWay)**|
+|**2026-09-08**|**Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment**|Unconfirmed|[2609.08188](http://arxiv.org/abs/2609.08188)|null|
+|**2026-09-08**|**Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation**|Unconfirmed|[2609.08164](http://arxiv.org/abs/2609.08164)|null|
+|**2026-09-08**|**Observe Before You Alert: Adaptive Driver Alerting with Vision-Language Models**|Unconfirmed|[2609.08130](http://arxiv.org/abs/2609.08130)|null|
+|**2026-09-08**|**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**|Unconfirmed|[2609.08123](http://arxiv.org/abs/2609.08123)|null|
+|**2026-09-07**|**BanglaMemeX: Advancing Cultural Metaphoric Image Interpretation in Bangla with a Multimodal Explainable Dataset**|Unconfirmed|[2609.08029](http://arxiv.org/abs/2609.08029)|null|
+|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|Unconfirmed|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
+|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|Unconfirmed|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
+|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|Unconfirmed|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
+|**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|Unconfirmed|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
+|**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|Unconfirmed|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
+|**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|Unconfirmed|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
+|**2026-09-07**|**Parser-Free VLM Verification for Federated Weakly Supervised Video Anomaly Detection**|Unconfirmed|[2609.07455](http://arxiv.org/abs/2609.07455)|null|
+|**2026-09-07**|**Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification**|Unconfirmed|[2609.07403](http://arxiv.org/abs/2609.07403)|null|
+|**2026-09-07**|**Social Intuition vs. Machine Reasoning: Anticipating Human-Robot Interaction from multiple modalities**|Unconfirmed|[2609.07394](http://arxiv.org/abs/2609.07394)|null|
+|**2026-09-07**|**Can Agents Win the Video Browser Showdown?**|Unconfirmed|[2609.07311](http://arxiv.org/abs/2609.07311)|null|
+|**2026-09-07**|**Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection**|Unconfirmed|[2609.07229](http://arxiv.org/abs/2609.07229)|null|
+|**2026-09-07**|**Phase-and-First-Arrival VLM Feedback for Sparse-Reward Reinforcement Learning in Surgical Manipulation**|Unconfirmed|[2609.07211](http://arxiv.org/abs/2609.07211)|**[link](https://surgphase.verloge.space)**|
+|**2026-09-07**|**PhysMAS: Physics-Grounded Multi-Agent Synthesis of Compositional 4D Gaussians**|Unconfirmed|[2609.07174](http://arxiv.org/abs/2609.07174)|null|
+|**2026-09-07**|**Ambient @ EgoLongQA 2026: Distilling Long-Video perception into a Sub-2B Model**|Unconfirmed|[2609.07154](http://arxiv.org/abs/2609.07154)|null|
+|**2026-09-07**|**NutriBench-Kitchen: Benchmarking Embodied AI for Nutrition Management**|Unconfirmed|[2609.07135](http://arxiv.org/abs/2609.07135)|**[link](https://github.com/V1ol1n/NutriBench-Kitchen)**|
+|**2026-09-07**|**SpatialBlock: Enhancing Spatial Intelligence in LVLMs via Synthetic Block-Stacking Problem**|Unconfirmed|[2609.07064](http://arxiv.org/abs/2609.07064)|**[link](https://github.com/rsoohyun/SpatialBlock)**|
 |**2026-09-07**|**FreqDoor: A Hidden Trojan in the Frequency Domain for Backdoor Attacks on Vision-Language Models**|Unconfirmed|[2609.07048](http://arxiv.org/abs/2609.07048)|null|
 |**2026-09-07**|**Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models**|Unconfirmed|[2609.06967](http://arxiv.org/abs/2609.06967)|**[link](https://github.com/SoongE/ReCalCon)**|
 |**2026-09-07**|**CARDEA: Auditable Reasoning Grounded in Spatial Evidence for End-to-End Coronary Angiography Interpretation**|Unconfirmed|[2609.06931](http://arxiv.org/abs/2609.06931)|**[link](https://huggingface.co/benbayibaurba/cardea-v0.)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-03**|**SVG-Score: Human-Aligned Evaluation of Text-to-SVG Generation**|Unconfirmed|[2609.03806](http://arxiv.org/abs/2609.03806)|null|
 |**2026-09-03**|**A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval**|Unconfirmed|[2609.03788](http://arxiv.org/abs/2609.03788)|null|
 |**2026-09-03**|**Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning**|Unconfirmed|[2609.03729](http://arxiv.org/abs/2609.03729)|null|
-|**2026-09-03**|**MetaStructAtlas: A Grounded 3D Vision-Language Dataset and Benchmark for Functional and Structural Reasoning in Whole-Body PET/CT**|Unconfirmed|[2609.03690](http://arxiv.org/abs/2609.03690)|null|
-|**2026-09-03**|**CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding**|Unconfirmed|[2609.03675](http://arxiv.org/abs/2609.03675)|null|
-|**2026-09-03**|**FailBench: How Reliable are VLMs at Judging Robot Task Success?**|Unconfirmed|[2609.03611](http://arxiv.org/abs/2609.03611)|null|
-|**2026-09-03**|**SafeRI: Recognition and Intervention for Token-Level Safety Intervention in Large Vision Language Models**|Unconfirmed|[2609.03544](http://arxiv.org/abs/2609.03544)|null|
-|**2026-09-03**|**Making Every Tool Call Count: Necessary Tool-Evidence Path Rewards for Agentic Vision-Language Models**|Unconfirmed|[2609.03493](http://arxiv.org/abs/2609.03493)|null|
-|**2026-09-03**|**Lngram v2: Latent N-Gram Memory with Interpretable Discrete Representations**|Unconfirmed|[2609.03426](http://arxiv.org/abs/2609.03426)|null|
-|**2026-09-03**|**Exploring the Potential of Contrastive Language-Image Pre-training for Multi-Source Remote Sensing Data**|Unconfirmed|[2609.03391](http://arxiv.org/abs/2609.03391)|null|
-|**2026-09-03**|**FPCO-Dialog: A Multi-Turn False-Premise Benchmark for Correction and Cooperation in Vision-Language Models**|Unconfirmed|[2609.03331](http://arxiv.org/abs/2609.03331)|**[link](https://github.com/lab-klc/FPCO-Dialog)**|
-|**2026-09-03**|**R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models**|Unconfirmed|[2609.03276](http://arxiv.org/abs/2609.03276)|null|
-|**2026-09-02**|**Who Speaks for the Pruned? Visual Token Pruning as Coverage Optimization**|Unconfirmed|[2609.03158](http://arxiv.org/abs/2609.03158)|null|
-|**2026-09-02**|**Solving the Needle-in-a-Haystack Problem in Mammography Vision-Language Model with Differentiable Subset Sampling**|Unconfirmed|[2609.03085](http://arxiv.org/abs/2609.03085)|**[link](https://github.com/Youngseok0001/TopKSigLIP)**|
-|**2026-09-02**|**Sparse concept attribution for histomorphological hypothesis generation from whole-slide classifiers**|Unconfirmed|[2609.02985](http://arxiv.org/abs/2609.02985)|null|
-|**2026-09-02**|**RVSD: Retrieval Vision Sparse Decoding for Mitigating Visual Hallucinations in Large Vision-Language Models**|Unconfirmed|[2609.02731](http://arxiv.org/abs/2609.02731)|**[link](https://github.com/canjie-liu/RVSD)**|
-|**2026-09-02**|**Characterizing Text Branch Sensitivity in Medical Vision-Language Segmentation via Evidence Decoupling**|Unconfirmed|[2609.02663](http://arxiv.org/abs/2609.02663)|null|
-|**2026-09-03**|**ViSAR: Training-Free Adaptive- $k$ Retrieval for Visual Document Question Answering**|Unconfirmed|[2609.02486](http://arxiv.org/abs/2609.02486)|null|
-|**2026-09-02**|**CA-OPD: Confidence-Aware On-Policy Distillation for Structured Visual Prediction**|Unconfirmed|[2609.02401](http://arxiv.org/abs/2609.02401)|null|
-|**2026-09-02**|**CAPTCHAs in the Agentic Era: Solvers That Learn from Every Encounter**|Unconfirmed|[2609.02393](http://arxiv.org/abs/2609.02393)|null|
-|**2026-09-02**|**TempoGround: State-Aware Streaming Visual Grounding with Vision-Language Models**|Unconfirmed|[2609.02359](http://arxiv.org/abs/2609.02359)|null|
-|**2026-09-02**|**InfraPatch: Cross-Task Targeted Grayscale Patch Attacks on Infrared-Adapted Vision-Language Models**|Unconfirmed|[2609.02233](http://arxiv.org/abs/2609.02233)|null|
-|**2026-09-02**|**LeakageBench: Document-Level Leakage Risk for Redacting Personally Identifiable Information in Document Images**|Unconfirmed|[2609.02207](http://arxiv.org/abs/2609.02207)|null|
-|**2026-09-02**|**Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding**|Unconfirmed|[2609.02187](http://arxiv.org/abs/2609.02187)|null|
-|**2026-09-02**|**Federated LoRA Adaptation of BiomedCLIP Across Four International Chest X-Ray Cohorts**|Unconfirmed|[2609.02101](http://arxiv.org/abs/2609.02101)|null|
-|**2026-09-02**|**Test-Time Logit Prompting for Source-Free Missing Modality Adaptation**|Unconfirmed|[2609.02039](http://arxiv.org/abs/2609.02039)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

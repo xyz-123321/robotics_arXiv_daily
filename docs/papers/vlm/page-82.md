@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-19**|**Auxiliary Descriptive Knowledge for Few-Shot Adaptation of Vision-Language Model**|Unconfirmed|[2512.17313](http://arxiv.org/abs/2512.17313)|null|
+|**2025-12-19**|**Deep But Reliable: Advancing Multi-turn Reasoning for Thinking with Images**|Unconfirmed|[2512.17306](http://arxiv.org/abs/2512.17306)|null|
+|**2025-12-19**|**Vision-Language Model Guided Image Restoration**|Unconfirmed|[2512.17292](http://arxiv.org/abs/2512.17292)|null|
+|**2025-12-19**|**LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition**|Unconfirmed|[2512.17228](http://arxiv.org/abs/2512.17228)|null|
+|**2025-12-19**|**DAVE: A VLM Vision Encoder for Document Understanding and Web Agents**|Unconfirmed|[2512.17221](http://arxiv.org/abs/2512.17221)|null|
+|**2025-12-19**|**CheXPO-v2: Preference Optimization for Chest X-ray VLMs with Knowledge Graph Consistency**|Unconfirmed|[2512.17213](http://arxiv.org/abs/2512.17213)|**[link](https://github.com/ecoxial2007/CheX-Phi4MM)**|
+|**2025-12-19**|**Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs**|Unconfirmed|[2512.17206](http://arxiv.org/abs/2512.17206)|null|
+|**2025-12-19**|**Anatomical Region-Guided Contrastive Decoding: A Plug-and-Play Strategy for Mitigating Hallucinations in Medical VLMs**|Unconfirmed|[2512.17189](http://arxiv.org/abs/2512.17189)|null|
+|**2025-12-19**|**Can Synthetic Images Serve as Effective and Efficient Class Prototypes?**|Unconfirmed|[2512.17160](http://arxiv.org/abs/2512.17160)|null|
+|**2025-12-18**|**The Effect of Negation on CLIP in Medical Imaging: Limitations of Contrastive Language-Image Pretraining**|Unconfirmed|[2512.17121](http://arxiv.org/abs/2512.17121)|null|
+|**2025-12-18**|**MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Model for Embodied Task Planning**|Unconfirmed|[2512.16909](http://arxiv.org/abs/2512.16909)|**[link](https://hybridrobotics.github.io/MomaGraph/)**|
+|**2025-12-18**|**PhysBrain: Human Egocentric Data as a Bridge from Vision Language Models to Physical Intelligence**|Unconfirmed|[2512.16793](http://arxiv.org/abs/2512.16793)|null|
+|**2025-12-18**|**CitySeeker: How Do VLMS Explore Embodied Urban Navigation With Implicit Human Needs?**|Unconfirmed|[2512.16755](http://arxiv.org/abs/2512.16755)|null|
+|**2025-12-18**|**N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2512.16561](http://arxiv.org/abs/2512.16561)|**[link](https://n3d-vlm.github.io)**|
+|**2025-12-18**|**Scaling Laws for Energy Efficiency of Local LLMs**|Unconfirmed|[2512.16531](http://arxiv.org/abs/2512.16531)|null|
+|**2025-12-18**|**TTP: Test-Time Padding for Adversarial Detection and Robust Adaptation on Vision-Language Models**|Unconfirmed|[2512.16523](http://arxiv.org/abs/2512.16523)|null|
+|**2025-12-18**|**SNOW: Spatio-Temporal Scene Understanding with World Knowledge for Open-World Embodied Reasoning**|Unconfirmed|[2512.16461](http://arxiv.org/abs/2512.16461)|null|
+|**2025-12-18**|**E-SDS: Environment-aware See it, Do it, Sorted - Automated Environment-Aware Reinforcement Learning for Humanoid Locomotion**|Unconfirmed|[2512.16446](http://arxiv.org/abs/2512.16446)|null|
+|**2025-12-18**|**Collaborative Edge-to-Server Inference for Vision-Language Models**|Unconfirmed|[2512.16349](http://arxiv.org/abs/2512.16349)|null|
+|**2025-12-18**|**ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation**|Unconfirmed|[2512.16302](http://arxiv.org/abs/2512.16302)|null|
+|**2025-12-18**|**Scaling Spatial Reasoning in MLLMs through Programmatic Data Synthesis**|Unconfirmed|[2512.16237](http://arxiv.org/abs/2512.16237)|null|
+|**2025-12-18**|**Visual Alignment of Medical Vision-Language Models for Grounded Radiology Report Generation**|Unconfirmed|[2512.16201](http://arxiv.org/abs/2512.16201)|null|
+|**2025-12-18**|**C-DGPA: Class-Centric Dual-Alignment Generative Prompt Adaptation**|Unconfirmed|[2512.16164](http://arxiv.org/abs/2512.16164)|null|
 |**2025-12-18**|**MRG-R1: Reinforcement Learning for Clinically Aligned Medical Report Generation**|Unconfirmed|[2512.16145](http://arxiv.org/abs/2512.16145)|null|
 |**2025-12-18**|**Auto-Vocabulary 3D Object Detection**|Unconfirmed|[2512.16077](http://arxiv.org/abs/2512.16077)|null|
 |**2025-12-17**|**Are vision-language models ready to zero-shot replace supervised classification models in agriculture?**|Unconfirmed|[2512.15977](http://arxiv.org/abs/2512.15977)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-16**|**UIXPOSE: Mobile Malware Detection via Intention-Behaviour Discrepancy Analysis**|Unconfirmed|[2512.14130](http://arxiv.org/abs/2512.14130)|null|
 |**2025-12-16**|**Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries**|Unconfirmed|[2512.14102](http://arxiv.org/abs/2512.14102)|null|
 |**2025-12-16**|**SDAR-VL: Stable and Efficient Block-wise Diffusion for Vision-Language Understanding**|Unconfirmed|[2512.14068](http://arxiv.org/abs/2512.14068)|null|
-|**2025-12-16**|**MobileWorldBench: Towards Semantic World Modeling For Mobile Agents**|Unconfirmed|[2512.14014](http://arxiv.org/abs/2512.14014)|**[link](https://github.com/jacklishufan/MobileWorld)**|
-|**2025-12-16**|**Autonomous Construction-Site Safety Inspection Using Mobile Robots: A Multilayer VLM-LLM Pipeline**|Unconfirmed|[2512.13974](http://arxiv.org/abs/2512.13974)|null|
-|**2025-12-15**|**From Unlearning to UNBRANDING: A Benchmark for Trademark-Safe Text-to-Image Generation**|Unconfirmed|[2512.13953](http://arxiv.org/abs/2512.13953)|null|
-|**2025-12-15**|**Improvise, Adapt, Overcome -- Telescopic Adapters for Efficient Fine-tuning of Vision Language Models in Medical Imaging**|Unconfirmed|[2512.13855](http://arxiv.org/abs/2512.13855)|**[link](https://github.com/Ujjwal238/Telescopic_adapters)**|
-|**2025-12-15**|**AgentIAD: Tool-Augmented Single-Agent for Industrial Anomaly Detection**|Unconfirmed|[2512.13671](http://arxiv.org/abs/2512.13671)|null|
-|**2025-12-15**|**RoboTracer: Mastering Spatial Trace with Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2512.13660](http://arxiv.org/abs/2512.13660)|**[link](https://zhoues.github.io/RoboTracer)**|
-|**2025-12-15**|**Do-Undo: Generating and Reversing Physical Actions in Vision-Language Models**|Unconfirmed|[2512.13609](http://arxiv.org/abs/2512.13609)|**[link](https://s-mahajan.github.io/Do-Undo-Bench/)**|
-|**2025-12-15**|**Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning**|Unconfirmed|[2512.13380](http://arxiv.org/abs/2512.13380)|null|
-|**2025-12-16**|**CausalCLIP: Causally-Informed Feature Disentanglement and Filtering for Generalizable Detection of Generated Images**|Unconfirmed|[2512.13285](http://arxiv.org/abs/2512.13285)|null|
-|**2025-12-15**|**Toward Ambulatory Vision: Learning Visually-Grounded Active View Selection**|Unconfirmed|[2512.13250](http://arxiv.org/abs/2512.13250)|**[link](https://active-view-selection.github.io/)**|
-|**2025-12-15**|**Reflective Preference Optimization (RPO): Enhancing On-Policy Alignment via Hint-Guided Reflection**|Unconfirmed|[2512.13240](http://arxiv.org/abs/2512.13240)|null|
-|**2025-12-15**|**MMDrive: Interactive Scene Understanding Beyond Vision with Multi-representational Fusion**|Unconfirmed|[2512.13177](http://arxiv.org/abs/2512.13177)|null|
-|**2025-12-15**|**Spatial-Aware VLA Pretraining through Visual-Physical Alignment from Human Videos**|Unconfirmed|[2512.13080](http://arxiv.org/abs/2512.13080)|null|
-|**2025-12-15**|**Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models**|Unconfirmed|[2512.13072](http://arxiv.org/abs/2512.13072)|null|
-|**2025-12-15**|**GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training**|Unconfirmed|[2512.13043](http://arxiv.org/abs/2512.13043)|null|
-|**2025-12-15**|**TWLR: Text-Guided Weakly-Supervised Lesion Localization and Severity Regression for Explainable Diabetic Retinopathy Grading**|Unconfirmed|[2512.13008](http://arxiv.org/abs/2512.13008)|null|
-|**2025-12-14**|**SignRAG: A Retrieval-Augmented System for Scalable Zero-Shot Road Sign Recognition**|Unconfirmed|[2512.12885](http://arxiv.org/abs/2512.12885)|null|
-|**2025-12-14**|**VLG-Loc: Vision-Language Global Localization from Labeled Footprint Maps**|Unconfirmed|[2512.12793](http://arxiv.org/abs/2512.12793)|null|
-|**2025-12-14**|**Efficient Vision-Language Reasoning via Adaptive Token Pruning**|Unconfirmed|[2512.12701](http://arxiv.org/abs/2512.12701)|null|
-|**2025-12-14**|**Reassessing the Role of Supervised Fine-Tuning: An Empirical Study in VLM Reasoning**|Unconfirmed|[2512.12690](http://arxiv.org/abs/2512.12690)|null|
-|**2025-12-14**|**Content-Aware Ad Banner Layout Generation with Two-Stage Chain-of-Thought in Vision Language Models**|Unconfirmed|[2512.12596](http://arxiv.org/abs/2512.12596)|null|
-|**2025-12-14**|**From Tokens to Photons: Test-Time Physical Prompting for Vison-Language Models**|Unconfirmed|[2512.12571](http://arxiv.org/abs/2512.12571)|null|
-|**2025-12-13**|**Adaptive Detector-Verifier Framework for Zero-Shot Polyp Detection in Open-World Settings**|Unconfirmed|[2512.12492](http://arxiv.org/abs/2512.12492)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

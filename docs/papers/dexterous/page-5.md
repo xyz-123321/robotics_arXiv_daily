@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 754 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-07**|**Temporal Visuo-Tactile Learning for Dexterous Grasp Stability**|Unconfirmed|[2610.10283](http://arxiv.org/abs/2610.10283)|**[link](https://lasr-lab.github.io/dexterous-grasp-stability/)**|
+|**2026-10-07**|**Co ${}^{2}$ Skill: Whole-Body Control via Skill Composition for Long-Horizon Human-Environment Interaction**|Unconfirmed|[2610.09291](http://arxiv.org/abs/2610.09291)|**[link](https://canoneod.github.io/projects/coskill/)**|
+|**2026-10-06**|**EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation**|Unconfirmed|[2610.07969](http://arxiv.org/abs/2610.07969)|null|
+|**2026-10-06**|**EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors**|Unconfirmed|[2610.07681](http://arxiv.org/abs/2610.07681)|**[link](https://eigendexplore.github.io/)**|
+|**2026-10-05**|**ReDex: Repairing Sim-to-Real Dexterous Policies by Finger-Level Compliant Interaction**|Unconfirmed|[2610.07525](http://arxiv.org/abs/2610.07525)|null|
+|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
 |**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
 |**2026-10-05**|**DexForge: High-Fidelity Physics-Informed Dexterous Retargeting**|Unconfirmed|[2610.06331](http://arxiv.org/abs/2610.06331)|null|
 |**2026-10-04**|**VICON: Visual-Inertial-Contact based Hand-Object Tracking for Manipulation Datasets**|Unconfirmed|[2610.05180](http://arxiv.org/abs/2610.05180)|**[link](https://github.com/VICON-dataset/dataset)**|
@@ -79,16 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-22**|**VisForce: Visual Grounding of Current and Desired Forces for Goal-Conditioned Dexterous Manipulation**|Unconfirmed|[2609.25785](http://arxiv.org/abs/2609.25785)|null|
 |**2026-09-22**|**The Cartesian Hand: In-Hand Manipulation with All-Linear Fingers**|Unconfirmed|[2609.25696](http://arxiv.org/abs/2609.25696)|null|
 |**2026-09-21**|**DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation**|Unconfirmed|[2609.24976](http://arxiv.org/abs/2609.24976)|**[link](https://dextacwam.github.io/)**|
-|**2026-09-21**|**TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation**|Unconfirmed|[2609.24507](http://arxiv.org/abs/2609.24507)|null|
-|**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|Unconfirmed|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
-|**2026-09-21**|**Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning**|Unconfirmed|[2609.24093](http://arxiv.org/abs/2609.24093)|**[link](https://github.com/DexGEM-Lab/real2sim2real)**|
-|**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|Unconfirmed|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
-|**2026-09-19**|**A Direct Rigid Transmission 2-DoF Wrist Extension for Tendon-Driven Hand**|Unconfirmed|[2609.22681](http://arxiv.org/abs/2609.22681)|null|
-|**2026-09-21**|**ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling**|Unconfirmed|[2609.21449](http://arxiv.org/abs/2609.21449)|null|
 
 </div>
 
-<p class="page-summary">共 754 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

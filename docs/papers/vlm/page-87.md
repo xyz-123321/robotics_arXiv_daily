@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 87 / 129 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 87 / 129 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-28**|**Visual Generation Tuning**|Unconfirmed|[2511.23469](http://arxiv.org/abs/2511.23469)|**[link](https://github.com/hustvl/VGT)**|
+|**2025-11-28**|**Hunyuan-GameCraft-2: Instruction-following Interactive Game World Model**|Unconfirmed|[2511.23429](http://arxiv.org/abs/2511.23429)|**[link](https://hunyuan-gamecraft-2.github.io/)**|
+|**2025-11-28**|**LFM2 Technical Report**|Unconfirmed|[2511.23404](http://arxiv.org/abs/2511.23404)|null|
+|**2025-11-28**|**DEAL-300K: Diffusion-based Editing Area Localization with a 300K-Scale Dataset and Frequency-Prompted Baseline**|Unconfirmed|[2511.23377](http://arxiv.org/abs/2511.23377)|**[link](https://github.com/ymhzyj/DEAL-300K)**|
+|**2025-11-28**|**Optimizing Multimodal Language Models through Attention-based Interpretability**|Unconfirmed|[2511.23375](http://arxiv.org/abs/2511.23375)|null|
+|**2025-11-28**|**SafeHumanoid: VLM-RAG-driven Control of Upper Body Impedance for Humanoid Robot**|Unconfirmed|[2511.23300](http://arxiv.org/abs/2511.23300)|null|
+|**2025-11-28**|**Transformer-Driven Triple Fusion Framework for Enhanced Multimodal Author Intent Classification in Low-Resource Bangla**|Unconfirmed|[2511.23287](http://arxiv.org/abs/2511.23287)|null|
+|**2025-11-28**|**OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning**|Unconfirmed|[2511.23269](http://arxiv.org/abs/2511.23269)|null|
+|**2025-11-28**|**Adapting Like Humans: A Metacognitive Agent with Test-time Reasoning**|Unconfirmed|[2511.23262](http://arxiv.org/abs/2511.23262)|null|
+|**2025-11-28**|**AgriCoT: A Chain-of-Thought Benchmark for Evaluating Reasoning in Vision-Language Models for Agriculture**|Unconfirmed|[2511.23253](http://arxiv.org/abs/2511.23253)|null|
+|**2025-11-28**|**Unlocking Multilingual Reasoning Capability of LLMs and LVLMs through Representation Engineering**|Unconfirmed|[2511.23231](http://arxiv.org/abs/2511.23231)|null|
+|**2025-11-28**|**TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies**|Unconfirmed|[2511.23225](http://arxiv.org/abs/2511.23225)|null|
+|**2025-11-28**|**Instruction Tuning of Large Language Models for Tabular Data Generation-in One Day**|Unconfirmed|[2511.23220](http://arxiv.org/abs/2511.23220)|null|
+|**2025-11-28**|**Obstruction reasoning for robotic grasping**|Unconfirmed|[2511.23186](http://arxiv.org/abs/2511.23186)|null|
+|**2025-11-28**|**Learning to Refuse: Refusal-Aware Reinforcement Fine-Tuning for Hard-Irrelevant Queries in Video Temporal Grounding**|Unconfirmed|[2511.23151](http://arxiv.org/abs/2511.23151)|**[link](https://github.com/JINSUBY/RA-RFT)**|
+|**2025-11-28**|**Analyzing Image Beyond Visual Aspect: Image Emotion Classification via Multiple-Affective Captioning**|Unconfirmed|[2511.23115](http://arxiv.org/abs/2511.23115)|null|
+|**2025-11-28**|**MathSight: A Benchmark Exploring Have Vision-Language Models Really Seen in University-Level Mathematical Reasoning?**|Unconfirmed|[2511.23112](http://arxiv.org/abs/2511.23112)|**[link](https://cnu-bot-group.github.io/MathSight/)**|
+|**2025-11-26**|**G $^2$ VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning**|Unconfirmed|[2511.21688](http://arxiv.org/abs/2511.21688)|**[link](https://github.com/InternRobotics/G2VLM)**|
+|**2025-11-26**|**Attention-Guided Patch-Wise Sparse Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.21663](http://arxiv.org/abs/2511.21663)|null|
+|**2025-11-26**|**Qwen3-VL Technical Report**|Unconfirmed|[2511.21631](http://arxiv.org/abs/2511.21631)|null|
+|**2025-11-26**|**Automated Protein Motif Localization using Concept Activation Vectors in Protein Language Model Embedding Space**|Unconfirmed|[2511.21614](http://arxiv.org/abs/2511.21614)|null|
+|**2025-11-26**|**VacuumVLA: Boosting VLA Capabilities via a Unified Suction and Gripping Tool for Complex Robotic Manipulation**|Unconfirmed|[2511.21557](http://arxiv.org/abs/2511.21557)|null|
+|**2025-11-26**|**$\mathcal{E}_0$ : Enhancing Generalization and Fine-Grained Control in VLA Models via Continuized Discrete Diffusion**|Unconfirmed|[2511.21542](http://arxiv.org/abs/2511.21542)|null|
 |**2025-11-26**|**Video Generation Models Are Good Latent Reward Models**|Unconfirmed|[2511.21541](http://arxiv.org/abs/2511.21541)|null|
 |**2025-11-26**|**EoS-FM: Can an Ensemble of Specialist Models act as a Generalist Feature Extractor?**|Unconfirmed|[2511.21523](http://arxiv.org/abs/2511.21523)|**[link](https://github.com/pierreadorni/EoS-FM)**|
 |**2025-11-26**|**IntAttention: A Fully Integer Attention Pipeline for Efficient Edge Inference**|Unconfirmed|[2511.21513](http://arxiv.org/abs/2511.21513)|**[link](https://github.com/WanliZhong/IntAttention)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-25**|**DesignPref: Capturing Personal Preferences in Visual Design Generation**|Unconfirmed|[2511.20513](http://arxiv.org/abs/2511.20513)|null|
 |**2025-11-25**|**NVIDIA Nemotron Parse 1.1**|Unconfirmed|[2511.20478](http://arxiv.org/abs/2511.20478)|null|
 |**2025-11-25**|**Object-Centric Vision Token Pruning for Vision Language Models**|Unconfirmed|[2511.20439](http://arxiv.org/abs/2511.20439)|**[link](https://github.com/GarryLarry010131/OC-VTP)**|
-|**2025-11-25**|**VibraVerse: A Large-Scale Geometry-Acoustics Alignment Dataset for Physically-Consistent Multimodal Learning**|Unconfirmed|[2511.20422](http://arxiv.org/abs/2511.20422)|null|
-|**2025-11-25**|**NNGPT: Rethinking AutoML with Large Language Models**|Unconfirmed|[2511.20333](http://arxiv.org/abs/2511.20333)|null|
-|**2025-11-25**|**Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement**|Unconfirmed|[2511.20280](http://arxiv.org/abs/2511.20280)|null|
-|**2025-11-25**|**ScenarioCLIP: Pretrained Transferable Visual Language Models and Action-Genome Dataset for Natural Scene Analysis**|Unconfirmed|[2511.20274](http://arxiv.org/abs/2511.20274)|**[link](https://github.com/scenario-clip/SCLARO-ScenarioCLIP)**|
-|**2025-11-25**|**VKnowU: Evaluating Visual Knowledge Understanding in Multimodal LLMs**|Unconfirmed|[2511.20272](http://arxiv.org/abs/2511.20272)|**[link](https://github.com/OpenGVLab/VKnowU)**|
-|**2025-11-25**|**Rectified Flow for Vision-Aided mmWave V2I Beam Prediction**|Unconfirmed|[2511.20265](http://arxiv.org/abs/2511.20265)|null|
-|**2025-11-25**|**V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs**|Unconfirmed|[2511.20223](http://arxiv.org/abs/2511.20223)|**[link](https://github.com/Summu77/V-Attack)**|
-|**2025-11-24**|**Mixture of Horizons in Action Chunking**|Unconfirmed|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
-|**2025-11-24**|**Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution**|Unconfirmed|[2511.19430](http://arxiv.org/abs/2511.19430)|**[link](https://github.com/H-EmbodVis/GRANT})**|
-|**2025-11-24**|**Chain-of-Visual-Thought: Teaching VLMs to See and Think Better with Continuous Visual Tokens**|Unconfirmed|[2511.19418](http://arxiv.org/abs/2511.19418)|**[link](https://wakalsprojectpage.github.io/comt-website/)**|
-|**2025-11-24**|**Be My Eyes: Extending Large Language Models to New Modalities Through Multi-Agent Collaboration**|Unconfirmed|[2511.19417](http://arxiv.org/abs/2511.19417)|null|
-|**2025-11-24**|**UISearch: Graph-Based Embeddings for Multimodal Enterprise UI Screenshots Retrieval**|Unconfirmed|[2511.19380](http://arxiv.org/abs/2511.19380)|null|
-|**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|Unconfirmed|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
-|**2025-11-24**|**LAST: LeArning to Think in Space and Time for Generalist Vision-Language Models**|Unconfirmed|[2511.19261](http://arxiv.org/abs/2511.19261)|null|
-|**2025-11-24**|**Medusa: Cross-Modal Transferable Adversarial Attacks on Multimodal Medical Retrieval-Augmented Generation**|Unconfirmed|[2511.19257](http://arxiv.org/abs/2511.19257)|null|
-|**2025-11-24**|**Are Large Vision Language Models Truly Grounded in Medical Images? Evidence from Italian Clinical Visual Question Answering**|Unconfirmed|[2511.19220](http://arxiv.org/abs/2511.19220)|null|
-|**2025-11-24**|**Can Modern Vision Models Understand the Difference Between an Object and a Look-alike?**|Unconfirmed|[2511.19200](http://arxiv.org/abs/2511.19200)|null|
-|**2025-11-24**|**EEG-VLM: A Hierarchical Vision-Language Model with Multi-Level Feature Alignment and Visually Enhanced Language-Guided Reasoning for EEG Image-Based Sleep Stage Prediction**|Unconfirmed|[2511.19155](http://arxiv.org/abs/2511.19155)|null|
-|**2025-11-24**|**From Pixels to Posts: Retrieval-Augmented Fashion Captioning and Hashtag Generation**|Unconfirmed|[2511.19149](http://arxiv.org/abs/2511.19149)|null|
-|**2025-11-24**|**ABM-LoRA: Activation Boundary Matching for Fast Convergence in Low-Rank Adaptation**|Unconfirmed|[2511.19145](http://arxiv.org/abs/2511.19145)|null|
-|**2025-11-24**|**MonoSR: Open-Vocabulary Spatial Reasoning from Monocular Images**|Unconfirmed|[2511.19119](http://arxiv.org/abs/2511.19119)|null|
-|**2025-11-24**|**DiffSeg30k: A Multi-Turn Diffusion Editing Benchmark for Localized AIGC Detection**|Unconfirmed|[2511.19111](http://arxiv.org/abs/2511.19111)|null|
-|**2025-11-24**|**LLMAID: Identifying AI Capabilities in Android Apps with LLMs**|Unconfirmed|[2511.19059](http://arxiv.org/abs/2511.19059)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 87 / 129 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 87 / 129 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>

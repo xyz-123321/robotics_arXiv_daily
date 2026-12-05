@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 79 / 129 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 79 / 129 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-07**|**Jailbreaking LLMs & VLMs: Mechanisms, Evaluation, and Unified Defense**|Unconfirmed|[2601.03594](http://arxiv.org/abs/2601.03594)|null|
+|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|Unconfirmed|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
+|**2026-01-07**|**Persona-aware and Explainable Bikeability Assessment: A Vision-Language Model Approach**|Unconfirmed|[2601.03534](http://arxiv.org/abs/2601.03534)|null|
+|**2026-01-07**|**SDCD: Structure-Disrupted Contrastive Decoding for Mitigating Hallucinations in Large Vision-Language Models**|Unconfirmed|[2601.03500](http://arxiv.org/abs/2601.03500)|null|
+|**2026-01-06**|**FIRE-VLM: A Vision-Language-Driven Reinforcement Learning Framework for UAV Wildfire Tracking in a Physics-Grounded Fire Digital Twin**|Unconfirmed|[2601.03449](http://arxiv.org/abs/2601.03449)|null|
+|**2026-01-06**|**Eye-Q: A Multilingual Benchmark for Visual Word Puzzle Solving and Image-to-Phrase Reasoning**|Unconfirmed|[2601.03400](http://arxiv.org/abs/2601.03400)|null|
+|**2026-01-06**|**MMErroR: A Benchmark for Erroneous Reasoning in Vision-Language Models**|Unconfirmed|[2601.03331](http://arxiv.org/abs/2601.03331)|null|
+|**2026-01-06**|**ReCCur: A Recursive Corner-Case Curation Framework for Robust Vision-Language Understanding in Open and Edge Scenarios**|Unconfirmed|[2601.03011](http://arxiv.org/abs/2601.03011)|null|
+|**2026-01-06**|**Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning**|Unconfirmed|[2601.02918](http://arxiv.org/abs/2601.02918)|**[link](https://ethanliang99.github.io/ZOOMIQA-Projectpage)**|
+|**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|Unconfirmed|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
+|**2026-01-05**|**WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks**|Unconfirmed|[2601.02439](http://arxiv.org/abs/2601.02439)|null|
+|**2026-01-05**|**VINO: A Unified Visual Generator with Interleaved OmniModal Context**|Unconfirmed|[2601.02358](http://arxiv.org/abs/2601.02358)|**[link](https://sotamak1r.github.io/VINO-web/)**|
+|**2026-01-05**|**DatBench: Discriminative, Faithful, and Efficient VLM Evaluations**|Unconfirmed|[2601.02316](http://arxiv.org/abs/2601.02316)|null|
+|**2026-01-05**|**BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models**|Unconfirmed|[2601.02147](http://arxiv.org/abs/2601.02147)|null|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2026-01-05**|**Agentic Retoucher for Text-To-Image Generation**|Unconfirmed|[2601.02046](http://arxiv.org/abs/2601.02046)|null|
+|**2026-01-05**|**Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation**|Unconfirmed|[2601.01984](http://arxiv.org/abs/2601.01984)|null|
+|**2026-01-05**|**AFTER: Mitigating the Object Hallucination of LVLM via Adaptive Factual-Guided Activation Editing**|Unconfirmed|[2601.01957](http://arxiv.org/abs/2601.01957)|null|
+|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|Unconfirmed|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
+|**2026-01-05**|**MMP-A*: Multimodal Perception Enhanced Incremental Heuristic Search on Path Planning**|Unconfirmed|[2601.01910](http://arxiv.org/abs/2601.01910)|null|
+|**2026-01-05**|**A Hybrid Architecture for Multi-Stage Claim Document Understanding: Combining Vision-Language Models and Machine Learning for Real-Time Processing**|Unconfirmed|[2601.01897](http://arxiv.org/abs/2601.01897)|null|
+|**2026-01-05**|**Toward Auditable Neuro-Symbolic Reasoning in Pathology: SQL as an Explicit Trace of Evidence**|Unconfirmed|[2601.01875](http://arxiv.org/abs/2601.01875)|null|
+|**2026-01-05**|**Entity-Guided Multi-Task Learning for Infrared and Visible Image Fusion**|Unconfirmed|[2601.01870](http://arxiv.org/abs/2601.01870)|**[link](https://github.com/wyshao-01/EGMT)**|
 |**2026-01-05**|**VerLM: Explaining Face Verification Using Natural Language**|Unconfirmed|[2601.01798](http://arxiv.org/abs/2601.01798)|null|
 |**2026-01-05**|**Crafting Adversarial Inputs for Large Vision-Language Models Using Black-Box Optimization**|Unconfirmed|[2601.01747](http://arxiv.org/abs/2601.01747)|null|
 |**2026-01-04**|**FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation**|Unconfirmed|[2601.01513](http://arxiv.org/abs/2601.01513)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-31**|**PhyGDPO: Physics-Aware Groupwise Direct Preference Optimization for Physically Consistent Text-to-Video Generation**|Unconfirmed|[2512.24551](http://arxiv.org/abs/2512.24551)|**[link](https://github.com/caiyuanhao1998/Open-PhyGDPO)**|
 |**2025-12-30**|**Foundation models on the bridge: Semantic hazard detection and safety maneuvers for maritime autonomy with vision-language models**|Unconfirmed|[2512.24470](http://arxiv.org/abs/2512.24470)|**[link](https://kimachristensen.github.io/bridge_policy/)**|
 |**2025-12-30**|**DermaVQA-DAS: Dermatology Assessment Schema (DAS) & Datasets for Closed-Ended Question Answering & Segmentation in Patient-Generated Dermatology Images**|Unconfirmed|[2512.24340](http://arxiv.org/abs/2512.24340)|null|
-|**2025-12-30**|**SenseNova-MARS: Empowering Multimodal Agentic Reasoning and Search via Reinforcement Learning**|Unconfirmed|[2512.24330](http://arxiv.org/abs/2512.24330)|null|
-|**2025-12-30**|**RANGER: A Monocular Zero-Shot Semantic Navigation Framework through Contextual Adaptation**|Unconfirmed|[2512.24212](http://arxiv.org/abs/2512.24212)|null|
-|**2025-12-30**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|Unconfirmed|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
-|**2025-12-30**|**GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation**|Unconfirmed|[2512.24119](http://arxiv.org/abs/2512.24119)|null|
-|**2025-12-30**|**FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing**|Unconfirmed|[2512.24022](http://arxiv.org/abs/2512.24022)|**[link](https://github.com/Yunkaidang/RSVLM)**|
-|**2025-12-29**|**Same or Not? Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2512.23592](http://arxiv.org/abs/2512.23592)|**[link](https://glab-caltech.github.io/twin/)**|
-|**2025-12-29**|**Instruction-Following Evaluation of Large Vision-Language Models**|Unconfirmed|[2512.23572](http://arxiv.org/abs/2512.23572)|null|
-|**2025-12-29**|**VL-RouterBench: A Benchmark for Vision-Language Model Routing**|Unconfirmed|[2512.23562](http://arxiv.org/abs/2512.23562)|null|
-|**2025-12-29**|**Toward Trustworthy Agentic AI: A Multimodal Framework for Preventing Prompt Injection Attacks**|Unconfirmed|[2512.23557](http://arxiv.org/abs/2512.23557)|null|
-|**2025-12-29**|**PathFound: An Agentic Multimodal Model Activating Evidence-seeking Pathological Diagnosis**|Unconfirmed|[2512.23545](http://arxiv.org/abs/2512.23545)|null|
-|**2025-12-30**|**UniHetero: Could Generation Enhance Understanding for Vision-Language-Model at Large Data Scale?**|Unconfirmed|[2512.23512](http://arxiv.org/abs/2512.23512)|null|
-|**2025-12-29**|**CoFi-Dec: Hallucination-Resistant Decoding via Coarse-to-Fine Generative Feedback in Large Vision-Language Models**|Unconfirmed|[2512.23453](http://arxiv.org/abs/2512.23453)|**[link](https://github.com/AI-Researcher-Team/CoFi-Dec)**|
-|**2025-12-29**|**SpatialMosaic: A Multiview VLM Dataset for Partial Visibility**|Unconfirmed|[2512.23365](http://arxiv.org/abs/2512.23365)|null|
-|**2025-12-29**|**Agentic Physical AI toward a Domain-Specific Foundation Model for Nuclear Reactor Control**|Unconfirmed|[2512.23292](http://arxiv.org/abs/2512.23292)|null|
-|**2025-12-29**|**ViLaCD-R1: A Vision-Language Framework for Semantic Change Detection in Remote Sensing**|Unconfirmed|[2512.23244](http://arxiv.org/abs/2512.23244)|null|
-|**2025-12-29**|**Multimodal Interpretation of Remote Sensing Images: Dynamic Resolution Input Strategy and Multi-scale Vision-Language Alignment Mechanism**|Unconfirmed|[2512.23243](http://arxiv.org/abs/2512.23243)|null|
-|**2025-12-28**|**How Much Data Is Enough? Uniform Convergence Bounds for Generative & Vision-Language Models under Low-Dimensional Structure**|Unconfirmed|[2512.23109](http://arxiv.org/abs/2512.23109)|null|
-|**2025-12-28**|**Benchmark Success, Clinical Failure: When Reinforcement Learning Optimizes for Benchmarks, Not Patients**|Unconfirmed|[2512.23090](http://arxiv.org/abs/2512.23090)|null|
-|**2025-12-28**|**Embodied Learning of Reward for Musculoskeletal Control with Vision Language Models**|Unconfirmed|[2512.23077](http://arxiv.org/abs/2512.23077)|null|
-|**2025-12-28**|**Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models**|Unconfirmed|[2512.23073](http://arxiv.org/abs/2512.23073)|null|
-|**2025-12-28**|**Toward Stable Semi-Supervised Remote Sensing Segmentation via Co-Guidance and Co-Fusion**|Unconfirmed|[2512.23035](http://arxiv.org/abs/2512.23035)|null|
-|**2025-12-28**|**An Architecture-Led Hybrid Report on Body Language Detection Project**|Unconfirmed|[2512.23028](http://arxiv.org/abs/2512.23028)|null|
-|**2025-12-28**|**Multimodal Fact-Checking: An Agent-based Approach**|Unconfirmed|[2512.22933](http://arxiv.org/abs/2512.22933)|**[link](https://github.com/xudanni0927/AgentFact)**|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 79 / 129 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 79 / 129 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

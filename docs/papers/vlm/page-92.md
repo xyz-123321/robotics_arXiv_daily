@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 92 / 129 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 92 / 129 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-04**|**LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied Environments with Tool Augmentation**|Unconfirmed|[2511.03001](http://arxiv.org/abs/2511.03001)|null|
+|**2025-11-04**|**SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics**|Unconfirmed|[2511.02996](http://arxiv.org/abs/2511.02996)|null|
+|**2025-11-04**|**XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations**|Unconfirmed|[2511.02776](http://arxiv.org/abs/2511.02776)|null|
+|**2025-11-04**|**Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes**|Unconfirmed|[2511.02503](http://arxiv.org/abs/2511.02503)|null|
+|**2025-11-04**|**RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning**|Unconfirmed|[2511.02384](http://arxiv.org/abs/2511.02384)|null|
+|**2025-11-04**|**The Pervasive Blind Spot: Benchmarking VLM Inference Risks on Everyday Personal Videos**|Unconfirmed|[2511.02367](http://arxiv.org/abs/2511.02367)|null|
+|**2025-11-04**|**CoCoVa: Chain of Continuous Vision-Language Thought for Latent Space Reasoning**|Unconfirmed|[2511.02360](http://arxiv.org/abs/2511.02360)|null|
+|**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|Unconfirmed|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
+|**2025-11-04**|**Text to Robotic Assembly of Multi Component Objects using 3D Generative AI and Vision Language Models**|Unconfirmed|[2511.02162](http://arxiv.org/abs/2511.02162)|null|
+|**2025-11-03**|**Enhancing Multimodal Recommendations with Vision-Language Models and Information-Aware Fusion**|Unconfirmed|[2511.02113](http://arxiv.org/abs/2511.02113)|null|
+|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|Unconfirmed|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
+|**2025-11-03**|**Black-Box Membership Inference Attack for LVLMs via Prior Knowledge-Calibrated Memory Probing**|Unconfirmed|[2511.01952](http://arxiv.org/abs/2511.01952)|**[link](https://github.com/spmede/KCMP)**|
+|**2025-11-04**|**Dynamic Routing Between Experts: A Data-Efficient Approach to Continual Learning in Vision-Language Models**|Unconfirmed|[2511.01831](http://arxiv.org/abs/2511.01831)|null|
+|**2025-11-03**|**SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art**|Unconfirmed|[2511.01817](http://arxiv.org/abs/2511.01817)|null|
+|**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|Unconfirmed|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
+|**2025-11-03**|**3EED: Ground Everything Everywhere in 3D**|Unconfirmed|[2511.01755](http://arxiv.org/abs/2511.01755)|**[link](https://project-3eed.github.io/)**|
+|**2025-11-03**|**UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback**|Unconfirmed|[2511.01678](http://arxiv.org/abs/2511.01678)|**[link](https://github.com/alibaba-damo-academy/Lumos-Custom)**|
+|**2025-11-03**|**Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers**|Unconfirmed|[2511.01617](http://arxiv.org/abs/2511.01617)|**[link](https://github.com/mohammad2012191/ViC)**|
+|**2025-11-03**|**Analyzing Sustainability Messaging in Large-Scale Corporate Social Media**|Unconfirmed|[2511.01550](http://arxiv.org/abs/2511.01550)|null|
+|**2025-11-03**|**AERMANI-VLM: Structured Prompting and Reasoning for Aerial Manipulation with Vision Language Models**|Unconfirmed|[2511.01472](http://arxiv.org/abs/2511.01472)|null|
+|**2025-11-03**|**HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA**|Unconfirmed|[2511.01463](http://arxiv.org/abs/2511.01463)|null|
+|**2025-11-03**|**When to Trust the Answer: Question-Aligned Semantic Nearest Neighbor Entropy for Safer Surgical VQA**|Unconfirmed|[2511.01458](http://arxiv.org/abs/2511.01458)|null|
+|**2025-10-31**|**PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting**|Unconfirmed|[2510.27680](http://arxiv.org/abs/2510.27680)|null|
 |**2025-10-31**|**Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning**|Unconfirmed|[2510.27606](http://arxiv.org/abs/2510.27606)|null|
 |**2025-10-31**|**From Pixels to Paths: A Multi-Agent Framework for Editable Scientific Illustration**|Unconfirmed|[2510.27452](http://arxiv.org/abs/2510.27452)|null|
 |**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|Unconfirmed|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-30**|**Dynamic VLM-Guided Negative Prompting for Diffusion Models**|Unconfirmed|[2510.26052](http://arxiv.org/abs/2510.26052)|null|
 |**2025-10-29**|**CAVE: Detecting and Explaining Commonsense Anomalies in Visual Environments**|Unconfirmed|[2510.26006](http://arxiv.org/abs/2510.26006)|null|
 |**2025-10-30**|**PairUni: Pairwise Training for Unified Multimodal Language Models**|Unconfirmed|[2510.25682](http://arxiv.org/abs/2510.25682)|**[link](https://github.com/Haochen-Wang409/PairUni)**|
-|**2025-10-29**|**ALDEN: Reinforcement Learning for Active Navigation and Evidence Gathering in Long Documents**|Unconfirmed|[2510.25668](http://arxiv.org/abs/2510.25668)|null|
-|**2025-10-29**|**Don't Blind Your VLA: Aligning Visual Representations for OOD Generalization**|Unconfirmed|[2510.25616](http://arxiv.org/abs/2510.25616)|null|
-|**2025-10-29**|**Using VLM Reasoning to Constrain Task and Motion Planning**|Unconfirmed|[2510.25548](http://arxiv.org/abs/2510.25548)|null|
-|**2025-10-29**|**Seeing, Signing, and Saying: A Vision-Language Model-Assisted Pipeline for Sign Language Data Acquisition and Curation from Social Media**|Unconfirmed|[2510.25413](http://arxiv.org/abs/2510.25413)|null|
-|**2025-10-29**|**SoraNav: Adaptive UAV Task-Centric Navigation via Zeroshot VLM Reasoning**|Unconfirmed|[2510.25191](http://arxiv.org/abs/2510.25191)|null|
-|**2025-10-29**|**Agentic Moderation: Multi-Agent Design for Safer Vision-Language Models**|Unconfirmed|[2510.25179](http://arxiv.org/abs/2510.25179)|null|
-|**2025-10-29**|**Learning Spatial-Aware Manipulation Ordering**|Unconfirmed|[2510.25138](http://arxiv.org/abs/2510.25138)|null|
-|**2025-10-29**|**NanoVLA: Routing Decoupled Vision-Language Understanding for Nano-sized Generalist Robotic Policies**|Unconfirmed|[2510.25122](http://arxiv.org/abs/2510.25122)|null|
-|**2025-10-29**|**Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection**|Unconfirmed|[2510.25094](http://arxiv.org/abs/2510.25094)|**[link](https://github.com/mlvlab/VDRP)**|
-|**2025-10-29**|**DRIP: Dynamic patch Reduction via Interpretable Pooling**|Unconfirmed|[2510.25067](http://arxiv.org/abs/2510.25067)|null|
-|**2025-10-28**|**Efficient License Plate Recognition via Pseudo-Labeled Supervision with Grounding DINO and YOLOv8**|Unconfirmed|[2510.25032](http://arxiv.org/abs/2510.25032)|null|
-|**2025-10-28**|**Finding Culture-Sensitive Neurons in Vision-Language Models**|Unconfirmed|[2510.24942](http://arxiv.org/abs/2510.24942)|null|
-|**2025-10-28**|**Advancing site-specific disease and pest management in precision agriculture: From reasoning-driven foundation models to adaptive, feedback-based learning**|Unconfirmed|[2510.24650](http://arxiv.org/abs/2510.24650)|**[link](https://github.com/nitin-dominic/AgriPathogenDatabase)**|
-|**2025-10-28**|**OS-Sentinel: Towards Safety-Enhanced Mobile GUI Agents via Hybrid Validation in Realistic Workflows**|Unconfirmed|[2510.24411](http://arxiv.org/abs/2510.24411)|null|
-|**2025-10-28**|**What do vision-language models see in the context? Investigating multimodal in-context learning**|Unconfirmed|[2510.24331](http://arxiv.org/abs/2510.24331)|null|
-|**2025-10-28**|**Few-Shot Remote Sensing Image Scene Classification with CLIP and Prompt Learning**|Unconfirmed|[2510.24321](http://arxiv.org/abs/2510.24321)|null|
-|**2025-10-28**|**ViPER: Empowering the Self-Evolution of Visual Perception Abilities in Vision-Language Model**|Unconfirmed|[2510.24285](http://arxiv.org/abs/2510.24285)|null|
-|**2025-10-28**|**Enabling Near-realtime Remote Sensing via Satellite-Ground Collaboration of Large Vision-Language Models**|Unconfirmed|[2510.24242](http://arxiv.org/abs/2510.24242)|null|
-|**2025-10-28**|**V-SAT: Video Subtitle Annotation Tool**|Unconfirmed|[2510.24180](http://arxiv.org/abs/2510.24180)|null|
-|**2025-10-28**|**Compositional Image Synthesis with Inference-Time Scaling**|Unconfirmed|[2510.24133](http://arxiv.org/abs/2510.24133)|**[link](https://github.com/gcl-inha/ReFocus)**|
-|**2025-10-28**|**HistoLens: An Interactive XAI Toolkit for Verifying and Mitigating Flaws in Vision-Language Models for Histopathology**|Unconfirmed|[2510.24115](http://arxiv.org/abs/2510.24115)|null|
-|**2025-10-28**|**PFEA: An LLM-based High-Level Natural Language Planning and Feedback Embodied Agent for Human-Centered AI**|Unconfirmed|[2510.24109](http://arxiv.org/abs/2510.24109)|null|
-|**2025-10-28**|**Enhancing CLIP Robustness via Cross-Modality Alignment**|Unconfirmed|[2510.24038](http://arxiv.org/abs/2510.24038)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 92 / 129 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 92 / 129 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>

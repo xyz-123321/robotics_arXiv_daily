@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 921 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 932 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors**|D-Robotics<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.30449)</small>|[2611.30449](https://arxiv.org/abs/2611.30449)|null|
+|**2026-11-23**|**PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation**|Unconfirmed|[2611.30077](https://arxiv.org/abs/2611.30077)|**[link](https://silvery107.github.io/pushmimic/)**|
+|**2026-11-23**|**Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control**|Unconfirmed|[2611.29897](https://arxiv.org/abs/2611.29897)|**[link](https://github.com/AIGeeksGroup/MotionMamba2.0)**|
+|**2026-11-23**|**Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education**|Unconfirmed|[2611.29868](https://arxiv.org/abs/2611.29868)|**[link](https://arcadian-humanoid.github.io/)**|
+|**2026-11-22**|**Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans**|Waseda University<br>Technology Innovation Institute <small>[Source](https://arxiv.org/html/2611.29771)</small>|[2611.29771](https://arxiv.org/abs/2611.29771)|null|
+|**2026-11-22**|**CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments**|Purdue University <small>[Source](https://arxiv.org/html/2611.29749)</small>|[2611.29749](https://arxiv.org/abs/2611.29749)|**[link](https://carlhoi.github.io)**|
+|**2026-11-22**|**$ζ_0$ : A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control**|Tongji University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.29277)</small>|[2611.29277](https://arxiv.org/abs/2611.29277)|**[link](https://github.com/chenyizhi123/Zeta0)**|
+|**2026-11-20**|**What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage**|Unconfirmed|[2611.27939](https://arxiv.org/abs/2611.27939)|null|
+|**2026-11-20**|**Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter**|Unconfirmed|[2611.27845](https://arxiv.org/abs/2611.27845)|null|
+|**2026-11-20**|**Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking**|Unconfirmed|[2611.27648](https://arxiv.org/abs/2611.27648)|**[link](https://github.com/XZDang13/trustmimic)**|
+|**2026-11-20**|**S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals**|Unconfirmed|[2611.27552](https://arxiv.org/abs/2611.27552)|null|
 |**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|Unconfirmed|[2611.27499](https://arxiv.org/abs/2611.27499)|null|
 |**2026-11-20**|**AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control**|Unconfirmed|[2611.27397](https://arxiv.org/abs/2611.27397)|null|
 |**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|Unconfirmed|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
@@ -72,21 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-13**|**PoliMop: Policy-in-the-Loop Motion Planning in 3D Spaces for Mobile Robots**|Unconfirmed|[2611.18110](https://arxiv.org/abs/2611.18110)|**[link](https://ariael21.github.io/polimop.html)**|
 |**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|Unconfirmed|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
 |**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|Unconfirmed|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
-|**2026-11-12**|**FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation**|Unconfirmed|[2611.17142](https://arxiv.org/abs/2611.17142)|null|
-|**2026-11-12**|**EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming**|Unconfirmed|[2611.16728](https://arxiv.org/abs/2611.16728)|null|
-|**2026-11-12**|**BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU**|Unconfirmed|[2611.16422](https://arxiv.org/abs/2611.16422)|**[link](https://github.com/fuyichen0725/blinkmimic)**|
-|**2026-11-12**|**PERA: Plug-in Experts for Robotic Actions in Continual Whole-Body Control**|Unconfirmed|[2611.16188](https://arxiv.org/abs/2611.16188)|null|
-|**2026-11-11**|**Runtime Safety and Emergency Stops on a Full-Size Humanoid: Deployment Lessons and a Case for Graduated Force Authority**|Unconfirmed|[2611.15928](https://arxiv.org/abs/2611.15928)|null|
-|**2026-11-11**|**Reading the Table: Sim-to-Real Game State Detection for the Chef&#x27;s Hat Card Game**|Unconfirmed|[2611.15524](https://arxiv.org/abs/2611.15524)|**[link](https://dnd-sidc.github.io/)**|
-|**2026-11-11**|**Elastra: A Simulation Framework for Elastic Bodies**|Unconfirmed|[2611.15112](https://arxiv.org/abs/2611.15112)|**[link](https://github.com/yichg/elastra)**|
-|**2026-11-11**|**CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction**|Unconfirmed|[2611.15101](https://arxiv.org/abs/2611.15101)|null|
-|**2026-11-11**|**ILA: A Transferable Interface-Level Adapter for Compliant Humanoid Motion Tracking**|Unconfirmed|[2611.14985](https://arxiv.org/abs/2611.14985)|null|
-|**2026-11-11**|**From a Single RGB Image to Robot Execution: Metric Scene Alignment and Contact-Guided Retargeting**|Unconfirmed|[2611.14981](https://arxiv.org/abs/2611.14981)|null|
-|**2026-11-11**|**Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles**|Unconfirmed|[2611.14853](https://arxiv.org/abs/2611.14853)|null|
 
 </div>
 
-<p class="page-summary">共 921 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 932 篇 · 第 3 / 19 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

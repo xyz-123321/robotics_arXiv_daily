@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 754 篇 · 第 16 / 16 页 · 显示 751–754 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 16 / 16 页 · 显示 751–760 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -30,6 +30,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2023-12-13**|**DEFT: Dexterous Fine-Tuning for Real-World Hand Policies**|Unconfirmed|[2310.19797](http://arxiv.org/abs/2310.19797)|**[link](https://dexterous-finetuning.github.io/)**|
+|**2023-12-27**|**DELTAHANDS: A Synergistic Dexterous Hand Framework Based on Delta Robots**|Unconfirmed|[2310.05266](http://arxiv.org/abs/2310.05266)|null|
+|**2023-10-17**|**Sequential Dexterity: Chaining Dexterous Policies for Long-Horizon Manipulation**|Unconfirmed|[2309.00987](http://arxiv.org/abs/2309.00987)|null|
+|**2023-08-23**|**Dexterous Soft Hands Linearize Feedback-Control for In-Hand Manipulation**|Unconfirmed|[2308.10691](http://arxiv.org/abs/2308.10691)|null|
+|**2023-04-20**|**Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand**|Unconfirmed|[2304.09526](http://arxiv.org/abs/2304.09526)|null|
+|**2022-03-25**|**Dexterous Imitation Made Easy: A Learning-Based Framework for Efficient Dexterous Manipulation**|Unconfirmed|[2203.13251](http://arxiv.org/abs/2203.13251)|null|
 |**2022-05-11**|**RBO Hand 3 -- A Platform for Soft Dexterous Manipulation**|Unconfirmed|[2201.10883](http://arxiv.org/abs/2201.10883)|null|
 |**2019-01-23**|**Learning Dexterous In-Hand Manipulation**|Unconfirmed|[1808.00177](http://arxiv.org/abs/1808.00177)|null|
 |**2018-06-27**|**Learning Complex Dexterous Manipulation with Deep Reinforcement Learning and Demonstrations**|Unconfirmed|[1709.10087](http://arxiv.org/abs/1709.10087)|**[link](https://sites.google.com/view/deeprl-dexterous-manipulation)**|
@@ -37,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 754 篇 · 第 16 / 16 页 · 显示 751–754 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 16 / 16 页 · 显示 751–760 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

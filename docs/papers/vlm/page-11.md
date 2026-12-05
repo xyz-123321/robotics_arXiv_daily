@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-26**|**Seeing Before Naming: Context-Grounded Learning of Novel Visual Concepts**|Unconfirmed|[2610.34846](http://arxiv.org/abs/2610.34846)|null|
+|**2026-10-26**|**Good Rankings, Poor Choices? Rethinking Language-Only Vision-Language Model Selection**|Unconfirmed|[2610.34685](http://arxiv.org/abs/2610.34685)|null|
+|**2026-10-26**|**Video World Models Need Predictable Latents**|Unconfirmed|[2610.34663](http://arxiv.org/abs/2610.34663)|**[link](https://github.com/mattia-scardecchia/predictable-latents)**|
+|**2026-10-26**|**StreamVibe: Proactive Video Agents for Evolving User Intent**|Unconfirmed|[2610.34662](http://arxiv.org/abs/2610.34662)|null|
+|**2026-10-25**|**Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks**|Unconfirmed|[2610.34609](http://arxiv.org/abs/2610.34609)|null|
+|**2026-10-23**|**MiD-VLM: Detecting and Grounding Global Semantic Misinformation in Image-Caption Pairs**|Unconfirmed|[2610.32967](http://arxiv.org/abs/2610.32967)|null|
+|**2026-10-23**|**Beyond Discrete Tokens: Preserving Numerical Continuity in Medical Vision-Language Models**|Unconfirmed|[2610.32948](http://arxiv.org/abs/2610.32948)|null|
+|**2026-10-23**|**Multimodal Generative AI Assists Comprehensive Echocardiographic Interpretation**|Unconfirmed|[2610.32880](http://arxiv.org/abs/2610.32880)|null|
+|**2026-10-23**|**Predictive Long-Horizon Progress Modeling with Action-Aware Quantification**|Unconfirmed|[2610.32776](http://arxiv.org/abs/2610.32776)|null|
+|**2026-10-23**|**OWLS: Open-world Language-conditioned Speed Fields for Zero-Shot Rover Navigation**|Unconfirmed|[2610.32596](http://arxiv.org/abs/2610.32596)|null|
+|**2026-10-23**|**UAV-SwarmAgent: Scalable Multi-UAV Reconnaissance and Task Allocation via Code Generation and Vision-Language Reasoning**|Unconfirmed|[2610.32559](http://arxiv.org/abs/2610.32559)|null|
+|**2026-10-23**|**Efficient Zero-Shot Video Anomaly Detection via Signal-Aware Adaptive Fusion (SAAF)**|Unconfirmed|[2610.32486](http://arxiv.org/abs/2610.32486)|**[link](https://github.com/kdawoud91/SAAF)**|
+|**2026-10-23**|**PCFBench: How Far Can Large Vision-Language Models Go in Physics-aware Photonic Inverse Design?**|Unconfirmed|[2610.32485](http://arxiv.org/abs/2610.32485)|null|
+|**2026-10-23**|**PathJev: Decision-Native Vision-Language Modelling for Histopathology**|Unconfirmed|[2610.32478](http://arxiv.org/abs/2610.32478)|**[link](https://github.com/CosmoIknosLab/PathJev)**|
+|**2026-10-23**|**Reading Between the Layers: Cross-Modal Alignment and Representational Hierarchy in Vision Transformers**|Unconfirmed|[2610.32463](http://arxiv.org/abs/2610.32463)|null|
+|**2026-10-23**|**PROVE: Probabilistic Visual Grounding via Patch-Level Evidence for Vision-Language Models**|Unconfirmed|[2610.32440](http://arxiv.org/abs/2610.32440)|null|
+|**2026-10-23**|**When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning**|Unconfirmed|[2610.32431](http://arxiv.org/abs/2610.32431)|null|
+|**2026-10-23**|**Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images**|Unconfirmed|[2610.32423](http://arxiv.org/abs/2610.32423)|null|
+|**2026-10-23**|**Search-Based Testing of Modality Sensitivity in Vision Language Models**|Unconfirmed|[2610.32360](http://arxiv.org/abs/2610.32360)|null|
+|**2026-10-23**|**LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners**|Unconfirmed|[2610.32348](http://arxiv.org/abs/2610.32348)|null|
+|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Unconfirmed|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
+|**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|Unconfirmed|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
+|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
 |**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Unconfirmed|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
 |**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Unconfirmed|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
 |**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Unconfirmed|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-21**|**OMAR: Open-World Multi-Attribute Reasoning for Scene-Conditioned Shelf Organization**|Unconfirmed|[2610.29761](http://arxiv.org/abs/2610.29761)|null|
 |**2026-10-21**|**Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos**|Unconfirmed|[2610.29716](http://arxiv.org/abs/2610.29716)|**[link](https://spatial-dex.github.io/)**|
 |**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|Unconfirmed|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
-|**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|Unconfirmed|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
-|**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|Unconfirmed|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
-|**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|Unconfirmed|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
-|**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
-|**2026-10-21**|**DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering**|Unconfirmed|[2610.29231](http://arxiv.org/abs/2610.29231)|null|
-|**2026-10-21**|**A Unified Evaluation Framework of Physical Adversarial Robustness in the Edge VLM Era**|Unconfirmed|[2610.29196](http://arxiv.org/abs/2610.29196)|**[link](https://github.com/ericliang1/physical-adversarial-robustness)**|
-|**2026-10-21**|**Resuming Vision-Language Inference across Onboard Interruptions**|Unconfirmed|[2610.29183](http://arxiv.org/abs/2610.29183)|null|
-|**2026-10-21**|**Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets**|Unconfirmed|[2610.29025](http://arxiv.org/abs/2610.29025)|**[link](https://github.com/yongshenglian/foodmass-transfer)**|
-|**2026-10-20**|**Can Quantum Layers offer Performance and Security Advantages in Vision-Language Models?**|Unconfirmed|[2610.28964](http://arxiv.org/abs/2610.28964)|**[link](https://github.com/TITANS-Lab-Artifacts/QuantumVLM)**|
-|**2026-10-20**|**UniWALM: Unified World Action Language Model for Embodied Robot Control**|Unconfirmed|[2610.28626](http://arxiv.org/abs/2610.28626)|null|
-|**2026-10-20**|**Agentic Ensemble with Vision-Language Models for Visual Anomaly Detection**|Unconfirmed|[2610.28560](http://arxiv.org/abs/2610.28560)|null|
-|**2026-10-20**|**GazeLens for Efficient Egocentric Video Question Answering with Simple Gaze-Driven Adaptive Token Reduction**|Unconfirmed|[2610.28502](http://arxiv.org/abs/2610.28502)|null|
-|**2026-10-20**|**CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation**|Unconfirmed|[2610.28476](http://arxiv.org/abs/2610.28476)|null|
-|**2026-10-20**|**Multimodal Reranking Is a System One Decision**|Unconfirmed|[2610.28435](http://arxiv.org/abs/2610.28435)|**[link](https://github.com/Ryenhails/rerank-as-decision)**|
-|**2026-10-20**|**A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis**|Unconfirmed|[2610.28410](http://arxiv.org/abs/2610.28410)|null|
-|**2026-10-20**|**VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning**|Unconfirmed|[2610.28386](http://arxiv.org/abs/2610.28386)|**[link](https://jiaweiwang-ai.github.io/VisualEvolve/)**|
-|**2026-10-20**|**Don't Skip the Baseline: A Controlled Comparison of Dynamic Expert Skipping in MoEs**|Unconfirmed|[2610.28369](http://arxiv.org/abs/2610.28369)|null|
-|**2026-10-20**|**Gated Prototype Transfer for Zero-Support Medical Vision Language Model**|Unconfirmed|[2610.28350](http://arxiv.org/abs/2610.28350)|**[link](https://github.com/sumaiyaafridi/GProtoT)**|
-|**2026-10-20**|**ABACUS: A Benchmark for Image Editing Models to Assess Object Category and Counting Under Scene Conservation**|Unconfirmed|[2610.28316](http://arxiv.org/abs/2610.28316)|**[link](https://github.com/CEA-LIST/ABACUS)**|
-|**2026-10-20**|**VGL-stGen: Learning a shared multimodal model for lung histology and spatial transcriptomics**|Unconfirmed|[2610.28266](http://arxiv.org/abs/2610.28266)|null|
-|**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|Unconfirmed|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
-|**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|Unconfirmed|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
-|**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|Unconfirmed|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 11 / 129 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

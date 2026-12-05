@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4203 篇 · 第 73 / 85 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4232 篇 · 第 73 / 85 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -35,6 +35,35 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-05**|**Safety-Aware Imitation Learning via MPC-Guided Disturbance Injection**|Unconfirmed|[2508.03129](http://arxiv.org/abs/2508.03129)|null|
+|**2025-08-07**|**Hand-Eye Autonomous Delivery: Learning Humanoid Navigation, Locomotion and Reaching**|Unconfirmed|[2508.03068](http://arxiv.org/abs/2508.03068)|null|
+|**2025-08-05**|**Aerobatic maneuvers in insect-scale flapping-wing aerial robots via deep-learned robust tube model predictive control**|Unconfirmed|[2508.03043](http://arxiv.org/abs/2508.03043)|null|
+|**2025-08-04**|**Learning User Interaction Forces using Vision for a Soft Finger Exosuit**|Unconfirmed|[2508.02870](http://arxiv.org/abs/2508.02870)|null|
+|**2025-08-04**|**Manip4Care: Robotic Manipulation of Human Limbs for Solving Assistive Tasks**|Unconfirmed|[2508.02649](http://arxiv.org/abs/2508.02649)|null|
+|**2025-08-04**|**D2PPO: Diffusion Policy Policy Optimization with Dispersive Loss**|Unconfirmed|[2508.02644](http://arxiv.org/abs/2508.02644)|null|
+|**2025-08-01**|**On-Device Diffusion Transformer Policy for Efficient Robot Manipulation**|Unconfirmed|[2508.00697](http://arxiv.org/abs/2508.00697)|null|
+|**2025-08-01**|**HannesImitation: Grasping with the Hannes Prosthetic Hand via Imitation Learning**|Unconfirmed|[2508.00491](http://arxiv.org/abs/2508.00491)|null|
+|**2025-08-01**|**Energy Efficient Trajectory Control and Resource Allocation in Multi-UAV-assisted MEC via Deep Reinforcement Learning**|Unconfirmed|[2508.00261](http://arxiv.org/abs/2508.00261)|null|
+|**2025-07-31**|**RAGNet: Large-scale Reasoning-based Affordance Segmentation Benchmark towards General Grasping**|Unconfirmed|[2507.23734](http://arxiv.org/abs/2507.23734)|**[link](https://github.com/wudongming97/AffordanceNet)**|
+|**2025-07-31**|**villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models**|Unconfirmed|[2507.23682](http://arxiv.org/abs/2507.23682)|**[link](https://aka.ms/villa-x)**|
+|**2025-08-01**|**H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation**|Unconfirmed|[2507.23523](http://arxiv.org/abs/2507.23523)|null|
+|**2025-07-31**|**Policy Learning from Large Vision-Language Model Feedback without Reward Modeling**|Unconfirmed|[2507.23391](http://arxiv.org/abs/2507.23391)|null|
+|**2025-07-30**|**In-between Motion Generation Based Multi-Style Quadruped Robot Locomotion**|Unconfirmed|[2507.23053](http://arxiv.org/abs/2507.23053)|null|
+|**2025-07-30**|**Improving Generalization Ability of Robotic Imitation Learning by Resolving Causal Confusion in Observations**|Unconfirmed|[2507.22380](http://arxiv.org/abs/2507.22380)|null|
+|**2025-07-29**|**RL from Teacher-Model Refinement: Gradual Imitation Learning for Machine Translation**|Unconfirmed|[2507.22219](http://arxiv.org/abs/2507.22219)|null|
+|**2025-07-29**|**A Nonlinear MPC Framework for Loco-Manipulation of Quadrupedal Robots with Non-Negligible Manipulator Dynamics**|Unconfirmed|[2507.22042](http://arxiv.org/abs/2507.22042)|null|
+|**2025-07-29**|**From Seeing to Experiencing: Scaling Navigation Foundation Models with Reinforcement Learning**|Unconfirmed|[2507.22028](http://arxiv.org/abs/2507.22028)|null|
+|**2025-07-29**|**DISCOVERSE: Efficient Robot Simulation in Complex High-Fidelity Environments**|Unconfirmed|[2507.21981](http://arxiv.org/abs/2507.21981)|null|
+|**2025-07-29**|**MoDeSuite: Robot Learning Task Suite for Benchmarking Mobile Manipulation with Deformable Objects**|Unconfirmed|[2507.21796](http://arxiv.org/abs/2507.21796)|null|
+|**2025-07-29**|**Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Robot Task Planning**|Unconfirmed|[2507.21545](http://arxiv.org/abs/2507.21545)|null|
+|**2025-07-29**|**Model Predictive Adversarial Imitation Learning for Planning from Observation**|Unconfirmed|[2507.21533](http://arxiv.org/abs/2507.21533)|null|
+|**2025-07-29**|**Retrieve-Augmented Generation for Speeding up Diffusion Policy without Additional Training**|Unconfirmed|[2507.21452](http://arxiv.org/abs/2507.21452)|null|
+|**2025-07-28**|**Fluidically Innervated Lattices Make Versatile and Durable Tactile Sensors**|Unconfirmed|[2507.21225](http://arxiv.org/abs/2507.21225)|null|
+|**2025-07-28**|**FMimic: Foundation Models are Fine-grained Action Learners from Human Videos**|Unconfirmed|[2507.20622](http://arxiv.org/abs/2507.20622)|null|
+|**2025-07-28**|**Learning Physical Interaction Skills from Human Demonstrations**|Unconfirmed|[2507.20445](http://arxiv.org/abs/2507.20445)|null|
+|**2025-07-23**|**ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents**|Unconfirmed|[2507.17462](http://arxiv.org/abs/2507.17462)|null|
+|**2025-07-23**|**Ctx2TrajGen: Traffic Context-Aware Microscale Vehicle Trajectories using Generative Adversarial Imitation Learning**|Unconfirmed|[2507.17418](http://arxiv.org/abs/2507.17418)|null|
+|**2025-07-23**|**Confounded Causal Imitation Learning with Instrumental Variables**|Unconfirmed|[2507.17309](http://arxiv.org/abs/2507.17309)|null|
 |**2025-07-23**|**Prolonging Tool Life: Learning Skillful Use of General-purpose Tools through Lifespan-guided Reinforcement Learning**|Unconfirmed|[2507.17275](http://arxiv.org/abs/2507.17275)|null|
 |**2025-07-23**|**Towards Human-level Intelligence via Human-like Whole-Body Manipulation**|Unconfirmed|[2507.17141](http://arxiv.org/abs/2507.17141)|null|
 |**2025-07-22**|**Evaluating Uncertainty and Quality of Visual Language Action-enabled Robots**|Unconfirmed|[2507.17049](http://arxiv.org/abs/2507.17049)|null|
@@ -56,39 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-17**|**The Imitation Game: Turing Machine Imitator is Length Generalizable Reasoner**|Unconfirmed|[2507.13332](http://arxiv.org/abs/2507.13332)|null|
 |**2025-07-17**|**ZipMPC: Compressed Context-Dependent MPC Cost via Imitation Learning**|Unconfirmed|[2507.13088](http://arxiv.org/abs/2507.13088)|null|
 |**2025-07-17**|**Generalist Bimanual Manipulation via Foundation Video Diffusion Models**|Unconfirmed|[2507.12898](http://arxiv.org/abs/2507.12898)|null|
-|**2025-07-17**|**Supervised Fine Tuning on Curated Data is Reinforcement Learning (and can be improved)**|Unconfirmed|[2507.12856](http://arxiv.org/abs/2507.12856)|**[link](https://independentresearch.ai/posts/iwsft)**|
-|**2025-07-17**|**DEMONSTRATE: Zero-shot Language to Robotic Control via Multi-task Demonstration Learning**|Unconfirmed|[2507.12855](http://arxiv.org/abs/2507.12855)|null|
-|**2025-07-17**|**Learning to Predict Mobile Robot Stability in Off-Road Environments**|Unconfirmed|[2507.12731](http://arxiv.org/abs/2507.12731)|null|
-|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|Unconfirmed|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
-|**2025-07-16**|**The Developments and Challenges towards Dexterous and Embodied Robotic Manipulation: A Survey**|Unconfirmed|[2507.11840](http://arxiv.org/abs/2507.11840)|null|
-|**2025-07-15**|**Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification**|Unconfirmed|[2507.11662](http://arxiv.org/abs/2507.11662)|**[link](https://mshalimay.github.io/agreement-bias-sgv/)**|
-|**2025-07-15**|**MPC-based Coarse-to-Fine Motion Planning for Robotic Object Transportation in Cluttered Environments**|Unconfirmed|[2507.11211](http://arxiv.org/abs/2507.11211)|null|
-|**2025-07-15**|**A Robust Controller based on Gaussian Processes for Robotic Manipulators with Unknown Uncertainty**|Unconfirmed|[2507.11170](http://arxiv.org/abs/2507.11170)|null|
-|**2025-07-15**|**Enhancing Autonomous Manipulator Control with Human-in-loop for Uncertain Assembly Environments**|Unconfirmed|[2507.11006](http://arxiv.org/abs/2507.11006)|null|
-|**2025-07-15**|**Object-Centric Mobile Manipulation through SAM2-Guided Perception and Imitation Learning**|Unconfirmed|[2507.10899](http://arxiv.org/abs/2507.10899)|null|
-|**2025-07-14**|**Versatile and Generalizable Manipulation via Goal-Conditioned Reinforcement Learning with Grounded Object Detection**|Unconfirmed|[2507.10814](http://arxiv.org/abs/2507.10814)|null|
-|**2025-07-14**|**rt-RISeg: Real-Time Model-Free Robot Interactive Segmentation for Active Instance-Level Object Understanding**|Unconfirmed|[2507.10776](http://arxiv.org/abs/2507.10776)|null|
-|**2025-07-14**|**A New Dataset and Performance Benchmark for Real-time Spacecraft Segmentation in Onboard Flight Computers**|Unconfirmed|[2507.10775](http://arxiv.org/abs/2507.10775)|**[link](https://github.com/RiceD2KLab/SWiM)**|
-|**2025-07-14**|**Vision Language Action Models in Robotic Manipulation: A Systematic Review**|Unconfirmed|[2507.10672](http://arxiv.org/abs/2507.10672)|null|
-|**2025-07-16**|**GHPO: Adaptive Guidance for Stable and Efficient LLM Reinforcement Learning**|Unconfirmed|[2507.10628](http://arxiv.org/abs/2507.10628)|**[link](https://github.com/hkgc-1/GHPO)**|
-|**2025-07-14**|**MP1: Mean Flow Tames Policy Learning in 1-step for Robotic Manipulation**|Unconfirmed|[2507.10543](http://arxiv.org/abs/2507.10543)|**[link](https://github.com/LogSSim/MP1)**|
-|**2025-07-14**|**Prompt Informed Reinforcement Learning for Visual Coverage Path Planning**|Unconfirmed|[2507.10284](http://arxiv.org/abs/2507.10284)|null|
-|**2025-07-14**|**Should We Ever Prefer Decision Transformer for Offline Reinforcement Learning?**|Unconfirmed|[2507.10174](http://arxiv.org/abs/2507.10174)|null|
-|**2025-07-16**|**MTF-Grasp: A Multi-tier Federated Learning Approach for Robotic Grasping**|Unconfirmed|[2507.10158](http://arxiv.org/abs/2507.10158)|null|
-|**2025-07-13**|**Learning to Control Dynamical Agents via Spiking Neural Networks and Metropolis-Hastings Sampling**|Unconfirmed|[2507.09540](http://arxiv.org/abs/2507.09540)|null|
-|**2025-07-13**|**SegVec3D: A Method for Vector Embedding of 3D Objects Oriented Towards Robot manipulation**|Unconfirmed|[2507.09459](http://arxiv.org/abs/2507.09459)|null|
-|**2025-07-12**|**DAA*: Deep Angular A Star for Image-based Path Planning**|Unconfirmed|[2507.09305](http://arxiv.org/abs/2507.09305)|**[link](https://github.com/zwxu064/DAAStar.git)**|
-|**2025-07-15**|**Learning and Transferring Better with Depth Information in Visual Reinforcement Learning**|Unconfirmed|[2507.09180](http://arxiv.org/abs/2507.09180)|null|
-|**2025-07-12**|**PRAG: Procedural Action Generator**|Unconfirmed|[2507.09167](http://arxiv.org/abs/2507.09167)|null|
-|**2025-07-12**|**Towards Human-level Dexterity via Robot Learning**|Unconfirmed|[2507.09117](http://arxiv.org/abs/2507.09117)|null|
-|**2025-07-11**|**Imitation Learning in Continuous Action Spaces: Mitigating Compounding Error without Interaction**|Unconfirmed|[2507.09061](http://arxiv.org/abs/2507.09061)|null|
-|**2025-07-11**|**Behavioral Exploration: Learning to Explore via In-Context Adaptation**|Unconfirmed|[2507.09041](http://arxiv.org/abs/2507.09041)|null|
-|**2025-07-11**|**Learning human-to-robot handovers through 3D scene reconstruction**|Unconfirmed|[2507.08726](http://arxiv.org/abs/2507.08726)|null|
-|**2025-07-11**|**Learning Robust Motion Skills via Critical Adversarial Attacks for Humanoid Robots**|Unconfirmed|[2507.08303](http://arxiv.org/abs/2507.08303)|null|
 
 </div>
 
-<p class="page-summary">共 4203 篇 · 第 73 / 85 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4232 篇 · 第 73 / 85 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 34 / 129 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 34 / 129 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-23**|**CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA**|Unconfirmed|[2607.21155](http://arxiv.org/abs/2607.21155)|null|
+|**2026-07-23**|**Do Pathology Vision-Language Models Truly See Pathology?**|Unconfirmed|[2607.21065](http://arxiv.org/abs/2607.21065)|null|
+|**2026-07-23**|**GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Models for Remote Sensing Image Interpretation**|Unconfirmed|[2607.21036](http://arxiv.org/abs/2607.21036)|**[link](https://github.com/fuyimin96/GeoThreat)**|
+|**2026-07-23**|**ZONDA: Zero-shot Object Navigation with Dynamic Avoidance in Multi-floor Environments**|Unconfirmed|[2607.21025](http://arxiv.org/abs/2607.21025)|null|
+|**2026-07-23**|**ProCap: Prominence-guided Object Rectification for Faithful and Comprehensive Video Captioning**|Unconfirmed|[2607.21022](http://arxiv.org/abs/2607.21022)|null|
+|**2026-07-23**|**Sparse Concept Channels in Frozen 3D CT Vision Encoders**|Unconfirmed|[2607.20993](http://arxiv.org/abs/2607.20993)|null|
+|**2026-07-23**|**DINO-VPT: Hierarchical Visual Prompt Tuning for Joint Physical-Digital Face Anti-Spoofing**|Unconfirmed|[2607.20900](http://arxiv.org/abs/2607.20900)|null|
+|**2026-07-22**|**Robostral Navigate**|Unconfirmed|[2607.20785](http://arxiv.org/abs/2607.20785)|null|
+|**2026-07-22**|**Rethinking Open-World Video Anomaly Detection: Diagnosing Definition Blindness**|Unconfirmed|[2607.20780](http://arxiv.org/abs/2607.20780)|null|
+|**2026-07-22**|**Learning to Detect UI Principle Violations via Reinforcement Learning**|Unconfirmed|[2607.20690](http://arxiv.org/abs/2607.20690)|null|
+|**2026-07-22**|**Test-Time Training for Modality Order Consistency in Vision-Language Models**|Unconfirmed|[2607.20351](http://arxiv.org/abs/2607.20351)|null|
+|**2026-07-22**|**SeededGrasp: Language-Guided Grasping in Complex Scenes with Multiple Embodiments**|Unconfirmed|[2607.20207](http://arxiv.org/abs/2607.20207)|null|
+|**2026-07-22**|**ENTRAP-VL: A Taxonomic Probe for Dual Contextual Entrainment in Vision-Language Models**|Unconfirmed|[2607.20092](http://arxiv.org/abs/2607.20092)|null|
+|**2026-07-22**|**LAVIFT: Latent-Action-Guided Vision Fine-Tuning for Surgical Interaction Recognition**|Unconfirmed|[2607.19889](http://arxiv.org/abs/2607.19889)|null|
+|**2026-07-22**|**SOPD-SocialNav: Selective On-Policy Distillation for Vision-Language Social Navigation**|Unconfirmed|[2607.19850](http://arxiv.org/abs/2607.19850)|null|
+|**2026-07-22**|**Using Hierarchical Controlled Vocabularies to Understand CLIP Retrieval Failures in Historical Photo Collections**|Unconfirmed|[2607.19836](http://arxiv.org/abs/2607.19836)|null|
+|**2026-07-22**|**Trace: A Taxonomy-Guided Environment for Multidomain Visual Reasoning**|Unconfirmed|[2607.19790](http://arxiv.org/abs/2607.19790)|null|
+|**2026-07-22**|**GhostPrompt: Cross-Image Adversarial Prompt for Vision-Language Models**|Unconfirmed|[2607.19683](http://arxiv.org/abs/2607.19683)|**[link](https://github.com/Ye-ze-yu/GhostPrompt)**|
+|**2026-07-21**|**ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning**|Unconfirmed|[2607.19547](http://arxiv.org/abs/2607.19547)|null|
+|**2026-07-21**|**BLUE: Semantics-Preserving Video Compression for Efficient Vision-Language Surveillance Analytics**|Unconfirmed|[2607.19515](http://arxiv.org/abs/2607.19515)|null|
+|**2026-07-21**|**Detect Early, Escalate Rarely: Anytime Detection of AI-Generated Video from the Compressed Bitstream**|Unconfirmed|[2607.19476](http://arxiv.org/abs/2607.19476)|**[link](https://github.com/KurbanIntelligenceLab/streamdet)**|
+|**2026-07-21**|**No Training, Better Flights: Test-Time Scaled VLMs for UAV Navigation**|Unconfirmed|[2607.19288](http://arxiv.org/abs/2607.19288)|null|
+|**2026-07-21**|**PathAgentBench: Benchmarking Evidence-Seeking Vision-Language Models on Whole-Slide Pathology Image**|Unconfirmed|[2607.19261](http://arxiv.org/abs/2607.19261)|null|
 |**2026-07-21**|**One Model, Many Graphs: Learning over Attributed Graphs across Heterogeneous Modalities with Vision-Language Models**|Unconfirmed|[2607.19128](http://arxiv.org/abs/2607.19128)|**[link](https://github.com/Jo-eyang/OMG-VLM)**|
 |**2026-07-21**|**Context-structured Video Anomaly Detection with Large Vision-Language Models**|Unconfirmed|[2607.19077](http://arxiv.org/abs/2607.19077)|null|
 |**2026-07-21**|**Mitigating Modality and Language-Style Gaps for Zero-Shot Video Moment Retrieval**|Unconfirmed|[2607.19027](http://arxiv.org/abs/2607.19027)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-20**|**Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation**|Unconfirmed|[2607.17693](http://arxiv.org/abs/2607.17693)|null|
 |**2026-07-20**|**LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation**|Unconfirmed|[2607.17653](http://arxiv.org/abs/2607.17653)|**[link](https://github.com/iamjingli/LFM)**|
 |**2026-07-20**|**Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation**|Unconfirmed|[2607.17499](http://arxiv.org/abs/2607.17499)|null|
-|**2026-07-19**|**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**|Unconfirmed|[2607.17323](http://arxiv.org/abs/2607.17323)|null|
-|**2026-07-19**|**LenGuard-GPC: Length Guarding with Guided-Prompt Consistency for Spatial Reasoning Reinforce Learning**|Unconfirmed|[2607.17243](http://arxiv.org/abs/2607.17243)|null|
-|**2026-07-19**|**Searching for Task-Specific Vision Paths: Evolutionary Block Pruning Across Vision-Language Models**|Unconfirmed|[2607.17052](http://arxiv.org/abs/2607.17052)|**[link](https://github.com/TarunTomar122/vision-pathways)**|
-|**2026-07-19**|**EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding**|Unconfirmed|[2607.17050](http://arxiv.org/abs/2607.17050)|**[link](https://github.com/Yyhhh6/EvoGUI)**|
-|**2026-07-18**|**G2-Nav: Grounded and Guarded Vision-Language Costmaps for Robot Social Navigation**|Unconfirmed|[2607.16956](http://arxiv.org/abs/2607.16956)|**[link](https://github.com/centiLinda/G2-Nav)**|
-|**2026-07-18**|**Look Clearly Before Answering: Mitigating Hallucinations in LVLMs via Saliency-Driven Perceptual Realignment**|Unconfirmed|[2607.16841](http://arxiv.org/abs/2607.16841)|**[link](https://github.com/PengSyuChen/SDPR}{)**|
-|**2026-07-18**|**FUSAR-R1: A Large-Scale Reasoning Model for Intelligent Interpretation of SAR Images**|Unconfirmed|[2607.16819](http://arxiv.org/abs/2607.16819)|null|
-|**2026-07-17**|**Attention-Guided Saliency Maps for Interpreting Visualization Literacy in VLMs**|Unconfirmed|[2607.16105](http://arxiv.org/abs/2607.16105)|null|
-|**2026-07-17**|**How Do VLMs Fail? Vision-Operation Misalignment in Compositional VQA**|Unconfirmed|[2607.16094](http://arxiv.org/abs/2607.16094)|null|
-|**2026-07-17**|**More with Less: a Large Scale Remote Sensing VLM with a Simple Recipe**|Unconfirmed|[2607.15942](http://arxiv.org/abs/2607.15942)|**[link](https://github.com/insait-institute/MLRS)**|
-|**2026-07-17**|**Von Mises-Fisher Mixture Model with Dynamic Shrinkage for Realistic Test-Time Transduction**|Unconfirmed|[2607.15851](http://arxiv.org/abs/2607.15851)|**[link](https://github.com/walawalagoose/MOON)**|
-|**2026-07-17**|**SkillNav: Score-Level Skill Intervention for Zero-Shot Object Goal Navigation**|Unconfirmed|[2607.15758](http://arxiv.org/abs/2607.15758)|null|
-|**2026-07-17**|**Model Merging for Medical LVLMs: A Benchmark and a Winner-Take-All Approach**|Unconfirmed|[2607.15661](http://arxiv.org/abs/2607.15661)|**[link](https://github.com/MedAI-T/MergeMedBench)**|
-|**2026-07-17**|**IMBench: A Benchmark for Intuitive Robotic Manipulation**|Unconfirmed|[2607.15641](http://arxiv.org/abs/2607.15641)|**[link](https://imbench.org/)**|
-|**2026-07-17**|**Region-Grounded Vision-Language Learning for Detection-Guided Mammographic Lesion Classification**|Unconfirmed|[2607.15615](http://arxiv.org/abs/2607.15615)|null|
-|**2026-07-17**|**Ask Twice, Look Twice: Prompt Echoing Resolves the Question-First Paradox in Vision-Language Models**|Unconfirmed|[2607.15565](http://arxiv.org/abs/2607.15565)|**[link](https://rakshanda-cmu.github.io/ask-twice-look-twice/)**|
-|**2026-07-17**|**When Can Test-Time Adaptation Help Zero-Shot CT Vision-Language Models?**|Unconfirmed|[2607.15556](http://arxiv.org/abs/2607.15556)|null|
-|**2026-07-16**|**Beyond a Joke: Multi-Angle Reasoning for Detecting and Explaining Harmful Humor in Memes**|Unconfirmed|[2607.15442](http://arxiv.org/abs/2607.15442)|null|
-|**2026-07-16**|**Training-Free Open-Vocabulary 3D Point-Cloud Segmentation on the Generalized Few-Shot Benchmark**|Unconfirmed|[2607.15331](http://arxiv.org/abs/2607.15331)|null|
-|**2026-07-16**|**HoloGeo: Mitigating Landmark Bias in Geo-localization via Evidence-Driven Reasoning**|Unconfirmed|[2607.15255](http://arxiv.org/abs/2607.15255)|null|
-|**2026-07-16**|**ARMOR++: Agentic Orchestration of a Multi-Domain Primitive Set for Transferable Attacks on Deepfake Detectors**|Unconfirmed|[2607.15246](http://arxiv.org/abs/2607.15246)|null|
-|**2026-07-16**|**U-shaped Multi-granularity Learning for Vision-Language Models**|Unconfirmed|[2607.14966](http://arxiv.org/abs/2607.14966)|null|
-|**2026-07-16**|**AI vs Human Expert Reasoning: Assessing Agreements in Building Typology Predictions based on Street View Imagery**|Unconfirmed|[2607.14756](http://arxiv.org/abs/2607.14756)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 34 / 129 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 34 / 129 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

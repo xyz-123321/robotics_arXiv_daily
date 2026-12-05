@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 58 / 129 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 58 / 129 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-31**|**VueBuds: Visual Intelligence with Wireless Earbuds**|Unconfirmed|[2603.29095](http://arxiv.org/abs/2603.29095)|null|
+|**2026-03-30**|**ChartDiff: A Large-Scale Benchmark for Comprehending Pairs of Charts**|Unconfirmed|[2603.28902](http://arxiv.org/abs/2603.28902)|null|
+|**2026-03-30**|**See it to Place it: Evolving Macro Placements with Vision-Language Models**|Unconfirmed|[2603.28733](http://arxiv.org/abs/2603.28733)|null|
+|**2026-03-30**|**SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning**|Unconfirmed|[2603.28730](http://arxiv.org/abs/2603.28730)|null|
+|**2026-03-30**|**AMIGO: Agentic Multi-Image Grounding Oracle Benchmark**|Unconfirmed|[2603.28662](http://arxiv.org/abs/2603.28662)|null|
+|**2026-03-30**|**Unsafe2Safe: Controllable Image Anonymization for Downstream Utility**|Unconfirmed|[2603.28605](http://arxiv.org/abs/2603.28605)|null|
+|**2026-03-30**|**Navigating the Mirage: A Dual-Path Agentic Framework for Robust Misleading Chart Question Answering**|Unconfirmed|[2603.28583](http://arxiv.org/abs/2603.28583)|null|
+|**2026-03-30**|**XSPA: Crafting Imperceptible X-Shaped Sparse Adversarial Perturbations for Transferable Attacks on VLMs**|Unconfirmed|[2603.28568](http://arxiv.org/abs/2603.28568)|null|
+|**2026-03-30**|**Domain-Invariant Prompt Learning for Vision-Language Models**|Unconfirmed|[2603.28555](http://arxiv.org/abs/2603.28555)|null|
+|**2026-03-30**|**Hydra: Unifying Document Retrieval and Generation in a Single Vision-Language Model**|Unconfirmed|[2603.28554](http://arxiv.org/abs/2603.28554)|**[link](https://huggingface.co/athrael-soju/HydraQwen3.5-4B)**|
+|**2026-03-30**|**JW-VL: A Vision-Language Model for Solar Physics**|Unconfirmed|[2603.28504](http://arxiv.org/abs/2603.28504)|null|
+|**2026-03-30**|**The Scaffold Effect: How Prompt Framing Drives Apparent Multimodal Gains in Clinical VLM Evaluation**|Unconfirmed|[2603.28387](http://arxiv.org/abs/2603.28387)|null|
+|**2026-03-30**|**SEA: Evaluating Sketch Abstraction Efficiency via Element-level Commonsense Visual Question Answering**|Unconfirmed|[2603.28363](http://arxiv.org/abs/2603.28363)|null|
+|**2026-03-30**|**Explaining CLIP Zero-shot Predictions Through Concepts**|Unconfirmed|[2603.28211](http://arxiv.org/abs/2603.28211)|**[link](https://github.com/oonat/ezpc)**|
+|**2026-03-30**|**$AutoDrive\text{-}P^3$ : Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning**|Unconfirmed|[2603.28116](http://arxiv.org/abs/2603.28116)|**[link](https://github.com/haha-yuki-haha/AutoDrive-P3)**|
+|**2026-03-30**|**Transcription and Recognition of Italian Parliamentary Speeches Using Vision-Language Models**|Unconfirmed|[2603.28103](http://arxiv.org/abs/2603.28103)|null|
+|**2026-03-30**|**MolmoPoint: Better Pointing for VLMs with Grounding Tokens**|Unconfirmed|[2603.28069](http://arxiv.org/abs/2603.28069)|null|
+|**2026-03-30**|**CLIP-AUTT: Test-Time Personalization with Action Unit Prompting for Fine-Grained Video Emotion Recognition**|Unconfirmed|[2603.27999](http://arxiv.org/abs/2603.27999)|null|
+|**2026-03-30**|**CDH-Bench: A Commonsense-Driven Hallucination Benchmark for Evaluating Visual Fidelity in Vision-Language Models**|Unconfirmed|[2603.27982](http://arxiv.org/abs/2603.27982)|null|
+|**2026-03-30**|**Learning Multi-View Spatial Reasoning from Cross-View Relations**|Unconfirmed|[2603.27967](http://arxiv.org/abs/2603.27967)|null|
+|**2026-03-30**|**Efficient Inference of Large Vision Language Models**|Unconfirmed|[2603.27960](http://arxiv.org/abs/2603.27960)|null|
+|**2026-03-30**|**JaWildText: A Benchmark for Vision-Language Models on Japanese Scene Text Understanding**|Unconfirmed|[2603.27942](http://arxiv.org/abs/2603.27942)|null|
+|**2026-03-29**|**OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery**|Unconfirmed|[2603.27645](http://arxiv.org/abs/2603.27645)|**[link](https://github.com/guoqi2002/OpenDPR)**|
 |**2026-03-29**|**RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition**|Unconfirmed|[2603.27571](http://arxiv.org/abs/2603.27571)|null|
 |**2026-03-29**|**Hidden Ads: Behavior Triggered Semantic Backdoors for Advertisement Injection in Vision Language Models**|Unconfirmed|[2603.27522](http://arxiv.org/abs/2603.27522)|null|
 |**2026-03-29**|**Streamlined Open-Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2603.27500](http://arxiv.org/abs/2603.27500)|**[link](https://github.com/MPI-Lab/SL-HOI)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-26**|**Activation Matters: Test-time Activated Negative Labels for OOD Detection with Vision-Language Models**|Unconfirmed|[2603.25250](http://arxiv.org/abs/2603.25250)|**[link](https://github.com/YBZh/OpenOOD-VLM)**|
 |**2026-03-26**|**Learning to Rank Caption Chains for Video-Text Alignment**|Unconfirmed|[2603.25145](http://arxiv.org/abs/2603.25145)|null|
 |**2026-03-26**|**Sparse Visual Thought Circuits in Vision-Language Models**|Unconfirmed|[2603.25075](http://arxiv.org/abs/2603.25075)|null|
-|**2026-03-26**|**ThermoAct:Thermal-Aware Vision-Language-Action Models for Robotic Perception and Decision-Making**|Unconfirmed|[2603.25044](http://arxiv.org/abs/2603.25044)|null|
-|**2026-03-26**|**Mechanistically Interpreting Compression in Vision-Language Models**|Unconfirmed|[2603.25035](http://arxiv.org/abs/2603.25035)|null|
-|**2026-03-26**|**Interpretable Zero-shot Referring Expression Comprehension with Query-driven Scene Graphs**|Unconfirmed|[2603.25004](http://arxiv.org/abs/2603.25004)|null|
-|**2026-03-26**|**MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models**|Unconfirmed|[2603.24984](http://arxiv.org/abs/2603.24984)|null|
-|**2026-03-25**|**How Far Are Vision-Language Models from Constructing the Real World? A Benchmark for Physical Generative Reasoning**|Unconfirmed|[2603.24866](http://arxiv.org/abs/2603.24866)|null|
-|**2026-03-25**|**GoldiCLIP: The Goldilocks Approach for Balancing Explicit Supervision for Language-Image Pretraining**|Unconfirmed|[2603.24804](http://arxiv.org/abs/2603.24804)|null|
-|**2026-03-25**|**LLaVA-LE: Large Language-and-Vision Assistant for Lunar Exploration**|Unconfirmed|[2603.24696](http://arxiv.org/abs/2603.24696)|**[link](https://osupcvlab.github.io/LLaVA-LE/)**|
-|**2026-03-25**|**KitchenTwin: Semantically and Geometrically Grounded 3D Kitchen Digital Twins**|Unconfirmed|[2603.24684](http://arxiv.org/abs/2603.24684)|null|
-|**2026-03-25**|**From Weights to Concepts: Data-Free Interpretability of CLIP via Singular Vector Decomposition**|Unconfirmed|[2603.24653](http://arxiv.org/abs/2603.24653)|**[link](https://frangente.github.io/SITH/)**|
-|**2026-03-25**|**MedOpenClaw: Auditable Medical Imaging Agents Reasoning over Uncurated Full Studies**|Unconfirmed|[2603.24649](http://arxiv.org/abs/2603.24649)|null|
-|**2026-03-25**|**Vision-Language Models vs Human: Perceptual Image Quality Assessment**|Unconfirmed|[2603.24578](http://arxiv.org/abs/2603.24578)|null|
-|**2026-03-25**|**VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models**|Unconfirmed|[2603.24575](http://arxiv.org/abs/2603.24575)|null|
-|**2026-03-25**|**LensWalk: Agentic Video Understanding by Planning How You See in Videos**|Unconfirmed|[2603.24558](http://arxiv.org/abs/2603.24558)|null|
-|**2026-03-25**|**Cross-Modal Prototype Alignment and Mixing for Training-Free Few-Shot Classification**|Unconfirmed|[2603.24528](http://arxiv.org/abs/2603.24528)|null|
-|**2026-03-25**|**Unleashing Vision-Language Semantics for Deepfake Video Detection**|Unconfirmed|[2603.24454](http://arxiv.org/abs/2603.24454)|**[link](https://github.com/mala-lab/VLAForge)**|
-|**2026-03-25**|**ViHOI: Human-Object Interaction Synthesis with Visual Priors**|Unconfirmed|[2603.24383](http://arxiv.org/abs/2603.24383)|null|
-|**2026-03-25**|**GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization**|Unconfirmed|[2603.24376](http://arxiv.org/abs/2603.24376)|null|
-|**2026-03-25**|**PP-OCRv5: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks**|Unconfirmed|[2603.24373](http://arxiv.org/abs/2603.24373)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
-|**2026-03-25**|**Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing**|Unconfirmed|[2603.24326](http://arxiv.org/abs/2603.24326)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
-|**2026-03-25**|**Language-Assisted Image Clustering Guided by Discriminative Relational Signals and Adaptive Semantic Centers**|Unconfirmed|[2603.24275](http://arxiv.org/abs/2603.24275)|null|
-|**2026-03-25**|**Memory-Augmented Vision-Language Agents for Persistent and Semantically Consistent Object Captioning**|Unconfirmed|[2603.24257](http://arxiv.org/abs/2603.24257)|null|
-|**2026-03-25**|**RVLM: Recursive Vision-Language Models with Adaptive Depth**|Unconfirmed|[2603.24224](http://arxiv.org/abs/2603.24224)|**[link](https://github.com/nican2018/rvlm)**|
-|**2026-03-25**|**Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection**|Unconfirmed|[2603.24181](http://arxiv.org/abs/2603.24181)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 58 / 129 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 58 / 129 页 · 显示 2851–2900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-57.html" rel="prev">上一页</a>

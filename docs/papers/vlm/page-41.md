@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-22**|**CFPO: Counterfactual Policy Optimization for Multimodal Reasoning**|Unconfirmed|[2606.23206](http://arxiv.org/abs/2606.23206)|**[link](https://github.com/Raven-July/CFPO)**|
+|**2026-06-22**|**Bridging Semantics and Kinematics: A Modular Framework for Zero-Shot Robotic Manipulation**|Unconfirmed|[2606.23157](http://arxiv.org/abs/2606.23157)|null|
+|**2026-06-22**|**T-VSS: Test-Time Visual Subspace Steering for Adversarial Robustness of Vision-Language Models**|Unconfirmed|[2606.23132](http://arxiv.org/abs/2606.23132)|**[link](https://github.com/jhyukjang/T-VSS}{here)**|
+|**2026-06-22**|**FlowTrain: Flow-Based Decoupled Training for Industrial-Grade Vision-Language Models**|Unconfirmed|[2606.23087](http://arxiv.org/abs/2606.23087)|null|
+|**2026-06-22**|**Black-Box Continual Learning for Vision-Language Models**|Unconfirmed|[2606.22999](http://arxiv.org/abs/2606.22999)|null|
+|**2026-06-22**|**Each Judge Its Own Yardstick: Discovering Per-VLM Taxonomies for Physical Video Evaluation**|Unconfirmed|[2606.22918](http://arxiv.org/abs/2606.22918)|null|
+|**2026-06-22**|**SingGuard: A Policy-Adaptive Multimodal LLM Guardrail with Dynamic Reasoning**|Unconfirmed|[2606.22873](http://arxiv.org/abs/2606.22873)|**[link](https://github.com/inclusionAI/Sing-Guard)**|
+|**2026-06-22**|**When AUC 0.998 Is Not Enough: A Candidate Evaluation Protocol for Hidden-State Probes of Indirect Prompt Injection in Multimodal Computer-Use Agents**|Unconfirmed|[2606.22864](http://arxiv.org/abs/2606.22864)|null|
+|**2026-06-22**|**Chains That See, Answers That Don't: A Multi-Aspect Evaluation Recipe for Forced Chain-of-Thought on Video-MME**|Unconfirmed|[2606.22862](http://arxiv.org/abs/2606.22862)|null|
+|**2026-06-22**|**UniFS: Unified Fast-to-Slow Hierarchical Architecture for Vision-Language-Action Models**|Unconfirmed|[2606.22794](http://arxiv.org/abs/2606.22794)|**[link](https://github.com/linsun449/UniFS)**|
+|**2026-06-22**|**DE-FIVE: Detecting Malicious Image Prompts via Fourier Features and Image Vector Embeddings**|Unconfirmed|[2606.22779](http://arxiv.org/abs/2606.22779)|null|
+|**2026-06-21**|**SATURN: Symbolic Spatial Reasoning for Multi-Perspective Grounding**|Unconfirmed|[2606.22694](http://arxiv.org/abs/2606.22694)|null|
+|**2026-06-21**|**MapReason-OSM: Can Vision-Language Models Make Graph-Verifiable Mobility Decisions from Street Maps ?**|Unconfirmed|[2606.22597](http://arxiv.org/abs/2606.22597)|**[link](https://github.com/Vi-Sri/mapreason-osm)**|
+|**2026-06-21**|**NegAS: Negative Label Guided Attention and Scoring for Out-of-Distribution Object Detection with Vision-Language Models**|Unconfirmed|[2606.22537](http://arxiv.org/abs/2606.22537)|null|
+|**2026-06-21**|**Benchmarking Vision-Language Models for Microscopic Plant Image Understanding**|Unconfirmed|[2606.22497](http://arxiv.org/abs/2606.22497)|null|
+|**2026-06-21**|**SCOPE: Evolving Symbolic World for Planning in Open-Ended Environments**|Unconfirmed|[2606.22488](http://arxiv.org/abs/2606.22488)|null|
+|**2026-06-21**|**CVSBench: A Comprehensive Benchmark for Cross-view Spatial Reasoning and Dreaming**|Unconfirmed|[2606.22476](http://arxiv.org/abs/2606.22476)|null|
+|**2026-06-21**|**Gold Points Sniper: Self-guided Visual Reasoning in VLM for Fine-grained Action Understanding**|Unconfirmed|[2606.22409](http://arxiv.org/abs/2606.22409)|**[link](https://github.com/Haodi-Liu/GPS-Gold-Point-Sniper)**|
+|**2026-06-21**|**On the Sparsity-Storage-Accuracy Tradeoff in Parsimoniously Activated Dictionary Learning**|Unconfirmed|[2606.22352](http://arxiv.org/abs/2606.22352)|null|
+|**2026-06-21**|**T-IMPACT: A Severity-Aware Benchmark for Contextual Image-Text Manipulation**|Unconfirmed|[2606.22339](http://arxiv.org/abs/2606.22339)|null|
+|**2026-06-20**|**Improving Reasoning in Vision-Language Models via Perception Verified Self-Training**|Unconfirmed|[2606.22158](http://arxiv.org/abs/2606.22158)|null|
+|**2026-06-20**|**When Does a Video-Language Model Stop Watching? Reward Strength Controls the Formation and Reversal of Visual Shortcuts in Multimodal RLVR**|Unconfirmed|[2606.22043](http://arxiv.org/abs/2606.22043)|null|
+|**2026-06-20**|**Look Before You Zoom: Adaptive Routing for the Resolution-Context Trade-off in Visual RAG**|Unconfirmed|[2606.21968](http://arxiv.org/abs/2606.21968)|null|
 |**2026-06-20**|**GTA-Net: Cooperative Game Theory for Vision-Language Alignment in Chest X-Ray Report Generation**|Unconfirmed|[2606.21915](http://arxiv.org/abs/2606.21915)|null|
 |**2026-06-20**|**Zero-Shot Vision-Language Models for Classroom Engagement Recognition: A Benchmark Study of Prompt Sensitivity and Cross-Dataset Generalization**|Unconfirmed|[2606.21861](http://arxiv.org/abs/2606.21861)|null|
 |**2026-06-19**|**HPP: Hierarchical Programmatic Probing for Long Video Understanding by Decoupling Perception and Reasoning**|Unconfirmed|[2606.21734](http://arxiv.org/abs/2606.21734)|**[link](https://awaisrauf.com/HPP)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|Unconfirmed|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
 |**2026-06-17**|**A Multi-Domain Benchmark for Detecting AI-Generated Text-Rich Images from GPT-Image-2**|Unconfirmed|[2606.19259](http://arxiv.org/abs/2606.19259)|null|
 |**2026-06-17**|**OneCanvas: 3D Scene Understanding via Panoramic Reprojection**|Unconfirmed|[2606.19253](http://arxiv.org/abs/2606.19253)|**[link](https://baranowskibrt.github.io/onecanvas/)**|
-|**2026-06-17**|**ReSiReg: Towards Spatially Consistent Semantics in Language-Conditioned Robotic Tasks**|Unconfirmed|[2606.19088](http://arxiv.org/abs/2606.19088)|null|
-|**2026-06-17**|**DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval**|Unconfirmed|[2606.19062](http://arxiv.org/abs/2606.19062)|null|
-|**2026-06-17**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: From Evaluation to Diagnosis**|Unconfirmed|[2606.19053](http://arxiv.org/abs/2606.19053)|null|
-|**2026-06-17**|**RTSGameBench: An RTS Benchmark for Strategic Reasoning by Vision-Language Models**|Unconfirmed|[2606.18950](http://arxiv.org/abs/2606.18950)|**[link](https://dcahn12.github.io/projects/rtsbench/)**|
-|**2026-06-17**|**From Bounding Boxes to Visual Reasoning: An On-Policy Data Annotation Tool for Vision-Language Models**|Unconfirmed|[2606.18846](http://arxiv.org/abs/2606.18846)|**[link](https://github.com/WnQinm/Annotator)**|
-|**2026-06-17**|**Semantic Robustness Certification for Vision-Language Models**|Unconfirmed|[2606.18839](http://arxiv.org/abs/2606.18839)|null|
-|**2026-06-17**|**GRIDEX: Grid-Grounded Forensic Explanations for Deepfake Spectrogram Analysis**|Unconfirmed|[2606.18738](http://arxiv.org/abs/2606.18738)|null|
-|**2026-06-17**|**Moving Beyond Diversity: Visual Token Pruning as Subspace Reconstruction for Efficient VLMs**|Unconfirmed|[2606.18681](http://arxiv.org/abs/2606.18681)|null|
-|**2026-06-17**|**LandslideAgent with Multimodal LandslideBench: A Domain-Rule-Augmented Agent for Autonomous Landslide Identification and Analysis**|Unconfirmed|[2606.18661](http://arxiv.org/abs/2606.18661)|null|
-|**2026-06-17**|**Hallucination Detection and Correction in Medical VLMs via Counter-Evidence Verification**|Unconfirmed|[2606.18609](http://arxiv.org/abs/2606.18609)|null|
-|**2026-06-16**|**Domain Generalizable Adaptation of 3D Vision-Language Models via Regularized Fine-Tuning**|Unconfirmed|[2606.18472](http://arxiv.org/abs/2606.18472)|null|
-|**2026-06-16**|**CaVe-VLM-CoT: An Interpretable Vision-Language Model Framework**|Unconfirmed|[2606.18385](http://arxiv.org/abs/2606.18385)|null|
-|**2026-06-16**|**Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients**|Unconfirmed|[2606.18216](http://arxiv.org/abs/2606.18216)|**[link](https://byungkwanlee.github.io/ZPPO-page/)**|
-|**2026-06-17**|**Trust the Right Teacher: Quality-Aware Self-Distillation for GUI Grounding**|Unconfirmed|[2606.18101](http://arxiv.org/abs/2606.18101)|null|
-|**2026-06-16**|**PhaseWin: An Efficient Search Algorithm for Faithful Visual Attribution**|Unconfirmed|[2606.18008](http://arxiv.org/abs/2606.18008)|**[link](https://github.com/Qihuai27/phasewin-va)**|
-|**2026-06-16**|**PearlVLA: Progressive Embodied Action-Plan Refinement in Latent Space**|Unconfirmed|[2606.17924](http://arxiv.org/abs/2606.17924)|null|
-|**2026-06-16**|**StepGuard: Guarding Web Navigation via Single-Step Calibration**|Unconfirmed|[2606.17871](http://arxiv.org/abs/2606.17871)|null|
-|**2026-06-16**|**Million-scale multimodal pollen microscopy with expert-guided foundation models**|Unconfirmed|[2606.17809](http://arxiv.org/abs/2606.17809)|null|
-|**2026-06-16**|**LongWebBench: Evaluating Structural and Functional Webpage Generation in Long-Horizon Settings**|Unconfirmed|[2606.17727](http://arxiv.org/abs/2606.17727)|**[link](https://github.com/zheny2751-dotcom/LongWebBench)**|
-|**2026-06-16**|**Vision-language models for chest radiography do not always need the image**|Unconfirmed|[2606.17710](http://arxiv.org/abs/2606.17710)|null|
-|**2026-06-16**|**FinAcumen: Financial Multimodal Reasoning via Self-Evolving Experience Memory Harness**|Unconfirmed|[2606.17642](http://arxiv.org/abs/2606.17642)|**[link](https://github.com/CamelliaLilium/FinAcumen)**|
-|**2026-06-16**|**ERQA-Plus: A Diagnostic Benchmark for Reasoning in Embodied AI**|Unconfirmed|[2606.17639](http://arxiv.org/abs/2606.17639)|**[link](https://github.com/LUNAProject22/erqa-plus)**|
-|**2026-06-16**|**Divide, Deliberate, Decide: A Multi-Agent Framework for Fine-Grained Egocentric Action Recognition**|Unconfirmed|[2606.17627](http://arxiv.org/abs/2606.17627)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

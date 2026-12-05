@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 86 / 129 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 86 / 129 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-03**|**PosA-VLA: Enhancing Action Generation via Pose-Conditioned Anchor Attention**|Unconfirmed|[2512.03724](http://arxiv.org/abs/2512.03724)|null|
+|**2025-12-03**|**ConvRot: Rotation-Based Plug-and-Play 4-bit Quantization for Diffusion Transformers**|Unconfirmed|[2512.03673](http://arxiv.org/abs/2512.03673)|null|
+|**2025-12-03**|**Colon-X: Advancing Intelligent Colonoscopy from Multimodal Understanding to Clinical Reasoning**|Unconfirmed|[2512.03667](http://arxiv.org/abs/2512.03667)|**[link](https://github.com/ai4colonoscopy/Colon-X)**|
+|**2025-12-03**|**Optical Context Compression Is Just (Bad) Autoencoding**|Unconfirmed|[2512.03643](http://arxiv.org/abs/2512.03643)|**[link](https://github.com/ivnle/bad-autoencoding)**|
+|**2025-12-03**|**MemVerse: Multimodal Memory for Lifelong Learning Agents**|Unconfirmed|[2512.03627](http://arxiv.org/abs/2512.03627)|**[link](https://github.com/KnowledgeXLab/MemVerse)**|
+|**2025-12-03**|**The promising potential of vision language models for the generation of textual weather forecasts**|Unconfirmed|[2512.03623](http://arxiv.org/abs/2512.03623)|null|
+|**2025-12-03**|**LAMP: Language-Assisted Motion Planning for Controllable Video Generation**|Unconfirmed|[2512.03619](http://arxiv.org/abs/2512.03619)|**[link](https://cyberiada.github.io/LAMP/)**|
+|**2025-12-03**|**CartoMapQA: A Fundamental Benchmark Dataset Evaluating Vision-Language Models on Cartographic Map Understanding**|Unconfirmed|[2512.03558](http://arxiv.org/abs/2512.03558)|**[link](https://github.com/ungquanghuy-kddi/CartoMapQA.git)**|
+|**2025-12-03**|**Dynamic Content Moderation in Livestreams: Combining Supervised Classification with MLLM-Boosted Similarity Matching**|Unconfirmed|[2512.03553](http://arxiv.org/abs/2512.03553)|null|
+|**2025-12-02**|**OneThinker: All-in-one Reasoning Model for Image and Video**|Unconfirmed|[2512.03043](http://arxiv.org/abs/2512.03043)|**[link](https://github.com/tulerfeng/OneThinker)**|
+|**2025-12-02**|**InEx: Hallucination Mitigation via Introspection and Cross-Modal Multi-Agent Collaboration**|Unconfirmed|[2512.02981](http://arxiv.org/abs/2512.02981)|null|
+|**2025-12-02**|**Contextual Image Attack: How Visual Context Exposes Multimodal Safety Vulnerabilities**|Unconfirmed|[2512.02973](http://arxiv.org/abs/2512.02973)|null|
+|**2025-12-02**|**Lumos: Let there be Language Model System Certification**|Unconfirmed|[2512.02966](http://arxiv.org/abs/2512.02966)|null|
+|**2025-12-02**|**AutoNeural: Co-Designing Vision-Language Models for NPU Inference**|Unconfirmed|[2512.02924](http://arxiv.org/abs/2512.02924)|null|
+|**2025-12-02**|**MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding**|Unconfirmed|[2512.02906](http://arxiv.org/abs/2512.02906)|**[link](https://github.com/yf0412/MRD)**|
+|**2025-12-02**|**VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling**|Unconfirmed|[2512.02902](http://arxiv.org/abs/2512.02902)|null|
+|**2025-12-02**|**MindGPT-4ov: An Enhanced MLLM via a Multi-Stage Post-Training Paradigm**|Unconfirmed|[2512.02895](http://arxiv.org/abs/2512.02895)|null|
+|**2025-12-02**|**Action Anticipation at a Glimpse: To What Extent Can Multimodal Cues Replace Video?**|Unconfirmed|[2512.02846](http://arxiv.org/abs/2512.02846)|null|
+|**2025-12-02**|**VLM as Strategist: Adaptive Generation of Safety-critical Testing Scenarios via Guided Diffusion**|Unconfirmed|[2512.02844](http://arxiv.org/abs/2512.02844)|null|
+|**2025-12-02**|**ReVSeg: Incentivizing the Reasoning Chain for Video Segmentation with Reinforcement Learning**|Unconfirmed|[2512.02835](http://arxiv.org/abs/2512.02835)|null|
+|**2025-12-02**|**Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach**|Unconfirmed|[2512.02834](http://arxiv.org/abs/2512.02834)|null|
+|**2025-12-02**|**Radiologist Copilot: An Agentic Assistant with Orchestrated Tools for Radiology Reporting with Quality Control**|Unconfirmed|[2512.02814](http://arxiv.org/abs/2512.02814)|null|
+|**2025-12-02**|**Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols**|Unconfirmed|[2512.02787](http://arxiv.org/abs/2512.02787)|**[link](https://x1nyuzhou.github.io/vifailback.github.io/)**|
 |**2025-12-02**|**Reasoning-Aware Multimodal Fusion for Hateful Video Detection**|Unconfirmed|[2512.02743](http://arxiv.org/abs/2512.02743)|**[link](https://github.com/Multimodal-Intelligence-Lab-MIL/RAMF)**|
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
 |**2025-12-02**|**Emergent Bayesian Behaviour and Optimal Cue Combination in LLMs**|Unconfirmed|[2512.02719](http://arxiv.org/abs/2512.02719)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-01**|**DreamingComics: A Story Visualization Pipeline via Subject and Layout Customized Generation using Video Models**|Unconfirmed|[2512.01686](http://arxiv.org/abs/2512.01686)|null|
 |**2025-11-28**|**Video-R2: Reinforcing Consistent and Grounded Reasoning in Multimodal Language Models**|Unconfirmed|[2511.23478](http://arxiv.org/abs/2511.23478)|**[link](https://github.com/mbzuai-oryx/Video-R2)**|
 |**2025-11-28**|**Video-CoM: Interactive Video Reasoning via Chain of Manipulations**|Unconfirmed|[2511.23477](http://arxiv.org/abs/2511.23477)|**[link](https://github.com/mbzuai-oryx/Video-CoM)**|
-|**2025-11-28**|**Visual Generation Tuning**|Unconfirmed|[2511.23469](http://arxiv.org/abs/2511.23469)|**[link](https://github.com/hustvl/VGT)**|
-|**2025-11-28**|**Hunyuan-GameCraft-2: Instruction-following Interactive Game World Model**|Unconfirmed|[2511.23429](http://arxiv.org/abs/2511.23429)|**[link](https://hunyuan-gamecraft-2.github.io/)**|
-|**2025-11-28**|**LFM2 Technical Report**|Unconfirmed|[2511.23404](http://arxiv.org/abs/2511.23404)|null|
-|**2025-11-28**|**DEAL-300K: Diffusion-based Editing Area Localization with a 300K-Scale Dataset and Frequency-Prompted Baseline**|Unconfirmed|[2511.23377](http://arxiv.org/abs/2511.23377)|**[link](https://github.com/ymhzyj/DEAL-300K)**|
-|**2025-11-28**|**Optimizing Multimodal Language Models through Attention-based Interpretability**|Unconfirmed|[2511.23375](http://arxiv.org/abs/2511.23375)|null|
-|**2025-11-28**|**SafeHumanoid: VLM-RAG-driven Control of Upper Body Impedance for Humanoid Robot**|Unconfirmed|[2511.23300](http://arxiv.org/abs/2511.23300)|null|
-|**2025-11-28**|**Transformer-Driven Triple Fusion Framework for Enhanced Multimodal Author Intent Classification in Low-Resource Bangla**|Unconfirmed|[2511.23287](http://arxiv.org/abs/2511.23287)|null|
-|**2025-11-28**|**OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning**|Unconfirmed|[2511.23269](http://arxiv.org/abs/2511.23269)|null|
-|**2025-11-28**|**Adapting Like Humans: A Metacognitive Agent with Test-time Reasoning**|Unconfirmed|[2511.23262](http://arxiv.org/abs/2511.23262)|null|
-|**2025-11-28**|**AgriCoT: A Chain-of-Thought Benchmark for Evaluating Reasoning in Vision-Language Models for Agriculture**|Unconfirmed|[2511.23253](http://arxiv.org/abs/2511.23253)|null|
-|**2025-11-28**|**Unlocking Multilingual Reasoning Capability of LLMs and LVLMs through Representation Engineering**|Unconfirmed|[2511.23231](http://arxiv.org/abs/2511.23231)|null|
-|**2025-11-28**|**TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies**|Unconfirmed|[2511.23225](http://arxiv.org/abs/2511.23225)|null|
-|**2025-11-28**|**Instruction Tuning of Large Language Models for Tabular Data Generation-in One Day**|Unconfirmed|[2511.23220](http://arxiv.org/abs/2511.23220)|null|
-|**2025-11-28**|**Obstruction reasoning for robotic grasping**|Unconfirmed|[2511.23186](http://arxiv.org/abs/2511.23186)|null|
-|**2025-11-28**|**Learning to Refuse: Refusal-Aware Reinforcement Fine-Tuning for Hard-Irrelevant Queries in Video Temporal Grounding**|Unconfirmed|[2511.23151](http://arxiv.org/abs/2511.23151)|**[link](https://github.com/JINSUBY/RA-RFT)**|
-|**2025-11-28**|**Analyzing Image Beyond Visual Aspect: Image Emotion Classification via Multiple-Affective Captioning**|Unconfirmed|[2511.23115](http://arxiv.org/abs/2511.23115)|null|
-|**2025-11-28**|**MathSight: A Benchmark Exploring Have Vision-Language Models Really Seen in University-Level Mathematical Reasoning?**|Unconfirmed|[2511.23112](http://arxiv.org/abs/2511.23112)|**[link](https://cnu-bot-group.github.io/MathSight/)**|
-|**2025-11-26**|**G $^2$ VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning**|Unconfirmed|[2511.21688](http://arxiv.org/abs/2511.21688)|**[link](https://github.com/InternRobotics/G2VLM)**|
-|**2025-11-26**|**Attention-Guided Patch-Wise Sparse Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.21663](http://arxiv.org/abs/2511.21663)|null|
-|**2025-11-26**|**Qwen3-VL Technical Report**|Unconfirmed|[2511.21631](http://arxiv.org/abs/2511.21631)|null|
-|**2025-11-26**|**Automated Protein Motif Localization using Concept Activation Vectors in Protein Language Model Embedding Space**|Unconfirmed|[2511.21614](http://arxiv.org/abs/2511.21614)|null|
-|**2025-11-26**|**VacuumVLA: Boosting VLA Capabilities via a Unified Suction and Gripping Tool for Complex Robotic Manipulation**|Unconfirmed|[2511.21557](http://arxiv.org/abs/2511.21557)|null|
-|**2025-11-26**|**$\mathcal{E}_0$ : Enhancing Generalization and Fine-Grained Control in VLA Models via Continuized Discrete Diffusion**|Unconfirmed|[2511.21542](http://arxiv.org/abs/2511.21542)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 86 / 129 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 86 / 129 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>

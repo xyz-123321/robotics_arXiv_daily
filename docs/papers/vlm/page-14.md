@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 14 / 129 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 14 / 129 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-09**|**Forward Dynamics Models**|Unconfirmed|[2610.13117](http://arxiv.org/abs/2610.13117)|**[link](https://logosroboticsgroup.github.io/FDM/)**|
+|**2026-10-09**|**What Do Visual-Head Discovery Scores Actually Find? Attention Source, Necessity, and Random-Control Pitfalls in Vision-Language Models**|Unconfirmed|[2610.13111](http://arxiv.org/abs/2610.13111)|null|
+|**2026-10-09**|**GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs**|Unconfirmed|[2610.13035](http://arxiv.org/abs/2610.13035)|**[link](https://github.com/EIT-NLP/GeoGR)**|
+|**2026-10-09**|**MVGraph: Benchmarking LVLMs on Evidence Composition across Multi-View Visual Graph**|Unconfirmed|[2610.12961](http://arxiv.org/abs/2610.12961)|**[link](https://github.com/AAAndy-Zhu/MVGraph)**|
+|**2026-10-09**|**In-Context Learning Can Help Vision-Language Models Overcome Training Priors**|Unconfirmed|[2610.12942](http://arxiv.org/abs/2610.12942)|null|
+|**2026-10-09**|**BLEND: Balancing Personalization vs. Generalization in Federated Vision-Language Models**|Unconfirmed|[2610.12907](http://arxiv.org/abs/2610.12907)|**[link](https://github.com/payamsiabd/BLEND.git)**|
+|**2026-10-09**|**CaptchaAgent: Verifiable Visual Reasoning for CAPTCHA Solving**|Unconfirmed|[2610.12866](http://arxiv.org/abs/2610.12866)|null|
+|**2026-10-09**|**Robust Langevin Sampling under State-Dependent Heavy-Tailed Noise with Applications to LLM Fine-Tuning**|Unconfirmed|[2610.12865](http://arxiv.org/abs/2610.12865)|null|
+|**2026-10-08**|**OuroWorld: Bringing Any 3D World Alive as Diverse, Endlessly Looping 3D Cinemagraphs**|Unconfirmed|[2610.12461](http://arxiv.org/abs/2610.12461)|**[link](https://ouroworld.userwei.com)**|
+|**2026-10-08**|**SpaceCast-Bench: Evaluating Predictive Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.12402](http://arxiv.org/abs/2610.12402)|**[link](https://github.com/ZJU-REAL/SpaceCast-Bench)**|
+|**2026-10-08**|**WorldAlign: Decoupled 4D Reward for World-Consistent Video Generation**|Unconfirmed|[2610.12382](http://arxiv.org/abs/2610.12382)|**[link](https://worldalign.github.io/)**|
+|**2026-10-08**|**Distilling Routed 3D Privilege for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.12355](http://arxiv.org/abs/2610.12355)|**[link](https://github.com/ZJU-REAL/GPD)**|
+|**2026-10-08**|**Instance-anchored interaction evidence: Grounding robot plans in human pointing and handling**|Unconfirmed|[2610.12157](http://arxiv.org/abs/2610.12157)|**[link](https://github.com/WeiZhou96/iae-watchact)**|
+|**2026-10-08**|**Healthy Counterfactual Generation via Diffusion Inpainting for Mammography Classification**|Unconfirmed|[2610.12147](http://arxiv.org/abs/2610.12147)|**[link](https://github.com/ines03garcia/diffusion-based-counterfactual-generation)**|
+|**2026-10-08**|**Instruction-Conditioned Electromagnetic Spectrum Understanding via Budget-Adaptive Signal Tokenization**|Unconfirmed|[2610.12142](http://arxiv.org/abs/2610.12142)|null|
+|**2026-10-08**|**FearCaut-Qwen: Affective Steering in a Vision-Language Model Shifts the Decision Criterion for Hazard Assessment**|Unconfirmed|[2610.11986](http://arxiv.org/abs/2610.11986)|null|
+|**2026-10-08**|**Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion**|Unconfirmed|[2610.11954](http://arxiv.org/abs/2610.11954)|null|
+|**2026-10-08**|**Does Target Alignment Mean Target Recovery? An Evidence-Ladder Study of Adversarial Claims on Contrastive Encoders**|Unconfirmed|[2610.11938](http://arxiv.org/abs/2610.11938)|null|
+|**2026-10-08**|**Beyond Visual Enhancement: Adaptive Multi-Context Steering to Mitigate LVLM Hallucinations**|Unconfirmed|[2610.11907](http://arxiv.org/abs/2610.11907)|null|
+|**2026-10-08**|**From Suppression to Repair: Mitigating Object Hallucination in Large Vision-Language Models via Localized Distribution Alignment**|Unconfirmed|[2610.11826](http://arxiv.org/abs/2610.11826)|null|
+|**2026-10-08**|**From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction**|Unconfirmed|[2610.11818](http://arxiv.org/abs/2610.11818)|**[link](https://github.com/uddipan77/Analysis-of-Lightweight-Vision-Language-Models-for-Document-OCR-and-Structured-Output-Generation)**|
+|**2026-10-08**|**Seek-and-View Reasoning for Multi-View Spatial Understanding**|Unconfirmed|[2610.11810](http://arxiv.org/abs/2610.11810)|**[link](https://seekandview2026.github.io)**|
+|**2026-10-08**|**VESSI - VLM-Enhanced Support for Surveillance and Investigations**|Unconfirmed|[2610.11674](http://arxiv.org/abs/2610.11674)|null|
 |**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|Unconfirmed|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
 |**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|Unconfirmed|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
 |**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|Unconfirmed|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-06**|**World Models' Last Exam in Physics**|Unconfirmed|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
 |**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|Unconfirmed|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
 |**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|Unconfirmed|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
-|**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Unconfirmed|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
-|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|Unconfirmed|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
-|**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|Unconfirmed|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
-|**2026-10-06**|**Image Bitstream Fine-grained Understanding for Privacy-Friendly AIoT**|Unconfirmed|[2610.08414](http://arxiv.org/abs/2610.08414)|null|
-|**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|Unconfirmed|[2610.08407](http://arxiv.org/abs/2610.08407)|null|
-|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|Unconfirmed|[2610.08401](http://arxiv.org/abs/2610.08401)|null|
-|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|Unconfirmed|[2610.08344](http://arxiv.org/abs/2610.08344)|null|
-|**2026-10-06**|**Compact Robot Policies Need Fine-Grained Visual Representations**|Unconfirmed|[2610.08183](http://arxiv.org/abs/2610.08183)|null|
-|**2026-10-06**|**The Failure Is in the Readout: Fine-Grained Emotion Recognition Benchmarks Measure Elicitation, Not Perception**|Unconfirmed|[2610.08162](http://arxiv.org/abs/2610.08162)|null|
-|**2026-10-06**|**PhysTacGen: Physics-Aware Visual-Tactile Sensor Image Generation**|Unconfirmed|[2610.08068](http://arxiv.org/abs/2610.08068)|**[link](https://github.com/VDIGPKU/PhysTacGen)**|
-|**2026-10-06**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Unconfirmed|[2610.07982](http://arxiv.org/abs/2610.07982)|null|
-|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|Unconfirmed|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
-|**2026-10-06**|**Unsupervised Long-Tailed Adaptation of Vision-Language Models**|Unconfirmed|[2610.07903](http://arxiv.org/abs/2610.07903)|null|
-|**2026-10-06**|**Reading, Not Manipulating: Leveraging Router Logits for Multimodal Safety in MoE Vision-Language Models**|Unconfirmed|[2610.07774](http://arxiv.org/abs/2610.07774)|null|
-|**2026-10-06**|**Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs**|Unconfirmed|[2610.07729](http://arxiv.org/abs/2610.07729)|null|
-|**2026-10-06**|**Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling**|Unconfirmed|[2610.07689](http://arxiv.org/abs/2610.07689)|null|
-|**2026-10-05**|**Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding**|Unconfirmed|[2610.06611](http://arxiv.org/abs/2610.06611)|null|
-|**2026-10-05**|**BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning**|Unconfirmed|[2610.06571](http://arxiv.org/abs/2610.06571)|null|
-|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|Unconfirmed|[2610.06510](http://arxiv.org/abs/2610.06510)|null|
-|**2026-10-05**|**SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs**|Unconfirmed|[2610.06413](http://arxiv.org/abs/2610.06413)|**[link](https://github.com/spatialchain/SpatialChainBenchmark)**|
-|**2026-10-05**|**Readout Blindness: VLM Scores Miss the Spatial Direction Their Frozen Encoders Retain**|Unconfirmed|[2610.06324](http://arxiv.org/abs/2610.06324)|null|
-|**2026-10-05**|**Future Anchored Verification and Online Recovery for World Action Models**|Unconfirmed|[2610.06280](http://arxiv.org/abs/2610.06280)|null|
-|**2026-10-05**|**EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations**|Unconfirmed|[2610.06196](http://arxiv.org/abs/2610.06196)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 14 / 129 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 14 / 129 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

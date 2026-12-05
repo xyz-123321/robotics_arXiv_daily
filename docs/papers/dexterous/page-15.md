@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 754 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -32,6 +32,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-15**|**SRT-H: A Hierarchical Framework for Autonomous Surgery via Language Conditioned Imitation Learning**|Unconfirmed|[2505.10251](http://arxiv.org/abs/2505.10251)|null|
+|**2025-05-13**|**HandCept: A Visual-Inertial Fusion Framework for Accurate Proprioception in Dexterous Hands**|Unconfirmed|[2505.08213](http://arxiv.org/abs/2505.08213)|**[link](https://github.com/huangjund/blenderYCB)**|
+|**2025-05-12**|**DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies**|Unconfirmed|[2505.07813](http://arxiv.org/abs/2505.07813)|**[link](https://dexwild.github.io)**|
+|**2025-05-08**|**Morphologically Symmetric Reinforcement Learning for Ambidextrous Bimanual Manipulation**|Unconfirmed|[2505.05287](http://arxiv.org/abs/2505.05287)|null|
+|**2025-05-04**|**Prompt-responsive Object Retrieval with Memory-augmented Student-Teacher Learning**|Unconfirmed|[2505.02232](http://arxiv.org/abs/2505.02232)|null|
+|**2025-05-04**|**KineDex: Learning Tactile-Informed Visuomotor Policies via Kinesthetic Teaching for Dexterous Manipulation**|Unconfirmed|[2505.01974](http://arxiv.org/abs/2505.01974)|null|
 |**2025-05-02**|**DexFlow: A Unified Approach for Dexterous Hand Pose Retargeting and Interaction**|Unconfirmed|[2505.01083](http://arxiv.org/abs/2505.01083)|null|
 |**2025-05-02**|**DexCtrl: Towards Sim-to-Real Dexterity with Adaptive Controller Learning**|Unconfirmed|[2505.00991](http://arxiv.org/abs/2505.00991)|null|
 |**2025-05-01**|**Multi-Goal Dexterous Hand Manipulation using Probabilistic Model-based Reinforcement Learning**|Unconfirmed|[2504.21585](http://arxiv.org/abs/2504.21585)|null|
@@ -76,16 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-02-07**|**Dexterous Cable Manipulation: Taxonomy, Multi-Fingered Hand Design, and Long-Horizon Manipulation**|Unconfirmed|[2502.00396](http://arxiv.org/abs/2502.00396)|**[link](https://sites.google.com/view/dexterous-cable-manipulation/home)**|
 |**2024-12-23**|**Dexterous Manipulation Based on Prior Dexterous Grasp Pose Knowledge**|Unconfirmed|[2412.15587](http://arxiv.org/abs/2412.15587)|null|
 |**2024-08-22**|**Tilde: Teleoperation for Dexterous In-Hand Manipulation Learning with a DeltaHand**|Unconfirmed|[2405.18804](http://arxiv.org/abs/2405.18804)|null|
-|**2023-12-13**|**DEFT: Dexterous Fine-Tuning for Real-World Hand Policies**|Unconfirmed|[2310.19797](http://arxiv.org/abs/2310.19797)|**[link](https://dexterous-finetuning.github.io/)**|
-|**2023-12-27**|**DELTAHANDS: A Synergistic Dexterous Hand Framework Based on Delta Robots**|Unconfirmed|[2310.05266](http://arxiv.org/abs/2310.05266)|null|
-|**2023-10-17**|**Sequential Dexterity: Chaining Dexterous Policies for Long-Horizon Manipulation**|Unconfirmed|[2309.00987](http://arxiv.org/abs/2309.00987)|null|
-|**2023-08-23**|**Dexterous Soft Hands Linearize Feedback-Control for In-Hand Manipulation**|Unconfirmed|[2308.10691](http://arxiv.org/abs/2308.10691)|null|
-|**2023-04-20**|**Progressive Transfer Learning for Dexterous In-Hand Manipulation with Multi-Fingered Anthropomorphic Hand**|Unconfirmed|[2304.09526](http://arxiv.org/abs/2304.09526)|null|
-|**2022-03-25**|**Dexterous Imitation Made Easy: A Learning-Based Framework for Efficient Dexterous Manipulation**|Unconfirmed|[2203.13251](http://arxiv.org/abs/2203.13251)|null|
 
 </div>
 
-<p class="page-summary">共 754 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 760 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-27**|**MemeScouts@LT-EDI 2026: Asking the Right Questions -- Prompted Weak Supervision for Meme Hate Speech Detection**|Unconfirmed|[2604.24179](http://arxiv.org/abs/2604.24179)|null|
+|**2026-04-27**|**Jailbreaking Frontier Foundation Models Through Intention Deception**|Unconfirmed|[2604.24082](http://arxiv.org/abs/2604.24082)|null|
+|**2026-04-27**|**Grounding Before Generalizing: How AI Differs from Humans in Causal Transfer**|Unconfirmed|[2604.24062](http://arxiv.org/abs/2604.24062)|null|
+|**2026-04-27**|**SMoES: Soft Modality-Guided Expert Specialization in MoE-VLMs**|Unconfirmed|[2604.23996](http://arxiv.org/abs/2604.23996)|null|
+|**2026-04-27**|**Hindsight Preference Optimization for Financial Time Series Advisory**|Unconfirmed|[2604.23988](http://arxiv.org/abs/2604.23988)|null|
+|**2026-04-27**|**Multi-View Synergistic Learning with Vision-Language Adaption for Low-Resource Biomedical Image Classification**|Unconfirmed|[2604.23977](http://arxiv.org/abs/2604.23977)|null|
+|**2026-04-27**|**LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models**|Unconfirmed|[2604.23950](http://arxiv.org/abs/2604.23950)|null|
+|**2026-04-24**|**Contrastive Semantic Projection: Faithful Neuron Labeling with Contrastive Examples**|Unconfirmed|[2604.22477](http://arxiv.org/abs/2604.22477)|null|
+|**2026-04-24**|**DocPrune:Efficient Document Question Answering via Background, Question, and Comprehension-aware Token Pruning**|Unconfirmed|[2604.22281](http://arxiv.org/abs/2604.22281)|null|
+|**2026-04-24**|**CAGE-SGG: Counterfactual Active Graph Evidence for Open-Vocabulary Scene Graph Generation**|Unconfirmed|[2604.22274](http://arxiv.org/abs/2604.22274)|null|
+|**2026-04-24**|**CharTide: Data-Centric Chart-to-Code Generation via Tri-Perspective Tuning and Inquiry-Driven Evolution**|Unconfirmed|[2604.22192](http://arxiv.org/abs/2604.22192)|null|
+|**2026-04-24**|**Sum-of-Checks: Structured Reasoning for Surgical Safety with Large Vision-Language Models**|Unconfirmed|[2604.22156](http://arxiv.org/abs/2604.22156)|**[link](https://github.com/BrachioLab/SumOfChecks)**|
+|**2026-04-23**|**Incentivizing Neuro-symbolic Language-based Reasoning in VLMs via Reinforcement Learning**|Unconfirmed|[2604.22062](http://arxiv.org/abs/2604.22062)|**[link](https://github.com/i-like-bfs-and-dfs/wolfram-reasoning)**|
+|**2026-04-23**|**Source-Modality Monitoring in Vision-Language Models**|Unconfirmed|[2604.22038](http://arxiv.org/abs/2604.22038)|**[link](https://github.com/ethahtz/source-modality-monitoring)**|
+|**2026-04-23**|**When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs**|Unconfirmed|[2604.21911](http://arxiv.org/abs/2604.21911)|null|
+|**2026-04-23**|**From Codebooks to VLMs: Evaluating Automated Visual Discourse Analysis for Climate Change on Social Media**|Unconfirmed|[2604.21786](http://arxiv.org/abs/2604.21786)|**[link](https://github.com/KathPra/Codebooks2VLMs.git)**|
+|**2026-04-23**|**Ramen: Robust Test-Time Adaptation of Vision-Language Models with Active Sample Selection**|Unconfirmed|[2604.21728](http://arxiv.org/abs/2604.21728)|**[link](https://github.com/baowenxuan/Ramen)**|
+|**2026-04-23**|**Seeing Isn't Believing: Uncovering Blind Spots in Evaluator Vision-Language Models**|Unconfirmed|[2604.21523](http://arxiv.org/abs/2604.21523)|null|
+|**2026-04-23**|**VG-CoT: Towards Trustworthy Visual Reasoning via Grounded Chain-of-Thought**|Unconfirmed|[2604.21396](http://arxiv.org/abs/2604.21396)|null|
+|**2026-04-23**|**A Deployable Embodied Vision-Language Navigation System with Hierarchical Cognition and Context-Aware Exploration**|Unconfirmed|[2604.21363](http://arxiv.org/abs/2604.21363)|**[link](https://github.com/xukuanHIT/HiCo-Nav)**|
+|**2026-04-23**|**Prototype-Based Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2604.21360](http://arxiv.org/abs/2604.21360)|null|
+|**2026-04-23**|**Symbolic Grounding Reveals Representational Bottlenecks in Abstract Visual Reasoning**|Unconfirmed|[2604.21346](http://arxiv.org/abs/2604.21346)|null|
+|**2026-04-23**|**Reasoning About Traversability: Language-Guided Off-Road 3D Trajectory Planning**|Unconfirmed|[2604.21249](http://arxiv.org/abs/2604.21249)|null|
 |**2026-04-23**|**Reinforcing 3D Understanding in Point-VLMs via Geometric Reward Credit Assignment**|Unconfirmed|[2604.21160](http://arxiv.org/abs/2604.21160)|null|
 |**2026-04-22**|**Beyond Pixels: Introspective and Interactive Grounding for Visualization Agents**|Unconfirmed|[2604.21134](http://arxiv.org/abs/2604.21134)|null|
 |**2026-04-22**|**Weighting What Matters: Boosting Sample Efficiency in Medical Report Generation via Token Reweighting**|Unconfirmed|[2604.21082](http://arxiv.org/abs/2604.21082)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-21**|**Multi-modal Reasoning with LLMs for Visual Semantic Arithmetic**|Unconfirmed|[2604.19567](http://arxiv.org/abs/2604.19567)|null|
 |**2026-04-21**|**FOCAL: Filtered On-device Continuous Activity Logging for Efficient Personal Desktop Summarization**|Unconfirmed|[2604.19541](http://arxiv.org/abs/2604.19541)|null|
 |**2026-04-21**|**GenerativeMPC: VLM-RAG-guided Whole-Body MPC with Virtual Impedance for Bimanual Mobile Manipulation**|Unconfirmed|[2604.19522](http://arxiv.org/abs/2604.19522)|null|
-|**2026-04-21**|**Assessing VLM-Driven Semantic-Affordance Inference for Non-Humanoid Robot Morphologies**|Unconfirmed|[2604.19509](http://arxiv.org/abs/2604.19509)|null|
-|**2026-04-21**|**VCE: A zero-cost hallucination mitigation method of LVLMs via visual contrastive editing**|Unconfirmed|[2604.19412](http://arxiv.org/abs/2604.19412)|null|
-|**2026-04-21**|**Lost in Translation: Do LVLM Judges Generalize Across Languages?**|Unconfirmed|[2604.19405](http://arxiv.org/abs/2604.19405)|null|
-|**2026-04-21**|**PLaMo 2.1-VL Technical Report**|Unconfirmed|[2604.19324](http://arxiv.org/abs/2604.19324)|null|
-|**2026-04-21**|**Benchmarking Vision Foundation Models for Domain-Generalizable Face Anti-Spoofing**|Unconfirmed|[2604.19196](http://arxiv.org/abs/2604.19196)|null|
-|**2026-04-21**|**EgoMotion: Hierarchical Reasoning and Diffusion for Egocentric Vision-Language Motion Generation**|Unconfirmed|[2604.19105](http://arxiv.org/abs/2604.19105)|null|
-|**2026-04-21**|**Explore Like Humans: Autonomous Exploration with Online SG-Memo Construction for Embodied Agents**|Unconfirmed|[2604.19034](http://arxiv.org/abs/2604.19034)|null|
-|**2026-04-21**|**Bridging Foundation Models and ASTM Metallurgical Standards for Automated Grain Size Estimation from Microscopy Images**|Unconfirmed|[2604.18957](http://arxiv.org/abs/2604.18957)|**[link](https://github.com/mueez-overflow/ASTM-Grain-Size-Estimator)**|
-|**2026-04-21**|**Disparities In Negation Understanding Across Languages In Vision-Language Models**|Unconfirmed|[2604.18942](http://arxiv.org/abs/2604.18942)|null|
-|**2026-04-20**|**Hierarchically Robust Zero-shot Vision-language Models**|Unconfirmed|[2604.18867](http://arxiv.org/abs/2604.18867)|null|
-|**2026-04-20**|**LLM-as-Judge Framework for Evaluating Tone-Induced Hallucination in Vision-Language Models**|Unconfirmed|[2604.18803](http://arxiv.org/abs/2604.18803)|null|
-|**2026-04-20**|**REVEAL: Multimodal Vision-Language Alignment of Retinal Morphometry and Clinical Risks for Incident AD and Dementia Prediction**|Unconfirmed|[2604.18757](http://arxiv.org/abs/2604.18757)|null|
-|**2026-04-20**|**Align then Refine: Text-Guided 3D Prostate Lesion Segmentation**|Unconfirmed|[2604.18713](http://arxiv.org/abs/2604.18713)|**[link](https://github.com/NUBagciLab/Prostate-Lesion-Segmentation)**|
-|**2026-04-20**|**S2H-DPO: Hardness-Aware Preference Optimization for Vision-Language Models**|Unconfirmed|[2604.18512](http://arxiv.org/abs/2604.18512)|null|
-|**2026-04-20**|**XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments**|Unconfirmed|[2604.18484](http://arxiv.org/abs/2604.18484)|null|
-|**2026-04-20**|**ESsEN: Training Compact Discriminative Vision-Language Transformers in a Low-Resource Setting**|Unconfirmed|[2604.18452](http://arxiv.org/abs/2604.18452)|null|
-|**2026-04-20**|**ProtoCLIP: Prototype-Aligned Latent Refinement for Robust Zero-Shot Chest X-Ray Classification**|Unconfirmed|[2604.18444](http://arxiv.org/abs/2604.18444)|null|
-|**2026-04-20**|**Revisiting Change VQA in Remote Sensing with Structured and Native Multimodal Qwen Models**|Unconfirmed|[2604.18429](http://arxiv.org/abs/2604.18429)|null|
-|**2026-04-20**|**Multilingual Training and Evaluation Resources for Vision-Language Models**|Unconfirmed|[2604.18347](http://arxiv.org/abs/2604.18347)|null|
-|**2026-04-20**|**Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting**|Unconfirmed|[2604.18075](http://arxiv.org/abs/2604.18075)|**[link](https://github.com/YonseiML/dpw)**|
-|**2026-04-20**|**Mitigating Multimodal Hallucination via Phase-wise Self-reward**|Unconfirmed|[2604.17982](http://arxiv.org/abs/2604.17982)|null|
-|**2026-04-20**|**From Heads to Neurons: Causal Attribution and Steering in Multi-Task Vision-Language Models**|Unconfirmed|[2604.17941](http://arxiv.org/abs/2604.17941)|**[link](https://github.com/petergit1/HONES)**|
-|**2026-04-20**|**SpaceDex: Generalizable Dexterous Grasping in Tiered Workspaces**|Unconfirmed|[2604.17888](http://arxiv.org/abs/2604.17888)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

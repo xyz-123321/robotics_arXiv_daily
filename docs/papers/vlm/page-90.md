@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-18**|**When Words Change the Model: Sensitivity of LLMs for Constraint Programming Modelling**|Unconfirmed|[2511.14334](http://arxiv.org/abs/2511.14334)|null|
+|**2025-11-18**|**Step by Step Network**|Unconfirmed|[2511.14329](http://arxiv.org/abs/2511.14329)|null|
+|**2025-11-18**|**Segmentwise Pruning in Audio-Language Models**|Unconfirmed|[2511.14293](http://arxiv.org/abs/2511.14293)|null|
+|**2025-11-17**|**Scaling Spatial Intelligence with Multimodal Foundation Models**|Unconfirmed|[2511.13719](http://arxiv.org/abs/2511.13719)|**[link](https://huggingface.co/collections/sensenova/sensenova-si)**|
+|**2025-11-17**|**TiViBench: Benchmarking Think-in-Video Reasoning for Video Generative Models**|Unconfirmed|[2511.13704](http://arxiv.org/abs/2511.13704)|**[link](https://haroldchen19.github.io/TiViBench-Page/)**|
+|**2025-11-17**|**Crossing Borders: A Multimodal Challenge for Indian Poetry Translation and Image Generation**|Unconfirmed|[2511.13689](http://arxiv.org/abs/2511.13689)|null|
+|**2025-11-17**|**Training-Free Multi-View Extension of IC-Light for Textual Position-Aware Scene Relighting**|Unconfirmed|[2511.13684](http://arxiv.org/abs/2511.13684)|null|
+|**2025-11-17**|**Part-X-MLLM: Part-aware 3D Multimodal Large Language Model**|Unconfirmed|[2511.13647](http://arxiv.org/abs/2511.13647)|null|
+|**2025-11-17**|**CacheFlow: Compressive Streaming Memory for Efficient Long-Form Video Understanding**|Unconfirmed|[2511.13644](http://arxiv.org/abs/2511.13644)|null|
+|**2025-11-17**|**CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product**|Unconfirmed|[2511.13626](http://arxiv.org/abs/2511.13626)|null|
+|**2025-11-17**|**FreeAskWorld: An Interactive and Closed-Loop Simulator for Human-Centric Embodied AI**|Unconfirmed|[2511.13524](http://arxiv.org/abs/2511.13524)|null|
+|**2025-11-17**|**Language-Guided Invariance Probing of Vision-Language Models**|Unconfirmed|[2511.13494](http://arxiv.org/abs/2511.13494)|null|
+|**2025-11-17**|**Semantic Document Derendering: SVG Reconstruction via Vision-Language Modeling**|Unconfirmed|[2511.13478](http://arxiv.org/abs/2511.13478)|null|
+|**2025-11-17**|**Trust in Vision-Language Models: Insights from a Participatory User Workshop**|Unconfirmed|[2511.13458](http://arxiv.org/abs/2511.13458)|null|
+|**2025-11-17**|**Unlocking the Forgery Detection Potential of Vanilla MLLMs: A Novel Training-Free Pipeline**|Unconfirmed|[2511.13442](http://arxiv.org/abs/2511.13442)|null|
+|**2025-11-17**|**VOPE: Revisiting Hallucination of Vision-Language Models in Voluntary Imagination Task**|Unconfirmed|[2511.13420](http://arxiv.org/abs/2511.13420)|null|
+|**2025-11-17**|**Attention Grounded Enhancement for Visual Document Retrieval**|Unconfirmed|[2511.13415](http://arxiv.org/abs/2511.13415)|**[link](https://github.com/VickiCui/AGREE)**|
+|**2025-11-17**|**Descriptor: Distance-Annotated Traffic Perception Question Answering (DTPQA)**|Unconfirmed|[2511.13397](http://arxiv.org/abs/2511.13397)|null|
+|**2025-11-17**|**Generalized Denoising Diffusion Codebook Models (gDDCM): Tokenizing images using a pre-trained diffusion model**|Unconfirmed|[2511.13387](http://arxiv.org/abs/2511.13387)|null|
+|**2025-11-17**|**Moving Pictures of Thought: Extracting Visual Knowledge in Charles S. Peirce's Manuscripts with Vision-Language Models**|Unconfirmed|[2511.13378](http://arxiv.org/abs/2511.13378)|null|
+|**2025-11-17**|**Tab-PET: Graph-Based Positional Encodings for Tabular Transformers**|Unconfirmed|[2511.13338](http://arxiv.org/abs/2511.13338)|null|
+|**2025-11-17**|**TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing**|Unconfirmed|[2511.13283](http://arxiv.org/abs/2511.13283)|null|
+|**2025-11-17**|**Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation**|Unconfirmed|[2511.13269](http://arxiv.org/abs/2511.13269)|**[link](https://github.com/linglingxiansen/SpatialSKy)**|
 |**2025-11-14**|**DocLens : A Tool-Augmented Multi-Agent Framework for Long Visual Document Understanding**|Unconfirmed|[2511.11552](http://arxiv.org/abs/2511.11552)|null|
 |**2025-11-14**|**Bridging Hidden States in Vision-Language Models**|Unconfirmed|[2511.11526](http://arxiv.org/abs/2511.11526)|**[link](https://github.com/jfeinashley/BRIDGE)**|
 |**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
 |**2025-11-13**|**LLM-YOLOMS: Large Language Model-based Semantic Interpretation and Fault Diagnosis for Wind Turbine Components**|Unconfirmed|[2511.10394](http://arxiv.org/abs/2511.10394)|null|
 |**2025-11-13**|**MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns**|Unconfirmed|[2511.10390](http://arxiv.org/abs/2511.10390)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
-|**2025-11-13**|**Rethinking Visual Information Processing in Multimodal LLMs**|Unconfirmed|[2511.10301](http://arxiv.org/abs/2511.10301)|null|
-|**2025-11-13**|**Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models**|Unconfirmed|[2511.10292](http://arxiv.org/abs/2511.10292)|**[link](https://github.com/Akko000/RUDDER-Residual-Update-Directed-DEcoding-Regulation-)**|
-|**2025-11-13**|**PROPA: Toward Process-level Optimization in Visual Reasoning via Reinforcement Learning**|Unconfirmed|[2511.10279](http://arxiv.org/abs/2511.10279)|**[link](https://github.com/YanbeiJiang/PROPA)**|
-|**2025-11-13**|**Causal-HalBench: Uncovering LVLMs Object Hallucinations Through Causal Intervention**|Unconfirmed|[2511.10268](http://arxiv.org/abs/2511.10268)|null|
-|**2025-11-13**|**Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis**|Unconfirmed|[2511.10254](http://arxiv.org/abs/2511.10254)|null|
-|**2025-11-13**|**TubeRMC: Tube-conditioned Reconstruction with Mutual Constraints for Weakly-supervised Spatio-Temporal Video Grounding**|Unconfirmed|[2511.10241](http://arxiv.org/abs/2511.10241)|null|
-|**2025-11-13**|**Intilligence Foundation Model: A New Perspective to Approach Artificial General Intelligence**|Unconfirmed|[2511.10119](http://arxiv.org/abs/2511.10119)|null|
-|**2025-11-13**|**MTAttack: Multi-Target Backdoor Attacks against Large Vision-Language Models**|Unconfirmed|[2511.10098](http://arxiv.org/abs/2511.10098)|**[link](https://github.com/mala-lab/MTAttack)**|
-|**2025-11-13**|**How does My Model Fail? Automatic Identification and Interpretation of Physical Plausibility Failure Modes with Matryoshka Transcoders**|Unconfirmed|[2511.10094](http://arxiv.org/abs/2511.10094)|null|
-|**2025-11-13**|**SUGAR: Learning Skeleton Representation with Visual-Motion Knowledge for Action Recognition**|Unconfirmed|[2511.10091](http://arxiv.org/abs/2511.10091)|null|
-|**2025-11-13**|**GridPrune: From "Where to Look" to "What to Select" in Visual Token Pruning for MLLMs**|Unconfirmed|[2511.10081](http://arxiv.org/abs/2511.10081)|null|
-|**2025-11-13**|**VLF-MSC: Vision-Language Feature-Based Multimodal Semantic Communication System**|Unconfirmed|[2511.10074](http://arxiv.org/abs/2511.10074)|null|
-|**2025-11-10**|**Using Vision Language Models as Closed-Loop Symbolic Planners for Robotic Applications: A Control-Theoretic Perspective**|Unconfirmed|[2511.07410](http://arxiv.org/abs/2511.07410)|null|
-|**2025-11-10**|**CAMP-VQA: Caption-Embedded Multimodal Perception for No-Reference Quality Assessment of Compressed Video**|Unconfirmed|[2511.07290](http://arxiv.org/abs/2511.07290)|**[link](https://github.com/xinyiW915/CAMP-VQA)**|
-|**2025-11-10**|**Leveraging Text-Driven Semantic Variation for Robust OOD Segmentation**|Unconfirmed|[2511.07238](http://arxiv.org/abs/2511.07238)|null|
-|**2025-11-10**|**Federated Learning for Video Violence Detection: Complementary Roles of Lightweight CNNs and Vision-Language Models for Energy-Efficient Use**|Unconfirmed|[2511.07171](http://arxiv.org/abs/2511.07171)|null|
-|**2025-11-10**|**ClusterMine: Robust Label-Free Visual Out-Of-Distribution Detection via Concept Mining from Text Corpora**|Unconfirmed|[2511.07068](http://arxiv.org/abs/2511.07068)|**[link](https://github.com/HHU-MMBS/clustermine_wacv_official)**|
-|**2025-11-10**|**CoLM: Collaborative Large Models via A Client-Server Paradigm**|Unconfirmed|[2511.06991](http://arxiv.org/abs/2511.06991)|null|
-|**2025-11-10**|**RPTS: Tree-Structured Reasoning Process Scoring for Faithful Multimodal Evaluation**|Unconfirmed|[2511.06899](http://arxiv.org/abs/2511.06899)|null|
-|**2025-11-10**|**Flexible Concept Bottleneck Model**|Unconfirmed|[2511.06678](http://arxiv.org/abs/2511.06678)|null|
-|**2025-11-10**|**HiMo-CLIP: Modeling Semantic Hierarchy and Monotonicity in Vision-Language Alignment**|Unconfirmed|[2511.06653](http://arxiv.org/abs/2511.06653)|**[link](https://github.com/UnicomAI/HiMo-CLIP)**|
-|**2025-11-10**|**NOVO: Bridging LLaVA and SAM with Visual-only Prompts for Reasoning Segmentation**|Unconfirmed|[2511.06651](http://arxiv.org/abs/2511.06651)|null|
-|**2025-11-10**|**How Do VLAs Effectively Inherit from VLMs?**|Unconfirmed|[2511.06619](http://arxiv.org/abs/2511.06619)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>

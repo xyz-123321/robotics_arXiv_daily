@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-15**|**NumerosityVLM: A Cognitively Inspired Benchmark for Interpreting Numerosity Representations in Vision-Language Models**|Unconfirmed|[2608.15425](http://arxiv.org/abs/2608.15425)|**[link](https://github.com/fuy3/NumerosityVLM-Benchmark)**|
+|**2026-08-15**|**FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge**|Unconfirmed|[2608.15410](http://arxiv.org/abs/2608.15410)|null|
+|**2026-08-15**|**SA-GEM: Scale-Adaptive and Geospatial Evidence-Modulated Token Pruning for Efficient Remote Sensing Large Vision-Language Models**|Unconfirmed|[2608.15075](http://arxiv.org/abs/2608.15075)|null|
+|**2026-08-15**|**Do Visual Grounding Decoders Need Feed-Forward Networks? A Controlled Study over Frozen Vision-Language Features**|Unconfirmed|[2608.15061](http://arxiv.org/abs/2608.15061)|**[link](https://github.com/TarunTomar122/attention-is-all-you-need-for-vlms)**|
+|**2026-08-15**|**MOSS-VL Technical Report**|Unconfirmed|[2608.15045](http://arxiv.org/abs/2608.15045)|**[link](https://openmoss.ai/MOSS-VL/)**|
+|**2026-08-14**|**Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training**|Unconfirmed|[2608.14498](http://arxiv.org/abs/2608.14498)|null|
+|**2026-08-14**|**Seeing Red, Thinking Bad: Color Bias in Vision Language Models**|Unconfirmed|[2608.14286](http://arxiv.org/abs/2608.14286)|**[link](https://github.com/KohsukeIde/color-bias-vlm)**|
+|**2026-08-14**|**On the Robustness of Temporal Vision-Language Models for Surgical Endoscopy Videos**|Unconfirmed|[2608.14262](http://arxiv.org/abs/2608.14262)|null|
+|**2026-08-14**|**Personalized Digital Semantic Communication for Image Transmission with Vision-Language Models**|Unconfirmed|[2608.14260](http://arxiv.org/abs/2608.14260)|null|
+|**2026-08-14**|**RankT2I: A Submodular Framework for Discovering Interpretable and Diverse Semantics in Text-to-Image Models**|Unconfirmed|[2608.14226](http://arxiv.org/abs/2608.14226)|null|
+|**2026-08-14**|**Can Language Models Understand mmWave Data? Benchmarking Large Language Models for mmWave Radar-Based Human Understanding**|Unconfirmed|[2608.14179](http://arxiv.org/abs/2608.14179)|null|
+|**2026-08-14**|**Content Based Video Narration of Gameplay with Vision Language Models**|Unconfirmed|[2608.14016](http://arxiv.org/abs/2608.14016)|**[link](https://mathewvarghese.space/ai-powered-game-commentary-auto-narrating-gameplay-videos-with-gpt-4o/)**|
+|**2026-08-14**|**MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning**|Unconfirmed|[2608.14015](http://arxiv.org/abs/2608.14015)|null|
+|**2026-08-14**|**PPOM: Marginalizing Patch-Grid Phase for CLIP-Based Generalizable Vision-Language Prompt Tuning**|Unconfirmed|[2608.13969](http://arxiv.org/abs/2608.13969)|null|
+|**2026-08-13**|**VLM- and LLM-Driven Multi-Agent System for PET Image Denoising**|Unconfirmed|[2608.13791](http://arxiv.org/abs/2608.13791)|null|
+|**2026-08-13**|**ChartProbe: A Diagnostic Study on Visual Reasoning through Perception, Grounding, and Simple Reasoning**|Unconfirmed|[2608.13766](http://arxiv.org/abs/2608.13766)|null|
+|**2026-08-13**|**MedPlex: Deep Vision-Language Co-Adaptation for Clinically Grounded Medical Segmentation**|Unconfirmed|[2608.13690](http://arxiv.org/abs/2608.13690)|**[link](https://github.com/rafiibnsultan/MedPlex)**|
+|**2026-08-13**|**MLLM-Routed Heterogeneous Ensembles for Robust Cross-Dataset Image Classification**|Unconfirmed|[2608.13463](http://arxiv.org/abs/2608.13463)|null|
+|**2026-08-13**|**LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning**|Unconfirmed|[2608.13344](http://arxiv.org/abs/2608.13344)|null|
+|**2026-08-13**|**AmalthAI: An Open-Source Computer Vision Platform for Cultural Heritage**|Unconfirmed|[2608.13343](http://arxiv.org/abs/2608.13343)|**[link](https://github.com/TEXTaiLES/AmalthAI)**|
+|**2026-08-13**|**How Good are Foundation Models in Longitudinal MRI Disease Progression Reasoning?**|Unconfirmed|[2608.13309](http://arxiv.org/abs/2608.13309)|**[link](https://github.com/wafaAlghallabi/Time-Aware-MRI)**|
+|**2026-08-13**|**How Do VLMs Behave When Blind or Misled? Behavioral Evaluation of VLMs on Scientific Figures**|Unconfirmed|[2608.13267](http://arxiv.org/abs/2608.13267)|**[link](https://scifigbench.nlp4sci.com)**|
+|**2026-08-13**|**CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport**|Unconfirmed|[2608.13226](http://arxiv.org/abs/2608.13226)|**[link](https://github.com/Brucess/CoverPrune)**|
 |**2026-08-13**|**TRAPSBench: Vision-Language Models Encode but Fail to Express Epistemic Restraint**|Unconfirmed|[2608.13167](http://arxiv.org/abs/2608.13167)|null|
 |**2026-08-13**|**QuISE: Defense against Typographic Attacks on VLMs via Query-Irrelevant Semantic Editing**|Unconfirmed|[2608.13119](http://arxiv.org/abs/2608.13119)|null|
 |**2026-08-13**|**Polish Medical Visual Question Answering: Vision-Language Models Underutilize Visual Evidence**|Unconfirmed|[2608.12928](http://arxiv.org/abs/2608.12928)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-11**|**When Visual Signals Mislead: A Mechanistic Study of Attribute Hallucination in Vision-Language Models**|Unconfirmed|[2608.11024](http://arxiv.org/abs/2608.11024)|null|
 |**2026-08-11**|**ThinkAfford: Affordance-Centric Reasoning for Fine-Grained 3D Grounding in Cluttered Scenes**|Unconfirmed|[2608.10981](http://arxiv.org/abs/2608.10981)|null|
 |**2026-08-11**|**Once Poisoned, Arbitrarily Controlled: A Programmable Backdoor in VLMs**|Unconfirmed|[2608.10959](http://arxiv.org/abs/2608.10959)|null|
-|**2026-08-11**|**Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences**|Unconfirmed|[2608.10908](http://arxiv.org/abs/2608.10908)|null|
-|**2026-08-11**|**NullEdit: Stealthy Image Protection via VLM Condition Redirection**|Unconfirmed|[2608.10870](http://arxiv.org/abs/2608.10870)|null|
-|**2026-08-11**|**Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models**|Unconfirmed|[2608.10864](http://arxiv.org/abs/2608.10864)|**[link](https://github.com/kietngt00/MVRD)**|
-|**2026-08-11**|**PolyLayout: Hierarchical VLM-Guided Layout Generation Beyond Rectangular Rooms**|Unconfirmed|[2608.10838](http://arxiv.org/abs/2608.10838)|null|
-|**2026-08-11**|**UniProbe: A Learnable Token-Level Hallucination Detector for Large VLMs using Multi-Structural Internal Representations**|Unconfirmed|[2608.10835](http://arxiv.org/abs/2608.10835)|**[link](https://research.nvidia.com/labs/par/uniprobe/)**|
-|**2026-08-11**|**Where To Look? : Causal Tracing of Vision Encoders in VLM**|Unconfirmed|[2608.10758](http://arxiv.org/abs/2608.10758)|null|
-|**2026-08-11**|**MMArt A Multi-Perspective Multimodal Dataset for Visual Art Understanding**|Unconfirmed|[2608.10706](http://arxiv.org/abs/2608.10706)|null|
-|**2026-08-11**|**MedUP: Awakening Unified Understanding and Perception in Medical Vision-Language Models**|Unconfirmed|[2608.10635](http://arxiv.org/abs/2608.10635)|null|
-|**2026-08-11**|**Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models**|Unconfirmed|[2608.10525](http://arxiv.org/abs/2608.10525)|null|
-|**2026-08-11**|**Unlocking the Power of Medical Tabular Data via Semantic-Aware Multimodal Pre-training**|Unconfirmed|[2608.10522](http://arxiv.org/abs/2608.10522)|null|
-|**2026-08-11**|**SafeCap: Improving LVLM Safety with Image Captioning Reinforcement Learning**|Unconfirmed|[2608.10513](http://arxiv.org/abs/2608.10513)|**[link](https://safe-vlm.github.io/SafeCap/)**|
-|**2026-08-11**|**When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs**|Unconfirmed|[2608.10489](http://arxiv.org/abs/2608.10489)|null|
-|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|Unconfirmed|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
-|**2026-08-11**|**VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?**|Unconfirmed|[2608.10408](http://arxiv.org/abs/2608.10408)|**[link](https://github.com/vis-nlp/VisEditBench)**|
-|**2026-08-10**|**From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning**|Unconfirmed|[2608.10317](http://arxiv.org/abs/2608.10317)|null|
-|**2026-08-10**|**MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation**|Unconfirmed|[2608.09818](http://arxiv.org/abs/2608.09818)|**[link](https://github.com/yhy-whu/Medpixel)**|
-|**2026-08-10**|**Hierarchical Fast--Slow ReAct Agent for Zero-Shot Object-Goal Navigation**|Unconfirmed|[2608.09816](http://arxiv.org/abs/2608.09816)|null|
-|**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|Unconfirmed|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
-|**2026-08-10**|**PragMatch: Separating Pragmatic Incongruity from Cross-Modal Mismatch in Large Vision-Language Models**|Unconfirmed|[2608.09772](http://arxiv.org/abs/2608.09772)|null|
-|**2026-08-10**|**Diffuse the object, keep its label: curating detector training data from a few unlabeled photographs via VLM-built 3D vegetation scenes**|Unconfirmed|[2608.09691](http://arxiv.org/abs/2608.09691)|null|
-|**2026-08-10**|**Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning**|Unconfirmed|[2608.09682](http://arxiv.org/abs/2608.09682)|null|
-|**2026-08-10**|**HarnessWAM: Bridging Prediction and Deliberation in World Action Models**|Unconfirmed|[2608.09516](http://arxiv.org/abs/2608.09516)|null|
-|**2026-08-10**|**GeoRoute: Geometry-Aware Hybrid Inference for Traffic Future-Frame Prediction**|Unconfirmed|[2608.09493](http://arxiv.org/abs/2608.09493)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>

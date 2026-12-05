@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-14**|**A Learning-Rate-Gated Failure of GRPO in a Small Language and Vision-Language Model Web Agent: A Controlled Null and Its Mechanism**|Unconfirmed|[2607.12640](http://arxiv.org/abs/2607.12640)|null|
+|**2026-07-14**|**Gaussian Mixture Modeling for Event-Aware Visual Allocation in Long Video Understanding**|Unconfirmed|[2607.12557](http://arxiv.org/abs/2607.12557)|null|
+|**2026-07-14**|**MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning**|Unconfirmed|[2607.12418](http://arxiv.org/abs/2607.12418)|null|
+|**2026-07-14**|**DM-KG: A Novel Method for Boosting Spatial Cognition of Vision-Language Models in Street View Imagery**|Unconfirmed|[2607.12319](http://arxiv.org/abs/2607.12319)|null|
+|**2026-07-14**|**Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks**|Unconfirmed|[2607.12278](http://arxiv.org/abs/2607.12278)|null|
+|**2026-07-13**|**The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning**|Unconfirmed|[2607.12177](http://arxiv.org/abs/2607.12177)|null|
+|**2026-07-13**|**An Empirical Analysis of Continual Learning for Heterogeneous Medical Visual Question Answering**|Unconfirmed|[2607.12048](http://arxiv.org/abs/2607.12048)|null|
+|**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|Unconfirmed|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
+|**2026-07-13**|**Interaction Scaling: Grounding the Third Axis of Test-Time Compute**|Unconfirmed|[2607.11598](http://arxiv.org/abs/2607.11598)|null|
+|**2026-07-13**|**The Ebb and Flow of Multimodal Focus: Scheduling Visual Relay Windows for Grounded VLM Reasoning**|Unconfirmed|[2607.11436](http://arxiv.org/abs/2607.11436)|null|
+|**2026-07-13**|**StructAgent: Harness Long-horizon Digital Agents with Unified Causal Structure**|Unconfirmed|[2607.11388](http://arxiv.org/abs/2607.11388)|null|
+|**2026-07-13**|**AutoVSR: Automatic Visual-to-Symbolic Reasoning for Symbolic Expression Generation from Circuit Schematic**|Unconfirmed|[2607.11338](http://arxiv.org/abs/2607.11338)|**[link](https://github.com/LongfeiLi1/AutoVSR)**|
+|**2026-07-13**|**DeepBias: Adaptive In-depth Probing of Social Biases in LVLMs**|Unconfirmed|[2607.11228](http://arxiv.org/abs/2607.11228)|null|
+|**2026-07-13**|**DynEval: Holistic Evaluations of T2I Generative Models in the Wild**|Unconfirmed|[2607.11199](http://arxiv.org/abs/2607.11199)|**[link](https://vcl-iisc.github.io/dyneval/)**|
+|**2026-07-13**|**The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy**|Unconfirmed|[2607.11175](http://arxiv.org/abs/2607.11175)|**[link](https://github.com/zhcz328/Awesome-Medical-Agents)**|
+|**2026-07-13**|**When Depth Is Better Told Than Shown: Depth-Ordinal Prompting for Vision-Language Spatial Reasoning**|Unconfirmed|[2607.11173](http://arxiv.org/abs/2607.11173)|null|
+|**2026-07-13**|**RetroHolmes: When Semantic Plausibility Fails Retrospective Physical Process Reasoning**|Unconfirmed|[2607.11044](http://arxiv.org/abs/2607.11044)|null|
+|**2026-07-13**|**Think When It Matters: Conditional VLM Reasoning for Social Navigation with RL Policies**|Unconfirmed|[2607.10991](http://arxiv.org/abs/2607.10991)|null|
+|**2026-07-13**|**TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding**|Unconfirmed|[2607.10990](http://arxiv.org/abs/2607.10990)|**[link](https://github.com/thanhnhan29/TreeSoc)**|
+|**2026-07-13**|**MED-DSLC: Multi-Expert-Domain Classification via Domain Supervision and Logit Calibration**|Unconfirmed|[2607.10985](http://arxiv.org/abs/2607.10985)|**[link](https://github.com/Leonard-Zeng/MED-DSLC)**|
+|**2026-07-12**|**3D-DefectBench: A Controlled Factorial Study of Vision-Language Model Evaluation Pipelines for Fine-Grained 3D Generation Defects**|Unconfirmed|[2607.10826](http://arxiv.org/abs/2607.10826)|null|
+|**2026-07-12**|**Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos**|Unconfirmed|[2607.10797](http://arxiv.org/abs/2607.10797)|null|
+|**2026-07-12**|**Mixture of Cognitive Experts in Large Vision-Language Models**|Unconfirmed|[2607.10796](http://arxiv.org/abs/2607.10796)|null|
 |**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
 |**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
 |**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-09**|**FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation**|Unconfirmed|[2607.08359](http://arxiv.org/abs/2607.08359)|null|
 |**2026-07-09**|**Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment**|Unconfirmed|[2607.08029](http://arxiv.org/abs/2607.08029)|null|
 |**2026-07-08**|**Creativity from Friction: Human-AI Interaction for Exploratory Structural Design**|Unconfirmed|[2607.07521](http://arxiv.org/abs/2607.07521)|null|
-|**2026-07-08**|**HIVE: Understanding Post-Hallucination Reasoning in Vision Language Models**|Unconfirmed|[2607.07507](http://arxiv.org/abs/2607.07507)|**[link](https://github.com/hefengcs/HIVE)**|
-|**2026-07-08**|**Multi-Agent Robotic Control with Onboard Vision-Language Models**|Unconfirmed|[2607.07403](http://arxiv.org/abs/2607.07403)|null|
-|**2026-07-08**|**Heterogeneity-Adaptive Diffusion Schrodinger Bridge for PET-Guided Whole-Body MRI Translation**|Unconfirmed|[2607.07401](http://arxiv.org/abs/2607.07401)|null|
-|**2026-07-08**|**When Prompts Ignore Structure: Graph-Based Attribute Reasoning for Calibrated VLMs**|Unconfirmed|[2607.07395](http://arxiv.org/abs/2607.07395)|null|
-|**2026-07-08**|**Generalist Vision-Language Models for Fast Radio Burst detection: a zero-shot benchmark against a specialized detector**|Unconfirmed|[2607.07382](http://arxiv.org/abs/2607.07382)|null|
-|**2026-07-08**|**On Adversarial Vulnerability of Vision-Language Models through the Lens of Intermediate Spectral Subspaces**|Unconfirmed|[2607.07375](http://arxiv.org/abs/2607.07375)|null|
-|**2026-07-08**|**BUS: Brain-Inspired Unsupervised Self-Reflection for Advanced Multimodal Reasoning**|Unconfirmed|[2607.07361](http://arxiv.org/abs/2607.07361)|null|
-|**2026-07-07**|**Towards Reliable Aerial Ground Vehicle Collaboration: An Integrated Planning and Autonomy Framework for Field Deployment**|Unconfirmed|[2607.07350](http://arxiv.org/abs/2607.07350)|null|
-|**2026-07-08**|**InfraQR: Edge-Placed QR-Inspired Structured Patch Attacks on Infrared Vision-Language Models**|Unconfirmed|[2607.07288](http://arxiv.org/abs/2607.07288)|null|
-|**2026-07-08**|**Evaluation of Multilingual Ability to Use Spatial Deictic Expressions in Vision-Language Models**|Unconfirmed|[2607.07251](http://arxiv.org/abs/2607.07251)|null|
-|**2026-07-08**|**Does AI Understand Imaging? A Systematic Benchmark of Agentic AI for Computational Imaging Tasks**|Unconfirmed|[2607.07189](http://arxiv.org/abs/2607.07189)|**[link](https://cirp-lab.github.io/imagingbench)**|
-|**2026-07-08**|**Comparative Study of Domain-adapted VLMs for General Document Visual Question Answering**|Unconfirmed|[2607.07179](http://arxiv.org/abs/2607.07179)|null|
-|**2026-07-08**|**AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning**|Unconfirmed|[2607.07033](http://arxiv.org/abs/2607.07033)|**[link](https://github.com/MULTI-cau/AnchorPrune)**|
-|**2026-07-07**|**Bridging Physical Reasoning and Task Generalization via Visual Action Outcome Reasoning Alignment**|Unconfirmed|[2607.06522](http://arxiv.org/abs/2607.06522)|null|
-|**2026-07-07**|**AirflowAttack: Thermal-Airflow Adversarial Perturbations against Infrared Remote-Sensing Vision-Language Models**|Unconfirmed|[2607.06485](http://arxiv.org/abs/2607.06485)|null|
-|**2026-07-07**|**A VLM-Enhanced Framework for Comprehensive Traffic Sign Condition Assessment Integrating Daytime Visual Performance and Nighttime Retroreflectivity Evaluation**|Unconfirmed|[2607.06478](http://arxiv.org/abs/2607.06478)|null|
-|**2026-07-07**|**Analysis-by-Proxy: Localization Signals in VLMs Operating as Condition Encoders**|Unconfirmed|[2607.06445](http://arxiv.org/abs/2607.06445)|null|
-|**2026-07-07**|**What Images Cannot Say: Language-Guided Olfactory Representation Learning**|Unconfirmed|[2607.06402](http://arxiv.org/abs/2607.06402)|**[link](https://www.lix.polytechnique.fr/vista/projects/2026_scent_tsonis/)**|
-|**2026-07-07**|**VaseMuseum: Digital Intelligent Museum for Ancient Greek Pottery**|Unconfirmed|[2607.06374](http://arxiv.org/abs/2607.06374)|**[link](https://github.com/AIGeeksGroup/VaseMuseum.)**|
-|**2026-07-07**|**TMF-RSE: Tri-Modal Fusion with Regional Semantics and Evidential Uncertainty for Lung Severity Scoring**|Unconfirmed|[2607.06356](http://arxiv.org/abs/2607.06356)|null|
-|**2026-07-07**|**UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation**|Unconfirmed|[2607.06306](http://arxiv.org/abs/2607.06306)|null|
-|**2026-07-07**|**Exploring Image-Text Alignment for Radio Galaxy Morphologies**|Unconfirmed|[2607.06305](http://arxiv.org/abs/2607.06305)|null|
-|**2026-07-07**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Unconfirmed|[2607.06256](http://arxiv.org/abs/2607.06256)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 36 / 129 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>

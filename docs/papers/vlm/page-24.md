@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-31**|**FoldingAgent: Inferring Parametric Origami Procedures from Demonstration Videos**|Unconfirmed|[2609.00377](http://arxiv.org/abs/2609.00377)|**[link](https://maya-moriya.github.io/origami-page/)**|
+|**2026-08-31**|**Vision Is Not Overhead: One-Pass Block Drafting for Lossless Speculative Decoding in Vision-Language Models**|Unconfirmed|[2609.00355](http://arxiv.org/abs/2609.00355)|**[link](https://github.com/js-lee-AI/GLANCE)**|
+|**2026-08-31**|**Multi-View Reflective Surface Inspection via Semantic-Saliency Cross-Verification**|Unconfirmed|[2608.30997](http://arxiv.org/abs/2608.30997)|null|
+|**2026-08-31**|**LOCI: A Locator-Critic with Refinement Loop**|Unconfirmed|[2608.30959](http://arxiv.org/abs/2608.30959)|null|
+|**2026-08-31**|**LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation**|Unconfirmed|[2608.30935](http://arxiv.org/abs/2608.30935)|null|
+|**2026-08-31**|**Channel Gains to Captions: Task-Unified Multi-Level RF Sensing with Vision-Language Models**|Unconfirmed|[2608.30836](http://arxiv.org/abs/2608.30836)|null|
+|**2026-08-31**|**Do VLMs Share Safety Neurons Across Modalities?**|Unconfirmed|[2608.30750](http://arxiv.org/abs/2608.30750)|null|
+|**2026-08-31**|**BiG-SURE - Bipartite Graph for Semantic Uncertainty and Reliability Estimation of LLMs**|Unconfirmed|[2608.30646](http://arxiv.org/abs/2608.30646)|null|
+|**2026-08-31**|**GarmentWeaver: Schema-Aware Structured Synthesis for Multimodal Sewing Patterns**|Unconfirmed|[2608.30550](http://arxiv.org/abs/2608.30550)|null|
+|**2026-08-31**|**Lot Machine: Multimodal Lot Extraction from Auction Catalogs**|Unconfirmed|[2608.30510](http://arxiv.org/abs/2608.30510)|**[link](https://github.com/mathiaszinnen/auction-lot-extraction)**|
+|**2026-08-31**|**VisER: Visual Evidence and Reliance for Object Hallucination Detection in LVLMs**|Unconfirmed|[2608.30480](http://arxiv.org/abs/2608.30480)|null|
+|**2026-08-31**|**ImageEval 2026: Culturally Grounded Arabic Multimodal Evaluation**|Unconfirmed|[2608.30475](http://arxiv.org/abs/2608.30475)|null|
+|**2026-08-31**|**Whole-Slide Image Analysis under Realistic Few-Shot Annotation Protocols**|Unconfirmed|[2608.30420](http://arxiv.org/abs/2608.30420)|null|
+|**2026-08-31**|**Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation**|Unconfirmed|[2608.30396](http://arxiv.org/abs/2608.30396)|null|
+|**2026-08-31**|**Augmenting Human Performance with an XR Agent Learning from Online Behavior and BCI Evidence**|Unconfirmed|[2608.30369](http://arxiv.org/abs/2608.30369)|null|
+|**2026-08-31**|**Co-Annotator: Expert-Distilled ViT and VLM for Visual and Documentation Guidance in Age-Related Macular Degeneration**|Unconfirmed|[2608.30352](http://arxiv.org/abs/2608.30352)|null|
+|**2026-08-31**|**ScenePilot: Grow-and-Repair Policy for Text-Driven 3D Indoor Scene Generation**|Unconfirmed|[2608.30307](http://arxiv.org/abs/2608.30307)|null|
+|**2026-08-31**|**Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs**|Unconfirmed|[2608.30263](http://arxiv.org/abs/2608.30263)|null|
+|**2026-08-31**|**Frontier vision-language models have overtaken young adults at detecting AI-generated portraits -- but not their calibration**|Unconfirmed|[2608.30210](http://arxiv.org/abs/2608.30210)|**[link](https://doi.org/10.5281/zenodo.22148304)**|
+|**2026-08-31**|**DICS: Exploring Data Intrinsic Consistency for Visual Instruction Selection**|Unconfirmed|[2608.30209](http://arxiv.org/abs/2608.30209)|**[link](https://github.com/cqu-student/DICS)**|
+|**2026-08-31**|**SIR: Self-improving Red-teaming for Compute Use Agents**|Unconfirmed|[2608.30207](http://arxiv.org/abs/2608.30207)|null|
+|**2026-08-31**|**LandmarkLens: Predicting and Presenting Effective Landmarks for Mixed-Reality Urban Exploration**|Unconfirmed|[2608.30142](http://arxiv.org/abs/2608.30142)|null|
+|**2026-08-30**|**Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models**|Unconfirmed|[2608.29996](http://arxiv.org/abs/2608.29996)|null|
 |**2026-08-30**|**SpanCalib-VLM: Calibrated Hallucination Span Detection in Vision-Language Models**|Unconfirmed|[2608.29974](http://arxiv.org/abs/2608.29974)|null|
 |**2026-08-30**|**RIDGE: Region-Informed Derivative-Guided Evidence Selection for Long Video Understanding**|Unconfirmed|[2608.29958](http://arxiv.org/abs/2608.29958)|null|
 |**2026-08-30**|**Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization**|Unconfirmed|[2608.29924](http://arxiv.org/abs/2608.29924)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-27**|**ReViCo: Unveiling the Limitations of VLMs in Visual Text Understanding via Error Correction**|Unconfirmed|[2608.27154](http://arxiv.org/abs/2608.27154)|null|
 |**2026-08-27**|**MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models**|Unconfirmed|[2608.27004](http://arxiv.org/abs/2608.27004)|null|
 |**2026-08-27**|**4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation**|Unconfirmed|[2608.26947](http://arxiv.org/abs/2608.26947)|null|
-|**2026-08-27**|**Order Matters: A Chinese Multi-Panel Meme Benchmark for Vision-Language Reasoning**|Unconfirmed|[2608.26866](http://arxiv.org/abs/2608.26866)|null|
-|**2026-08-27**|**MedFG-VQA: Low-Frequency Memory and Graph Attention for Lightweight Medical VQA**|Unconfirmed|[2608.26848](http://arxiv.org/abs/2608.26848)|null|
-|**2026-08-27**|**Thinking on Shots: Consistent Multi-Shot Video Editing with Agentic Reasoning**|Unconfirmed|[2608.26809](http://arxiv.org/abs/2608.26809)|**[link](https://wucy0519.github.io/MMLVE/)**|
-|**2026-08-27**|**Multi-Image Visual Token Pruning in Large Visual Language Models**|Unconfirmed|[2608.26806](http://arxiv.org/abs/2608.26806)|**[link](https://github.com/zry13/AVTP}{this)**|
-|**2026-08-27**|**Decoupling Planning and Control for Instructable Agents**|Unconfirmed|[2608.26788](http://arxiv.org/abs/2608.26788)|**[link](https://zinengtang.github.io/instruct-to-act/)**|
-|**2026-08-27**|**Self-Reflective Multi-modal Reasoning for Short-Video Fake News Detection**|Unconfirmed|[2608.26787](http://arxiv.org/abs/2608.26787)|null|
-|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|Unconfirmed|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
-|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|Unconfirmed|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
-|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|Unconfirmed|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
-|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|Unconfirmed|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
-|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|Unconfirmed|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
-|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|Unconfirmed|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
-|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|Unconfirmed|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
-|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|Unconfirmed|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
-|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|Unconfirmed|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
-|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|Unconfirmed|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
-|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|Unconfirmed|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
-|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
-|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|Unconfirmed|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
-|**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|Unconfirmed|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
-|**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|Unconfirmed|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
-|**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|Unconfirmed|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
-|**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|Unconfirmed|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 24 / 129 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>

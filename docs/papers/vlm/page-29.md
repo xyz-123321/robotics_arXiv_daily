@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-11**|**Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences**|Unconfirmed|[2608.10908](http://arxiv.org/abs/2608.10908)|null|
+|**2026-08-11**|**NullEdit: Stealthy Image Protection via VLM Condition Redirection**|Unconfirmed|[2608.10870](http://arxiv.org/abs/2608.10870)|null|
+|**2026-08-11**|**Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models**|Unconfirmed|[2608.10864](http://arxiv.org/abs/2608.10864)|**[link](https://github.com/kietngt00/MVRD)**|
+|**2026-08-11**|**PolyLayout: Hierarchical VLM-Guided Layout Generation Beyond Rectangular Rooms**|Unconfirmed|[2608.10838](http://arxiv.org/abs/2608.10838)|null|
+|**2026-08-11**|**UniProbe: A Learnable Token-Level Hallucination Detector for Large VLMs using Multi-Structural Internal Representations**|Unconfirmed|[2608.10835](http://arxiv.org/abs/2608.10835)|**[link](https://research.nvidia.com/labs/par/uniprobe/)**|
+|**2026-08-11**|**Where To Look? : Causal Tracing of Vision Encoders in VLM**|Unconfirmed|[2608.10758](http://arxiv.org/abs/2608.10758)|null|
+|**2026-08-11**|**MMArt A Multi-Perspective Multimodal Dataset for Visual Art Understanding**|Unconfirmed|[2608.10706](http://arxiv.org/abs/2608.10706)|null|
+|**2026-08-11**|**MedUP: Awakening Unified Understanding and Perception in Medical Vision-Language Models**|Unconfirmed|[2608.10635](http://arxiv.org/abs/2608.10635)|null|
+|**2026-08-11**|**Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models**|Unconfirmed|[2608.10525](http://arxiv.org/abs/2608.10525)|null|
+|**2026-08-11**|**Unlocking the Power of Medical Tabular Data via Semantic-Aware Multimodal Pre-training**|Unconfirmed|[2608.10522](http://arxiv.org/abs/2608.10522)|null|
+|**2026-08-11**|**SafeCap: Improving LVLM Safety with Image Captioning Reinforcement Learning**|Unconfirmed|[2608.10513](http://arxiv.org/abs/2608.10513)|**[link](https://safe-vlm.github.io/SafeCap/)**|
+|**2026-08-11**|**When Vision Becomes Text: Visual Token Pruning via Cross-Modal Residual Guidance in VLMs**|Unconfirmed|[2608.10489](http://arxiv.org/abs/2608.10489)|null|
+|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|Unconfirmed|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
+|**2026-08-11**|**VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback?**|Unconfirmed|[2608.10408](http://arxiv.org/abs/2608.10408)|**[link](https://github.com/vis-nlp/VisEditBench)**|
+|**2026-08-10**|**From Detection to Understanding: TAR and TAR-Bench for Multi-Task Traffic Anomaly Reasoning**|Unconfirmed|[2608.10317](http://arxiv.org/abs/2608.10317)|null|
+|**2026-08-10**|**MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation**|Unconfirmed|[2608.09818](http://arxiv.org/abs/2608.09818)|**[link](https://github.com/yhy-whu/Medpixel)**|
+|**2026-08-10**|**Hierarchical Fast--Slow ReAct Agent for Zero-Shot Object-Goal Navigation**|Unconfirmed|[2608.09816](http://arxiv.org/abs/2608.09816)|null|
+|**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|Unconfirmed|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
+|**2026-08-10**|**PragMatch: Separating Pragmatic Incongruity from Cross-Modal Mismatch in Large Vision-Language Models**|Unconfirmed|[2608.09772](http://arxiv.org/abs/2608.09772)|null|
+|**2026-08-10**|**Diffuse the object, keep its label: curating detector training data from a few unlabeled photographs via VLM-built 3D vegetation scenes**|Unconfirmed|[2608.09691](http://arxiv.org/abs/2608.09691)|null|
+|**2026-08-10**|**Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning**|Unconfirmed|[2608.09682](http://arxiv.org/abs/2608.09682)|null|
+|**2026-08-10**|**HarnessWAM: Bridging Prediction and Deliberation in World Action Models**|Unconfirmed|[2608.09516](http://arxiv.org/abs/2608.09516)|null|
+|**2026-08-10**|**GeoRoute: Geometry-Aware Hybrid Inference for Traffic Future-Frame Prediction**|Unconfirmed|[2608.09493](http://arxiv.org/abs/2608.09493)|null|
 |**2026-08-10**|**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**|Unconfirmed|[2608.09435](http://arxiv.org/abs/2608.09435)|null|
 |**2026-08-10**|**Beyond Global Editing: Per-Instance Disentangled Subspaces for Training-Free Hallucination Mitigation in LVLMs**|Unconfirmed|[2608.09344](http://arxiv.org/abs/2608.09344)|null|
 |**2026-08-10**|**Bootstrapping Vision-Language Model for Hysteroscopic Surgical Scene Segmentation**|Unconfirmed|[2608.09302](http://arxiv.org/abs/2608.09302)|**[link](https://github.com/viscom-tongji/VLM-hyster)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-06**|**Model Confidence Under Answer-Preserving Attacks: An Informativeness-Manipulability Frontier**|Unconfirmed|[2608.06571](http://arxiv.org/abs/2608.06571)|null|
 |**2026-08-06**|**Confidence Estimation for Financial Vision-Language Models in Chart and Document Understanding**|Unconfirmed|[2608.06532](http://arxiv.org/abs/2608.06532)|null|
 |**2026-08-06**|**Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition**|Unconfirmed|[2608.06467](http://arxiv.org/abs/2608.06467)|**[link](https://github.com/MasoumehSharafi/EB-CaP)**|
-|**2026-08-06**|**DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation**|Unconfirmed|[2608.06374](http://arxiv.org/abs/2608.06374)|null|
-|**2026-08-06**|**Visual Grounding in Zero-Shot Vision-Language Control**|Unconfirmed|[2608.06154](http://arxiv.org/abs/2608.06154)|null|
-|**2026-08-06**|**Domain-Grounded Candidate Selection for Agentic Image Editing: A Shadow Removal Case**|Unconfirmed|[2608.06075](http://arxiv.org/abs/2608.06075)|null|
-|**2026-08-06**|**The Next Screenshot Knows: Gated Hindsight Distillation for Mobile GUI Agents**|Unconfirmed|[2608.06065](http://arxiv.org/abs/2608.06065)|null|
-|**2026-08-06**|**Learning from Failures: Retrieval-Centric CoT via Hard Negatives for Unified Multimodal Retrieval**|Unconfirmed|[2608.06060](http://arxiv.org/abs/2608.06060)|null|
-|**2026-08-06**|**Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation**|Unconfirmed|[2608.05999](http://arxiv.org/abs/2608.05999)|null|
-|**2026-08-06**|**Training a Conditioned Video Game Agent on a VLM Annotated Dataset**|Unconfirmed|[2608.05954](http://arxiv.org/abs/2608.05954)|null|
-|**2026-08-06**|**VLMs for Videogame Data Annotation**|Unconfirmed|[2608.05949](http://arxiv.org/abs/2608.05949)|null|
-|**2026-08-06**|**Respect Your Zero-Shot Uncertainty: Conservative Calibration for Test-Time-Adapted Vision-Language Models**|Unconfirmed|[2608.05945](http://arxiv.org/abs/2608.05945)|null|
-|**2026-08-06**|**Mapping Armenian Paris: Extracting and Geocoding Commercial Advertisements from the 20th-Century Diaspora Press**|Unconfirmed|[2608.05911](http://arxiv.org/abs/2608.05911)|null|
-|**2026-08-06**|**ViSR-KGC: Visual Subgraph Reasoning with Vision-Language Models for Multimodal Knowledge Graph Completion**|Unconfirmed|[2608.05833](http://arxiv.org/abs/2608.05833)|null|
-|**2026-08-06**|**Vorch-Omni: Multi-Task Orchestration of Sight and Sound**|Unconfirmed|[2608.05803](http://arxiv.org/abs/2608.05803)|**[link](https://vorch-project.github.io/Vorch-Omni-project/)**|
-|**2026-08-06**|**In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use**|Unconfirmed|[2608.05738](http://arxiv.org/abs/2608.05738)|null|
-|**2026-08-06**|**Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots**|Unconfirmed|[2608.05715](http://arxiv.org/abs/2608.05715)|null|
-|**2026-08-06**|**TAU-Bench: From Anomaly Instance Tracking to Fine-Grained Video Anomaly Understanding**|Unconfirmed|[2608.05699](http://arxiv.org/abs/2608.05699)|null|
-|**2026-08-06**|**Consistency Has a Computable Blind Spot: A Commutation Theory of Label-Free Reliability for Vision-Language Figure Reading**|Unconfirmed|[2608.05675](http://arxiv.org/abs/2608.05675)|null|
-|**2026-08-06**|**TruthLens: Object Hallucination Detection via Self-Evaluating Truthfulness Scores in LVLMs**|Unconfirmed|[2608.05616](http://arxiv.org/abs/2608.05616)|**[link](https://github.com/wyqstan/TruthLens)**|
-|**2026-08-06**|**OmniMech: All-in-one Multimodal Mechanical Benchmark for 3D Reconstruction**|Unconfirmed|[2608.05539](http://arxiv.org/abs/2608.05539)|null|
-|**2026-08-06**|**DynaPix: Can Vision-Language Models Identify the Exact Future?**|Unconfirmed|[2608.05505](http://arxiv.org/abs/2608.05505)|null|
-|**2026-08-05**|**GenGA: Editable and Data-Grounded Graphical Abstract Generation for Academic Papers**|Unconfirmed|[2608.05478](http://arxiv.org/abs/2608.05478)|null|
-|**2026-08-05**|**World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.05369](http://arxiv.org/abs/2608.05369)|null|
-|**2026-08-05**|**OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing**|Unconfirmed|[2608.05049](http://arxiv.org/abs/2608.05049)|null|
-|**2026-08-05**|**BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation**|Unconfirmed|[2608.05042](http://arxiv.org/abs/2608.05042)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>

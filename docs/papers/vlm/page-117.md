@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-11**|**Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs**|Unconfirmed|[2506.09522](http://arxiv.org/abs/2506.09522)|**[link](https://github.com/bscho333/ReVisiT)**|
+|**2025-06-11**|**Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning**|Unconfirmed|[2506.09473](http://arxiv.org/abs/2506.09473)|null|
+|**2025-06-11**|**TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision**|Unconfirmed|[2506.09445](http://arxiv.org/abs/2506.09445)|null|
+|**2025-06-11**|**DAVSP: Safety Alignment for Large Vision-Language Models via Deep Aligned Visual Safety Prompt**|Unconfirmed|[2506.09353](http://arxiv.org/abs/2506.09353)|**[link](https://github.com/zhangyitonggg/DAVSP)**|
+|**2025-06-10**|**UAD: Unsupervised Affordance Distillation for Generalization in Robotic Manipulation**|Unconfirmed|[2506.09284](http://arxiv.org/abs/2506.09284)|null|
+|**2025-06-10**|**MultiNet: An Open-Source Software Toolkit \& Benchmark Suite for the Evaluation and Adaptation of Multimodal Action Models**|Unconfirmed|[2506.09172](http://arxiv.org/abs/2506.09172)|null|
+|**2025-06-10**|**VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning**|Unconfirmed|[2506.09049](http://arxiv.org/abs/2506.09049)|**[link](https://faceong.github.io/VIKI-R/)**|
+|**2025-06-11**|**Same Task, Different Circuits: Disentangling Modality-Specific Mechanisms in VLMs**|Unconfirmed|[2506.09047](http://arxiv.org/abs/2506.09047)|null|
+|**2025-06-10**|**Autoregressive Semantic Visual Reconstruction Helps VLMs Understand Better**|Unconfirmed|[2506.09040](http://arxiv.org/abs/2506.09040)|**[link](https://github.com/AlenjandroWang/ASVR)**|
+|**2025-06-10**|**Efficient Medical Vision-Language Alignment Through Adapting Masked Vision Models**|Unconfirmed|[2506.08990](http://arxiv.org/abs/2506.08990)|**[link](https://github.com/DopamineLcy/ALTA)**|
+|**2025-06-10**|**Socratic-MCTS: Test-Time Visual Reasoning by Asking the Right Questions**|Unconfirmed|[2506.08927](http://arxiv.org/abs/2506.08927)|null|
+|**2025-06-12**|**Video-CoT: A Comprehensive Dataset for Spatiotemporal Understanding of Videos Based on Chain-of-Thought**|Unconfirmed|[2506.08817](http://arxiv.org/abs/2506.08817)|null|
+|**2025-06-10**|**Multimodal Representation Alignment for Cross-modal Information Retrieval**|Unconfirmed|[2506.08774](http://arxiv.org/abs/2506.08774)|null|
+|**2025-06-10**|**PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly**|Unconfirmed|[2506.08708](http://arxiv.org/abs/2506.08708)|null|
+|**2025-06-10**|**VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism**|Unconfirmed|[2506.08691](http://arxiv.org/abs/2506.08691)|null|
+|**2025-06-10**|**ATAS: Any-to-Any Self-Distillation for Enhanced Open-Vocabulary Dense Prediction**|Unconfirmed|[2506.08678](http://arxiv.org/abs/2506.08678)|null|
+|**2025-06-10**|**Convergence of Spectral Principal Paths: How Deep Networks Distill Linear Representations from Noisy Inputs**|Unconfirmed|[2506.08543](http://arxiv.org/abs/2506.08543)|null|
+|**2025-06-10**|**Better Reasoning with Less Data: Enhancing VLMs Through Unified Modality Scoring**|Unconfirmed|[2506.08429](http://arxiv.org/abs/2506.08429)|null|
+|**2025-06-11**|**SafeCoT: Improving VLM Safety with Minimal Reasoning**|Unconfirmed|[2506.08399](http://arxiv.org/abs/2506.08399)|null|
+|**2025-06-10**|**SECOND: Mitigating Perceptual Hallucination in Vision-Language Models via Selective and Contrastive Decoding**|Unconfirmed|[2506.08391](http://arxiv.org/abs/2506.08391)|null|
+|**2025-06-09**|**A Good CREPE needs more than just Sugar: Investigating Biases in Compositional Vision-Language Benchmarks**|Unconfirmed|[2506.08227](http://arxiv.org/abs/2506.08227)|null|
+|**2025-06-11**|**GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra**|Unconfirmed|[2506.08194](http://arxiv.org/abs/2506.08194)|null|
+|**2025-06-09**|**Open World Scene Graph Generation using Vision Language Models**|Unconfirmed|[2506.08189](http://arxiv.org/abs/2506.08189)|null|
 |**2025-06-09**|**CuRe: Cultural Gaps in the Long Tail of Text-to-Image Systems**|Unconfirmed|[2506.08071](http://arxiv.org/abs/2506.08071)|null|
 |**2025-06-10**|**Vision Transformers Don't Need Trained Registers**|Unconfirmed|[2506.08010](http://arxiv.org/abs/2506.08010)|**[link](https://avdravid.github.io/test-time-registers)**|
 |**2025-06-09**|**Hidden in plain sight: VLMs overlook their visual representations**|Unconfirmed|[2506.08008](http://arxiv.org/abs/2506.08008)|**[link](https://hidden-plain-sight.github.io/)**|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-06**|**WisWheat: A Three-Tiered Vision-Language Dataset for Wheat Management**|Unconfirmed|[2506.06084](http://arxiv.org/abs/2506.06084)|null|
 |**2025-06-06**|**Full Conformal Adaptation of Medical Vision-Language Models**|Unconfirmed|[2506.06076](http://arxiv.org/abs/2506.06076)|**[link](https://github.com/jusiro/FCA)**|
 |**2025-06-06**|**BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning**|Unconfirmed|[2506.06072](http://arxiv.org/abs/2506.06072)|null|
-|**2025-06-06**|**MCA-Bench: A Multimodal Benchmark for Evaluating CAPTCHA Robustness Against VLM-based Attacks**|Unconfirmed|[2506.05982](http://arxiv.org/abs/2506.05982)|null|
-|**2025-06-06**|**Do Large Vision-Language Models Distinguish between the Actual and Apparent Features of Illusions?**|Unconfirmed|[2506.05765](http://arxiv.org/abs/2506.05765)|**[link](https://github.com/ynklab/FILM)**|
-|**2025-06-06**|**MoralCLIP: Contrastive Alignment of Vision-and-Language Representations with Moral Foundations Theory**|Unconfirmed|[2506.05696](http://arxiv.org/abs/2506.05696)|null|
-|**2025-06-05**|**MORSE-500: A Programmatically Controllable Video Benchmark to Stress-Test Multimodal Reasoning**|Unconfirmed|[2506.05523](http://arxiv.org/abs/2506.05523)|null|
-|**2025-06-05**|**Degradation-Aware Image Enhancement via Vision-Language Classification**|Unconfirmed|[2506.05450](http://arxiv.org/abs/2506.05450)|null|
-|**2025-06-09**|**Coordinated Robustness Evaluation Framework for Vision-Language Models**|Unconfirmed|[2506.05429](http://arxiv.org/abs/2506.05429)|null|
-|**2025-06-06**|**Does Your 3D Encoder Really Work? When Pretrain-SFT from 2D VLMs Meets 3D VLMs**|Unconfirmed|[2506.05318](http://arxiv.org/abs/2506.05318)|null|
-|**2025-06-05**|**MonkeyOCR: Document Parsing with a Structure-Recognition-Relation Triplet Paradigm**|Unconfirmed|[2506.05218](http://arxiv.org/abs/2506.05218)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
-|**2025-06-05**|**Quantifying Cross-Modality Memorization in Vision-Language Models**|Unconfirmed|[2506.05198](http://arxiv.org/abs/2506.05198)|null|
-|**2025-06-05**|**CIVET: Systematic Evaluation of Understanding in VLMs**|Unconfirmed|[2506.05146](http://arxiv.org/abs/2506.05146)|null|
-|**2025-06-05**|**PixCell: A generative foundation model for digital histopathology images**|Unconfirmed|[2506.05127](http://arxiv.org/abs/2506.05127)|**[link](https://histodiffusion.github.io/docs/projects/pixcell)**|
-|**2025-06-05**|**A Survey on Vietnamese Document Analysis and Recognition: Challenges and Future Directions**|Unconfirmed|[2506.05061](http://arxiv.org/abs/2506.05061)|null|
-|**2025-06-05**|**Hierarchical Language Models for Semantic Navigation and Manipulation in an Aerial-Ground Robotic System**|Unconfirmed|[2506.05020](http://arxiv.org/abs/2506.05020)|null|
-|**2025-06-05**|**ConECT Dataset: Overcoming Data Scarcity in Context-Aware E-Commerce MT**|Unconfirmed|[2506.04929](http://arxiv.org/abs/2506.04929)|null|
-|**2025-06-05**|**SRD: Reinforcement-Learned Semantic Perturbation for Backdoor Defense in VLMs**|Unconfirmed|[2506.04743](http://arxiv.org/abs/2506.04743)|**[link](https://github.com/Ciconey/SRD.git)**|
-|**2025-06-05**|**Robust Few-Shot Vision-Language Model Adaptation**|Unconfirmed|[2506.04713](http://arxiv.org/abs/2506.04713)|**[link](https://hannawang09.github.io/projects/vest/)**|
-|**2025-06-05**|**HoliSafe: Holistic Safety Benchmarking and Modeling with Safety Meta Token for Vision-Language Model**|Unconfirmed|[2506.04704](http://arxiv.org/abs/2506.04704)|**[link](https://youngwanlee.github.io/holisafe)**|
-|**2025-06-05**|**SmartAvatar: Text- and Image-Guided Human Avatar Generation with VLM AI Agents**|Unconfirmed|[2506.04606](http://arxiv.org/abs/2506.04606)|null|
-|**2025-06-05**|**MuSciClaims: Multimodal Scientific Claim Verification**|Unconfirmed|[2506.04585](http://arxiv.org/abs/2506.04585)|null|
-|**2025-06-05**|**Handle-based Mesh Deformation Guided By Vision Language Model**|Unconfirmed|[2506.04562](http://arxiv.org/abs/2506.04562)|null|
-|**2025-06-04**|**RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2506.04308](http://arxiv.org/abs/2506.04308)|**[link](https://zhoues.github.io/RoboRefer/)**|
-|**2025-06-04**|**Image Editing As Programs with Diffusion Models**|Unconfirmed|[2506.04158](http://arxiv.org/abs/2506.04158)|**[link](https://github.com/YujiaHu1109/IEAP)**|
-|**2025-06-04**|**Recent Advances in Medical Image Classification**|Unconfirmed|[2506.04129](http://arxiv.org/abs/2506.04129)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>

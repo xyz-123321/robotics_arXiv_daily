@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 12 / 129 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 12 / 129 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|Unconfirmed|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
+|**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|Unconfirmed|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
+|**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|Unconfirmed|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
+|**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
+|**2026-10-21**|**DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering**|Unconfirmed|[2610.29231](http://arxiv.org/abs/2610.29231)|null|
+|**2026-10-21**|**A Unified Evaluation Framework of Physical Adversarial Robustness in the Edge VLM Era**|Unconfirmed|[2610.29196](http://arxiv.org/abs/2610.29196)|**[link](https://github.com/ericliang1/physical-adversarial-robustness)**|
+|**2026-10-21**|**Resuming Vision-Language Inference across Onboard Interruptions**|Unconfirmed|[2610.29183](http://arxiv.org/abs/2610.29183)|null|
+|**2026-10-21**|**Single-Image Food Mass Estimators Do Not Transfer Their Gram Scale Across Datasets**|Unconfirmed|[2610.29025](http://arxiv.org/abs/2610.29025)|**[link](https://github.com/yongshenglian/foodmass-transfer)**|
+|**2026-10-20**|**Can Quantum Layers offer Performance and Security Advantages in Vision-Language Models?**|Unconfirmed|[2610.28964](http://arxiv.org/abs/2610.28964)|**[link](https://github.com/TITANS-Lab-Artifacts/QuantumVLM)**|
+|**2026-10-20**|**UniWALM: Unified World Action Language Model for Embodied Robot Control**|Unconfirmed|[2610.28626](http://arxiv.org/abs/2610.28626)|null|
+|**2026-10-20**|**Agentic Ensemble with Vision-Language Models for Visual Anomaly Detection**|Unconfirmed|[2610.28560](http://arxiv.org/abs/2610.28560)|null|
+|**2026-10-20**|**GazeLens for Efficient Egocentric Video Question Answering with Simple Gaze-Driven Adaptive Token Reduction**|Unconfirmed|[2610.28502](http://arxiv.org/abs/2610.28502)|null|
+|**2026-10-20**|**CLOSER: Evidence-Aware Active Visual Verification for Embodied Object-Goal Navigation**|Unconfirmed|[2610.28476](http://arxiv.org/abs/2610.28476)|null|
+|**2026-10-20**|**Multimodal Reranking Is a System One Decision**|Unconfirmed|[2610.28435](http://arxiv.org/abs/2610.28435)|**[link](https://github.com/Ryenhails/rerank-as-decision)**|
+|**2026-10-20**|**A Multi-Agent Framework for Automated Machine Learning with Evidence-based Planning for Medical Image Analysis**|Unconfirmed|[2610.28410](http://arxiv.org/abs/2610.28410)|null|
+|**2026-10-20**|**VisualEvolve: A Skill Self-Evolution Framework for Visual Reasoning**|Unconfirmed|[2610.28386](http://arxiv.org/abs/2610.28386)|**[link](https://jiaweiwang-ai.github.io/VisualEvolve/)**|
+|**2026-10-20**|**Don't Skip the Baseline: A Controlled Comparison of Dynamic Expert Skipping in MoEs**|Unconfirmed|[2610.28369](http://arxiv.org/abs/2610.28369)|null|
+|**2026-10-20**|**Gated Prototype Transfer for Zero-Support Medical Vision Language Model**|Unconfirmed|[2610.28350](http://arxiv.org/abs/2610.28350)|**[link](https://github.com/sumaiyaafridi/GProtoT)**|
+|**2026-10-20**|**ABACUS: A Benchmark for Image Editing Models to Assess Object Category and Counting Under Scene Conservation**|Unconfirmed|[2610.28316](http://arxiv.org/abs/2610.28316)|**[link](https://github.com/CEA-LIST/ABACUS)**|
+|**2026-10-20**|**VGL-stGen: Learning a shared multimodal model for lung histology and spatial transcriptomics**|Unconfirmed|[2610.28266](http://arxiv.org/abs/2610.28266)|null|
+|**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|Unconfirmed|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
+|**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|Unconfirmed|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
+|**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|Unconfirmed|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
 |**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|Unconfirmed|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
 |**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|Unconfirmed|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
 |**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Unconfirmed|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-16**|**MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2610.22951](http://arxiv.org/abs/2610.22951)|**[link](https://github.com/giakhuyendihoc/MambaAct)**|
 |**2026-10-16**|**DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection**|Unconfirmed|[2610.22929](http://arxiv.org/abs/2610.22929)|**[link](https://github.com/DaErwen1/WICWD)**|
 |**2026-10-13**|**Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?**|Unconfirmed|[2610.18836](http://arxiv.org/abs/2610.18836)|**[link](https://github.com/MinneFeng/Plan-Bench)**|
-|**2026-10-13**|**Game2Real-Bench: Do Toy Games Reveal and Transfer to Real-World Visual Reasoning?**|Unconfirmed|[2610.18834](http://arxiv.org/abs/2610.18834)|**[link](https://github.com/QingAnLiu/Game2Real-Bench)**|
-|**2026-10-13**|**OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding**|Unconfirmed|[2610.18829](http://arxiv.org/abs/2610.18829)|**[link](https://omnicompass.netlify.app/)**|
-|**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|Unconfirmed|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
-|**2026-10-13**|**Segment Where You Look: Attention as the Interface Between Language Models and Segmenters**|Unconfirmed|[2610.18729](http://arxiv.org/abs/2610.18729)|null|
-|**2026-10-13**|**GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.18694](http://arxiv.org/abs/2610.18694)|**[link](https://iris0329.github.io/georeader-homepage/)**|
-|**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Unconfirmed|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
-|**2026-10-13**|**CREATE: Creativity Evaluation of VLMs using the Visual Remote Associates Test**|Unconfirmed|[2610.18569](http://arxiv.org/abs/2610.18569)|null|
-|**2026-10-13**|**Behavioural self-monitoring for autonomous earth observation agents: The attribute reliability monitor (ARM)**|Unconfirmed|[2610.18548](http://arxiv.org/abs/2610.18548)|**[link](https://agentic-eo.berlin/))**|
-|**2026-10-13**|**MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation**|Unconfirmed|[2610.18478](http://arxiv.org/abs/2610.18478)|null|
-|**2026-10-13**|**CoSMO: Conformal Semantic Mapping for Open-World Safe Robot Navigation**|Unconfirmed|[2610.18321](http://arxiv.org/abs/2610.18321)|null|
-|**2026-10-13**|**Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**|Unconfirmed|[2610.18238](http://arxiv.org/abs/2610.18238)|null|
-|**2026-10-13**|**MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses**|Unconfirmed|[2610.18123](http://arxiv.org/abs/2610.18123)|null|
-|**2026-10-13**|**Seeing Through the Forgery Is Not Enough: Regressive Sycophancy under Fabricated Evidence in Medical Vision-Language Models**|Unconfirmed|[2610.17989](http://arxiv.org/abs/2610.17989)|**[link](https://anonymous.4open.science/r/VLM_Sycophancy-D0BE/)**|
-|**2026-10-13**|**Exact power indices for plurality-voting ensembles**|Unconfirmed|[2610.17980](http://arxiv.org/abs/2610.17980)|null|
-|**2026-10-13**|**Seeing Depth but Choosing Cues in Vision-Language Models**|Unconfirmed|[2610.17976](http://arxiv.org/abs/2610.17976)|null|
-|**2026-10-13**|**Learning How to Remember: Memory Modality Selection for GUI Agents**|Unconfirmed|[2610.17928](http://arxiv.org/abs/2610.17928)|null|
-|**2026-10-13**|**Text-Only vs. Image-Aware VLM Judges for Manga Translation Evaluation**|Unconfirmed|[2610.17908](http://arxiv.org/abs/2610.17908)|null|
-|**2026-10-13**|**Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP**|Unconfirmed|[2610.17902](http://arxiv.org/abs/2610.17902)|null|
-|**2026-10-12**|**Geometric Parrots: Rule Absence vs. Rule Fragility in Spatial and Physical Reasoning for Vision-Language Models**|Unconfirmed|[2610.16170](http://arxiv.org/abs/2610.16170)|null|
-|**2026-10-12**|**Unravel: Recovering an Interactive 3D Scene from a Single Image**|Unconfirmed|[2610.16146](http://arxiv.org/abs/2610.16146)|null|
-|**2026-10-12**|**Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding**|Unconfirmed|[2610.16118](http://arxiv.org/abs/2610.16118)|**[link](https://zeld0n.github.io/framepack-U/))**|
-|**2026-10-12**|**Meaningful Moments: A Corpus of VLM-Derived Temporal Importance Labels for Video Action Recognition**|Unconfirmed|[2610.16009](http://arxiv.org/abs/2610.16009)|null|
-|**2026-10-11**|**Attention Sinks in VLMs Are Borrowed, Not Seen**|Unconfirmed|[2610.15855](http://arxiv.org/abs/2610.15855)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 12 / 129 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 12 / 129 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

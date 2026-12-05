@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 59 / 129 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 59 / 129 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-26**|**ThermoAct:Thermal-Aware Vision-Language-Action Models for Robotic Perception and Decision-Making**|Unconfirmed|[2603.25044](http://arxiv.org/abs/2603.25044)|null|
+|**2026-03-26**|**Mechanistically Interpreting Compression in Vision-Language Models**|Unconfirmed|[2603.25035](http://arxiv.org/abs/2603.25035)|null|
+|**2026-03-26**|**Interpretable Zero-shot Referring Expression Comprehension with Query-driven Scene Graphs**|Unconfirmed|[2603.25004](http://arxiv.org/abs/2603.25004)|null|
+|**2026-03-26**|**MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models**|Unconfirmed|[2603.24984](http://arxiv.org/abs/2603.24984)|null|
+|**2026-03-25**|**How Far Are Vision-Language Models from Constructing the Real World? A Benchmark for Physical Generative Reasoning**|Unconfirmed|[2603.24866](http://arxiv.org/abs/2603.24866)|null|
+|**2026-03-25**|**GoldiCLIP: The Goldilocks Approach for Balancing Explicit Supervision for Language-Image Pretraining**|Unconfirmed|[2603.24804](http://arxiv.org/abs/2603.24804)|null|
+|**2026-03-25**|**LLaVA-LE: Large Language-and-Vision Assistant for Lunar Exploration**|Unconfirmed|[2603.24696](http://arxiv.org/abs/2603.24696)|**[link](https://osupcvlab.github.io/LLaVA-LE/)**|
+|**2026-03-25**|**KitchenTwin: Semantically and Geometrically Grounded 3D Kitchen Digital Twins**|Unconfirmed|[2603.24684](http://arxiv.org/abs/2603.24684)|null|
+|**2026-03-25**|**From Weights to Concepts: Data-Free Interpretability of CLIP via Singular Vector Decomposition**|Unconfirmed|[2603.24653](http://arxiv.org/abs/2603.24653)|**[link](https://frangente.github.io/SITH/)**|
+|**2026-03-25**|**MedOpenClaw: Auditable Medical Imaging Agents Reasoning over Uncurated Full Studies**|Unconfirmed|[2603.24649](http://arxiv.org/abs/2603.24649)|null|
+|**2026-03-25**|**Vision-Language Models vs Human: Perceptual Image Quality Assessment**|Unconfirmed|[2603.24578](http://arxiv.org/abs/2603.24578)|null|
+|**2026-03-25**|**VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models**|Unconfirmed|[2603.24575](http://arxiv.org/abs/2603.24575)|null|
+|**2026-03-25**|**LensWalk: Agentic Video Understanding by Planning How You See in Videos**|Unconfirmed|[2603.24558](http://arxiv.org/abs/2603.24558)|null|
+|**2026-03-25**|**Cross-Modal Prototype Alignment and Mixing for Training-Free Few-Shot Classification**|Unconfirmed|[2603.24528](http://arxiv.org/abs/2603.24528)|null|
+|**2026-03-25**|**Unleashing Vision-Language Semantics for Deepfake Video Detection**|Unconfirmed|[2603.24454](http://arxiv.org/abs/2603.24454)|**[link](https://github.com/mala-lab/VLAForge)**|
+|**2026-03-25**|**ViHOI: Human-Object Interaction Synthesis with Visual Priors**|Unconfirmed|[2603.24383](http://arxiv.org/abs/2603.24383)|null|
+|**2026-03-25**|**GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization**|Unconfirmed|[2603.24376](http://arxiv.org/abs/2603.24376)|null|
+|**2026-03-25**|**PP-OCRv5: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks**|Unconfirmed|[2603.24373](http://arxiv.org/abs/2603.24373)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
+|**2026-03-25**|**Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing**|Unconfirmed|[2603.24326](http://arxiv.org/abs/2603.24326)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
+|**2026-03-25**|**Language-Assisted Image Clustering Guided by Discriminative Relational Signals and Adaptive Semantic Centers**|Unconfirmed|[2603.24275](http://arxiv.org/abs/2603.24275)|null|
+|**2026-03-25**|**Memory-Augmented Vision-Language Agents for Persistent and Semantically Consistent Object Captioning**|Unconfirmed|[2603.24257](http://arxiv.org/abs/2603.24257)|null|
+|**2026-03-25**|**RVLM: Recursive Vision-Language Models with Adaptive Depth**|Unconfirmed|[2603.24224](http://arxiv.org/abs/2603.24224)|**[link](https://github.com/nican2018/rvlm)**|
+|**2026-03-25**|**Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection**|Unconfirmed|[2603.24181](http://arxiv.org/abs/2603.24181)|null|
 |**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|Unconfirmed|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
 |**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|Unconfirmed|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
 |**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|Unconfirmed|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-24**|**Know3D: Prompting 3D Generation with Knowledge from Vision-Language Models**|Unconfirmed|[2603.22782](http://arxiv.org/abs/2603.22782)|**[link](https://xishuxishu.github.io/Know3D.github.io/)**|
 |**2026-03-24**|**From Pixels to Semantics: A Multi-Stage AI Framework for Structural Damage Detection in Satellite Imagery**|Unconfirmed|[2603.22768](http://arxiv.org/abs/2603.22768)|null|
 |**2026-03-24**|**How Far Can VLMs Go for Visual Bug Detection? Studying 19,738 Keyframes from 41 Hours of Gameplay Videos**|Unconfirmed|[2603.22706](http://arxiv.org/abs/2603.22706)|null|
-|**2026-03-23**|**Q-Tacit: Image Quality Assessment via Latent Visual Reasoning**|Unconfirmed|[2603.22641](http://arxiv.org/abs/2603.22641)|null|
-|**2026-03-23**|**To Agree or To Be Right? The Grounding-Sycophancy Tradeoff in Medical Vision-Language Models**|Unconfirmed|[2603.22623](http://arxiv.org/abs/2603.22623)|**[link](https://github.com/UTSA-VIRLab/AgreeOrRight)**|
-|**2026-03-23**|**A Vision Language Model for Generating Procedural Plant Architecture Representations from Simulated Images**|Unconfirmed|[2603.22622](http://arxiv.org/abs/2603.22622)|null|
-|**2026-03-23**|**Language Models Can Explain Visual Features via Steering**|Unconfirmed|[2603.22593](http://arxiv.org/abs/2603.22593)|null|
-|**2026-03-23**|**A vision-language model and platform for temporally mapping surgery from video**|Unconfirmed|[2603.22583](http://arxiv.org/abs/2603.22583)|null|
-|**2026-03-23**|**MinerU-Diffusion: Rethinking Document OCR as Inverse Rendering via Diffusion Decoding**|Unconfirmed|[2603.22458](http://arxiv.org/abs/2603.22458)|null|
-|**2026-03-23**|**ThinkJEPA: Empowering Latent World Models with Large Vision-Language Reasoning Model**|Unconfirmed|[2603.22281](http://arxiv.org/abs/2603.22281)|null|
-|**2026-03-23**|**3D-Layout-R1: Structured Reasoning for Language-Instructed Spatial Editing**|Unconfirmed|[2603.22279](http://arxiv.org/abs/2603.22279)|null|
-|**2026-03-23**|**The Dual Mechanisms of Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2603.22278](http://arxiv.org/abs/2603.22278)|null|
-|**2026-03-23**|**Scaling DoRA: High-Rank Adaptation via Factored Norms and Fused Kernels**|Unconfirmed|[2603.22276](http://arxiv.org/abs/2603.22276)|**[link](https://github.com/sockeye44/dorafactors)**|
-|**2026-03-23**|**SpatialReward: Verifiable Spatial Reward Modeling for Fine-Grained Spatial Consistency in Text-to-Image Generation**|Unconfirmed|[2603.22228](http://arxiv.org/abs/2603.22228)|null|
-|**2026-03-23**|**MARCUS: An agentic, multimodal vision-language model for cardiac diagnosis and management**|Unconfirmed|[2603.22179](http://arxiv.org/abs/2603.22179)|null|
-|**2026-03-23**|**Closed-Loop Verbal Reinforcement Learning for Task-Level Robotic Planning**|Unconfirmed|[2603.22169](http://arxiv.org/abs/2603.22169)|null|
-|**2026-03-23**|**ACPO: Counteracting Likelihood Displacement in Vision-Language Alignment with Asymmetric Constraints**|Unconfirmed|[2603.22165](http://arxiv.org/abs/2603.22165)|null|
-|**2026-03-23**|**Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models**|Unconfirmed|[2603.22094](http://arxiv.org/abs/2603.22094)|null|
-|**2026-03-23**|**P-Flow: Prompting Visual Effects Generation**|Unconfirmed|[2603.22091](http://arxiv.org/abs/2603.22091)|**[link](https://github.com/showlab/P-Flow)**|
-|**2026-03-23**|**Do World Action Models Generalize Better than VLAs? A Robustness Study**|Unconfirmed|[2603.22078](http://arxiv.org/abs/2603.22078)|null|
-|**2026-03-23**|**Adapting Point Cloud Analysis via Multimodal Bayesian Distribution Learning**|Unconfirmed|[2603.22070](http://arxiv.org/abs/2603.22070)|null|
-|**2026-03-23**|**Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models**|Unconfirmed|[2603.22042](http://arxiv.org/abs/2603.22042)|**[link](https://github.com/jeeit17/UNCHA.git)**|
-|**2026-03-23**|**IGV-RRT: Prior-Real-Time Observation Fusion for Active Object Search in Changing Environments**|Unconfirmed|[2603.21887](http://arxiv.org/abs/2603.21887)|null|
-|**2026-03-23**|**Getting to the Point: Why Pointing Improves LVLMs**|Unconfirmed|[2603.21746](http://arxiv.org/abs/2603.21746)|null|
-|**2026-03-23**|**Rethinking Token Reduction for Large Vision-Language Models**|Unconfirmed|[2603.21701](http://arxiv.org/abs/2603.21701)|**[link](https://github.com/MArSha1147/MetaCompress)**|
-|**2026-03-23**|**Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection**|Unconfirmed|[2603.21511](http://arxiv.org/abs/2603.21511)|**[link](https://github.com/wistful-8029/BTP-3DAD}{https://github.com/wistful-8029/BTP-3DAD)**|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 59 / 129 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 59 / 129 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>

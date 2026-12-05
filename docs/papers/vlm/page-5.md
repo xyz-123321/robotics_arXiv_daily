@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 5 / 129 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 5 / 129 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**Learning to Think with Images Faithfully via Adaptive Data Selection**|Unconfirmed|[2611.26199](http://arxiv.org/abs/2611.26199)|null|
+|**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|Unconfirmed|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
+|**2026-11-19**|**RegionAgent: Two-Stage Preference Optimization for Regional Image Restoration**|Unconfirmed|[2611.26179](http://arxiv.org/abs/2611.26179)|null|
+|**2026-11-19**|**SpatialScout-V2: Can VLM Agents Actively Explore Real-World 3D Scenes and Localize Objects?**|Unconfirmed|[2611.26177](http://arxiv.org/abs/2611.26177)|null|
+|**2026-11-19**|**ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models**|Unconfirmed|[2611.26117](http://arxiv.org/abs/2611.26117)|null|
+|**2026-11-19**|**HiUni: Harmonizing Understanding and Generation in Shared Visual Space**|Unconfirmed|[2611.26107](http://arxiv.org/abs/2611.26107)|null|
+|**2026-11-19**|**SEOYUN: Refusal-Inducing Exam Documents for AI-Glasses Pipelines**|Unconfirmed|[2611.26033](http://arxiv.org/abs/2611.26033)|null|
+|**2026-11-19**|**Policy Improvement-Guided Replay for Continual Reinforcement Learning**|Unconfirmed|[2611.25989](http://arxiv.org/abs/2611.25989)|null|
+|**2026-11-19**|**SpatialMem: Building Quantitative Spatial Reasoning Agents with Hierarchical Memory**|Unconfirmed|[2611.25925](http://arxiv.org/abs/2611.25925)|null|
+|**2026-11-19**|**EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents**|Unconfirmed|[2611.25889](http://arxiv.org/abs/2611.25889)|null|
+|**2026-11-19**|**Generalist Meets Specialists: An Evolving Multimodal Agent with Persistent Tool Orchestration for Traffic Scenario Understanding**|Unconfirmed|[2611.25868](http://arxiv.org/abs/2611.25868)|null|
+|**2026-11-19**|**From Sequence to Space: Explicit Spatial Belief with Vision-Language Distillation for Active Geo-Localization**|Unconfirmed|[2611.25866](https://arxiv.org/abs/2611.25866)|null|
+|**2026-11-19**|**Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models**|Unconfirmed|[2611.25865](http://arxiv.org/abs/2611.25865)|null|
+|**2026-11-19**|**EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams**|Unconfirmed|[2611.25849](http://arxiv.org/abs/2611.25849)|**[link](https://github.com/egowitness/EgoWitness)**|
+|**2026-11-19**|**Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization**|Unconfirmed|[2611.25834](http://arxiv.org/abs/2611.25834)|null|
+|**2026-11-19**|**DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding**|Unconfirmed|[2611.25722](https://arxiv.org/abs/2611.25722)|**[link](https://github.com/liujia99/DACA)**|
+|**2026-11-19**|**A $^2$ -VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery**|Unconfirmed|[2611.25656](https://arxiv.org/abs/2611.25656)|null|
+|**2026-11-19**|**Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation**|Unconfirmed|[2611.25587](https://arxiv.org/abs/2611.25587)|**[link](https://github.com/phare111/chac)**|
+|**2026-11-19**|**Efficient Multimodal Agents for Auditing 3D Worlds**|Unconfirmed|[2611.25543](https://arxiv.org/abs/2611.25543)|null|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|Unconfirmed|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
+|**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Unconfirmed|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
+|**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|Unconfirmed|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
 |**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
 |**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Unconfirmed|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
 |**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-17**|**Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models**|Unconfirmed|[2611.23228](https://arxiv.org/abs/2611.23228)|null|
 |**2026-11-17**|**VLM-guided Grounding Expert for Generalised Referring Expression Comprehension**|Unconfirmed|[2611.22625](https://arxiv.org/abs/2611.22625)|null|
 |**2026-11-17**|**CueClash: Frontier Vision-Language Models Judge 3-D Relations Close to the Picture Plane**|Unconfirmed|[2611.22180](https://arxiv.org/abs/2611.22180)|null|
-|**2026-11-17**|**ReLAP: Latent Action Pretraining through Recurrent Video Prediction in JEPA Space**|Unconfirmed|[2611.22077](https://arxiv.org/abs/2611.22077)|null|
-|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|Unconfirmed|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
-|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Unconfirmed|[2611.21607](https://arxiv.org/abs/2611.21607)|null|
-|**2026-11-16**|**How VLMs Plan What's Next**|Unconfirmed|[2611.21600](http://arxiv.org/abs/2611.21600)|null|
-|**2026-11-16**|**Wildfire-SSR: Geolocation-Aware Multimodal Fusion for Structure-Level Wildfire Risk Assessment**|Unconfirmed|[2611.21563](http://arxiv.org/abs/2611.21563)|null|
-|**2026-11-16**|**BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents**|Unconfirmed|[2611.21553](http://arxiv.org/abs/2611.21553)|null|
-|**2026-11-16**|**Seen but Unsaid: Locating and Repairing Cross-Image Comparison in Vision-Language Models**|Unconfirmed|[2611.21539](http://arxiv.org/abs/2611.21539)|null|
-|**2026-11-16**|**[CLS] and [EOS] Tokens are not Enough for CLIP-based Class-Incremental Learning**|Unconfirmed|[2611.21440](http://arxiv.org/abs/2611.21440)|**[link](https://github.com/LAMDA-CL/PACE)**|
-|**2026-11-16**|**Syllable- and Word-Level Evaluation of Tibetan OCR**|Unconfirmed|[2611.21303](http://arxiv.org/abs/2611.21303)|null|
-|**2026-11-16**|**AnachroBench: Evaluating Historical Consistency in Large Vision-Language Models**|Unconfirmed|[2611.21292](http://arxiv.org/abs/2611.21292)|null|
-|**2026-11-16**|**ThinkWAM: Rethinking Latent Futures for Action Refinement**|Unconfirmed|[2611.21258](https://arxiv.org/abs/2611.21258)|**[link](https://thinkwam-project.github.io/)**|
-|**2026-11-16**|**How to Explain your Unexplainable Video Anomaly Detector**|Unconfirmed|[2611.21131](http://arxiv.org/abs/2611.21131)|null|
-|**2026-11-16**|**CivilBench: Benchmarking Vision-Language Models for Multimodal Information Integration in Civil Engineering**|Unconfirmed|[2611.21105](http://arxiv.org/abs/2611.21105)|null|
-|**2026-11-16**|**Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization**|Unconfirmed|[2611.21094](http://arxiv.org/abs/2611.21094)|null|
-|**2026-11-16**|**MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding**|Unconfirmed|[2611.20992](http://arxiv.org/abs/2611.20992)|null|
-|**2026-11-16**|**VASR: Vector-Aware Assembly Planning with Equivalent Structures and Repair-Cost Feedback**|Unconfirmed|[2611.20984](http://arxiv.org/abs/2611.20984)|null|
-|**2026-11-16**|**From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World**|Unconfirmed|[2611.20956](https://arxiv.org/abs/2611.20956)|null|
-|**2026-11-16**|**ReAccess: Look Once, Stay Focused with Efficient Test Time Memory**|Unconfirmed|[2611.20936](http://arxiv.org/abs/2611.20936)|**[link](https://ryu1ion.github.io/reaccess/)**|
-|**2026-11-16**|**SciWorldBench: Do Video World Models Really Understand Scientific Experiments?**|Unconfirmed|[2611.20899](http://arxiv.org/abs/2611.20899)|null|
-|**2026-11-16**|**Vision-Language Model-Based Phase-OTDR Event Classification**|Unconfirmed|[2611.20841](http://arxiv.org/abs/2611.20841)|**[link](https://github.com/miralab-ai/vlm-phase-otdr)**|
-|**2026-11-16**|**ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting**|Unconfirmed|[2611.20815](http://arxiv.org/abs/2611.20815)|null|
-|**2026-11-16**|**PhaseCLIP: Phase-Aware Frequency-Domain Adaptation of Vision-Language Models for Few-Shot Remote-Sensing Classification**|Unconfirmed|[2611.20787](http://arxiv.org/abs/2611.20787)|**[link](https://github.com/miralab-ai/PhaseCLIP)**|
-|**2026-11-16**|**EEGProbe: Do Vision-Language Models Really Understand EEG? A Benchmark for Signal-Grounded EEG Signals Evaluation**|Unconfirmed|[2611.20779](http://arxiv.org/abs/2611.20779)|null|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 5 / 129 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 5 / 129 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-04 09:02（北京时间）。
+最近成功抓取：2026-12-05 15:39（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6414 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-17**|**AstroVLM: Expert Multi-agent Collaborative Reasoning for Astronomical Imaging Quality Diagnosis**|Unconfirmed|[2604.16024](http://arxiv.org/abs/2604.16024)|null|
+|**2026-04-17**|**SENSE: Stereo OpEN Vocabulary SEmantic Segmentation**|Unconfirmed|[2604.15946](http://arxiv.org/abs/2604.15946)|null|
+|**2026-04-17**|**Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow**|Unconfirmed|[2604.15809](http://arxiv.org/abs/2604.15809)|**[link](https://cxliu0.github.io/AIF/)**|
+|**2026-04-17**|**Beyond a Single Frame: Multi-Frame Spatially Grounded Reasoning Across Volumetric MRI**|Unconfirmed|[2604.15808](http://arxiv.org/abs/2604.15808)|null|
+|**2026-04-17**|**TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models**|Unconfirmed|[2604.15756](http://arxiv.org/abs/2604.15756)|**[link](https://github.com/figec/TTL)**|
+|**2026-04-17**|**Concept-wise Attention for Fine-grained Concept Bottleneck Models**|Unconfirmed|[2604.15748](http://arxiv.org/abs/2604.15748)|null|
+|**2026-04-17**|**P3T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models**|Unconfirmed|[2604.15703](http://arxiv.org/abs/2604.15703)|**[link](https://github.com/gyjung975/P3T)**|
+|**2026-04-17**|**HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning**|Unconfirmed|[2604.15678](http://arxiv.org/abs/2604.15678)|**[link](https://github.com/EJLEE5826/HyCal-CIL)**|
+|**2026-04-17**|**HyperGVL: Benchmarking and Improving Large Vision-Language Models in Hypergraph Understanding and Reasoning**|Unconfirmed|[2604.15648](http://arxiv.org/abs/2604.15648)|null|
+|**2026-04-16**|**GIST: Multimodal Knowledge Extraction and Spatial Grounding via Intelligent Semantic Topology**|Unconfirmed|[2604.15495](http://arxiv.org/abs/2604.15495)|null|
+|**2026-04-16**|**ProtoTTA: Prototype-Guided Test-Time Adaptation**|Unconfirmed|[2604.15494](http://arxiv.org/abs/2604.15494)|**[link](https://github.com/DeepRCL/ProtoTTA)**|
+|**2026-04-16**|**Why Do Vision Language Models Struggle To Recognize Human Emotions?**|Unconfirmed|[2604.15280](http://arxiv.org/abs/2604.15280)|null|
+|**2026-04-16**|**RadAgent: A tool-using AI agent for stepwise interpretation of chest computed tomography**|Unconfirmed|[2604.15231](http://arxiv.org/abs/2604.15231)|null|
+|**2026-04-16**|**UrbanClipAtlas: A Visual Analytics Framework for Event and Scene Retrieval in Urban Videos**|Unconfirmed|[2604.15225](http://arxiv.org/abs/2604.15225)|null|
+|**2026-04-16**|**VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models**|Unconfirmed|[2604.15188](http://arxiv.org/abs/2604.15188)|null|
+|**2026-04-16**|**OpenMobile: Building Open Mobile Agents with Task and Trajectory Synthesis**|Unconfirmed|[2604.15093](http://arxiv.org/abs/2604.15093)|null|
+|**2026-04-16**|**Beyond Visual Cues: Semantic-Driven Token Filtering and Expert Routing for Anytime Person ReID**|Unconfirmed|[2604.15090](http://arxiv.org/abs/2604.15090)|null|
+|**2026-04-16**|**UniDoc-RL: Coarse-to-Fine Visual RAG with Hierarchical Actions and Dense Rewards**|Unconfirmed|[2604.14967](http://arxiv.org/abs/2604.14967)|null|
+|**2026-04-16**|**Dual-Axis Generative Reward Model Toward Semantic and Turn-taking Robustness in Interactive Spoken Dialogue Models**|Unconfirmed|[2604.14920](http://arxiv.org/abs/2604.14920)|null|
+|**2026-04-16**|**ADAPT: Benchmarking Commonsense Planning under Unspecified Affordance Constraints**|Unconfirmed|[2604.14902](http://arxiv.org/abs/2604.14902)|null|
+|**2026-04-16**|**Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models**|Unconfirmed|[2604.14888](http://arxiv.org/abs/2604.14888)|null|
+|**2026-04-16**|**MetaDent: Labeling Clinical Images for Vision-Language Models in Dentistry**|Unconfirmed|[2604.14866](http://arxiv.org/abs/2604.14866)|**[link](https://menxli.github.io/metadent)**|
+|**2026-04-16**|**Zero-Shot Retail Theft Detection via Orchestrated Vision Models: A Model-Agnostic, Cost-Effective Alternative to Trained Single-Model Systems**|Unconfirmed|[2604.14846](http://arxiv.org/abs/2604.14846)|**[link](https://github.com/xHaileab/Paza-AI)**|
 |**2026-04-16**|**Knowing When Not to Answer: Evaluating Abstention in Multimodal Reasoning Systems**|Unconfirmed|[2604.14799](http://arxiv.org/abs/2604.14799)|null|
 |**2026-04-16**|**AIM: Asymmetric Information Masking for Visual Question Answering Continual Learning**|Unconfirmed|[2604.14779](http://arxiv.org/abs/2604.14779)|null|
 |**2026-04-16**|**Rethinking Patient Education as Multi-turn Multi-modal Interaction**|Unconfirmed|[2604.14656](http://arxiv.org/abs/2604.14656)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-14**|**See&Say: Vision Language Guided Safe Zone Detection for Autonomous Package Delivery Drones**|Unconfirmed|[2604.13292](http://arxiv.org/abs/2604.13292)|null|
 |**2026-04-14**|**SemiFA: An Agentic Multi-Modal Framework for Autonomous Semiconductor Failure Analysis Report Generation**|Unconfirmed|[2604.13236](http://arxiv.org/abs/2604.13236)|**[link](https://huggingface.co/datasets/ShivamChand/SemiFA-930.)**|
 |**2026-04-14**|**SceneCritic: A Symbolic Evaluator for 3D Indoor Scene Synthesis**|Unconfirmed|[2604.13035](http://arxiv.org/abs/2604.13035)|**[link](https://lab-spell.github.io/SceneCritic/)**|
-|**2026-04-14**|**Representation geometry shapes task performance in vision-language modeling for CT enterography**|Unconfirmed|[2604.13021](http://arxiv.org/abs/2604.13021)|null|
-|**2026-04-14**|**GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts**|Unconfirmed|[2604.12978](http://arxiv.org/abs/2604.12978)|**[link](https://github.com/cisnlp/glotocr-bench)**|
-|**2026-04-14**|**Challenging Vision-Language Models with Physically Deployable Multimodal Semantic Lighting Attacks**|Unconfirmed|[2604.12833](http://arxiv.org/abs/2604.12833)|null|
-|**2026-04-14**|**VULCAN: Vision-Language-Model Enhanced Multi-Agent Cooperative Navigation for Indoor Fire-Disaster Response**|Unconfirmed|[2604.12831](http://arxiv.org/abs/2604.12831)|null|
-|**2026-04-14**|**Do VLMs Truly "Read" Candlesticks? A Multi-Scale Benchmark for Visual Stock Price Forecasting**|Unconfirmed|[2604.12659](http://arxiv.org/abs/2604.12659)|null|
-|**2026-04-14**|**PromptEcho: Annotation-Free Reward from Vision-Language Models for Text-to-Image Reinforcement Learning**|Unconfirmed|[2604.12652](http://arxiv.org/abs/2604.12652)|null|
-|**2026-04-14**|**Every Picture Tells a Dangerous Story: Memory-Augmented Multi-Agent Jailbreak Attacks on VLMs**|Unconfirmed|[2604.12616](http://arxiv.org/abs/2604.12616)|null|
-|**2026-04-14**|**Cross-Attentive Multiview Fusion of Vision-Language Embeddings**|Unconfirmed|[2604.12551](http://arxiv.org/abs/2604.12551)|null|
-|**2026-04-14**|**MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models**|Unconfirmed|[2604.12537](http://arxiv.org/abs/2604.12537)|null|
-|**2026-04-14**|**Dual-Modality Anchor-Guided Filtering for Test-time Prompt Tuning**|Unconfirmed|[2604.12403](http://arxiv.org/abs/2604.12403)|null|
-|**2026-04-14**|**Reading Between the Pixels: Linking Text-Image Embedding Alignment to Typographic Attack Success on Vision-Language Models**|Unconfirmed|[2604.12371](http://arxiv.org/abs/2604.12371)|null|
-|**2026-04-14**|**ReflectCAP: Detailed Image Captioning with Reflective Memory**|Unconfirmed|[2604.12357](http://arxiv.org/abs/2604.12357)|null|
-|**2026-04-14**|**WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents**|Unconfirmed|[2604.12284](http://arxiv.org/abs/2604.12284)|null|
-|**2026-04-13**|**Beyond Perception Errors: Semantic Fixation in Large Vision-Language Models**|Unconfirmed|[2604.12119](http://arxiv.org/abs/2604.12119)|null|
-|**2026-04-13**|**HTDC: Hesitation-Triggered Differential Calibration for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.12115](http://arxiv.org/abs/2604.12115)|null|
-|**2026-04-13**|**Benchmarking Deflection and Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.12033](http://arxiv.org/abs/2604.12033)|null|
-|**2026-04-13**|**TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment**|Unconfirmed|[2604.12012](http://arxiv.org/abs/2604.12012)|null|
-|**2026-04-13**|**INDOTABVQA: A Benchmark for Cross-Lingual Table Understanding in Bahasa Indonesia Documents**|Unconfirmed|[2604.11970](http://arxiv.org/abs/2604.11970)|null|
-|**2026-04-13**|**MedConcept: Unsupervised Concept Discovery for Interpretability in Medical VLMs**|Unconfirmed|[2604.11868](http://arxiv.org/abs/2604.11868)|null|
-|**2026-04-13**|**Collaborative Multi-Agent Scripts Generation for Enhancing Imperfect-Information Reasoning in Murder Mystery Games**|Unconfirmed|[2604.11741](http://arxiv.org/abs/2604.11741)|null|
-|**2026-04-13**|**VLMaterial: Vision-Language Model-Based Camera-Radar Fusion for Physics-Grounded Material Identification**|Unconfirmed|[2604.11671](http://arxiv.org/abs/2604.11671)|null|
-|**2026-04-13**|**CArtBench: Evaluating Vision-Language Models on Chinese Art Understanding, Interpretation, and Authenticity**|Unconfirmed|[2604.11632](http://arxiv.org/abs/2604.11632)|null|
-|**2026-04-13**|**Finetune Like You Pretrain: Boosting Zero-shot Adversarial Robustness in Vision-language Models**|Unconfirmed|[2604.11576](http://arxiv.org/abs/2604.11576)|**[link](https://github.com/Sxing2/AdvFLYP)**|
 
 </div>
 
-<p class="page-summary">共 6414 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6437 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
