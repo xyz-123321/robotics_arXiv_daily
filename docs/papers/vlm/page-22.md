@@ -35,7 +35,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|null|
+|**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|**[link](https://github.com/statjuns2/CS-CLIP)**|
 |**2026-09-08**|**3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints**|Unconfirmed|[2609.08224](http://arxiv.org/abs/2609.08224)|**[link](https://github.com/ziqin-h/3DWay)**|
 |**2026-09-08**|**Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment**|Unconfirmed|[2609.08188](http://arxiv.org/abs/2609.08188)|null|
 |**2026-09-08**|**Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation**|Unconfirmed|[2609.08164](http://arxiv.org/abs/2609.08164)|null|

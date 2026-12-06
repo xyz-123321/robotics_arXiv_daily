@@ -80,7 +80,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-04**|**UniEvo-RS: Omni-Prompt Unified Remote Sensing Segmentation with Representative Exemplar-Driven Prototype Evolution**|Unconfirmed|[2608.03911](http://arxiv.org/abs/2608.03911)|null|
 |**2026-08-04**|**CARE-X: Towards Clinically Useful Radiology VLMs with Auxiliary Supervision, Reward-Aligned Learning, and Tool-Augmented Measurement**|Unconfirmed|[2608.03890](http://arxiv.org/abs/2608.03890)|null|
 |**2026-08-04**|**MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization**|Unconfirmed|[2608.03885](http://arxiv.org/abs/2608.03885)|null|
-|**2026-08-04**|**BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models**|Unconfirmed|[2608.03884](http://arxiv.org/abs/2608.03884)|null|
+|**2026-08-04**|**BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models**|Unconfirmed|[2608.03884](http://arxiv.org/abs/2608.03884)|**[link](https://github.com/SadabShiper/BanglaWild)**|
 |**2026-08-04**|**Enhancing VLM Reward Models Through Structure-Aware Fine-Tuning**|Unconfirmed|[2608.03875](http://arxiv.org/abs/2608.03875)|null|
 |**2026-08-04**|**UHP Detection: LVLMs have their Unique Hallucination Pattern in the Consistency Space**|Unconfirmed|[2608.03817](http://arxiv.org/abs/2608.03817)|**[link](https://github.com/amirezzati/uhpdet)**|
 |**2026-08-04**|**Does Forgetting Transfer Across Modalities? A Real-World Benchmark for Cross-Modal Knowledge Unlearning Evaluation**|Unconfirmed|[2608.03791](http://arxiv.org/abs/2608.03791)|null|

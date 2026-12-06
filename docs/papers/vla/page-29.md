@@ -76,7 +76,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-08**|**CT-VAM: A Cerebello-Thalamic-Inspired Vision-Action Model for Efficient Visuomotor Control**|Unconfirmed|[2606.09572](http://arxiv.org/abs/2606.09572)|null|
 |**2026-06-08**|**Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer**|Unconfirmed|[2606.09416](http://arxiv.org/abs/2606.09416)|null|
 |**2026-06-08**|**TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation**|Unconfirmed|[2606.09337](http://arxiv.org/abs/2606.09337)|**[link](https://torl-vla.github.io/)**|
-|**2026-06-08**|**Back to the Familiar Future: Failure Recovery for VLA Policies via Pre-Imagined Milestone Selection**|Unconfirmed|[2606.09258](http://arxiv.org/abs/2606.09258)|null|
+|**2026-06-08**|**Back to the Familiar Future: Failure Recovery for VLA Policies via Pre-Imagined Milestone Selection**|Unconfirmed|[2606.09258](http://arxiv.org/abs/2606.09258)|**[link](https://syshin-snu.github.io/b2ff/)**|
 |**2026-06-08**|**MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation**|Unconfirmed|[2606.09215](http://arxiv.org/abs/2606.09215)|null|
 |**2026-06-08**|**Scaling by Diversified Experience for Vision-Language-Action Models**|Unconfirmed|[2606.09009](http://arxiv.org/abs/2606.09009)|null|
 |**2026-06-08**|**C $^3$ ache: Accelerating World Action Models with Cross Inference Chunk Cache**|Unconfirmed|[2606.08962](http://arxiv.org/abs/2606.08962)|null|

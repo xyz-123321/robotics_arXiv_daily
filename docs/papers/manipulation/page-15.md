@@ -35,7 +35,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-06**|**Fast Non-Parametric Heteroscedastic Imitation Learning With Geometric Priors**|Unconfirmed|[2610.08650](http://arxiv.org/abs/2610.08650)|null|
+|**2026-10-06**|**Fast Non-Parametric Heteroscedastic Imitation Learning With Geometric Priors**|Unconfirmed|[2610.08650](http://arxiv.org/abs/2610.08650)|**[link](https://youtu.be/LlB_s-fBlCQ)**|
 |**2026-10-06**|**RIWANav: Recursive World-Action Models with Self-Improvement for Urban Navigation**|Unconfirmed|[2610.08640](http://arxiv.org/abs/2610.08640)|null|
 |**2026-10-06**|**Towards Efficient Robotic Manipulation Models with Self-Recursive Pruning**|Unconfirmed|[2610.08555](http://arxiv.org/abs/2610.08555)|null|
 |**2026-10-06**|**WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses**|Unconfirmed|[2610.08526](http://arxiv.org/abs/2610.08526)|null|

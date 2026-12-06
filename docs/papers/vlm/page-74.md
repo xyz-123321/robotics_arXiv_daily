@@ -65,7 +65,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-29**|**On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression**|Unconfirmed|[2601.21531](http://arxiv.org/abs/2601.21531)|null|
 |**2026-01-29**|**IROS: A Dual-Process Architecture for Real-Time VLM-Based Indoor Navigation**|Unconfirmed|[2601.21506](http://arxiv.org/abs/2601.21506)|null|
 |**2026-01-29**|**DSCD-Nav: Dual-Stance Cooperative Debate for Object Navigation**|Unconfirmed|[2601.21409](http://arxiv.org/abs/2601.21409)|null|
-|**2026-01-29**|**GeoRC: A Benchmark for Geolocation Reasoning Chains**|Unconfirmed|[2601.21278](http://arxiv.org/abs/2601.21278)|null|
+|**2026-01-29**|**GeoRC: A Benchmark for Geolocation Reasoning Chains**|Unconfirmed|[2601.21278](http://arxiv.org/abs/2601.21278)|**[link](https://github.com/talrejamohit03/GeoRC.git)**|
 |**2026-01-29**|**Thinker: A vision-language foundation model for embodied intelligence**|Unconfirmed|[2601.21199](http://arxiv.org/abs/2601.21199)|null|
 |**2026-01-29**|**FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision-Language Models**|Unconfirmed|[2601.21187](http://arxiv.org/abs/2601.21187)|null|
 |**2026-01-28**|**Towards Mitigating Modality Bias in Vision-Language Models for Temporal Action Localization**|Unconfirmed|[2601.21078](http://arxiv.org/abs/2601.21078)|**[link](https://github.com/JiaqiLi404/ActionVLM)**|

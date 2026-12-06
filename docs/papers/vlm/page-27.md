@@ -57,7 +57,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-18**|**MemCatalyst: Amplifying Data Auditing on Vision-Language Models via Data Poisoning**|Unconfirmed|[2608.17722](http://arxiv.org/abs/2608.17722)|null|
 |**2026-08-19**|**OVIP-SG: Open-Vocabulary Instance-Preserving Scene Graphs for Mapping and Retrieval of Small, Fine-Grained Objects**|Unconfirmed|[2608.17633](http://arxiv.org/abs/2608.17633)|**[link](https://github.com/Agibot-Spatial-Intelligence/OVIP-SG)**|
 |**2026-08-18**|**GroupForward: Building Referable 3D Scenes via Instance-Grouped Feed-Forward Gaussian Splatting**|Unconfirmed|[2608.17535](http://arxiv.org/abs/2608.17535)|null|
-|**2026-08-18**|**SE-MoLoRA: Shared-Expert LoRA Adapters for Domain-Specific Photographic Assessment**|Unconfirmed|[2608.17514](http://arxiv.org/abs/2608.17514)|null|
+|**2026-08-18**|**SE-MoLoRA: Shared-Expert LoRA Adapters for Domain-Specific Photographic Assessment**|Unconfirmed|[2608.17514](http://arxiv.org/abs/2608.17514)|**[link](https://github.com/bikhanal/semolora)**|
 |**2026-08-18**|**Embodied-Navigator: Point, Think, Memorize, and Align for Efficient Navigation**|Unconfirmed|[2608.17512](http://arxiv.org/abs/2608.17512)|null|
 |**2026-08-18**|**EATR-Stereo: Embodiment-Aware Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control**|Unconfirmed|[2608.17453](http://arxiv.org/abs/2608.17453)|null|
 |**2026-08-18**|**Counterfactual Anatomy-guided Spatial-Temporal Decoding for Annotation-Free Hallucination Mitigation in Medical VLMs**|Unconfirmed|[2608.17427](http://arxiv.org/abs/2608.17427)|**[link](https://github.com/csyifan/CAST)**|

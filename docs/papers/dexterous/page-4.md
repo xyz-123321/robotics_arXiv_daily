@@ -79,7 +79,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-09**|**Human2Dex: Dexterous Robot Learning from Wrist-Centric Human Demonstrations**|Unconfirmed|[2610.13119](http://arxiv.org/abs/2610.13119)|**[link](https://human2dex.pages.dev/)**|
 |**2026-10-08**|**Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration**|Unconfirmed|[2610.12470](http://arxiv.org/abs/2610.12470)|**[link](https://dex-one2many.github.io/)**|
 |**2026-10-08**|**A Balanced Data Diet: Addressing the Exploration Bottleneck in Mega-Scale RL for Robot Control**|Unconfirmed|[2610.12465](http://arxiv.org/abs/2610.12465)|**[link](https://sgs-rl.github.io/)**|
-|**2026-10-08**|**Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation**|Unconfirmed|[2610.12440](http://arxiv.org/abs/2610.12440)|null|
+|**2026-10-08**|**Generative Neural Retargeting for Human-to-Robot Dexterous Manipulation**|Unconfirmed|[2610.12440](http://arxiv.org/abs/2610.12440)|**[link](https://yy-gx.github.io/GNR)**|
 |**2026-10-08**|**SkillWeave: Weaving Heterogeneous Demonstrations into Long-Horizon Manipulation Skills**|Unconfirmed|[2610.12046](http://arxiv.org/abs/2610.12046)|null|
 |**2026-10-08**|**OmniDex: Scaling Dexterous Hand Grasping to Diverse Cluttered Scenes**|Unconfirmed|[2610.11194](http://arxiv.org/abs/2610.11194)|null|
 |**2026-10-07**|**OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video**|Unconfirmed|[2610.10855](http://arxiv.org/abs/2610.10855)|**[link](https://hydrofoooil.github.io/OmniHOI/)**|

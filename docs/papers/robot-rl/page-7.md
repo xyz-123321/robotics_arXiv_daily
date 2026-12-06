@@ -61,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-07**|**BRACE: Belief-guided Residual Adaptive Control for Safe Navigation under Unknown Disturbances**|Unconfirmed|[2611.10938](https://arxiv.org/abs/2611.10938)|null|
 |**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|Unconfirmed|[2611.10872](https://arxiv.org/abs/2611.10872)|null|
 |**2026-11-07**|**Learning When to Think: Adaptive Internal Computation for Reinforcement Learning**|Unconfirmed|[2611.10822](https://arxiv.org/abs/2611.10822)|null|
-|**2026-11-07**|**ReSkill: Selective Self-Improvement for Robot Manipulation**|Unconfirmed|[2611.10510](https://arxiv.org/abs/2611.10510)|null|
+|**2026-11-07**|**ReSkill: Selective Self-Improvement for Robot Manipulation**|Unconfirmed|[2611.10510](https://arxiv.org/abs/2611.10510)|**[link](https://zainzh.github.io/ReSkill/)**|
 |**2026-11-07**|**Grip, Trace, Write: Force-Aware Imitation and Reinforcement Learning for High-DoF Robotic Handwriting**|Unconfirmed|[2611.10451](https://arxiv.org/abs/2611.10451)|null|
 |**2026-11-07**|**Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners**|Unconfirmed|[2611.10430](https://arxiv.org/abs/2611.10430)|null|
 |**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Unconfirmed|[2611.10410](https://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
