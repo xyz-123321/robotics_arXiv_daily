@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-05 15:39（北京时间）。
+最近成功抓取：2026-12-06 15:26（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -57,11 +57,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-22**|**FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.29195)</small>|[2611.29195](https://arxiv.org/abs/2611.29195)|null|
 |**2026-11-20**|**Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design**|Unconfirmed|[2611.27967](https://arxiv.org/abs/2611.27967)|null|
 |**2026-11-20**|**ROSWORLD: When Digital Task Competence Meets Physical Execution**|Unconfirmed|[2611.27467](https://arxiv.org/abs/2611.27467)|null|
-|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|Unconfirmed|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
+|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.27338)</small>|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
 |**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
-|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|Unconfirmed|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
-|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|Unconfirmed|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
-|**2026-11-19**|**TipDex-VTLA: Learning to Refine Actions with Visual Reliability and Tactile Feedback for Dexterous Manipulation**|Unconfirmed|[2611.25683](https://arxiv.org/abs/2611.25683)|null|
+|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|NVIDIA<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.26855)</small>|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
+|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|University of Arkansas<br>University of Stuttgart <small>[Source](https://arxiv.org/html/2611.26565)</small>|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
+|**2026-11-19**|**TipDex-VTLA: Learning to Refine Actions with Visual Reliability and Tactile Feedback for Dexterous Manipulation**|Wuhan University<br>Wuhan Huaweike Intelligent Technology Co <small>[Source](https://arxiv.org/html/2611.25683)</small>|[2611.25683](https://arxiv.org/abs/2611.25683)|null|
 |**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Unconfirmed|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
 |**2026-11-18**|**Render the Robot, Generate the World: One Video World Model Across Embodiments**|Unconfirmed|[2611.24925](https://arxiv.org/abs/2611.24925)|**[link](https://doppelwm.github.io/)**|
 |**2026-11-18**|**HandWorldBench: A Unified Benchmark for Hand-Centric World Models**|Unconfirmed|[2611.24731](https://arxiv.org/abs/2611.24731)|null|

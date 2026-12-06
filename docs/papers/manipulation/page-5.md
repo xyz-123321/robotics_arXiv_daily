@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-05 15:39（北京时间）。
+最近成功抓取：2026-12-06 15:26（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -77,14 +77,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-22**|**Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation**|Unconfirmed|[2611.29208](https://arxiv.org/abs/2611.29208)|null|
 |**2026-11-21**|**T-Tac: A Soft and Thin Active Thermal Tactile Sensor for Robotic In-Grasp Material Identification**|Unconfirmed|[2611.28939](https://arxiv.org/abs/2611.28939)|null|
 |**2026-11-21**|**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**|Shanghai Jiao Tong University<br>PrismaX Robotics <small>[Source](https://arxiv.org/html/2611.28867)</small>|[2611.28867](https://arxiv.org/abs/2611.28867)|null|
-|**2026-11-21**|**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**|Unconfirmed|[2611.28756](https://arxiv.org/abs/2611.28756)|**[link](https://ceteris11.github.io/PSC-Gen/)**|
+|**2026-11-21**|**PSC-Gen: Physical Sequence Conditioning for Video Generation via Agentic Visual Planning**|Seoul National University<br>Korea Advanced Institute of Science &amp; Technology <small>[Source](https://arxiv.org/html/2611.28756)</small>|[2611.28756](https://arxiv.org/abs/2611.28756)|**[link](https://ceteris11.github.io/PSC-Gen/)**|
 |**2026-11-21**|**Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts**|Unconfirmed|[2611.28732](https://arxiv.org/abs/2611.28732)|**[link](https://entangle-robotics.github.io/)**|
-|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Unconfirmed|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Northwestern Polytechnical University<br>Alibaba Cloud Computing <small>[Source](https://arxiv.org/html/2611.28551)</small>|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
 |**2026-11-20**|**Scalable Beckmann Maps Improve One-step Generation**|Unconfirmed|[2611.28286](https://arxiv.org/abs/2611.28286)|**[link](https://tullebulle.github.io/projects/sbm/)**|
-|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Unconfirmed|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
-|**2026-11-20**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Unconfirmed|[2611.27513](https://arxiv.org/abs/2611.27513)|null|
-|**2026-11-20**|**Ego2Ego: Generative Visual Perspective Taking Across Collaborators**|Unconfirmed|[2611.27459](https://arxiv.org/abs/2611.27459)|**[link](https://chuhan-jiao.github.io/ego2ego/)**|
-|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|Unconfirmed|[2611.27446](https://arxiv.org/abs/2611.27446)|**[link](https://deng-zian.github.io/GenPA-website/)**|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Zhejiang University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.27689)</small>|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Harbin Institute of Technology<br>Yunnan Minzu University <small>[Source](https://arxiv.org/html/2611.27513)</small>|[2611.27513](https://arxiv.org/abs/2611.27513)|null|
+|**2026-11-20**|**Ego2Ego: Generative Visual Perspective Taking Across Collaborators**|University of Stuttgart<br>Toyota <small>[Source](https://arxiv.org/html/2611.27459)</small>|[2611.27459](https://arxiv.org/abs/2611.27459)|**[link](https://chuhan-jiao.github.io/ego2ego/)**|
+|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|College of Computer Science and Artificial Intelligence<br>Fudan University <small>[Source](https://arxiv.org/html/2611.27446)</small>|[2611.27446](https://arxiv.org/abs/2611.27446)|**[link](https://deng-zian.github.io/GenPA-website/)**|
 
 </div>
 

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-05 15:39（北京时间）。
+最近成功抓取：2026-12-06 15:26（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -35,30 +35,30 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-11-20**|**ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation**|Unconfirmed|[2611.27305](https://arxiv.org/abs/2611.27305)|null|
-|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Unconfirmed|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
-|**2026-11-20**|**TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics**|Unconfirmed|[2611.27136](https://arxiv.org/abs/2611.27136)|**[link](https://purplehihi.github.io/TrajRealm/)**|
-|**2026-11-20**|**EgoSurgHands: An Egocentric 3D Hand Pose Dataset &amp; Benchmark for Open Surgery Training**|Unconfirmed|[2611.27101](https://arxiv.org/abs/2611.27101)|**[link](https://egosurghands.github.io)**|
-|**2026-11-20**|**ViewDreamer: A Robot World Model beyond Fixed Camera Setups**|Unconfirmed|[2611.26981](https://arxiv.org/abs/2611.26981)|**[link](https://matchlab-imperial.github.io/ViewDreamer/)**|
+|**2026-11-20**|**ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation**|University of Science and Technology of China<br>Sharpa Robotics <small>[Source](https://arxiv.org/html/2611.27305)</small>|[2611.27305](https://arxiv.org/abs/2611.27305)|null|
+|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Xiamen University<br>Chery NEXTAI Research Institute <small>[Source](https://arxiv.org/html/2611.27181)</small>|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|**2026-11-20**|**TrajRealm: A Large-Scale Point Tracking Dataset with Diverse Dynamics**|Fudan University<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.27136)</small>|[2611.27136](https://arxiv.org/abs/2611.27136)|**[link](https://purplehihi.github.io/TrajRealm/)**|
+|**2026-11-20**|**EgoSurgHands: An Egocentric 3D Hand Pose Dataset &amp; Benchmark for Open Surgery Training**|Beth Israel Deaconess Medical Center <small>[Source](https://arxiv.org/html/2611.27101)</small>|[2611.27101](https://arxiv.org/abs/2611.27101)|**[link](https://egosurghands.github.io)**|
+|**2026-11-20**|**ViewDreamer: A Robot World Model beyond Fixed Camera Setups**|Meta<br>AI <small>[Source](https://arxiv.org/html/2611.26981)</small>|[2611.26981](https://arxiv.org/abs/2611.26981)|**[link](https://matchlab-imperial.github.io/ViewDreamer/)**|
 |**2026-11-20**|**RoboPRO: A Perturbation-Resilient and Obstacle-Aware Benchmark for Robotic Manipulation**|Unconfirmed|[2611.26971](https://arxiv.org/abs/2611.26971)|**[link](https://robopro-bench.github.io/RoboPRO/)**|
-|**2026-11-20**|**RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics**|Unconfirmed|[2611.26969](https://arxiv.org/abs/2611.26969)|**[link](https://robodyna.github.io/robodyna/)**|
+|**2026-11-20**|**RoboDyna: A Benchmark for Evaluating Robotic Manipulation under Physically Grounded Dynamics**|Huawei Technologies<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.26969)</small>|[2611.26969](https://arxiv.org/abs/2611.26969)|**[link](https://robodyna.github.io/robodyna/)**|
 |**2026-11-20**|**RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning**|Unconfirmed|[2611.26916](https://arxiv.org/abs/2611.26916)|**[link](https://robocap10k.com)**|
-|**2026-11-19**|**FlowScope: 3D Scene Flow Pretraining Improves Surgical Robot Policies**|Unconfirmed|[2611.26865](https://arxiv.org/abs/2611.26865)|null|
-|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|Unconfirmed|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
+|**2026-11-19**|**FlowScope: 3D Scene Flow Pretraining Improves Surgical Robot Policies**|Vanderbilt University<br>Intuitive Surgical Inc <small>[Source](https://arxiv.org/html/2611.26865)</small>|[2611.26865](https://arxiv.org/abs/2611.26865)|null|
+|**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|NVIDIA<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.26855)</small>|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
 |**2026-11-19**|**TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos**|Unconfirmed|[2611.26764](https://arxiv.org/abs/2611.26764)|null|
-|**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|Unconfirmed|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
-|**2026-11-19**|**One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning**|Unconfirmed|[2611.26617](https://arxiv.org/abs/2611.26617)|**[link](https://github.com/showlab/O2LaF)**|
-|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|Unconfirmed|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
-|**2026-11-19**|**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**|Unconfirmed|[2611.26444](https://arxiv.org/abs/2611.26444)|null|
-|**2026-11-19**|**Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models**|Unconfirmed|[2611.26438](https://arxiv.org/abs/2611.26438)|null|
-|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|Unconfirmed|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
-|**2026-11-19**|**Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation**|Unconfirmed|[2611.26341](https://arxiv.org/abs/2611.26341)|null|
-|**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|Unconfirmed|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
+|**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|Peking University<br>Li Auto Inc <small>[Source](https://arxiv.org/html/2611.26745)</small>|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
+|**2026-11-19**|**One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning**|National University of Singapore<br>Tencent <small>[Source](https://arxiv.org/html/2611.26617)</small>|[2611.26617](https://arxiv.org/abs/2611.26617)|**[link](https://github.com/showlab/O2LaF)**|
+|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|University of Arkansas<br>University of Stuttgart <small>[Source](https://arxiv.org/html/2611.26565)</small>|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
+|**2026-11-19**|**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**|THU<br>CMU <small>[Source](https://arxiv.org/html/2611.26444)</small>|[2611.26444](https://arxiv.org/abs/2611.26444)|null|
+|**2026-11-19**|**Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models**|Tulane University<br>University of Turku <small>[Source](https://arxiv.org/html/2611.26438)</small>|[2611.26438](https://arxiv.org/abs/2611.26438)|null|
+|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|The University of Sydney<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.26376)</small>|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
+|**2026-11-19**|**Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation**|Wuhan University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.26341)</small>|[2611.26341](https://arxiv.org/abs/2611.26341)|null|
+|**2026-11-19**|**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**|Technische Universität Darmstadt<br>DFKI <small>[Source](https://arxiv.org/html/2611.26293)</small>|[2611.26293](https://arxiv.org/abs/2611.26293)|**[link](https://github.com/robfiras/loco-mujoco)**|
 |**2026-11-19**|**PhysVAM: Physics-oriented Future Value Action Model for Dynamic Object Manipulation**|Unconfirmed|[2611.26105](https://arxiv.org/abs/2611.26105)|**[link](https://metarobo.github.io/physvam.github.io/)**|
-|**2026-11-19**|**UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation**|Unconfirmed|[2611.26103](https://arxiv.org/abs/2611.26103)|null|
-|**2026-11-19**|**TwoPass: Draft-Guided Few-Step Video Prediction for Robotic Manipulation**|Unconfirmed|[2611.25553](https://arxiv.org/abs/2611.25553)|**[link](https://github.com/PlantPotatoOnMoon/TwoPass)**|
-|**2026-11-19**|**PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds**|Unconfirmed|[2611.25500](https://arxiv.org/abs/2611.25500)|null|
-|**2026-11-19**|**Demonstration-Free Skill Composition for Navigation and Manipulation**|Unconfirmed|[2611.25462](https://arxiv.org/abs/2611.25462)|**[link](https://madeleinenouri.github.io/acra-skill-composition)**|
+|**2026-11-19**|**UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation**|{HIVEaffiliationblock}\\affitem1The Hong Kong University of Science and Technology (Guangzhou)<br>Beijing Jiaotong University <small>[Source](https://arxiv.org/html/2611.26103)</small>|[2611.26103](https://arxiv.org/abs/2611.26103)|null|
+|**2026-11-19**|**TwoPass: Draft-Guided Few-Step Video Prediction for Robotic Manipulation**|Wenwu ZhuTsinghua University <small>[Source](https://arxiv.org/html/2611.25553)</small>|[2611.25553](https://arxiv.org/abs/2611.25553)|**[link](https://github.com/PlantPotatoOnMoon/TwoPass)**|
+|**2026-11-19**|**PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds**|University of British Columbia<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.25500)</small>|[2611.25500](https://arxiv.org/abs/2611.25500)|null|
+|**2026-11-19**|**Demonstration-Free Skill Composition for Navigation and Manipulation**|University of New South Wales <small>[Source](https://arxiv.org/html/2611.25462)</small>|[2611.25462](https://arxiv.org/abs/2611.25462)|**[link](https://madeleinenouri.github.io/acra-skill-composition)**|
 |**2026-11-18**|**Design and Evaluation of a Body-Machine Interface as an Alternative Control Paradigm for Pedal-based Sewing Machines**|Unconfirmed|[2611.25261](http://arxiv.org/abs/2611.25261)|null|
 |**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Unconfirmed|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
 |**2026-11-18**|**Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation**|Unconfirmed|[2611.24926](https://arxiv.org/abs/2611.24926)|**[link](https://research.nvidia.com/labs/gear/grana/)**|
