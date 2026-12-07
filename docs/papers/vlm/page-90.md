@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 90 / 130 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-91.html">91</a>
 <a href="./page-92.html">92</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-91.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-18**|**ARC Is a Vision Problem!**|Unconfirmed|[2511.14761](http://arxiv.org/abs/2511.14761)|**[link](https://github.com/lillian039/VARC)**|
+|**2025-11-18**|**UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in Reinforcement Learning**|Unconfirmed|[2511.14760](http://arxiv.org/abs/2511.14760)|null|
+|**2025-11-18**|**$π^{*}_{0.6}$ : a VLA That Learns From Experience**|Unconfirmed|[2511.14759](http://arxiv.org/abs/2511.14759)|null|
+|**2025-11-18**|**Vision Large Language Models Are Good Noise Handlers in Engagement Analysis**|Unconfirmed|[2511.14749](http://arxiv.org/abs/2511.14749)|null|
+|**2025-11-18**|**Measuring AI Progress in Drug Discovery: A Reproducible Leaderboard for the Tox21 Challenge**|Unconfirmed|[2511.14744](http://arxiv.org/abs/2511.14744)|null|
+|**2025-11-18**|**Attention via Synaptic Plasticity is All You Need: A Biologically Inspired Spiking Neuromorphic Transformer**|Unconfirmed|[2511.14691](http://arxiv.org/abs/2511.14691)|null|
+|**2025-11-18**|**NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards**|Unconfirmed|[2511.14659](http://arxiv.org/abs/2511.14659)|**[link](https://declare-lab.github.io/nora-1.5)**|
+|**2025-11-18**|**Enhancing Agentic Autonomous Scientific Discovery with Vision-Language Model Capabilities**|Unconfirmed|[2511.14631](http://arxiv.org/abs/2511.14631)|**[link](https://github.com/CMBAgents/cmbagent)**|
+|**2025-11-18**|**OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models**|Unconfirmed|[2511.14582](http://arxiv.org/abs/2511.14582)|**[link](https://github.com/KD-TAO/OmniZip)**|
+|**2025-11-18**|**Task Addition and Weight Disentanglement in Closed-Vocabulary Models**|Unconfirmed|[2511.14569](http://arxiv.org/abs/2511.14569)|null|
+|**2025-11-18**|**Agentic Video Intelligence: A Flexible Framework for Advanced Video Exploration and Understanding**|Unconfirmed|[2511.14446](http://arxiv.org/abs/2511.14446)|null|
+|**2025-11-18**|**Watchdogs and Oracles: Runtime Verification Meets Large Language Models for Autonomous Systems**|Unconfirmed|[2511.14435](http://arxiv.org/abs/2511.14435)|null|
+|**2025-11-18**|**O3SLM: Open Weight, Open Data, and Open Vocabulary Sketch-Language Model**|Unconfirmed|[2511.14368](http://arxiv.org/abs/2511.14368)|null|
+|**2025-11-18**|**ArchMap: Arch-Flattening and Knowledge-Guided Vision Language Model for Tooth Counting and Structured Dental Understanding**|Unconfirmed|[2511.14336](http://arxiv.org/abs/2511.14336)|null|
 |**2025-11-18**|**When Words Change the Model: Sensitivity of LLMs for Constraint Programming Modelling**|Unconfirmed|[2511.14334](http://arxiv.org/abs/2511.14334)|null|
 |**2025-11-18**|**Step by Step Network**|Unconfirmed|[2511.14329](http://arxiv.org/abs/2511.14329)|null|
 |**2025-11-18**|**Segmentwise Pruning in Audio-Language Models**|Unconfirmed|[2511.14293](http://arxiv.org/abs/2511.14293)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-14**|**BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2511.11421](http://arxiv.org/abs/2511.11421)|null|
 |**2025-11-14**|**Q-Doc: Benchmarking Document Image Quality Assessment Capabilities in Multi-modal Large Language Models**|Unconfirmed|[2511.11410](http://arxiv.org/abs/2511.11410)|**[link](https://github.com/cydxf/Q-Doc)**|
 |**2025-11-14**|**MicroVQA++: High-Quality Microscopy Reasoning Dataset with Weakly Supervised Graphs for Multimodal Large Language Model**|Unconfirmed|[2511.11407](http://arxiv.org/abs/2511.11407)|null|
-|**2025-11-14**|**DocSLM: A Small Vision-Language Model for Long Multimodal Document Understanding**|Unconfirmed|[2511.11313](http://arxiv.org/abs/2511.11313)|**[link](https://github.com/Tanveer81/DocSLM.git)**|
-|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|Unconfirmed|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
-|**2025-11-14**|**AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models**|Unconfirmed|[2511.11299](http://arxiv.org/abs/2511.11299)|**[link](https://github.com/HaokunChen245/AUVIC)**|
-|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
-|**2025-11-14**|**Discovering Meaningful Units with Visually Grounded Semantics from Image Captions**|Unconfirmed|[2511.11262](http://arxiv.org/abs/2511.11262)|null|
-|**2025-11-14**|**CountSteer: Steering Attention for Object Counting in Diffusion Models**|Unconfirmed|[2511.11253](http://arxiv.org/abs/2511.11253)|null|
-|**2025-11-13**|**Enhancing the Outcome Reward-based RL Training of MLLMs with Self-Consistency Sampling**|Unconfirmed|[2511.10648](http://arxiv.org/abs/2511.10648)|null|
-|**2025-11-13**|**Querying Labeled Time Series Data with Scenario Programs**|Unconfirmed|[2511.10627](http://arxiv.org/abs/2511.10627)|null|
-|**2025-11-13**|**Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals**|Unconfirmed|[2511.10615](http://arxiv.org/abs/2511.10615)|null|
-|**2025-11-13**|**Impact of Layer Norm on Memorization and Generalization in Transformers**|Unconfirmed|[2511.10566](http://arxiv.org/abs/2511.10566)|null|
-|**2025-11-13**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded**|Unconfirmed|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-offcial/)**|
-|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
-|**2025-11-13**|**LLM-YOLOMS: Large Language Model-based Semantic Interpretation and Fault Diagnosis for Wind Turbine Components**|Unconfirmed|[2511.10394](http://arxiv.org/abs/2511.10394)|null|
-|**2025-11-13**|**MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns**|Unconfirmed|[2511.10390](http://arxiv.org/abs/2511.10390)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 90 / 129 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 90 / 130 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-91.html">91</a>
 <a href="./page-92.html">92</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-91.html" rel="next">下一页</a>
 </nav>
 

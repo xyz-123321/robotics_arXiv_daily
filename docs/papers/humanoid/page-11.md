@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 11 / 19 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 11 / 19 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-05**|**Dynamic Whole-Body Dancing with Humanoid Robots -- A Model-Based Control Approach**|Unconfirmed|[2604.03999](http://arxiv.org/abs/2604.03999)|null|
+|**2026-04-03**|**A Rapid Instrument Exchange System for Humanoid Robots in Minimally Invasive Surgery**|Unconfirmed|[2604.02707](http://arxiv.org/abs/2604.02707)|null|
+|**2026-04-08**|**A Dynamic Toolkit for Transmission Characteristics of Precision Reducers with Explicit Contact Geometry**|Unconfirmed|[2604.02387](http://arxiv.org/abs/2604.02387)|null|
+|**2026-04-02**|**Realistic Lip Motion Generation Based on 3D Dynamic Viseme and Coarticulation Modeling for Human-Robot Interaction**|Unconfirmed|[2604.01756](http://arxiv.org/abs/2604.01756)|**[link](https://github.com/yuesheng21/Phoneme-to-Lip-14DOF)**|
+|**2026-04-01**|**BAT: Balancing Agility and Stability via Online Policy Switching for Long-Horizon Whole-Body Humanoid Control**|Unconfirmed|[2604.01064](http://arxiv.org/abs/2604.01064)|null|
+|**2026-04-01**|**Learning Humanoid Navigation from Human Data**|Unconfirmed|[2604.00416](http://arxiv.org/abs/2604.00416)|null|
+|**2026-03-31**|**DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors**|Unconfirmed|[2604.00202](http://arxiv.org/abs/2604.00202)|null|
+|**2026-03-31**|**Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey**|Unconfirmed|[2604.00061](http://arxiv.org/abs/2604.00061)|null|
 |**2026-03-31**|**DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA**|Unconfirmed|[2603.29844](http://arxiv.org/abs/2603.29844)|**[link](https://xpeng-robotics.github.io/dial)**|
 |**2026-03-30**|**DRIVE-Nav: Directional Reasoning, Inspection, and Verification for Efficient Open-Vocabulary Navigation**|Unconfirmed|[2603.28691](http://arxiv.org/abs/2603.28691)|**[link](https://coolmaoguo.github.io/drive-nav-page/)**|
 |**2026-03-30**|**Active Stereo-Camera Outperforms Multi-Sensor Setup in ACT Imitation Learning for Humanoid Manipulation**|Unconfirmed|[2603.28422](http://arxiv.org/abs/2603.28422)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-08**|**InterReal: A Unified Physics-Based Imitation Framework for Learning Human-Object Interaction Skills**|Unconfirmed|[2603.07516](http://arxiv.org/abs/2603.07516)|null|
 |**2026-03-06**|**HybridMimic: Hybrid RL-Centroidal Control for Humanoid Motion Mimicking**|Unconfirmed|[2603.06775](http://arxiv.org/abs/2603.06775)|null|
 |**2026-03-06**|**Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots**|Unconfirmed|[2603.06181](http://arxiv.org/abs/2603.06181)|null|
-|**2026-03-06**|**Moving Through Clutter: Scaling Data Collection and Benchmarking for 3D Scene-Aware Humanoid Locomotion via Virtual Reality**|Unconfirmed|[2603.05993](http://arxiv.org/abs/2603.05993)|null|
-|**2026-03-05**|**PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking**|Unconfirmed|[2603.05410](http://arxiv.org/abs/2603.05410)|null|
-|**2026-03-06**|**OmniDP: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception**|Unconfirmed|[2603.05355](http://arxiv.org/abs/2603.05355)|null|
-|**2026-03-04**|**HALyPO: Heterogeneous-Agent Lyapunov Policy Optimization for Human-Robot Collaboration**|Unconfirmed|[2603.03741](http://arxiv.org/abs/2603.03741)|**[link](https://HaoZhang-THU.github.io/HALO/)**|
-|**2026-03-03**|**CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots**|Unconfirmed|[2603.03067](http://arxiv.org/abs/2603.03067)|null|
-|**2026-03-01**|**Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control**|Unconfirmed|[2603.01294](http://arxiv.org/abs/2603.01294)|null|
-|**2026-03-01**|**Pro-HOI: Perceptive Root-guided Humanoid-Object Interaction**|Unconfirmed|[2603.01126](http://arxiv.org/abs/2603.01126)|null|
-|**2026-03-01**|**Minimalist Compliance Control**|Unconfirmed|[2603.00913](http://arxiv.org/abs/2603.00913)|**[link](https://minimalist-compliance-control.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 11 / 19 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 11 / 19 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

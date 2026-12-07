@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 54 / 85 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 54 / 85 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-30**|**GR-Dexter Technical Report**|Unconfirmed|[2512.24210](http://arxiv.org/abs/2512.24210)|null|
+|**2026-01-01**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|Unconfirmed|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
+|**2025-12-29**|**Robo-Dopamine: General Process Reward Modeling for High-Precision Robotic Manipulation**|Unconfirmed|[2512.23703](http://arxiv.org/abs/2512.23703)|null|
+|**2025-12-29**|**Interactive Robot Programming for Surface Finishing via Task-Centric Mixed Reality Interfaces**|Unconfirmed|[2512.23616](http://arxiv.org/abs/2512.23616)|null|
+|**2025-12-29**|**Act2Goal: From World Model To General Goal-conditioned Policy**|Unconfirmed|[2512.23541](http://arxiv.org/abs/2512.23541)|null|
+|**2025-12-29**|**Robust Deep Learning Control with Guaranteed Performance for Safe and Reliable Robotization in Heavy-Duty Machinery**|Unconfirmed|[2512.23505](http://arxiv.org/abs/2512.23505)|null|
+|**2025-12-29**|**Explainable Neural Inverse Kinematics for Obstacle-Aware Robotic Manipulation: A Comparative Analysis of IKNet Variants**|Unconfirmed|[2512.23312](http://arxiv.org/abs/2512.23312)|null|
+|**2025-12-30**|**SurgWorld: Learning Surgical Robot Policies from Videos via World Modeling**|Unconfirmed|[2512.23162](http://arxiv.org/abs/2512.23162)|null|
+|**2025-12-28**|**A Note on Hybrid Online Reinforcement and Imitation Learning for LLMs: Formulations and Algorithms**|Unconfirmed|[2512.23097](http://arxiv.org/abs/2512.23097)|null|
+|**2025-12-28**|**Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives**|Unconfirmed|[2512.22983](http://arxiv.org/abs/2512.22983)|null|
+|**2025-12-28**|**ByteLoom: Weaving Geometry-Consistent Human-Object Interactions through Progressive Curriculum Learning**|Unconfirmed|[2512.22854](http://arxiv.org/abs/2512.22854)|null|
+|**2025-12-28**|**TEACH: Temporal Variance-Driven Curriculum for Reinforcement Learning**|Unconfirmed|[2512.22824](http://arxiv.org/abs/2512.22824)|null|
 |**2025-12-27**|**ParaMaP: Parallel Mapping and Collision-free Motion Planning for Reactive Robot Manipulation**|Unconfirmed|[2512.22575](http://arxiv.org/abs/2512.22575)|null|
 |**2025-12-27**|**Clutter-Resistant Vision-Language-Action Models through Object-Centric and Geometry Grounding**|Unconfirmed|[2512.22519](http://arxiv.org/abs/2512.22519)|**[link](https://uark-aicv.github.io/OBEYED_VLA)**|
 |**2025-12-26**|**StereoVLA: Enhancing Vision-Language-Action Models with Stereo Vision**|Unconfirmed|[2512.21970](http://arxiv.org/abs/2512.21970)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-18**|**Lang2Manip: A Tool for LLM-Based Symbolic-to-Geometric Planning for Manipulation**|Unconfirmed|[2512.17062](http://arxiv.org/abs/2512.17062)|null|
 |**2025-12-18**|**Posterior Behavioral Cloning: Pretraining BC Policies for Efficient RL Finetuning**|Unconfirmed|[2512.16911](http://arxiv.org/abs/2512.16911)|null|
 |**2025-12-18**|**PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies**|Unconfirmed|[2512.16881](http://arxiv.org/abs/2512.16881)|**[link](https://polaris-evals.github.io/)**|
-|**2025-12-18**|**ReinforceGen: Hybrid Skill Policies with Automated Data Generation and Reinforcement Learning**|Unconfirmed|[2512.16861](http://arxiv.org/abs/2512.16861)|null|
-|**2025-12-18**|**OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction**|Unconfirmed|[2512.16842](http://arxiv.org/abs/2512.16842)|**[link](https://opentouch-tactile.github.io/)**|
-|**2025-12-18**|**GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation**|Unconfirmed|[2512.16811](http://arxiv.org/abs/2512.16811)|null|
-|**2025-12-18**|**VERM: Leveraging Foundation Models to Create a Virtual Eye for Efficient 3D Robotic Manipulation**|Unconfirmed|[2512.16724](http://arxiv.org/abs/2512.16724)|null|
-|**2025-12-18**|**Single-View Shape Completion for Robotic Grasping in Clutter**|Unconfirmed|[2512.16449](http://arxiv.org/abs/2512.16449)|null|
-|**2025-12-18**|**ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation**|Unconfirmed|[2512.16302](http://arxiv.org/abs/2512.16302)|null|
-|**2025-12-17**|**CoVAR: Co-generation of Video and Action for Robotic Manipulation via Multi-Modal Diffusion**|Unconfirmed|[2512.16023](http://arxiv.org/abs/2512.16023)|null|
-|**2025-12-17**|**Large Video Planner Enables Generalizable Robot Control**|Unconfirmed|[2512.15840](http://arxiv.org/abs/2512.15840)|null|
-|**2025-12-17**|**In Pursuit of Pixel Supervision for Visual Pre-training**|Unconfirmed|[2512.15715](http://arxiv.org/abs/2512.15715)|**[link](https://github.com/facebookresearch/pixio)**|
-|**2025-12-19**|**mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs**|Unconfirmed|[2512.15692](http://arxiv.org/abs/2512.15692)|null|
-|**2025-12-17**|**ISS Policy : Scalable Diffusion Policy with Implicit Scene Supervision**|Unconfirmed|[2512.15020](http://arxiv.org/abs/2512.15020)|null|
-|**2025-12-16**|**Imitation Learning for Multi-turn LM Agents via On-policy Expert Corrections**|Unconfirmed|[2512.14895](http://arxiv.org/abs/2512.14895)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 54 / 85 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 54 / 85 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

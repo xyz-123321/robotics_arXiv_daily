@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 19 / 19 页 · 显示 901–932 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 19 / 19 页 · 显示 901–940 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -30,6 +30,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-07**|**MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond**|Unconfirmed|[2504.05046](http://arxiv.org/abs/2504.05046)|null|
+|**2025-04-07**|**A High-Force Gripper with Embedded Multimodal Sensing for Powerful and Perception Driven Grasping**|Unconfirmed|[2504.04970](http://arxiv.org/abs/2504.04970)|null|
+|**2025-04-06**|**Public speech recognition transcripts as a configuring parameter**|Unconfirmed|[2504.04488](http://arxiv.org/abs/2504.04488)|null|
+|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
+|**2025-04-01**|**Extended Hybrid Zero Dynamics for Bipedal Walking of the Knee-less Robot SLIDER**|Unconfirmed|[2504.01165](http://arxiv.org/abs/2504.01165)|null|
+|**2025-04-11**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
+|**2025-03-30**|**Exploring GPT-4 for Robotic Agent Strategy with Real-Time State Feedback and a Reactive Behaviour Framework**|Unconfirmed|[2503.23601](http://arxiv.org/abs/2503.23601)|null|
+|**2025-03-28**|**Control of Humanoid Robots with Parallel Mechanisms using Kinematic Actuation Models**|Unconfirmed|[2503.22459](http://arxiv.org/abs/2503.22459)|null|
 |**2025-03-28**|**FLAM: Foundation Model-Based Body Stabilization for Humanoid Locomotion and Manipulation**|Unconfirmed|[2503.22249](http://arxiv.org/abs/2503.22249)|null|
 |**2025-03-27**|**OminiAdapt: Learning Cross-Task Invariance for Robust and Environment-Aware Robotic Manipulation**|Unconfirmed|[2503.21257](http://arxiv.org/abs/2503.21257)|null|
 |**2025-03-26**|**Anti Robot Speciesism**|Unconfirmed|[2503.20842](http://arxiv.org/abs/2503.20842)|null|
@@ -65,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 19 / 19 页 · 显示 901–932 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 19 / 19 页 · 显示 901–940 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

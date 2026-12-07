@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 123 / 129 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 123 / 130 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-19**|**From Local Details to Global Context: Advancing Vision-Language Models with Attention-Based Selection**|Unconfirmed|[2505.13233](http://arxiv.org/abs/2505.13233)|**[link](https://github.com/bit-da/abs)**|
+|**2025-05-19**|**ViPlan: A Benchmark for Visual Planning with Symbolic Predicates and Vision-Language Models**|Unconfirmed|[2505.13180](http://arxiv.org/abs/2505.13180)|**[link](https://github.com/merlerm/viplan)**|
+|**2025-05-19**|**Hearing from Silence: Reasoning Audio Descriptions from Silent Videos via Vision-Language Model**|Unconfirmed|[2505.13062](http://arxiv.org/abs/2505.13062)|null|
+|**2025-05-20**|**3D Visual Illusion Depth Estimation**|Unconfirmed|[2505.13061](http://arxiv.org/abs/2505.13061)|**[link](https://github.com/yaochengtang/3d-visual-illusion-depth-estimation)**|
+|**2025-05-19**|**MindOmni: Unleashing Reasoning Generation in Vision Language Models with RGPO**|Unconfirmed|[2505.13031](http://arxiv.org/abs/2505.13031)|**[link](https://github.com/easonxiao-888/mindomni)**|
+|**2025-05-19**|**Uniformity First: Uniformity-aware Test-time Adaptation of Vision-language Models against Image Corruption**|Unconfirmed|[2505.12912](http://arxiv.org/abs/2505.12912)|**[link](https://github.com/kzkadc/uninfo)**|
+|**2025-05-19**|**TinyAlign: Boosting Lightweight Vision-Language Models by Mitigating Modal Alignment Bottlenecks**|Unconfirmed|[2505.12884](http://arxiv.org/abs/2505.12884)|null|
+|**2025-05-19**|**FlightGPT: Towards Generalizable and Interpretable UAV Vision-and-Language Navigation with Vision-Language Models**|Unconfirmed|[2505.12835](http://arxiv.org/abs/2505.12835)|null|
+|**2025-05-19**|**VLC Fusion: Vision-Language Conditioned Sensor Fusion for Robust Object Detection**|Unconfirmed|[2505.12715](http://arxiv.org/abs/2505.12715)|null|
+|**2025-05-19**|**Predicting Reaction Time to Comprehend Scenes with Foveated Scene Understanding Maps**|Unconfirmed|[2505.12660](http://arxiv.org/abs/2505.12660)|null|
+|**2025-05-19**|**AutoMat: Enabling Automated Crystal Structure Reconstruction from Microscopy via Agentic Tool Use**|Unconfirmed|[2505.12650](http://arxiv.org/abs/2505.12650)|**[link](https://github.com/yyt-2378/automat)**|
+|**2025-05-19**|**Use as Many Surrogates as You Want: Selective Ensemble Attack to Unleash Transferability without Sacrificing Resource Efficiency**|Unconfirmed|[2505.12644](http://arxiv.org/abs/2505.12644)|null|
+|**2025-05-19**|**Scalable Video-to-Dataset Generation for Cross-Platform Mobile Agents**|Unconfirmed|[2505.12632](http://arxiv.org/abs/2505.12632)|null|
+|**2025-05-16**|**Patho-R1: A Multimodal Reinforcement Learning-Based Pathology Expert Reasoner**|Unconfirmed|[2505.11404](http://arxiv.org/abs/2505.11404)|**[link](https://github.com/Wenchuan-Zhang/Patho-R1)**|
 |**2025-05-16**|**Search-TTA: A Multimodal Test-Time Adaptation Framework for Visual Search in the Wild**|Unconfirmed|[2505.11350](http://arxiv.org/abs/2505.11350)|**[link](https://search-tta.github.io/)**|
 |**2025-05-16**|**Temporally-Grounded Language Generation: A Benchmark for Real-Time Vision-Language Models**|Unconfirmed|[2505.11326](http://arxiv.org/abs/2505.11326)|**[link](https://github.com/yukw777/tglg)**|
 |**2025-05-16**|**Sample Efficient Reinforcement Learning via Large Vision Language Model Distillation**|Unconfirmed|[2505.11221](http://arxiv.org/abs/2505.11221)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-13**|**Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?**|Unconfirmed|[2505.08468](http://arxiv.org/abs/2505.08468)|**[link](https://github.com/tahmedge/chart_lvlm_judge)**|
 |**2025-05-13**|**MA-ROESL: Motion-aware Rapid Reward Optimization for Efficient Robot Skill Learning from Single Videos**|Unconfirmed|[2505.08367](http://arxiv.org/abs/2505.08367)|null|
 |**2025-05-13**|**Removing Watermarks with Partial Regeneration using Semantic Information**|Unconfirmed|[2505.08234](http://arxiv.org/abs/2505.08234)|**[link](https://github.com/krtit/semanticregen)**|
-|**2025-05-13**|**CLTP: Contrastive Language-Tactile Pre-training for 3D Contact Geometry Understanding**|Unconfirmed|[2505.08194](http://arxiv.org/abs/2505.08194)|null|
-|**2025-05-13**|**DSADF: Thinking Fast and Slow for Decision Making**|Unconfirmed|[2505.08189](http://arxiv.org/abs/2505.08189)|null|
-|**2025-05-12**|**Imagine, Verify, Execute: Memory-Guided Agentic Exploration with Vision-Language Models**|Unconfirmed|[2505.07815](http://arxiv.org/abs/2505.07815)|**[link](https://ive-robot.github.io/)**|
-|**2025-05-12**|**Reproducibility, Replicability, and Insights into Visual Document Retrieval with Late Interaction**|Unconfirmed|[2505.07730](http://arxiv.org/abs/2505.07730)|null|
-|**2025-05-12**|**Through the Looking Glass: Common Sense Consistency Evaluation of Weird Images**|Unconfirmed|[2505.07704](http://arxiv.org/abs/2505.07704)|null|
-|**2025-05-12**|**Beyond CLIP Generalization: Against Forward&Backward Forgetting Adapter for Continual Learning of Vision-Language Models**|Unconfirmed|[2505.07690](http://arxiv.org/abs/2505.07690)|null|
-|**2025-05-12**|**Simple Semi-supervised Knowledge Distillation from Vision-Language Models via $\mathbf{\texttt{D}}$ual-$\mathbf{\texttt{H}}$ead $\mathbf{\texttt{O}}$ ptimization**|Unconfirmed|[2505.07675](http://arxiv.org/abs/2505.07675)|**[link](https://github.com/erjui/DHO)**|
-|**2025-05-12**|**Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning**|Unconfirmed|[2505.07538](http://arxiv.org/abs/2505.07538)|null|
-|**2025-05-12**|**AI-Enabled Accurate Non-Invasive Assessment of Pulmonary Hypertension Progression via Multi-Modal Echocardiography**|Unconfirmed|[2505.07347](http://arxiv.org/abs/2505.07347)|null|
-|**2025-05-12**|**Skywork-VL Reward: An Effective Reward Model for Multimodal Understanding and Reasoning**|Unconfirmed|[2505.07263](http://arxiv.org/abs/2505.07263)|null|
-|**2025-05-12**|**Incomplete In-context Learning**|Unconfirmed|[2505.07251](http://arxiv.org/abs/2505.07251)|null|
-|**2025-05-12**|**UAV-CodeAgents: Scalable UAV Mission Planning via Multi-Agent ReAct and Vision-Language Reasoning**|Unconfirmed|[2505.07236](http://arxiv.org/abs/2505.07236)|null|
-|**2025-05-12**|**Language-Driven Dual Style Mixing for Single-Domain Generalized Object Detection**|Unconfirmed|[2505.07219](http://arxiv.org/abs/2505.07219)|**[link](https://github.com/qinhongda8/ldds)**|
-|**2025-05-12**|**Internet of Agents: Fundamentals, Applications, and Challenges**|Unconfirmed|[2505.07176](http://arxiv.org/abs/2505.07176)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 123 / 129 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 123 / 130 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 

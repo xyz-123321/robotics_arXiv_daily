@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 97 / 129 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-98.html">98</a>
 <a href="./page-99.html">99</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-98.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-13**|**COCO-Tree: Compositional Hierarchical Concept Trees for Enhanced Reasoning in Vision Language Models**|Unconfirmed|[2510.11012](http://arxiv.org/abs/2510.11012)|null|
+|**2025-10-13**|**Catch-Only-One: Non-Transferable Examples for Model-Specific Authorization**|Unconfirmed|[2510.10982](http://arxiv.org/abs/2510.10982)|null|
+|**2025-10-13**|**Chart-RVR: Reinforcement Learning with Verifiable Rewards for Explainable Chart Reasoning**|Unconfirmed|[2510.10973](http://arxiv.org/abs/2510.10973)|null|
+|**2025-10-13**|**IUT-Plug: A Plug-in tool for Interleaved Image-Text Generation**|Unconfirmed|[2510.10969](http://arxiv.org/abs/2510.10969)|null|
+|**2025-10-13**|**MC#: Mixture Compressor for Mixture-of-Experts Large Models**|Unconfirmed|[2510.10962](http://arxiv.org/abs/2510.10962)|null|
+|**2025-10-13**|**FG-CLIP 2: A Bilingual Fine-grained Vision-Language Alignment Model**|Unconfirmed|[2510.10921](http://arxiv.org/abs/2510.10921)|null|
+|**2025-10-13**|**Topological Alignment of Shared Vision-Language Embedding Space**|Unconfirmed|[2510.10889](http://arxiv.org/abs/2510.10889)|**[link](https://github.com/junwon0/ToMCLIP.git)**|
+|**2025-10-10**|**StreamingVLM: Real-Time Understanding for Infinite Video Streams**|Unconfirmed|[2510.09608](http://arxiv.org/abs/2510.09608)|**[link](https://github.com/mit-han-lab/streaming-vlm)**|
+|**2025-10-10**|**VITA-VLA: Efficiently Teaching Vision-Language Models to Act via Action Expert Distillation**|Unconfirmed|[2510.09607](http://arxiv.org/abs/2510.09607)|**[link](https://ltbai.github.io/VITA-VLA/)**|
+|**2025-10-10**|**Vision Language Models: A Survey of 26K Papers**|Unconfirmed|[2510.09586](http://arxiv.org/abs/2510.09586)|null|
+|**2025-10-10**|**D-TPT: Dimensional Entropy Maximization for Calibrating Test-Time Prompt Tuning in Vision-Language Models**|Unconfirmed|[2510.09473](http://arxiv.org/abs/2510.09473)|null|
+|**2025-10-10**|**Boosting Multi-modal Keyphrase Prediction with Dynamic Chain-of-Thought in Vision-Language Models**|Unconfirmed|[2510.09358](http://arxiv.org/abs/2510.09358)|**[link](https://github.com/bytedance/DynamicCoT)**|
+|**2025-10-10**|**Spotlight on Token Perception for Multimodal Reinforcement Learning**|Unconfirmed|[2510.09285](http://arxiv.org/abs/2510.09285)|**[link](https://github.com/huaixuheqing/VPPO-RL)**|
+|**2025-10-10**|**Hallucination Filtering in Radiology Vision-Language Models Using Discrete Semantic Entropy**|Unconfirmed|[2510.09256](http://arxiv.org/abs/2510.09256)|**[link](https://github.com/TruhnLab/VisionSemanticEntropy)**|
 |**2025-10-10**|**Zero-shot image privacy classification with Vision-Language Models**|Unconfirmed|[2510.09253](http://arxiv.org/abs/2510.09253)|null|
 |**2025-10-10**|**Clear Roads, Clear Vision: Advancements in Multi-Weather Restoration for Smart Transportation**|Unconfirmed|[2510.09228](http://arxiv.org/abs/2510.09228)|**[link](https://github.com/ChaudharyUPES/A-comprehensive-review-on-Multi-weather-restoration)**|
 |**2025-10-10**|**MCMC: Bridging Rendering, Optimization and Generative AI**|Unconfirmed|[2510.09078](http://arxiv.org/abs/2510.09078)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-08**|**Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration**|Unconfirmed|[2510.07035](http://arxiv.org/abs/2510.07035)|**[link](https://github.com/tewiSong/FlexMol)**|
 |**2025-10-08**|**Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness**|Unconfirmed|[2510.06790](http://arxiv.org/abs/2510.06790)|null|
 |**2025-10-08**|**TTRV: Test-Time Reinforcement Learning for Vision Language Models**|Unconfirmed|[2510.06783](http://arxiv.org/abs/2510.06783)|null|
-|**2025-10-08**|**ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory**|Unconfirmed|[2510.06664](http://arxiv.org/abs/2510.06664)|null|
-|**2025-10-08**|**VUGEN: Visual Understanding priors for GENeration**|Unconfirmed|[2510.06529](http://arxiv.org/abs/2510.06529)|null|
-|**2025-10-07**|**ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations**|Unconfirmed|[2510.06292](http://arxiv.org/abs/2510.06292)|null|
-|**2025-10-06**|**Surgeons Are Indian Males and Speech Therapists Are White Females: Auditing Biases in Vision-Language Models for Healthcare Professionals**|Unconfirmed|[2510.06280](http://arxiv.org/abs/2510.06280)|null|
-|**2025-10-07**|**Reasoning under Vision: Understanding Visual-Spatial Cognition in Vision-Language Models for CAPTCHA**|Unconfirmed|[2510.06067](http://arxiv.org/abs/2510.06067)|null|
-|**2025-10-07**|**Medical Vision Language Models as Policies for Robotic Surgery**|Unconfirmed|[2510.06064](http://arxiv.org/abs/2510.06064)|null|
-|**2025-10-07**|**Data Factory with Minimal Human Effort Using VLMs**|Unconfirmed|[2510.05722](http://arxiv.org/abs/2510.05722)|null|
-|**2025-10-07**|**Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM**|Unconfirmed|[2510.05544](http://arxiv.org/abs/2510.05544)|null|
-|**2025-10-06**|**Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization**|Unconfirmed|[2510.05038](http://arxiv.org/abs/2510.05038)|**[link](https://github.com/IBM/test-time-hybrid-retrieval)**|
-|**2025-10-06**|**Efficient Navigation in Unknown Indoor Environments with Vision-Language Models**|Unconfirmed|[2510.04991](http://arxiv.org/abs/2510.04991)|null|
-|**2025-10-06**|**ViTs: Teaching Machines to See Time Series Anomalies Like Human Experts**|Unconfirmed|[2510.04710](http://arxiv.org/abs/2510.04710)|null|
-|**2025-10-06**|**Conditional Representation Learning for Customized Tasks**|Unconfirmed|[2510.04564](http://arxiv.org/abs/2510.04564)|**[link](https://github.com/XLearning-SCU/2025-NeurIPS-CRL)**|
-|**2025-10-06**|**VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery**|Unconfirmed|[2510.04479](http://arxiv.org/abs/2510.04479)|**[link](https://github.com/AIGeeksGroup/VaseVQA-3D)**|
-|**2025-10-06**|**MedCLM: Learning to Localize and Reason via a CoT-Curriculum in Medical Vision-Language Models**|Unconfirmed|[2510.04477](http://arxiv.org/abs/2510.04477)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 97 / 129 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-98.html">98</a>
 <a href="./page-99.html">99</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-98.html" rel="next">下一页</a>
 </nav>
 

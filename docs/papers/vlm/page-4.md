@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 4 / 129 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 4 / 130 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -26,7 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +34,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**LookAnything: A Foundation Model for Holistic Gaze Following**|Unconfirmed|[2611.32351](https://arxiv.org/abs/2611.32351)|null|
+|**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|Unconfirmed|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
+|**2026-11-24**|**VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation**|Unconfirmed|[2611.32245](https://arxiv.org/abs/2611.32245)|null|
+|**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|Australian National University<br>CSIRO <small>[Source](https://arxiv.org/html/2611.32206)</small>|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
+|**2026-11-24**|**RoboProbe: Benchmarking Physical Plausibility of Robot World Models**|Unconfirmed|[2611.32152](https://arxiv.org/abs/2611.32152)|null|
+|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Chunhua ShenZhejiang University <small>[Source](https://arxiv.org/html/2611.32016)</small>|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
+|**2026-11-24**|**DUALingo: A Dual-Hand Instruction-Guided Dataset for Affordance Grounding on 3D Objects**|University of Waterloo<br>National Yang Ming Chiao Tung University <small>[Source](https://arxiv.org/html/2611.31919)</small>|[2611.31919](https://arxiv.org/abs/2611.31919)|**[link](https://nycu-pair-labs.github.io/DUALingo/)**|
+|**2026-11-23**|**Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.31452)</small>|[2611.31452](https://arxiv.org/abs/2611.31452)|null|
+|**2026-11-23**|**Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory**|University of Pennsylvania<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.31239)</small>|[2611.31239](http://arxiv.org/abs/2611.31239)|**[link](http://research.nvidia.com/labs/sil/projects/lyris)**|
+|**2026-11-23**|**Let Vision-Language Models Generate Images through Their Representations**|Korea Advanced Institute of Science and Technology <small>[Source](https://arxiv.org/html/2611.31237)</small>|[2611.31237](http://arxiv.org/abs/2611.31237)|**[link](https://thejb.ai/integral)**|
+|**2026-11-23**|**Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning**|Mohamed bin Zayed University of Artificial Intelligence<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.31215)</small>|[2611.31215](http://arxiv.org/abs/2611.31215)|null|
+|**2026-11-23**|**EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation**|Unconfirmed|[2611.31173](https://arxiv.org/abs/2611.31173)|null|
+|**2026-11-23**|**FATCAT: Fault Injection Attacks Targeting Chip-level Alignment**|Radboud University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.31129)</small>|[2611.31129](https://arxiv.org/abs/2611.31129)|null|
+|**2026-11-23**|**SurgeCount: A Protocol-Guided Composition Harness for Bimanual Surgical Sponge Counting**|Unconfirmed|[2611.31037](https://arxiv.org/abs/2611.31037)|null|
 |**2026-11-23**|**Parsing Visual Latents for Multimodal Spatial Reasoning**|Harvard University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2611.31021)</small>|[2611.31021](https://arxiv.org/abs/2611.31021)|**[link](https://github.com/Harvard-AI-and-Robotics-Lab/LatentParse)**|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.30989)</small>|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
 |**2026-11-23**|**MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.30983)</small>|[2611.30983](http://arxiv.org/abs/2611.30983)|**[link](https://github.com/yitong-qiao/MedUIGym)**|
@@ -70,24 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Zhejiang University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.27689)</small>|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
 |**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|Zhiyuan College<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.27639)</small>|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
 |**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
-|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Tongji University<br>Peking University <small>[Source](https://arxiv.org/html/2611.27187)</small>|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
-|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|University of Massachusetts at Amherst<br>University of Minnesota - Twin Cities <small>[Source](https://arxiv.org/html/2611.27182)</small>|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
-|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
-|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
-|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|University of Pittsburgh<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2611.26902)</small>|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
-|**2026-11-19**|**TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?**|Meta Reality Labs<br>Yale University <small>[Source](https://arxiv.org/html/2611.26883)</small>|[2611.26883](https://arxiv.org/abs/2611.26883)|null|
-|**2026-11-19**|**3D Open-Vocabulary Detection via Visual Alignment and Generative Captions**|Unconfirmed|[2611.26842](https://arxiv.org/abs/2611.26842)|null|
-|**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|Peking University<br>Li Auto Inc <small>[Source](https://arxiv.org/html/2611.26745)</small>|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
-|**2026-11-19**|**Probing the "Conscious" Mind: Selective Access and Global Workspace in Vision-Language Models**|Unconfirmed|[2611.26590](http://arxiv.org/abs/2611.26590)|null|
-|**2026-11-19**|**ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents**|Unconfirmed|[2611.26519](https://arxiv.org/abs/2611.26519)|null|
-|**2026-11-19**|**ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain**|Unconfirmed|[2611.26414](http://arxiv.org/abs/2611.26414)|null|
-|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|The University of Sydney<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.26376)</small>|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
-|**2026-11-19**|**ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning**|Unconfirmed|[2611.26318](http://arxiv.org/abs/2611.26318)|null|
-|**2026-11-19**|**SKILL.PNG: Learning Agent Skills in Pixel Space**|Hasso Plattner Institute<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.26296)</small>|[2611.26296](http://arxiv.org/abs/2611.26296)|**[link](https://github.com/omseeth/skill.png)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 4 / 129 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 4 / 130 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -98,7 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 

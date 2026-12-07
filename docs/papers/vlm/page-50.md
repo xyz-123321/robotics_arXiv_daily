@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-51.html">51</a>
 <a href="./page-52.html">52</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-51.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-27**|**World-R1: Reinforcing 3D Constraints for Text-to-Video Generation**|Unconfirmed|[2604.24764](http://arxiv.org/abs/2604.24764)|**[link](https://aka.ms/world-r1)**|
+|**2026-04-27**|**Majorization-Guided Test-Time Adaptation for Vision-Language Models under Modality-Specific Shift**|Unconfirmed|[2604.24602](http://arxiv.org/abs/2604.24602)|null|
+|**2026-04-27**|**A systematic evaluation of vision-language models for observational astronomical reasoning tasks**|Unconfirmed|[2604.24589](http://arxiv.org/abs/2604.24589)|null|
+|**2026-04-27**|**Improving Vision-language Models with Perception-centric Process Reward Models**|Unconfirmed|[2604.24583](http://arxiv.org/abs/2604.24583)|**[link](https://github.com/RUCAIBox/Perceval)**|
+|**2026-04-27**|**Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data**|Unconfirmed|[2604.24479](http://arxiv.org/abs/2604.24479)|null|
+|**2026-04-27**|**PhysNote: Self-Knowledge Notes for Evolvable Physical Reasoning in Vision-Language Model**|Unconfirmed|[2604.24443](http://arxiv.org/abs/2604.24443)|null|
+|**2026-04-27**|**AutoGUI-v2: A Comprehensive Multi-Modal GUI Functionality Understanding Benchmark**|Unconfirmed|[2604.24441](http://arxiv.org/abs/2604.24441)|null|
+|**2026-04-27**|**Global Context or Local Detail? Adaptive Visual Grounding for Hallucination Mitigation**|Unconfirmed|[2604.24396](http://arxiv.org/abs/2604.24396)|null|
+|**2026-04-27**|**Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs**|Unconfirmed|[2604.24395](http://arxiv.org/abs/2604.24395)|null|
+|**2026-04-27**|**Structural Pruning of Large Vision Language Models: A Comprehensive Study on Pruning Dynamics, Recovery, and Data Efficiency**|Unconfirmed|[2604.24380](http://arxiv.org/abs/2604.24380)|**[link](https://github.com/YiranHuangIrene/VLMCompression.git)**|
+|**2026-04-27**|**SycoPhantasy: Quantifying Sycophancy and Hallucination in Small Open Weight VLMs for Vision-Language Scoring of Fantasy Characters**|Unconfirmed|[2604.24346](http://arxiv.org/abs/2604.24346)|null|
+|**2026-04-27**|**See Further, Think Deeper: Advancing VLM's Reasoning Ability with Low-level Visual Cues and Reflection**|Unconfirmed|[2604.24339](http://arxiv.org/abs/2604.24339)|null|
+|**2026-04-27**|**ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning**|Unconfirmed|[2604.24300](http://arxiv.org/abs/2604.24300)|**[link](https://3dlg-hcvc.github.io/revsi/)**|
+|**2026-04-27**|**$M^2$ -VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills**|Unconfirmed|[2604.24182](http://arxiv.org/abs/2604.24182)|null|
 |**2026-04-27**|**MemeScouts@LT-EDI 2026: Asking the Right Questions -- Prompted Weak Supervision for Meme Hate Speech Detection**|Unconfirmed|[2604.24179](http://arxiv.org/abs/2604.24179)|null|
 |**2026-04-27**|**Jailbreaking Frontier Foundation Models Through Intention Deception**|Unconfirmed|[2604.24082](http://arxiv.org/abs/2604.24082)|null|
 |**2026-04-27**|**Grounding Before Generalizing: How AI Differs from Humans in Causal Transfer**|Unconfirmed|[2604.24062](http://arxiv.org/abs/2604.24062)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-22**|**Evian: Towards Explainable Visual Instruction-tuning Data Auditing**|Unconfirmed|[2604.20544](http://arxiv.org/abs/2604.20544)|null|
 |**2026-04-22**|**Fast-then-Fine: A Two-Stage Framework with Multi-Granular Representation for Cross-Modal Retrieval in Remote Sensing**|Unconfirmed|[2604.20429](http://arxiv.org/abs/2604.20429)|null|
 |**2026-04-22**|**Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation**|Unconfirmed|[2604.20366](http://arxiv.org/abs/2604.20366)|null|
-|**2026-04-22**|**Object Referring-Guided Scanpath Prediction with Perception-Enhanced Vision-Language Models**|Unconfirmed|[2604.20361](http://arxiv.org/abs/2604.20361)|null|
-|**2026-04-22**|**From Scene to Object: Text-Guided Dual-Gaze Prediction**|Unconfirmed|[2604.20191](http://arxiv.org/abs/2604.20191)|null|
-|**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|Unconfirmed|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
-|**2026-04-21**|**DistortBench: Benchmarking Vision Language Models on Image Distortion Identification**|Unconfirmed|[2604.19966](http://arxiv.org/abs/2604.19966)|null|
-|**2026-04-21**|**Infection-Reasoner: A Compact Vision-Language Model for Wound Infection Classification with Evidence-Grounded Clinical Reasoning**|Unconfirmed|[2604.19937](http://arxiv.org/abs/2604.19937)|null|
-|**2026-04-21**|**ViBR: Automated Bug Replay from Video-based Reports using Vision-Language Models**|Unconfirmed|[2604.19905](http://arxiv.org/abs/2604.19905)|null|
-|**2026-04-21**|**MMCORE: MultiModal COnnection with Representation Aligned Latent Embeddings**|Unconfirmed|[2604.19902](http://arxiv.org/abs/2604.19902)|null|
-|**2026-04-21**|**Rethinking Reinforcement Fine-Tuning in LVLM: Convergence, Reward Decomposition, and Generalization**|Unconfirmed|[2604.19857](http://arxiv.org/abs/2604.19857)|null|
-|**2026-04-21**|**InHabit: Leveraging Image Foundation Models for Scalable 3D Human Placement**|Unconfirmed|[2604.19673](http://arxiv.org/abs/2604.19673)|null|
-|**2026-04-21**|**A Gesture-Based Visual Learning Model for Acoustophoretic Interactions using a Swarm of AcoustoBots**|Unconfirmed|[2604.19643](http://arxiv.org/abs/2604.19643)|null|
-|**2026-04-21**|**CreatiParser: Generative Image Parsing of Raster Graphic Designs into Editable Layers**|Unconfirmed|[2604.19632](http://arxiv.org/abs/2604.19632)|null|
-|**2026-04-21**|**Multi-modal Reasoning with LLMs for Visual Semantic Arithmetic**|Unconfirmed|[2604.19567](http://arxiv.org/abs/2604.19567)|null|
-|**2026-04-21**|**FOCAL: Filtered On-device Continuous Activity Logging for Efficient Personal Desktop Summarization**|Unconfirmed|[2604.19541](http://arxiv.org/abs/2604.19541)|null|
-|**2026-04-21**|**GenerativeMPC: VLM-RAG-guided Whole-Body MPC with Virtual Impedance for Bimanual Mobile Manipulation**|Unconfirmed|[2604.19522](http://arxiv.org/abs/2604.19522)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 50 / 129 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-51.html">51</a>
 <a href="./page-52.html">52</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-51.html" rel="next">下一页</a>
 </nav>
 

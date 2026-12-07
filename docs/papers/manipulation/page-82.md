@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 82 / 85 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 82 / 85 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -34,6 +34,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-13**|**CLTP: Contrastive Language-Tactile Pre-training for 3D Contact Geometry Understanding**|Unconfirmed|[2505.08194](http://arxiv.org/abs/2505.08194)|null|
+|**2025-05-12**|**What Matters for Batch Online Reinforcement Learning in Robotics?**|Unconfirmed|[2505.08078](http://arxiv.org/abs/2505.08078)|null|
+|**2025-05-12**|**H $^{\mathbf{3}}$ DP: Triply-Hierarchical Diffusion Policy for Visuomotor Learning**|Unconfirmed|[2505.07819](http://arxiv.org/abs/2505.07819)|null|
+|**2025-05-12**|**Imagine, Verify, Execute: Memory-Guided Agentic Exploration with Vision-Language Models**|Unconfirmed|[2505.07815](http://arxiv.org/abs/2505.07815)|**[link](https://ive-robot.github.io/)**|
+|**2025-05-12**|**Improving Trajectory Stitching with Flow Models**|Unconfirmed|[2505.07802](http://arxiv.org/abs/2505.07802)|null|
+|**2025-05-12**|**Guiding Data Collection via Factored Scaling Curves**|Unconfirmed|[2505.07728](http://arxiv.org/abs/2505.07728)|**[link](https://factored-data-scaling.github.io)**|
+|**2025-05-12**|**GelFusion: Enhancing Robotic Manipulation under Visual Constraints via Visuotactile Fusion**|Unconfirmed|[2505.07455](http://arxiv.org/abs/2505.07455)|null|
+|**2025-05-12**|**ReinboT: Amplifying Robot Visual-Language Manipulation with Reinforcement Learning**|Unconfirmed|[2505.07395](http://arxiv.org/abs/2505.07395)|null|
+|**2025-05-11**|**X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real**|Unconfirmed|[2505.07096](http://arxiv.org/abs/2505.07096)|null|
+|**2025-05-11**|**YOPOv2-Tracker: An End-to-End Agile Tracking and Navigation Framework from Perception to Action**|Unconfirmed|[2505.06923](http://arxiv.org/abs/2505.06923)|null|
+|**2025-05-10**|**JaxRobotarium: Training and Deploying Multi-Robot Policies in 10 Minutes**|Unconfirmed|[2505.06771](http://arxiv.org/abs/2505.06771)|**[link](https://github.com/GT-STAR-Lab/JaxRobotarium)**|
+|**2025-05-10**|**Learned IMU Bias Prediction for Invariant Visual Inertial Odometry**|Unconfirmed|[2505.06748](http://arxiv.org/abs/2505.06748)|null|
 |**2025-05-10**|**ACORN: Adaptive Contrastive Optimization for Safe and Robust Fine-Grained Robotic Manipulation**|Unconfirmed|[2505.06628](http://arxiv.org/abs/2505.06628)|null|
 |**2025-05-10**|**Video-Enhanced Offline Reinforcement Learning: A Model-Based Approach**|Unconfirmed|[2505.06482](http://arxiv.org/abs/2505.06482)|null|
 |**2025-05-09**|**Adaptive Wiping: Adaptive contact-rich manipulation through few-shot imitation learning with Force-Torque feedback and pre-trained object representations**|Unconfirmed|[2505.06451](http://arxiv.org/abs/2505.06451)|null|
@@ -72,22 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-06**|**Robotic Visual Instruction**|Unconfirmed|[2505.00693](http://arxiv.org/abs/2505.00693)|**[link](https://robotic-visual-instruction.github.io/)**|
 |**2025-05-01**|**Towards Autonomous Micromobility through Scalable Urban Simulation**|Unconfirmed|[2505.00690](http://arxiv.org/abs/2505.00690)|**[link](https://metadriverse.github.io/urban-sim/)**|
 |**2025-05-01**|**DeCo: Task Decomposition and Skill Composition for Zero-Shot Generalization in Long-Horizon 3D Manipulation**|Unconfirmed|[2505.00527](http://arxiv.org/abs/2505.00527)|null|
-|**2025-05-01**|**Optimal Interactive Learning on the Job via Facility Location Planning**|Unconfirmed|[2505.00490](http://arxiv.org/abs/2505.00490)|null|
-|**2025-04-30**|**LLM-based Interactive Imitation Learning for Robotic Manipulation**|Unconfirmed|[2504.21769](http://arxiv.org/abs/2504.21769)|**[link](https://github.com/Tubicor/LLM-iTeach)**|
-|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|Unconfirmed|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
-|**2025-04-30**|**Provably-Safe, Online System Identification**|Unconfirmed|[2504.21486](http://arxiv.org/abs/2504.21486)|null|
-|**2025-04-29**|**TesserAct: Learning 4D Embodied World Models**|Unconfirmed|[2504.20995](http://arxiv.org/abs/2504.20995)|**[link](https://tesseractworld.github.io/)**|
-|**2025-04-29**|**XPG-RL: Reinforcement Learning with Explainable Priority Guidance for Efficiency-Boosted Mechanical Search**|Unconfirmed|[2504.20969](http://arxiv.org/abs/2504.20969)|null|
-|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|Unconfirmed|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
-|**2025-04-29**|**SPARK Hand: Scooping-Pinching Adaptive Robotic Hand with Kempe Mechanism for Vertical Passive Grasp in Environmental Constraints**|Unconfirmed|[2504.20506](http://arxiv.org/abs/2504.20506)|null|
-|**2025-04-28**|**UTTG_ A Universal Teleoperation Approach via Online Trajectory Generation**|Unconfirmed|[2504.19736](http://arxiv.org/abs/2504.19736)|**[link](https://github.com/IRMV-Manipulation-Group/UTTG)**|
-|**2025-04-28**|**GPA-RAM: Grasp-Pretraining Augmented Robotic Attention Mamba for Spatial Task Learning**|Unconfirmed|[2504.19683](http://arxiv.org/abs/2504.19683)|null|
-|**2025-04-27**|**PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies**|Unconfirmed|[2504.19341](http://arxiv.org/abs/2504.19341)|null|
-|**2025-04-29**|**Learned Perceptive Forward Dynamics Model for Safe and Platform-aware Robotic Navigation**|Unconfirmed|[2504.19322](http://arxiv.org/abs/2504.19322)|**[link](https://github.com/leggedrobotics/fdm)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 82 / 85 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 82 / 85 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

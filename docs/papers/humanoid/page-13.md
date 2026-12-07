@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 13 / 19 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 13 / 19 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-30**|**RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing**|Unconfirmed|[2601.22517](http://arxiv.org/abs/2601.22517)|null|
+|**2026-01-26**|**Fauna Sprout: A lightweight, approachable, developer-ready humanoid robot**|Unconfirmed|[2601.18963](http://arxiv.org/abs/2601.18963)|null|
+|**2026-01-24**|**MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions**|Unconfirmed|[2601.17507](http://arxiv.org/abs/2601.17507)|null|
+|**2026-01-24**|**PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes**|Unconfirmed|[2601.17440](http://arxiv.org/abs/2601.17440)|null|
+|**2026-01-24**|**Real-Time Synchronized Interaction Framework for Emotion-Aware Humanoid Robots**|Unconfirmed|[2601.17287](http://arxiv.org/abs/2601.17287)|null|
+|**2026-01-21**|**Learning a Unified Latent Space for Cross-Embodiment Robot Control**|Unconfirmed|[2601.15419](http://arxiv.org/abs/2601.15419)|null|
+|**2026-01-21**|**Vision-Language Models on the Edge for Real-Time Robotic Perception**|Unconfirmed|[2601.14921](http://arxiv.org/abs/2601.14921)|null|
+|**2026-01-21**|**HumanoidVLM: Vision-Language-Guided Impedance Control for Contact-Rich Humanoid Manipulation**|Unconfirmed|[2601.14874](http://arxiv.org/abs/2601.14874)|null|
 |**2026-01-19**|**FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions**|Unconfirmed|[2601.12799](http://arxiv.org/abs/2601.12799)|**[link](https://openmoss.github.io/FRoM-W1)**|
 |**2026-01-19**|**FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation**|Unconfirmed|[2601.12790](http://arxiv.org/abs/2601.12790)|null|
 |**2026-01-20**|**ProjecTA: A Semi-Humanoid Robotic Teaching Assistant with In-Situ Projection for Guided Tours**|Unconfirmed|[2601.11328](http://arxiv.org/abs/2601.11328)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-04**|**Preliminary Analysis and Simulation of a Compact Variable Stiffness Wrist**|Unconfirmed|[2512.04973](http://arxiv.org/abs/2512.04973)|**[link](https://doi.org/10.1007/978-3-031-64057-5_9)**|
 |**2025-12-04**|**X-Humanoid: Robotize Human Videos to Generate Humanoid Videos at Scale**|Unconfirmed|[2512.04537](http://arxiv.org/abs/2512.04537)|null|
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
-|**2025-12-01**|**Learning Sim-to-Real Humanoid Locomotion in 15 Minutes**|Unconfirmed|[2512.01996](http://arxiv.org/abs/2512.01996)|**[link](https://younggyo.me/fastsac-humanoid)**|
-|**2025-12-01**|**Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1**|Unconfirmed|[2512.01358](http://arxiv.org/abs/2512.01358)|null|
-|**2025-12-01**|**Discovering Self-Protective Falling Policy for Humanoid Robot via Deep Reinforcement Learning**|Unconfirmed|[2512.01336](http://arxiv.org/abs/2512.01336)|null|
-|**2025-11-30**|**Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer**|Unconfirmed|[2512.01061](http://arxiv.org/abs/2512.01061)|**[link](https://doorman-humanoid.github.io/)**|
-|**2025-11-30**|**CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding**|Unconfirmed|[2512.01022](http://arxiv.org/abs/2512.01022)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
-|**2025-11-30**|**H-Zero: Cross-Humanoid Locomotion Pretraining Enables Few-shot Novel Embodiment Transfer**|Unconfirmed|[2512.00971](http://arxiv.org/abs/2512.00971)|null|
-|**2025-12-02**|**Sigma: The Key for Vision-Language-Action Models toward Telepathic Alignment**|Unconfirmed|[2512.00783](http://arxiv.org/abs/2512.00783)|**[link](https://huggingface.co/Veltraxor/Sigma)**|
-|**2025-11-25**|**A Hierarchical Framework for Humanoid Locomotion with Supernumerary Limbs**|Unconfirmed|[2512.00077](http://arxiv.org/abs/2512.00077)|**[link](https://github.com/heyzbw/HuSLs)**|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 13 / 19 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 13 / 19 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

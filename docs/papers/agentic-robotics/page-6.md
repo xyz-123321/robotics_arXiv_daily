@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 272 篇 · 第 6 / 6 页 · 显示 251–272 篇 · 每页 50 篇</p>
+<p class="page-summary">共 283 篇 · 第 6 / 6 页 · 显示 251–283 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -30,6 +30,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-31**|**WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation**|Unconfirmed|[2611.00513](https://arxiv.org/abs/2611.00513)|null|
+|**2026-10-30**|**Learning to Live: A Step Toward Lifelong Embodied Intelligence**|Unconfirmed|[2611.00180](https://arxiv.org/abs/2611.00180)|null|
+|**2026-10-30**|**Scaling Trusted Autonomy: Towards Generally Capable Verifiable Robots**|Unconfirmed|[2611.00158](https://arxiv.org/abs/2611.00158)|null|
+|**2026-10-30**|**Hierarchical World Models with Implicit Dynamics**|Unconfirmed|[2610.42146](https://arxiv.org/abs/2610.42146)|null|
+|**2026-10-30**|**RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory**|Unconfirmed|[2610.42141](https://arxiv.org/abs/2610.42141)|**[link](https://roboarchitect-ai.github.io/)**|
+|**2026-10-30**|**REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control**|Unconfirmed|[2610.42053](https://arxiv.org/abs/2610.42053)|null|
+|**2026-10-30**|**META-Robot: Self-Cognition and Capability Scaling in Agentic Robots**|Unconfirmed|[2610.41868](https://arxiv.org/abs/2610.41868)|null|
+|**2026-10-30**|**SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion**|Unconfirmed|[2610.41844](https://arxiv.org/abs/2610.41844)|null|
+|**2026-10-30**|**BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols**|Unconfirmed|[2610.41383](https://arxiv.org/abs/2610.41383)|null|
+|**2026-10-30**|**TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents**|Unconfirmed|[2610.41216](https://arxiv.org/abs/2610.41216)|**[link](https://garfield-kh.github.io/TinyAstral/)**|
+|**2026-10-29**|**CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents**|Unconfirmed|[2610.40799](https://arxiv.org/abs/2610.40799)|null|
 |**2026-10-29**|**DyCraft: An Agentic System for Long-Horizon 4D Scene Generation**|Unconfirmed|[2610.40754](https://arxiv.org/abs/2610.40754)|**[link](https://dy-craft.github.io/)**|
 |**2026-10-29**|**The Athlete as a Scientist of One: Agentic Bayesian Experimental Design for Individualized Physiology from Consumer Wearables**|Unconfirmed|[2610.40370](https://arxiv.org/abs/2610.40370)|null|
 |**2026-10-29**|**RFW-A: Agentic Procedural Generation of 400K Articulated Assets over 500 Categories**|Unconfirmed|[2610.40333](https://arxiv.org/abs/2610.40333)|**[link](https://roboflywheel-com.github.io/RoboFlywheel-Articulation/)**|
@@ -55,7 +66,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 272 篇 · 第 6 / 6 页 · 显示 251–272 篇 · 每页 50 篇</p>
+<p class="page-summary">共 283 篇 · 第 6 / 6 页 · 显示 251–283 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

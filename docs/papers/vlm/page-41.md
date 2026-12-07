@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 41 / 130 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-42.html">42</a>
 <a href="./page-43.html">43</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-42.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-23**|**EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**|Unconfirmed|[2606.24422](http://arxiv.org/abs/2606.24422)|**[link](https://leiyj23.github.io/EgoSAT/)**|
+|**2026-06-23**|**PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models**|Unconfirmed|[2606.24388](http://arxiv.org/abs/2606.24388)|**[link](https://huggingface.co/datasets/it4lia/PHANTOM)**|
+|**2026-06-23**|**Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints**|Unconfirmed|[2606.24353](http://arxiv.org/abs/2606.24353)|null|
+|**2026-06-23**|**Ill-Posed by Design: Probing Evidence Use in VLMs**|Unconfirmed|[2606.24335](http://arxiv.org/abs/2606.24335)|null|
+|**2026-06-23**|**A Benchmark for Hallucination Detection in VLMs for Gastrointestinal Endoscopy**|Unconfirmed|[2606.24115](http://arxiv.org/abs/2606.24115)|null|
+|**2026-06-22**|**Trustworthy Image Authentication using Forensic Knowledge Graphs**|Unconfirmed|[2606.23917](http://arxiv.org/abs/2606.23917)|null|
+|**2026-06-22**|**The Professor: Multi-Teacher Unsupervised Prompt Distillation for Vision-Language Models**|Unconfirmed|[2606.23897](http://arxiv.org/abs/2606.23897)|null|
+|**2026-06-22**|**REALM: A Unified Red-Teaming Benchmark for Physical-World VLMs**|Unconfirmed|[2606.23892](http://arxiv.org/abs/2606.23892)|**[link](https://github.com/UCF-ML-Research/REALM)**|
+|**2026-06-22**|**E-MRL: Cross-view Aligned Evidence-driven Multimodal Reinforcement Learning for Reliable 3D Tumor Analysis**|Unconfirmed|[2606.23888](http://arxiv.org/abs/2606.23888)|null|
+|**2026-06-22**|**HANCLIP: A Family of Hyperbolic Angular Negation Vision Language Models**|Unconfirmed|[2606.23843](http://arxiv.org/abs/2606.23843)|null|
+|**2026-06-22**|**Semantic Browsing: Controllable Diversity for Image Generation**|Unconfirmed|[2606.23679](http://arxiv.org/abs/2606.23679)|**[link](https://saradorfman1.github.io/SemanticBrowsing-webpage/)**|
+|**2026-06-22**|**Data Selection Through Iterative Self-Filtering for Vision-Language Settings**|Unconfirmed|[2606.23611](http://arxiv.org/abs/2606.23611)|null|
+|**2026-06-22**|**Brain-Adapter: A Dual-Stream Vision-Language MIL Framework for Comprehensive 3D CT Diagnosis of Acute Intracranial Pathologies**|Unconfirmed|[2606.23494](http://arxiv.org/abs/2606.23494)|null|
+|**2026-06-22**|**CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift**|Unconfirmed|[2606.23487](http://arxiv.org/abs/2606.23487)|null|
 |**2026-06-22**|**CFPO: Counterfactual Policy Optimization for Multimodal Reasoning**|Unconfirmed|[2606.23206](http://arxiv.org/abs/2606.23206)|**[link](https://github.com/Raven-July/CFPO)**|
 |**2026-06-22**|**Bridging Semantics and Kinematics: A Modular Framework for Zero-Shot Robotic Manipulation**|Unconfirmed|[2606.23157](http://arxiv.org/abs/2606.23157)|null|
 |**2026-06-22**|**T-VSS: Test-Time Visual Subspace Steering for Adversarial Robustness of Vision-Language Models**|Unconfirmed|[2606.23132](http://arxiv.org/abs/2606.23132)|**[link](https://github.com/jhyukjang/T-VSS}{here)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-18**|**Spectral Query-Key Product Weight Steering for Training-Free VLM Hallucination Mitigation**|Unconfirmed|[2606.20419](http://arxiv.org/abs/2606.20419)|null|
 |**2026-06-18**|**SPOT-E: Test-Time Entropy Shaping with Visual Spotlights for Frozen VLMs**|Unconfirmed|[2606.20244](http://arxiv.org/abs/2606.20244)|**[link](https://github.com/YinBo0927/SPOT-E)**|
 |**2026-06-18**|**WeGenBench: A Multidimensional Diagnostic Benchmark towards Text-to-Image Model Optimization**|Unconfirmed|[2606.20100](http://arxiv.org/abs/2606.20100)|null|
-|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|Unconfirmed|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
-|**2026-06-18**|**Timage: A Generative Text-in-Image Paradigm for Fine-Tuning Vision-Language Models**|Unconfirmed|[2606.19944](http://arxiv.org/abs/2606.19944)|null|
-|**2026-06-18**|**Occ-VLM: Occupancy Grounded Vision Language Model for Indoor Scene Understanding**|Unconfirmed|[2606.19776](http://arxiv.org/abs/2606.19776)|null|
-|**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|Unconfirmed|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
-|**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|Unconfirmed|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
-|**2026-06-17**|**SAFE-Cascade: Cost-Adaptive Vision-Language Routing for Chart Question Answering**|Unconfirmed|[2606.19646](http://arxiv.org/abs/2606.19646)|null|
-|**2026-06-17**|**VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions**|Unconfirmed|[2606.19627](http://arxiv.org/abs/2606.19627)|null|
-|**2026-06-17**|**Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification**|Unconfirmed|[2606.19598](http://arxiv.org/abs/2606.19598)|null|
-|**2026-06-17**|**Language-Instructed Vision Embeddings for Controllable and Generalizable Perception**|Unconfirmed|[2606.19584](http://arxiv.org/abs/2606.19584)|null|
-|**2026-06-17**|**Concept Flow Models: Anchoring Concept-Based Reasoning with Hierarchical Bottlenecks**|Unconfirmed|[2606.19489](http://arxiv.org/abs/2606.19489)|null|
-|**2026-06-17**|**Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|Unconfirmed|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
-|**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|Unconfirmed|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
-|**2026-06-17**|**A Multi-Domain Benchmark for Detecting AI-Generated Text-Rich Images from GPT-Image-2**|Unconfirmed|[2606.19259](http://arxiv.org/abs/2606.19259)|null|
-|**2026-06-17**|**OneCanvas: 3D Scene Understanding via Panoramic Reprojection**|Unconfirmed|[2606.19253](http://arxiv.org/abs/2606.19253)|**[link](https://baranowskibrt.github.io/onecanvas/)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 41 / 129 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 41 / 130 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-42.html">42</a>
 <a href="./page-43.html">43</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-42.html" rel="next">下一页</a>
 </nav>
 

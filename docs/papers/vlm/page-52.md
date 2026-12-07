@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 52 / 130 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-53.html">53</a>
 <a href="./page-54.html">54</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-53.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-18**|**Prompt Sensitivity in Vision-Language Grounding: How Small Changes in Wording Affect Object Detection**|Unconfirmed|[2604.17126](http://arxiv.org/abs/2604.17126)|null|
+|**2026-04-18**|**SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models**|Unconfirmed|[2604.17041](http://arxiv.org/abs/2604.17041)|**[link](https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint)**|
+|**2026-04-18**|**DOSE: Data Selection for Multi-Modal LLMs via Off-the-Shelf Models**|Unconfirmed|[2604.16979](http://arxiv.org/abs/2604.16979)|null|
+|**2026-04-18**|**Freshness-Aware Prioritized Experience Replay for LLM/VLM Reinforcement Learning**|Unconfirmed|[2604.16918](http://arxiv.org/abs/2604.16918)|**[link](https://github.com/Vision-CAIR/Freshness-Aware-PER)**|
+|**2026-04-18**|**EasyVideoR1: Easier RL for Video Understanding**|Unconfirmed|[2604.16893](http://arxiv.org/abs/2604.16893)|null|
+|**2026-04-17**|**Rewind-IL: Online Failure Detection and State Respawning for Imitation Learning**|Unconfirmed|[2604.16683](http://arxiv.org/abs/2604.16683)|**[link](https://sjay05.github.io/rewind-il)**|
+|**2026-04-17**|**S-GRPO: Unified Post-Training for Large Vision-Language Models**|Unconfirmed|[2604.16557](http://arxiv.org/abs/2604.16557)|null|
+|**2026-04-17**|**VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects**|Unconfirmed|[2604.16272](http://arxiv.org/abs/2604.16272)|null|
+|**2026-04-17**|**Information Router for Mitigating Modality Dominance in Vision-Language Models**|Unconfirmed|[2604.16264](http://arxiv.org/abs/2604.16264)|null|
+|**2026-04-17**|**Do Vision-Language Models Truly Perform Vision Reasoning? A Rigorous Study of the Modality Gap**|Unconfirmed|[2604.16256](http://arxiv.org/abs/2604.16256)|**[link](https://github.com/xuyige/CrossMath)**|
+|**2026-04-17**|**Where Do Vision-Language Models Fail? World Scale Analysis for Image Geolocalization**|Unconfirmed|[2604.16248](http://arxiv.org/abs/2604.16248)|null|
+|**2026-04-17**|**MARCH: Multi-Agent Radiology Clinical Hierarchy for CT Report Generation**|Unconfirmed|[2604.16175](http://arxiv.org/abs/2604.16175)|null|
+|**2026-04-17**|**DenTab: A Dataset for Table Recognition and Visual QA on Real-World Dental Estimates**|Unconfirmed|[2604.16099](http://arxiv.org/abs/2604.16099)|**[link](https://github.com/hamdilaziz/DenTab)**|
+|**2026-04-17**|**AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning**|Unconfirmed|[2604.16067](http://arxiv.org/abs/2604.16067)|null|
 |**2026-04-17**|**AstroVLM: Expert Multi-agent Collaborative Reasoning for Astronomical Imaging Quality Diagnosis**|Unconfirmed|[2604.16024](http://arxiv.org/abs/2604.16024)|null|
 |**2026-04-17**|**SENSE: Stereo OpEN Vocabulary SEmantic Segmentation**|Unconfirmed|[2604.15946](http://arxiv.org/abs/2604.15946)|null|
 |**2026-04-17**|**Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow**|Unconfirmed|[2604.15809](http://arxiv.org/abs/2604.15809)|**[link](https://cxliu0.github.io/AIF/)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-15**|**HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System**|Unconfirmed|[2604.14125](http://arxiv.org/abs/2604.14125)|**[link](https://tianshuoy.github.io/HiVLA-page/)**|
 |**2026-04-15**|**Training-Free Semantic Multi-Object Tracking with Vision-Language Models**|Unconfirmed|[2604.14074](http://arxiv.org/abs/2604.14074)|null|
 |**2026-04-15**|**Reward Design for Physical Reasoning in Vision-Language Models**|Unconfirmed|[2604.13993](http://arxiv.org/abs/2604.13993)|null|
-|**2026-04-15**|**MApLe: Multi-instance Alignment of Diagnostic Reports and Large Medical Images**|Unconfirmed|[2604.13970](http://arxiv.org/abs/2604.13970)|**[link](https://openreview.net/forum?id=M8OO3CRbL9#discussion)**|
-|**2026-04-15**|**GeoAgentBench: A Dynamic Execution Benchmark for Tool-Augmented Agents in Spatial Analysis**|Unconfirmed|[2604.13888](http://arxiv.org/abs/2604.13888)|null|
-|**2026-04-15**|**Gaslight, Gatekeep, V1-V3: Early Visual Cortex Alignment Shields Vision-Language Models from Sycophantic Manipulation**|Unconfirmed|[2604.13803](http://arxiv.org/abs/2604.13803)|**[link](https://github.com/aryashah2k/Gaslight-Gatekeep-Sycophantic-Manipulation}{GitHub)**|
-|**2026-04-15**|**Failure Identification in Imitation Learning Via Statistical and Semantic Filtering**|Unconfirmed|[2604.13788](http://arxiv.org/abs/2604.13788)|null|
-|**2026-04-15**|**Vision-and-Language Navigation for UAVs: Progress, Challenges, and a Research Roadmap**|Unconfirmed|[2604.13654](http://arxiv.org/abs/2604.13654)|null|
-|**2026-04-15**|**SocialMirror: Reconstructing 3D Human Interaction Behaviors from Monocular Videos with Semantic and Geometric Guidance**|Unconfirmed|[2604.13581](http://arxiv.org/abs/2604.13581)|null|
-|**2026-04-15**|**UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing**|Unconfirmed|[2604.13565](http://arxiv.org/abs/2604.13565)|**[link](https://github.com/Yunkaidang/UHR)**|
-|**2026-04-15**|**CLIP Architecture for Abdominal CT Image-Text Alignment and Zero-Shot Learning: Investigating Batch Composition and Data Scaling**|Unconfirmed|[2604.13561](http://arxiv.org/abs/2604.13561)|null|
-|**2026-04-15**|**Evolvable Embodied Agent for Robotic Manipulation via Long Short-Term Reflection and Optimization**|Unconfirmed|[2604.13533](http://arxiv.org/abs/2604.13533)|null|
-|**2026-04-15**|**From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines**|Unconfirmed|[2604.13468](http://arxiv.org/abs/2604.13468)|null|
-|**2026-04-14**|**Concrete Jungle: Towards Concreteness Paved Contrastive Negative Mining for Compositional Understanding**|Unconfirmed|[2604.13313](http://arxiv.org/abs/2604.13313)|null|
-|**2026-04-14**|**See&Say: Vision Language Guided Safe Zone Detection for Autonomous Package Delivery Drones**|Unconfirmed|[2604.13292](http://arxiv.org/abs/2604.13292)|null|
-|**2026-04-14**|**SemiFA: An Agentic Multi-Modal Framework for Autonomous Semiconductor Failure Analysis Report Generation**|Unconfirmed|[2604.13236](http://arxiv.org/abs/2604.13236)|**[link](https://huggingface.co/datasets/ShivamChand/SemiFA-930.)**|
-|**2026-04-14**|**SceneCritic: A Symbolic Evaluator for 3D Indoor Scene Synthesis**|Unconfirmed|[2604.13035](http://arxiv.org/abs/2604.13035)|**[link](https://lab-spell.github.io/SceneCritic/)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 52 / 129 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 52 / 130 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-53.html">53</a>
 <a href="./page-54.html">54</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-53.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 115 / 129 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-116.html">116</a>
 <a href="./page-117.html">117</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-116.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-23**|**VQ-Insight: Teaching VLMs for AI-Generated Video Quality Understanding via Progressive Visual Reinforcement Learning**|Unconfirmed|[2506.18564](http://arxiv.org/abs/2506.18564)|null|
+|**2025-06-23**|**Generalizing Vision-Language Models to Novel Domains: A Comprehensive Survey**|Unconfirmed|[2506.18504](http://arxiv.org/abs/2506.18504)|null|
+|**2025-06-23**|**InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2506.18385](http://arxiv.org/abs/2506.18385)|null|
+|**2025-06-23**|**Taming Vision-Language Models for Medical Image Analysis: A Comprehensive Review**|Unconfirmed|[2506.18378](http://arxiv.org/abs/2506.18378)|**[link](https://github.com/haonenglin/Awesome-VLM-for-MIA)**|
+|**2025-06-23**|**Escaping the SpuriVerse: Can Large Vision-Language Models Generalize Beyond Seen Spurious Correlations?**|Unconfirmed|[2506.18322](http://arxiv.org/abs/2506.18322)|null|
+|**2025-06-24**|**Referring Expression Instance Retrieval and A Strong End-to-End Baseline**|Unconfirmed|[2506.18246](http://arxiv.org/abs/2506.18246)|null|
+|**2025-06-22**|**See-in-Pairs: Reference Image-Guided Comparative Vision-Language Models for Medical Diagnosis**|Unconfirmed|[2506.18140](http://arxiv.org/abs/2506.18140)|null|
+|**2025-06-22**|**CLGRPO: Reasoning Ability Enhancement for Small VLMs**|Unconfirmed|[2506.18048](http://arxiv.org/abs/2506.18048)|null|
+|**2025-06-22**|**Adapting Vision-Language Models for Evaluating World Models**|Unconfirmed|[2506.17967](http://arxiv.org/abs/2506.17967)|null|
+|**2025-06-21**|**RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models**|Unconfirmed|[2506.17811](http://arxiv.org/abs/2506.17811)|null|
+|**2025-06-21**|**MDSAM:Memory-Driven Sparse Attention Matrix for LVLMs Hallucination Mitigation**|Unconfirmed|[2506.17664](http://arxiv.org/abs/2506.17664)|null|
+|**2025-06-21**|**Histopathology Image Report Generation by Vision Language Model with Multimodal In-Context Learning**|Unconfirmed|[2506.17645](http://arxiv.org/abs/2506.17645)|null|
+|**2025-06-21**|**CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning**|Unconfirmed|[2506.17629](http://arxiv.org/abs/2506.17629)|**[link](https://github.com/Teacher-Tom/CLiViS)**|
+|**2025-06-21**|**HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models**|Unconfirmed|[2506.17587](http://arxiv.org/abs/2506.17587)|null|
 |**2025-06-20**|**Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction**|Unconfirmed|[2506.17503](http://arxiv.org/abs/2506.17503)|**[link](https://github.com/jusiro/SCA-T)**|
 |**2025-06-20**|**Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation**|Unconfirmed|[2506.17500](http://arxiv.org/abs/2506.17500)|**[link](https://github.com/jusiro/SS-Text)**|
 |**2025-06-20**|**General-Purpose Robotic Navigation via LVLM-Orchestrated Perception, Reasoning, and Acting**|Unconfirmed|[2506.17462](http://arxiv.org/abs/2506.17462)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-18**|**DyNaVLM: Zero-Shot Vision-Language Navigation System with Dynamic Viewpoints and Self-Refining Graph Memory**|Unconfirmed|[2506.15096](http://arxiv.org/abs/2506.15096)|null|
 |**2025-06-18**|**An Empirical Study of Bugs in Data Visualization Libraries**|Unconfirmed|[2506.15084](http://arxiv.org/abs/2506.15084)|**[link](https://github.com/williamlus/dataviz-lib-bugs)**|
 |**2025-06-17**|**PeRL: Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning**|Unconfirmed|[2506.14907](http://arxiv.org/abs/2506.14907)|**[link](https://github.com/alchemistyzz/perl)**|
-|**2025-06-17**|**RobotSmith: Generative Robotic Tool Design for Acquisition of Complex Manipulation Skills**|Unconfirmed|[2506.14763](http://arxiv.org/abs/2506.14763)|null|
-|**2025-06-17**|**Casper: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models**|Unconfirmed|[2506.14727](http://arxiv.org/abs/2506.14727)|null|
-|**2025-06-17**|**AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions**|Unconfirmed|[2506.14697](http://arxiv.org/abs/2506.14697)|null|
-|**2025-06-17**|**Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models**|Unconfirmed|[2506.14674](http://arxiv.org/abs/2506.14674)|**[link](https://github.com/lingli1996/GLOBE)**|
-|**2025-06-17**|**StreetLens: Enabling Human-Centered AI Agents for Neighborhood Assessment from Street View Imagery**|Unconfirmed|[2506.14670](http://arxiv.org/abs/2506.14670)|null|
-|**2025-06-17**|**SIRI-Bench: Challenging VLMs' Spatial Intelligence through Complex Reasoning Tasks**|Unconfirmed|[2506.14512](http://arxiv.org/abs/2506.14512)|null|
-|**2025-06-17**|**Can Pretrained Vision-Language Embeddings Alone Guide Robot Navigation?**|Unconfirmed|[2506.14507](http://arxiv.org/abs/2506.14507)|**[link](https://github.com/oadamharoon/text2nav)**|
-|**2025-06-17**|**Adapting Lightweight Vision Language Models for Radiological Visual Question Answering**|Unconfirmed|[2506.14451](http://arxiv.org/abs/2506.14451)|null|
-|**2025-06-17**|**Causally Steered Diffusion for Automated Video Counterfactual Generation**|Unconfirmed|[2506.14404](http://arxiv.org/abs/2506.14404)|null|
-|**2025-06-17**|**Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments**|Unconfirmed|[2506.14233](http://arxiv.org/abs/2506.14233)|null|
-|**2025-06-17**|**Interpreting Biomedical VLMs on High-Imbalance Out-of-Distributions: An Insight into BiomedCLIP on Radiology**|Unconfirmed|[2506.14136](http://arxiv.org/abs/2506.14136)|**[link](https://github.com/Nafiz95/BioVLM_Eval_CXR)**|
-|**2025-06-16**|**Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation**|Unconfirmed|[2506.14015](http://arxiv.org/abs/2506.14015)|null|
-|**2025-06-16**|**GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics**|Unconfirmed|[2506.14009](http://arxiv.org/abs/2506.14009)|null|
-|**2025-06-16**|**Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography**|Unconfirmed|[2506.13964](http://arxiv.org/abs/2506.13964)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 115 / 129 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-116.html">116</a>
 <a href="./page-117.html">117</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-116.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 23 / 85 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 23 / 85 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-27**|**Coordinated Motion Planning for Multi-Arm Systems via Iterative LQ Games**|Unconfirmed|[2608.27726](http://arxiv.org/abs/2608.27726)|null|
+|**2026-08-27**|**PHR-VLA: Planning Horizon Reasoning for Vision-Language-Action Models**|Unconfirmed|[2608.27609](http://arxiv.org/abs/2608.27609)|null|
+|**2026-08-27**|**Remote Human and Robot Interaction for Greenhouse Gardening Using Virtual Reality**|Unconfirmed|[2608.27545](http://arxiv.org/abs/2608.27545)|null|
+|**2026-08-27**|**Beyond Relative Geometry: Metric-Aware Geometry Perception for Robotics**|Unconfirmed|[2608.27497](http://arxiv.org/abs/2608.27497)|null|
+|**2026-08-27**|**FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference**|Unconfirmed|[2608.27384](http://arxiv.org/abs/2608.27384)|null|
+|**2026-08-27**|**Active sensing to characterize the heterogeneity of plant stress**|Unconfirmed|[2608.27088](http://arxiv.org/abs/2608.27088)|null|
+|**2026-08-28**|**GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.27079](http://arxiv.org/abs/2608.27079)|null|
+|**2026-08-27**|**Riemann-1.0: An Embodied World Action Model for Physical AI**|Unconfirmed|[2608.27033](http://arxiv.org/abs/2608.27033)|null|
+|**2026-08-27**|**TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation**|Unconfirmed|[2608.26821](http://arxiv.org/abs/2608.26821)|null|
+|**2026-08-27**|**Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling**|Unconfirmed|[2608.26800](http://arxiv.org/abs/2608.26800)|null|
+|**2026-08-30**|**PredVLA: Predictive Sensorimotor Modeling for Sub-Million-Parameter Robot Manipulation**|Unconfirmed|[2608.26673](http://arxiv.org/abs/2608.26673)|null|
+|**2026-08-27**|**FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation**|Unconfirmed|[2608.26645](http://arxiv.org/abs/2608.26645)|null|
 |**2026-08-27**|**Memory Anchors for Continual Robot Learning**|Unconfirmed|[2608.26545](http://arxiv.org/abs/2608.26545)|null|
 |**2026-08-26**|**WALL-SS: Scaling Long-horizon World Models via Next-Scale Autoregression**|Unconfirmed|[2608.26239](http://arxiv.org/abs/2608.26239)|null|
 |**2026-08-27**|**Zero-WAM: In-Context World-Action Modeling from Human Videos for Open-Ended Task Generalization**|Unconfirmed|[2608.26103](http://arxiv.org/abs/2608.26103)|**[link](https://robbyant-research.github.io/Zero-WAM/)**|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-23**|**MotionDLO: Hybrid Event- and Frame-Based Tracking of Deformable Linear Objects**|Unconfirmed|[2608.22398](http://arxiv.org/abs/2608.22398)|null|
 |**2026-08-22**|**Contact-Rich Robotic Manipulation in Construction via Zero-Shot Learning: A Diffusion Policy-Guided Adaptive Control**|Unconfirmed|[2608.22100](http://arxiv.org/abs/2608.22100)|null|
 |**2026-08-22**|**Inferring Action from Future Latent State for Robotic Manipulation**|Unconfirmed|[2608.22067](http://arxiv.org/abs/2608.22067)|null|
-|**2026-08-22**|**CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning**|Unconfirmed|[2608.21899](http://arxiv.org/abs/2608.21899)|null|
-|**2026-08-21**|**Force/Torque-Based Kinematic Adaptation for Robotic Manipulation Tasks**|Unconfirmed|[2608.21592](http://arxiv.org/abs/2608.21592)|null|
-|**2026-08-21**|**Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning**|Unconfirmed|[2608.21204](http://arxiv.org/abs/2608.21204)|**[link](https://varungiridhar.github.io/qplanning/)**|
-|**2026-08-21**|**Teaching is a Process: The TOSS Framework for Modeling Human Teaching Decisions in Human-Interactive Robot Learning**|Unconfirmed|[2608.21083](http://arxiv.org/abs/2608.21083)|null|
-|**2026-08-21**|**PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration**|Unconfirmed|[2608.21031](http://arxiv.org/abs/2608.21031)|null|
-|**2026-08-21**|**Neural-Primitive: An Efficient End-to-end Local Planner with Primitive-based Imitation Learning for Autonomous Flight**|Unconfirmed|[2608.20948](http://arxiv.org/abs/2608.20948)|null|
-|**2026-08-21**|**Rethinking Demonstration Unlearning in Imitation Learning for Robotics**|Unconfirmed|[2608.20784](http://arxiv.org/abs/2608.20784)|null|
-|**2026-08-20**|**DreamHand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery**|Unconfirmed|[2608.20308](http://arxiv.org/abs/2608.20308)|**[link](https://ggxxii.github.io/dreamhand/)**|
-|**2026-08-20**|**RoMAN-Flow: Taming Autoregressive Normalizing Flows for Offline Reinforcement Learning in Robotic Manipulation**|Unconfirmed|[2608.20208](http://arxiv.org/abs/2608.20208)|**[link](https://github.com/konnyaku28/RoMAN-Flow)**|
-|**2026-08-20**|**Wave-Based Bilateral Teleoperation between Nonlinear Manipulators with Direct Contact Force Feedback**|Unconfirmed|[2608.20043](http://arxiv.org/abs/2608.20043)|null|
-|**2026-08-20**|**Learning Highly Dynamic Skills Transition for Quadruped Jumping Through Constrained Space**|Unconfirmed|[2608.19977](http://arxiv.org/abs/2608.19977)|null|
-|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 23 / 85 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 23 / 85 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

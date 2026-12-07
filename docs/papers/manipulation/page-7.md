@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 7 / 85 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 7 / 85 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,14 +35,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-17**|**LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2611.23575)</small>|[2611.23575](https://arxiv.org/abs/2611.23575)|**[link](https://luxtac.github.io)**|
+|**2026-11-17**|**Learning the Dynamics of Deformable Linear Objects Through Coupled Oscillators for Bimanual Robotic Manipulation**|Delft University of Technology<br>CD <small>[Source](https://arxiv.org/html/2611.23563)</small>|[2611.23563](https://arxiv.org/abs/2611.23563)|null|
+|**2026-11-17**|**Neural Circuit Architectural Priors for Rat Locomotion**|Center for Data ScienceNew York University <small>[Source](https://arxiv.org/html/2611.23364)</small>|[2611.23364](https://arxiv.org/abs/2611.23364)|**[link](https://rat-ncap.github.io/)**|
+|**2026-11-17**|**TCP4D: A Unified Tool-Center-Point Tracking and Generation Model for Robot Manipulation**|The Hong Kong University of Science and Technology<br>Beijing Institute of Technology <small>[Source](https://arxiv.org/html/2611.23143)</small>|[2611.23143](https://arxiv.org/abs/2611.23143)|**[link](https://livioni.github.io/TCP4D/)**|
+|**2026-11-17**|**Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects**|Unconfirmed|[2611.22990](https://arxiv.org/abs/2611.22990)|null|
+|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.22713)</small>|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
+|**2026-11-17**|**VLM-guided Grounding Expert for Generalised Referring Expression Comprehension**|AI <small>[Source](https://arxiv.org/html/2611.22625)</small>|[2611.22625](https://arxiv.org/abs/2611.22625)|null|
+|**2026-11-17**|**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**|MOE<br>Renmin University of China <small>[Source](https://arxiv.org/html/2611.22584)</small>|[2611.22584](https://arxiv.org/abs/2611.22584)|null|
+|**2026-11-17**|**Progress Predicts Policy**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.22491)</small>|[2611.22491](https://arxiv.org/abs/2611.22491)|null|
+|**2026-11-17**|**CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation**|University of California San Diego<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.22395)</small>|[2611.22395](https://arxiv.org/abs/2611.22395)|null|
+|**2026-11-17**|**FailureGen: Scalable Robot Failure Data Generation with World Models**|Unconfirmed|[2611.22367](https://arxiv.org/abs/2611.22367)|null|
+|**2026-11-17**|**Inertial Video World Models**|Tsinghua University<br>City University of Hong Kong <small>[Source](https://arxiv.org/html/2611.22314)</small>|[2611.22314](https://arxiv.org/abs/2611.22314)|**[link](https://github.com/YuanGao-YG/InertialWorld)**|
 |**2026-11-17**|**PhyVGGT: Feed-Forward Articulated Object Reconstruction from Monocular Videos**|Unconfirmed|[2611.22244](https://arxiv.org/abs/2611.22244)|**[link](https://phyvggt.github.io)**|
-|**2026-11-17**|**DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions**|Unconfirmed|[2611.22132](https://arxiv.org/abs/2611.22132)|**[link](https://spatialagentlab.github.io/DailyBrick.github.io/)**|
-|**2026-11-16**|**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**|Unconfirmed|[2611.22001](https://arxiv.org/abs/2611.22001)|**[link](https://www.yimingdou.com/DreamFAR/)**|
-|**2026-11-16**|**HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning**|Unconfirmed|[2611.21938](https://arxiv.org/abs/2611.21938)|**[link](https://huggingface.co/datasets/HubLabs/HubEgo-100K)**|
-|**2026-11-16**|**ALOHA Lightning: Learning Fast and Precise Manipulation**|Unconfirmed|[2611.21919](https://arxiv.org/abs/2611.21919)|**[link](https://flash-aloha.github.io/)**|
+|**2026-11-17**|**DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions**|East China Normal University<br>Shanghai Jiaotong University <small>[Source](https://arxiv.org/html/2611.22132)</small>|[2611.22132](https://arxiv.org/abs/2611.22132)|**[link](https://spatialagentlab.github.io/DailyBrick.github.io/)**|
+|**2026-11-16**|**DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects**|Amazon FAR<br>Cornell University <small>[Source](https://arxiv.org/html/2611.22001)</small>|[2611.22001](https://arxiv.org/abs/2611.22001)|**[link](https://www.yimingdou.com/DreamFAR/)**|
+|**2026-11-16**|**HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning**|Hub Labs <small>[Source](https://arxiv.org/html/2611.21938)</small>|[2611.21938](https://arxiv.org/abs/2611.21938)|**[link](https://huggingface.co/datasets/HubLabs/HubEgo-100K)**|
+|**2026-11-16**|**ALOHA Lightning: Learning Fast and Precise Manipulation**|Stanford University <small>[Source](https://arxiv.org/html/2611.21919)</small>|[2611.21919](https://arxiv.org/abs/2611.21919)|**[link](https://flash-aloha.github.io/)**|
 |**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Unconfirmed|[2611.21607](https://arxiv.org/abs/2611.21607)|null|
-|**2026-11-16**|**Safe Physical Interaction of All-Electric Heavy-Duty Robotic Manipulators via Control Barrier Functions and Variable Impedance Control**|Unconfirmed|[2611.21309](http://arxiv.org/abs/2611.21309)|null|
-|**2026-11-16**|**ReuseMem: One Memory, Multiple Goals in Robot Manipulation**|Unconfirmed|[2611.21115](https://arxiv.org/abs/2611.21115)|null|
+|**2026-11-16**|**Safe Physical Interaction of All-Electric Heavy-Duty Robotic Manipulators via Control Barrier Functions and Variable Impedance Control**|Tampere University <small>[Source](https://arxiv.org/html/2611.21309)</small>|[2611.21309](http://arxiv.org/abs/2611.21309)|null|
+|**2026-11-16**|**ReuseMem: One Memory, Multiple Goals in Robot Manipulation**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.21115)</small>|[2611.21115](https://arxiv.org/abs/2611.21115)|null|
 |**2026-11-16**|**Multi-CONDOR: Learning Multistable Motion Primitives from Demonstration**|Unconfirmed|[2611.21059](https://arxiv.org/abs/2611.21059)|null|
 |**2026-11-16**|**FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies**|Beihang University<br>Communication University of China <small>[Source](https://arxiv.org/abs/2611.20971)</small>|[2611.20971](https://arxiv.org/abs/2611.20971)|null|
 |**2026-11-16**|**TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence**|Unconfirmed|[2611.20939](https://arxiv.org/abs/2611.20939)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|Unconfirmed|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
 |**2026-11-12**|**Alloy: A Multi-Material Physics Engine for Robot Learning**|Unconfirmed|[2611.16312](https://arxiv.org/abs/2611.16312)|**[link](https://github.com/argonrobotics-ai/alloy)**|
 |**2026-11-12**|**Stack more levels: how to get general and human-like Mario playing**|Unconfirmed|[2611.16175](http://arxiv.org/abs/2611.16175)|null|
-|**2026-11-11**|**Robo-SWE: An Executable Issue-Resolution Dataset Mined from Robot Software Repositories**|Unconfirmed|[2611.16116](https://arxiv.org/abs/2611.16116)|**[link](https://huggingface.co/datasets/vharatian/Robo-SWE)**|
-|**2026-11-11**|**Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators**|Unconfirmed|[2611.16020](https://arxiv.org/abs/2611.16020)|null|
-|**2026-11-11**|**MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes**|Unconfirmed|[2611.15937](https://arxiv.org/abs/2611.15937)|null|
-|**2026-11-11**|**Before AI Agents Negotiate for Us: A Competitive Tournament of Rule-Based, Search, Optimization, Learned, and Language-Model Negotiators Under Scarcity**|Unconfirmed|[2611.15838](http://arxiv.org/abs/2611.15838)|**[link](https://github.com/AILabFr8tech/wehaveadeal)**|
-|**2026-11-11**|**Where to Generate Touch: Do Image Latents Preserve Material Recognition?**|Unconfirmed|[2611.15834](https://arxiv.org/abs/2611.15834)|null|
-|**2026-11-11**|**RUMI: A Robotiq-Matched Universal Manipulation Interface for Robot Learning with Augmented Reality and Haptic Feedback**|Unconfirmed|[2611.15802](https://arxiv.org/abs/2611.15802)|null|
-|**2026-11-11**|**GraSLA: A Lightweight Spatial-Language-Action Model with Grasp Hypotheses as Geometric Priors**|Unconfirmed|[2611.15659](https://arxiv.org/abs/2611.15659)|null|
-|**2026-11-11**|**Single-View RGB-D Force--Deformation Estimation for Robotic Manipulation of Elasto-Plastic Materials**|Unconfirmed|[2611.15650](https://arxiv.org/abs/2611.15650)|null|
-|**2026-11-11**|**Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning**|Unconfirmed|[2611.15381](https://arxiv.org/abs/2611.15381)|null|
-|**2026-11-11**|**Bind-WAM: Binding-Uncertainty-Guided Selective Future Imagination in World Action Models**|Unconfirmed|[2611.15368](https://arxiv.org/abs/2611.15368)|null|
-|**2026-11-11**|**BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation**|Unconfirmed|[2611.15317](https://arxiv.org/abs/2611.15317)|**[link](https://github.com/Kchu/BiPOP)**|
-|**2026-11-11**|**Prediction or Persistence? What Future-Prediction Scores Miss About World Models**|Unconfirmed|[2611.15082](https://arxiv.org/abs/2611.15082)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 7 / 85 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 7 / 85 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

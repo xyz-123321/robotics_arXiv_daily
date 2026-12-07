@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 20 / 85 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 20 / 85 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
+|**2026-09-17**|**LIFD: Anchored Diffusion for 3D-Aware Scene Memory in Robotic Manipulation**|Unconfirmed|[2609.19796](http://arxiv.org/abs/2609.19796)|null|
+|**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Unconfirmed|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
+|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
+|**2026-09-17**|**WorldContact: A Contact-Centric World Model for Scalable Robot Learning**|Unconfirmed|[2609.19600](http://arxiv.org/abs/2609.19600)|null|
+|**2026-09-17**|**Selective Cotton Boll Localization for Robotic Harvesting: Evaluation of Deep Learning Vision Models Under Field Conditions**|Unconfirmed|[2609.19592](http://arxiv.org/abs/2609.19592)|null|
+|**2026-09-16**|**ParticleSplat: Self-supervised Object-centric Latent Particle Splatting**|Unconfirmed|[2609.19463](http://arxiv.org/abs/2609.19463)|**[link](https://lyuxinghe.github.io/ParticleSplat-website/)**|
+|**2026-09-16**|**From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation**|Unconfirmed|[2609.19413](http://arxiv.org/abs/2609.19413)|null|
+|**2026-09-16**|**PointZero: 3D Point Track Completion for Learning Transferable 3D Dynamics**|Unconfirmed|[2609.19142](http://arxiv.org/abs/2609.19142)|**[link](https://pointzero-wm.github.io/)**|
+|**2026-09-16**|**In-Context Robot Learning with VLM Agents**|Unconfirmed|[2609.19138](http://arxiv.org/abs/2609.19138)|**[link](https://cheng-haha.github.io/GPT-Policy)**|
+|**2026-09-17**|**Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation**|Unconfirmed|[2609.19137](http://arxiv.org/abs/2609.19137)|null|
+|**2026-09-16**|**Track, Articulate, Act: Generating Articulation from Casual Human Videos**|Unconfirmed|[2609.19119](http://arxiv.org/abs/2609.19119)|null|
 |**2026-09-16**|**Asymptotically Optimal Multi-Robot Task and Motion Planning**|Unconfirmed|[2609.18813](http://arxiv.org/abs/2609.18813)|null|
 |**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|Unconfirmed|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
 |**2026-09-16**|**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**|Unconfirmed|[2609.18620](http://arxiv.org/abs/2609.18620)|**[link](https://can-lee.github.io/deformsmith-web/)**|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-14**|**StereoPatch: Patch-Aligned RGB-Depth Fusion for Spatial Perception in Robot Manipulation**|Unconfirmed|[2609.15509](http://arxiv.org/abs/2609.15509)|null|
 |**2026-09-14**|**Low Clearance Hinge Joint Mechanism Based on 3D Printing on Sheet Fabrication Methodology**|Unconfirmed|[2609.15276](http://arxiv.org/abs/2609.15276)|null|
 |**2026-09-14**|**LieSpline-DP: Lie-Group B-Spline Diffusion Policy for Smooth Robot Manipulation**|Unconfirmed|[2609.15162](http://arxiv.org/abs/2609.15162)|null|
-|**2026-09-14**|**IMPACT-VLA: Interaction-aware Multimodal Propagation Attribution via Counterfactual Trajectories for Vision-Language-Action Policies**|Unconfirmed|[2609.15005](http://arxiv.org/abs/2609.15005)|null|
-|**2026-09-13**|**REVOLVE: An Automated Closed-Loop Framework for Evolving Robot Manipulation with Minimal Human Intervention**|Unconfirmed|[2609.14633](http://arxiv.org/abs/2609.14633)|null|
-|**2026-09-13**|**VLBiMan++: Expanding the Generalization Boundary of Vision-Language Anchored One-Shot Bimanual Manipulation**|Unconfirmed|[2609.14310](http://arxiv.org/abs/2609.14310)|**[link](https://arxiv.org/abs/2509.21723.)**|
-|**2026-09-13**|**VGFM: Expressive Robot Policies via Dense Value Guidance in Flow Matching**|Unconfirmed|[2609.14261](http://arxiv.org/abs/2609.14261)|null|
-|**2026-09-12**|**DreamSat-Bench: Development and Initial Testing of a Testbed for AI-Based Pose Estimation from 3D Reconstruction**|Unconfirmed|[2609.14183](http://arxiv.org/abs/2609.14183)|null|
-|**2026-09-12**|**Visible Touch: Rendering Contact for Visuomotor Policies**|Unconfirmed|[2609.14156](http://arxiv.org/abs/2609.14156)|**[link](https://visibletouch.github.io/)**|
-|**2026-09-12**|**Vision-Force Admittance Learning for Peg Insertion into a Movable Hole**|Unconfirmed|[2609.14133](http://arxiv.org/abs/2609.14133)|**[link](https://ai4ce.github.io/VFAL/)**|
-|**2026-09-12**|**Rethinking the Implications of Human Feedback for Preference Learning in Human-Robot Collaboration**|Unconfirmed|[2609.13982](http://arxiv.org/abs/2609.13982)|null|
-|**2026-09-12**|**ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting**|Unconfirmed|[2609.13851](http://arxiv.org/abs/2609.13851)|null|
-|**2026-09-12**|**JumpStart Your Policy Learning with Lessons from 160,000 Training Runs**|Unconfirmed|[2609.13730](http://arxiv.org/abs/2609.13730)|null|
-|**2026-09-12**|**How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026**|Unconfirmed|[2609.13679](http://arxiv.org/abs/2609.13679)|null|
-|**2026-09-11**|**Runtime-Incremental Transformer for Reinforcement-Learning-Based Adaptive Control**|Unconfirmed|[2609.13545](http://arxiv.org/abs/2609.13545)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 20 / 85 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 20 / 85 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

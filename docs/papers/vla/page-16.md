@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2524 篇 · 第 16 / 51 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 16 / 51 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Unconfirmed|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
+|**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|Unconfirmed|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
+|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
+|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|Unconfirmed|[2610.01856](http://arxiv.org/abs/2610.01856)|null|
+|**2026-10-01**|**Continuous Conditioning of VLAs with Augmenting EMG and Visual Task Descriptors**|Unconfirmed|[2610.01794](http://arxiv.org/abs/2610.01794)|null|
+|**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|Unconfirmed|[2610.01741](http://arxiv.org/abs/2610.01741)|**[link](https://jiutian-vl.github.io/ATI-VLA-page/)**|
+|**2026-10-01**|**Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks**|Unconfirmed|[2610.01351](http://arxiv.org/abs/2610.01351)|null|
+|**2026-10-01**|**WBAG: A Whole-Body and Attached-Geometry Safety Framework for Vision-Language-Action Manipulation**|Unconfirmed|[2610.01083](http://arxiv.org/abs/2610.01083)|**[link](https://samuelzhen.com/projects/wbag)**|
+|**2026-10-01**|**Divide-and-Remember: Recursive Action-Relevant Memory for Long-Horizon VLA Policies**|Unconfirmed|[2610.00982](http://arxiv.org/abs/2610.00982)|null|
+|**2026-10-01**|**NarrativeFlow: Flow-Based Vision-Language-Action Model Using Robot Velocity Fields**|Unconfirmed|[2610.00981](http://arxiv.org/abs/2610.00981)|null|
+|**2026-10-01**|**eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing**|Unconfirmed|[2610.00913](http://arxiv.org/abs/2610.00913)|null|
+|**2026-10-01**|**TOAST: Stochastic Robot Action Tokenization for Autoregressive Vision-Language-Action Models**|Unconfirmed|[2610.00899](http://arxiv.org/abs/2610.00899)|**[link](https://kskshr.github.io/toast/)**|
+|**2026-09-30**|**ECoMEM: Explicit Concept Memory for Memory-Dependent Robot Control**|Unconfirmed|[2610.00801](http://arxiv.org/abs/2610.00801)|**[link](https://ecomem.github.io/)**|
 |**2026-09-30**|**MIKASA-Robo-VLA: Benchmarking Memory in VLA Models for Long-Horizon Manipulation**|Unconfirmed|[2610.00604](http://arxiv.org/abs/2610.00604)|null|
 |**2026-09-30**|**When Reasoning Helps Action: Monitoring and Steering Chain-of-Thought in Vision-Language-Action Policies**|Unconfirmed|[2610.00601](http://arxiv.org/abs/2610.00601)|null|
 |**2026-09-30**|**Token-World: World Modeling in Vision-Language Model Token Space for Robot Manipulation**|Unconfirmed|[2610.00575](http://arxiv.org/abs/2610.00575)|null|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**Remember What You Did: Action-History Memory with Dual-Expert Denoising for Long-Horizon Vision-Language-Action Policies**|Unconfirmed|[2609.37307](http://arxiv.org/abs/2609.37307)|null|
 |**2026-09-29**|**V-JEPA Policy: Building Effective World-Action Models on Predictive Visual Latents**|Unconfirmed|[2609.37250](http://arxiv.org/abs/2609.37250)|null|
 |**2026-09-29**|**EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation**|Unconfirmed|[2609.37181](http://arxiv.org/abs/2609.37181)|null|
-|**2026-09-29**|**Disentangling Spurious Correlations in Vision-Language-Action Models via Predicting Domain-Invariant Latent Lookahead**|Unconfirmed|[2609.37165](http://arxiv.org/abs/2609.37165)|**[link](https://dill-vla.github.io/)**|
-|**2026-09-29**|**Beyond Token Importance: Preserving Spatial Scaffolds for Efficient Vision-Language-Action Inference**|Unconfirmed|[2609.36967](http://arxiv.org/abs/2609.36967)|null|
-|**2026-09-29**|**AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations**|Unconfirmed|[2609.36915](http://arxiv.org/abs/2609.36915)|**[link](https://ruihuangnus.github.io/AeroManip-VLA-page/)**|
-|**2026-09-29**|**LexiconVLA: Learning Reusable Atomic Action Codebooks for Unseen Tasks**|Unconfirmed|[2609.36774](http://arxiv.org/abs/2609.36774)|null|
-|**2026-09-29**|**T $^2$ Mem: Learning Test-Time Memory for Robotics**|Unconfirmed|[2609.36720](http://arxiv.org/abs/2609.36720)|null|
-|**2026-09-29**|**Where Predictive Supervision Goes Shapes What VLA Policies Learn**|Unconfirmed|[2609.36645](http://arxiv.org/abs/2609.36645)|null|
-|**2026-09-29**|**Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning**|Unconfirmed|[2609.36588](http://arxiv.org/abs/2609.36588)|null|
-|**2026-09-29**|**Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment**|Unconfirmed|[2609.36540](http://arxiv.org/abs/2609.36540)|null|
-|**2026-09-28**|**Humanoid Loco-Manipulation With Discrete VLA Model**|Unconfirmed|[2609.35709](http://arxiv.org/abs/2609.35709)|null|
-|**2026-09-28**|**F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement**|Unconfirmed|[2609.35575](http://arxiv.org/abs/2609.35575)|null|
-|**2026-09-28**|**Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching**|Unconfirmed|[2609.35469](http://arxiv.org/abs/2609.35469)|null|
-|**2026-09-28**|**Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation**|Unconfirmed|[2609.35450](http://arxiv.org/abs/2609.35450)|null|
-|**2026-09-28**|**Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence**|Unconfirmed|[2609.35432](http://arxiv.org/abs/2609.35432)|null|
-|**2026-09-28**|**Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies**|Unconfirmed|[2609.35249](http://arxiv.org/abs/2609.35249)|null|
-|**2026-09-28**|**Zero-Shot Reactive Obstacle Avoidance for Generative Robot Policies**|Unconfirmed|[2609.35231](http://arxiv.org/abs/2609.35231)|null|
 
 </div>
 
-<p class="page-summary">共 2524 篇 · 第 16 / 51 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 16 / 51 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 1 / 19 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 1 / 19 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Unconfirmed|[2612.07450](https://arxiv.org/abs/2612.07450)|null|
+|**2026-12-04**|**AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction**|College of Intelligence Science and Technology<br>and the School of Future Technology <small>[Source](https://arxiv.org/html/2612.07435)</small>|[2612.07435](https://arxiv.org/abs/2612.07435)|null|
+|**2026-12-04**|**Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour**|Unconfirmed|[2612.07133](https://arxiv.org/abs/2612.07133)|null|
+|**2026-12-04**|**Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety**|Unconfirmed|[2612.06981](https://arxiv.org/abs/2612.06981)|null|
+|**2026-12-04**|**AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments**|Unconfirmed|[2612.06980](https://arxiv.org/abs/2612.06980)|null|
+|**2026-12-04**|**CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation**|Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.06923)</small>|[2612.06923](https://arxiv.org/abs/2612.06923)|null|
+|**2026-12-04**|**Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics**|Unconfirmed|[2612.06920](https://arxiv.org/abs/2612.06920)|**[link](https://github.com/By-Crux/thinking-faster)**|
+|**2026-12-03**|**$Ψ_{0.1}$ : A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation**|USC Physical Superintelligence Lab<br>Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.06431)</small>|[2612.06431](https://arxiv.org/abs/2612.06431)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|University of Washington <small>[Source](https://arxiv.org/html/2612.06297)</small>|[2612.06297](https://arxiv.org/abs/2612.06297)|**[link](https://research.nvidia.com/labs/amri/projects/RoboLINE)**|
 |**2026-12-03**|**Language to Co-Design (L2D): Towards Self Evolving Robots**|University of California, San Diego <small>[Source](https://arxiv.org/html/2612.06259)</small>|[2612.06259](https://arxiv.org/abs/2612.06259)|**[link](https://an-axolotl.github.io/Language-Co-Design/)**|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Unconfirmed|[2612.06159](https://arxiv.org/abs/2612.06159)|null|
@@ -72,18 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation**|Arizona State University<br>AZ <small>[Source](https://arxiv.org/html/2612.00517)</small>|[2612.00517](https://arxiv.org/abs/2612.00517)|null|
 |**2026-11-30**|**iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation**|Unconfirmed|[2612.00389](https://arxiv.org/abs/2612.00389)|**[link](https://camada-utfsm.github.io/icub-lerobot/)**|
 |**2026-11-30**|**Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads**|Unconfirmed|[2612.00188](https://arxiv.org/abs/2612.00188)|null|
-|**2026-11-30**|**Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.41803)</small>|[2611.41803](https://arxiv.org/abs/2611.41803)|**[link](https://alvinyh.github.io/Art2Sim/)**|
-|**2026-11-30**|**Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model**|ETH Zürich <small>[Source](https://arxiv.org/html/2611.41771)</small>|[2611.41771](https://arxiv.org/abs/2611.41771)|**[link](https://github.com/leggedrobotics/terrain-grounded-imagination)**|
-|**2026-11-30**|**WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception**|Zhejiang University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.41697)</small>|[2611.41697](https://arxiv.org/abs/2611.41697)|null|
-|**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|The University of Hong Kong<br>LimX Dynamics Technology Co <small>[Source](https://arxiv.org/html/2611.41658)</small>|[2611.41658](https://arxiv.org/abs/2611.41658)|**[link](https://song-kun.github.io/RAPID/)**|
-|**2026-11-30**|**HoloMotion-2 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.41643)</small>|[2611.41643](https://arxiv.org/abs/2611.41643)|null|
-|**2026-11-30**|**FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion**|University of Twente <small>[Source](https://arxiv.org/html/2611.41600)</small>|[2611.41600](https://arxiv.org/abs/2611.41600)|null|
-|**2026-11-30**|**Terrain-as-Mimic: Co-Optimization of Terrain and Policy for Multi-Contact Physics-Based Humanoid Motion Imitation**|Shanghai Research Institute for Intelligent Autonomous Systems<br>Tongji University <small>[Source](https://arxiv.org/html/2611.41517)</small>|[2611.41517](https://arxiv.org/abs/2611.41517)|null|
-|**2026-11-30**|**RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation**|Unconfirmed|[2611.41507](https://arxiv.org/abs/2611.41507)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 1 / 19 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 1 / 19 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

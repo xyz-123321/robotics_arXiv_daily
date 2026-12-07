@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 98 / 129 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 98 / 130 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-99.html">99</a>
 <a href="./page-100.html">100</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-99.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-08**|**ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory**|Unconfirmed|[2510.06664](http://arxiv.org/abs/2510.06664)|null|
+|**2025-10-08**|**VUGEN: Visual Understanding priors for GENeration**|Unconfirmed|[2510.06529](http://arxiv.org/abs/2510.06529)|null|
+|**2025-10-07**|**ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations**|Unconfirmed|[2510.06292](http://arxiv.org/abs/2510.06292)|null|
+|**2025-10-06**|**Surgeons Are Indian Males and Speech Therapists Are White Females: Auditing Biases in Vision-Language Models for Healthcare Professionals**|Unconfirmed|[2510.06280](http://arxiv.org/abs/2510.06280)|null|
+|**2025-10-07**|**Reasoning under Vision: Understanding Visual-Spatial Cognition in Vision-Language Models for CAPTCHA**|Unconfirmed|[2510.06067](http://arxiv.org/abs/2510.06067)|null|
+|**2025-10-07**|**Medical Vision Language Models as Policies for Robotic Surgery**|Unconfirmed|[2510.06064](http://arxiv.org/abs/2510.06064)|null|
+|**2025-10-07**|**Data Factory with Minimal Human Effort Using VLMs**|Unconfirmed|[2510.05722](http://arxiv.org/abs/2510.05722)|null|
+|**2025-10-07**|**Activation-Informed Pareto-Guided Low-Rank Compression for Efficient LLM/VLM**|Unconfirmed|[2510.05544](http://arxiv.org/abs/2510.05544)|null|
+|**2025-10-06**|**Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization**|Unconfirmed|[2510.05038](http://arxiv.org/abs/2510.05038)|**[link](https://github.com/IBM/test-time-hybrid-retrieval)**|
+|**2025-10-06**|**Efficient Navigation in Unknown Indoor Environments with Vision-Language Models**|Unconfirmed|[2510.04991](http://arxiv.org/abs/2510.04991)|null|
+|**2025-10-06**|**ViTs: Teaching Machines to See Time Series Anomalies Like Human Experts**|Unconfirmed|[2510.04710](http://arxiv.org/abs/2510.04710)|null|
+|**2025-10-06**|**Conditional Representation Learning for Customized Tasks**|Unconfirmed|[2510.04564](http://arxiv.org/abs/2510.04564)|**[link](https://github.com/XLearning-SCU/2025-NeurIPS-CRL)**|
+|**2025-10-06**|**VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery**|Unconfirmed|[2510.04479](http://arxiv.org/abs/2510.04479)|**[link](https://github.com/AIGeeksGroup/VaseVQA-3D)**|
+|**2025-10-06**|**MedCLM: Learning to Localize and Reason via a CoT-Curriculum in Medical Vision-Language Models**|Unconfirmed|[2510.04477](http://arxiv.org/abs/2510.04477)|null|
 |**2025-10-06**|**A.I.R.: Enabling Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering**|Unconfirmed|[2510.04428](http://arxiv.org/abs/2510.04428)|null|
 |**2025-10-06**|**Your Vision-Language Model Can't Even Count to 20: Exposing the Failures of VLMs in Compositional Counting**|Unconfirmed|[2510.04401](http://arxiv.org/abs/2510.04401)|null|
 |**2025-10-05**|**AgentTypo: Adaptive Typographic Prompt Injection Attacks against Black-box Multimodal Agents**|Unconfirmed|[2510.04257](http://arxiv.org/abs/2510.04257)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-02**|**Contrastive Representation Regularization for Vision-Language-Action Models**|Unconfirmed|[2510.01711](http://arxiv.org/abs/2510.01711)|null|
 |**2025-10-02**|**VaPR -- Vision-language Preference alignment for Reasoning**|Unconfirmed|[2510.01700](http://arxiv.org/abs/2510.01700)|null|
 |**2025-10-02**|**Look Less, Reason More: Rollout-Guided Adaptive Pixel-Space Reasoning**|Unconfirmed|[2510.01681](http://arxiv.org/abs/2510.01681)|null|
-|**2025-10-02**|**Source-Free Cross-Domain Continual Learning**|Unconfirmed|[2510.01649](http://arxiv.org/abs/2510.01649)|null|
-|**2025-10-02**|**FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models**|Unconfirmed|[2510.01642](http://arxiv.org/abs/2510.01642)|**[link](https://jimntu.github.io/FailSafe/)**|
-|**2025-10-02**|**ImageNet-Think-250K: A Large-Scale Synthetic Dataset for Multimodal Reasoning for Vision Language Models**|Unconfirmed|[2510.01582](http://arxiv.org/abs/2510.01582)|null|
-|**2025-10-03**|**Understanding Adversarial Transfer: Why Representation-Space Attacks Fail Where Data-Space Attacks Succeed**|Unconfirmed|[2510.01494](http://arxiv.org/abs/2510.01494)|null|
-|**2025-10-01**|**VL-KnG: Visual Scene Understanding for Navigation Goal Identification using Spatiotemporal Knowledge Graphs**|Unconfirmed|[2510.01483](http://arxiv.org/abs/2510.01483)|null|
-|**2025-10-01**|**Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories**|Unconfirmed|[2510.01454](http://arxiv.org/abs/2510.01454)|**[link](https://bigml-cs-ucla.github.io/XMAS-project-page/)**|
-|**2025-10-01**|**GeoSURGE: Geo-localization using Semantic Fusion with Hierarchy of Geographic Embeddings**|Unconfirmed|[2510.01448](http://arxiv.org/abs/2510.01448)|null|
-|**2025-10-01**|**VENTURA: Adapting Image Diffusion Models for Unified Task Conditioned Navigation**|Unconfirmed|[2510.01388](http://arxiv.org/abs/2510.01388)|null|
-|**2025-10-01**|**Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models**|Unconfirmed|[2510.01304](http://arxiv.org/abs/2510.01304)|**[link](https://github.com/yuzeng0-0/AGILE)**|
-|**2025-10-01**|**Dirichlet-Prior Shaping: Guiding Expert Specialization in Upcycled MoEs**|Unconfirmed|[2510.01185](http://arxiv.org/abs/2510.01185)|null|
-|**2025-09-30**|**MLA: A Multisensory Language-Action Model for Multimodal Understanding and Forecasting in Robotic Manipulation**|Unconfirmed|[2509.26642](http://arxiv.org/abs/2509.26642)|**[link](https://robotic-mla.github.io/)**|
-|**2025-09-30**|**Query-Kontext: An Unified Multimodal Model for Image Generation and Editing**|Unconfirmed|[2509.26641](http://arxiv.org/abs/2509.26641)|null|
-|**2025-09-30**|**Clarification as Supervision: Reinforcement Learning for Vision-Language Interfaces**|Unconfirmed|[2509.26594](http://arxiv.org/abs/2509.26594)|null|
-|**2025-09-30**|**The Invisible Mentor: Inferring User Actions from Screen Recordings to Recommend Better Workflows**|Unconfirmed|[2509.26557](http://arxiv.org/abs/2509.26557)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 98 / 129 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 98 / 130 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-99.html">99</a>
 <a href="./page-100.html">100</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-99.html" rel="next">下一页</a>
 </nav>
 

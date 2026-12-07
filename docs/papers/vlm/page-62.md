@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 62 / 129 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 62 / 130 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-63.html">63</a>
 <a href="./page-64.html">64</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-63.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-18**|**Unified Spatio-Temporal Token Scoring for Efficient Video VLMs**|Unconfirmed|[2603.18004](http://arxiv.org/abs/2603.18004)|null|
+|**2026-03-18**|**Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models**|Unconfirmed|[2603.18002](http://arxiv.org/abs/2603.18002)|**[link](https://kevinqu7.github.io/loc3r-vlm)**|
+|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
+|**2026-03-18**|**Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients**|Unconfirmed|[2603.17809](http://arxiv.org/abs/2603.17809)|**[link](https://github.com/ucas-xiang/QIG)**|
+|**2026-03-18**|**Evidence Packing for Cross-Domain Image Deepfake Detection with LVLMs**|Unconfirmed|[2603.17761](http://arxiv.org/abs/2603.17761)|null|
+|**2026-03-18**|**SARE: Sample-wise Adaptive Reasoning for Training-free Fine-grained Visual Recognition**|Unconfirmed|[2603.17729](http://arxiv.org/abs/2603.17729)|null|
+|**2026-03-18**|**Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos**|Unconfirmed|[2603.17693](http://arxiv.org/abs/2603.17693)|null|
+|**2026-03-18**|**WeatherReasonSeg: A Benchmark for Weather-Aware Reasoning Segmentation in Visual Language Models**|Unconfirmed|[2603.17680](http://arxiv.org/abs/2603.17680)|null|
+|**2026-03-18**|**AgentVLN: Towards Agentic Vision-and-Language Navigation**|Unconfirmed|[2603.17670](http://arxiv.org/abs/2603.17670)|**[link](https://github.com/Allenxinn/AgentVLN)**|
+|**2026-03-18**|**Interpretable Cross-Domain Few-Shot Learning with Rectified Target-Domain Local Alignment**|Unconfirmed|[2603.17655](http://arxiv.org/abs/2603.17655)|null|
+|**2026-03-18**|**MM-OVSeg:Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing**|Unconfirmed|[2603.17528](http://arxiv.org/abs/2603.17528)|**[link](https://github.com/Jimmyxichen/MM-OVSeg)**|
+|**2026-03-18**|**PCA-Seg: Revisiting Cost Aggregation for Open-Vocabulary Semantic and Part Segmentation**|Unconfirmed|[2603.17520](http://arxiv.org/abs/2603.17520)|null|
+|**2026-03-18**|**Interpreting Context-Aware Human Preferences for Multi-Objective Robot Navigation**|Unconfirmed|[2603.17510](http://arxiv.org/abs/2603.17510)|null|
+|**2026-03-18**|**VLM2Rec: Resolving Modality Collapse in Vision-Language Model Embedders for Multimodal Sequential Recommendation**|Unconfirmed|[2603.17450](http://arxiv.org/abs/2603.17450)|null|
 |**2026-03-18**|**AdaZoom-GUI: Adaptive Zoom-based GUI Grounding with Instruction Refinement**|Unconfirmed|[2603.17441](http://arxiv.org/abs/2603.17441)|null|
 |**2026-03-18**|**Harnessing the Power of Foundation Models for Accurate Material Classification**|Unconfirmed|[2603.17390](http://arxiv.org/abs/2603.17390)|null|
 |**2026-03-18**|**Shot-Aware Frame Sampling for Video Understanding**|Unconfirmed|[2603.17374](http://arxiv.org/abs/2603.17374)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-16**|**Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**|Unconfirmed|[2603.15557](http://arxiv.org/abs/2603.15557)|null|
 |**2026-03-16**|**ViX-Ray: A Vietnamese Chest X-Ray Dataset for Vision-Language Models**|Unconfirmed|[2603.15513](http://arxiv.org/abs/2603.15513)|null|
 |**2026-03-16**|**MA-VLCM: A Vision Language Critic Model for Value Estimation of Policies in Multi-Agent Team Settings**|Unconfirmed|[2603.15418](http://arxiv.org/abs/2603.15418)|null|
-|**2026-03-16**|**Pointing-Based Object Recognition**|Unconfirmed|[2603.15403](http://arxiv.org/abs/2603.15403)|null|
-|**2026-03-16**|**Directional Embedding Smoothing for Robust Vision Language Models**|Unconfirmed|[2603.15259](http://arxiv.org/abs/2603.15259)|null|
-|**2026-03-16**|**HalDec-Bench: Benchmarking Hallucination Detector in Image Captioning**|Unconfirmed|[2603.15253](http://arxiv.org/abs/2603.15253)|null|
-|**2026-03-16**|**Multi-turn Physics-informed Vision-language Model for Physics-grounded Anomaly Detection**|Unconfirmed|[2603.15237](http://arxiv.org/abs/2603.15237)|null|
-|**2026-03-16**|**Efficient Document Parsing via Parallel Token Prediction**|Unconfirmed|[2603.15206](http://arxiv.org/abs/2603.15206)|null|
-|**2026-03-16**|**DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer**|Unconfirmed|[2603.15166](http://arxiv.org/abs/2603.15166)|null|
-|**2026-03-16**|**Vision-Language Model Based Multi-Expert Fusion for CT Image Classification**|Unconfirmed|[2603.15154](http://arxiv.org/abs/2603.15154)|null|
-|**2026-03-16**|**Confusion-Aware In-Context-Learning for Vision-Language Models in Robotic Manipulation**|Unconfirmed|[2603.15134](http://arxiv.org/abs/2603.15134)|null|
-|**2026-03-16**|**Molecular Identifier Visual Prompt and Verifiable Reinforcement Learning for Chemical Reaction Diagram Parsing**|Unconfirmed|[2603.15011](http://arxiv.org/abs/2603.15011)|null|
-|**2026-03-16**|**MMSpec: Benchmarking Speculative Decoding for Vision-Language Models**|Unconfirmed|[2603.14989](http://arxiv.org/abs/2603.14989)|null|
-|**2026-03-16**|**Balancing Saliency and Coverage: Semantic Prominence-Aware Budgeting for Visual Token Compression in VLMs**|Unconfirmed|[2603.14892](http://arxiv.org/abs/2603.14892)|null|
-|**2026-03-16**|**LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models**|Unconfirmed|[2603.14882](http://arxiv.org/abs/2603.14882)|null|
-|**2026-03-16**|**RealVLG-R1: A Large-Scale Real-World Visual-Language Grounding Benchmark for Robotic Perception and Manipulation**|Unconfirmed|[2603.14880](http://arxiv.org/abs/2603.14880)|**[link](https://github.com/lif314/RealVLG-R1)**|
-|**2026-03-16**|**Two Birds, One Projection: Harmonizing Safety and Utility in LVLMs via Inference-time Feature Projection**|Unconfirmed|[2603.14825](http://arxiv.org/abs/2603.14825)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 62 / 129 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 62 / 130 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-63.html">63</a>
 <a href="./page-64.html">64</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-63.html" rel="next">下一页</a>
 </nav>
 

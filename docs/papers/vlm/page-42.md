@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 42 / 129 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 42 / 130 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-43.html">43</a>
 <a href="./page-44.html">44</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-43.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|Unconfirmed|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
+|**2026-06-18**|**Timage: A Generative Text-in-Image Paradigm for Fine-Tuning Vision-Language Models**|Unconfirmed|[2606.19944](http://arxiv.org/abs/2606.19944)|null|
+|**2026-06-18**|**Occ-VLM: Occupancy Grounded Vision Language Model for Indoor Scene Understanding**|Unconfirmed|[2606.19776](http://arxiv.org/abs/2606.19776)|null|
+|**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|Unconfirmed|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
+|**2026-06-18**|**Exploring Multi-Modal Large Language Models and Two-Stage Fine-Tuning for Fashion Image Retrieval**|Unconfirmed|[2606.19684](http://arxiv.org/abs/2606.19684)|null|
+|**2026-06-17**|**SAFE-Cascade: Cost-Adaptive Vision-Language Routing for Chart Question Answering**|Unconfirmed|[2606.19646](http://arxiv.org/abs/2606.19646)|null|
+|**2026-06-17**|**VCG: A Multimodal Retrieval Framework for E-Commerce Video Feeds under Extreme Cold-Start Conditions**|Unconfirmed|[2606.19627](http://arxiv.org/abs/2606.19627)|null|
+|**2026-06-17**|**Fail-RAG : A Retrieval Augmented Generation Informed Framework for Robot Failure Identification**|Unconfirmed|[2606.19598](http://arxiv.org/abs/2606.19598)|null|
+|**2026-06-17**|**Language-Instructed Vision Embeddings for Controllable and Generalizable Perception**|Unconfirmed|[2606.19584](http://arxiv.org/abs/2606.19584)|null|
+|**2026-06-17**|**Concept Flow Models: Anchoring Concept-Based Reasoning with Hierarchical Bottlenecks**|Unconfirmed|[2606.19489](http://arxiv.org/abs/2606.19489)|null|
+|**2026-06-17**|**Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|Unconfirmed|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
+|**2026-06-17**|**A Unified Framework for Efficient Remote Sensing Visual Question Answering: Adapting Dual, Hybrid, and Encoder-Decoder Architectures**|Unconfirmed|[2606.19277](http://arxiv.org/abs/2606.19277)|null|
+|**2026-06-17**|**A Multi-Domain Benchmark for Detecting AI-Generated Text-Rich Images from GPT-Image-2**|Unconfirmed|[2606.19259](http://arxiv.org/abs/2606.19259)|null|
+|**2026-06-17**|**OneCanvas: 3D Scene Understanding via Panoramic Reprojection**|Unconfirmed|[2606.19253](http://arxiv.org/abs/2606.19253)|**[link](https://baranowskibrt.github.io/onecanvas/)**|
 |**2026-06-17**|**ReSiReg: Towards Spatially Consistent Semantics in Language-Conditioned Robotic Tasks**|Unconfirmed|[2606.19088](http://arxiv.org/abs/2606.19088)|null|
 |**2026-06-17**|**DREAM: Extending Vision-Language Models with Dual-Objective Encoding for Cross-Modal Retrieval**|Unconfirmed|[2606.19062](http://arxiv.org/abs/2606.19062)|null|
 |**2026-06-17**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: From Evaluation to Diagnosis**|Unconfirmed|[2606.19053](http://arxiv.org/abs/2606.19053)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-15**|**Semantic Flip: Synthetic OOD Generation for Robust Refusal in Embodied Question Answering and Spatial Localization**|Unconfirmed|[2606.16898](http://arxiv.org/abs/2606.16898)|**[link](https://github.com/ndb796/SemanticFlip)**|
 |**2026-06-15**|**LLM-based Visual Code Completion for Aerospace Geometric Design**|Unconfirmed|[2606.16806](http://arxiv.org/abs/2606.16806)|null|
 |**2026-06-15**|**LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control**|Unconfirmed|[2606.16802](http://arxiv.org/abs/2606.16802)|null|
-|**2026-06-15**|**Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment**|Unconfirmed|[2606.16799](http://arxiv.org/abs/2606.16799)|**[link](https://github.com/YMlinfeng/MST-CLIPIQA)**|
-|**2026-06-15**|**Look Again Before You Abstain:Budgeted Conformal Evidence Acquisition for Reliable Vision-Language Model**|Unconfirmed|[2606.16667](http://arxiv.org/abs/2606.16667)|null|
-|**2026-06-15**|**Vision-Language Models as Zero-Annotation Oracles in Histopathology**|Unconfirmed|[2606.16658](http://arxiv.org/abs/2606.16658)|**[link](https://github.com/VishalJ99/vlm-wsi-auto-context)**|
-|**2026-06-15**|**Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?**|Unconfirmed|[2606.16583](http://arxiv.org/abs/2606.16583)|null|
-|**2026-06-15**|**PROSE: Training-Free Egocentric Scene Registration with Vision-Language Models**|Unconfirmed|[2606.16569](http://arxiv.org/abs/2606.16569)|**[link](https://rckola.github.io/prose/)**|
-|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|Unconfirmed|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
-|**2026-06-15**|**Chronological Blindness: Benchmarking Temporal Reasoning in Vision-Language Models with CHRONOSIGHT**|Unconfirmed|[2606.16334](http://arxiv.org/abs/2606.16334)|null|
-|**2026-06-15**|**VisualClaw: A Real-Time, Personalized Agent for the Physical World**|Unconfirmed|[2606.16295](http://arxiv.org/abs/2606.16295)|null|
-|**2026-06-15**|**KeepLoRA++: Continual Learning with Layer-Scaled Residual Gradient Adaptation**|Unconfirmed|[2606.16256](http://arxiv.org/abs/2606.16256)|**[link](https://github.com/MaolinLuo/KeepLoRA)**|
-|**2026-06-15**|**Closed-Loop Triplet Synergistic Generation for Long-Form Video**|Unconfirmed|[2606.16184](http://arxiv.org/abs/2606.16184)|null|
-|**2026-06-15**|**TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting**|Unconfirmed|[2606.16173](http://arxiv.org/abs/2606.16173)|null|
-|**2026-06-15**|**Training-Free Open-Vocabulary Visual Grounding for Remote Sensing Images and Videos**|Unconfirmed|[2606.16124](http://arxiv.org/abs/2606.16124)|null|
-|**2026-06-15**|**Thinking with Visual Grounding**|Unconfirmed|[2606.16122](http://arxiv.org/abs/2606.16122)|null|
-|**2026-06-15**|**Tool-IQA: Augmenting Image Quality Assessment with Simple Tools**|Unconfirmed|[2606.16082](http://arxiv.org/abs/2606.16082)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 42 / 129 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 42 / 130 页 · 显示 2051–2100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-41.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-43.html">43</a>
 <a href="./page-44.html">44</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-43.html" rel="next">下一页</a>
 </nav>
 

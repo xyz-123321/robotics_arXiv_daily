@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 56 / 85 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 56 / 85 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-07**|**A Hetero-Associative Sequential Memory Model Utilizing Neuromorphic Signals: Validated on a Mobile Manipulator**|Unconfirmed|[2512.07032](http://arxiv.org/abs/2512.07032)|null|
+|**2025-12-07**|**VideoVLA: Video Generators Can Be Generalizable Robot Manipulators**|Unconfirmed|[2512.06963](http://arxiv.org/abs/2512.06963)|**[link](https://videovla-nips2025.github.io)**|
+|**2025-12-07**|**MIND-V: Hierarchical Video Generation for Long-Horizon Robotic Manipulation with RL-based Physical Alignment**|Unconfirmed|[2512.06628](http://arxiv.org/abs/2512.06628)|null|
+|**2025-12-04**|**Closed-Loop Robotic Manipulation of Transparent Substrates for Self-Driving Laboratories using Deep Learning Micro-Error Correction**|Unconfirmed|[2512.06038](http://arxiv.org/abs/2512.06038)|null|
+|**2025-12-05**|**SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models**|Unconfirmed|[2512.05955](http://arxiv.org/abs/2512.05955)|null|
+|**2025-12-05**|**Correspondence-Oriented Imitation Learning: Flexible Visuomotor Control with 3D Conditioning**|Unconfirmed|[2512.05953](http://arxiv.org/abs/2512.05953)|null|
+|**2025-12-05**|**World Models That Know When They Don't Know: Controllable Video Generation with Calibrated Uncertainty**|Unconfirmed|[2512.05927](http://arxiv.org/abs/2512.05927)|null|
+|**2025-12-05**|**Real-time Remote Tracking and Autonomous Planning for Whale Rendezvous using Robots**|Unconfirmed|[2512.05808](http://arxiv.org/abs/2512.05808)|null|
+|**2025-12-05**|**3D Path Planning for Robot-assisted Vertebroplasty from Arbitrary Bi-plane X-ray via Differentiable Rendering**|Unconfirmed|[2512.05803](http://arxiv.org/abs/2512.05803)|null|
+|**2025-12-05**|**Curvature-Regularized Variational Autoencoder for 3D Scene Reconstruction from Sparse Depth**|Unconfirmed|[2512.05783](http://arxiv.org/abs/2512.05783)|**[link](https://github.com/Maryousefi/GeoVAE-3D)**|
+|**2025-12-05**|**An Integrated System for WEEE Sorting Employing X-ray Imaging, AI-based Object Detection and Segmentation, and Delta Robot Manipulation**|Unconfirmed|[2512.05599](http://arxiv.org/abs/2512.05599)|null|
+|**2025-12-05**|**A Comprehensive Framework for Automated Quality Control in the Automotive Industry**|Unconfirmed|[2512.05579](http://arxiv.org/abs/2512.05579)|null|
 |**2025-12-05**|**MIND: Multi-rationale INtegrated Discriminative Reasoning Framework for Multi-modal Large Models**|Unconfirmed|[2512.05530](http://arxiv.org/abs/2512.05530)|**[link](https://github.com/YuChuang1205/MIND)**|
 |**2025-12-05**|**Distributed scalable coupled policy algorithm for networked multi-agent reinforcement learning**|Unconfirmed|[2512.05447](http://arxiv.org/abs/2512.05447)|null|
 |**2025-12-05**|**State-Conditional Adversarial Learning: An Off-Policy Visual Domain Transfer Method for End-to-End Imitation Learning**|Unconfirmed|[2512.05335](http://arxiv.org/abs/2512.05335)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-03**|**A Novel Approach to Tomato Harvesting Using a Hybrid Gripper with Semantic Segmentation and Keypoint Detection**|Unconfirmed|[2512.03684](http://arxiv.org/abs/2512.03684)|null|
 |**2025-12-03**|**RoboScape-R: Unified Reward-Observation World Models for Generalizable Robotics Training via RL**|Unconfirmed|[2512.03556](http://arxiv.org/abs/2512.03556)|null|
 |**2025-12-03**|**AdaPower: Specializing World Foundation Models for Predictive Manipulation**|Unconfirmed|[2512.03538](http://arxiv.org/abs/2512.03538)|null|
-|**2025-12-03**|**PerFACT: Motion Policy with LLM-Powered Dataset Synthesis and Fusion Action-Chunking Transformers**|Unconfirmed|[2512.03444](http://arxiv.org/abs/2512.03444)|null|
-|**2025-12-03**|**Multimodal Reinforcement Learning with Agentic Verifier for AI Agents**|Unconfirmed|[2512.03438](http://arxiv.org/abs/2512.03438)|null|
-|**2025-12-03**|**World Models for Autonomous Navigation of Terrestrial Robots from LIDAR Observations**|Unconfirmed|[2512.03429](http://arxiv.org/abs/2512.03429)|null|
-|**2025-12-03**|**What Is The Best 3D Scene Representation for Robotics? From Geometric to Foundation Models**|Unconfirmed|[2512.03422](http://arxiv.org/abs/2512.03422)|null|
-|**2025-12-03**|**GOMP: Grasped Object Manifold Projection for Multimodal Imitation Learning of Manipulation**|Unconfirmed|[2512.03347](http://arxiv.org/abs/2512.03347)|null|
-|**2025-12-02**|**KALIKO: Kalman-Implicit Koopman Operator Learning For Prediction of Nonlinear Dynamical Systems**|Unconfirmed|[2512.03256](http://arxiv.org/abs/2512.03256)|null|
-|**2025-12-02**|**Video2Act: A Dual-System Video Diffusion Policy with Robotic Spatio-Motional Modeling**|Unconfirmed|[2512.03044](http://arxiv.org/abs/2512.03044)|null|
-|**2025-12-02**|**SMP: Reusable Score-Matching Motion Priors for Physics-Based Character Control**|Unconfirmed|[2512.03028](http://arxiv.org/abs/2512.03028)|null|
-|**2025-12-02**|**Experimental Characterization of Fingertip Trajectory following for a 3-DoF Series-Parallel Hybrid Robotic Finger**|Unconfirmed|[2512.02951](http://arxiv.org/abs/2512.02951)|null|
-|**2025-12-02**|**SwarmDiffusion: End-To-End Traversability-Guided Diffusion for Embodiment-Agnostic Navigation of Heterogeneous Robots**|Unconfirmed|[2512.02851](http://arxiv.org/abs/2512.02851)|null|
-|**2025-12-02**|**Phase-Adaptive LLM Framework with Multi-Stage Validation for Construction Robot Task Allocation: A Systematic Benchmark Against Traditional Optimization Algorithms**|Unconfirmed|[2512.02810](http://arxiv.org/abs/2512.02810)|null|
-|**2025-12-02**|**Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols**|Unconfirmed|[2512.02787](http://arxiv.org/abs/2512.02787)|**[link](https://x1nyuzhou.github.io/vifailback.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 56 / 85 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 56 / 85 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>

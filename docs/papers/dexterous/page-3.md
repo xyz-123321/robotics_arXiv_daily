@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 760 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 763 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Unconfirmed|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
+|**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|Unconfirmed|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
+|**2026-11-11**|**Video-Action Models for Data-Efficient Industrial Manipulation**|Unconfirmed|[2611.15974](https://arxiv.org/abs/2611.15974)|**[link](https://www.mimicrobotics.com/blog/video-action-models-for-data-efficient-industrial-manipulation)**|
 |**2026-11-11**|**BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation**|Unconfirmed|[2611.15317](https://arxiv.org/abs/2611.15317)|**[link](https://github.com/Kchu/BiPOP)**|
 |**2026-11-10**|**LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning**|Unconfirmed|[2611.14048](http://arxiv.org/abs/2611.14048)|null|
 |**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|Unconfirmed|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
@@ -80,13 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-24**|**RBGA: Residual-Budget Guide Arbitration for Offline-to-Online Safe Reinforcement Learning in Dexterous Manipulation**|Unconfirmed|[2610.33494](http://arxiv.org/abs/2610.33494)|null|
 |**2026-10-24**|**Learning Dexterous Manipulation: Hands, Simulators, Training, and Evaluation**|Unconfirmed|[2610.33486](http://arxiv.org/abs/2610.33486)|null|
 |**2026-10-24**|**MDPO: Multi-constraint Dexterous Policy Optimization with Reinforcement Learning**|Unconfirmed|[2610.33480](http://arxiv.org/abs/2610.33480)|null|
-|**2026-10-24**|**MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation**|Unconfirmed|[2610.33446](http://arxiv.org/abs/2610.33446)|null|
-|**2026-10-23**|**ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration**|Unconfirmed|[2610.33241](http://arxiv.org/abs/2610.33241)|null|
-|**2026-10-23**|**DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection**|Unconfirmed|[2610.32969](http://arxiv.org/abs/2610.32969)|**[link](https://amberxie88.github.io/dexport/)**|
 
 </div>
 
-<p class="page-summary">共 760 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 763 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

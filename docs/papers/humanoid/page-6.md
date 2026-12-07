@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 6 / 19 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 6 / 19 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data**|Unconfirmed|[2610.09117](http://arxiv.org/abs/2610.09117)|**[link](https://hybridrobotics.github.io/workhorse/)**|
+|**2026-10-06**|**PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones**|Unconfirmed|[2610.08737](http://arxiv.org/abs/2610.08737)|null|
+|**2026-10-06**|**Humanoid Horizon: Extending Task Horizon in Whole-Body Loco-Manipulation via Parallel Training, Dynamic Starting, and Reward Gating**|Unconfirmed|[2610.08320](http://arxiv.org/abs/2610.08320)|**[link](https://haozhuo-zhang.github.io/Humanoid-Horizon-project-page/)**|
+|**2026-10-13**|**iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction**|Unconfirmed|[2610.08120](http://arxiv.org/abs/2610.08120)|null|
+|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
+|**2026-10-05**|**What the Elevation Map Cannot See: Semantic-Aware Locomotion and Execution-Aware Navigation for Humanoid Robot**|Unconfirmed|[2610.07396](http://arxiv.org/abs/2610.07396)|null|
+|**2026-10-05**|**R2RI: A Multi-View Event and RGB Dataset for Robot-to-Robot Interaction**|Unconfirmed|[2610.07117](http://arxiv.org/abs/2610.07117)|**[link](https://github.com/MagriniGabriele/R2RI)**|
+|**2026-10-05**|**BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking**|Unconfirmed|[2610.07052](http://arxiv.org/abs/2610.07052)|null|
 |**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
 |**2026-10-09**|**Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot**|Unconfirmed|[2610.06153](http://arxiv.org/abs/2610.06153)|null|
 |**2026-10-05**|**From Social Reasoning to Embodied Interaction: An Agentic Framework for Social Robots**|Unconfirmed|[2610.05964](http://arxiv.org/abs/2610.05964)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**LLM-based Conversational AI Knowledge Assistant for MyBuddy Humanoid Robot**|Unconfirmed|[2609.24742](http://arxiv.org/abs/2609.24742)|null|
 |**2026-09-21**|**Smoothness as a Constraint for Stable Humanoid Locomotion**|Unconfirmed|[2609.24552](http://arxiv.org/abs/2609.24552)|null|
 |**2026-09-22**|**MIRA: Real-Time Full-Duplex Human-Robot Interaction for Embodied Companions**|Unconfirmed|[2609.24547](http://arxiv.org/abs/2609.24547)|null|
-|**2026-09-21**|**Phrase-Level Robotic Guqin Performance: Bimanual Motion Planning and Audio-Tactile Interaction Monitoring**|Unconfirmed|[2609.24133](http://arxiv.org/abs/2609.24133)|null|
-|**2026-09-21**|**Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation**|Unconfirmed|[2609.23968](http://arxiv.org/abs/2609.23968)|null|
-|**2026-09-20**|**UniPoint: Unified Point-Level Sensor Fusion for Humanoid Locomotion Across Challenging Terrains**|Unconfirmed|[2609.23666](http://arxiv.org/abs/2609.23666)|**[link](https://youtu.be/Rd9YyfOxvmY)**|
-|**2026-09-20**|**PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots**|Unconfirmed|[2609.23610](http://arxiv.org/abs/2609.23610)|**[link](https://github.com/Agibot-Spatial-Intelligence/PRIMO)**|
-|**2026-09-20**|**STRIDER: Stepping-Enabled Multi-Gait Hierarchical 3D Loco-Manipulation Framework for Humanoid Robots**|Unconfirmed|[2609.23483](http://arxiv.org/abs/2609.23483)|**[link](https://youtu.be/gf5RWjCZXtA)**|
-|**2026-09-20**|**EmoPose: Vision-Language Model Guided Emotion-Aware Gesture Generation for Humanoid Robots**|Unconfirmed|[2609.23414](http://arxiv.org/abs/2609.23414)|null|
-|**2026-09-18**|**HIGenNTO: Scalable Humanoid Interaction Generation via Noise-Space Trajectory Optimization**|Unconfirmed|[2609.22611](http://arxiv.org/abs/2609.22611)|null|
-|**2026-09-17**|**SAGE: Safety-Aligned Gradient Enforcement for Human--Robot Collaboration**|Unconfirmed|[2609.21130](http://arxiv.org/abs/2609.21130)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 6 / 19 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 6 / 19 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 72 / 85 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 72 / 85 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-18**|**PROD: Palpative Reconstruction of Deformable Objects through Elastostatic Signed Distance Functions**|Unconfirmed|[2508.12554](http://arxiv.org/abs/2508.12554)|null|
+|**2025-08-17**|**EgoLoc: A Generalizable Solution for Temporal Interaction Localization in Egocentric Videos**|Unconfirmed|[2508.12349](http://arxiv.org/abs/2508.12349)|**[link](https://github.com/IRMVLab/EgoLoc)**|
+|**2025-08-17**|**Bimanual Robot-Assisted Dressing: A Spherical Coordinate-Based Strategy for Tight-Fitting Garments**|Unconfirmed|[2508.12274](http://arxiv.org/abs/2508.12274)|null|
+|**2025-08-17**|**Robot Trains Robot: Automatic Real-World Policy Adaptation and Learning for Humanoids**|Unconfirmed|[2508.12252](http://arxiv.org/abs/2508.12252)|null|
+|**2025-08-16**|**Belief-Conditioned One-Step Diffusion: Real-Time Trajectory Planning with Just-Enough Sensing**|Unconfirmed|[2508.12166](http://arxiv.org/abs/2508.12166)|null|
+|**2025-08-16**|**OASIS: Real-Time Opti-Acoustic Sensing for Intervention Systems in Unstructured Environments**|Unconfirmed|[2508.12071](http://arxiv.org/abs/2508.12071)|null|
+|**2025-08-16**|**Fully Spiking Actor-Critic Neural Network for Robotic Manipulation**|Unconfirmed|[2508.12038](http://arxiv.org/abs/2508.12038)|null|
+|**2025-08-16**|**OmniD: Generalizable Robot Manipulation Policy via Image-Based BEV Representation**|Unconfirmed|[2508.11898](http://arxiv.org/abs/2508.11898)|**[link](https://github.com/1mather/omnid.git)**|
+|**2025-08-15**|**Limitation Learning: Catching Adverse Dialog with GAIL**|Unconfirmed|[2508.11767](http://arxiv.org/abs/2508.11767)|null|
+|**2025-08-15**|**MultiPark: Multimodal Parking Transformer with Next-Segment Prediction**|Unconfirmed|[2508.11537](http://arxiv.org/abs/2508.11537)|null|
+|**2025-08-15**|**Learning Differentiable Reachability Maps for Optimization-based Humanoid Motion Generation**|Unconfirmed|[2508.11275](http://arxiv.org/abs/2508.11275)|null|
+|**2025-08-15**|**Multi-Group Equivariant Augmentation for Reinforcement Learning in Robot Manipulation**|Unconfirmed|[2508.11204](http://arxiv.org/abs/2508.11204)|null|
 |**2025-08-15**|**Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward**|Unconfirmed|[2508.11143](http://arxiv.org/abs/2508.11143)|null|
 |**2025-08-14**|**Robot Policy Evaluation for Sim-to-Real Transfer: A Benchmarking Perspective**|Unconfirmed|[2508.11117](http://arxiv.org/abs/2508.11117)|null|
 |**2025-08-14**|**GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning**|Unconfirmed|[2508.11049](http://arxiv.org/abs/2508.11049)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-08**|**PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation**|Unconfirmed|[2508.05976](http://arxiv.org/abs/2508.05976)|null|
 |**2025-08-07**|**Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation**|Unconfirmed|[2508.05635](http://arxiv.org/abs/2508.05635)|**[link](https://genie-envisioner.github.io/)**|
 |**2025-08-07**|**Towards Generalizable Safety in Crowd Navigation via Conformal Uncertainty Handling**|Unconfirmed|[2508.05634](http://arxiv.org/abs/2508.05634)|**[link](https://gen-safe-nav.github.io/.)**|
-|**2025-08-07**|**Robust adaptive fuzzy sliding mode control for trajectory tracking for of cylindrical manipulator**|Unconfirmed|[2508.05584](http://arxiv.org/abs/2508.05584)|null|
-|**2025-08-07**|**Do Robots Really Need Anthropomorphic Hands?**|Unconfirmed|[2508.05415](http://arxiv.org/abs/2508.05415)|null|
-|**2025-08-07**|**Real-Time Iteration Scheme for Diffusion Policy**|Unconfirmed|[2508.05396](http://arxiv.org/abs/2508.05396)|null|
-|**2025-08-07**|**ASkDAgger: Active Skill-level Data Aggregation for Interactive Imitation Learning**|Unconfirmed|[2508.05310](http://arxiv.org/abs/2508.05310)|null|
-|**2025-08-07**|**Learning to See and Act: Task-Aware View Planning for Robotic Manipulation**|Unconfirmed|[2508.05186](http://arxiv.org/abs/2508.05186)|**[link](https://hcplab-sysu.github.io/TAVP)**|
-|**2025-08-07**|**Cognitive Duality for Adaptive Web Agents**|Unconfirmed|[2508.05081](http://arxiv.org/abs/2508.05081)|null|
-|**2025-08-07**|**Analyzing the Impact of Multimodal Perception on Sample Complexity and Optimization Landscapes in Imitation Learning**|Unconfirmed|[2508.05077](http://arxiv.org/abs/2508.05077)|null|
-|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|Unconfirmed|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
-|**2025-08-06**|**Optimization of sliding control parameters for a 3-dof robot arm using genetic algorithm (GA)**|Unconfirmed|[2508.04009](http://arxiv.org/abs/2508.04009)|null|
-|**2025-08-05**|**Constraint-Preserving Data Generation for Visuomotor Policy Learning**|Unconfirmed|[2508.03944](http://arxiv.org/abs/2508.03944)|**[link](https://cp-gen.github.io)**|
-|**2025-08-05**|**DiWA: Diffusion Policy Adaptation with World Models**|Unconfirmed|[2508.03645](http://arxiv.org/abs/2508.03645)|null|
-|**2025-08-05**|**ActionSink: Toward Precise Robot Manipulation with Dynamic Integration of Action Flow**|Unconfirmed|[2508.03218](http://arxiv.org/abs/2508.03218)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 72 / 85 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 72 / 85 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>

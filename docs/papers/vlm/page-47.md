@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 47 / 129 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 47 / 130 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-48.html">48</a>
 <a href="./page-49.html">49</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-48.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|Unconfirmed|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
+|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
+|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|Unconfirmed|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
+|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|Unconfirmed|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
+|**2026-05-11**|**Progressive Photorealistic Simplification**|Unconfirmed|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
+|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|Unconfirmed|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
+|**2026-05-11**|**AnomalyClaw: A Universal Visual Anomaly Detection Agent via Tool-Grounded Refutation**|Unconfirmed|[2605.10397](http://arxiv.org/abs/2605.10397)|**[link](https://github.com/jam-cc/AnomalyClaw)**|
+|**2026-05-11**|**SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation**|Unconfirmed|[2605.10376](http://arxiv.org/abs/2605.10376)|null|
+|**2026-05-11**|**How Mobile World Model Guides GUI Agents?**|Unconfirmed|[2605.10347](http://arxiv.org/abs/2605.10347)|null|
+|**2026-05-11**|**Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation**|Unconfirmed|[2605.10118](http://arxiv.org/abs/2605.10118)|null|
+|**2026-05-08**|**Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment**|Unconfirmed|[2605.08064](http://arxiv.org/abs/2605.08064)|**[link](https://wzzheng.net/Proxy3D)**|
+|**2026-05-08**|**Object Hallucination-Free Reinforcement Unlearning for Vision-Language Models**|Unconfirmed|[2605.08031](http://arxiv.org/abs/2605.08031)|**[link](https://github.com/XMUDeepLIT/HFRU)**|
+|**2026-05-08**|**MedVIGIL: Evaluating Trustworthy Medical VLMs Under Broken Visual Evidence**|Unconfirmed|[2605.07919](http://arxiv.org/abs/2605.07919)|null|
+|**2026-05-08**|**GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning**|Unconfirmed|[2605.07817](http://arxiv.org/abs/2605.07817)|null|
 |**2026-05-08**|**Operating Within the Operational Design Domain: Zero-Shot Perception with Vision-Language Models**|Unconfirmed|[2605.07649](http://arxiv.org/abs/2605.07649)|null|
 |**2026-05-08**|**LithoBench: Benchmarking Large Multimodal Models for Remote-Sensing Lithology Interpretation**|Unconfirmed|[2605.07640](http://arxiv.org/abs/2605.07640)|null|
 |**2026-05-08**|**PolarVLM: Bridging the Semantic-Physical Gap in Vision-Language Models**|Unconfirmed|[2605.07574](http://arxiv.org/abs/2605.07574)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-06**|**FoodCHA: Multi-Modal LLM Agent for Fine-Grained Food Analysis**|Unconfirmed|[2605.05499](http://arxiv.org/abs/2605.05499)|null|
 |**2026-05-06**|**PRISM: Perception Reasoning Interleaved for Sequential Decision Making**|Unconfirmed|[2605.05407](http://arxiv.org/abs/2605.05407)|null|
 |**2026-05-06**|**Open-SAT: LLM-Guided Query Embedding Refinement for Open-Vocabulary Object Retrieval in Satellite Imagery**|Unconfirmed|[2605.05344](http://arxiv.org/abs/2605.05344)|null|
-|**2026-05-06**|**Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging**|Unconfirmed|[2605.05161](http://arxiv.org/abs/2605.05161)|**[link](https://github.com/bkainz/WALDO_MICCAI26_demo)**|
-|**2026-05-06**|**Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation**|Unconfirmed|[2605.05054](http://arxiv.org/abs/2605.05054)|null|
-|**2026-05-06**|**When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise**|Unconfirmed|[2605.05045](http://arxiv.org/abs/2605.05045)|null|
-|**2026-05-06**|**Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification**|Unconfirmed|[2605.05027](http://arxiv.org/abs/2605.05027)|**[link](https://github.com/zu-zi/PAD)**|
-|**2026-05-06**|**FairEnc: A Fair Vision-Language Model with Fair Vision and Text Encoders for Glaucoma Detection**|Unconfirmed|[2605.04882](http://arxiv.org/abs/2605.04882)|**[link](https://github.com/Mohamed-Elhabebe/FairEnc)**|
-|**2026-05-06**|**Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing**|Unconfirmed|[2605.04733](http://arxiv.org/abs/2605.04733)|null|
-|**2026-05-06**|**RF-Analyzer: Can Vision-Language Models Learn RF Understanding from Synthetic Data?**|Unconfirmed|[2605.04676](http://arxiv.org/abs/2605.04676)|null|
-|**2026-05-06**|**CAST: Mitigating Object Hallucination in Large Vision-Language Models via Caption-Guided Visual Attention Steering**|Unconfirmed|[2605.04641](http://arxiv.org/abs/2605.04641)|null|
-|**2026-05-06**|**Advancing Aesthetic Image Generation via Composition Transfer**|Unconfirmed|[2605.04609](http://arxiv.org/abs/2605.04609)|null|
-|**2026-05-06**|**Reward-Guided Semantic Evolution for Test-time Adaptive Object Detection**|Unconfirmed|[2605.04531](http://arxiv.org/abs/2605.04531)|null|
-|**2026-05-06**|**Joint Semantic Token Selection and Prompt Optimization for Interpretable Prompt Learning**|Unconfirmed|[2605.04425](http://arxiv.org/abs/2605.04425)|null|
-|**2026-05-05**|**From Language to Logic: A Theoretical Architecture for VLM-Grounded Safe Navigation**|Unconfirmed|[2605.04327](http://arxiv.org/abs/2605.04327)|null|
-|**2026-05-05**|**Laundering AI Authority with Adversarial Examples**|Unconfirmed|[2605.04261](http://arxiv.org/abs/2605.04261)|null|
-|**2026-05-05**|**StateVLM: A State-Aware Vision-Language Model for Robotic Affordance Reasoning**|Unconfirmed|[2605.03927](http://arxiv.org/abs/2605.03927)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 47 / 129 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 47 / 130 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-48.html">48</a>
 <a href="./page-49.html">49</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-48.html" rel="next">下一页</a>
 </nav>
 

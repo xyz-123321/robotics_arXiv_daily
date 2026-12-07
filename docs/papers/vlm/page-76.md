@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 76 / 129 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 76 / 130 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-77.html">77</a>
 <a href="./page-78.html">78</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-77.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-23**|**X-Aligner: Composed Visual Retrieval without the Bells and Whistles**|Unconfirmed|[2601.16582](http://arxiv.org/abs/2601.16582)|null|
+|**2026-01-23**|**LLM is Not All You Need: A Systematic Evaluation of ML vs. Foundation Models for text and image based Medical Classification**|Unconfirmed|[2601.16549](http://arxiv.org/abs/2601.16549)|null|
+|**2026-01-23**|**AlphaFace: High Fidelity and Real-time Face Swapper Robust to Facial Pose**|Unconfirmed|[2601.16429](http://arxiv.org/abs/2601.16429)|**[link](https://github.com/andrewyu90/Alphaface_Official.git')**|
+|**2026-01-23**|**Gen-DBA: Generative Database Agents (Towards a Move 37 for Databases)**|Unconfirmed|[2601.16409](http://arxiv.org/abs/2601.16409)|null|
+|**2026-01-22**|**Point Bridge: 3D Representations for Cross Domain Policy Learning**|Unconfirmed|[2601.16212](http://arxiv.org/abs/2601.16212)|null|
+|**2026-01-22**|**Multimodal Climate Disinformation Detection: Integrating Vision-Language Models with External Knowledge Sources**|Unconfirmed|[2601.16108](http://arxiv.org/abs/2601.16108)|null|
+|**2026-01-22**|**DTP: A Simple yet Effective Distracting Token Pruning Framework for Vision-Language Action Models**|Unconfirmed|[2601.16065](http://arxiv.org/abs/2601.16065)|null|
+|**2026-01-22**|**DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning**|Unconfirmed|[2601.16046](http://arxiv.org/abs/2601.16046)|**[link](https://junha-l.github.io/dexter/)**|
+|**2026-01-22**|**RadJEPA: Radiology Encoder for Chest X-Rays via Joint Embedding Predictive Architecture**|Unconfirmed|[2601.15891](http://arxiv.org/abs/2601.15891)|null|
+|**2026-01-22**|**Assessing Situational and Spatial Awareness of VLMs with Synthetically Generated Video**|Unconfirmed|[2601.15780](http://arxiv.org/abs/2601.15780)|null|
+|**2026-01-22**|**Hallucination Mitigating for Medical Report Generation**|Unconfirmed|[2601.15745](http://arxiv.org/abs/2601.15745)|null|
+|**2026-01-22**|**Zero-Shot Product Attribute Labeling with Vision-Language Models: A Three-Tier Evaluation Framework**|Unconfirmed|[2601.15711](http://arxiv.org/abs/2601.15711)|null|
+|**2026-01-21**|**CompliantVLA-adaptor: VLM-Guided Variable Impedance Action for Safe Contact-Rich Manipulation**|Unconfirmed|[2601.15541](http://arxiv.org/abs/2601.15541)|null|
+|**2026-01-21**|**DevPrompt: Deviation-Based Prompt Learning for One-Normal ShotImage Anomaly Detection**|Unconfirmed|[2601.15453](http://arxiv.org/abs/2601.15453)|null|
 |**2026-01-21**|**CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation**|Unconfirmed|[2601.15408](http://arxiv.org/abs/2601.15408)|**[link](https://github.com/PabloMessina/CURE)**|
 |**2026-01-21**|**Improving MoE Compute Efficiency by Composing Weight and Data Sparsity**|Unconfirmed|[2601.15370](http://arxiv.org/abs/2601.15370)|null|
 |**2026-01-21**|**Towards Understanding Best Practices for Quantization of Vision-Language Models**|Unconfirmed|[2601.15287](http://arxiv.org/abs/2601.15287)|**[link](https://github.com/gautomdas/mmq)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-20**|**Hierarchical Long Video Understanding with Audiovisual Entity Cohesion and Agentic Search**|Unconfirmed|[2601.13719](http://arxiv.org/abs/2601.13719)|null|
 |**2026-01-20**|**Attention-space Contrastive Guidance for Efficient Hallucination Mitigation in LVLMs**|Unconfirmed|[2601.13707](http://arxiv.org/abs/2601.13707)|**[link](https://github.com/ZoYujin/ACG)**|
 |**2026-01-20**|**Reasoning or Pattern Matching? Probing Large Vision-Language Models with Visual Puzzles**|Unconfirmed|[2601.13705](http://arxiv.org/abs/2601.13705)|null|
-|**2026-01-20**|**CARPE: Context-Aware Image Representation Prioritization via Ensemble for Large Vision-Language Models**|Unconfirmed|[2601.13622](http://arxiv.org/abs/2601.13622)|null|
-|**2026-01-20**|**ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch**|Unconfirmed|[2601.13606](http://arxiv.org/abs/2601.13606)|null|
-|**2026-01-19**|**PhysicsSolutionAgent: Towards Multimodal Explanations for Numerical Physics Problem Solving**|Unconfirmed|[2601.13453](http://arxiv.org/abs/2601.13453)|null|
-|**2026-01-19**|**Analyzing VLM-Based Approaches for Anomaly Classification and Segmentation**|Unconfirmed|[2601.13440](http://arxiv.org/abs/2601.13440)|null|
-|**2026-01-19**|**Reasoning with Pixel-level Precision: QVLM Architecture and SQuID Dataset for Quantitative Geospatial Analytics**|Unconfirmed|[2601.13401](http://arxiv.org/abs/2601.13401)|null|
-|**2026-01-16**|**ShapeR: Robust Conditional 3D Shape Generation from Casual Captures**|Unconfirmed|[2601.11514](http://arxiv.org/abs/2601.11514)|**[link](http://facebookresearch.github.io/ShapeR)**|
-|**2026-01-16**|**MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models**|Unconfirmed|[2601.11464](http://arxiv.org/abs/2601.11464)|null|
-|**2026-01-16**|**ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models**|Unconfirmed|[2601.11404](http://arxiv.org/abs/2601.11404)|**[link](https://github.com/AgibotTech/ACoT-VLA)**|
-|**2026-01-16**|**Enhancing Vision Language Models with Logic Reasoning for Situational Awareness**|Unconfirmed|[2601.11322](http://arxiv.org/abs/2601.11322)|null|
-|**2026-01-16**|**X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning**|Unconfirmed|[2601.11269](http://arxiv.org/abs/2601.11269)|null|
-|**2026-01-16**|**Language-Agnostic Visual Embeddings for Cross-Script Handwriting Retrieval**|Unconfirmed|[2601.11248](http://arxiv.org/abs/2601.11248)|null|
-|**2026-01-16**|**Image-Text Knowledge Modeling for Unsupervised Multi-Scenario Person Re-Identification**|Unconfirmed|[2601.11243](http://arxiv.org/abs/2601.11243)|null|
-|**2026-01-16**|**MMedExpert-R1: Strengthening Multimodal Medical Reasoning via Domain-Specific Adaptation and Clinical Guideline Reinforcement**|Unconfirmed|[2601.10949](http://arxiv.org/abs/2601.10949)|null|
-|**2026-01-16**|**PatientVLM Meets DocVLM: Pre-Consultation Dialogue Between Vision-Language Models for Efficient Diagnosis**|Unconfirmed|[2601.10945](http://arxiv.org/abs/2601.10945)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 76 / 129 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 76 / 130 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-77.html">77</a>
 <a href="./page-78.html">78</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-77.html" rel="next">下一页</a>
 </nav>
 

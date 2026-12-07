@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 103 / 129 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-104.html">104</a>
 <a href="./page-105.html">105</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-104.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-15**|**Spec-LLaVA: Accelerating Vision-Language Models with Dynamic Tree-Based Speculative Decoding**|Unconfirmed|[2509.11961](http://arxiv.org/abs/2509.11961)|null|
+|**2025-09-15**|**Bridging Vision Language Models and Symbolic Grounding for Video Question Answering**|Unconfirmed|[2509.11862](http://arxiv.org/abs/2509.11862)|null|
+|**2025-09-15**|**Synthetic Captions for Open-Vocabulary Zero-Shot Segmentation**|Unconfirmed|[2509.11840](http://arxiv.org/abs/2509.11840)|null|
+|**2025-09-15**|**SpecVLM: Fast Speculative Decoding in Vision-Language Models**|Unconfirmed|[2509.11815](http://arxiv.org/abs/2509.11815)|**[link](https://github.com/haiduo/SpecVLM)**|
+|**2025-09-15**|**Igniting VLMs toward the Embodied Space**|Unconfirmed|[2509.11766](http://arxiv.org/abs/2509.11766)|null|
+|**2025-09-15**|**EMeRALDS: Electronic Medical Record Driven Automated Lung Nodule Detection and Classification in Thoracic CT Images**|Unconfirmed|[2509.11714](http://arxiv.org/abs/2509.11714)|null|
+|**2025-09-15**|**How Auxiliary Reasoning Unleashes GUI Grounding in VLMs**|Unconfirmed|[2509.11548](http://arxiv.org/abs/2509.11548)|**[link](https://github.com/liweim/AuxiliaryReasoning)**|
+|**2025-09-15**|**LVLMs are Bad at Overhearing Human Referential Communication**|Unconfirmed|[2509.11514](http://arxiv.org/abs/2509.11514)|null|
+|**2025-09-14**|**CEMTM: Contextual Embedding-based Multimodal Topic Modeling**|Unconfirmed|[2509.11465](http://arxiv.org/abs/2509.11465)|null|
+|**2025-09-14**|**Enhancing Generalization in Vision-Language-Action Models by Preserving Pretrained Representations**|Unconfirmed|[2509.11417](http://arxiv.org/abs/2509.11417)|**[link](https://gen-vla.github.io/)**|
+|**2025-09-14**|**ActivePose: Active 6D Object Pose Estimation and Tracking for Robotic Manipulation**|Unconfirmed|[2509.11364](http://arxiv.org/abs/2509.11364)|null|
+|**2025-09-14**|**Mitigating Hallucinations in Large Vision-Language Models by Self-Injecting Hallucinations**|Unconfirmed|[2509.11287](http://arxiv.org/abs/2509.11287)|**[link](https://github.com/davidluciolu/APASI)**|
+|**2025-09-14**|**ViScratch: Using Large Language Models and Gameplay Videos for Automated Feedback in Scratch**|Unconfirmed|[2509.11065](http://arxiv.org/abs/2509.11065)|null|
+|**2025-09-13**|**Language-based Color ISP Tuning**|Unconfirmed|[2509.10765](http://arxiv.org/abs/2509.10765)|null|
 |**2025-09-12**|**TASC: Task-Aware Shared Control for Teleoperated Manipulation**|Unconfirmed|[2509.10416](http://arxiv.org/abs/2509.10416)|**[link](https://github.com/fitz0401/tasc)**|
 |**2025-09-12**|**Towards Understanding Visual Grounding in Visual Language Models**|Unconfirmed|[2509.10345](http://arxiv.org/abs/2509.10345)|null|
 |**2025-09-12**|**Detecting Text Manipulation in Images using Vision Language Models**|Unconfirmed|[2509.10278](http://arxiv.org/abs/2509.10278)|**[link](https://www.idiap.ch/paper/textvlmdet/)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-09**|**Privacy Preserving Semantic Communications Using Vision Language Models: A Segmentation and Generation Approach**|Unconfirmed|[2509.08142](http://arxiv.org/abs/2509.08142)|null|
 |**2025-09-09**|**Visual-TableQA: Open-Domain Benchmark for Reasoning over Table Images**|Unconfirmed|[2509.07966](http://arxiv.org/abs/2509.07966)|**[link](https://github.com/AI-4-Everyone/Visual-TableQA)**|
 |**2025-09-09**|**Data-Efficient Fine-Tuning of Vision-Language Models for Diagnosis of Alzheimer's Disease**|Unconfirmed|[2509.07613](http://arxiv.org/abs/2509.07613)|**[link](https://github.com/CFQ666312/DEFT-VLM-AD)**|
-|**2025-09-09**|**Fine-Tuning Vision-Language Models for Visual Navigation Assistance**|Unconfirmed|[2509.07488](http://arxiv.org/abs/2509.07488)|null|
-|**2025-09-09**|**DepthVision: Robust Vision-Language Understanding through GAN-Based LiDAR-to-RGB Synthesis**|Unconfirmed|[2509.07463](http://arxiv.org/abs/2509.07463)|null|
-|**2025-09-09**|**SpecifyUI: Supporting Iterative UI Design Intent Expression through Structured Specifications and Generative AI**|Unconfirmed|[2509.07334](http://arxiv.org/abs/2509.07334)|null|
-|**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
-|**2025-09-08**|**D-HUMOR: Dark Humor Understanding via Multimodal Open-ended Reasoning**|Unconfirmed|[2509.06771](http://arxiv.org/abs/2509.06771)|**[link](https://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning)**|
-|**2025-09-08**|**Embodied Hazard Mitigation using Vision-Language Models for Autonomous Mobile Robots**|Unconfirmed|[2509.06768](http://arxiv.org/abs/2509.06768)|null|
-|**2025-09-08**|**Aligning Large Vision-Language Models by Deep Reinforcement Learning and Direct Preference Optimization**|Unconfirmed|[2509.06759](http://arxiv.org/abs/2509.06759)|null|
-|**2025-09-08**|**Focusing by Contrastive Attention: Enhancing VLMs' Visual Reasoning**|Unconfirmed|[2509.06461](http://arxiv.org/abs/2509.06461)|null|
-|**2025-09-08**|**When Language Model Guides Vision: Grounding DINO for Cattle Muzzle Detection**|Unconfirmed|[2509.06427](http://arxiv.org/abs/2509.06427)|null|
-|**2025-09-08**|**Index-Preserving Lightweight Token Pruning for Efficient Document Understanding in Vision-Language Models**|Unconfirmed|[2509.06415](http://arxiv.org/abs/2509.06415)|null|
-|**2025-09-08**|**Teaching AI Stepwise Diagnostic Reasoning with Report-Guided Chain-of-Thought Learning**|Unconfirmed|[2509.06409](http://arxiv.org/abs/2509.06409)|null|
-|**2025-09-08**|**Multi View Slot Attention Using Paraphrased Texts For Face Anti-Spoofing**|Unconfirmed|[2509.06336](http://arxiv.org/abs/2509.06336)|**[link](https://github.com/Elune001/MVP-FAS)**|
-|**2025-09-08**|**Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes**|Unconfirmed|[2509.06266](http://arxiv.org/abs/2509.06266)|null|
-|**2025-09-07**|**PathoHR: Hierarchical Reasoning for Vision-Language Models in Pathology**|Unconfirmed|[2509.06105](http://arxiv.org/abs/2509.06105)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 103 / 129 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-104.html">104</a>
 <a href="./page-105.html">105</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-104.html" rel="next">下一页</a>
 </nav>
 

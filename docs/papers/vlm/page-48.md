@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 48 / 129 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 48 / 130 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-49.html">49</a>
 <a href="./page-50.html">50</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-49.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-06**|**Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging**|Unconfirmed|[2605.05161](http://arxiv.org/abs/2605.05161)|**[link](https://github.com/bkainz/WALDO_MICCAI26_demo)**|
+|**2026-05-06**|**Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation**|Unconfirmed|[2605.05054](http://arxiv.org/abs/2605.05054)|null|
+|**2026-05-06**|**When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise**|Unconfirmed|[2605.05045](http://arxiv.org/abs/2605.05045)|null|
+|**2026-05-06**|**Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification**|Unconfirmed|[2605.05027](http://arxiv.org/abs/2605.05027)|**[link](https://github.com/zu-zi/PAD)**|
+|**2026-05-06**|**FairEnc: A Fair Vision-Language Model with Fair Vision and Text Encoders for Glaucoma Detection**|Unconfirmed|[2605.04882](http://arxiv.org/abs/2605.04882)|**[link](https://github.com/Mohamed-Elhabebe/FairEnc)**|
+|**2026-05-06**|**Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing**|Unconfirmed|[2605.04733](http://arxiv.org/abs/2605.04733)|null|
+|**2026-05-06**|**RF-Analyzer: Can Vision-Language Models Learn RF Understanding from Synthetic Data?**|Unconfirmed|[2605.04676](http://arxiv.org/abs/2605.04676)|null|
+|**2026-05-06**|**CAST: Mitigating Object Hallucination in Large Vision-Language Models via Caption-Guided Visual Attention Steering**|Unconfirmed|[2605.04641](http://arxiv.org/abs/2605.04641)|null|
+|**2026-05-06**|**Advancing Aesthetic Image Generation via Composition Transfer**|Unconfirmed|[2605.04609](http://arxiv.org/abs/2605.04609)|null|
+|**2026-05-06**|**Reward-Guided Semantic Evolution for Test-time Adaptive Object Detection**|Unconfirmed|[2605.04531](http://arxiv.org/abs/2605.04531)|null|
+|**2026-05-06**|**Joint Semantic Token Selection and Prompt Optimization for Interpretable Prompt Learning**|Unconfirmed|[2605.04425](http://arxiv.org/abs/2605.04425)|null|
+|**2026-05-05**|**From Language to Logic: A Theoretical Architecture for VLM-Grounded Safe Navigation**|Unconfirmed|[2605.04327](http://arxiv.org/abs/2605.04327)|null|
+|**2026-05-05**|**Laundering AI Authority with Adversarial Examples**|Unconfirmed|[2605.04261](http://arxiv.org/abs/2605.04261)|null|
+|**2026-05-05**|**StateVLM: A State-Aware Vision-Language Model for Robotic Affordance Reasoning**|Unconfirmed|[2605.03927](http://arxiv.org/abs/2605.03927)|null|
 |**2026-05-05**|**Quantifying the human visual exposome with vision language models**|Unconfirmed|[2605.03863](http://arxiv.org/abs/2605.03863)|null|
 |**2026-05-05**|**Before Forgetting, Learn to Remember: Revisiting Foundational Learning Failures in LVLM Unlearning Benchmarks**|Unconfirmed|[2605.03759](http://arxiv.org/abs/2605.03759)|null|
 |**2026-05-05**|**The Detector Teaches Itself: Lightweight Self-Supervised Adaptation for Open-Vocabulary Object Detection**|Unconfirmed|[2605.03642](http://arxiv.org/abs/2605.03642)|**[link](https://github.com/QM-IPAlab/DAT)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-02**|**MIRL: Mutual Information-Guided Reinforcement Learning for Vision-Language Models**|Unconfirmed|[2605.01520](http://arxiv.org/abs/2605.01520)|null|
 |**2026-05-02**|**Two-Pass Zero-Shot Temporal-Spatial Grounding of Rare Traffic Events in Surveillance Video**|Unconfirmed|[2605.01512](http://arxiv.org/abs/2605.01512)|null|
 |**2026-05-02**|**VisInject: Disruption != Injection -- A Dual-Dimension Evaluation of Universal Adversarial Attacks on Vision-Language Models**|Unconfirmed|[2605.01449](http://arxiv.org/abs/2605.01449)|null|
-|**2026-05-02**|**VISTA: Video Interaction Spatio-Temporal Analysis Benchmark**|Unconfirmed|[2605.01391](http://arxiv.org/abs/2605.01391)|null|
-|**2026-05-02**|**Active Reasoning Vision-Language Models via Sequential Experimental Design**|Unconfirmed|[2605.01345](http://arxiv.org/abs/2605.01345)|null|
-|**2026-05-02**|**Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance**|Unconfirmed|[2605.01325](http://arxiv.org/abs/2605.01325)|null|
-|**2026-05-02**|**Chain of Evidence: Pixel-Level Visual Attribution for Iterative Retrieval-Augmented Generation**|Unconfirmed|[2605.01284](http://arxiv.org/abs/2605.01284)|**[link](https://github.com/PeiYangLiu/CoE.git)**|
-|**2026-05-02**|**Valley3: Scaling Omni Foundation Models for E-commerce**|Unconfirmed|[2605.01278](http://arxiv.org/abs/2605.01278)|**[link](https://github.com/bytedance/Valley)**|
-|**2026-05-02**|**GameScope: A Multi-Attribute, Multi-Codec Benchmark Dataset for Gaming Video Quality Assessment**|Unconfirmed|[2605.01272](http://arxiv.org/abs/2605.01272)|null|
-|**2026-05-02**|**Exploring Prompt Alignment with Clinical Factors in Zero-Shot Segmentation VLMs for NSCLC Tumor Segmentation**|Unconfirmed|[2605.01266](http://arxiv.org/abs/2605.01266)|null|
-|**2026-05-02**|**Faithful Mobile GUI Agents with Guided Advantage Estimator**|Unconfirmed|[2605.01208](http://arxiv.org/abs/2605.01208)|null|
-|**2026-05-01**|**A Knowledge-Driven LLM-Based Decision-Support System for Explainable Defect Analysis and Mitigation Guidance in Laser Powder Bed Fusion**|Unconfirmed|[2605.01100](http://arxiv.org/abs/2605.01100)|null|
-|**2026-05-01**|**Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs**|Unconfirmed|[2605.00814](http://arxiv.org/abs/2605.00814)|null|
-|**2026-05-01**|**Make Your LVLM KV Cache More Lightweight**|Unconfirmed|[2605.00789](http://arxiv.org/abs/2605.00789)|null|
-|**2026-05-01**|**STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack**|Unconfirmed|[2605.00699](http://arxiv.org/abs/2605.00699)|null|
-|**2026-04-30**|**PhyCo: Learning Controllable Physical Priors for Generative Motion**|Unconfirmed|[2604.28169](http://arxiv.org/abs/2604.28169)|**[link](https://phyco-video.github.io/)**|
-|**2026-04-30**|**FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction**|Unconfirmed|[2604.28115](http://arxiv.org/abs/2604.28115)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 48 / 129 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 48 / 130 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-49.html">49</a>
 <a href="./page-50.html">50</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-49.html" rel="next">下一页</a>
 </nav>
 

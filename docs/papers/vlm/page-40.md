@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 40 / 129 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 40 / 130 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-41.html">41</a>
 <a href="./page-42.html">42</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-41.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-28**|**Dynamic Parsing and Updating Natural Language Specification using VLMs for Robust Vision-Language Tracking**|Unconfirmed|[2606.29357](http://arxiv.org/abs/2606.29357)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
+|**2026-06-28**|**Fast Enough to Act: Spatio-Temporal Visual Token Merging for Low-Latency Robotic VLMs and VLAs**|Unconfirmed|[2606.29350](http://arxiv.org/abs/2606.29350)|null|
+|**2026-06-26**|**Vision-Default, Prior-Override: Causal Mechanisms of Perception-Knowledge Conflict in Vision-Language Models**|Unconfirmed|[2606.28273](http://arxiv.org/abs/2606.28273)|null|
+|**2026-06-26**|**RSICCLLM: A Multimodal Large Language Model for Remote Sensing Image Change Captioning**|Unconfirmed|[2606.28266](http://arxiv.org/abs/2606.28266)|**[link](https://github.com/keaill/RSICCLLM)**|
+|**2026-06-26**|**EchoSonar-R: A Multi-View Reasoning-Enabled Model for Disease Classification and Report Generation in Echocardiography**|Unconfirmed|[2606.28164](http://arxiv.org/abs/2606.28164)|null|
+|**2026-06-26**|**ReScene: Structured Indoor Scene Reconstruction from Multi-View Captures**|Unconfirmed|[2606.28060](http://arxiv.org/abs/2606.28060)|null|
+|**2026-06-26**|**Phase Matters: Characterizing Heterogeneous Vision-Language Inference on a Mobile SoC**|Unconfirmed|[2606.27906](http://arxiv.org/abs/2606.27906)|null|
+|**2026-06-26**|**SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion**|Unconfirmed|[2606.27876](http://arxiv.org/abs/2606.27876)|**[link](https://github.com/Hyu-Zhang/SpatialUAV)**|
+|**2026-06-26**|**LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation**|Unconfirmed|[2606.27871](http://arxiv.org/abs/2606.27871)|null|
+|**2026-06-26**|**VLM-Aware Meta-Optic Front-End Design for Frozen Vision-Language Models**|Unconfirmed|[2606.27646](http://arxiv.org/abs/2606.27646)|null|
+|**2026-06-25**|**Qwen-Image-2.0-RL Technical Report**|Unconfirmed|[2606.27608](http://arxiv.org/abs/2606.27608)|null|
+|**2026-06-25**|**Dismantling Pathological Shortcuts: A Causal Framework for Faithful LVLM Decoding**|Unconfirmed|[2606.27596](http://arxiv.org/abs/2606.27596)|**[link](https://github.com/Cc2021start/Fox)**|
+|**2026-06-25**|**Large Language Model Teaches Visual Students: Cross-Modality Transfer of Fine-Grained Conceptual Knowledge**|Unconfirmed|[2606.27527](http://arxiv.org/abs/2606.27527)|**[link](https://github.com/lliangthomas/lavid)**|
+|**2026-06-25**|**Aloe-Vision: Robust Vision-Language Models for Healthcare**|Unconfirmed|[2606.27500](http://arxiv.org/abs/2606.27500)|null|
 |**2026-06-25**|**HarmVideoBench: Benchmarking Harmful Video Understanding in Large Multimodal Models**|Unconfirmed|[2606.27187](http://arxiv.org/abs/2606.27187)|null|
 |**2026-06-25**|**Automating Potential-based Reward Shaping with Vision Language Model Guidance**|Unconfirmed|[2606.27180](http://arxiv.org/abs/2606.27180)|null|
 |**2026-06-25**|**GAVEL: Grounded Caption Error Verification and Localization**|Unconfirmed|[2606.26923](http://arxiv.org/abs/2606.26923)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-23**|**Reinforcement Learning for Computer-Use Agents with Autonomous Evaluation**|Unconfirmed|[2606.24515](http://arxiv.org/abs/2606.24515)|null|
 |**2026-06-23**|**Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods**|Unconfirmed|[2606.24484](http://arxiv.org/abs/2606.24484)|**[link](https://github.com/YesianRohn/WATER)**|
 |**2026-06-23**|**P-MTP: Efficient Document Parsing via Multi-Token Prediction with Progressive Depth Scaling**|Unconfirmed|[2606.24447](http://arxiv.org/abs/2606.24447)|null|
-|**2026-06-23**|**EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**|Unconfirmed|[2606.24422](http://arxiv.org/abs/2606.24422)|**[link](https://leiyj23.github.io/EgoSAT/)**|
-|**2026-06-23**|**PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models**|Unconfirmed|[2606.24388](http://arxiv.org/abs/2606.24388)|**[link](https://huggingface.co/datasets/it4lia/PHANTOM)**|
-|**2026-06-23**|**Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints**|Unconfirmed|[2606.24353](http://arxiv.org/abs/2606.24353)|null|
-|**2026-06-23**|**Ill-Posed by Design: Probing Evidence Use in VLMs**|Unconfirmed|[2606.24335](http://arxiv.org/abs/2606.24335)|null|
-|**2026-06-23**|**A Benchmark for Hallucination Detection in VLMs for Gastrointestinal Endoscopy**|Unconfirmed|[2606.24115](http://arxiv.org/abs/2606.24115)|null|
-|**2026-06-22**|**Trustworthy Image Authentication using Forensic Knowledge Graphs**|Unconfirmed|[2606.23917](http://arxiv.org/abs/2606.23917)|null|
-|**2026-06-22**|**The Professor: Multi-Teacher Unsupervised Prompt Distillation for Vision-Language Models**|Unconfirmed|[2606.23897](http://arxiv.org/abs/2606.23897)|null|
-|**2026-06-22**|**REALM: A Unified Red-Teaming Benchmark for Physical-World VLMs**|Unconfirmed|[2606.23892](http://arxiv.org/abs/2606.23892)|**[link](https://github.com/UCF-ML-Research/REALM)**|
-|**2026-06-22**|**E-MRL: Cross-view Aligned Evidence-driven Multimodal Reinforcement Learning for Reliable 3D Tumor Analysis**|Unconfirmed|[2606.23888](http://arxiv.org/abs/2606.23888)|null|
-|**2026-06-22**|**HANCLIP: A Family of Hyperbolic Angular Negation Vision Language Models**|Unconfirmed|[2606.23843](http://arxiv.org/abs/2606.23843)|null|
-|**2026-06-22**|**Semantic Browsing: Controllable Diversity for Image Generation**|Unconfirmed|[2606.23679](http://arxiv.org/abs/2606.23679)|**[link](https://saradorfman1.github.io/SemanticBrowsing-webpage/)**|
-|**2026-06-22**|**Data Selection Through Iterative Self-Filtering for Vision-Language Settings**|Unconfirmed|[2606.23611](http://arxiv.org/abs/2606.23611)|null|
-|**2026-06-22**|**Brain-Adapter: A Dual-Stream Vision-Language MIL Framework for Comprehensive 3D CT Diagnosis of Acute Intracranial Pathologies**|Unconfirmed|[2606.23494](http://arxiv.org/abs/2606.23494)|null|
-|**2026-06-22**|**CADRE: Stable, Parameter Efficient Adaptation of Medical Vision Language Models with Bounded Forgetting and Prior Drift**|Unconfirmed|[2606.23487](http://arxiv.org/abs/2606.23487)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 40 / 129 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 40 / 130 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-41.html">41</a>
 <a href="./page-42.html">42</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-41.html" rel="next">下一页</a>
 </nav>
 

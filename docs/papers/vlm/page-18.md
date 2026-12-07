@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 18 / 129 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-25**|**FLIP: Final Layer Inference-Time Probing for Vision-Language Models**|Unconfirmed|[2609.30993](http://arxiv.org/abs/2609.30993)|**[link](https://github.com/earl-juanico/flip-qwen3vl/)**|
+|**2026-09-25**|**CCRV-Bench: Constraint-Based Evaluation of Causal Reasoning in Vision-Language Models**|Unconfirmed|[2609.30979](http://arxiv.org/abs/2609.30979)|**[link](https://github.com/0815linyuan/CCRVBench)**|
+|**2026-09-25**|**MVVBench: Benchmarking 4D Reasoning in Vision-Language Models**|Unconfirmed|[2609.30952](http://arxiv.org/abs/2609.30952)|null|
+|**2026-09-25**|**UltraG-Bench: A Multi-task Benchmark for assessing Large Vision-Language Models on Pixel-level Evidence Grounding in Ultrasound**|Unconfirmed|[2609.30928](http://arxiv.org/abs/2609.30928)|**[link](https://github.com/zhuqh19/UltraG-Bench)**|
+|**2026-09-25**|**Fast Plans, Faithful Actions: Closing the Planning-Execution Gap in Hierarchical Vision-Language-Action Models**|Unconfirmed|[2609.30833](http://arxiv.org/abs/2609.30833)|null|
+|**2026-09-24**|**FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception**|Unconfirmed|[2609.30629](http://arxiv.org/abs/2609.30629)|null|
+|**2026-09-24**|**ProCAP: Probabilistic Cross-Attentive Prompt Learning for Vision-Language Models**|Unconfirmed|[2609.30434](http://arxiv.org/abs/2609.30434)|null|
+|**2026-09-24**|**OmniFabric: Coherent UV Space Texture Synthesis for 3D Garment Reconstruction**|Unconfirmed|[2609.30234](http://arxiv.org/abs/2609.30234)|**[link](https://humansensinglab.github.io/OmniFabric/)**|
+|**2026-09-24**|**Jev-Mobile: Jev as an Executor for Mobile GUI Agents**|Unconfirmed|[2609.30186](http://arxiv.org/abs/2609.30186)|null|
+|**2026-09-24**|**Multimodal Thinking with Renderable Programs**|Unconfirmed|[2609.30130](http://arxiv.org/abs/2609.30130)|null|
+|**2026-09-24**|**GHOST-Q: Towards Studying Grounding Hallucinations Overlooked Under Same-score TradeOffs in Quantized VLMS**|Unconfirmed|[2609.29999](http://arxiv.org/abs/2609.29999)|null|
+|**2026-09-24**|**World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal**|Unconfirmed|[2609.29964](http://arxiv.org/abs/2609.29964)|null|
+|**2026-09-24**|**An Empirical Study of VLM Pipelines for Long-Document QA**|Unconfirmed|[2609.29933](http://arxiv.org/abs/2609.29933)|null|
+|**2026-09-24**|**Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation**|Unconfirmed|[2609.29389](http://arxiv.org/abs/2609.29389)|null|
 |**2026-09-24**|**Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs**|Unconfirmed|[2609.29382](http://arxiv.org/abs/2609.29382)|null|
 |**2026-09-24**|**Domain Recentering and Confidence-Weighted Prior Calibration for Vision-Language Models**|Unconfirmed|[2609.29358](http://arxiv.org/abs/2609.29358)|null|
 |**2026-09-24**|**Reasoning Instructions Can Break Answer Decoding in Vision--Language Models**|Unconfirmed|[2609.29278](http://arxiv.org/abs/2609.29278)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-22**|**Reading Right, Answering Wrong: How Visual Configuration Changes Affect Evidence Use in VLMs**|Unconfirmed|[2609.25770](http://arxiv.org/abs/2609.25770)|null|
 |**2026-09-22**|**SurgGraph: Quantitative Laparoscopic Video Understanding via Geometry-Grounded Scene Graphs**|Unconfirmed|[2609.25651](http://arxiv.org/abs/2609.25651)|null|
 |**2026-09-22**|**Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs**|Unconfirmed|[2609.25635](http://arxiv.org/abs/2609.25635)|**[link](https://github.com/Twilight03/STD)**|
-|**2026-09-22**|**HABILIS Brain 0: Geometry-Change Supervision for Vision-Language-Action and Residual Flow Recovery**|Unconfirmed|[2609.25558](http://arxiv.org/abs/2609.25558)|null|
-|**2026-09-21**|**RGSQ: Riemannian Geometry-Sensitive Quantization for Large Vision-Language Models**|Unconfirmed|[2609.25492](http://arxiv.org/abs/2609.25492)|null|
-|**2026-09-21**|**Cloud, Edge, or Split? Profiling Onboard and Split Vision-Language Model Deployment for Drone AI**|Unconfirmed|[2609.25415](http://arxiv.org/abs/2609.25415)|null|
-|**2026-09-21**|**Capability-Aware Arbitration for Semantic Intent-Based Shared Control**|Unconfirmed|[2609.25369](http://arxiv.org/abs/2609.25369)|null|
-|**2026-09-21**|**MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning**|Unconfirmed|[2609.24995](http://arxiv.org/abs/2609.24995)|null|
-|**2026-09-21**|**SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models**|Unconfirmed|[2609.24875](http://arxiv.org/abs/2609.24875)|**[link](https://github.com/Pushazf/SPHQuant)**|
-|**2026-09-21**|**INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing**|Unconfirmed|[2609.24813](http://arxiv.org/abs/2609.24813)|null|
-|**2026-09-21**|**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**|Unconfirmed|[2609.24768](http://arxiv.org/abs/2609.24768)|null|
-|**2026-09-21**|**What do VLM-Based Vision-Language Navigation Models Rely on: Interpreting and Steering Policy Behavior**|Unconfirmed|[2609.24576](http://arxiv.org/abs/2609.24576)|null|
-|**2026-09-21**|**HyperCLIP++: Fine-tuning CLIP forOpen-vocabulary Semantic Segmentation in Hyperbolic Space**|Unconfirmed|[2609.24564](http://arxiv.org/abs/2609.24564)|null|
-|**2026-09-21**|**ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination**|Unconfirmed|[2609.24526](http://arxiv.org/abs/2609.24526)|**[link](https://github.com/MachEmbodied/ME-VLM)**|
-|**2026-09-21**|**AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos**|Unconfirmed|[2609.24487](http://arxiv.org/abs/2609.24487)|null|
-|**2026-09-21**|**VPRune: Efficient Training-free Pre-LLM Visual Token Pruning**|Unconfirmed|[2609.24485](http://arxiv.org/abs/2609.24485)|null|
-|**2026-09-21**|**VLM-in-Sandbox: Visual Workspaces for Agentic Visual Reasoning**|Unconfirmed|[2609.24362](http://arxiv.org/abs/2609.24362)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 18 / 129 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 

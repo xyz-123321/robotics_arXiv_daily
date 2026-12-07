@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 12 / 19 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 12 / 19 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-06**|**Moving Through Clutter: Scaling Data Collection and Benchmarking for 3D Scene-Aware Humanoid Locomotion via Virtual Reality**|Unconfirmed|[2603.05993](http://arxiv.org/abs/2603.05993)|null|
+|**2026-03-05**|**PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking**|Unconfirmed|[2603.05410](http://arxiv.org/abs/2603.05410)|null|
+|**2026-03-06**|**OmniDP: Beyond-FOV Large-Workspace Humanoid Manipulation with Omnidirectional 3D Perception**|Unconfirmed|[2603.05355](http://arxiv.org/abs/2603.05355)|null|
+|**2026-03-04**|**HALyPO: Heterogeneous-Agent Lyapunov Policy Optimization for Human-Robot Collaboration**|Unconfirmed|[2603.03741](http://arxiv.org/abs/2603.03741)|**[link](https://HaoZhang-THU.github.io/HALO/)**|
+|**2026-03-03**|**CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots**|Unconfirmed|[2603.03067](http://arxiv.org/abs/2603.03067)|null|
+|**2026-03-01**|**Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control**|Unconfirmed|[2603.01294](http://arxiv.org/abs/2603.01294)|null|
+|**2026-03-01**|**Pro-HOI: Perceptive Root-guided Humanoid-Object Interaction**|Unconfirmed|[2603.01126](http://arxiv.org/abs/2603.01126)|null|
+|**2026-03-01**|**Minimalist Compliance Control**|Unconfirmed|[2603.00913](http://arxiv.org/abs/2603.00913)|**[link](https://minimalist-compliance-control.github.io/)**|
 |**2026-02-27**|**Humanoid Robots as First Assistants in Endoscopic Surgery**|Unconfirmed|[2602.24156](http://arxiv.org/abs/2602.24156)|null|
 |**2026-02-27**|**OmniTrack: General Motion Tracking via Physics-Consistent Reference**|Unconfirmed|[2602.23832](http://arxiv.org/abs/2602.23832)|**[link](https://omnitrack-humanoid.github.io/)**|
 |**2026-02-26**|**EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents**|Unconfirmed|[2602.23205](http://arxiv.org/abs/2602.23205)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-31**|**Green-VLA: Staged Vision-Language-Action Model for Generalist Robots**|Unconfirmed|[2602.00919](http://arxiv.org/abs/2602.00919)|null|
 |**2026-01-30**|**ZEST: Zero-shot Embodied Skill Transfer for Athletic Robot Control**|Unconfirmed|[2602.00401](http://arxiv.org/abs/2602.00401)|null|
 |**2026-01-30**|**Robust and Generalized Humanoid Motion Tracking**|Unconfirmed|[2601.23080](http://arxiv.org/abs/2601.23080)|null|
-|**2026-01-30**|**RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing**|Unconfirmed|[2601.22517](http://arxiv.org/abs/2601.22517)|null|
-|**2026-01-26**|**Fauna Sprout: A lightweight, approachable, developer-ready humanoid robot**|Unconfirmed|[2601.18963](http://arxiv.org/abs/2601.18963)|null|
-|**2026-01-24**|**MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions**|Unconfirmed|[2601.17507](http://arxiv.org/abs/2601.17507)|null|
-|**2026-01-24**|**PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes**|Unconfirmed|[2601.17440](http://arxiv.org/abs/2601.17440)|null|
-|**2026-01-24**|**Real-Time Synchronized Interaction Framework for Emotion-Aware Humanoid Robots**|Unconfirmed|[2601.17287](http://arxiv.org/abs/2601.17287)|null|
-|**2026-01-21**|**Learning a Unified Latent Space for Cross-Embodiment Robot Control**|Unconfirmed|[2601.15419](http://arxiv.org/abs/2601.15419)|null|
-|**2026-01-21**|**Vision-Language Models on the Edge for Real-Time Robotic Perception**|Unconfirmed|[2601.14921](http://arxiv.org/abs/2601.14921)|null|
-|**2026-01-21**|**HumanoidVLM: Vision-Language-Guided Impedance Control for Contact-Rich Humanoid Manipulation**|Unconfirmed|[2601.14874](http://arxiv.org/abs/2601.14874)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 12 / 19 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 12 / 19 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

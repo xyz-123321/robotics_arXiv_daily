@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 125 / 129 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 125 / 130 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-126.html">126</a>
 <a href="./page-127.html">127</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-126.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-07**|**Enhancing Target-unspecific Tasks through a Features Matrix**|Unconfirmed|[2505.03414](http://arxiv.org/abs/2505.03414)|null|
+|**2025-05-06**|**Reducing Annotation Burden in Physical Activity Research Using Vision-Language Models**|Unconfirmed|[2505.03374](http://arxiv.org/abs/2505.03374)|null|
+|**2025-05-06**|**A Vision-Language Model for Focal Liver Lesion Classification**|Unconfirmed|[2505.03350](http://arxiv.org/abs/2505.03350)|null|
+|**2025-05-06**|**From Word to Sentence: A Large-Scale Multi-Instance Dataset for Open-Set Aerial Detection**|Unconfirmed|[2505.03334](http://arxiv.org/abs/2505.03334)|**[link](https://github.com/GT-Wei/MI-OAD)**|
+|**2025-05-06**|**Seeing the Abstract: Translating the Abstract Language for Vision Language Models**|Unconfirmed|[2505.03242](http://arxiv.org/abs/2505.03242)|**[link](https://github.com/davidetalon/fashionact)**|
+|**2025-05-06**|**VLM Q-Learning: Aligning Vision-Language Models for Interactive Decision-Making**|Unconfirmed|[2505.03181](http://arxiv.org/abs/2505.03181)|null|
+|**2025-05-06**|**Robust Fairness Vision-Language Learning for Medical Image Analysis**|Unconfirmed|[2505.03153](http://arxiv.org/abs/2505.03153)|**[link](https://github.com/purdue-m2/robust_fairness_for_medical_image)**|
+|**2025-05-05**|**Adversarial Robustness Analysis of Vision-Language Models in Medical Image Segmentation**|Unconfirmed|[2505.02971](http://arxiv.org/abs/2505.02971)|**[link](https://github.com/anjilab/secure-private-ai)**|
+|**2025-05-05**|**LISAT: Language-Instructed Segmentation Assistant for Satellite Imagery**|Unconfirmed|[2505.02829](http://arxiv.org/abs/2505.02829)|null|
+|**2025-05-05**|**HapticVLM: VLM-Driven Texture Recognition Aimed at Intelligent Haptic Interaction**|Unconfirmed|[2505.02569](http://arxiv.org/abs/2505.02569)|null|
+|**2025-05-05**|**Tevatron 2.0: Unified Document Retrieval Toolkit across Scale, Language, and Modality**|Unconfirmed|[2505.02466](http://arxiv.org/abs/2505.02466)|null|
+|**2025-05-05**|**Recent Advances in Out-of-Distribution Detection with CLIP-Like Models: A Survey**|Unconfirmed|[2505.02448](http://arxiv.org/abs/2505.02448)|null|
+|**2025-05-05**|**SuperEdit: Rectifying and Facilitating Supervision for Instruction-Based Image Editing**|Unconfirmed|[2505.02370](http://arxiv.org/abs/2505.02370)|**[link](https://github.com/bytedance/superedit)**|
+|**2025-05-05**|**TeDA: Boosting Vision-Lanuage Models for Zero-Shot 3D Object Retrieval via Testing-time Distribution Alignment**|Unconfirmed|[2505.02325](http://arxiv.org/abs/2505.02325)|**[link](https://github.com/wangzhichuan123/TeDA)**|
 |**2025-05-04**|**Compositional Image-Text Matching and Retrieval by Grounding Entities**|Unconfirmed|[2505.02278](http://arxiv.org/abs/2505.02278)|**[link](https://github.com/madhukarreddyvongala/GroundingCLIP)**|
 |**2025-05-04**|**Handling Imbalanced Pseudolabels for Vision-Language Models with Concept Alignment and Confusion-Aware Calibrated Margin**|Unconfirmed|[2505.02056](http://arxiv.org/abs/2505.02056)|null|
 |**2025-05-04**|**A Comprehensive Analysis for Visual Object Hallucination in Large Vision-Language Models**|Unconfirmed|[2505.01958](http://arxiv.org/abs/2505.01958)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|Unconfirmed|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
 |**2025-04-29**|**Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception**|Unconfirmed|[2504.20468](http://arxiv.org/abs/2504.20468)|null|
 |**2025-04-29**|**Plant Disease Detection through Multimodal Large Language Models and Convolutional Neural Networks**|Unconfirmed|[2504.20419](http://arxiv.org/abs/2504.20419)|null|
-|**2025-04-29**|**FiLA-Video: Spatio-Temporal Compression for Fine-Grained Long Video Understanding**|Unconfirmed|[2504.20384](http://arxiv.org/abs/2504.20384)|null|
-|**2025-04-28**|**A Multimodal Pipeline for Clinical Data Extraction: Applying Vision-Language Models to Scans of Transfusion Reaction Reports**|Unconfirmed|[2504.20220](http://arxiv.org/abs/2504.20220)|null|
-|**2025-04-28**|**Weaving Context Across Images: Improving Vision-Language Models through Focus-Centric Visual Chains**|Unconfirmed|[2504.20199](http://arxiv.org/abs/2504.20199)|null|
-|**2025-04-28**|**SpatialReasoner: Towards Explicit and Generalizable 3D Spatial Reasoning**|Unconfirmed|[2504.20024](http://arxiv.org/abs/2504.20024)|**[link](https://spatial-reasoner.github.io)**|
-|**2025-04-28**|**EcoWikiRS: Learning Ecological Representation of Satellite Images from Weak Supervision with Species Observations and Wikipedia**|Unconfirmed|[2504.19742](http://arxiv.org/abs/2504.19742)|**[link](https://github.com/eceo-epfl/EcoWikiRS)**|
-|**2025-04-28**|**Contrastive Language-Image Learning with Augmented Textual Prompts for 3D/4D FER Using Vision-Language Model**|Unconfirmed|[2504.19739](http://arxiv.org/abs/2504.19739)|null|
-|**2025-04-28**|**VCM: Vision Concept Modeling Based on Implicit Contrastive Learning with Vision-Language Instruction Fine-Tuning**|Unconfirmed|[2504.19627](http://arxiv.org/abs/2504.19627)|null|
-|**2025-04-28**|**LR-IAD:Mask-Free Industrial Anomaly Detection with Logical Reasoning**|Unconfirmed|[2504.19524](http://arxiv.org/abs/2504.19524)|**[link](https://github.com/LilaKen/LR-IAD)**|
-|**2025-04-27**|**DeepSPG: Exploring Deep Semantic Prior Guidance for Low-light Image Enhancement with Multimodal Learning**|Unconfirmed|[2504.19127](http://arxiv.org/abs/2504.19127)|**[link](https://github.com/Wenyuzhy/DeepSPG)**|
-|**2025-04-27**|**Boosting Single-domain Generalized Object Detection via Vision-Language Knowledge Interaction**|Unconfirmed|[2504.19086](http://arxiv.org/abs/2504.19086)|null|
-|**2025-04-26**|**Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation**|Unconfirmed|[2504.18856](http://arxiv.org/abs/2504.18856)|**[link](https://github.com/BasitAlawode/MR-PLIP)**|
-|**2025-04-26**|**Video CLIP Model for Multi-View Echocardiography Interpretation**|Unconfirmed|[2504.18800](http://arxiv.org/abs/2504.18800)|**[link](https://github.com/UTcardiology/video-echo-clip)**|
-|**2025-04-25**|**A Review of 3D Object Detection with Vision-Language Models**|Unconfirmed|[2504.18738](http://arxiv.org/abs/2504.18738)|null|
-|**2025-04-25**|**Proof-of-TBI -- Fine-Tuned Vision Language Model Consortium and OpenAI-o3 Reasoning LLM-Based Medical Diagnosis Support System for Mild Traumatic Brain Injury (TBI) Prediction**|Unconfirmed|[2504.18671](http://arxiv.org/abs/2504.18671)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 125 / 129 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 125 / 130 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-126.html">126</a>
 <a href="./page-127.html">127</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-126.html" rel="next">下一页</a>
 </nav>
 

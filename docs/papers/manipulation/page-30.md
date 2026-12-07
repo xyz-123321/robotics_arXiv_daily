@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 30 / 85 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 30 / 85 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-07**|**RynnWorld-Teleop: An Action-Conditioned World Model for Digital Teleoperation**|Unconfirmed|[2607.06558](http://arxiv.org/abs/2607.06558)|**[link](https://alibaba-damo-academy.github.io/RynnWorld-Teleop.github.io)**|
+|**2026-07-07**|**SIEVE: Structure-Aware Data Selection for Imitation Learning with VLA Models**|Unconfirmed|[2607.06442](http://arxiv.org/abs/2607.06442)|**[link](https://github.com/ChangtiWu/SIEVE}{SIEVE})**|
+|**2026-07-07**|**Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement**|Unconfirmed|[2607.06370](http://arxiv.org/abs/2607.06370)|null|
+|**2026-07-07**|**OrchardBench: A Physically-Grounded, GPU-Parallel Apple-Orchard Simulation Benchmark for Agricultural Robotics**|Unconfirmed|[2607.06337](http://arxiv.org/abs/2607.06337)|null|
+|**2026-07-07**|**LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation**|Unconfirmed|[2607.06323](http://arxiv.org/abs/2607.06323)|null|
+|**2026-07-06**|**Dynamic Evaluation of Classical and Control-Aware Optimal Trajectory Planning in Robot Manipulators**|Unconfirmed|[2607.05544](http://arxiv.org/abs/2607.05544)|null|
+|**2026-07-06**|**Learning 4D Geometric Priors for Inference-Efficient World Action Models**|Unconfirmed|[2607.05468](http://arxiv.org/abs/2607.05468)|null|
+|**2026-07-06**|**Deform360: A Massive Multi-view Visuotactile Dataset for Deformable World Models**|Unconfirmed|[2607.05390](http://arxiv.org/abs/2607.05390)|null|
+|**2026-07-06**|**InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization**|Unconfirmed|[2607.04988](http://arxiv.org/abs/2607.04988)|**[link](https://internrobotics.github.io/internvla-a15.github.io/)**|
+|**2026-07-06**|**DSWAM: A Dual-System World Action Foundation Model for Fine-Grained Robot Manipulation**|Unconfirmed|[2607.04927](http://arxiv.org/abs/2607.04927)|null|
+|**2026-07-06**|**CAC-VLA: Context-Gated Action Conditioning for Vision-Language-Action Models**|Unconfirmed|[2607.04816](http://arxiv.org/abs/2607.04816)|null|
+|**2026-07-06**|**Spatial Attention: Adapting Execution Horizons for Diffusion Policies via Observation Sensitivity**|Unconfirmed|[2607.04739](http://arxiv.org/abs/2607.04739)|null|
 |**2026-07-06**|**Geometry-Aware Motion Latents for Learning Robust Manipulation Policies**|Unconfirmed|[2607.04714](http://arxiv.org/abs/2607.04714)|null|
 |**2026-07-06**|**KAM-WM: Kinematic Affordance Maps from Latent World Models for Robot Manipulation**|Unconfirmed|[2607.04652](http://arxiv.org/abs/2607.04652)|null|
 |**2026-07-06**|**SILO: Simulation-in-the-Loop Sim-to-Real Transfer for Multi-Stage Cable Routing**|Unconfirmed|[2607.04616](http://arxiv.org/abs/2607.04616)|**[link](https://silo-cable-routing.github.io/)**|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-01**|**Task-Relevant Representation Decoupling for Visual Reinforcement Learning Generalization**|Unconfirmed|[2607.00796](http://arxiv.org/abs/2607.00796)|null|
 |**2026-07-01**|**Active-GRPO: Adaptive Imitation and Self-Improving Reasoning for Molecular Optimization**|Unconfirmed|[2607.00531](http://arxiv.org/abs/2607.00531)|null|
 |**2026-07-01**|**From Technical Metrics to User Perception: A User Study of a Multimodal Human-Robot Interaction System for Object Detection and Grasping**|Unconfirmed|[2607.00530](http://arxiv.org/abs/2607.00530)|null|
-|**2026-07-01**|**Robust Operational Space Control with Conformal Disturbance Bounds for Safe Redundant Manipulation**|Unconfirmed|[2607.00424](http://arxiv.org/abs/2607.00424)|null|
-|**2026-07-01**|**Unleashing More Actions via Action Compositional Training for VLA Models**|Unconfirmed|[2607.00351](http://arxiv.org/abs/2607.00351)|null|
-|**2026-06-30**|**DVG-WM: Disentangled Video Generation Enables Efficient Embodied World Model for Robotic Manipulation**|Unconfirmed|[2606.32028](http://arxiv.org/abs/2606.32028)|null|
-|**2026-06-30**|**Freeform Preference Learning for Robotic Manipulation**|Unconfirmed|[2606.32027](http://arxiv.org/abs/2606.32027)|null|
-|**2026-06-30**|**OopsieVerse: A Safety Benchmark with Damage-Aware Simulation for Robot Manipulation**|Unconfirmed|[2606.31993](http://arxiv.org/abs/2606.31993)|**[link](https://robin-lab.cs.utexas.edu/oopsieverse/.)**|
-|**2026-06-30**|**Z-1: Efficient Reinforcement Learning for Vision-Language-Action Models**|Unconfirmed|[2606.31846](http://arxiv.org/abs/2606.31846)|null|
-|**2026-06-30**|**RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation**|Unconfirmed|[2606.31836](http://arxiv.org/abs/2606.31836)|null|
-|**2026-06-30**|**Reinforcement Learning-Based Control for an Inline Skating Humanoid Robot**|Unconfirmed|[2606.31807](http://arxiv.org/abs/2606.31807)|null|
-|**2026-06-30**|**UniTacVLA: Unified Tactile Understanding and Prediction in Vision Language Action Models**|Unconfirmed|[2606.31723](http://arxiv.org/abs/2606.31723)|null|
-|**2026-06-30**|**RCT: A Robot-Collected Touch-Vision-Language Dataset for Tactile Generalization**|Unconfirmed|[2606.31694](http://arxiv.org/abs/2606.31694)|null|
-|**2026-06-30**|**HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation**|Unconfirmed|[2606.31682](http://arxiv.org/abs/2606.31682)|null|
-|**2026-06-30**|**MV-GEL: Language-Driven Multi-View Geometric Entity Localization on Meshes**|Unconfirmed|[2606.31533](http://arxiv.org/abs/2606.31533)|**[link](https://github.com/kbali1297/MV-GEL)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 30 / 85 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 30 / 85 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

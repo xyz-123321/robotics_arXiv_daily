@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 69 / 85 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 69 / 85 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-17**|**SeqVLA: Sequential Task Execution for Long-Horizon Manipulation with Completion-Aware Vision-Language-Action Model**|Unconfirmed|[2509.14138](http://arxiv.org/abs/2509.14138)|null|
+|**2025-09-17**|**PhysicalAgent: Towards General Cognitive Robotics with Foundation World Models**|Unconfirmed|[2509.13903](http://arxiv.org/abs/2509.13903)|null|
+|**2025-09-17**|**Dual-Actor Fine-Tuning of VLA Models: A Talk-and-Tweak Human-in-the-Loop Approach**|Unconfirmed|[2509.13774](http://arxiv.org/abs/2509.13774)|null|
+|**2025-09-17**|**Motion Adaptation Across Users and Tasks for Exoskeletons via Meta-Learning**|Unconfirmed|[2509.13736](http://arxiv.org/abs/2509.13736)|null|
+|**2025-09-17**|**Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings**|Unconfirmed|[2509.13731](http://arxiv.org/abs/2509.13731)|null|
+|**2025-09-17**|**HGACNet: Hierarchical Graph Attention Network for Cross-Modal Point Cloud Completion**|Unconfirmed|[2509.13692](http://arxiv.org/abs/2509.13692)|null|
+|**2025-09-18**|**StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening**|Unconfirmed|[2509.13200](http://arxiv.org/abs/2509.13200)|null|
+|**2025-09-16**|**A Design Co-Pilot for Task-Tailored Manipulators**|Unconfirmed|[2509.13077](http://arxiv.org/abs/2509.13077)|null|
+|**2025-09-16**|**Deep Learning for Model-Free Prediction of Thermal States of Robot Joint Motors**|Unconfirmed|[2509.12739](http://arxiv.org/abs/2509.12739)|null|
+|**2025-09-16**|**Safety filtering of robotic manipulation under environment uncertainty: a computational approach**|Unconfirmed|[2509.12674](http://arxiv.org/abs/2509.12674)|null|
+|**2025-09-16**|**ActiveVLN: Towards Active Exploration via Multi-Turn RL in Vision-and-Language Navigation**|Unconfirmed|[2509.12618](http://arxiv.org/abs/2509.12618)|null|
+|**2025-09-16**|**Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling**|Unconfirmed|[2509.12562](http://arxiv.org/abs/2509.12562)|null|
 |**2025-09-16**|**Pre-trained Visual Representations Generalize Where it Matters in Model-Based Reinforcement Learning**|Unconfirmed|[2509.12531](http://arxiv.org/abs/2509.12531)|null|
 |**2025-09-15**|**Geometric Red-Teaming for Robotic Manipulation**|Unconfirmed|[2509.12379](http://arxiv.org/abs/2509.12379)|null|
 |**2025-09-15**|**Deceptive Risk Minimization: Out-of-Distribution Generalization by Deceiving Distribution Shift Detectors**|Unconfirmed|[2509.12081](http://arxiv.org/abs/2509.12081)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-09**|**Text2Touch: Tactile In-Hand Manipulation with LLM-Designed Reward Functions**|Unconfirmed|[2509.07445](http://arxiv.org/abs/2509.07445)|null|
 |**2025-09-08**|**Quantum Machine Learning and Grover's Algorithm for Quantum Optimization of Robotic Manipulators**|Unconfirmed|[2509.07216](http://arxiv.org/abs/2509.07216)|null|
 |**2025-09-08**|**Design of Input-Output Observers for a Population of Systems with Bounded Frequency-Domain Variation using $DK$ -iteration**|Unconfirmed|[2509.07201](http://arxiv.org/abs/2509.07201)|null|
-|**2025-09-08**|**First Plan Then Evaluate: Use a Vectorized Motion Planner for Grasping**|Unconfirmed|[2509.07162](http://arxiv.org/abs/2509.07162)|null|
-|**2025-09-08**|**Deep Reactive Policy: Learning Reactive Manipulator Motion Planning for Dynamic Environments**|Unconfirmed|[2509.06953](http://arxiv.org/abs/2509.06953)|null|
-|**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
-|**2025-09-08**|**Cortex-Synth: Differentiable Topology-Aware 3D Skeleton Synthesis with Hierarchical Graph Attention**|Unconfirmed|[2509.06705](http://arxiv.org/abs/2509.06705)|null|
-|**2025-09-08**|**Group Effect Enhanced Generative Adversarial Imitation Learning for Individual Travel Behavior Modeling under Incentives**|Unconfirmed|[2509.06656](http://arxiv.org/abs/2509.06656)|null|
-|**2025-09-08**|**Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster**|Unconfirmed|[2509.06426](http://arxiv.org/abs/2509.06426)|null|
-|**2025-09-07**|**O $^3$ Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation**|Unconfirmed|[2509.06233](http://arxiv.org/abs/2509.06233)|**[link](https://o3afford.github.io/)**|
-|**2025-09-07**|**Robotic Manipulation Framework Based on Semantic Keypoints for Packing Shoes of Different Sizes, Shapes, and Softness**|Unconfirmed|[2509.06048](http://arxiv.org/abs/2509.06048)|**[link](https://authors.elsevier.com/c/1lgjX3HdG3supQ)**|
-|**2025-09-06**|**TeleopLab: Accessible and Intuitive Teleoperation of a Robotic Manipulator for Remote Labs**|Unconfirmed|[2509.05547](http://arxiv.org/abs/2509.05547)|null|
-|**2025-09-05**|**OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation**|Unconfirmed|[2509.05513](http://arxiv.org/abs/2509.05513)|null|
-|**2025-09-04**|**Long-Horizon Visual Imitation Learning via Plan and Code Reflection**|Unconfirmed|[2509.05368](http://arxiv.org/abs/2509.05368)|null|
-|**2025-09-08**|**Sticker-TTS: Learn to Utilize Historical Experience with a Sticker-driven Test-Time Scaling Framework**|Unconfirmed|[2509.05007](http://arxiv.org/abs/2509.05007)|**[link](https://github.com/RUCAIBox/Sticker-TTS)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 69 / 85 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 69 / 85 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>

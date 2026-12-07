@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 59 / 85 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 59 / 85 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-24**|**AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention**|Unconfirmed|[2511.18960](http://arxiv.org/abs/2511.18960)|null|
+|**2025-11-24**|**Learning to Compress Graphs via Dual Agents for Consistent Topological Robustness Evaluation**|Unconfirmed|[2511.18958](http://arxiv.org/abs/2511.18958)|null|
+|**2025-11-24**|**Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation**|Unconfirmed|[2511.18950](http://arxiv.org/abs/2511.18950)|null|
+|**2025-11-24**|**Accelerating Reinforcement Learning via Error-Related Human Brain Signals**|Unconfirmed|[2511.18878](http://arxiv.org/abs/2511.18878)|null|
+|**2025-11-24**|**AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion**|Unconfirmed|[2511.18857](http://arxiv.org/abs/2511.18857)|null|
+|**2025-11-24**|**Any4D: Open-Prompt 4D Generation from Natural Language and Images**|Unconfirmed|[2511.18746](http://arxiv.org/abs/2511.18746)|null|
+|**2025-11-23**|**AutoFocus-IL: VLM-based Saliency Maps for Data-Efficient Visual Imitation Learning without Extra Human Annotations**|Unconfirmed|[2511.18617](http://arxiv.org/abs/2511.18617)|**[link](http://autofocus-il.github.io/)**|
+|**2025-11-23**|**Object-centric Task Representation and Transfer using Diffused Orientation Fields**|Unconfirmed|[2511.18563](http://arxiv.org/abs/2511.18563)|**[link](https://github.com/idiap/diffused_fields_robotics)**|
+|**2025-11-23**|**SafeFall: Learning Protective Control for Humanoid Robots**|Unconfirmed|[2511.18509](http://arxiv.org/abs/2511.18509)|null|
+|**2025-11-23**|**ORIGAMISPACE: Benchmarking Multimodal LLMs in Multi-Step Spatial Reasoning with Mathematical Constraints**|Unconfirmed|[2511.18450](http://arxiv.org/abs/2511.18450)|null|
+|**2025-11-23**|**Learning Visually Interpretable Oscillator Networks for Soft Continuum Robots from Video**|Unconfirmed|[2511.18322](http://arxiv.org/abs/2511.18322)|**[link](https://github.com/UThenrik/visual_oscillators_for_SCR)**|
+|**2025-11-23**|**MicCheck: Repurposing Off-the-Shelf Pin Microphones for Easy and Low-Cost Contact Sensing**|Unconfirmed|[2511.18299](http://arxiv.org/abs/2511.18299)|null|
 |**2025-11-23**|**Dreaming Falcon: Physics-Informed Model-Based Reinforcement Learning for Quadcopters**|Unconfirmed|[2511.18243](http://arxiv.org/abs/2511.18243)|null|
 |**2025-11-21**|**RynnVLA-002: A Unified Vision-Language-Action and World Model**|Unconfirmed|[2511.17502](http://arxiv.org/abs/2511.17502)|null|
 |**2025-11-21**|**RoboCOIN: An Open-Sourced Bimanual Robotic Data COllection for INtegrated Manipulation**|Unconfirmed|[2511.17441](http://arxiv.org/abs/2511.17441)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-19**|**NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**|Unconfirmed|[2511.15532](http://arxiv.org/abs/2511.15532)|null|
 |**2025-11-19**|**Decentralized Gaussian Process Classification and an Application in Subsea Robotics**|Unconfirmed|[2511.15529](http://arxiv.org/abs/2511.15529)|null|
 |**2025-11-19**|**Theoretical Closed-loop Stability Bounds for Dynamical System Coupled with Diffusion Policies**|Unconfirmed|[2511.15520](http://arxiv.org/abs/2511.15520)|null|
-|**2025-11-19**|**IPR-1: Interactive Physical Reasoner**|Unconfirmed|[2511.15407](http://arxiv.org/abs/2511.15407)|**[link](https://mybearyzhang.github.io/ipr-1)**|
-|**2025-11-19**|**Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention**|Unconfirmed|[2511.15358](http://arxiv.org/abs/2511.15358)|null|
-|**2025-11-19**|**Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation**|Unconfirmed|[2511.15292](http://arxiv.org/abs/2511.15292)|null|
-|**2025-11-19**|**Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments**|Unconfirmed|[2511.15284](http://arxiv.org/abs/2511.15284)|null|
-|**2025-11-19**|**Look, Zoom, Understand: The Robotic Eyeball for Embodied Perception**|Unconfirmed|[2511.15279](http://arxiv.org/abs/2511.15279)|null|
-|**2025-11-19**|**Behavior Trees vs Executable Ontologies: a Comparative Analysis of Robot Control Paradigms**|Unconfirmed|[2511.15274](http://arxiv.org/abs/2511.15274)|null|
-|**2025-11-19**|**Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy**|Unconfirmed|[2511.15239](http://arxiv.org/abs/2511.15239)|**[link](https://github.com/omron-sinicx/WNumMPC)**|
-|**2025-11-19**|**Efficient Transformer-Integrated Deep Neural Architectures for Robust EEG Decoding of Complex Visual Imagery**|Unconfirmed|[2511.15218](http://arxiv.org/abs/2511.15218)|null|
-|**2025-11-19**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
-|**2025-11-19**|**Eq.Bot: Enhance Robotic Manipulation Learning via Group Equivariant Canonicalization**|Unconfirmed|[2511.15194](http://arxiv.org/abs/2511.15194)|null|
-|**2025-11-19**|**Learning Depth from Past Selves: Self-Evolution Contrast for Robust Depth Estimation**|Unconfirmed|[2511.15167](http://arxiv.org/abs/2511.15167)|null|
-|**2025-11-19**|**An Alignment-Based Approach to Learning Motions from Demonstrations**|Unconfirmed|[2511.14988](http://arxiv.org/abs/2511.14988)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 59 / 85 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 59 / 85 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>

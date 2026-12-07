@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -34,6 +34,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-18**|**CAD-Driven Co-Design for Flight-Ready Jet-Powered Humanoids**|Unconfirmed|[2509.14935](http://arxiv.org/abs/2509.14935)|null|
+|**2025-09-18**|**RealMirror: A Comprehensive, Open-Source Vision-Language-Action Platform for Embodied AI**|Unconfirmed|[2509.14687](http://arxiv.org/abs/2509.14687)|null|
+|**2025-09-23**|**Cybersecurity AI: Humanoid Robots as Attack Vectors**|Unconfirmed|[2509.14139](http://arxiv.org/abs/2509.14139)|null|
+|**2025-09-17**|**The Cybersecurity of a Humanoid Robot**|Unconfirmed|[2509.14096](http://arxiv.org/abs/2509.14096)|null|
+|**2025-09-17**|**Behavior Foundation Model for Humanoid Robots**|Unconfirmed|[2509.13780](http://arxiv.org/abs/2509.13780)|null|
+|**2025-09-17**|**FSR-VLN: Fast and Slow Reasoning for Vision-Language Navigation with Hierarchical Multi-modal Scene Graph**|Unconfirmed|[2509.13733](http://arxiv.org/abs/2509.13733)|**[link](https://horizonrobotics.github.io/robot_lab/fsr-vln/)**|
+|**2025-09-16**|**Embracing Bulky Objects with Humanoid Robots: Whole-Body Manipulation with Reinforcement Learning**|Unconfirmed|[2509.13534](http://arxiv.org/abs/2509.13534)|null|
+|**2025-09-18**|**StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening**|Unconfirmed|[2509.13200](http://arxiv.org/abs/2509.13200)|null|
 |**2025-09-14**|**Quantum deep reinforcement learning for humanoid robot navigation task**|Unconfirmed|[2509.11388](http://arxiv.org/abs/2509.11388)|null|
 |**2025-09-16**|**FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers**|Unconfirmed|[2509.11109](http://arxiv.org/abs/2509.11109)|null|
 |**2025-09-16**|**Data-fused Model Predictive Control with Guarantees: Application to Flying Humanoid Robots**|Unconfirmed|[2509.10353](http://arxiv.org/abs/2509.10353)|null|
@@ -76,18 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-01**|**A Whole-Body Motion Imitation Framework from Human Data for Full-Size Humanoid Robot**|Unconfirmed|[2508.00362](http://arxiv.org/abs/2508.00362)|null|
 |**2025-08-01**|**TOP: Time Optimization Policy for Stable and Accurate Standing Manipulation with Humanoid Robots**|Unconfirmed|[2508.00355](http://arxiv.org/abs/2508.00355)|null|
 |**2025-07-31**|**CHILD (Controller for Humanoid Imitation and Live Demonstration): a Whole-Body Humanoid Teleoperation System**|Unconfirmed|[2508.00162](http://arxiv.org/abs/2508.00162)|null|
-|**2025-07-31**|**The Monado SLAM Dataset for Egocentric Visual-Inertial Tracking**|Unconfirmed|[2508.00088](http://arxiv.org/abs/2508.00088)|null|
-|**2025-07-28**|**Binaural Sound Event Localization and Detection based on HRTF Cues for Humanoid Robots**|Unconfirmed|[2507.20530](http://arxiv.org/abs/2507.20530)|null|
-|**2025-07-28**|**LLMs-guided adaptive compensator: Bringing Adaptivity to Automatic Control Systems with Large Language Models**|Unconfirmed|[2507.20509](http://arxiv.org/abs/2507.20509)|null|
-|**2025-07-29**|**Humanoid Occupancy: Enabling A Generalized Multimodal Occupancy Perception System on Humanoid Robots**|Unconfirmed|[2507.20217](http://arxiv.org/abs/2507.20217)|null|
-|**2025-07-27**|**LRR-Bench: Left, Right or Rotate? Vision-Language models Still Struggle With Spatial Understanding Tasks**|Unconfirmed|[2507.20174](http://arxiv.org/abs/2507.20174)|**[link](https://github.com/kong13661/LRR-Bench)**|
-|**2025-07-25**|**How Age Influences the Interpretation of Emotional Body Language in Humanoid Robots -- long paper version**|Unconfirmed|[2507.19335](http://arxiv.org/abs/2507.19335)|null|
-|**2025-07-24**|**Experimental Comparison of Whole-Body Control Formulations for Humanoid Robots in Task Acceleration and Task Force Spaces**|Unconfirmed|[2507.18502](http://arxiv.org/abs/2507.18502)|**[link](https://youtu.be/Nfm50ycz-FU)**|
-|**2025-07-22**|**Humanoid Robot Whole-body Geometric Calibration with Embedded Sensors and a Single Plane**|Unconfirmed|[2507.16369](http://arxiv.org/abs/2507.16369)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

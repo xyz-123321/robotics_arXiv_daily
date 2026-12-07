@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 112 / 129 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 112 / 130 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-113.html">113</a>
 <a href="./page-114.html">114</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-113.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-14**|**Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation from Diffusion Models**|Unconfirmed|[2507.07104](http://arxiv.org/abs/2507.07104)|**[link](https://lambert-x.github.io/Vision-Language-Vision/)**|
+|**2025-07-09**|**Evaluating Attribute Confusion in Fashion Text-to-Image Generation**|Unconfirmed|[2507.07079](http://arxiv.org/abs/2507.07079)|**[link](https://intelligolabs.github.io/L-VQAScore/)**|
+|**2025-07-09**|**Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM**|Unconfirmed|[2507.06973](http://arxiv.org/abs/2507.06973)|null|
+|**2025-07-09**|**CheXPO: Preference Optimization for Chest X-ray VLMs with Counterfactual Rationale**|Unconfirmed|[2507.06959](http://arxiv.org/abs/2507.06959)|null|
+|**2025-07-09**|**VisualTrap: A Stealthy Backdoor Attack on GUI Agents via Visual Grounding Manipulation**|Unconfirmed|[2507.06899](http://arxiv.org/abs/2507.06899)|null|
+|**2025-07-09**|**HVI-CIDNet+: Beyond Extreme Darkness for Low-Light Image Enhancement**|Unconfirmed|[2507.06814](http://arxiv.org/abs/2507.06814)|null|
+|**2025-07-09**|**Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu**|Unconfirmed|[2507.06761](http://arxiv.org/abs/2507.06761)|**[link](https://github.com/mic7ch1/ManchuAI-OCR)**|
+|**2025-07-09**|**Text-promptable Object Counting via Quantity Awareness Enhancement**|Unconfirmed|[2507.06679](http://arxiv.org/abs/2507.06679)|**[link](https://github.com/viscom-tongji/QUANet)**|
+|**2025-07-09**|**Cross-Modal Dual-Causal Learning for Long-Term Action Recognition**|Unconfirmed|[2507.06603](http://arxiv.org/abs/2507.06603)|**[link](https://github.com/xushaowu/CMDCL)**|
+|**2025-07-09**|**Bilateral Collaboration with Large Vision-Language Models for Open Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2507.06510](http://arxiv.org/abs/2507.06510)|null|
+|**2025-07-09**|**3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds**|Unconfirmed|[2507.06484](http://arxiv.org/abs/2507.06484)|**[link](https://ai.stanford.edu/~sunfanyun/3d-generalist/)**|
+|**2025-07-08**|**VisioPath: Vision-Language Enhanced Model Predictive Control for Safe Autonomous Navigation in Mixed Traffic**|Unconfirmed|[2507.06441](http://arxiv.org/abs/2507.06441)|null|
+|**2025-07-08**|**CultureCLIP: Empowering CLIP with Cultural Awareness through Synthetic Images and Contextualized Captions**|Unconfirmed|[2507.06210](http://arxiv.org/abs/2507.06210)|null|
+|**2025-07-08**|**Enhancing Scientific Visual Question Answering through Multimodal Reasoning and Ensemble Modeling**|Unconfirmed|[2507.06183](http://arxiv.org/abs/2507.06183)|null|
 |**2025-07-10**|**Skywork-R1V3 Technical Report**|Unconfirmed|[2507.06167](http://arxiv.org/abs/2507.06167)|null|
 |**2025-07-08**|**LangMamba: A Language-driven Mamba Framework for Low-dose CT Denoising with Vision-language Models**|Unconfirmed|[2507.06140](http://arxiv.org/abs/2507.06140)|**[link](https://github.com/hao1635/LangMamba)**|
 |**2025-07-08**|**GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing**|Unconfirmed|[2507.05887](http://arxiv.org/abs/2507.05887)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-05**|**PresentAgent: Multimodal Agent for Presentation Video Generation**|Unconfirmed|[2507.04036](http://arxiv.org/abs/2507.04036)|**[link](https://github.com/AIGeeksGroup/PresentAgent)**|
 |**2025-07-05**|**A Comparative Study of Specialized LLMs as Dense Retrievers**|Unconfirmed|[2507.03958](http://arxiv.org/abs/2507.03958)|null|
 |**2025-07-03**|**ArtGS:3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects**|Unconfirmed|[2507.02600](http://arxiv.org/abs/2507.02600)|null|
-|**2025-07-02**|**cVLA: Towards Efficient Camera-Space VLAs**|Unconfirmed|[2507.02190](http://arxiv.org/abs/2507.02190)|null|
-|**2025-07-02**|**Large Language Models for Crash Detection in Video: A Survey of Methods, Datasets, and Challenges**|Unconfirmed|[2507.02074](http://arxiv.org/abs/2507.02074)|null|
-|**2025-07-01**|**Temporal Chain of Thought: Long-Video Understanding by Thinking in Frames**|Unconfirmed|[2507.02001](http://arxiv.org/abs/2507.02001)|null|
-|**2025-07-02**|**How Do Vision-Language Models Process Conflicting Information Across Modalities?**|Unconfirmed|[2507.01790](http://arxiv.org/abs/2507.01790)|**[link](https://github.com/ethahtz/vlm_conflicting_info_processing)**|
-|**2025-07-02**|**Facial Emotion Learning with Text-Guided Multiview Fusion via Vision-Language Model for 3D/4D Facial Expression Recognition**|Unconfirmed|[2507.01673](http://arxiv.org/abs/2507.01673)|null|
-|**2025-07-02**|**MARVIS: Modality Adaptive Reasoning over VISualizations**|Unconfirmed|[2507.01544](http://arxiv.org/abs/2507.01544)|**[link](https://github.com/penfever/marvis)**|
-|**2025-07-02**|**Following the Clues: Experiments on Person Re-ID using Cross-Modal Intelligence**|Unconfirmed|[2507.01504](http://arxiv.org/abs/2507.01504)|**[link](https://github.com/RAufschlaeger/cRID)**|
-|**2025-07-02**|**BioMARS: A Multi-Agent Robotic System for Autonomous Biological Experiments**|Unconfirmed|[2507.01485](http://arxiv.org/abs/2507.01485)|null|
-|**2025-07-03**|**TriVLA: A Triple-System-Based Unified Vision-Language-Action Model for General Robot Control**|Unconfirmed|[2507.01424](http://arxiv.org/abs/2507.01424)|null|
-|**2025-07-02**|**CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning**|Unconfirmed|[2507.01409](http://arxiv.org/abs/2507.01409)|**[link](https://github.com/omron-sinicx/captionsmiths)**|
-|**2025-07-02**|**Long-Tailed Distribution-Aware Router For Mixture-of-Experts in Large Vision-Language Model**|Unconfirmed|[2507.01351](http://arxiv.org/abs/2507.01351)|null|
-|**2025-07-02**|**AIGVE-MACS: Unified Multi-Aspect Commenting and Scoring Model for AI-Generated Video Evaluation**|Unconfirmed|[2507.01255](http://arxiv.org/abs/2507.01255)|null|
-|**2025-07-02**|**GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning**|Unconfirmed|[2507.01006](http://arxiv.org/abs/2507.01006)|**[link](https://github.com/zai-org/GLM-V)**|
-|**2025-07-04**|**Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**|Unconfirmed|[2507.00990](http://arxiv.org/abs/2507.00990)|**[link](https://rigvid-robot.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 112 / 129 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 112 / 130 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-113.html">113</a>
 <a href="./page-114.html">114</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-113.html" rel="next">下一页</a>
 </nav>
 

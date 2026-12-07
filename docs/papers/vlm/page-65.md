@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 65 / 129 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 65 / 130 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-66.html">66</a>
 <a href="./page-67.html">67</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-66.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-10**|**MORE-R1: Guiding LVLM for Multimodal Object-Entity Relation Extraction via Stepwise Reasoning with Reinforcement Learning**|Unconfirmed|[2603.09478](http://arxiv.org/abs/2603.09478)|null|
+|**2026-03-10**|**OmniEarth: A Benchmark for Evaluating Vision-Language Models in Geospatial Tasks**|Unconfirmed|[2603.09471](http://arxiv.org/abs/2603.09471)|null|
+|**2026-03-10**|**Open-World Motion Forecasting**|Unconfirmed|[2603.09420](http://arxiv.org/abs/2603.09420)|null|
+|**2026-03-10**|**Reasoning-Oriented Programming: Chaining Semantic Gadgets to Jailbreak Large Vision Language Models**|Unconfirmed|[2603.09246](http://arxiv.org/abs/2603.09246)|null|
+|**2026-03-10**|**MM-Zero: Self-Evolving Multi-Model Vision Language Models From Zero Data**|Unconfirmed|[2603.09206](http://arxiv.org/abs/2603.09206)|null|
+|**2026-03-10**|**ZeroWBC: Learning Natural Visuomotor Humanoid Control Directly from Human Egocentric Video**|Unconfirmed|[2603.09170](http://arxiv.org/abs/2603.09170)|null|
+|**2026-03-10**|**SPAN-Nav: Generalized Spatial Awareness for Versatile Vision-Language Navigation**|Unconfirmed|[2603.09163](http://arxiv.org/abs/2603.09163)|null|
+|**2026-03-10**|**RubiCap: Rubric-Guided Reinforcement Learning for Dense Image Captioning**|Unconfirmed|[2603.09160](http://arxiv.org/abs/2603.09160)|null|
+|**2026-03-10**|**VIVID-Med: LLM-Supervised Structured Pretraining for Deployable Medical ViTs**|Unconfirmed|[2603.09109](http://arxiv.org/abs/2603.09109)|null|
+|**2026-03-09**|**Characterization, Analytical Planning, and Hybrid Force Control for the Inspire RH56DFX Hand**|Unconfirmed|[2603.08988](http://arxiv.org/abs/2603.08988)|null|
+|**2026-03-09**|**BiCLIP: Domain Canonicalization via Structured Geometric Transformation**|Unconfirmed|[2603.08942](http://arxiv.org/abs/2603.08942)|**[link](https://github.com/QuantitativeImagingLaboratory/BilinearCLIP)**|
+|**2026-03-09**|**FVG-PT: Adaptive Foreground View-Guided Prompt Tuning for Vision-Language Models**|Unconfirmed|[2603.08708](http://arxiv.org/abs/2603.08708)|**[link](https://github.com/JREion/FVG-PT)**|
+|**2026-03-09**|**Exp-Force: Experience-Conditioned Pre-Grasp Force Selection with Vision-Language Models**|Unconfirmed|[2603.08668](http://arxiv.org/abs/2603.08668)|null|
+|**2026-03-09**|**MetaWorld-X: Hierarchical World Modeling via VLM-Orchestrated Experts for Humanoid Loco-Manipulation**|Unconfirmed|[2603.08572](http://arxiv.org/abs/2603.08572)|**[link](https://syt2004.github.io/metaworldX/)**|
 |**2026-03-09**|**The Neural Compass: Probabilistic Relative Feature Fields for Robotic Search**|Unconfirmed|[2603.08544](http://arxiv.org/abs/2603.08544)|null|
 |**2026-03-09**|**Reading $\neq$ Seeing: Diagnosing and Closing the Typography Gap in Vision-Language Models**|Unconfirmed|[2603.08497](http://arxiv.org/abs/2603.08497)|null|
 |**2026-03-09**|**Global Cross-Modal Geo-Localization: A Million-Scale Dataset and a Physical Consistency Learning Framework**|Unconfirmed|[2603.08491](http://arxiv.org/abs/2603.08491)|**[link](https://github.com/YtH0823/CORE)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-06**|**Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models**|Unconfirmed|[2603.06828](http://arxiv.org/abs/2603.06828)|null|
 |**2026-03-06**|**Multimodal Large Language Models as Image Classifiers**|Unconfirmed|[2603.06578](http://arxiv.org/abs/2603.06578)|null|
 |**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Unconfirmed|[2603.06570](http://arxiv.org/abs/2603.06570)|null|
-|**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Unconfirmed|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|
-|**2026-03-06**|**Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement**|Unconfirmed|[2603.06459](http://arxiv.org/abs/2603.06459)|null|
-|**2026-03-06**|**OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis**|Unconfirmed|[2603.06366](http://arxiv.org/abs/2603.06366)|null|
-|**2026-03-06**|**K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging**|Unconfirmed|[2603.06340](http://arxiv.org/abs/2603.06340)|null|
-|**2026-03-06**|**WMoE-CLIP: Wavelet-Enhanced Mixture-of-Experts Prompt Learning for Zero-Shot Anomaly Detection**|Unconfirmed|[2603.06313](http://arxiv.org/abs/2603.06313)|null|
-|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Unconfirmed|[2603.06302](http://arxiv.org/abs/2603.06302)|**[link](https://walidbousselham.com/DEX-AR)**|
-|**2026-03-06**|**HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models**|Unconfirmed|[2603.06270](http://arxiv.org/abs/2603.06270)|null|
-|**2026-03-06**|**GazeMoE: Perception of Gaze Target with Mixture-of-Experts**|Unconfirmed|[2603.06256](http://arxiv.org/abs/2603.06256)|null|
-|**2026-03-06**|**A Semi-Supervised Framework for Breast Ultrasound Segmentation with Training-Free Pseudo-Label Generation and Label Refinement**|Unconfirmed|[2603.06167](http://arxiv.org/abs/2603.06167)|null|
-|**2026-03-06**|**VLM-RobustBench: A Comprehensive Benchmark for Robustness of Vision-Language Models**|Unconfirmed|[2603.06148](http://arxiv.org/abs/2603.06148)|null|
-|**2026-03-06**|**Spatial Colour Mixing Illusions as a Perception Stress Test for Vision-Language Models**|Unconfirmed|[2603.06141](http://arxiv.org/abs/2603.06141)|null|
-|**2026-03-06**|**Multimodal Behavior Tree Generation: A Small Vision-Language Model for Robot Task Planning**|Unconfirmed|[2603.06084](http://arxiv.org/abs/2603.06084)|null|
-|**2026-03-06**|**ViewFusion: Structured Spatial Thinking Chains for Multi-View Reasoning**|Unconfirmed|[2603.06024](http://arxiv.org/abs/2603.06024)|null|
-|**2026-03-06**|**Energy-Driven Adaptive Visual Token Pruning for Efficient Vision-Language Models**|Unconfirmed|[2603.05950](http://arxiv.org/abs/2603.05950)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 65 / 129 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 65 / 130 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-66.html">66</a>
 <a href="./page-67.html">67</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-66.html" rel="next">下一页</a>
 </nav>
 

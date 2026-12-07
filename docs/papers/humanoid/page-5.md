@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 5 / 19 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 5 / 19 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-28**|**Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand**|Unconfirmed|[2610.39044](http://arxiv.org/abs/2610.39044)|null|
+|**2026-10-27**|**FORGE: Feasible Online Reduced-Order Reference Generation and Whole-Body Execution for Agile Humanoid Locomotion**|Unconfirmed|[2610.37974](http://arxiv.org/abs/2610.37974)|null|
+|**2026-10-31**|**HumiMimic: Mimetic Embodiment Transfer of Human-Humanoid Interaction from In-the-Wild Videos**|Unconfirmed|[2610.36615](http://arxiv.org/abs/2610.36615)|null|
+|**2026-10-26**|**DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection**|Unconfirmed|[2610.35462](http://arxiv.org/abs/2610.35462)|null|
+|**2026-10-26**|**Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction**|Unconfirmed|[2610.34740](http://arxiv.org/abs/2610.34740)|null|
+|**2026-10-25**|**HuGe: Scaling Humanoid Generalist Vision-Language-Action Models with Egocentric Experience**|Unconfirmed|[2610.34186](http://arxiv.org/abs/2610.34186)|null|
+|**2026-10-25**|**HumanoidNDM: Closing the Training-Deployment Gap of Motion Tracking via Humanoid Neural Dynamics Model**|Unconfirmed|[2610.34126](http://arxiv.org/abs/2610.34126)|null|
+|**2026-10-24**|**WorldFailBench: Do World Models Understand Policy Failures?**|Unconfirmed|[2610.33565](http://arxiv.org/abs/2610.33565)|null|
 |**2026-10-22**|**Not an Accident: Exploiting Safety Filter Inadequacy in Humanoid Robots**|Unconfirmed|[2610.31923](http://arxiv.org/abs/2610.31923)|null|
 |**2026-10-22**|**Move, don't think: sample-efficient collision avoidance with lossy proximity sensors**|Unconfirmed|[2610.31891](http://arxiv.org/abs/2610.31891)|null|
 |**2026-10-28**|**LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation**|Unconfirmed|[2610.30876](http://arxiv.org/abs/2610.30876)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**Being-M0.7: A Latent World-Action Model for Humanoid Robots**|Unconfirmed|[2610.11283](http://arxiv.org/abs/2610.11283)|null|
 |**2026-10-07**|**TAPNAV: Humanoid Navigation through Tactile Active Perception**|Unconfirmed|[2610.10748](http://arxiv.org/abs/2610.10748)|null|
 |**2026-10-07**|**HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion**|Unconfirmed|[2610.10489](http://arxiv.org/abs/2610.10489)|null|
-|**2026-10-08**|**Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data**|Unconfirmed|[2610.09117](http://arxiv.org/abs/2610.09117)|**[link](https://hybridrobotics.github.io/workhorse/)**|
-|**2026-10-06**|**PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones**|Unconfirmed|[2610.08737](http://arxiv.org/abs/2610.08737)|null|
-|**2026-10-06**|**Humanoid Horizon: Extending Task Horizon in Whole-Body Loco-Manipulation via Parallel Training, Dynamic Starting, and Reward Gating**|Unconfirmed|[2610.08320](http://arxiv.org/abs/2610.08320)|**[link](https://haozhuo-zhang.github.io/Humanoid-Horizon-project-page/)**|
-|**2026-10-13**|**iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction**|Unconfirmed|[2610.08120](http://arxiv.org/abs/2610.08120)|null|
-|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
-|**2026-10-05**|**What the Elevation Map Cannot See: Semantic-Aware Locomotion and Execution-Aware Navigation for Humanoid Robot**|Unconfirmed|[2610.07396](http://arxiv.org/abs/2610.07396)|null|
-|**2026-10-05**|**R2RI: A Multi-View Event and RGB Dataset for Robot-to-Robot Interaction**|Unconfirmed|[2610.07117](http://arxiv.org/abs/2610.07117)|**[link](https://github.com/MagriniGabriele/R2RI)**|
-|**2026-10-05**|**BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking**|Unconfirmed|[2610.07052](http://arxiv.org/abs/2610.07052)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 5 / 19 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 5 / 19 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

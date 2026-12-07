@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 460 篇 · 第 2 / 10 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 471 篇 · 第 2 / 10 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-02**|**To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2612.03011)</small>|[2612.03011](https://arxiv.org/abs/2612.03011)|null|
+|**2026-12-01**|**Replay and Reinforce: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation**|Unconfirmed|[2612.02847](https://arxiv.org/abs/2612.02847)|null|
+|**2026-12-01**|**CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning**|Unconfirmed|[2612.02746](https://arxiv.org/abs/2612.02746)|null|
+|**2026-12-01**|**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**|Unconfirmed|[2612.02557](https://arxiv.org/abs/2612.02557)|null|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Mohamed bin Zayed University of Artificial Intelligence<br>MBZUAI <small>[Source](https://arxiv.org/html/2612.02450)</small>|[2612.02450](https://arxiv.org/abs/2612.02450)|**[link](https://kmaksatk.github.io/rococo)**|
+|**2026-12-01**|**WASD: Writing Agents Steer Dreams**|Georgia Institute of Technology<br>University of California, Riverside <small>[Source](https://arxiv.org/html/2612.02446)</small>|[2612.02446](https://arxiv.org/abs/2612.02446)|null|
+|**2026-12-01**|**World Action Models Are Strong Semi-Supervised Imitation Learners**|The Ohio State University <small>[Source](https://arxiv.org/html/2612.02020)</small>|[2612.02020](https://arxiv.org/abs/2612.02020)|null|
+|**2026-12-01**|**TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields**|Yonsei University<br>Jeonbuk National University <small>[Source](https://arxiv.org/html/2612.01924)</small>|[2612.01924](https://arxiv.org/abs/2612.01924)|null|
+|**2026-12-01**|**CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts**|Xi&#x27;an Jiaotong University<br>Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2612.01901)</small>|[2612.01901](https://arxiv.org/abs/2612.01901)|null|
+|**2026-12-01**|**ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement**|AGIBOT Innovation (Shanghai) Technology Co<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.01887)</small>|[2612.01887](https://arxiv.org/abs/2612.01887)|null|
+|**2026-12-01**|**PoolBot: A Humanoid Robot for Playing Complete Racks of Pool**|Peking University <small>[Source](https://arxiv.org/html/2612.01696)</small>|[2612.01696](https://arxiv.org/abs/2612.01696)|**[link](https://github.com/Alice-in-oven/PoolBot)**|
 |**2026-12-01**|**Re-enact, Don&#x27;t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data**|Unconfirmed|[2612.01632](https://arxiv.org/abs/2612.01632)|null|
 |**2026-12-01**|**SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion**|Unconfirmed|[2612.01397](https://arxiv.org/abs/2612.01397)|**[link](https://genrobo.github.io/SOLE/)**|
 |**2026-12-01**|**Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling**|Unconfirmed|[2612.01350](https://arxiv.org/abs/2612.01350)|null|
@@ -71,21 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models**|Unconfirmed|[2611.40497](https://arxiv.org/abs/2611.40497)|null|
 |**2026-11-30**|**Dynamic Soft Embodiment Grouping for Cross-Embodiment Offline Reinforcement Learning**|Shanghai Jiao Tong University No. 800 Dongchuan Road<br>China ZTE Corporation <small>[Source](https://arxiv.org/html/2611.40344)</small>|[2611.40344](https://arxiv.org/abs/2611.40344)|null|
 |**2026-11-30**|**Rethinking Planning Recovery in Quantized Latent World Models**|Soochow University<br>AGIBOT <small>[Source](https://arxiv.org/html/2611.40265)</small>|[2611.40265](https://arxiv.org/abs/2611.40265)|null|
-|**2026-11-29**|**Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling**|Unconfirmed|[2611.40112](https://arxiv.org/abs/2611.40112)|null|
-|**2026-11-29**|**Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal**|Rochester Institute of Technology<br>University of Transport Technology <small>[Source](https://arxiv.org/html/2611.40010)</small>|[2611.40010](https://arxiv.org/abs/2611.40010)|null|
-|**2026-11-29**|**Language-Guided Hierarchical Locomotion for Small-Scale Bipedal Robots: From Reinforcement Learning to Voice-Controlled Maze Navigation**|Mohamed bin Zayed University of Artificial Intelligence<br>UAE <small>[Source](https://arxiv.org/html/2611.39991)</small>|[2611.39991](https://arxiv.org/abs/2611.39991)|null|
-|**2026-11-29**|**Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware**|Physical Intelligence Lab<br>Tongji University <small>[Source](https://arxiv.org/html/2611.39816)</small>|[2611.39816](https://arxiv.org/abs/2611.39816)|null|
-|**2026-11-29**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Unconfirmed|[2611.39809](https://arxiv.org/abs/2611.39809)|**[link](http://roboprobe.org/blog/self-improving-embodied-agents/)**|
-|**2026-11-29**|**Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts**|Carnegie Mellon University<br>AI <small>[Source](https://arxiv.org/html/2611.39802)</small>|[2611.39802](https://arxiv.org/abs/2611.39802)|null|
-|**2026-11-29**|**A Reach-to-Push Curriculum for Learning Non-Prehensile Loco-Manipulation Across Object Families**|Unconfirmed|[2611.39775](https://arxiv.org/abs/2611.39775)|**[link](https://reach-to-push.github.io)**|
-|**2026-11-29**|**Behavior Generation for the Real World: A Tutorial on AICON**|Technische Universität Berlin<br>Research Cluster of Excellence <small>[Source](https://arxiv.org/html/2611.39746)</small>|[2611.39746](https://arxiv.org/abs/2611.39746)|**[link](https://github.com/tu-rbo/aicon)**|
-|**2026-11-29**|**Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models**|Tsinghua University<br>Beijing Institute of Technology <small>[Source](https://arxiv.org/html/2611.39685)</small>|[2611.39685](https://arxiv.org/abs/2611.39685)|null|
-|**2026-11-29**|**DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training**|Shanghai Jiao Tong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.39651)</small>|[2611.39651](https://arxiv.org/abs/2611.39651)|null|
-|**2026-11-29**|**Grounded Recursive Self-Improvement of Robot Agents**|Shenzhen University<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.39595)</small>|[2611.39595](https://arxiv.org/abs/2611.39595)|**[link](https://github.com/Fibonaccirabbit/GroundedRSI)**|
 
 </div>
 
-<p class="page-summary">共 460 篇 · 第 2 / 10 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 471 篇 · 第 2 / 10 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

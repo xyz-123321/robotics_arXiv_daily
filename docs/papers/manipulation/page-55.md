@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 55 / 85 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 55 / 85 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-18**|**ReinforceGen: Hybrid Skill Policies with Automated Data Generation and Reinforcement Learning**|Unconfirmed|[2512.16861](http://arxiv.org/abs/2512.16861)|null|
+|**2025-12-18**|**OPENTOUCH: Bringing Full-Hand Touch to Real-World Interaction**|Unconfirmed|[2512.16842](http://arxiv.org/abs/2512.16842)|**[link](https://opentouch-tactile.github.io/)**|
+|**2025-12-18**|**GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation**|Unconfirmed|[2512.16811](http://arxiv.org/abs/2512.16811)|null|
+|**2025-12-18**|**VERM: Leveraging Foundation Models to Create a Virtual Eye for Efficient 3D Robotic Manipulation**|Unconfirmed|[2512.16724](http://arxiv.org/abs/2512.16724)|null|
+|**2025-12-18**|**Single-View Shape Completion for Robotic Grasping in Clutter**|Unconfirmed|[2512.16449](http://arxiv.org/abs/2512.16449)|null|
+|**2025-12-18**|**ManiLong-Shot: Interaction-Aware One-Shot Imitation Learning for Long-Horizon Manipulation**|Unconfirmed|[2512.16302](http://arxiv.org/abs/2512.16302)|null|
+|**2025-12-17**|**CoVAR: Co-generation of Video and Action for Robotic Manipulation via Multi-Modal Diffusion**|Unconfirmed|[2512.16023](http://arxiv.org/abs/2512.16023)|null|
+|**2025-12-17**|**Large Video Planner Enables Generalizable Robot Control**|Unconfirmed|[2512.15840](http://arxiv.org/abs/2512.15840)|null|
+|**2025-12-17**|**In Pursuit of Pixel Supervision for Visual Pre-training**|Unconfirmed|[2512.15715](http://arxiv.org/abs/2512.15715)|**[link](https://github.com/facebookresearch/pixio)**|
+|**2025-12-19**|**mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs**|Unconfirmed|[2512.15692](http://arxiv.org/abs/2512.15692)|null|
+|**2025-12-17**|**ISS Policy : Scalable Diffusion Policy with Implicit Scene Supervision**|Unconfirmed|[2512.15020](http://arxiv.org/abs/2512.15020)|null|
+|**2025-12-16**|**Imitation Learning for Multi-turn LM Agents via On-policy Expert Corrections**|Unconfirmed|[2512.14895](http://arxiv.org/abs/2512.14895)|null|
 |**2025-12-16**|**EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models**|Unconfirmed|[2512.14666](http://arxiv.org/abs/2512.14666)|null|
 |**2025-12-16**|**A data-physics hybrid generative model for patient-specific post-stroke motor rehabilitation using wearable sensor data**|Unconfirmed|[2512.14329](http://arxiv.org/abs/2512.14329)|null|
 |**2025-12-16**|**DRAW2ACT: Turning Depth-Encoded Trajectories into Robotic Demonstration Videos**|Unconfirmed|[2512.14217](http://arxiv.org/abs/2512.14217)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-08**|**Benchmarking Humanoid Imitation Learning with Motion Difficulty**|Unconfirmed|[2512.07248](http://arxiv.org/abs/2512.07248)|null|
 |**2025-12-09**|**VFM-VLM: Vision Foundation Model and Vision Language Model based Visual Comparison for 3D Pose Estimation**|Unconfirmed|[2512.07215](http://arxiv.org/abs/2512.07215)|null|
 |**2025-12-08**|**Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation**|Unconfirmed|[2512.07212](http://arxiv.org/abs/2512.07212)|null|
-|**2025-12-07**|**A Hetero-Associative Sequential Memory Model Utilizing Neuromorphic Signals: Validated on a Mobile Manipulator**|Unconfirmed|[2512.07032](http://arxiv.org/abs/2512.07032)|null|
-|**2025-12-07**|**VideoVLA: Video Generators Can Be Generalizable Robot Manipulators**|Unconfirmed|[2512.06963](http://arxiv.org/abs/2512.06963)|**[link](https://videovla-nips2025.github.io)**|
-|**2025-12-07**|**MIND-V: Hierarchical Video Generation for Long-Horizon Robotic Manipulation with RL-based Physical Alignment**|Unconfirmed|[2512.06628](http://arxiv.org/abs/2512.06628)|null|
-|**2025-12-04**|**Closed-Loop Robotic Manipulation of Transparent Substrates for Self-Driving Laboratories using Deep Learning Micro-Error Correction**|Unconfirmed|[2512.06038](http://arxiv.org/abs/2512.06038)|null|
-|**2025-12-05**|**SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models**|Unconfirmed|[2512.05955](http://arxiv.org/abs/2512.05955)|null|
-|**2025-12-05**|**Correspondence-Oriented Imitation Learning: Flexible Visuomotor Control with 3D Conditioning**|Unconfirmed|[2512.05953](http://arxiv.org/abs/2512.05953)|null|
-|**2025-12-05**|**World Models That Know When They Don't Know: Controllable Video Generation with Calibrated Uncertainty**|Unconfirmed|[2512.05927](http://arxiv.org/abs/2512.05927)|null|
-|**2025-12-05**|**Real-time Remote Tracking and Autonomous Planning for Whale Rendezvous using Robots**|Unconfirmed|[2512.05808](http://arxiv.org/abs/2512.05808)|null|
-|**2025-12-05**|**3D Path Planning for Robot-assisted Vertebroplasty from Arbitrary Bi-plane X-ray via Differentiable Rendering**|Unconfirmed|[2512.05803](http://arxiv.org/abs/2512.05803)|null|
-|**2025-12-05**|**Curvature-Regularized Variational Autoencoder for 3D Scene Reconstruction from Sparse Depth**|Unconfirmed|[2512.05783](http://arxiv.org/abs/2512.05783)|**[link](https://github.com/Maryousefi/GeoVAE-3D)**|
-|**2025-12-05**|**An Integrated System for WEEE Sorting Employing X-ray Imaging, AI-based Object Detection and Segmentation, and Delta Robot Manipulation**|Unconfirmed|[2512.05599](http://arxiv.org/abs/2512.05599)|null|
-|**2025-12-05**|**A Comprehensive Framework for Automated Quality Control in the Automotive Industry**|Unconfirmed|[2512.05579](http://arxiv.org/abs/2512.05579)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 55 / 85 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 55 / 85 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2524 篇 · 第 28 / 51 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 28 / 51 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-22**|**Assistron: Bayesian Shared Autonomy with Off-the-shelf Vision-Language-Action Models**|Unconfirmed|[2606.23147](http://arxiv.org/abs/2606.23147)|**[link](https://github.com/mousecpn/Assistron.git)**|
+|**2026-06-22**|**Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents**|Unconfirmed|[2606.23085](http://arxiv.org/abs/2606.23085)|null|
+|**2026-06-22**|**Attacking the Trusted Imagination: Oracle-Level Integrity Attacks on Imagine-then-Act World Models**|Unconfirmed|[2606.22966](http://arxiv.org/abs/2606.22966)|null|
+|**2026-06-22**|**HiL-ResRL: A Model-Agnostic Finetuning Adapter via Human-in-the-loop Residual Reinforcement Learning**|Unconfirmed|[2606.22860](http://arxiv.org/abs/2606.22860)|null|
+|**2026-06-22**|**Cloak: Zero-Shot Cross-Embodiment Manipulation by Masking the End-Effector from the VLA**|Unconfirmed|[2606.22836](http://arxiv.org/abs/2606.22836)|null|
+|**2026-06-22**|**UniFS: Unified Fast-to-Slow Hierarchical Architecture for Vision-Language-Action Models**|Unconfirmed|[2606.22794](http://arxiv.org/abs/2606.22794)|**[link](https://github.com/linsun449/UniFS)**|
+|**2026-06-21**|**PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models**|Unconfirmed|[2606.22540](http://arxiv.org/abs/2606.22540)|**[link](https://inceptionwang.github.io/PolicyTrim/)**|
+|**2026-06-20**|**OpenHLM: An Empirical Recipe for Whole-Body Humanoid Loco-Manipulation**|Unconfirmed|[2606.22174](http://arxiv.org/abs/2606.22174)|null|
+|**2026-06-19**|**UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling**|Unconfirmed|[2606.21501](http://arxiv.org/abs/2606.21501)|null|
+|**2026-06-19**|**Decoupling the Declarative from the Procedural in Vision-Language-Action Models**|Unconfirmed|[2606.21496](http://arxiv.org/abs/2606.21496)|null|
+|**2026-06-19**|**Semi-Supervised Vision-Language-Action Model**|Unconfirmed|[2606.21493](http://arxiv.org/abs/2606.21493)|null|
+|**2026-06-19**|**ASCII Art Turns LLMs into VLA Controllers**|Unconfirmed|[2606.21470](http://arxiv.org/abs/2606.21470)|null|
+|**2026-06-19**|**VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models**|Unconfirmed|[2606.21386](http://arxiv.org/abs/2606.21386)|null|
+|**2026-06-19**|**NAC: Neural Action Codec for Vision-Language-Action Models**|Unconfirmed|[2606.21372](http://arxiv.org/abs/2606.21372)|null|
+|**2026-06-19**|**Remember what you did?: Learning Behavioral Memories for Partially Observable Object Manipulation**|Unconfirmed|[2606.21188](http://arxiv.org/abs/2606.21188)|null|
 |**2026-06-19**|**Inductive Generalization for Robotic Manipulation**|Unconfirmed|[2606.20999](http://arxiv.org/abs/2606.20999)|null|
 |**2026-06-18**|**Geometric Entropy: When Trajectory Diversity Helps and Hurts in Imitation Learning**|Unconfirmed|[2606.20871](http://arxiv.org/abs/2606.20871)|**[link](https://geometric-entropy.github.io/)**|
 |**2026-06-18**|**FOCA: Future-Oriented Conditioning for Data-Efficient Vision-Language-Action Adaptation**|Unconfirmed|[2606.20867](http://arxiv.org/abs/2606.20867)|**[link](https://focavla.github.io/)**|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-15**|**Geometric Action Model for Robot Policy Learning**|Unconfirmed|[2606.17046](http://arxiv.org/abs/2606.17046)|**[link](https://cvlab-kaist.github.io/Geometric-Action-Model/)**|
 |**2026-06-15**|**R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies**|Unconfirmed|[2606.17040](http://arxiv.org/abs/2606.17040)|**[link](https://r2rdreamer.github.io/)**|
 |**2026-06-15**|**ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning**|Unconfirmed|[2606.17011](http://arxiv.org/abs/2606.17011)|null|
-|**2026-06-15**|**APEX: Adaptive Policy Execution for Precise Manipulation**|Unconfirmed|[2606.16504](http://arxiv.org/abs/2606.16504)|null|
-|**2026-06-15**|**Learned Image Compression for Vision-Language-Action Models**|Unconfirmed|[2606.16253](http://arxiv.org/abs/2606.16253)|null|
-|**2026-06-15**|**ATHENA: Accelerated Multi-Task Heterogeneous Influence Functions for Robot Data Curation**|Unconfirmed|[2606.16208](http://arxiv.org/abs/2606.16208)|null|
-|**2026-06-15**|**Scaling Short-Term Memory of Visuomotor Policies for Long-Horizon Tasks**|Unconfirmed|[2606.16178](http://arxiv.org/abs/2606.16178)|null|
-|**2026-06-14**|**LaWAM: Latent World Action Models for Efficient Dynamics-Aware Robot Policies**|Unconfirmed|[2606.15768](http://arxiv.org/abs/2606.15768)|**[link](https://rlinf.github.io/LaWAM/)**|
-|**2026-06-14**|**Beyond English: Uncovering the Multilingual Gap in Vision-Language-Action Models**|Unconfirmed|[2606.15714](http://arxiv.org/abs/2606.15714)|null|
-|**2026-06-14**|**Retrieve, Don't Retrain: Extending Vision Language Action Models to New Tasks at Test Time**|Unconfirmed|[2606.15631](http://arxiv.org/abs/2606.15631)|**[link](https://recap-robot.github.io/)**|
-|**2026-06-14**|**SAPS: Shared Autonomy for Policy Steering by Blending Teleoperation with a Pretrained VLA**|Unconfirmed|[2606.15568](http://arxiv.org/abs/2606.15568)|null|
-|**2026-06-13**|**Acting While Understanding: Asynchronous Semantic-Action Decoupling for Real-Time Vision-Language-Action Models**|Unconfirmed|[2606.15285](http://arxiv.org/abs/2606.15285)|null|
-|**2026-06-13**|**VLALeaks: Membership Inference Attacks against Vision-Language-Action Models**|Unconfirmed|[2606.15165](http://arxiv.org/abs/2606.15165)|null|
-|**2026-06-13**|**MotionVLA: Vision-Language-Action Model for Humanoid Motion**|Unconfirmed|[2606.15142](http://arxiv.org/abs/2606.15142)|**[link](https://github.com/AIGeeksGroup/MotionVLA)**|
-|**2026-06-13**|**Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models**|Unconfirmed|[2606.15099](http://arxiv.org/abs/2606.15099)|null|
-|**2026-06-12**|**Steering Autoregressive Vision-Language-Action Policies via Action Token Intervention**|Unconfirmed|[2606.15021](http://arxiv.org/abs/2606.15021)|null|
-|**2026-06-12**|**Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack**|Unconfirmed|[2606.14409](http://arxiv.org/abs/2606.14409)|null|
-|**2026-06-12**|**Elastic Queries Reinforcement Learning: Self-Aware Policy Execution for VLA Models**|Unconfirmed|[2606.14375](http://arxiv.org/abs/2606.14375)|null|
 
 </div>
 
-<p class="page-summary">共 2524 篇 · 第 28 / 51 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 28 / 51 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>

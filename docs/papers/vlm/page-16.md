@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 16 / 129 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 16 / 130 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Unconfirmed|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
+|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
+|**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
+|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
+|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
+|**2026-10-01**|**Token-Level Video Reinforcement Learning**|Unconfirmed|[2610.01973](http://arxiv.org/abs/2610.01973)|null|
+|**2026-10-01**|**SIEVE: Selective attention-value Suppression for Vision-Language Models Unlearning**|Unconfirmed|[2610.01962](http://arxiv.org/abs/2610.01962)|null|
+|**2026-10-01**|**Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models**|Unconfirmed|[2610.01944](http://arxiv.org/abs/2610.01944)|**[link](https://github.com/iabh1shekbasu/anti-persona)**|
+|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
+|**2026-10-01**|**MoLE: Mixture of Latent Experts for Complementary Visual Reasoning**|Unconfirmed|[2610.01917](http://arxiv.org/abs/2610.01917)|null|
+|**2026-10-01**|**LineupRL: Verifiable Reinforcement Learning for Time Series Captioning via Caption-to-Series Identification**|Unconfirmed|[2610.01800](http://arxiv.org/abs/2610.01800)|null|
+|**2026-10-01**|**VETO: Video Efficient Token Optimization for Vision Language Models**|Unconfirmed|[2610.01785](http://arxiv.org/abs/2610.01785)|null|
+|**2026-10-01**|**Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding**|Unconfirmed|[2610.01754](http://arxiv.org/abs/2610.01754)|null|
 |**2026-10-01**|**Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models**|Unconfirmed|[2610.01687](http://arxiv.org/abs/2610.01687)|null|
 |**2026-10-01**|**Not All Error Yields to Scale: Where Scaling Stops in Vision-Language Inference**|Unconfirmed|[2610.01640](http://arxiv.org/abs/2610.01640)|null|
 |**2026-10-01**|**Beyond Domain-Level Adaptation: Margin-Oriented Semantic-Appearance Interaction Correction for Personalized Federated Vision-Language Models**|Unconfirmed|[2610.01625](http://arxiv.org/abs/2610.01625)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Unconfirmed|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
 |**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Unconfirmed|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
 |**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|Unconfirmed|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
-|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
-|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
-|**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|Unconfirmed|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
-|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|Unconfirmed|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
-|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|Unconfirmed|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
-|**2026-09-29**|**LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension**|Unconfirmed|[2609.37426](http://arxiv.org/abs/2609.37426)|null|
-|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|Unconfirmed|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
-|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|Unconfirmed|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
-|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|Unconfirmed|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
-|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|Unconfirmed|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
-|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|Unconfirmed|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
-|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|Unconfirmed|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
-|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|Unconfirmed|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
-|**2026-09-28**|**From internal representations to model improvement through prediction errors**|Unconfirmed|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 16 / 129 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 16 / 130 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 

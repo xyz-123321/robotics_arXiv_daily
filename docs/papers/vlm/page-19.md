@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 19 / 129 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 19 / 130 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-20.html">20</a>
 <a href="./page-21.html">21</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-20.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-22**|**HABILIS Brain 0: Geometry-Change Supervision for Vision-Language-Action and Residual Flow Recovery**|Unconfirmed|[2609.25558](http://arxiv.org/abs/2609.25558)|null|
+|**2026-09-21**|**RGSQ: Riemannian Geometry-Sensitive Quantization for Large Vision-Language Models**|Unconfirmed|[2609.25492](http://arxiv.org/abs/2609.25492)|null|
+|**2026-09-21**|**Cloud, Edge, or Split? Profiling Onboard and Split Vision-Language Model Deployment for Drone AI**|Unconfirmed|[2609.25415](http://arxiv.org/abs/2609.25415)|null|
+|**2026-09-21**|**Capability-Aware Arbitration for Semantic Intent-Based Shared Control**|Unconfirmed|[2609.25369](http://arxiv.org/abs/2609.25369)|null|
+|**2026-09-21**|**MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning**|Unconfirmed|[2609.24995](http://arxiv.org/abs/2609.24995)|null|
+|**2026-09-21**|**SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models**|Unconfirmed|[2609.24875](http://arxiv.org/abs/2609.24875)|**[link](https://github.com/Pushazf/SPHQuant)**|
+|**2026-09-21**|**INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing**|Unconfirmed|[2609.24813](http://arxiv.org/abs/2609.24813)|null|
+|**2026-09-21**|**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**|Unconfirmed|[2609.24768](http://arxiv.org/abs/2609.24768)|null|
+|**2026-09-21**|**What do VLM-Based Vision-Language Navigation Models Rely on: Interpreting and Steering Policy Behavior**|Unconfirmed|[2609.24576](http://arxiv.org/abs/2609.24576)|null|
+|**2026-09-21**|**HyperCLIP++: Fine-tuning CLIP forOpen-vocabulary Semantic Segmentation in Hyperbolic Space**|Unconfirmed|[2609.24564](http://arxiv.org/abs/2609.24564)|null|
+|**2026-09-21**|**ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination**|Unconfirmed|[2609.24526](http://arxiv.org/abs/2609.24526)|**[link](https://github.com/MachEmbodied/ME-VLM)**|
+|**2026-09-21**|**AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos**|Unconfirmed|[2609.24487](http://arxiv.org/abs/2609.24487)|null|
+|**2026-09-21**|**VPRune: Efficient Training-free Pre-LLM Visual Token Pruning**|Unconfirmed|[2609.24485](http://arxiv.org/abs/2609.24485)|null|
+|**2026-09-21**|**VLM-in-Sandbox: Visual Workspaces for Agentic Visual Reasoning**|Unconfirmed|[2609.24362](http://arxiv.org/abs/2609.24362)|null|
 |**2026-09-21**|**Multitask Jet Analysis with Vision-Language Models: A Physics-Informed Four-Panel Representation**|Unconfirmed|[2609.24334](http://arxiv.org/abs/2609.24334)|null|
 |**2026-09-21**|**Hierarchical Prompt Learning for Hyperbolic Vision-Language Models**|Unconfirmed|[2609.24276](http://arxiv.org/abs/2609.24276)|null|
 |**2026-09-21**|**Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation Enforcement**|Unconfirmed|[2609.24243](http://arxiv.org/abs/2609.24243)|**[link](https://github.com/henrymao2004/TAME)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-18**|**PlaceReasoner-Beta: Reasoning-Driven Macro Placement and Benchmarking**|Unconfirmed|[2609.21263](http://arxiv.org/abs/2609.21263)|**[link](https://github.com/fenggev56/PlaceReasoner-Beta)**|
 |**2026-09-18**|**KnowDemo: Knowledge-Guided Robot Demonstration Generation from Human Videos**|Unconfirmed|[2609.21229](http://arxiv.org/abs/2609.21229)|null|
 |**2026-09-18**|**FOCAL-VLA: Subtask-Guided Geometry Distillation and Implicit World Modeling for Vision-Language-Action Models**|Unconfirmed|[2609.21228](http://arxiv.org/abs/2609.21228)|null|
-|**2026-09-17**|**StageGuard: Learning Stage Transitions for Long-Horizon Robot Tasks via Agentic Distillation**|Unconfirmed|[2609.20791](http://arxiv.org/abs/2609.20791)|null|
-|**2026-09-17**|**Imagine-TAMP: Imagination-Guided Task and Motion Planning in Partial Observability**|Unconfirmed|[2609.20396](http://arxiv.org/abs/2609.20396)|null|
-|**2026-09-17**|**Cross-Modal Attention Acts as a Frequency Filter: Why Verbose Prompts Improve Robustness in Vision-Language Models**|Unconfirmed|[2609.20139](http://arxiv.org/abs/2609.20139)|null|
-|**2026-09-17**|**Perception, Layout, and Validation: Calibrated Confidence for Reliable Straight-Through Processing of Financial Documents**|Unconfirmed|[2609.20110](http://arxiv.org/abs/2609.20110)|null|
-|**2026-09-17**|**A Free Lunch? Adapting PP-OCRv6 for Historical Text Recognition**|Unconfirmed|[2609.20064](http://arxiv.org/abs/2609.20064)|null|
-|**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
-|**2026-09-17**|**TADreamer: Zero-Shot Language-Guided 3D Navigation for Terrestrial-Aerial Bimodal Robots via Video Imagination**|Unconfirmed|[2609.19824](http://arxiv.org/abs/2609.19824)|null|
-|**2026-09-17**|**SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes**|Unconfirmed|[2609.19815](http://arxiv.org/abs/2609.19815)|null|
-|**2026-09-17**|**Absence is Presence: Understanding Visual Scene Negative Events Under Safety Cognitive Constraint**|Unconfirmed|[2609.19812](http://arxiv.org/abs/2609.19812)|null|
-|**2026-09-17**|**IMFD: End-to-end Multi-Face Forgery Detection through Instruction-based Large Vision-Language Models**|Unconfirmed|[2609.19693](http://arxiv.org/abs/2609.19693)|null|
-|**2026-09-17**|**MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration**|Unconfirmed|[2609.19683](http://arxiv.org/abs/2609.19683)|null|
-|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
-|**2026-09-17**|**TacSushi: Tactile-Grounded World-Action Modeling for Dexterous Sushi Manipulation**|Unconfirmed|[2609.19613](http://arxiv.org/abs/2609.19613)|null|
-|**2026-09-17**|**Learning from Success and Failure: Acquiring Adaptive Dialogue Strategies for Social Robots**|Unconfirmed|[2609.19570](http://arxiv.org/abs/2609.19570)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 19 / 129 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 19 / 130 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-20.html">20</a>
 <a href="./page-21.html">21</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-20.html" rel="next">下一页</a>
 </nav>
 

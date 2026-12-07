@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2524 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-26**|**AngularFM: Flow Matching on Joint Circles for Robot Manipulation**|Zhejiang University<br>KlingAI Research <small>[Source](https://arxiv.org/html/2611.35721)</small>|[2611.35721](https://arxiv.org/abs/2611.35721)|**[link](https://ttuhamg.github.io/AngularFM/)**|
+|**2026-11-26**|**Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models**|Institute of Automation, Chinese Academy of Sciences<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.35694)</small>|[2611.35694](https://arxiv.org/abs/2611.35694)|**[link](https://focus-and-follow.github.io/)**|
+|**2026-11-26**|**Boundary Fragility in Chunked Robot Manipulation and Post-Training**|Shanghai University <small>[Source](https://arxiv.org/html/2611.35684)</small>|[2611.35684](https://arxiv.org/abs/2611.35684)|**[link](https://github.com/ershiyidian/libero-selftest)**|
+|**2026-11-26**|**What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models**|Cardiff University <small>[Source](https://arxiv.org/html/2611.35605)</small>|[2611.35605](https://arxiv.org/abs/2611.35605)|null|
+|**2026-11-26**|**SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation**|Huazhong University of Science and Technology<br>Xiaomi EV <small>[Source](https://arxiv.org/html/2611.35591)</small>|[2611.35591](https://arxiv.org/abs/2611.35591)|null|
+|**2026-11-26**|**SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices**|Unconfirmed|[2611.35507](https://arxiv.org/abs/2611.35507)|null|
+|**2026-11-26**|**Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models**|Nanyang Technological University<br>Jilin University <small>[Source](https://arxiv.org/html/2611.35392)</small>|[2611.35392](https://arxiv.org/abs/2611.35392)|null|
+|**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Carnegie Mellon University<br>University of Glasgow <small>[Source](https://arxiv.org/html/2611.35328)</small>|[2611.35328](https://arxiv.org/abs/2611.35328)|null|
+|**2026-11-25**|**What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models**|Amazon AGI <small>[Source](https://arxiv.org/html/2611.35161)</small>|[2611.35161](https://arxiv.org/abs/2611.35161)|null|
+|**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|University of Pennsylvania<br>Robotics Institute <small>[Source](https://arxiv.org/html/2611.34914)</small>|[2611.34914](https://arxiv.org/abs/2611.34914)|null|
+|**2026-11-25**|**RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies**|KAIST<br>Korea University <small>[Source](https://arxiv.org/html/2611.34864)</small>|[2611.34864](https://arxiv.org/abs/2611.34864)|null|
+|**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Emory University<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.34778)</small>|[2611.34778](https://arxiv.org/abs/2611.34778)|null|
+|**2026-11-25**|**ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking**|Vector Institute<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.34741)</small>|[2611.34741](https://arxiv.org/abs/2611.34741)|null|
+|**2026-11-25**|**RoboEvo $^2$ : Recursive Robot Self-Improvement via Harness-Policy Co-Evolution**|The University of Hong Kong<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.34675)</small>|[2611.34675](https://arxiv.org/abs/2611.34675)|**[link](https://kaiknower.github.io/RoboEvo2/)**|
+|**2026-11-25**|**M $^{2}$ AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Unconfirmed|[2611.34560](https://arxiv.org/abs/2611.34560)|null|
 |**2026-11-25**|**Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation**|CSIRO Technology<br>Monash University <small>[Source](https://arxiv.org/html/2611.34538)</small>|[2611.34538](https://arxiv.org/abs/2611.34538)|null|
 |**2026-11-25**|**HoloBrain-0.5 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.34449)</small>|[2611.34449](https://arxiv.org/abs/2611.34449)|**[link](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)**|
 |**2026-11-25**|**Can Visual World Models See Force?**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.34422)</small>|[2611.34422](https://arxiv.org/abs/2611.34422)|null|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.32304)</small>|[2611.32304](https://arxiv.org/abs/2611.32304)|**[link](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack)**|
 |**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|Unconfirmed|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
 |**2026-11-24**|**VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation**|Unconfirmed|[2611.32245](https://arxiv.org/abs/2611.32245)|null|
-|**2026-11-24**|**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**|University of California, San Diego <small>[Source](https://arxiv.org/html/2611.32233)</small>|[2611.32233](https://arxiv.org/abs/2611.32233)|null|
-|**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|Australian National University<br>CSIRO <small>[Source](https://arxiv.org/html/2611.32206)</small>|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
-|**2026-11-24**|**KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation**|Beihang University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.32081)</small>|[2611.32081](https://arxiv.org/abs/2611.32081)|null|
-|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Chunhua ShenZhejiang University <small>[Source](https://arxiv.org/html/2611.32016)</small>|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
-|**2026-11-24**|**Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models**|College of Physics and Information Engineering<br>Fuzhou University <small>[Source](https://arxiv.org/html/2611.31954)</small>|[2611.31954](https://arxiv.org/abs/2611.31954)|**[link](https://lin0e0.github.io/TauPrune-VLA/)**|
-|**2026-11-24**|**Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning**|Fudan University<br>The Hong Kong University of Science and Technology (Guangzhou) <small>[Source](https://arxiv.org/html/2611.31903)</small>|[2611.31903](https://arxiv.org/abs/2611.31903)|null|
-|**2026-11-24**|**RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments**|Unconfirmed|[2611.31894](https://arxiv.org/abs/2611.31894)|null|
-|**2026-11-24**|**LeanWAM: Learning Latent World Action Models from Frozen Video Models**|University of Michigan <small>[Source](https://arxiv.org/html/2611.31740)</small>|[2611.31740](https://arxiv.org/abs/2611.31740)|**[link](https://shaolonl-16.github.io/leanwam/)**|
-|**2026-11-24**|**Weight-Space Programming for Targeted Repair of Robot Foundation Models**|Unconfirmed|[2611.31715](https://arxiv.org/abs/2611.31715)|null|
-|**2026-11-23**|**FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator**|Shanghai Jiao Tong University<br>Horizon Robotics <small>[Source](https://arxiv.org/html/2611.31577)</small>|[2611.31577](https://arxiv.org/abs/2611.31577)|null|
-|**2026-11-23**|**Hi3R-VLA: Grounding Semantics and Actions in 3D**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2611.31535)</small>|[2611.31535](https://arxiv.org/abs/2611.31535)|null|
-|**2026-11-23**|**Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs**|Computer Vision Center<br>Universitat Autònoma de Barcelona <small>[Source](https://arxiv.org/html/2611.31511)</small>|[2611.31511](https://arxiv.org/abs/2611.31511)|**[link](https://adrrp.github.io/vla-ood-robustness)**|
-|**2026-11-23**|**Embodied Neuro-symbolic AI: Making Robot Behavior Auditable, Safe, and Scalable**|Bosch Center for Artificial Intelligence<br>PA <small>[Source](https://arxiv.org/html/2611.31488)</small>|[2611.31488](https://arxiv.org/abs/2611.31488)|null|
-|**2026-11-23**|**Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.31452)</small>|[2611.31452](https://arxiv.org/abs/2611.31452)|null|
-|**2026-11-23**|**FATCAT: Fault Injection Attacks Targeting Chip-level Alignment**|Radboud University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.31129)</small>|[2611.31129](https://arxiv.org/abs/2611.31129)|null|
 
 </div>
 
-<p class="page-summary">共 2524 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 5 / 51 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

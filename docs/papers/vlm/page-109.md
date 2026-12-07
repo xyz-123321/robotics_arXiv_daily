@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 109 / 129 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-110.html">110</a>
 <a href="./page-111.html">111</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-110.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-08**|**Mediator-Guided Multi-Agent Collaboration among Open-Source Models for Medical Decision-Making**|Unconfirmed|[2508.05996](http://arxiv.org/abs/2508.05996)|null|
+|**2025-08-08**|**PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation**|Unconfirmed|[2508.05976](http://arxiv.org/abs/2508.05976)|null|
+|**2025-08-07**|**HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing**|Unconfirmed|[2508.05899](http://arxiv.org/abs/2508.05899)|**[link](https://github.com/bzx20/Holodeck2.0)**|
+|**2025-08-07**|**ETTA: Efficient Test-Time Adaptation for Vision-Language Models through Dynamic Embedding Updates**|Unconfirmed|[2508.05898](http://arxiv.org/abs/2508.05898)|**[link](https://github.com/hamidreza-dastmalchi/ETTA)**|
+|**2025-08-07**|**Follow-Your-Instruction: A Comprehensive MLLM Agent for World Data Synthesis**|Unconfirmed|[2508.05580](http://arxiv.org/abs/2508.05580)|null|
+|**2025-08-07**|**Adapting Vision-Language Models Without Labels: A Comprehensive Survey**|Unconfirmed|[2508.05547](http://arxiv.org/abs/2508.05547)|**[link](https://github.com/tim-learn/Awesome-LabelFree-VLMs})**|
+|**2025-08-07**|**Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions**|Unconfirmed|[2508.05430](http://arxiv.org/abs/2508.05430)|**[link](https://github.com/hbaniecki/fixlip)**|
+|**2025-08-07**|**From Detection to Correction: Backdoor-Resilient Face Recognition via Vision-Language Trigger Detection and Noise-Based Neutralization**|Unconfirmed|[2508.05409](http://arxiv.org/abs/2508.05409)|null|
+|**2025-08-07**|**DeepPHY: Benchmarking Agentic VLMs on Physical Reasoning**|Unconfirmed|[2508.05405](http://arxiv.org/abs/2508.05405)|null|
+|**2025-08-07**|**StructVRM: Aligning Multimodal Reasoning with Structured and Verifiable Reward Models**|Unconfirmed|[2508.05383](http://arxiv.org/abs/2508.05383)|null|
+|**2025-08-07**|**Textual Inversion for Efficient Adaptation of Open-Vocabulary Object Detectors Without Forgetting**|Unconfirmed|[2508.05323](http://arxiv.org/abs/2508.05323)|null|
+|**2025-08-07**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
+|**2025-08-07**|**RegionMed-CLIP: A Region-Aware Multimodal Contrastive Learning Pre-trained Model for Medical Image Understanding**|Unconfirmed|[2508.05244](http://arxiv.org/abs/2508.05244)|null|
+|**2025-08-07**|**Navigating the Trade-off: A Synthesis of Defensive Strategies for Zero-Shot Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2508.05237](http://arxiv.org/abs/2508.05237)|null|
 |**2025-08-07**|**ReasoningTrack: Chain-of-Thought Reasoning for Long-term Vision-Language Tracking**|Unconfirmed|[2508.05221](http://arxiv.org/abs/2508.05221)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
 |**2025-08-07**|**SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images**|Unconfirmed|[2508.05202](http://arxiv.org/abs/2508.05202)|**[link](https://github.com/MiliLab/SPEX)**|
 |**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|Unconfirmed|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-23**|**Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection**|Unconfirmed|[2507.17436](http://arxiv.org/abs/2507.17436)|null|
 |**2025-07-23**|**Language-Conditioned Open-Vocabulary Mobile Manipulation with Pretrained Models**|Unconfirmed|[2507.17379](http://arxiv.org/abs/2507.17379)|null|
 |**2025-07-23**|**RoadBench: A Vision-Language Foundation Model and Benchmark for Road Damage Understanding**|Unconfirmed|[2507.17353](http://arxiv.org/abs/2507.17353)|null|
-|**2025-07-23**|**HySafe-AI: Hybrid Safety Architectural Analysis Framework for AI Systems: A Case Study**|Unconfirmed|[2507.17118](http://arxiv.org/abs/2507.17118)|null|
-|**2025-07-23**|**FedVLM: Scalable Personalized Vision-Language Models through Federated Learning**|Unconfirmed|[2507.17088](http://arxiv.org/abs/2507.17088)|null|
-|**2025-07-22**|**VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings**|Unconfirmed|[2507.17080](http://arxiv.org/abs/2507.17080)|null|
-|**2025-07-22**|**Controllable Hybrid Captioner for Improved Long-form Video Understanding**|Unconfirmed|[2507.17047](http://arxiv.org/abs/2507.17047)|null|
-|**2025-07-22**|**Semi-off-Policy Reinforcement Learning for Vision-Language Slow-thinking Reasoning**|Unconfirmed|[2507.16814](http://arxiv.org/abs/2507.16814)|null|
-|**2025-07-22**|**Cooling Matters: Benchmarking Large Language Models and Vision-Language Models on Liquid-Cooled Versus Air-Cooled H100 GPU Systems**|Unconfirmed|[2507.16781](http://arxiv.org/abs/2507.16781)|null|
-|**2025-07-22**|**Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation**|Unconfirmed|[2507.16716](http://arxiv.org/abs/2507.16716)|**[link](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)**|
-|**2025-07-22**|**Experience is the Best Teacher: Grounding VLMs for Robotics through Self-Generated Memory**|Unconfirmed|[2507.16713](http://arxiv.org/abs/2507.16713)|null|
-|**2025-07-22**|**Spatial 3D-LLM: Exploring Spatial Awareness in 3D Vision-Language Models**|Unconfirmed|[2507.16524](http://arxiv.org/abs/2507.16524)|**[link](https://github.com/bjshuyuan/Spatial-3D-LLM)**|
-|**2025-07-22**|**SceneLoom: Communicating Data with Scene Context**|Unconfirmed|[2507.16466](http://arxiv.org/abs/2507.16466)|null|
-|**2025-07-22**|**Quality Text, Robust Vision: The Role of Language in Enhancing Visual Robustness of Vision-Language Models**|Unconfirmed|[2507.16257](http://arxiv.org/abs/2507.16257)|**[link](https://github.com/futakw/QTAFT)**|
-|**2025-07-22**|**SeC: Advancing Complex Video Object Segmentation via Progressive Concept Construction**|Unconfirmed|[2507.15852](http://arxiv.org/abs/2507.15852)|**[link](https://github.com/OpenIXCLab/SeC)**|
-|**2025-07-21**|**Can Your Model Separate Yolks with a Water Bottle? Benchmarking Physical Commonsense Understanding in Video Generation Models**|Unconfirmed|[2507.15824](http://arxiv.org/abs/2507.15824)|null|
-|**2025-07-23**|**Visual-Language Model Knowledge Distillation Method for Image Quality Assessment**|Unconfirmed|[2507.15680](http://arxiv.org/abs/2507.15680)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 109 / 129 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-110.html">110</a>
 <a href="./page-111.html">111</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-110.html" rel="next">下一页</a>
 </nav>
 

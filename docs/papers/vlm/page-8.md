@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 8 / 129 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 8 / 130 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-09**|**Where Does Proposal Selection Fail? Diagnosing Frozen Vision-Language Queries over Detector Proposals**|Unconfirmed|[2611.11873](http://arxiv.org/abs/2611.11873)|null|
+|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|Unconfirmed|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-09**|**Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI**|Unconfirmed|[2611.11833](http://arxiv.org/abs/2611.11833)|**[link](https://github.com/amir-sbg/VLM-Answer-or-Defer)**|
+|**2026-11-09**|**When to Trust Adaptation: Contextual Fusion for Transferable Vision-Language Prompting**|Unconfirmed|[2611.11824](http://arxiv.org/abs/2611.11824)|**[link](https://github.com/zhenyuanchenai/CAF)**|
+|**2026-11-08**|**LocateAnyMesh: Grounding 3D Mesh Queries in 2D Images with Vision-Language Models**|Unconfirmed|[2611.11692](http://arxiv.org/abs/2611.11692)|null|
+|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|Unconfirmed|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
+|**2026-11-08**|**Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation**|Unconfirmed|[2611.11510](http://arxiv.org/abs/2611.11510)|null|
+|**2026-11-08**|**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**|Unconfirmed|[2611.11421](http://arxiv.org/abs/2611.11421)|null|
+|**2026-11-08**|**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**|Unconfirmed|[2611.11344](http://arxiv.org/abs/2611.11344)|**[link](https://github.com/tmlr-group/Spatial-Harness)**|
+|**2026-11-08**|**MOSU2: Long-range Navigation System with Multi-modal Scene Understanding**|Unconfirmed|[2611.11148](http://arxiv.org/abs/2611.11148)|null|
+|**2026-11-06**|**Seeing What Matters: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation**|Unconfirmed|[2611.09794](http://arxiv.org/abs/2611.09794)|null|
+|**2026-11-06**|**Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models**|Unconfirmed|[2611.09655](http://arxiv.org/abs/2611.09655)|**[link](https://github.com/IemProg/DMC)**|
+|**2026-11-06**|**SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration**|Unconfirmed|[2611.09380](http://arxiv.org/abs/2611.09380)|null|
+|**2026-11-06**|**Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning**|Unconfirmed|[2611.09154](http://arxiv.org/abs/2611.09154)|**[link](https://github.com/HongbinLin3589/DR-BOLT)**|
 |**2026-11-06**|**PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation**|Unconfirmed|[2611.09117](http://arxiv.org/abs/2611.09117)|null|
 |**2026-11-06**|**Training-Free Active Test-Time Adaptation for Vision-Language Models**|Unconfirmed|[2611.09084](http://arxiv.org/abs/2611.09084)|**[link](https://github.com/kaist-dmlab/ACTOR)**|
 |**2026-11-06**|**Did I See It or Think It? Probing Reality Monitoring in Vision-Language Models with Concept Injection**|Unconfirmed|[2611.09014](http://arxiv.org/abs/2611.09014)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence**|Unconfirmed|[2611.06075](http://arxiv.org/abs/2611.06075)|null|
 |**2026-11-04**|**RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models**|Unconfirmed|[2611.06047](http://arxiv.org/abs/2611.06047)|null|
 |**2026-11-04**|**USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling**|Unconfirmed|[2611.06040](http://arxiv.org/abs/2611.06040)|**[link](https://github.com/SKY-Zhu-91/USI-Brain)**|
-|**2026-11-04**|**FedIA: Instance-Aware Cross-Modal Representations for Federated Prompt Learning**|Unconfirmed|[2611.05994](http://arxiv.org/abs/2611.05994)|null|
-|**2026-11-04**|**RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding**|Unconfirmed|[2611.05894](http://arxiv.org/abs/2611.05894)|**[link](https://github.com/Senmo996/RECAP-official-code)**|
-|**2026-11-03**|**How Do Artificial Agents Make Decisions in Light of Visual Data?**|Unconfirmed|[2611.05671](http://arxiv.org/abs/2611.05671)|null|
-|**2026-11-03**|**CAPTOR: text-encoder-free grounding by counting caption co-occurrence over the visual words of a frozen encoder**|Unconfirmed|[2611.05599](http://arxiv.org/abs/2611.05599)|null|
-|**2026-11-03**|**Discarded or Unreachable? Diagnosing and Repairing Spatial Relation Failure in Vision--Language Similarity**|Unconfirmed|[2611.05565](http://arxiv.org/abs/2611.05565)|**[link](https://github.com/mahdims/vl-spatial-moment)**|
-|**2026-11-03**|**How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning**|Unconfirmed|[2611.05559](http://arxiv.org/abs/2611.05559)|null|
-|**2026-11-03**|**Recasting Visual Language Models as EEG Foundation Models for Clinical Neurodiagnostics**|Unconfirmed|[2611.05538](http://arxiv.org/abs/2611.05538)|null|
-|**2026-11-03**|**GUILD: Guided Iterative Data Collection for Imitation Learning**|Unconfirmed|[2611.05368](http://arxiv.org/abs/2611.05368)|null|
-|**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Unconfirmed|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
-|**2026-11-03**|**Asynchronous Robot Policies**|Unconfirmed|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
-|**2026-11-03**|**WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation**|Unconfirmed|[2611.05129](http://arxiv.org/abs/2611.05129)|null|
-|**2026-11-03**|**VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models**|Unconfirmed|[2611.05066](http://arxiv.org/abs/2611.05066)|**[link](https://github.com/THU-BPM/Vigor)**|
-|**2026-11-03**|**Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture**|Unconfirmed|[2611.04972](http://arxiv.org/abs/2611.04972)|null|
-|**2026-11-03**|**Learning Where to Look: Observation Policy Optimization for Thinking with Images**|Unconfirmed|[2611.04943](http://arxiv.org/abs/2611.04943)|**[link](https://github.com/Yann0122/Observation-Policy-Optimization)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 8 / 129 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 8 / 130 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 

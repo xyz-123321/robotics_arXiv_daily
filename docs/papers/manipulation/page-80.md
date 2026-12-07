@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 80 / 85 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 80 / 85 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-24**|**Grounding Bodily Awareness in Visual Representations for Efficient Policy Learning**|Unconfirmed|[2505.18487](http://arxiv.org/abs/2505.18487)|null|
+|**2025-05-24**|**Canonical Policy: Learning Canonical 3D Representation for Equivariant Policy**|Unconfirmed|[2505.18474](http://arxiv.org/abs/2505.18474)|null|
+|**2025-05-24**|**ManiFeel: Benchmarking and Understanding Visuotactile Manipulation Policy Learning**|Unconfirmed|[2505.18472](http://arxiv.org/abs/2505.18472)|null|
+|**2025-05-23**|**ProgRM: Build Better GUI Agents with Progress Rewards**|Unconfirmed|[2505.18121](http://arxiv.org/abs/2505.18121)|null|
+|**2025-05-23**|**Classification of assembly tasks combining multiple primitive actions using Transformers and xLSTMs**|Unconfirmed|[2505.18012](http://arxiv.org/abs/2505.18012)|null|
+|**2025-05-23**|**Is Single-View Mesh Reconstruction Ready for Robotics?**|Unconfirmed|[2505.17966](http://arxiv.org/abs/2505.17966)|null|
+|**2025-05-23**|**SynRES: Towards Referring Expression Segmentation in the Wild via Synthetic Data**|Unconfirmed|[2505.17695](http://arxiv.org/abs/2505.17695)|**[link](https://github.com/UTLLab/SynRES)**|
+|**2025-05-23**|**Learning Equilibria from Data: Provably Efficient Multi-Agent Imitation Learning**|Unconfirmed|[2505.17610](http://arxiv.org/abs/2505.17610)|null|
+|**2025-05-23**|**Dynamic Manipulation of Deformable Objects in 3D: Simulation, Benchmark and Learning Strategy**|Unconfirmed|[2505.17434](http://arxiv.org/abs/2505.17434)|null|
+|**2025-05-23**|**Bootstrapping Imitation Learning for Long-horizon Manipulation via Hierarchical Data Collection Space**|Unconfirmed|[2505.17389](http://arxiv.org/abs/2505.17389)|null|
+|**2025-05-22**|**ScanBot: Towards Intelligent Surface Scanning in Embodied Robotic Systems**|Unconfirmed|[2505.17295](http://arxiv.org/abs/2505.17295)|null|
+|**2025-05-22**|**CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning**|Unconfirmed|[2505.17006](http://arxiv.org/abs/2505.17006)|null|
 |**2025-05-22**|**3D Equivariant Visuomotor Policy Learning via Spherical Projection**|Unconfirmed|[2505.16969](http://arxiv.org/abs/2505.16969)|null|
 |**2025-05-22**|**Efficient Online RL Fine Tuning with Offline Pre-trained Policy Only**|Unconfirmed|[2505.16856](http://arxiv.org/abs/2505.16856)|null|
 |**2025-05-22**|**Find the Fruit: Designing a Zero-Shot Sim2Real Deep RL Planner for Occlusion Aware Plant Manipulation**|Unconfirmed|[2505.16547](http://arxiv.org/abs/2505.16547)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-19**|**Dribble Master: Learning Agile Humanoid Dribbling Through Legged Locomotion**|Unconfirmed|[2505.12679](http://arxiv.org/abs/2505.12679)|null|
 |**2025-05-19**|**HIL: Hybrid Imitation Learning of Diverse Parkour Skills from Videos**|Unconfirmed|[2505.12619](http://arxiv.org/abs/2505.12619)|null|
 |**2025-05-18**|**MTIL: Encoding Full History with Mamba for Temporal Imitation Learning**|Unconfirmed|[2505.12410](http://arxiv.org/abs/2505.12410)|**[link](https://github.com/yulinzhouzyl/mtil)**|
-|**2025-05-18**|**PartDexTOG: Generating Dexterous Task-Oriented Grasping via Language-driven Part Analysis**|Unconfirmed|[2505.12294](http://arxiv.org/abs/2505.12294)|null|
-|**2025-05-20**|**RoboFAC: A Comprehensive Framework for Robotic Failure Analysis and Correction**|Unconfirmed|[2505.12224](http://arxiv.org/abs/2505.12224)|**[link](https://github.com/MINT-SJTU/RoboFAC)**|
-|**2025-05-20**|**Learning Impact-Rich Rotational Maneuvers via Centroidal Velocity Rewards and Sim-to-Real Techniques: A One-Leg Hopper Flip Case Study**|Unconfirmed|[2505.12222](http://arxiv.org/abs/2505.12222)|null|
-|**2025-05-17**|**L2D2: Robot Learning from 2D Drawings**|Unconfirmed|[2505.12072](http://arxiv.org/abs/2505.12072)|null|
-|**2025-05-17**|**H2R: A Human-to-Robot Data Augmentation for Robot Pre-training from Videos**|Unconfirmed|[2505.11920](http://arxiv.org/abs/2505.11920)|null|
-|**2025-05-17**|**GLOVER++: Unleashing the Potential of Affordance Learning from Human Behaviors for Robotic Manipulation**|Unconfirmed|[2505.11865](http://arxiv.org/abs/2505.11865)|null|
-|**2025-05-17**|**Learning IMU Bias with Diffusion Model**|Unconfirmed|[2505.11763](http://arxiv.org/abs/2505.11763)|null|
-|**2025-05-16**|**Zero-Shot Visual Generalization in Robot Manipulation**|Unconfirmed|[2505.11719](http://arxiv.org/abs/2505.11719)|null|
-|**2025-05-16**|**Employing Laban Shape for Generating Emotionally and Functionally Expressive Trajectories in Robotic Manipulators**|Unconfirmed|[2505.11716](http://arxiv.org/abs/2505.11716)|null|
-|**2025-05-16**|**EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video**|Unconfirmed|[2505.11709](http://arxiv.org/abs/2505.11709)|**[link](https://github.com/apple/ml-egodex)**|
-|**2025-05-16**|**Grounded Task Axes: Zero-Shot Semantic Skill Generalization via Task-Axis Controllers and Visual Foundation Models**|Unconfirmed|[2505.11680](http://arxiv.org/abs/2505.11680)|null|
-|**2025-05-16**|**SHIELD: Safety on Humanoids via CBFs In Expectation on Learned Dynamics**|Unconfirmed|[2505.11494](http://arxiv.org/abs/2505.11494)|**[link](https://youtu.be/-Qv1wR4jfj4)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 80 / 85 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 80 / 85 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 30 / 129 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 30 / 130 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-07**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Unconfirmed|[2608.07267](http://arxiv.org/abs/2608.07267)|null|
+|**2026-08-07**|**Human-AI Perceptual Alignment by Playing Hues and Cues**|Unconfirmed|[2608.07141](http://arxiv.org/abs/2608.07141)|null|
+|**2026-08-07**|**Beyond Fluency: A Clinical Benchmark and Anomaly-Enhanced Baseline for Spine MRI Report Generation**|Unconfirmed|[2608.07117](http://arxiv.org/abs/2608.07117)|null|
+|**2026-08-07**|**Summarize First, Download Later: Onboard VLMs for Bandwidth-Efficient Earth Observation**|Unconfirmed|[2608.06959](http://arxiv.org/abs/2608.06959)|null|
+|**2026-08-07**|**Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal**|Unconfirmed|[2608.06939](http://arxiv.org/abs/2608.06939)|**[link](https://github.com/fanamber831/DCMPC-Net)**|
+|**2026-08-07**|**MuST-VAD: Mutual Structured Learning for Video Anomaly Detection**|Unconfirmed|[2608.06913](http://arxiv.org/abs/2608.06913)|null|
+|**2026-08-07**|**Prune Once: Retraining-Free Task-Agnostic Pruning for Vision-Language Models**|Unconfirmed|[2608.06901](http://arxiv.org/abs/2608.06901)|**[link](https://github.com/cau-hai-lab/PORTA.git)**|
+|**2026-08-07**|**FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition**|Unconfirmed|[2608.06876](http://arxiv.org/abs/2608.06876)|null|
+|**2026-08-07**|**Gated-BEPO: Confidence-Gated Bellman Credit Assignment for Large Language Model Agents**|Unconfirmed|[2608.06861](http://arxiv.org/abs/2608.06861)|null|
+|**2026-08-07**|**Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence**|Unconfirmed|[2608.06756](http://arxiv.org/abs/2608.06756)|null|
+|**2026-08-07**|**When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning**|Unconfirmed|[2608.06673](http://arxiv.org/abs/2608.06673)|null|
+|**2026-08-06**|**Model Confidence Under Answer-Preserving Attacks: An Informativeness-Manipulability Frontier**|Unconfirmed|[2608.06571](http://arxiv.org/abs/2608.06571)|null|
+|**2026-08-06**|**Confidence Estimation for Financial Vision-Language Models in Chart and Document Understanding**|Unconfirmed|[2608.06532](http://arxiv.org/abs/2608.06532)|null|
+|**2026-08-06**|**Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition**|Unconfirmed|[2608.06467](http://arxiv.org/abs/2608.06467)|**[link](https://github.com/MasoumehSharafi/EB-CaP)**|
 |**2026-08-06**|**DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation**|Unconfirmed|[2608.06374](http://arxiv.org/abs/2608.06374)|null|
 |**2026-08-06**|**Visual Grounding in Zero-Shot Vision-Language Control**|Unconfirmed|[2608.06154](http://arxiv.org/abs/2608.06154)|null|
 |**2026-08-06**|**Domain-Grounded Candidate Selection for Agentic Image Editing: A Shadow Removal Case**|Unconfirmed|[2608.06075](http://arxiv.org/abs/2608.06075)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-05**|**GeoReward: Mitigating Contextual Variable Overestimation in Vision-Language Models for Cross-Market Preference Prediction**|Unconfirmed|[2608.04504](http://arxiv.org/abs/2608.04504)|null|
 |**2026-08-05**|**DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models**|Unconfirmed|[2608.04496](http://arxiv.org/abs/2608.04496)|**[link](https://github.com/Zhong-Chenchen/DIVE.git)**|
 |**2026-08-05**|**Not All Redundant Tokens Are Alike: Analyzing Visual Token Pruning through Token Roles**|Unconfirmed|[2608.04483](http://arxiv.org/abs/2608.04483)|**[link](https://github.com/jaykim9870/Not_All_Redundant_Tokens_Are_Alike)**|
-|**2026-08-05**|**REZE: Recognition-Based Zero-Shot Extraction for Video Temporal Grounding**|Unconfirmed|[2608.04480](http://arxiv.org/abs/2608.04480)|null|
-|**2026-08-05**|**Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models**|Unconfirmed|[2608.04454](http://arxiv.org/abs/2608.04454)|null|
-|**2026-08-05**|**ReGround: Restoring Visual Grounding in Multi-Step Reasoning through Self-Diagnosis and Visual Re-Examination**|Unconfirmed|[2608.04385](http://arxiv.org/abs/2608.04385)|**[link](https://github.com/sespoir/ReGround)**|
-|**2026-08-04**|**TriCLE: Tri-Modal Vision-Language Reasoning for Edge-Deployed Fine-Grained Clustering**|Unconfirmed|[2608.04175](http://arxiv.org/abs/2608.04175)|null|
-|**2026-08-04**|**RUTA: Principled Visual Token Allocation via Rate-Utility Optimization**|Unconfirmed|[2608.04132](http://arxiv.org/abs/2608.04132)|null|
-|**2026-08-04**|**When and Where to Look: Adaptive Visual Evidence Scheduling for Efficient Long Video Understanding**|Unconfirmed|[2608.03918](http://arxiv.org/abs/2608.03918)|**[link](https://github.com/AK-DREAM/EcoFrame)**|
-|**2026-08-04**|**UniEvo-RS: Omni-Prompt Unified Remote Sensing Segmentation with Representative Exemplar-Driven Prototype Evolution**|Unconfirmed|[2608.03911](http://arxiv.org/abs/2608.03911)|null|
-|**2026-08-04**|**CARE-X: Towards Clinically Useful Radiology VLMs with Auxiliary Supervision, Reward-Aligned Learning, and Tool-Augmented Measurement**|Unconfirmed|[2608.03890](http://arxiv.org/abs/2608.03890)|null|
-|**2026-08-04**|**MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization**|Unconfirmed|[2608.03885](http://arxiv.org/abs/2608.03885)|null|
-|**2026-08-04**|**BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models**|Unconfirmed|[2608.03884](http://arxiv.org/abs/2608.03884)|**[link](https://github.com/SadabShiper/BanglaWild)**|
-|**2026-08-04**|**Enhancing VLM Reward Models Through Structure-Aware Fine-Tuning**|Unconfirmed|[2608.03875](http://arxiv.org/abs/2608.03875)|null|
-|**2026-08-04**|**UHP Detection: LVLMs have their Unique Hallucination Pattern in the Consistency Space**|Unconfirmed|[2608.03817](http://arxiv.org/abs/2608.03817)|**[link](https://github.com/amirezzati/uhpdet)**|
-|**2026-08-04**|**Does Forgetting Transfer Across Modalities? A Real-World Benchmark for Cross-Modal Knowledge Unlearning Evaluation**|Unconfirmed|[2608.03791](http://arxiv.org/abs/2608.03791)|null|
-|**2026-08-04**|**Attention is Case-Sensitive**|Unconfirmed|[2608.03711](http://arxiv.org/abs/2608.03711)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 30 / 129 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 30 / 130 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 

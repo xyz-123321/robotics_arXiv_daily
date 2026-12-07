@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2524 篇 · 第 22 / 51 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 22 / 51 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-21**|**Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models**|Unconfirmed|[2608.21247](http://arxiv.org/abs/2608.21247)|null|
+|**2026-08-21**|**PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration**|Unconfirmed|[2608.21031](http://arxiv.org/abs/2608.21031)|null|
+|**2026-08-21**|**CertVLA: Certified Defense against Physical Visual Attacks for Vision-Language-Action Models**|Unconfirmed|[2608.20791](http://arxiv.org/abs/2608.20791)|null|
+|**2026-08-21**|**Is Multimodal Speculative Decoding Ready for Diffusion-Based Parallel Drafting? A Survey and Empirical Diagnosis**|Unconfirmed|[2608.20743](http://arxiv.org/abs/2608.20743)|null|
+|**2026-08-24**|**ForeTime-VLA: Causal Future-Token Distillation from a World Action Model for Conveyor-Belt Manipulation**|Unconfirmed|[2608.20735](http://arxiv.org/abs/2608.20735)|null|
+|**2026-08-20**|**Logic-VLA: A Temporal Logic Conditioned Vision-Language-Action Model**|Unconfirmed|[2608.20556](http://arxiv.org/abs/2608.20556)|null|
+|**2026-08-20**|**EndoLIFT: Language-Disambiguated Latent-Conditioned Rectified Flow for Bidirectional Endoscopic Control**|Unconfirmed|[2608.20478](http://arxiv.org/abs/2608.20478)|null|
+|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
+|**2026-08-20**|**OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation**|Unconfirmed|[2608.19589](http://arxiv.org/abs/2608.19589)|null|
+|**2026-08-19**|**Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation**|Unconfirmed|[2608.19490](http://arxiv.org/abs/2608.19490)|**[link](https://self-supervised-control.pages.dev/)**|
+|**2026-08-19**|**GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting**|Unconfirmed|[2608.19066](http://arxiv.org/abs/2608.19066)|null|
+|**2026-08-19**|**The Embodiment Gap in Robot Foundation Models**|Unconfirmed|[2608.18433](http://arxiv.org/abs/2608.18433)|null|
+|**2026-08-19**|**Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies**|Unconfirmed|[2608.18410](http://arxiv.org/abs/2608.18410)|null|
+|**2026-08-18**|**CompCPZ: Preserving Multi-Modal Intent in Language-Guided Robot Manipulation**|Unconfirmed|[2608.17717](http://arxiv.org/abs/2608.17717)|null|
+|**2026-08-18**|**LIBERO-VIFO: Benchmarking the Capability and Safety of Visual Cue Following in Vision-Language-Action Models**|Unconfirmed|[2608.17600](http://arxiv.org/abs/2608.17600)|null|
 |**2026-08-18**|**Calibrated Predictive Safety for Heterogeneous Robots: An Action-Conditioned JEPA Framework with Model-Based Safety Shields**|Unconfirmed|[2608.17496](http://arxiv.org/abs/2608.17496)|null|
 |**2026-08-18**|**Reuse Before You Retrieve: Diagnosing Headroom and Complementarity for Test-Time Augmentation of Embodied Multimodal Policies**|Unconfirmed|[2608.17484](http://arxiv.org/abs/2608.17484)|null|
 |**2026-08-20**|**EATR-Stereo: Embodiment-Aware Token Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control**|Unconfirmed|[2608.17453](http://arxiv.org/abs/2608.17453)|null|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-13**|**Temporal GRPO: Beyond Trajectory-Level Credit in Vision-Language-Action Reinforcement Learning**|Unconfirmed|[2608.13026](http://arxiv.org/abs/2608.13026)|null|
 |**2026-08-13**|**ARIES-Mission2: A Zero-Shot Vision-Language-Action Framework for Fast Large-Scale Aerial Mission Generation**|Unconfirmed|[2608.12763](http://arxiv.org/abs/2608.12763)|null|
 |**2026-08-12**|**RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills**|Unconfirmed|[2608.12416](http://arxiv.org/abs/2608.12416)|null|
-|**2026-08-12**|**Policy-Induced Hand Priors in Humanoid Dual-Arm Manipulation: Diagnosing and Mitigating Initial-Pose Dependence**|Unconfirmed|[2608.11769](http://arxiv.org/abs/2608.11769)|null|
-|**2026-08-12**|**G0.5: One Autoregressive Stream for Robot Reasoning and Action**|Unconfirmed|[2608.11739](http://arxiv.org/abs/2608.11739)|null|
-|**2026-08-12**|**StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models**|Unconfirmed|[2608.11671](http://arxiv.org/abs/2608.11671)|null|
-|**2026-08-11**|**Neural Introspection Gating for Adaptive KV-Cache Reuse in Vision-Language-Action Models**|Unconfirmed|[2608.10824](http://arxiv.org/abs/2608.10824)|**[link](https://zjw4321.github.io/neural-introspection-gating-page/)**|
-|**2026-08-11**|**Embodied Multimodal Grounding for Open-Vocabulary Mobile Manipulation via Semantic 3D Gaussian Splatting**|Unconfirmed|[2608.10756](http://arxiv.org/abs/2608.10756)|null|
-|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|Unconfirmed|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
-|**2026-08-11**|**Hidden in Plain Sight: Diffusion-Based Unrestricted Robotic Attacks on Vision-Language-Action Models**|Unconfirmed|[2608.10393](http://arxiv.org/abs/2608.10393)|null|
-|**2026-08-10**|**SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation**|Unconfirmed|[2608.09771](http://arxiv.org/abs/2608.09771)|**[link](https://kzz1031.github.io/slim-project-page/)**|
-|**2026-08-10**|**World Tokens: Enhancing Embodied Policies with Training-Time World Modeling**|Unconfirmed|[2608.09730](http://arxiv.org/abs/2608.09730)|null|
-|**2026-08-10**|**RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation**|Unconfirmed|[2608.09467](http://arxiv.org/abs/2608.09467)|null|
-|**2026-08-12**|**VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction**|Unconfirmed|[2608.09448](http://arxiv.org/abs/2608.09448)|null|
-|**2026-08-10**|**Skills in Weights, Memory in Code: Hybrid Learning for Memory-Dependent Robot Manipulation**|Unconfirmed|[2608.09410](http://arxiv.org/abs/2608.09410)|null|
-|**2026-08-10**|**JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling**|Unconfirmed|[2608.09381](http://arxiv.org/abs/2608.09381)|**[link](https://spritewithoutice.github.io/JEPA_WAM/)**|
-|**2026-08-10**|**Trajectory Divergence Horizon Decision for Reliable Dual-Arm Surgical Subtask Manipulation**|Unconfirmed|[2608.09125](http://arxiv.org/abs/2608.09125)|null|
-|**2026-08-09**|**From Recovery to Drop-off: How Action Post-training Reduces a VLM's Late-Layer Depth Decodability**|Unconfirmed|[2608.08904](http://arxiv.org/abs/2608.08904)|null|
 
 </div>
 
-<p class="page-summary">共 2524 篇 · 第 22 / 51 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2539 篇 · 第 22 / 51 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

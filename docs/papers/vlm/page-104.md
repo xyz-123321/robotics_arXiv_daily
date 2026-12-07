@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 104 / 129 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 104 / 130 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-105.html">105</a>
 <a href="./page-106.html">106</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-105.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-09**|**Fine-Tuning Vision-Language Models for Visual Navigation Assistance**|Unconfirmed|[2509.07488](http://arxiv.org/abs/2509.07488)|null|
+|**2025-09-09**|**DepthVision: Robust Vision-Language Understanding through GAN-Based LiDAR-to-RGB Synthesis**|Unconfirmed|[2509.07463](http://arxiv.org/abs/2509.07463)|null|
+|**2025-09-09**|**SpecifyUI: Supporting Iterative UI Design Intent Expression through Structured Specifications and Generative AI**|Unconfirmed|[2509.07334](http://arxiv.org/abs/2509.07334)|null|
+|**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
+|**2025-09-08**|**D-HUMOR: Dark Humor Understanding via Multimodal Open-ended Reasoning**|Unconfirmed|[2509.06771](http://arxiv.org/abs/2509.06771)|**[link](https://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning)**|
+|**2025-09-08**|**Embodied Hazard Mitigation using Vision-Language Models for Autonomous Mobile Robots**|Unconfirmed|[2509.06768](http://arxiv.org/abs/2509.06768)|null|
+|**2025-09-08**|**Aligning Large Vision-Language Models by Deep Reinforcement Learning and Direct Preference Optimization**|Unconfirmed|[2509.06759](http://arxiv.org/abs/2509.06759)|null|
+|**2025-09-08**|**Focusing by Contrastive Attention: Enhancing VLMs' Visual Reasoning**|Unconfirmed|[2509.06461](http://arxiv.org/abs/2509.06461)|null|
+|**2025-09-08**|**When Language Model Guides Vision: Grounding DINO for Cattle Muzzle Detection**|Unconfirmed|[2509.06427](http://arxiv.org/abs/2509.06427)|null|
+|**2025-09-08**|**Index-Preserving Lightweight Token Pruning for Efficient Document Understanding in Vision-Language Models**|Unconfirmed|[2509.06415](http://arxiv.org/abs/2509.06415)|null|
+|**2025-09-08**|**Teaching AI Stepwise Diagnostic Reasoning with Report-Guided Chain-of-Thought Learning**|Unconfirmed|[2509.06409](http://arxiv.org/abs/2509.06409)|null|
+|**2025-09-08**|**Multi View Slot Attention Using Paraphrased Texts For Face Anti-Spoofing**|Unconfirmed|[2509.06336](http://arxiv.org/abs/2509.06336)|**[link](https://github.com/Elune001/MVP-FAS)**|
+|**2025-09-08**|**Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes**|Unconfirmed|[2509.06266](http://arxiv.org/abs/2509.06266)|null|
+|**2025-09-07**|**PathoHR: Hierarchical Reasoning for Vision-Language Models in Pathology**|Unconfirmed|[2509.06105](http://arxiv.org/abs/2509.06105)|null|
 |**2025-09-07**|**Analysis of Blood Report Images Using General Purpose Vision-Language Models**|Unconfirmed|[2509.06033](http://arxiv.org/abs/2509.06033)|null|
 |**2025-09-07**|**ZLATTE: A Geometry-Aware, Learning-Free Framework for Language-Driven Trajectory Reshaping in Human-Robot Interaction**|Unconfirmed|[2509.06031](http://arxiv.org/abs/2509.06031)|null|
 |**2025-09-07**|**Imagining Alternatives: Towards High-Resolution 3D Counterfactual Medical Image Generation via Language Guidance**|Unconfirmed|[2509.05978](http://arxiv.org/abs/2509.05978)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-02**|**Language-Guided Long Horizon Manipulation with LLM-based Planning and Visual Perception**|Unconfirmed|[2509.02324](http://arxiv.org/abs/2509.02324)|null|
 |**2025-09-02**|**RS-OOD: A Vision-Language Augmented Framework for Out-of-Distribution Detection in Remote Sensing**|Unconfirmed|[2509.02273](http://arxiv.org/abs/2509.02273)|null|
 |**2025-09-02**|**E-THER: A PCT-Grounded Dataset for Benchmarking Empathic AI**|Unconfirmed|[2509.02100](http://arxiv.org/abs/2509.02100)|null|
-|**2025-09-02**|**Structure-aware Contrastive Learning for Diagram Understanding of Multimodal Models**|Unconfirmed|[2509.01959](http://arxiv.org/abs/2509.01959)|null|
-|**2025-09-02**|**RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events**|Unconfirmed|[2509.01907](http://arxiv.org/abs/2509.01907)|**[link](https://github.com/Bili-Sakura/RSCC)**|
-|**2025-09-02**|**Automated Wildfire Damage Assessment from Multi view Ground level Imagery Via Vision Language Models**|Unconfirmed|[2509.01895](http://arxiv.org/abs/2509.01895)|null|
-|**2025-09-01**|**MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation**|Unconfirmed|[2509.01658](http://arxiv.org/abs/2509.01658)|**[link](https://gary3410.github.io/MoTo/)**|
-|**2025-09-01**|**Unified Supervision For Vision-Language Modeling in 3D Computed Tomography**|Unconfirmed|[2509.01554](http://arxiv.org/abs/2509.01554)|null|
-|**2025-09-01**|**Variation-aware Vision Token Dropping for Faster Large Vision-Language Models**|Unconfirmed|[2509.01552](http://arxiv.org/abs/2509.01552)|**[link](https://github.com/xuyang-liu16/V2Drop})**|
-|**2025-09-01**|**Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models**|Unconfirmed|[2509.01350](http://arxiv.org/abs/2509.01350)|null|
-|**2025-09-03**|**Novel Category Discovery with X-Agent Attention for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2509.01275](http://arxiv.org/abs/2509.01275)|null|
-|**2025-09-01**|**ReCap: Event-Aware Image Captioning with Article Retrieval and Semantic Gaussian Normalization**|Unconfirmed|[2509.01259](http://arxiv.org/abs/2509.01259)|**[link](https://github.com/Noridom1/EVENTA2025-Event-Enriched-Image-Captioning)**|
-|**2025-09-01**|**POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models for Document Conversion**|Unconfirmed|[2509.01215](http://arxiv.org/abs/2509.01215)|**[link](https://github.com/Tencent/POINTS-Reader)**|
-|**2025-09-01**|**Measuring Image-Relation Alignment: Reference-Free Evaluation of VLMs and Synthetic Pre-training for Open-Vocabulary Scene Graph Generation**|Unconfirmed|[2509.01209](http://arxiv.org/abs/2509.01209)|null|
-|**2025-08-29**|**VoCap: Video Object Captioning and Segmentation from Any Prompt**|Unconfirmed|[2508.21809](http://arxiv.org/abs/2508.21809)|**[link](https://github.com/google-deepmind/vocap)**|
-|**2025-08-29**|**CAD2DMD-SET: Synthetic Generation Tool of Digital Measurement Device CAD Model Datasets for fine-tuning Large Vision-Language Models**|Unconfirmed|[2508.21732](http://arxiv.org/abs/2508.21732)|null|
-|**2025-08-29**|**How Well Do Vision--Language Models Understand Cities? A Comparative Study on Spatial Reasoning from Street-View Images**|Unconfirmed|[2508.21565](http://arxiv.org/abs/2508.21565)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 104 / 129 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 104 / 130 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-105.html">105</a>
 <a href="./page-106.html">106</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-105.html" rel="next">下一页</a>
 </nav>
 

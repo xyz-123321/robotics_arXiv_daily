@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 24 / 85 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 24 / 85 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-22**|**CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning**|Unconfirmed|[2608.21899](http://arxiv.org/abs/2608.21899)|null|
+|**2026-08-21**|**Force/Torque-Based Kinematic Adaptation for Robotic Manipulation Tasks**|Unconfirmed|[2608.21592](http://arxiv.org/abs/2608.21592)|null|
+|**2026-08-21**|**Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning**|Unconfirmed|[2608.21204](http://arxiv.org/abs/2608.21204)|**[link](https://varungiridhar.github.io/qplanning/)**|
+|**2026-08-21**|**Teaching is a Process: The TOSS Framework for Modeling Human Teaching Decisions in Human-Interactive Robot Learning**|Unconfirmed|[2608.21083](http://arxiv.org/abs/2608.21083)|null|
+|**2026-08-21**|**PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration**|Unconfirmed|[2608.21031](http://arxiv.org/abs/2608.21031)|null|
+|**2026-08-21**|**Neural-Primitive: An Efficient End-to-end Local Planner with Primitive-based Imitation Learning for Autonomous Flight**|Unconfirmed|[2608.20948](http://arxiv.org/abs/2608.20948)|null|
+|**2026-08-21**|**Rethinking Demonstration Unlearning in Imitation Learning for Robotics**|Unconfirmed|[2608.20784](http://arxiv.org/abs/2608.20784)|null|
+|**2026-08-20**|**DreamHand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery**|Unconfirmed|[2608.20308](http://arxiv.org/abs/2608.20308)|**[link](https://ggxxii.github.io/dreamhand/)**|
+|**2026-08-20**|**RoMAN-Flow: Taming Autoregressive Normalizing Flows for Offline Reinforcement Learning in Robotic Manipulation**|Unconfirmed|[2608.20208](http://arxiv.org/abs/2608.20208)|**[link](https://github.com/konnyaku28/RoMAN-Flow)**|
+|**2026-08-20**|**Wave-Based Bilateral Teleoperation between Nonlinear Manipulators with Direct Contact Force Feedback**|Unconfirmed|[2608.20043](http://arxiv.org/abs/2608.20043)|null|
+|**2026-08-20**|**Learning Highly Dynamic Skills Transition for Quadruped Jumping Through Constrained Space**|Unconfirmed|[2608.19977](http://arxiv.org/abs/2608.19977)|null|
+|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
 |**2026-08-20**|**GOAG: Generative and Object-Agnostic Grasp Planner for Dexterous Robotic Manipulation**|Unconfirmed|[2608.19759](http://arxiv.org/abs/2608.19759)|**[link](https://cea-list.github.io/goagweb/)**|
 |**2026-08-20**|**What Matters for Latent Actions in Robot Learning**|Unconfirmed|[2608.19613](http://arxiv.org/abs/2608.19613)|**[link](https://carldegio.github.io/latent_action.github.io)**|
 |**2026-08-20**|**OrthoSkillVLA: Continual Skill Learning via Gradient-Informed Skill Subspace Adaptation**|Unconfirmed|[2608.19589](http://arxiv.org/abs/2608.19589)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-16**|**Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies**|Unconfirmed|[2608.15938](http://arxiv.org/abs/2608.15938)|null|
 |**2026-08-16**|**RAPAC-DP: Response-Aligned Pending-Action Compensation for Diffusion Policies under Delayed Execution**|Unconfirmed|[2608.15924](http://arxiv.org/abs/2608.15924)|null|
 |**2026-08-16**|**Learning Stock Trading Policies via Barycenter-Based Adversarial Inverse Reinforcement Learning**|Unconfirmed|[2608.15770](http://arxiv.org/abs/2608.15770)|null|
-|**2026-08-16**|**GAINS: Leveraging Inconsistent Human Intervention Signals in Reinforcement Learning**|Unconfirmed|[2608.15707](http://arxiv.org/abs/2608.15707)|null|
-|**2026-08-16**|**Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation**|Unconfirmed|[2608.15680](http://arxiv.org/abs/2608.15680)|null|
-|**2026-08-16**|**Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification**|Unconfirmed|[2608.15636](http://arxiv.org/abs/2608.15636)|null|
-|**2026-08-15**|**GUIDER: Evaluating Goal-Free Human Intent Inference for Teleoperated Manipulation on Real-Robot Data**|Unconfirmed|[2608.15446](http://arxiv.org/abs/2608.15446)|null|
-|**2026-08-15**|**Learning Sequential Mobility Choice: A Review of Route and Activity Choice through Inverse Reinforcement and Imitation Learning**|Unconfirmed|[2608.15339](http://arxiv.org/abs/2608.15339)|null|
-|**2026-08-15**|**SOS! : A Streamlined Object-Conditional Transformer for Model-free Segmentation**|Unconfirmed|[2608.15295](http://arxiv.org/abs/2608.15295)|null|
-|**2026-08-15**|**StructRL: Structured Action-Space Exploration for Flow-Based VLAs**|Unconfirmed|[2608.15139](http://arxiv.org/abs/2608.15139)|null|
-|**2026-08-15**|**Max-Q Selective Imitation for Human-in-the-Loop Online Robot Learning**|Unconfirmed|[2608.15088](http://arxiv.org/abs/2608.15088)|null|
-|**2026-08-14**|**Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation**|Unconfirmed|[2608.14379](http://arxiv.org/abs/2608.14379)|null|
-|**2026-08-14**|**PILOT: Privileged Imitation Learning for End-to-End Motion Planning of Autonomous UAVs under Partial Observability**|Unconfirmed|[2608.14082](http://arxiv.org/abs/2608.14082)|null|
-|**2026-08-14**|**FlatLab: A Unified Methodology Framework and Simulation-Based Benchmark for Robotic Manipulation of Flat Objects**|Unconfirmed|[2608.14049](http://arxiv.org/abs/2608.14049)|null|
-|**2026-08-13**|**hint $^2$ : Hierarchical World Models for Inference-Time Temporal Logic Guidance**|Unconfirmed|[2608.13678](http://arxiv.org/abs/2608.13678)|**[link](https://anonymous-hint2.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 24 / 85 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 24 / 85 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>

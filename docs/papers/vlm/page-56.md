@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 56 / 129 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-57.html">57</a>
 <a href="./page-58.html">58</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-57.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-07**|**Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models**|Unconfirmed|[2604.05497](http://arxiv.org/abs/2604.05497)|null|
+|**2026-04-07**|**Unifying VLM-Guided Flow Matching and Spectral Anomaly Detection for Interpretable Veterinary Diagnosis**|Unconfirmed|[2604.05482](http://arxiv.org/abs/2604.05482)|**[link](https://github.com/Pu-Wang-alt/Canine-pneumothorax)**|
+|**2026-04-07**|**Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction**|Unconfirmed|[2604.05477](http://arxiv.org/abs/2604.05477)|null|
+|**2026-04-07**|**A Synthetic Eye Movement Dataset for Script Reading Detection: Real Trajectory Replay on a 3D Simulator**|Unconfirmed|[2604.05475](http://arxiv.org/abs/2604.05475)|null|
+|**2026-04-07**|**UAVReason: A Unified, Large-Scale Benchmark for Multimodal Aerial Scene Reasoning and Generation**|Unconfirmed|[2604.05377](http://arxiv.org/abs/2604.05377)|null|
+|**2026-04-07**|**ExpressMM: Expressive Mobile Manipulation Behaviors in Human-Robot Interactions**|Unconfirmed|[2604.05320](http://arxiv.org/abs/2604.05320)|null|
+|**2026-04-06**|**Integration of Object Detection and Small VLMs for Construction Safety Hazard Identification**|Unconfirmed|[2604.05210](http://arxiv.org/abs/2604.05210)|null|
+|**2026-04-06**|**MIRAGE: Benchmarking and Aligning Multi-Instance Image Editing**|Unconfirmed|[2604.05180](http://arxiv.org/abs/2604.05180)|**[link](https://github.com/ZiqianLiu666/MIRAGE)**|
+|**2026-04-06**|**Watch Before You Answer: Learning from Visually Grounded Post-Training**|Unconfirmed|[2604.05117](http://arxiv.org/abs/2604.05117)|null|
+|**2026-04-06**|**Rethinking Model Efficiency: Multi-Agent Inference with Large Models**|Unconfirmed|[2604.04929](http://arxiv.org/abs/2604.04929)|null|
+|**2026-04-06**|**Vero: An Open RL Recipe for General Visual Reasoning**|Unconfirmed|[2604.04917](http://arxiv.org/abs/2604.04917)|**[link](https://vero-reasoning.github.io/)**|
+|**2026-04-06**|**ClickAIXR: On-Device Multimodal Vision-Language Interaction with Real-World Objects in Extended Reality**|Unconfirmed|[2604.04905](http://arxiv.org/abs/2604.04905)|null|
+|**2026-04-06**|**Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations**|Unconfirmed|[2604.04863](http://arxiv.org/abs/2604.04863)|null|
+|**2026-04-06**|**Less Detail, Better Answers: Degradation-Driven Prompting for VQA**|Unconfirmed|[2604.04838](http://arxiv.org/abs/2604.04838)|**[link](https://github.com/ziplab/DDP)**|
 |**2026-04-06**|**Discovering Failure Modes in Vision-Language Models using RL**|Unconfirmed|[2604.04733](http://arxiv.org/abs/2604.04733)|null|
 |**2026-04-06**|**ROSClaw: A Hierarchical Semantic-Physical Framework for Heterogeneous Multi-Agent Collaboration**|Unconfirmed|[2604.04664](http://arxiv.org/abs/2604.04664)|null|
 |**2026-04-06**|**InCTRLv2: Generalist Residual Models for Few-Shot Anomaly Detection and Segmentation**|Unconfirmed|[2604.04632](http://arxiv.org/abs/2604.04632)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-03**|**Toward an Artificial General Teacher: Procedural Geometry Data Generation and Visual Grounding with Vision-Language Models**|Unconfirmed|[2604.02893](http://arxiv.org/abs/2604.02893)|null|
 |**2026-04-03**|**InstructTable: Improving Table Structure Recognition Through Instructions**|Unconfirmed|[2604.02880](http://arxiv.org/abs/2604.02880)|null|
 |**2026-04-03**|**MMPhysVideo: Scaling Physical Plausibility in Video Generation via Joint Multimodal Modeling**|Unconfirmed|[2604.02817](http://arxiv.org/abs/2604.02817)|**[link](https://shubolin028.github.io/MMPhysVideo-Page)**|
-|**2026-04-03**|**Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision**|Unconfirmed|[2604.02812](http://arxiv.org/abs/2604.02812)|null|
-|**2026-04-03**|**PaveBench: A Versatile Benchmark for Pavement Distress Perception and Interactive Vision-Language Analysis**|Unconfirmed|[2604.02804](http://arxiv.org/abs/2604.02804)|null|
-|**2026-04-03**|**EnsemHalDet: Robust VLM Hallucination Detection via Ensemble of Internal State Detectors**|Unconfirmed|[2604.02784](http://arxiv.org/abs/2604.02784)|null|
-|**2026-04-03**|**Moondream Segmentation: From Words to Masks**|Unconfirmed|[2604.02593](http://arxiv.org/abs/2604.02593)|**[link](https://moondream.ai/me/playground)**|
-|**2026-04-02**|**WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Language Models**|Unconfirmed|[2604.02570](http://arxiv.org/abs/2604.02570)|**[link](https://github.com/SAI-Lab-NYU/WSVD}{)**|
-|**2026-04-02**|**Overconfidence and Calibration in Medical VQA: Empirical Findings and Hallucination-Aware Mitigation**|Unconfirmed|[2604.02543](http://arxiv.org/abs/2604.02543)|null|
-|**2026-04-02**|**An Explainable Vision-Language Model Framework with Adaptive PID-Tversky Loss for Lumbar Spinal Stenosis Diagnosis**|Unconfirmed|[2604.02502](http://arxiv.org/abs/2604.02502)|null|
-|**2026-04-02**|**VLMs Need Words: Vision Language Models Ignore Visual Detail In Favor of Semantic Anchors**|Unconfirmed|[2604.02486](http://arxiv.org/abs/2604.02486)|**[link](https://github.com/Patchwork53/VLMs-Need-Words-COLM2026)**|
-|**2026-04-02**|**VERTIGO: Visual Preference Optimization for Cinematic Camera Trajectory Generation**|Unconfirmed|[2604.02467](http://arxiv.org/abs/2604.02467)|null|
-|**2026-04-02**|**Steerable Visual Representations**|Unconfirmed|[2604.02327](http://arxiv.org/abs/2604.02327)|null|
-|**2026-04-02**|**VOID: Video Object and Interaction Deletion**|Unconfirmed|[2604.02296](http://arxiv.org/abs/2604.02296)|null|
-|**2026-04-02**|**SPAR: Single-Pass Any-Resolution ViT for Open-vocabulary Segmentation**|Unconfirmed|[2604.02252](http://arxiv.org/abs/2604.02252)|**[link](https://github.com/naomikombol/SPAR)**|
-|**2026-04-02**|**Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection**|Unconfirmed|[2604.02071](http://arxiv.org/abs/2604.02071)|**[link](https://github.com/nowuss/InCoM-Net)**|
-|**2026-04-02**|**Jagle: Building a Large-Scale Japanese Multimodal Post-Training Dataset for Vision-Language Models**|Unconfirmed|[2604.02048](http://arxiv.org/abs/2604.02048)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 56 / 129 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-57.html">57</a>
 <a href="./page-58.html">58</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-57.html" rel="next">下一页</a>
 </nav>
 

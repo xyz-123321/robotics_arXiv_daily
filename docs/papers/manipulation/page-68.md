@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 68 / 85 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 68 / 85 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-23**|**Learning Obstacle Avoidance using Double DQN for Quadcopter Navigation**|Unconfirmed|[2509.18734](http://arxiv.org/abs/2509.18734)|null|
+|**2025-09-23**|**3D Flow Diffusion Policy: Visuomotor Policy Learning via Generating Flow in 3D Space**|Unconfirmed|[2509.18676](http://arxiv.org/abs/2509.18676)|null|
+|**2025-09-24**|**Do You Need Proprioceptive States in Visuomotor Policies?**|Unconfirmed|[2509.18644](http://arxiv.org/abs/2509.18644)|**[link](https://statefreepolicy.github.io)**|
+|**2025-09-23**|**Generalizable Domain Adaptation for Sim-and-Real Policy Co-Training**|Unconfirmed|[2509.18631](http://arxiv.org/abs/2509.18631)|null|
+|**2025-09-23**|**SINGER: An Onboard Generalist Vision-Language Navigation Policy for Drones**|Unconfirmed|[2509.18610](http://arxiv.org/abs/2509.18610)|null|
+|**2025-09-23**|**Growing with Your Embodied Agent: A Human-in-the-Loop Lifelong Code Generation Framework for Long-Horizon Manipulation Skills**|Unconfirmed|[2509.18597](http://arxiv.org/abs/2509.18597)|null|
+|**2025-09-23**|**A scaling law for large-deformation contact in soft materials**|Unconfirmed|[2509.18581](http://arxiv.org/abs/2509.18581)|null|
+|**2025-09-22**|**Robotic Skill Diversification via Active Mutation of Reward Functions in Reinforcement Learning During a Liquid Pouring Task**|Unconfirmed|[2509.18463](http://arxiv.org/abs/2509.18463)|null|
+|**2025-09-22**|**Learning Geometry-Aware Nonprehensile Pushing and Pulling with Dexterous Hands**|Unconfirmed|[2509.18455](http://arxiv.org/abs/2509.18455)|null|
+|**2025-09-22**|**PrioriTouch: Adapting to User Contact Preferences for Whole-Arm Physical Human-Robot Interaction**|Unconfirmed|[2509.18447](http://arxiv.org/abs/2509.18447)|null|
+|**2025-09-22**|**ByteWrist: A Parallel Robotic Wrist Enabling Flexible and Anthropomorphic Motion for Confined Spaces**|Unconfirmed|[2509.18084](http://arxiv.org/abs/2509.18084)|**[link](https://bytewrist.github.io/)**|
+|**2025-09-22**|**Prepare Before You Act: Learning From Humans to Rearrange Initial States**|Unconfirmed|[2509.18043](http://arxiv.org/abs/2509.18043)|null|
 |**2025-09-22**|**FinFlowRL: An Imitation-Reinforcement Learning Framework for Adaptive Stochastic Control in Finance**|Unconfirmed|[2509.17964](http://arxiv.org/abs/2509.17964)|null|
 |**2025-09-22**|**ComposableNav: Instruction-Following Navigation in Dynamic Environments via Composable Diffusion**|Unconfirmed|[2509.17941](http://arxiv.org/abs/2509.17941)|**[link](https://amrl.cs.utexas.edu/ComposableNav/)**|
 |**2025-09-23**|**RoboSeek: You Need to Interact with Your Objects**|Unconfirmed|[2509.17783](http://arxiv.org/abs/2509.17783)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-17**|**Learning Discrete Abstractions for Visual Rearrangement Tasks Using Vision-Guided Graph Coloring**|Unconfirmed|[2509.14460](http://arxiv.org/abs/2509.14460)|null|
 |**2025-09-17**|**LeVR: A Modular VR Teleoperation Framework for Imitation Learning in Dexterous Manipulation**|Unconfirmed|[2509.14349](http://arxiv.org/abs/2509.14349)|null|
 |**2025-09-17**|**MIMIC-D: Multi-modal Imitation for MultI-agent Coordination with Decentralized Diffusion Policies**|Unconfirmed|[2509.14159](http://arxiv.org/abs/2509.14159)|null|
-|**2025-09-17**|**SeqVLA: Sequential Task Execution for Long-Horizon Manipulation with Completion-Aware Vision-Language-Action Model**|Unconfirmed|[2509.14138](http://arxiv.org/abs/2509.14138)|null|
-|**2025-09-17**|**PhysicalAgent: Towards General Cognitive Robotics with Foundation World Models**|Unconfirmed|[2509.13903](http://arxiv.org/abs/2509.13903)|null|
-|**2025-09-17**|**Dual-Actor Fine-Tuning of VLA Models: A Talk-and-Tweak Human-in-the-Loop Approach**|Unconfirmed|[2509.13774](http://arxiv.org/abs/2509.13774)|null|
-|**2025-09-17**|**Motion Adaptation Across Users and Tasks for Exoskeletons via Meta-Learning**|Unconfirmed|[2509.13736](http://arxiv.org/abs/2509.13736)|null|
-|**2025-09-17**|**Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings**|Unconfirmed|[2509.13731](http://arxiv.org/abs/2509.13731)|null|
-|**2025-09-17**|**HGACNet: Hierarchical Graph Attention Network for Cross-Modal Point Cloud Completion**|Unconfirmed|[2509.13692](http://arxiv.org/abs/2509.13692)|null|
-|**2025-09-18**|**StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening**|Unconfirmed|[2509.13200](http://arxiv.org/abs/2509.13200)|null|
-|**2025-09-16**|**A Design Co-Pilot for Task-Tailored Manipulators**|Unconfirmed|[2509.13077](http://arxiv.org/abs/2509.13077)|null|
-|**2025-09-16**|**Deep Learning for Model-Free Prediction of Thermal States of Robot Joint Motors**|Unconfirmed|[2509.12739](http://arxiv.org/abs/2509.12739)|null|
-|**2025-09-16**|**Safety filtering of robotic manipulation under environment uncertainty: a computational approach**|Unconfirmed|[2509.12674](http://arxiv.org/abs/2509.12674)|null|
-|**2025-09-16**|**ActiveVLN: Towards Active Exploration via Multi-Turn RL in Vision-and-Language Navigation**|Unconfirmed|[2509.12618](http://arxiv.org/abs/2509.12618)|null|
-|**2025-09-16**|**Robust Online Residual Refinement via Koopman-Guided Dynamics Modeling**|Unconfirmed|[2509.12562](http://arxiv.org/abs/2509.12562)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 68 / 85 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 68 / 85 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

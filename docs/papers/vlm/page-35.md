@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 35 / 129 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-36.html">36</a>
 <a href="./page-37.html">37</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-36.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-20**|**Attention Without Grounding: Causal Evaluation of Visual Explanations in Medical VLMs**|Unconfirmed|[2607.18577](http://arxiv.org/abs/2607.18577)|null|
+|**2026-07-20**|**The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric**|Unconfirmed|[2607.18237](http://arxiv.org/abs/2607.18237)|**[link](https://peterwang512.github.io/TPIPS)**|
+|**2026-07-20**|**Patch Policy: Efficient Embodied Control via Dense Visual Representations**|Unconfirmed|[2607.18236](http://arxiv.org/abs/2607.18236)|null|
+|**2026-07-20**|**Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs**|Unconfirmed|[2607.18230](http://arxiv.org/abs/2607.18230)|**[link](https://github.com/VILA-Lab/PIXAR-DG)**|
+|**2026-07-20**|**SEE: Structure-aware Exploring \& Exploiting for Long-horizon GUI Agent Trajectory Synthesis**|Unconfirmed|[2607.18046](http://arxiv.org/abs/2607.18046)|null|
+|**2026-07-20**|**Anticipate Before Acting: Future-State-Conditioned Vision-Language Navigation**|Unconfirmed|[2607.18042](http://arxiv.org/abs/2607.18042)|null|
+|**2026-07-20**|**ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding**|Unconfirmed|[2607.17884](http://arxiv.org/abs/2607.17884)|null|
+|**2026-07-20**|**PRiSM: Prototype Regularization for Few-Shot VLMs**|Unconfirmed|[2607.17820](http://arxiv.org/abs/2607.17820)|null|
+|**2026-07-20**|**Measuring Monosemanticity in Sparse Autoencoders via Latent Activation Coherence**|Unconfirmed|[2607.17770](http://arxiv.org/abs/2607.17770)|null|
+|**2026-07-20**|**VLN-AVP: Zero-Shot Vision-Language Navigation with Hybrid Long-Short-Term Memory for Autonomous Valet Parking**|Unconfirmed|[2607.17767](http://arxiv.org/abs/2607.17767)|null|
+|**2026-07-20**|**Learning to Detect Cross-Modal Negation: An Analysis of Latent Representations and an Attention-Based Solution**|Unconfirmed|[2607.17712](http://arxiv.org/abs/2607.17712)|**[link](https://ieeexplore.ieee.org/abstract/document/11527861)**|
+|**2026-07-20**|**Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation**|Unconfirmed|[2607.17693](http://arxiv.org/abs/2607.17693)|null|
+|**2026-07-20**|**LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation**|Unconfirmed|[2607.17653](http://arxiv.org/abs/2607.17653)|**[link](https://github.com/iamjingli/LFM)**|
+|**2026-07-20**|**Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation**|Unconfirmed|[2607.17499](http://arxiv.org/abs/2607.17499)|null|
 |**2026-07-19**|**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**|Unconfirmed|[2607.17323](http://arxiv.org/abs/2607.17323)|null|
 |**2026-07-19**|**LenGuard-GPC: Length Guarding with Guided-Prompt Consistency for Spatial Reasoning Reinforce Learning**|Unconfirmed|[2607.17243](http://arxiv.org/abs/2607.17243)|null|
 |**2026-07-19**|**Searching for Task-Specific Vision Paths: Evolutionary Block Pruning Across Vision-Language Models**|Unconfirmed|[2607.17052](http://arxiv.org/abs/2607.17052)|**[link](https://github.com/TarunTomar122/vision-pathways)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-15**|**RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination**|Unconfirmed|[2607.14187](http://arxiv.org/abs/2607.14187)|null|
 |**2026-07-15**|**SIVA-RL: Sensitivity-Invariance Visual Alignment for Multimodal Reinforcement Learning**|Unconfirmed|[2607.13931](http://arxiv.org/abs/2607.13931)|null|
 |**2026-07-15**|**Fine-grained CLIP fine-tuning with self-annotated region alignment**|Unconfirmed|[2607.13661](http://arxiv.org/abs/2607.13661)|null|
-|**2026-07-15**|**Semantic Anchoring for Robotic Action Representations**|Unconfirmed|[2607.13597](http://arxiv.org/abs/2607.13597)|**[link](https://xy02-05.github.io/SemanticMN)**|
-|**2026-07-15**|**GHR-VLM: Making Zero-Shot Transit Video Analytics Realizable with Grounded Hybrid Reasoning**|Unconfirmed|[2607.13569](http://arxiv.org/abs/2607.13569)|null|
-|**2026-07-15**|**ThinkBLOX: 3D Indoor Scene Generation with Progressive Reasoning**|Unconfirmed|[2607.13539](http://arxiv.org/abs/2607.13539)|null|
-|**2026-07-15**|**Attention-Free and Lightweight Token Reduction for Efficient Vision-Language Models**|Unconfirmed|[2607.13500](http://arxiv.org/abs/2607.13500)|null|
-|**2026-07-15**|**Joint On-and-Off Policy Learning for Vision-and-Language Navigation**|Unconfirmed|[2607.13461](http://arxiv.org/abs/2607.13461)|null|
-|**2026-07-15**|**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**|Unconfirmed|[2607.13429](http://arxiv.org/abs/2607.13429)|**[link](https://github.com/dwipddalal/Anchor-Align)**|
-|**2026-07-15**|**Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models**|Unconfirmed|[2607.13395](http://arxiv.org/abs/2607.13395)|null|
-|**2026-07-14**|**Cost-Optimal Foundation Model Deployment Portfolio for Transportation Management**|Unconfirmed|[2607.13239](http://arxiv.org/abs/2607.13239)|null|
-|**2026-07-14**|**How You Ask Shapes What You Get: Auditing Breast-Cancer Misinformation in TikTok Search**|Unconfirmed|[2607.13147](http://arxiv.org/abs/2607.13147)|null|
-|**2026-07-15**|**Breaking Déjà Vu: Independent Auditing of Visual Place Recognition through Vision-Language Reasoning**|Unconfirmed|[2607.12818](http://arxiv.org/abs/2607.12818)|null|
-|**2026-07-14**|**Visual Access Boundaries in Vision-Language Model Reasoning**|Unconfirmed|[2607.12815](http://arxiv.org/abs/2607.12815)|null|
-|**2026-07-14**|**CoRe: A Comprehensive Framework for Cross-Image Comparative Reasoning in Vision-Language Models**|Unconfirmed|[2607.12786](http://arxiv.org/abs/2607.12786)|null|
-|**2026-07-14**|**VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression**|Unconfirmed|[2607.12756](http://arxiv.org/abs/2607.12756)|**[link](https://github.com/Zyvpeng/VisCo}{)**|
-|**2026-07-14**|**MaxSAT-Based Feedback for Guiding Vision-Language Models in Sudoku**|Unconfirmed|[2607.12711](http://arxiv.org/abs/2607.12711)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 35 / 129 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-36.html">36</a>
 <a href="./page-37.html">37</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-36.html" rel="next">下一页</a>
 </nav>
 

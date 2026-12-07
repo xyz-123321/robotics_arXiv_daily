@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 15 / 129 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 15 / 130 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-16.html">16</a>
 <a href="./page-17.html">17</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-16.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|Unconfirmed|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
+|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Unconfirmed|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
+|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|Unconfirmed|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
+|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|Unconfirmed|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
+|**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
+|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|Unconfirmed|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
+|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|Unconfirmed|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
+|**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|Unconfirmed|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
+|**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Unconfirmed|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
+|**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|Unconfirmed|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
+|**2026-10-07**|**It Is Not Seeing the Hazard: A Frozen Vision-Language Safety Score Measures Its Caption Bank**|Unconfirmed|[2610.09517](http://arxiv.org/abs/2610.09517)|null|
+|**2026-10-06**|**World Models' Last Exam in Physics**|Unconfirmed|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
+|**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|Unconfirmed|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
+|**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|Unconfirmed|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
 |**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Unconfirmed|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
 |**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|Unconfirmed|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
 |**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|Unconfirmed|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Visual Grounding Safety in Vision-Language Models**|Unconfirmed|[2610.05637](http://arxiv.org/abs/2610.05637)|null|
 |**2026-10-04**|**Atomic Visual Entailment: Enhancing Zero-Shot Vision-Language Reasoning through Atomic Fact Decomposition and Learned Selection**|Unconfirmed|[2610.05630](http://arxiv.org/abs/2610.05630)|null|
 |**2026-10-04**|**Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants**|Unconfirmed|[2610.05526](http://arxiv.org/abs/2610.05526)|null|
-|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
-|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Unconfirmed|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
-|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
-|**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
-|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
-|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
-|**2026-10-01**|**Token-Level Video Reinforcement Learning**|Unconfirmed|[2610.01973](http://arxiv.org/abs/2610.01973)|null|
-|**2026-10-01**|**SIEVE: Selective attention-value Suppression for Vision-Language Models Unlearning**|Unconfirmed|[2610.01962](http://arxiv.org/abs/2610.01962)|null|
-|**2026-10-01**|**Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models**|Unconfirmed|[2610.01944](http://arxiv.org/abs/2610.01944)|**[link](https://github.com/iabh1shekbasu/anti-persona)**|
-|**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
-|**2026-10-01**|**MoLE: Mixture of Latent Experts for Complementary Visual Reasoning**|Unconfirmed|[2610.01917](http://arxiv.org/abs/2610.01917)|null|
-|**2026-10-01**|**LineupRL: Verifiable Reinforcement Learning for Time Series Captioning via Caption-to-Series Identification**|Unconfirmed|[2610.01800](http://arxiv.org/abs/2610.01800)|null|
-|**2026-10-01**|**VETO: Video Efficient Token Optimization for Vision Language Models**|Unconfirmed|[2610.01785](http://arxiv.org/abs/2610.01785)|null|
-|**2026-10-01**|**Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding**|Unconfirmed|[2610.01754](http://arxiv.org/abs/2610.01754)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 15 / 129 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 15 / 130 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-16.html">16</a>
 <a href="./page-17.html">17</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-16.html" rel="next">下一页</a>
 </nav>
 

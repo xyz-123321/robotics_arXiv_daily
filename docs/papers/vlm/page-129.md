@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 129 / 129 页 · 显示 6401–6437 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 129 / 130 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -24,12 +24,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-127.html">127</a>
 <a href="./page-128.html">128</a>
 <span aria-current="page">129</span>
+<a href="./page-130.html">130</a>
+<a href="./page-130.html" rel="next">下一页</a>
 </nav>
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-07**|**Feedback-Enhanced Hallucination-Resistant Vision-Language Model for Real-Time Scene Understanding**|Unconfirmed|[2504.04772](http://arxiv.org/abs/2504.04772)|null|
+|**2025-04-07**|**Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions**|Unconfirmed|[2504.04744](http://arxiv.org/abs/2504.04744)|null|
+|**2025-04-07**|**Enhancing Compositional Reasoning in Vision-Language Models with Synthetic Preference Data**|Unconfirmed|[2504.04740](http://arxiv.org/abs/2504.04740)|**[link](https://github.com/samarth4149/SCRAMBLe)**|
+|**2025-04-06**|**M2IV: Towards Efficient and Fine-grained Multimodal In-Context Learning in Large Vision-Language Models**|Unconfirmed|[2504.04633](http://arxiv.org/abs/2504.04633)|null|
+|**2025-04-06**|**Foundation Models for Software Engineering of Cyber-Physical Systems: the Road Ahead**|Unconfirmed|[2504.04630](http://arxiv.org/abs/2504.04630)|null|
+|**2025-04-06**|**Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection**|Unconfirmed|[2504.04517](http://arxiv.org/abs/2504.04517)|**[link](https://github.com/jaychempan/ETS)**|
+|**2025-04-06**|**MedM-VL: What Makes a Good Medical LVLM?**|Unconfirmed|[2504.04323](http://arxiv.org/abs/2504.04323)|**[link](https://github.com/MSIIP/MedM-VL)**|
+|**2025-04-05**|**GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill**|Unconfirmed|[2504.04191](http://arxiv.org/abs/2504.04191)|null|
+|**2025-04-05**|**LATTE: Lightweight Attention-based Traffic Accident Anticipation Engine**|Unconfirmed|[2504.04103](http://arxiv.org/abs/2504.04103)|null|
+|**2025-04-05**|**TARAC: Mitigating Hallucination in LVLMs via Temporal Attention Real-time Accumulative Connection**|Unconfirmed|[2504.04099](http://arxiv.org/abs/2504.04099)|null|
+|**2025-04-04**|**VideoComp: Advancing Fine-Grained Compositional and Temporal Alignment in Video-Text Models**|Unconfirmed|[2504.03970](http://arxiv.org/abs/2504.03970)|**[link](https://github.com/google-deepmind/video_comp)**|
+|**2025-04-04**|**Know What You do Not Know: Verbalized Uncertainty Estimation Robustness on Corrupted Images in Vision-Language Models**|Unconfirmed|[2504.03440](http://arxiv.org/abs/2504.03440)|null|
+|**2025-04-04**|**SARLANG-1M: A Benchmark for Vision-Language Modeling in SAR Image Understanding**|Unconfirmed|[2504.03254](http://arxiv.org/abs/2504.03254)|**[link](https://github.com/Jimmyxichen/SARLANG-1M)**|
+|**2025-04-04**|**Seeing is Believing: Belief-Space Planning with Foundation Models as Uncertainty Estimators**|Unconfirmed|[2504.03245](http://arxiv.org/abs/2504.03245)|null|
 |**2025-04-04**|**Mamba as a Bridge: Where Vision Foundation Models Meet Vision Language Models for Domain-Generalized Semantic Segmentation**|Unconfirmed|[2504.03193](http://arxiv.org/abs/2504.03193)|**[link](https://github.com/devinxzhang/MFuser)**|
 |**2025-04-04**|**TokenFLEX: Unified VLM Training for Flexible Visual Tokens Inference**|Unconfirmed|[2504.03154](http://arxiv.org/abs/2504.03154)|null|
 |**2025-04-04**|**MORAL: A Multimodal Reinforcement Learning Framework for Decision Making in Autonomous Laboratories**|Unconfirmed|[2504.03153](http://arxiv.org/abs/2504.03153)|null|
@@ -66,11 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2023-06-16**|**LVLM-eHub: A Comprehensive Evaluation Benchmark for Large Vision-Language Models**|Unconfirmed|[2306.09265](http://arxiv.org/abs/2306.09265)|**[link](https://github.com/OpenGVLab/Multi-Modality-Arena)**|
 |**2023-11-08**|**Investigating the Role of Attribute Context in Vision-Language Models for Object Recognition and Detection**|Unconfirmed|[2303.10093](http://arxiv.org/abs/2303.10093)|null|
 |**2024-04-19**|**VLP: A Survey on Vision-Language Pre-training**|Unconfirmed|[2202.09061](http://arxiv.org/abs/2202.09061)|null|
-|**2022-10-07**|**Learning to Prompt for Vision-Language Models**|Unconfirmed|[2109.01134](http://arxiv.org/abs/2109.01134)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 129 / 129 页 · 显示 6401–6437 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 129 / 130 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -79,5 +94,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-127.html">127</a>
 <a href="./page-128.html">128</a>
 <span aria-current="page">129</span>
+<a href="./page-130.html">130</a>
+<a href="./page-130.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 96 / 129 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-97.html">97</a>
 <a href="./page-98.html">98</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-97.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-16**|**Exploring Cross-Modal Flows for Few-Shot Learning**|Unconfirmed|[2510.14543](http://arxiv.org/abs/2510.14543)|null|
+|**2025-10-17**|**PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model**|Unconfirmed|[2510.14528](http://arxiv.org/abs/2510.14528)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
+|**2025-10-16**|**Noise Projection: Closing the Prompt-Agnostic Gap Behind Text-to-Image Misalignment in Diffusion Models**|Unconfirmed|[2510.14526](http://arxiv.org/abs/2510.14526)|null|
+|**2025-10-16**|**Hi-Agent: Hierarchical Vision-Language Agents for Mobile Device Control**|Unconfirmed|[2510.14388](http://arxiv.org/abs/2510.14388)|null|
+|**2025-10-16**|**Watermarking for Factuality: Guiding Vision-Language Models Toward Truth via Tri-layer Contrastive Decoding**|Unconfirmed|[2510.14304](http://arxiv.org/abs/2510.14304)|**[link](https://github.com/KR-0822/TCD)**|
+|**2025-10-15**|**Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models**|Unconfirmed|[2510.13993](http://arxiv.org/abs/2510.13993)|null|
+|**2025-10-15**|**VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models**|Unconfirmed|[2510.13808](http://arxiv.org/abs/2510.13808)|**[link](https://github.com/dominickrei/VisCoP)**|
+|**2025-10-15**|**Generative Universal Verifier as Multimodal Meta-Reasoner**|Unconfirmed|[2510.13804](http://arxiv.org/abs/2510.13804)|null|
+|**2025-10-15**|**Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2510.13394](http://arxiv.org/abs/2510.13394)|**[link](https://shinmohuang.github.io/spatialdise_page/)**|
+|**2025-10-15**|**DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning**|Unconfirmed|[2510.13375](http://arxiv.org/abs/2510.13375)|null|
+|**2025-10-15**|**Language as a Label: Zero-Shot Multimodal Classification of Everyday Postures under Data Scarcity**|Unconfirmed|[2510.13364](http://arxiv.org/abs/2510.13364)|null|
+|**2025-10-15**|**Improving Visual Recommendation on E-commerce Platforms Using Vision-Language Models**|Unconfirmed|[2510.13359](http://arxiv.org/abs/2510.13359)|null|
+|**2025-10-15**|**Self-Augmented Visual Contrastive Decoding**|Unconfirmed|[2510.13315](http://arxiv.org/abs/2510.13315)|null|
+|**2025-10-15**|**MMLongCite: A Benchmark for Evaluating Fidelity of Long-Context Vision-Language Models**|Unconfirmed|[2510.13276](http://arxiv.org/abs/2510.13276)|null|
 |**2025-10-15**|**Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs**|Unconfirmed|[2510.13251](http://arxiv.org/abs/2510.13251)|null|
 |**2025-10-15**|**What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging**|Unconfirmed|[2510.13232](http://arxiv.org/abs/2510.13232)|null|
 |**2025-10-15**|**SHIELD: Classifier-Guided Prompting for Robust and Safer LVLMs**|Unconfirmed|[2510.13190](http://arxiv.org/abs/2510.13190)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models**|Unconfirmed|[2510.11178](http://arxiv.org/abs/2510.11178)|**[link](https://github.com/Social-AI-Studio/BLEnD-Vis)**|
 |**2025-10-13**|**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**|Unconfirmed|[2510.11027](http://arxiv.org/abs/2510.11027)|null|
 |**2025-10-13**|**GeoVLMath: Enhancing Geometry Reasoning in Vision-Language Models via Cross-Modal Reward for Auxiliary Line Creation**|Unconfirmed|[2510.11020](http://arxiv.org/abs/2510.11020)|null|
-|**2025-10-13**|**COCO-Tree: Compositional Hierarchical Concept Trees for Enhanced Reasoning in Vision Language Models**|Unconfirmed|[2510.11012](http://arxiv.org/abs/2510.11012)|null|
-|**2025-10-13**|**Catch-Only-One: Non-Transferable Examples for Model-Specific Authorization**|Unconfirmed|[2510.10982](http://arxiv.org/abs/2510.10982)|null|
-|**2025-10-13**|**Chart-RVR: Reinforcement Learning with Verifiable Rewards for Explainable Chart Reasoning**|Unconfirmed|[2510.10973](http://arxiv.org/abs/2510.10973)|null|
-|**2025-10-13**|**IUT-Plug: A Plug-in tool for Interleaved Image-Text Generation**|Unconfirmed|[2510.10969](http://arxiv.org/abs/2510.10969)|null|
-|**2025-10-13**|**MC#: Mixture Compressor for Mixture-of-Experts Large Models**|Unconfirmed|[2510.10962](http://arxiv.org/abs/2510.10962)|null|
-|**2025-10-13**|**FG-CLIP 2: A Bilingual Fine-grained Vision-Language Alignment Model**|Unconfirmed|[2510.10921](http://arxiv.org/abs/2510.10921)|null|
-|**2025-10-13**|**Topological Alignment of Shared Vision-Language Embedding Space**|Unconfirmed|[2510.10889](http://arxiv.org/abs/2510.10889)|**[link](https://github.com/junwon0/ToMCLIP.git)**|
-|**2025-10-10**|**StreamingVLM: Real-Time Understanding for Infinite Video Streams**|Unconfirmed|[2510.09608](http://arxiv.org/abs/2510.09608)|**[link](https://github.com/mit-han-lab/streaming-vlm)**|
-|**2025-10-10**|**VITA-VLA: Efficiently Teaching Vision-Language Models to Act via Action Expert Distillation**|Unconfirmed|[2510.09607](http://arxiv.org/abs/2510.09607)|**[link](https://ltbai.github.io/VITA-VLA/)**|
-|**2025-10-10**|**Vision Language Models: A Survey of 26K Papers**|Unconfirmed|[2510.09586](http://arxiv.org/abs/2510.09586)|null|
-|**2025-10-10**|**D-TPT: Dimensional Entropy Maximization for Calibrating Test-Time Prompt Tuning in Vision-Language Models**|Unconfirmed|[2510.09473](http://arxiv.org/abs/2510.09473)|null|
-|**2025-10-10**|**Boosting Multi-modal Keyphrase Prediction with Dynamic Chain-of-Thought in Vision-Language Models**|Unconfirmed|[2510.09358](http://arxiv.org/abs/2510.09358)|**[link](https://github.com/bytedance/DynamicCoT)**|
-|**2025-10-10**|**Spotlight on Token Perception for Multimodal Reinforcement Learning**|Unconfirmed|[2510.09285](http://arxiv.org/abs/2510.09285)|**[link](https://github.com/huaixuheqing/VPPO-RL)**|
-|**2025-10-10**|**Hallucination Filtering in Radiology Vision-Language Models Using Discrete Semantic Entropy**|Unconfirmed|[2510.09256](http://arxiv.org/abs/2510.09256)|**[link](https://github.com/TruhnLab/VisionSemanticEntropy)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 96 / 129 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-97.html">97</a>
 <a href="./page-98.html">98</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-97.html" rel="next">下一页</a>
 </nav>
 

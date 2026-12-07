@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 73 / 129 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 73 / 130 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-04**|**Do Vision-Language Models Respect Contextual Integrity in Location Disclosure?**|Unconfirmed|[2602.05023](http://arxiv.org/abs/2602.05023)|**[link](https://github.com/99starman/VLM-GeoPrivacyBench)**|
+|**2026-02-04**|**When LLaVA Meets Objects: Token Composition for Vision-Language-Models**|Unconfirmed|[2602.04864](http://arxiv.org/abs/2602.04864)|null|
+|**2026-02-04**|**El Agente Estructural: An Artificially Intelligent Molecular Editor**|Unconfirmed|[2602.04849](http://arxiv.org/abs/2602.04849)|null|
+|**2026-02-04**|**VISTA-Bench: Do Vision-Language Models Really Understand Visualized Text as Well as Pure Text?**|Unconfirmed|[2602.04802](http://arxiv.org/abs/2602.04802)|**[link](https://github.com/QingAnLiu/VISTA-Bench)**|
+|**2026-02-04**|**Annotation Free Spacecraft Detection and Segmentation using Vision Language Models**|Unconfirmed|[2602.04699](http://arxiv.org/abs/2602.04699)|**[link](https://github.com/giddyyupp/annotation-free-spacecraft-segmentation)**|
+|**2026-02-04**|**AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation**|Unconfirmed|[2602.04672](http://arxiv.org/abs/2602.04672)|null|
+|**2026-02-04**|**PIO-FVLM: Rethinking Training-Free Visual Token Reduction for VLM Acceleration from an Inference-Objective Perspective**|Unconfirmed|[2602.04657](http://arxiv.org/abs/2602.04657)|**[link](https://github.com/ocy1/TRIO)**|
+|**2026-02-04**|**Relational Scene Graphs for Object Grounding of Natural Language Commands**|Unconfirmed|[2602.04635](http://arxiv.org/abs/2602.04635)|null|
+|**2026-02-04**|**LEAD: Layer-wise Expert-aligned Decoding for Faithful Radiology Report Generation**|Unconfirmed|[2602.04617](http://arxiv.org/abs/2602.04617)|null|
+|**2026-02-04**|**VILLAIN at AVerImaTeC: Verifying Image-Text Claims via Multi-Agent Collaboration**|Unconfirmed|[2602.04587](http://arxiv.org/abs/2602.04587)|**[link](https://github.com/ssu-humane/VILLAIN)**|
+|**2026-02-04**|**Understanding Degradation with Vision Language Model**|Unconfirmed|[2602.04565](http://arxiv.org/abs/2602.04565)|null|
+|**2026-02-04**|**EgoActor: Grounding Task Planning into Spatial-aware Egocentric Actions for Humanoid Robots via Visual-Language Models**|Unconfirmed|[2602.04515](http://arxiv.org/abs/2602.04515)|null|
+|**2026-02-04**|**When and Where to Attack? Stage-wise Attention-Guided Adversarial Attack on Large Vision Language Models**|Unconfirmed|[2602.04356](http://arxiv.org/abs/2602.04356)|**[link](https://github.com/jaehyun-kwak/SAGA)**|
+|**2026-02-04**|**Can Vision Replace Text in Working Memory? Evidence from Spatial n-Back in Vision-Language Models**|Unconfirmed|[2602.04355](http://arxiv.org/abs/2602.04355)|null|
 |**2026-02-04**|**Explicit Uncertainty Modeling for Active CLIP Adaptation with Dual Prompt Tuning**|Unconfirmed|[2602.04340](http://arxiv.org/abs/2602.04340)|null|
 |**2026-02-04**|**Fine-tuning Pre-trained Vision-Language Models in a Human-Annotation-Free Manner**|Unconfirmed|[2602.04337](http://arxiv.org/abs/2602.04337)|null|
 |**2026-02-04**|**Beyond Static Cropping: Layer-Adaptive Visual Localization and Decoding Enhancement**|Unconfirmed|[2602.04304](http://arxiv.org/abs/2602.04304)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-02**|**Enhancing Multi-Image Understanding through Delimiter Token Scaling**|Unconfirmed|[2602.01984](http://arxiv.org/abs/2602.01984)|null|
 |**2026-02-02**|**VLM-Guided Experience Replay**|Unconfirmed|[2602.01915](http://arxiv.org/abs/2602.01915)|null|
 |**2026-02-02**|**CodeOCR: On the Effectiveness of Vision Language Models in Code Understanding**|Unconfirmed|[2602.01785](http://arxiv.org/abs/2602.01785)|**[link](https://github.com/YerbaPage/CodeOCR)**|
-|**2026-02-02**|**Simplicity Prevails: The Emergence of Generalizable AIGI Detection in Visual Foundation Models**|Unconfirmed|[2602.01738](http://arxiv.org/abs/2602.01738)|null|
-|**2026-02-02**|**AgenticLab: A Real-World Robot Agent Platform that Can See, Think, and Act**|Unconfirmed|[2602.01662](http://arxiv.org/abs/2602.01662)|null|
-|**2026-02-02**|**ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval**|Unconfirmed|[2602.01639](http://arxiv.org/abs/2602.01639)|**[link](https://github.com/RemRico/Recall)**|
-|**2026-02-02**|**PISCES: Annotation-free Text-to-Video Post-Training via Optimal Transport-Aligned Rewards**|Unconfirmed|[2602.01624](http://arxiv.org/abs/2602.01624)|**[link](https://roar-ai.github.io/pisces/)**|
-|**2026-02-02**|**Generative Visual Code Mobile World Models**|Unconfirmed|[2602.01576](http://arxiv.org/abs/2602.01576)|null|
-|**2026-02-02**|**SGHA-Attack: Semantic-Guided Hierarchical Alignment for Transferable Targeted Attacks on Vision-Language Models**|Unconfirmed|[2602.01574](http://arxiv.org/abs/2602.01574)|null|
-|**2026-02-02**|**Preserving Localized Patch Semantics in VLMs**|Unconfirmed|[2602.01530](http://arxiv.org/abs/2602.01530)|null|
-|**2026-02-02**|**Toward a Machine Bertin: Why Visualization Needs Design Principles for Machine Cognition**|Unconfirmed|[2602.01527](http://arxiv.org/abs/2602.01527)|null|
-|**2026-02-01**|**Cross-Paradigm Evaluation of Gaze-Based Semantic Object Identification for Intelligent Vehicles**|Unconfirmed|[2602.01452](http://arxiv.org/abs/2602.01452)|null|
-|**2026-01-30**|**User Prompting Strategies and Prompt Enhancement Methods for Open-Set Object Detection in XR Environments**|Unconfirmed|[2601.23281](http://arxiv.org/abs/2601.23281)|null|
-|**2026-01-30**|**Training-Free Test-Time Adaptation with Brownian Distance Covariance in Vision-Language Models**|Unconfirmed|[2601.23253](http://arxiv.org/abs/2601.23253)|null|
-|**2026-01-30**|**Structured Over Scale: Learning Spatial Reasoning from Educational Video**|Unconfirmed|[2601.23251](http://arxiv.org/abs/2601.23251)|null|
-|**2026-01-30**|**Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO**|Unconfirmed|[2601.23149](http://arxiv.org/abs/2601.23149)|null|
-|**2026-01-30**|**One-shot Optimized Steering Vector for Hallucination Mitigation for VLMs**|Unconfirmed|[2601.23041](http://arxiv.org/abs/2601.23041)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 73 / 129 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 73 / 130 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 

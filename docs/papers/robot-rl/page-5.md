@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 460 篇 · 第 5 / 10 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 471 篇 · 第 5 / 10 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators**|Unconfirmed|[2611.29913](https://arxiv.org/abs/2611.29913)|**[link](https://adamhkan.com/moma-nmp/)**|
+|**2026-11-23**|**Particle Belief Representations for Reinforcement Learning under Partial Observability**|University of Colorado BoulderEmail:<br>University of Colorado Boulder <small>[Source](https://arxiv.org/html/2611.29884)</small>|[2611.29884](https://arxiv.org/abs/2611.29884)|null|
+|**2026-11-23**|**Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education**|Unconfirmed|[2611.29868](https://arxiv.org/abs/2611.29868)|**[link](https://arcadian-humanoid.github.io/)**|
+|**2026-11-23**|**Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video**|Yale University<br>Google <small>[Source](https://arxiv.org/html/2611.29850)</small>|[2611.29850](https://arxiv.org/abs/2611.29850)|**[link](https://adonis-galaxy.github.io/Ego2Wrist/)**|
+|**2026-11-22**|**Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans**|Waseda University<br>Technology Innovation Institute <small>[Source](https://arxiv.org/html/2611.29771)</small>|[2611.29771](https://arxiv.org/abs/2611.29771)|null|
+|**2026-11-22**|**JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs**|IN <small>[Source](https://arxiv.org/html/2611.29646)</small>|[2611.29646](https://arxiv.org/abs/2611.29646)|null|
+|**2026-11-22**|**Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning**|Tsinghua University - IEI Lab <small>[Source](https://arxiv.org/html/2611.29610)</small>|[2611.29610](https://arxiv.org/abs/2611.29610)|null|
+|**2026-11-22**|**RSLaA: Self-Reconfiguring Roadside LiDARs as Agents for 3D Traffic Perception**|Unconfirmed|[2611.29294](https://arxiv.org/abs/2611.29294)|null|
+|**2026-11-22**|**FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.29195)</small>|[2611.29195](https://arxiv.org/abs/2611.29195)|null|
+|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.29112)</small>|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
+|**2026-11-21**|**World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring**|University of Salento<br>Institute of Applied Sciences and Intelligent Systems <small>[Source](https://arxiv.org/html/2611.28978)</small>|[2611.28978](https://arxiv.org/abs/2611.28978)|null|
 |**2026-11-21**|**VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping**|The Hong Kong University of Science and Technology (Guangzhou)<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.28752)</small>|[2611.28752](https://arxiv.org/abs/2611.28752)|null|
 |**2026-11-21**|**Fast World Planner: Advantage-Aware Action-Chunk Policy for Online Planning**|Georgia Institute of Technology<br>Florida State University <small>[Source](https://arxiv.org/html/2611.28616)</small>|[2611.28616](https://arxiv.org/abs/2611.28616)|null|
 |**2026-11-20**|**Neural Fidelity Calibration for Informative Sim-to-Real Adaptation**|Unconfirmed|[2611.28274](https://arxiv.org/abs/2611.28274)|**[link](https://www.youwei-yu.com/nfc/)**|
@@ -69,26 +80,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**Ferrofluid Shape Control with Deep Reinforcement Learning**|Unconfirmed|[2611.25232](https://arxiv.org/abs/2611.25232)|null|
 |**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|ETH Zurich<br>Apple <small>[Source](https://arxiv.org/html/2611.25215)</small>|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
 |**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.25199)</small>|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
-|**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Unconfirmed|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
-|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|Unconfirmed|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
+|**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Institute of Automation, Chinese Academy of Sciences<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24938)</small>|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
+|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|University of Freiburg<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.24836)</small>|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
 |**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|Unconfirmed|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
-|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|Unconfirmed|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
-|**2026-11-18**|**CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning**|Unconfirmed|[2611.24244](https://arxiv.org/abs/2611.24244)|null|
-|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Unconfirmed|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
-|**2026-11-18**|**VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning**|Unconfirmed|[2611.24083](https://arxiv.org/abs/2611.24083)|null|
-|**2026-11-18**|**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**|Unconfirmed|[2611.24077](https://arxiv.org/abs/2611.24077)|**[link](https://github.com/starsholic/AeroRSI)**|
-|**2026-11-18**|**WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation**|Unconfirmed|[2611.24011](https://arxiv.org/abs/2611.24011)|**[link](https://github.com/AIGeeksGroup/WAM-Policy)**|
-|**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|Unconfirmed|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
-|**2026-11-18**|**Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games**|Unconfirmed|[2611.23825](https://arxiv.org/abs/2611.23825)|null|
-|**2026-11-18**|**Improve How You Improve: Recursive Policy Self-Improvement for Zero-Shot Open-Vocabulary Multi-Object Navigation**|Unconfirmed|[2611.23774](https://arxiv.org/abs/2611.23774)|null|
-|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Unconfirmed|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
-|**2026-11-17**|**LoRN: Low-Rank Noise Steering for Generative Robot Policies**|Unconfirmed|[2611.23628](https://arxiv.org/abs/2611.23628)|null|
-|**2026-11-17**|**How Uncertain Is My Action? Self-Correcting Visual Planning with Frozen World Models**|Unconfirmed|[2611.23620](https://arxiv.org/abs/2611.23620)|null|
-|**2026-11-17**|**Learning and Control in Physically Coupled Dynamical Systems**|Unconfirmed|[2611.23502](https://arxiv.org/abs/2611.23502)|null|
+|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|University of Southern California<br>Meta <small>[Source](https://arxiv.org/html/2611.24512)</small>|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
+|**2026-11-18**|**CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning**|Harbin Institute of Technology, Shenzhen<br>Peng Cheng Laboratory (PCL) <small>[Source](https://arxiv.org/html/2611.24244)</small>|[2611.24244](https://arxiv.org/abs/2611.24244)|null|
 
 </div>
 
-<p class="page-summary">共 460 篇 · 第 5 / 10 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 471 篇 · 第 5 / 10 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 272 篇 · 第 5 / 6 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 283 篇 · 第 5 / 6 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -32,6 +32,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|Unconfirmed|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
+|**2026-11-11**|**What World Model Does Active Object Search Need? A Study under Imperfect Detection**|Unconfirmed|[2611.15689](https://arxiv.org/abs/2611.15689)|**[link](https://github.com/gokyeongryeol/BAMOS)**|
+|**2026-11-11**|**IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision**|Unconfirmed|[2611.15429](https://arxiv.org/abs/2611.15429)|null|
+|**2026-11-10**|**LEASH: Stay Safe in Agentic Robotics**|Unconfirmed|[2611.14115](https://arxiv.org/abs/2611.14115)|null|
+|**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
+|**2026-11-10**|**Softness is something you also need! Why compliance helps control: information metrics of a passive walker with compliant ankle**|Unconfirmed|[2611.13779](https://arxiv.org/abs/2611.13779)|null|
+|**2026-11-09**|**PneuGen: Task-Driven Agentic Co-Design of Soft Pneumatic Robots**|Unconfirmed|[2611.13344](https://arxiv.org/abs/2611.13344)|null|
+|**2026-11-09**|**ASPIRE: An Agentic System-Identification Platform for Iterative Reasoning and Exploration**|Unconfirmed|[2611.13114](https://arxiv.org/abs/2611.13114)|null|
+|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
+|**2026-11-07**|**Embodied Science Agents: Making Embodied Experimental Design Learnable**|Unconfirmed|[2611.12958](https://arxiv.org/abs/2611.12958)|null|
+|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Unconfirmed|[2611.12885](https://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)**|
 |**2026-11-09**|**WanderBench: Can World Models Explore Dynamic Worlds from Video?**|Unconfirmed|[2611.12557](https://arxiv.org/abs/2611.12557)|null|
 |**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
 |**2026-11-09**|**Embodied First Exam**|Unconfirmed|[2611.12177](https://arxiv.org/abs/2611.12177)|null|
@@ -71,21 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-01**|**SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts**|Unconfirmed|[2611.01600](https://arxiv.org/abs/2611.01600)|null|
 |**2026-11-01**|**Democratizing Robot-Use Agents: A Unified Harness with Open Models**|Unconfirmed|[2611.01560](https://arxiv.org/abs/2611.01560)|null|
 |**2026-11-01**|**Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control**|Unconfirmed|[2611.01404](https://arxiv.org/abs/2611.01404)|null|
-|**2026-10-31**|**WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation**|Unconfirmed|[2611.00513](https://arxiv.org/abs/2611.00513)|null|
-|**2026-10-30**|**Learning to Live: A Step Toward Lifelong Embodied Intelligence**|Unconfirmed|[2611.00180](https://arxiv.org/abs/2611.00180)|null|
-|**2026-10-30**|**Scaling Trusted Autonomy: Towards Generally Capable Verifiable Robots**|Unconfirmed|[2611.00158](https://arxiv.org/abs/2611.00158)|null|
-|**2026-10-30**|**Hierarchical World Models with Implicit Dynamics**|Unconfirmed|[2610.42146](https://arxiv.org/abs/2610.42146)|null|
-|**2026-10-30**|**RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory**|Unconfirmed|[2610.42141](https://arxiv.org/abs/2610.42141)|**[link](https://roboarchitect-ai.github.io/)**|
-|**2026-10-30**|**REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control**|Unconfirmed|[2610.42053](https://arxiv.org/abs/2610.42053)|null|
-|**2026-10-30**|**META-Robot: Self-Cognition and Capability Scaling in Agentic Robots**|Unconfirmed|[2610.41868](https://arxiv.org/abs/2610.41868)|null|
-|**2026-10-30**|**SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion**|Unconfirmed|[2610.41844](https://arxiv.org/abs/2610.41844)|null|
-|**2026-10-30**|**BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols**|Unconfirmed|[2610.41383](https://arxiv.org/abs/2610.41383)|null|
-|**2026-10-30**|**TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents**|Unconfirmed|[2610.41216](https://arxiv.org/abs/2610.41216)|**[link](https://garfield-kh.github.io/TinyAstral/)**|
-|**2026-10-29**|**CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents**|Unconfirmed|[2610.40799](https://arxiv.org/abs/2610.40799)|null|
 
 </div>
 
-<p class="page-summary">共 272 篇 · 第 5 / 6 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 283 篇 · 第 5 / 6 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

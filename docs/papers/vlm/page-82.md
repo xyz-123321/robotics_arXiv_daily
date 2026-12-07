@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-83.html">83</a>
 <a href="./page-84.html">84</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-83.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-21**|**SimpleCall: A Lightweight Image Restoration Agent in Label-Free Environments with MLLM Perceptual Feedback**|Unconfirmed|[2512.18599](http://arxiv.org/abs/2512.18599)|null|
+|**2025-12-21**|**Enhancing Medical Large Vision-Language Models via Alignment Distillation**|Unconfirmed|[2512.18554](http://arxiv.org/abs/2512.18554)|null|
+|**2025-12-20**|**GTMA: Dynamic Representation Optimization for OOD Vision-Language Models**|Unconfirmed|[2512.18504](http://arxiv.org/abs/2512.18504)|null|
+|**2025-12-20**|**Adaptive-VoCo: Complexity-Aware Visual Token Compression for Vision-Language Models**|Unconfirmed|[2512.18496](http://arxiv.org/abs/2512.18496)|null|
+|**2025-12-20**|**AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning**|Unconfirmed|[2512.18411](http://arxiv.org/abs/2512.18411)|null|
+|**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|Unconfirmed|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
+|**2025-12-19**|**AdaptPrompt: Parameter-Efficient Adaptation of VLMs for Generalizable Deepfake Detection**|Unconfirmed|[2512.17730](http://arxiv.org/abs/2512.17730)|null|
+|**2025-12-19**|**PathFLIP: Fine-grained Language-Image Pretraining for Versatile Computational Pathology**|Unconfirmed|[2512.17621](http://arxiv.org/abs/2512.17621)|null|
+|**2025-12-19**|**Xiaomi MiMo-VL-Miloco Technical Report**|Unconfirmed|[2512.17436](http://arxiv.org/abs/2512.17436)|**[link](https://github.com/XiaoMi/xiaomi-mimo-vl-miloco)**|
+|**2025-12-19**|**ImagineNav++: Prompting Vision-Language Models as Embodied Navigator through Scene Imagination**|Unconfirmed|[2512.17435](http://arxiv.org/abs/2512.17435)|null|
+|**2025-12-19**|**RadImageNet-VQA: A Large-Scale CT and MRI Dataset for Radiologic Visual Question Answering**|Unconfirmed|[2512.17396](http://arxiv.org/abs/2512.17396)|null|
+|**2025-12-19**|**Are Vision Language Models Cross-Cultural Theory of Mind Reasoners?**|Unconfirmed|[2512.17394](http://arxiv.org/abs/2512.17394)|null|
+|**2025-12-19**|**Democratizing Pathology Co-Pilots: An Open Pipeline and Dataset for Whole-Slide Vision-Language Modelling**|Unconfirmed|[2512.17326](http://arxiv.org/abs/2512.17326)|null|
+|**2025-12-19**|**A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs**|Unconfirmed|[2512.17319](http://arxiv.org/abs/2512.17319)|**[link](https://github.com/Yunkaidang/RSHR)**|
 |**2025-12-19**|**Auxiliary Descriptive Knowledge for Few-Shot Adaptation of Vision-Language Model**|Unconfirmed|[2512.17313](http://arxiv.org/abs/2512.17313)|null|
 |**2025-12-19**|**Deep But Reliable: Advancing Multi-turn Reasoning for Thinking with Images**|Unconfirmed|[2512.17306](http://arxiv.org/abs/2512.17306)|null|
 |**2025-12-19**|**Vision-Language Model Guided Image Restoration**|Unconfirmed|[2512.17292](http://arxiv.org/abs/2512.17292)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-17**|**Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models**|Unconfirmed|[2512.15372](http://arxiv.org/abs/2512.15372)|null|
 |**2025-12-17**|**SynthSeg-Agents: Multi-Agent Synthetic Data Generation for Zero-Shot Weakly Supervised Semantic Segmentation**|Unconfirmed|[2512.15310](http://arxiv.org/abs/2512.15310)|null|
 |**2025-12-17**|**Assessing the Visual Enumeration Abilities of Specialized Counting Architectures and Vision-Language Models**|Unconfirmed|[2512.15254](http://arxiv.org/abs/2512.15254)|null|
-|**2025-12-17**|**Intersectional Fairness in Vision-Language Models for Medical Image Disease Classification**|Unconfirmed|[2512.15249](http://arxiv.org/abs/2512.15249)|null|
-|**2025-12-17**|**EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence**|Unconfirmed|[2512.15160](http://arxiv.org/abs/2512.15160)|null|
-|**2025-12-16**|**Puzzle Curriculum GRPO for Vision-Centric Reasoning**|Unconfirmed|[2512.14944](http://arxiv.org/abs/2512.14944)|**[link](https://pcgrpo.github.io)**|
-|**2025-12-16**|**Parameter Efficient Multimodal Instruction Tuning for Romanian Vision Language Models**|Unconfirmed|[2512.14926](http://arxiv.org/abs/2512.14926)|null|
-|**2025-12-16**|**Improving VQA Reliability: A Dual-Assessment Approach with Self-Reflection and Cross-Model Verification**|Unconfirmed|[2512.14770](http://arxiv.org/abs/2512.14770)|null|
-|**2025-12-16**|**Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models**|Unconfirmed|[2512.14661](http://arxiv.org/abs/2512.14661)|**[link](https://github.com/dubcyfor3/Focus)**|
-|**2025-12-16**|**A4-Agent: An Agentic Framework for Zero-Shot Affordance Reasoning**|Unconfirmed|[2512.14442](http://arxiv.org/abs/2512.14442)|null|
-|**2025-12-16**|**DISCODE: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning**|Unconfirmed|[2512.14420](http://arxiv.org/abs/2512.14420)|null|
-|**2025-12-16**|**Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure**|Unconfirmed|[2512.14336](http://arxiv.org/abs/2512.14336)|null|
-|**2025-12-16**|**From YOLO to VLMs: Advancing Zero-Shot and Few-Shot Detection of Wastewater Treatment Plants Using Satellite Imagery in MENA Region**|Unconfirmed|[2512.14312](http://arxiv.org/abs/2512.14312)|null|
-|**2025-12-16**|**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**|Unconfirmed|[2512.14177](http://arxiv.org/abs/2512.14177)|null|
-|**2025-12-16**|**UIXPOSE: Mobile Malware Detection via Intention-Behaviour Discrepancy Analysis**|Unconfirmed|[2512.14130](http://arxiv.org/abs/2512.14130)|null|
-|**2025-12-16**|**Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries**|Unconfirmed|[2512.14102](http://arxiv.org/abs/2512.14102)|null|
-|**2025-12-16**|**SDAR-VL: Stable and Efficient Block-wise Diffusion for Vision-Language Understanding**|Unconfirmed|[2512.14068](http://arxiv.org/abs/2512.14068)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 82 / 129 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-83.html">83</a>
 <a href="./page-84.html">84</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-83.html" rel="next">下一页</a>
 </nav>
 

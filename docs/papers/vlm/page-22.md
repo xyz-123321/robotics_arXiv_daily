@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 22 / 130 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-23.html">23</a>
 <a href="./page-24.html">24</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-23.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-09**|**LogiScope-VQA: Benchmarking Vision-Language Models for Logistics Hazard Identification in Industrial Scenarios**|Unconfirmed|[2609.09790](http://arxiv.org/abs/2609.09790)|null|
+|**2026-09-08**|**Low-Rank Prompt Learning for Vision-Language Models with Fixed-Token Bases**|Unconfirmed|[2609.09462](http://arxiv.org/abs/2609.09462)|null|
+|**2026-09-08**|**Vision-language models know more about agriculture than they show and rubric-grounded verifications close the gap**|Unconfirmed|[2609.09417](http://arxiv.org/abs/2609.09417)|null|
+|**2026-09-08**|**VANTAGE-Bench: Evaluating the Infrastructure AI Gap in Vision-Language Models**|Unconfirmed|[2609.09396](http://arxiv.org/abs/2609.09396)|**[link](https://vantage-bench.org/)**|
+|**2026-09-08**|**Agentic Web Accessibility Auditing: Authoring and Evaluating Per-Criterion Worker Agents for WCAG**|Unconfirmed|[2609.09379](http://arxiv.org/abs/2609.09379)|null|
+|**2026-09-08**|**Canonical Color as a Lens into Concept Decodability in Vision Encoders and VLMs**|Unconfirmed|[2609.09124](http://arxiv.org/abs/2609.09124)|null|
+|**2026-09-08**|**GoDeep: Annotation-Free Open-Vocabulary 3D Scene Understanding via Language-Space Lifting**|Unconfirmed|[2609.09082](http://arxiv.org/abs/2609.09082)|null|
+|**2026-09-08**|**CASD: Chunk-Aligned Semantic Distillation for Multi-StageRobot Manipulation**|Unconfirmed|[2609.08638](http://arxiv.org/abs/2609.08638)|null|
+|**2026-09-08**|**CLAMP: Constrained Decoding for Vision-Language Embodied Planning**|Unconfirmed|[2609.08602](http://arxiv.org/abs/2609.08602)|null|
+|**2026-09-08**|**Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis**|Unconfirmed|[2609.08583](http://arxiv.org/abs/2609.08583)|null|
+|**2026-09-08**|**STSG-VQA: Evidence-Grounded Temporal Question Answering from Surgical Spatio-Temporal Scene Graphs**|Unconfirmed|[2609.08543](http://arxiv.org/abs/2609.08543)|null|
+|**2026-09-08**|**Safe Task Planning with Long-Term Graph Memory for Embodied Agents**|Unconfirmed|[2609.08444](http://arxiv.org/abs/2609.08444)|null|
+|**2026-09-08**|**Towards Embodied Air-Ground Cooperative Object Search: Benchmark, Dataset and Agentic Method**|Unconfirmed|[2609.08402](http://arxiv.org/abs/2609.08402)|**[link](https://github.com/Yomier/AGOS-Bench)**|
+|**2026-09-08**|**To Adapt or Not to Adapt? Selective Adaptation for Vision-Language Models**|Unconfirmed|[2609.08367](http://arxiv.org/abs/2609.08367)|**[link](https://github.com/sirujiang/selective-adaptation)**|
 |**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|**[link](https://github.com/statjuns2/CS-CLIP)**|
 |**2026-09-08**|**3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints**|Unconfirmed|[2609.08224](http://arxiv.org/abs/2609.08224)|**[link](https://github.com/ziqin-h/3DWay)**|
 |**2026-09-08**|**Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment**|Unconfirmed|[2609.08188](http://arxiv.org/abs/2609.08188)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-04**|**MM-IFEval-Pro: A Multilingual and Attack-Resistant Benchmark for Instruction-Following in Vision-Language Models**|Unconfirmed|[2609.04859](http://arxiv.org/abs/2609.04859)|null|
 |**2026-09-04**|**ElderBench: Benchmarking Autonomous Mobile Agents for Older Adults**|Unconfirmed|[2609.04850](http://arxiv.org/abs/2609.04850)|null|
 |**2026-09-04**|**Where to Look Matters: Learning Influential Views for VLM-based 3D Visual Grounding**|Unconfirmed|[2609.04741](http://arxiv.org/abs/2609.04741)|null|
-|**2026-09-04**|**Knowing What Not to Answer: Selective Non-Compliance in Vision-Language Models**|Unconfirmed|[2609.04720](http://arxiv.org/abs/2609.04720)|**[link](https://github.com/mz-kim/KoNA)**|
-|**2026-09-04**|**Latent-Aligned Reasoning for Multimodal Recommendation**|Unconfirmed|[2609.04645](http://arxiv.org/abs/2609.04645)|null|
-|**2026-09-04**|**Open-Set 3D Scene Graphs for Field Robotics: An Outdoor Case Study**|Unconfirmed|[2609.04607](http://arxiv.org/abs/2609.04607)|null|
-|**2026-09-04**|**PetQA: Benchmarking Veterinary Knowledge and Clinical Reasoning**|Unconfirmed|[2609.04598](http://arxiv.org/abs/2609.04598)|null|
-|**2026-09-03**|**VISTA: Dense Multi-Label Classroom Coding with Vision-Language Models**|Unconfirmed|[2609.04550](http://arxiv.org/abs/2609.04550)|**[link](https://github.com/ajfranck/VISTA)**|
-|**2026-09-03**|**AdaptVPR: Route-Aware Hard Positive Generation for Robust Visual Place Recognition**|Unconfirmed|[2609.04369](http://arxiv.org/abs/2609.04369)|**[link](https://github.com/chenshunpeng/AdaptVPR)**|
-|**2026-09-03**|**MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering**|Unconfirmed|[2609.04336](http://arxiv.org/abs/2609.04336)|null|
-|**2026-09-03**|**Principia: Relational Physics Tests for Video Models**|Unconfirmed|[2609.04200](http://arxiv.org/abs/2609.04200)|**[link](https://principiabench.github.io/)**|
-|**2026-09-03**|**IchthyoNoma: Nomenclature and Context Sensitivity of Zero-Shot Biological Vision--Language Models for Bangladeshi Freshwater Fish Recognition**|Unconfirmed|[2609.03985](http://arxiv.org/abs/2609.03985)|null|
-|**2026-09-03**|**WorldReward: Reward Modeling for Camera-Conditioned World Models**|Unconfirmed|[2609.03952](http://arxiv.org/abs/2609.03952)|**[link](https://codegoat24.github.io/WorldReward)**|
-|**2026-09-03**|**When Vision Meets Graphs: A Survey on Graph Reasoning and Learning**|Unconfirmed|[2609.03816](http://arxiv.org/abs/2609.03816)|null|
-|**2026-09-03**|**SVG-Score: Human-Aligned Evaluation of Text-to-SVG Generation**|Unconfirmed|[2609.03806](http://arxiv.org/abs/2609.03806)|null|
-|**2026-09-03**|**A Reverse Sign Language Dictionary: Open-Vocabulary Sign Recognition from Continuous Signing via Video Captioning and Description Retrieval**|Unconfirmed|[2609.03788](http://arxiv.org/abs/2609.03788)|null|
-|**2026-09-03**|**Unfold The World: Factorize 4D Properties in Reinforcing Spatial Reasoning**|Unconfirmed|[2609.03729](http://arxiv.org/abs/2609.03729)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 22 / 129 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 22 / 130 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-23.html">23</a>
 <a href="./page-24.html">24</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-23.html" rel="next">下一页</a>
 </nav>
 

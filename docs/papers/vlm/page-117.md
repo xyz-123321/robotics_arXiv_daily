@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-118.html">118</a>
 <a href="./page-119.html">119</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-118.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-12**|**UrbanSense:AFramework for Quantitative Analysis of Urban Streetscapes leveraging Vision Large Language Models**|Unconfirmed|[2506.10342](http://arxiv.org/abs/2506.10342)|null|
+|**2025-06-12**|**Using Vision Language Models to Detect Students' Academic Emotion through Facial Expressions**|Unconfirmed|[2506.10334](http://arxiv.org/abs/2506.10334)|null|
+|**2025-06-12**|**HalLoc: Token-level Localization of Hallucinations for Vision Language Models**|Unconfirmed|[2506.10286](http://arxiv.org/abs/2506.10286)|**[link](https://github.com/dbsltm/cvpr25_halloc)**|
+|**2025-06-11**|**Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval**|Unconfirmed|[2506.10202](http://arxiv.org/abs/2506.10202)|null|
+|**2025-06-11**|**Improving Personalized Search with Regularized Low-Rank Parameter Updates**|Unconfirmed|[2506.10182](http://arxiv.org/abs/2506.10182)|**[link](http://github.com/adobe-research/polar-vl)**|
+|**2025-06-11**|**A Navigation Framework Utilizing Vision-Language Models**|Unconfirmed|[2506.10172](http://arxiv.org/abs/2506.10172)|null|
+|**2025-06-11**|**One Patient, Many Contexts: Scaling Medical AI Through Contextual Intelligence**|Unconfirmed|[2506.10157](http://arxiv.org/abs/2506.10157)|null|
+|**2025-06-11**|**ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual Perception in VLMs**|Unconfirmed|[2506.10128](http://arxiv.org/abs/2506.10128)|null|
+|**2025-06-11**|**Test-Time Adaptation for Generalizable Task Progress Estimation**|Unconfirmed|[2506.10085](http://arxiv.org/abs/2506.10085)|null|
+|**2025-06-11**|**Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing**|Unconfirmed|[2506.09965](http://arxiv.org/abs/2506.09965)|**[link](https://github.com/antresearchnlp/vilasr)**|
+|**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|Unconfirmed|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
+|**2025-06-11**|**3D-Aware Vision-Language Models Fine-Tuning with Geometric Distillation**|Unconfirmed|[2506.09883](http://arxiv.org/abs/2506.09883)|**[link](https://github.com/kaist-cvml/3d-vlm-gd)**|
+|**2025-06-11**|**Adding simple structure at inference improves Vision-Language Compositionality**|Unconfirmed|[2506.09691](http://arxiv.org/abs/2506.09691)|**[link](https://github.com/imirandam/structure-inference-compositionality)**|
+|**2025-06-11**|**FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models**|Unconfirmed|[2506.09638](http://arxiv.org/abs/2506.09638)|null|
 |**2025-06-11**|**Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs**|Unconfirmed|[2506.09522](http://arxiv.org/abs/2506.09522)|**[link](https://github.com/bscho333/ReVisiT)**|
 |**2025-06-11**|**Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning**|Unconfirmed|[2506.09473](http://arxiv.org/abs/2506.09473)|null|
 |**2025-06-11**|**TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision**|Unconfirmed|[2506.09445](http://arxiv.org/abs/2506.09445)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-10**|**ArchiLense: A Framework for Quantitative Analysis of Architectural Styles Based on Vision Large Language Models**|Unconfirmed|[2506.07739](http://arxiv.org/abs/2506.07739)|null|
 |**2025-06-09**|**OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting**|Unconfirmed|[2506.07697](http://arxiv.org/abs/2506.07697)|null|
 |**2025-06-09**|**Unblocking Fine-Grained Evaluation of Detailed Captions: An Explaining AutoRater and Critic-and-Revise Pipeline**|Unconfirmed|[2506.07631](http://arxiv.org/abs/2506.07631)|null|
-|**2025-06-09**|**Event-Priori-Based Vision-Language Model for Efficient Visual Understanding**|Unconfirmed|[2506.07627](http://arxiv.org/abs/2506.07627)|null|
-|**2025-06-10**|**SAFEFLOW: A Principled Protocol for Trustworthy and Transactional Autonomous Agent Systems**|Unconfirmed|[2506.07564](http://arxiv.org/abs/2506.07564)|null|
-|**2025-06-10**|**GTR-CoT: Graph Traversal as Visual Chain of Thought for Molecular Structure Recognition**|Unconfirmed|[2506.07553](http://arxiv.org/abs/2506.07553)|null|
-|**2025-06-09**|**Taking Flight with Dialogue: Enabling Natural Language Control for PX4-based Drone Agent**|Unconfirmed|[2506.07509](http://arxiv.org/abs/2506.07509)|**[link](https://github.com/limshoonkit/ros2-agent-ws)**|
-|**2025-06-09**|**CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization**|Unconfirmed|[2506.07484](http://arxiv.org/abs/2506.07484)|**[link](https://github.com/url-kaist/CoCoA-Mix)**|
-|**2025-06-09**|**LiteVLM: A Low-Latency Vision-Language Model Inference Pipeline for Resource-Constrained Environments**|Unconfirmed|[2506.07416](http://arxiv.org/abs/2506.07416)|null|
-|**2025-06-09**|**MrM: Black-Box Membership Inference Attacks against Multimodal RAG Systems**|Unconfirmed|[2506.07399](http://arxiv.org/abs/2506.07399)|null|
-|**2025-06-06**|**CoMemo: LVLMs Need Image Context with Image Memory**|Unconfirmed|[2506.06279](http://arxiv.org/abs/2506.06279)|null|
-|**2025-06-06**|**Movie Facts and Fibs (MF $^2$ ): A Benchmark for Long Movie Understanding**|Unconfirmed|[2506.06275](http://arxiv.org/abs/2506.06275)|null|
-|**2025-06-06**|**Challenging Vision-Language Models with Surgical Data: A New Dataset and Broad Benchmarking Study**|Unconfirmed|[2506.06232](http://arxiv.org/abs/2506.06232)|null|
-|**2025-06-06**|**GenIR: Generative Visual Feedback for Mental Image Retrieval**|Unconfirmed|[2506.06220](http://arxiv.org/abs/2506.06220)|null|
-|**2025-06-06**|**WisWheat: A Three-Tiered Vision-Language Dataset for Wheat Management**|Unconfirmed|[2506.06084](http://arxiv.org/abs/2506.06084)|null|
-|**2025-06-06**|**Full Conformal Adaptation of Medical Vision-Language Models**|Unconfirmed|[2506.06076](http://arxiv.org/abs/2506.06076)|**[link](https://github.com/jusiro/FCA)**|
-|**2025-06-06**|**BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning**|Unconfirmed|[2506.06072](http://arxiv.org/abs/2506.06072)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 117 / 129 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-118.html">118</a>
 <a href="./page-119.html">119</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-118.html" rel="next">下一页</a>
 </nav>
 

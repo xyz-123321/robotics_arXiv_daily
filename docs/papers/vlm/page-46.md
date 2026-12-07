@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 46 / 129 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-47.html">47</a>
 <a href="./page-48.html">48</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-47.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-14**|**ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition**|Unconfirmed|[2605.14309](http://arxiv.org/abs/2605.14309)|null|
+|**2026-05-14**|**To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model**|Unconfirmed|[2605.14291](http://arxiv.org/abs/2605.14291)|null|
+|**2026-05-13**|**CurveBench: A Benchmark for Exact Topological Reasoning over Nested Jordan Curves**|Unconfirmed|[2605.14068](http://arxiv.org/abs/2605.14068)|null|
+|**2026-05-13**|**Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2605.13835](http://arxiv.org/abs/2605.13835)|null|
+|**2026-05-13**|**Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context**|Unconfirmed|[2605.13831](http://arxiv.org/abs/2605.13831)|**[link](https://github.com/zhaowei-wang-nlp/MMProLong)**|
+|**2026-05-13**|**RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data**|Unconfirmed|[2605.13775](http://arxiv.org/abs/2605.13775)|null|
+|**2026-05-13**|**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**|Unconfirmed|[2605.13667](http://arxiv.org/abs/2605.13667)|**[link](https://github.com/markus0440/SceneGraphVLM.git)**|
+|**2026-05-13**|**ProjGuard: Safety Monitoring for Computer-Use Agents via Low-Dimensional Projections**|Unconfirmed|[2605.13631](http://arxiv.org/abs/2605.13631)|**[link](https://github.com/kebincontreras/ProjGuard)**|
+|**2026-05-13**|**GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models**|Unconfirmed|[2605.13375](http://arxiv.org/abs/2605.13375)|null|
+|**2026-05-13**|**GeoFlowVLM: Geometry-Aware Joint Uncertainty for Frozen Vision-Language Embedding**|Unconfirmed|[2605.13352](http://arxiv.org/abs/2605.13352)|null|
+|**2026-05-13**|**KamonBench: A Grammar-Based Dataset for Evaluating Compositional Factor Recovery in Vision-Language Models**|Unconfirmed|[2605.13322](http://arxiv.org/abs/2605.13322)|null|
+|**2026-05-13**|**HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation**|Unconfirmed|[2605.13321](http://arxiv.org/abs/2605.13321)|null|
+|**2026-05-13**|**STAR: Semantic-Temporal Adaptive Representation Learning for Few-Shot Action Recognition**|Unconfirmed|[2605.13202](http://arxiv.org/abs/2605.13202)|**[link](https://github.com/HongliLiu1/STAR-main)**|
+|**2026-05-13**|**CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large VIsion-Language Models**|Unconfirmed|[2605.13178](http://arxiv.org/abs/2605.13178)|**[link](https://github.com/sejong-rcv/LiteLVLM)**|
 |**2026-05-13**|**A $_3$B$_2$ : Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning**|Unconfirmed|[2605.13161](http://arxiv.org/abs/2605.13161)|null|
 |**2026-05-13**|**Dual-Pathway Circuits of Object Hallucination in Vision-Language Models**|Unconfirmed|[2605.13156](http://arxiv.org/abs/2605.13156)|**[link](https://github.com/jiaxin26/DualPath-VLM)**|
 |**2026-05-13**|**Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models**|Unconfirmed|[2605.13119](http://arxiv.org/abs/2605.13119)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-11**|**Verification Mirage: Mapping the Reliability Boundary of Self-Verification in Medical VQA**|Unconfirmed|[2605.10850](http://arxiv.org/abs/2605.10850)|null|
 |**2026-05-11**|**Probing Cross-modal Information Hubs in Audio-Visual LLMs**|Unconfirmed|[2605.10815](http://arxiv.org/abs/2605.10815)|**[link](https://github.com/kaistmm/crossmodal-hub)**|
 |**2026-05-11**|**Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization**|Unconfirmed|[2605.10764](http://arxiv.org/abs/2605.10764)|null|
-|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|Unconfirmed|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
-|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
-|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|Unconfirmed|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
-|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|Unconfirmed|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
-|**2026-05-11**|**Progressive Photorealistic Simplification**|Unconfirmed|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
-|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|Unconfirmed|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
-|**2026-05-11**|**AnomalyClaw: A Universal Visual Anomaly Detection Agent via Tool-Grounded Refutation**|Unconfirmed|[2605.10397](http://arxiv.org/abs/2605.10397)|**[link](https://github.com/jam-cc/AnomalyClaw)**|
-|**2026-05-11**|**SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation**|Unconfirmed|[2605.10376](http://arxiv.org/abs/2605.10376)|null|
-|**2026-05-11**|**How Mobile World Model Guides GUI Agents?**|Unconfirmed|[2605.10347](http://arxiv.org/abs/2605.10347)|null|
-|**2026-05-11**|**Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation**|Unconfirmed|[2605.10118](http://arxiv.org/abs/2605.10118)|null|
-|**2026-05-08**|**Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment**|Unconfirmed|[2605.08064](http://arxiv.org/abs/2605.08064)|**[link](https://wzzheng.net/Proxy3D)**|
-|**2026-05-08**|**Object Hallucination-Free Reinforcement Unlearning for Vision-Language Models**|Unconfirmed|[2605.08031](http://arxiv.org/abs/2605.08031)|**[link](https://github.com/XMUDeepLIT/HFRU)**|
-|**2026-05-08**|**MedVIGIL: Evaluating Trustworthy Medical VLMs Under Broken Visual Evidence**|Unconfirmed|[2605.07919](http://arxiv.org/abs/2605.07919)|null|
-|**2026-05-08**|**GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning**|Unconfirmed|[2605.07817](http://arxiv.org/abs/2605.07817)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 46 / 129 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-47.html">47</a>
 <a href="./page-48.html">48</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-47.html" rel="next">下一页</a>
 </nav>
 

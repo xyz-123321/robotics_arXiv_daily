@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 26 / 129 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 26 / 130 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|Unconfirmed|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
+|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|Unconfirmed|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
+|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|Unconfirmed|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
+|**2026-08-25**|**PlaceSeek: Human-Centered Geospatial Retrieval of Urban Outdoor Places via Semantic Grounding and Affective Alignment**|Unconfirmed|[2608.24133](http://arxiv.org/abs/2608.24133)|null|
+|**2026-08-25**|**MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models**|Unconfirmed|[2608.24118](http://arxiv.org/abs/2608.24118)|null|
+|**2026-08-25**|**SIREN-Bench: Behavior-Driven Generation and Evaluation of Emergency-Vehicle Interactions**|Unconfirmed|[2608.24094](http://arxiv.org/abs/2608.24094)|null|
+|**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|Unconfirmed|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
+|**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|Unconfirmed|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
+|**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|Unconfirmed|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
+|**2026-08-25**|**When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs**|Unconfirmed|[2608.23978](http://arxiv.org/abs/2608.23978)|null|
+|**2026-08-25**|**RefineRank: Joint Box Refinement and Ranking for Surgical Spatio-Temporal Grounding**|Unconfirmed|[2608.23928](http://arxiv.org/abs/2608.23928)|**[link](https://github.com/linzhe001/RefineRank](https://github.com/linzhe001/RefineRank)**|
+|**2026-08-24**|**HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment**|Unconfirmed|[2608.23921](http://arxiv.org/abs/2608.23921)|**[link](https://github.com/baokou-fw2/HAP)**|
+|**2026-08-24**|**LG-GER: Language-Guided Group Emotion Recognition via Multimodal Evidence Distillation**|Unconfirmed|[2608.23880](http://arxiv.org/abs/2608.23880)|null|
+|**2026-08-24**|**Gen2Physics: Grounding Generated 3D Meshes in Physics via Multi-View Material Decomposition**|Unconfirmed|[2608.23869](http://arxiv.org/abs/2608.23869)|null|
 |**2026-08-24**|**LUX: A Lesion-Aware Graph-Conditioned Visual - Language Architecture for Explainable Endoscopic Captioning**|Unconfirmed|[2608.23853](http://arxiv.org/abs/2608.23853)|null|
 |**2026-08-24**|**EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings**|Unconfirmed|[2608.23563](http://arxiv.org/abs/2608.23563)|null|
 |**2026-08-24**|**Investigating Relational Reasoning in VLMs**|Unconfirmed|[2608.23518](http://arxiv.org/abs/2608.23518)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-21**|**AffordAny: Open-World 3D Affordance Grounding from Monocular RGB Images via Vision-Language-Guided Geometric Reasoning**|Unconfirmed|[2608.20720](http://arxiv.org/abs/2608.20720)|**[link](https://github.com/lzlfwow/AffordAny.)**|
 |**2026-08-21**|**ArtiMo: Agent-Driven Articulated Mesh Animation**|Unconfirmed|[2608.20699](http://arxiv.org/abs/2608.20699)|null|
 |**2026-08-20**|**DARS: Dual-Level Credit Assignment RL with Structured Reasoning for Instruction-Based Image Editing**|Unconfirmed|[2608.20161](http://arxiv.org/abs/2608.20161)|null|
-|**2026-08-20**|**DPC-Net: Dual-Prior Collaborative Network for All-in-One Image Restoration**|Unconfirmed|[2608.20141](http://arxiv.org/abs/2608.20141)|null|
-|**2026-08-20**|**BeyondMasks: Evaluating Causal and Physical Consistency in Video Object Removal**|Unconfirmed|[2608.20107](http://arxiv.org/abs/2608.20107)|**[link](https://yigitekin.github.io/BeyondMasks/)**|
-|**2026-08-20**|**Evidence-Gated Task and Motion Planning with Vision-Language Models**|Unconfirmed|[2608.20084](http://arxiv.org/abs/2608.20084)|null|
-|**2026-08-20**|**From Street View Imagery to Street Quality Indicators: Vision Language Inference for the Suburban 15-minute City**|Unconfirmed|[2608.20026](http://arxiv.org/abs/2608.20026)|null|
-|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
-|**2026-08-20**|**DIFFCZSL: Compositional Zero-Shot Learning Regularized by Diffusion Representations**|Unconfirmed|[2608.19871](http://arxiv.org/abs/2608.19871)|null|
-|**2026-08-20**|**Towards Clinically Faithful Medical Image Captioning via Enhanced Vision-Language Alignment**|Unconfirmed|[2608.19825](http://arxiv.org/abs/2608.19825)|null|
-|**2026-08-20**|**Answer-Level Trust Selection for Physical Vision-Language Reasoning**|Unconfirmed|[2608.19807](http://arxiv.org/abs/2608.19807)|null|
-|**2026-08-20**|**A Fully Automated, Deployment-Aware Testing Pipeline for IoT-Based Automotive Applications**|Unconfirmed|[2608.19752](http://arxiv.org/abs/2608.19752)|null|
-|**2026-08-20**|**TempJail: Temporal Jailbreak Attack against Large Vision-Language Models via Subtitle Scheduling**|Unconfirmed|[2608.19737](http://arxiv.org/abs/2608.19737)|null|
-|**2026-08-20**|**SafeBranch: Branch-Pair Safety Alignment for Embodied Agents**|Unconfirmed|[2608.19729](http://arxiv.org/abs/2608.19729)|**[link](https://github.com/98hyunse/SafeBranch)**|
-|**2026-08-20**|**World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms**|Unconfirmed|[2608.19661](http://arxiv.org/abs/2608.19661)|null|
-|**2026-08-20**|**What Matters for Latent Actions in Robot Learning**|Unconfirmed|[2608.19613](http://arxiv.org/abs/2608.19613)|**[link](https://carldegio.github.io/latent_action.github.io)**|
-|**2026-08-20**|**Where Grounding Accuracy Lives on the IoU Curve: Label-Free Inference-Time Boundary Refinement**|Unconfirmed|[2608.19553](http://arxiv.org/abs/2608.19553)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 26 / 129 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 26 / 130 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 

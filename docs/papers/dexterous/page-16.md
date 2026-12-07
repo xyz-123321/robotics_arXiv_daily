@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 760 篇 · 第 16 / 16 页 · 显示 751–760 篇 · 每页 50 篇</p>
+<p class="page-summary">共 763 篇 · 第 16 / 16 页 · 显示 751–763 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -30,6 +30,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-02-07**|**Dexterous Cable Manipulation: Taxonomy, Multi-Fingered Hand Design, and Long-Horizon Manipulation**|Unconfirmed|[2502.00396](http://arxiv.org/abs/2502.00396)|**[link](https://sites.google.com/view/dexterous-cable-manipulation/home)**|
+|**2024-12-23**|**Dexterous Manipulation Based on Prior Dexterous Grasp Pose Knowledge**|Unconfirmed|[2412.15587](http://arxiv.org/abs/2412.15587)|null|
+|**2024-08-22**|**Tilde: Teleoperation for Dexterous In-Hand Manipulation Learning with a DeltaHand**|Unconfirmed|[2405.18804](http://arxiv.org/abs/2405.18804)|null|
 |**2023-12-13**|**DEFT: Dexterous Fine-Tuning for Real-World Hand Policies**|Unconfirmed|[2310.19797](http://arxiv.org/abs/2310.19797)|**[link](https://dexterous-finetuning.github.io/)**|
 |**2023-12-27**|**DELTAHANDS: A Synergistic Dexterous Hand Framework Based on Delta Robots**|Unconfirmed|[2310.05266](http://arxiv.org/abs/2310.05266)|null|
 |**2023-10-17**|**Sequential Dexterity: Chaining Dexterous Policies for Long-Horizon Manipulation**|Unconfirmed|[2309.00987](http://arxiv.org/abs/2309.00987)|null|
@@ -43,7 +46,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 760 篇 · 第 16 / 16 页 · 显示 751–760 篇 · 每页 50 篇</p>
+<p class="page-summary">共 763 篇 · 第 16 / 16 页 · 显示 751–763 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

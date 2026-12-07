@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 7 / 19 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 7 / 19 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-21**|**Phrase-Level Robotic Guqin Performance: Bimanual Motion Planning and Audio-Tactile Interaction Monitoring**|Unconfirmed|[2609.24133](http://arxiv.org/abs/2609.24133)|null|
+|**2026-09-21**|**Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation**|Unconfirmed|[2609.23968](http://arxiv.org/abs/2609.23968)|null|
+|**2026-09-20**|**UniPoint: Unified Point-Level Sensor Fusion for Humanoid Locomotion Across Challenging Terrains**|Unconfirmed|[2609.23666](http://arxiv.org/abs/2609.23666)|**[link](https://youtu.be/Rd9YyfOxvmY)**|
+|**2026-09-20**|**PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots**|Unconfirmed|[2609.23610](http://arxiv.org/abs/2609.23610)|**[link](https://github.com/Agibot-Spatial-Intelligence/PRIMO)**|
+|**2026-09-20**|**STRIDER: Stepping-Enabled Multi-Gait Hierarchical 3D Loco-Manipulation Framework for Humanoid Robots**|Unconfirmed|[2609.23483](http://arxiv.org/abs/2609.23483)|**[link](https://youtu.be/gf5RWjCZXtA)**|
+|**2026-09-20**|**EmoPose: Vision-Language Model Guided Emotion-Aware Gesture Generation for Humanoid Robots**|Unconfirmed|[2609.23414](http://arxiv.org/abs/2609.23414)|null|
+|**2026-09-18**|**HIGenNTO: Scalable Humanoid Interaction Generation via Noise-Space Trajectory Optimization**|Unconfirmed|[2609.22611](http://arxiv.org/abs/2609.22611)|null|
+|**2026-09-17**|**SAGE: Safety-Aligned Gradient Enforcement for Human--Robot Collaboration**|Unconfirmed|[2609.21130](http://arxiv.org/abs/2609.21130)|null|
 |**2026-09-17**|**Learning Slope-Adaptive Whole-Body Locomotion for Humanoid Robots in Roofing Construction**|Unconfirmed|[2609.20558](http://arxiv.org/abs/2609.20558)|null|
 |**2026-09-18**|**OmniCalib: Target-Free, Task-Structured Self-Calibration for Humanoid Robots**|Unconfirmed|[2609.19582](http://arxiv.org/abs/2609.19582)|null|
 |**2026-09-16**|**ViLoMan: Learning Visual-Proprioceptive Whole-Body Loco-Manipulation Skills for Humanoid Robots**|Unconfirmed|[2609.19340](http://arxiv.org/abs/2609.19340)|**[link](https://viloman-anonymous.pages.dev/)**|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-17**|**Throwing a Tight Spiral American Football by a Humanoid Robot**|Unconfirmed|[2608.16642](http://arxiv.org/abs/2608.16642)|null|
 |**2026-08-17**|**RoboStriker: Latent-Space Strategic Games for Autonomous Humanoid Boxing**|Unconfirmed|[2608.16195](http://arxiv.org/abs/2608.16195)|null|
 |**2026-08-16**|**Tac4Loco: Learning Spatiotemporal Plantar Pressure Representations for Humanoid Locomotion**|Unconfirmed|[2608.15766](http://arxiv.org/abs/2608.15766)|null|
-|**2026-08-14**|**THRIVE: Therapeutic Humanoid Robot In Virtual Environment**|Unconfirmed|[2608.14462](http://arxiv.org/abs/2608.14462)|null|
-|**2026-08-13**|**HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments**|Unconfirmed|[2608.12860](http://arxiv.org/abs/2608.12860)|null|
-|**2026-08-10**|**Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition**|Unconfirmed|[2608.09762](http://arxiv.org/abs/2608.09762)|null|
-|**2026-08-07**|**A Haptic Robot Finger Designed for Guqin Instrument Playing**|Unconfirmed|[2608.07002](http://arxiv.org/abs/2608.07002)|null|
-|**2026-08-06**|**KILVO: Kinematic-Inertial-LiDAR-Visual Odometry with Robust Multimodal Adaptation for Humanoid Robots**|Unconfirmed|[2608.05647](http://arxiv.org/abs/2608.05647)|null|
-|**2026-08-05**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
-|**2026-08-14**|**PFM-HR: Pose Flow Matching for Humanoid Robots**|Unconfirmed|[2608.03227](http://arxiv.org/abs/2608.03227)|null|
-|**2026-08-03**|**Toward Certified Functional Safety for Industrial Humanoid Robots: The Fail-Passive Gap and a Feasibility Study**|Unconfirmed|[2608.02809](http://arxiv.org/abs/2608.02809)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 7 / 19 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 7 / 19 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

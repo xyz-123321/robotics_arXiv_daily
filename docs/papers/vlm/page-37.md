@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 37 / 129 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 37 / 130 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-38.html">38</a>
 <a href="./page-39.html">39</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-38.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-10**|**Learning More from Less: Reinforcement Learning from Hindsight**|Unconfirmed|[2607.09042](http://arxiv.org/abs/2607.09042)|null|
+|**2026-07-10**|**MOSAIC: Adaptive Inter-layer Composition for Efficient Heterogeneous Vision-Language Models**|Unconfirmed|[2607.09029](http://arxiv.org/abs/2607.09029)|null|
+|**2026-07-10**|**C-GAP: Class-Aware and Online Prompting Improves Vision-Language Models on Imbalanced Classes**|Unconfirmed|[2607.09008](http://arxiv.org/abs/2607.09008)|null|
+|**2026-07-09**|**TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning**|Unconfirmed|[2607.08940](http://arxiv.org/abs/2607.08940)|**[link](https://github.com/tianyi-lab/TSRouter)**|
+|**2026-07-09**|**Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models**|Unconfirmed|[2607.08891](http://arxiv.org/abs/2607.08891)|**[link](https://github.com/AdityaJoglekar/Ortho2CAD)**|
+|**2026-07-09**|**Prompt-Driven Exploration**|Unconfirmed|[2607.08837](http://arxiv.org/abs/2607.08837)|null|
+|**2026-07-09**|**AUTOPILOT VQA: Benchmarking Vision-Language Models for Incident-Centric Dashcam Understanding**|Unconfirmed|[2607.08745](http://arxiv.org/abs/2607.08745)|null|
+|**2026-07-09**|**When Structured Sparse Autoencoders Learn Consistent Concepts Across Modalities**|Unconfirmed|[2607.08605](http://arxiv.org/abs/2607.08605)|null|
+|**2026-07-09**|**VEGAS: Human-Aligned Video Caption Evaluation via Gaze**|Unconfirmed|[2607.08489](http://arxiv.org/abs/2607.08489)|null|
+|**2026-07-09**|**OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice**|Unconfirmed|[2607.08423](http://arxiv.org/abs/2607.08423)|null|
+|**2026-07-09**|**Attribute Retrieving for Open-Vocabulary Endoscopic Compositional Referring Segmentation**|Unconfirmed|[2607.08397](http://arxiv.org/abs/2607.08397)|null|
+|**2026-07-09**|**FSD-VLN: Fast-Slow Dual-System Modeling for Aerial Long-Horizon Vision-Language Navigation**|Unconfirmed|[2607.08359](http://arxiv.org/abs/2607.08359)|null|
+|**2026-07-09**|**Rethinking Small VLM Quantization: From Component-Wise Analysis to Hardware-Aware Edge Deployment**|Unconfirmed|[2607.08029](http://arxiv.org/abs/2607.08029)|null|
+|**2026-07-08**|**Creativity from Friction: Human-AI Interaction for Exploratory Structural Design**|Unconfirmed|[2607.07521](http://arxiv.org/abs/2607.07521)|null|
 |**2026-07-08**|**HIVE: Understanding Post-Hallucination Reasoning in Vision Language Models**|Unconfirmed|[2607.07507](http://arxiv.org/abs/2607.07507)|**[link](https://github.com/hefengcs/HIVE)**|
 |**2026-07-08**|**Multi-Agent Robotic Control with Onboard Vision-Language Models**|Unconfirmed|[2607.07403](http://arxiv.org/abs/2607.07403)|null|
 |**2026-07-08**|**Heterogeneity-Adaptive Diffusion Schrodinger Bridge for PET-Guided Whole-Body MRI Translation**|Unconfirmed|[2607.07401](http://arxiv.org/abs/2607.07401)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-06**|**Foundation Models for Automatic CAD Generation**|Unconfirmed|[2607.05573](http://arxiv.org/abs/2607.05573)|null|
 |**2026-07-06**|**Harnessing Generative Image Models for Training-Free Primitive Shape Abstraction**|Unconfirmed|[2607.05568](http://arxiv.org/abs/2607.05568)|null|
 |**2026-07-06**|**Beyond Isolated Objects: Relationship-aware Open Vocabulary Scene Understanding via 3D Scene Graph Analysis**|Unconfirmed|[2607.05348](http://arxiv.org/abs/2607.05348)|**[link](https://cxavireh.github.io/relgraphov-projectpage)**|
-|**2026-07-06**|**Evaluating and Understanding Model Editing for Medical Vision Language Models**|Unconfirmed|[2607.05310](http://arxiv.org/abs/2607.05310)|**[link](https://github.com/BioMed-AI-Lab-U-Michgan/M3Bench)**|
-|**2026-07-06**|**Is the Geometry Doing the Work? An Operating-Point Audit of Hierarchy in Hyperbolic Vision-Language Models**|Unconfirmed|[2607.05268](http://arxiv.org/abs/2607.05268)|**[link](https://openreview.net/forum?id=Rj5ewBz62j)**|
-|**2026-07-06**|**SteelBench: Evaluating Vision-Language Models in Real-World Industrial Environments**|Unconfirmed|[2607.05264](http://arxiv.org/abs/2607.05264)|null|
-|**2026-07-06**|**Repurposing CLIP to Localize at Pixel Level**|Unconfirmed|[2607.05253](http://arxiv.org/abs/2607.05253)|null|
-|**2026-07-06**|**A Multimodal Reasoning Typology for Grounding Chart-Image Coherence in Science Communication**|Unconfirmed|[2607.05222](http://arxiv.org/abs/2607.05222)|null|
-|**2026-07-06**|**HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better**|Unconfirmed|[2607.04884](http://arxiv.org/abs/2607.04884)|null|
-|**2026-07-06**|**DeGenseGS: Geometrically and Semantically Decoupled Surgical Scene Understanding in 4D Gaussian Splatting**|Unconfirmed|[2607.04761](http://arxiv.org/abs/2607.04761)|null|
-|**2026-07-06**|**Solve the Missing First Step: Can VLMs Standardize Raw Heterogeneous Medical Data?**|Unconfirmed|[2607.04694](http://arxiv.org/abs/2607.04694)|null|
-|**2026-07-06**|**Does It Fail to See or Fail to Know? Attributing Errors in Vision-Language Models**|Unconfirmed|[2607.04683](http://arxiv.org/abs/2607.04683)|null|
-|**2026-07-06**|**StructuredEdit: Constraint-Aware Graphic Design Editing via Differentiable Parameter Propagation**|Unconfirmed|[2607.04612](http://arxiv.org/abs/2607.04612)|null|
-|**2026-07-06**|**RoboVista: Evaluating Vision Language Models for Diverse Robot Applications**|Unconfirmed|[2607.04610](http://arxiv.org/abs/2607.04610)|**[link](https://berkeleyautomation.github.io/robovista/)**|
-|**2026-07-06**|**TORINO: Token Reduction via Interpretable Concept Overlap in Vision-Language Models**|Unconfirmed|[2607.04593](http://arxiv.org/abs/2607.04593)|null|
-|**2026-07-06**|**QSVideo: Query-Conditioned Semantic Temporal Retrieval for Video Understanding**|Unconfirmed|[2607.04559](http://arxiv.org/abs/2607.04559)|**[link](https://github.com/human-analysis/QSVideo)**|
-|**2026-07-05**|**TrustCLIP: Learning Private Visual Features via Adversarial Reconstruction**|Unconfirmed|[2607.04484](http://arxiv.org/abs/2607.04484)|**[link](https://atnikos.github.io/trustclip/)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 37 / 129 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 37 / 130 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-38.html">38</a>
 <a href="./page-39.html">39</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-38.html" rel="next">下一页</a>
 </nav>
 

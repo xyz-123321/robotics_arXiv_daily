@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 46 / 85 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 46 / 85 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-09**|**EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation**|Unconfirmed|[2603.08541](http://arxiv.org/abs/2603.08541)|**[link](https://zhangzhiyuanzhang.github.io/equibim-website/)**|
+|**2026-03-09**|**AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models**|Unconfirmed|[2603.08519](http://arxiv.org/abs/2603.08519)|null|
+|**2026-03-09**|**Oracle-Guided Soft Shielding for Safe Move Prediction in Chess**|Unconfirmed|[2603.08506](http://arxiv.org/abs/2603.08506)|null|
+|**2026-03-09**|**3PoinTr: 3D Point Tracks for Robot Manipulation Pretraining from Casual Videos**|Unconfirmed|[2603.08485](http://arxiv.org/abs/2603.08485)|null|
+|**2026-03-09**|**LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning**|Unconfirmed|[2603.08476](http://arxiv.org/abs/2603.08476)|null|
+|**2026-03-09**|**$Δ$ VLA: Prior-Guided Vision-Language-Action Models via World Knowledge Variation**|Unconfirmed|[2603.08361](http://arxiv.org/abs/2603.08361)|**[link](https://github.com/JiuTian-VL/DeltaVLA)**|
+|**2026-03-09**|**SAIL: Test-Time Scaling for In-Context Imitation Learning with VLM**|Unconfirmed|[2603.08269](http://arxiv.org/abs/2603.08269)|null|
+|**2026-03-09**|**TRIAGE: Type-Routed Interventions via Aleatoric-Epistemic Gated Estimation in Robotic Manipulation and Adaptive Perception -- Don't Treat All Uncertainty the Same**|Unconfirmed|[2603.08128](http://arxiv.org/abs/2603.08128)|null|
+|**2026-03-09**|**Towards Human-Like Manipulation through RL-Augmented Teleoperation and Mixture-of-Dexterous-Experts VLA**|Unconfirmed|[2603.08122](http://arxiv.org/abs/2603.08122)|**[link](https://sites.google.com/view/mode-vla)**|
+|**2026-03-09**|**Adaptive Vision-Based Control of Redundant Robots with Null-Space Interaction for Human-Robot Collaboration**|Unconfirmed|[2603.08089](http://arxiv.org/abs/2603.08089)|null|
+|**2026-03-09**|**RoboRouter: Training-Free Policy Routing for Robotic Manipulation**|Unconfirmed|[2603.07892](http://arxiv.org/abs/2603.07892)|null|
+|**2026-03-08**|**ProgAgent:A Continual RL Agent with Progress-Aware Rewards**|Unconfirmed|[2603.07784](http://arxiv.org/abs/2603.07784)|null|
 |**2026-03-08**|**RoboPCA: Pose-centered Affordance Learning from Human Demonstrations for Robot Manipulation**|Unconfirmed|[2603.07691](http://arxiv.org/abs/2603.07691)|null|
 |**2026-03-08**|**DAISS: Phase-Aware Imitation Learning for Dual-Arm Robotic Ultrasound-Guided Interventions**|Unconfirmed|[2603.07663](http://arxiv.org/abs/2603.07663)|null|
 |**2026-03-08**|**GLASS: Graph and Vision-Language Assisted Semantic Shape Correspondence**|Unconfirmed|[2603.07652](http://arxiv.org/abs/2603.07652)|null|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-05**|**Data-Driven Control of a Magnetically Actuated Fish-Like Robot**|Unconfirmed|[2603.04787](http://arxiv.org/abs/2603.04787)|null|
 |**2026-03-04**|**RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies**|Unconfirmed|[2603.04639](http://arxiv.org/abs/2603.04639)|null|
 |**2026-03-04**|**ELLIPSE: Evidential Learning for Robust Waypoints and Uncertainties**|Unconfirmed|[2603.04585](http://arxiv.org/abs/2603.04585)|null|
-|**2026-03-04**|**Risk-Aware Reinforcement Learning for Mobile Manipulation**|Unconfirmed|[2603.04579](http://arxiv.org/abs/2603.04579)|null|
-|**2026-03-04**|**Latent Particle World Models: Self-supervised Object-centric Stochastic Dynamics Modeling**|Unconfirmed|[2603.04553](http://arxiv.org/abs/2603.04553)|**[link](https://taldatech.github.io/lpwm-web)**|
-|**2026-03-04**|**PTLD: Sim-to-real Privileged Tactile Latent Distillation for Dexterous Manipulation**|Unconfirmed|[2603.04531](http://arxiv.org/abs/2603.04531)|null|
-|**2026-03-04**|**Dual-Modality Multi-Stage Adversarial Safety Training: Robustifying Multimodal Web Agents Against Cross-Modal Attacks**|Unconfirmed|[2603.04364](http://arxiv.org/abs/2603.04364)|**[link](https://github.com/huajianduzhuo-code/DMAST_official)**|
-|**2026-03-04**|**ManipulationNet: An Infrastructure for Benchmarking Real-World Robot Manipulation with Physical Skill Challenges and Embodied Multimodal Reasoning**|Unconfirmed|[2603.04363](http://arxiv.org/abs/2603.04363)|null|
-|**2026-03-04**|**RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots**|Unconfirmed|[2603.04356](http://arxiv.org/abs/2603.04356)|null|
-|**2026-03-04**|**RoboLight: A Dataset with Linearly Composable Illumination for Robotic Manipulation**|Unconfirmed|[2603.04249](http://arxiv.org/abs/2603.04249)|null|
-|**2026-03-04**|**Real Eyes Realize Faster: Gaze Stability and Pupil Novelty for Efficient Egocentric Learning**|Unconfirmed|[2603.04098](http://arxiv.org/abs/2603.04098)|null|
-|**2026-03-04**|**Swimming Under Constraints: A Safe Reinforcement Learning Framework for Quadrupedal Bio-Inspired Propulsion**|Unconfirmed|[2603.04073](http://arxiv.org/abs/2603.04073)|null|
-|**2026-03-04**|**Force-Aware Residual DAgger via Trajectory Editing for Precision Insertion with Impedance Control**|Unconfirmed|[2603.04038](http://arxiv.org/abs/2603.04038)|null|
-|**2026-03-04**|**Adaptive Modular Geometric Control of Robotic Manipulators**|Unconfirmed|[2603.03965](http://arxiv.org/abs/2603.03965)|null|
-|**2026-03-04**|**Structural Action Transformer for 3D Dexterous Manipulation**|Unconfirmed|[2603.03960](http://arxiv.org/abs/2603.03960)|null|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 46 / 85 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 46 / 85 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

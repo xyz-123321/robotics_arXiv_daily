@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4232 篇 · 第 32 / 85 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 32 / 85 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-25**|**PhysReflect-VLA: Physical Feasibility and Self-Reflective Regulation for Reliable Vision-Language-Action Policies**|Unconfirmed|[2606.27146](http://arxiv.org/abs/2606.27146)|null|
+|**2026-06-25**|**PAMAE: Phase-Aware-MoE Action Experts Towards Reliable Flow-Matching Vision-Language-Action Policies**|Unconfirmed|[2606.27144](http://arxiv.org/abs/2606.27144)|null|
+|**2026-06-25**|**RelAfford6D: Relational 6D Affordance Graphs for Constraint-Driven Robotic Manipulation**|Unconfirmed|[2606.27036](http://arxiv.org/abs/2606.27036)|null|
+|**2026-06-25**|**Ordinal Neural Collapse as a Representation Prior for Visual Navigation**|Unconfirmed|[2606.26839](http://arxiv.org/abs/2606.26839)|null|
+|**2026-06-25**|**Improving Vision-Language-Action Model Fine-Tuning with Structured Stage and Keyframe Supervision**|Unconfirmed|[2606.26801](http://arxiv.org/abs/2606.26801)|null|
+|**2026-06-25**|**SSI-Policy: Learning Structured Scene Interfaces for Vision-Language Robotic Manipulation**|Unconfirmed|[2606.26800](http://arxiv.org/abs/2606.26800)|null|
+|**2026-06-24**|**WatchAct: A Benchmark for Behavior-Grounded Robot Manipulation**|Unconfirmed|[2606.26443](http://arxiv.org/abs/2606.26443)|null|
+|**2026-06-24**|**Play2Perfect: What Matters in Dexterous Play Pretraining for Precise Assembly?**|Unconfirmed|[2606.26428](http://arxiv.org/abs/2606.26428)|**[link](https://play2perfect.github.io)**|
+|**2026-06-24**|**MPC-Injection: Biasing Off-Policy Locomotion RL Toward Controller-Induced Behavior Basins**|Unconfirmed|[2606.26392](http://arxiv.org/abs/2606.26392)|null|
+|**2026-06-24**|**Scaling Nonlinear Optimization: Many Problems One GPU**|Unconfirmed|[2606.26341](http://arxiv.org/abs/2606.26341)|**[link](https://github.com/johnviljoen/jaxipm)**|
+|**2026-06-24**|**NavIsaacLab: Generating Realistic Crowd via Parallel Robot Learning for Benchmarking Human-aware Navigation**|Unconfirmed|[2606.26265](http://arxiv.org/abs/2606.26265)|null|
+|**2026-06-24**|**LiMoDE: Rethinking Lifelong Robot Manipulation from a Mixture-of-Dynamic-Experts Perspective**|Unconfirmed|[2606.26183](http://arxiv.org/abs/2606.26183)|null|
 |**2026-06-24**|**Learning Action Priors for Cross-embodiment Robot Manipulation**|Unconfirmed|[2606.26095](http://arxiv.org/abs/2606.26095)|null|
 |**2026-06-24**|**ForceBand: Learning Forceful Manipulation with sEMG**|Unconfirmed|[2606.26093](http://arxiv.org/abs/2606.26093)|null|
 |**2026-06-25**|**G2DP: Diffusion Planning with Spatio-Temporal Grid Guidance**|Unconfirmed|[2606.26017](http://arxiv.org/abs/2606.26017)|**[link](https://github.com/HangYuu/G2DP)**|
@@ -73,22 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-22**|**Temporal Logic Guidance for Action-Only Diffusion Policies with World Models**|Unconfirmed|[2606.22729](http://arxiv.org/abs/2606.22729)|null|
 |**2026-06-21**|**PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models**|Unconfirmed|[2606.22540](http://arxiv.org/abs/2606.22540)|**[link](https://inceptionwang.github.io/PolicyTrim/)**|
 |**2026-06-21**|**ARP: Enhancing Quantized Skill Abstractions via Visual Alignment and Iterative Refinement for Robotic Manipulation**|Unconfirmed|[2606.22480](http://arxiv.org/abs/2606.22480)|null|
-|**2026-06-21**|**Do Rigid-Body Simulators Dream of Soft Robots? Learning Contact-Rich Manipulation for Tendon-Driven Continuum Robots**|Unconfirmed|[2606.22397](http://arxiv.org/abs/2606.22397)|**[link](https://continuumroboticslab.github.io/opencr-mujoco/)**|
-|**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|Unconfirmed|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
-|**2026-06-21**|**FlowDPG: Deterministic Policy Gradient on Flow Matching Policies for Real-World Manipulation**|Unconfirmed|[2606.22303](http://arxiv.org/abs/2606.22303)|**[link](https://flowdpg.github.io)**|
-|**2026-06-21**|**Any-Body Guard: Universal Safeguarding for Manipulation Policies via Action Masking**|Unconfirmed|[2606.22278](http://arxiv.org/abs/2606.22278)|null|
-|**2026-06-20**|**RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations**|Unconfirmed|[2606.22142](http://arxiv.org/abs/2606.22142)|null|
-|**2026-06-20**|**DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects**|Unconfirmed|[2606.22116](http://arxiv.org/abs/2606.22116)|**[link](https://deformx.github.io/)**|
-|**2026-06-20**|**How Should a Simulation-to-Reality Transfer Budget Be Spent?**|Unconfirmed|[2606.22062](http://arxiv.org/abs/2606.22062)|**[link](https://github.com/YTomar79/sim2real_budget)**|
-|**2026-06-20**|**Provably Efficient Policy-Reward Co-Pretraining for Adversarial Imitation Learning**|Unconfirmed|[2606.22056](http://arxiv.org/abs/2606.22056)|null|
-|**2026-06-20**|**RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation**|Unconfirmed|[2606.22027](http://arxiv.org/abs/2606.22027)|null|
-|**2026-06-20**|**CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation**|Unconfirmed|[2606.21935](http://arxiv.org/abs/2606.21935)|null|
-|**2026-06-19**|**Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models**|Unconfirmed|[2606.21672](http://arxiv.org/abs/2606.21672)|**[link](https://viccccciv.github.io/glam/)**|
-|**2026-06-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Unconfirmed|[2606.21600](http://arxiv.org/abs/2606.21600)|**[link](https://vqactflow.github.io/vqactflow/)**|
 
 </div>
 
-<p class="page-summary">共 4232 篇 · 第 32 / 85 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4244 篇 · 第 32 / 85 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

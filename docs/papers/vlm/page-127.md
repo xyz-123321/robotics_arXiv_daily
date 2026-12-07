@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 127 / 129 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 127 / 130 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-126.html" rel="prev">上一页</a>
@@ -26,6 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">127</span>
 <a href="./page-128.html">128</a>
 <a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-128.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +34,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-20**|**LGD: Leveraging Generative Descriptions for Zero-Shot Referring Image Segmentation**|Unconfirmed|[2504.14467](http://arxiv.org/abs/2504.14467)|null|
+|**2025-04-20**|**Neglected Risks: The Disturbing Reality of Children's Images in Datasets and the Urgent Call for Accountability**|Unconfirmed|[2504.14446](http://arxiv.org/abs/2504.14446)|null|
+|**2025-04-19**|**Hydra: An Agentic Reasoning Approach for Enhancing Adversarial Robustness and Mitigating Hallucinations in Vision-Language Models**|Unconfirmed|[2504.14395](http://arxiv.org/abs/2504.14395)|null|
+|**2025-04-19**|**How Well Can General Vision-Language Models Learn Medicine By Watching Public Educational Videos?**|Unconfirmed|[2504.14391](http://arxiv.org/abs/2504.14391)|null|
+|**2025-04-19**|**A Multimodal Recaptioning Framework to Account for Perceptual Diversity in Multilingual Vision-Language Modeling**|Unconfirmed|[2504.14359](http://arxiv.org/abs/2504.14359)|null|
+|**2025-04-19**|**Diffusion-based Dynamic Contract for Federated AI Agent Construction in Mobile Metaverses**|Unconfirmed|[2504.14326](http://arxiv.org/abs/2504.14326)|null|
+|**2025-04-19**|**Enhancing Multimodal In-Context Learning for Image Classification through Coreset Optimization**|Unconfirmed|[2504.14200](http://arxiv.org/abs/2504.14200)|null|
+|**2025-04-19**|**Bayesian Principles Improve Prompt Learning In Vision-Language Models**|Unconfirmed|[2504.14123](http://arxiv.org/abs/2504.14123)|null|
+|**2025-04-19**|**PEFT A2Z: Parameter-Efficient Fine-Tuning Survey for Large Language and Vision Models**|Unconfirmed|[2504.14117](http://arxiv.org/abs/2504.14117)|null|
+|**2025-04-21**|**Analysing the Robustness of Vision-Language-Models to Common Corruptions**|Unconfirmed|[2504.13690](http://arxiv.org/abs/2504.13690)|null|
+|**2025-04-18**|**EyecareGPT: Boosting Comprehensive Ophthalmology Understanding with Tailored Dataset, Benchmark and Model**|Unconfirmed|[2504.13650](http://arxiv.org/abs/2504.13650)|**[link](https://github.com/dcdmllm/eyecaregpt)**|
+|**2025-04-18**|**PV-VLM: A Multimodal Vision-Language Approach Incorporating Sky Images for Intra-Hour Photovoltaic Power Forecasting**|Unconfirmed|[2504.13624](http://arxiv.org/abs/2504.13624)|null|
+|**2025-04-18**|**Chain-of-Thought Textual Reasoning for Few-shot Temporal Action Localization**|Unconfirmed|[2504.13460](http://arxiv.org/abs/2504.13460)|**[link](https://github.com/MICLAB-BUPT/VAL-VLM)**|
+|**2025-04-17**|**VLLFL: A Vision-Language Model Based Lightweight Federated Learning Framework for Smart Agriculture**|Unconfirmed|[2504.13365](http://arxiv.org/abs/2504.13365)|null|
 |**2025-04-17**|**Chain-of-Modality: Learning Manipulation Programs from Multimodal Human Videos with Vision-Language-Models**|Unconfirmed|[2504.13351](http://arxiv.org/abs/2504.13351)|null|
 |**2025-04-17**|**WildFireCan-MMD: A Multimodal dataset for Classification of User-generated Content During Wildfires in Canada**|Unconfirmed|[2504.13231](http://arxiv.org/abs/2504.13231)|null|
 |**2025-04-17**|**PerceptionLM: Open-Access Data and Models for Detailed Visual Understanding**|Unconfirmed|[2504.13180](http://arxiv.org/abs/2504.13180)|**[link](https://github.com/facebookresearch/perception_models)**|
@@ -69,24 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-14**|**SlowFastVAD: Video Anomaly Detection via Integrating Simple Detector and RAG-Enhanced Vision-Language Model**|Unconfirmed|[2504.10320](http://arxiv.org/abs/2504.10320)|null|
 |**2025-04-15**|**Breaking the Data Barrier -- Building GUI Agents Through Task Generalization**|Unconfirmed|[2504.10127](http://arxiv.org/abs/2504.10127)|**[link](https://github.com/hkust-nlp/GUIMid)**|
 |**2025-04-14**|**AGO: Adaptive Grounding for Open World 3D Occupancy Prediction**|Unconfirmed|[2504.10117](http://arxiv.org/abs/2504.10117)|**[link](https://github.com/EdwardLeeLPZ/AGO)**|
-|**2025-04-14**|**CameraBench: Benchmarking Visual Reasoning in MLLMs via Photography**|Unconfirmed|[2504.10090](http://arxiv.org/abs/2504.10090)|null|
-|**2025-04-14**|**Summarization of Multimodal Presentations with Vision-Language Models: Study of the Effect of Modalities and Structure**|Unconfirmed|[2504.10049](http://arxiv.org/abs/2504.10049)|null|
-|**2025-04-14**|**Aligning Anime Video Generation with Human Feedback**|Unconfirmed|[2504.10044](http://arxiv.org/abs/2504.10044)|**[link](https://github.com/bilibili/Index-anisora)**|
-|**2025-04-14**|**KeyMPs: One-Shot Vision-Language Guided Motion Generation by Sequencing DMPs for Occlusion-Rich Tasks**|Unconfirmed|[2504.10011](http://arxiv.org/abs/2504.10011)|null|
-|**2025-04-14**|**GenTe: Generative Real-world Terrains for General Legged Robot Locomotion Control**|Unconfirmed|[2504.09997](http://arxiv.org/abs/2504.09997)|null|
-|**2025-04-14**|**Resampling Benchmark for Efficient Comprehensive Evaluation of Large Vision-Language Models**|Unconfirmed|[2504.09979](http://arxiv.org/abs/2504.09979)|null|
-|**2025-04-14**|**Can VLMs Assess Similarity Between Graph Visualizations?**|Unconfirmed|[2504.09859](http://arxiv.org/abs/2504.09859)|null|
-|**2025-04-14**|**VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents**|Unconfirmed|[2504.09795](http://arxiv.org/abs/2504.09795)|**[link](https://vdocrag.github.io)**|
-|**2025-04-13**|**A Survey on Efficient Vision-Language Models**|Unconfirmed|[2504.09724](http://arxiv.org/abs/2504.09724)|**[link](https://github.com/MPSCUMBC/Efficient-Vision-Language-Models-A-Survey)**|
-|**2025-04-13**|**Metropolis-Hastings Captioning Game: Knowledge Fusion of Vision Language Models via Decentralized Bayesian Inference**|Unconfirmed|[2504.09620](http://arxiv.org/abs/2504.09620)|null|
-|**2025-04-13**|**DualPrompt-MedCap: A Dual-Prompt Enhanced Approach for Medical Image Captioning**|Unconfirmed|[2504.09598](http://arxiv.org/abs/2504.09598)|null|
-|**2025-04-15**|**Vision-Language Model for Object Detection and Segmentation: A Review and Evaluation**|Unconfirmed|[2504.09480](http://arxiv.org/abs/2504.09480)|**[link](https://github.com/better-chao/perceptual_abilities_evaluation)**|
-|**2025-04-13**|**Identity-Aware Vision-Language Model for Explainable Face Forgery Detection**|Unconfirmed|[2504.09439](http://arxiv.org/abs/2504.09439)|null|
-|**2025-04-13**|**BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning**|Unconfirmed|[2504.09426](http://arxiv.org/abs/2504.09426)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 127 / 129 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 127 / 130 页 · 显示 6301–6350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-126.html" rel="prev">上一页</a>
@@ -97,6 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">127</span>
 <a href="./page-128.html">128</a>
 <a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-128.html" rel="next">下一页</a>
 </nav>
 

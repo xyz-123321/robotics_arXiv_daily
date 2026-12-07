@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 932 篇 · 第 18 / 19 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 18 / 19 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -32,6 +32,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-01**|**Humanoid World Models: Open World Foundation Models for Humanoid Robotics**|Unconfirmed|[2506.01182](http://arxiv.org/abs/2506.01182)|null|
+|**2025-06-01**|**iRonCub 3: The Jet-Powered Flying Humanoid Robot**|Unconfirmed|[2506.01125](http://arxiv.org/abs/2506.01125)|null|
+|**2025-05-30**|**Learning Aerodynamics for the Control of Flying Humanoid Robots**|Unconfirmed|[2506.00305](http://arxiv.org/abs/2506.00305)|null|
+|**2025-05-30**|**Interactive Imitation Learning for Dexterous Robotic Manipulation: Challenges and Perspectives -- A Survey**|Unconfirmed|[2506.00098](http://arxiv.org/abs/2506.00098)|null|
+|**2025-06-05**|**SignBot: Learning Human-to-Humanoid Sign Language Interaction**|Unconfirmed|[2505.24266](http://arxiv.org/abs/2505.24266)|null|
+|**2025-05-30**|**Humanoid Loco-Manipulations Pattern Generation and Stabilization Control**|Unconfirmed|[2505.24116](http://arxiv.org/abs/2505.24116)|null|
+|**2025-05-29**|**Humanoid Loco-manipulation Planning based on Graph Search and Reachability Maps**|Unconfirmed|[2505.23505](http://arxiv.org/abs/2505.23505)|null|
+|**2025-05-29**|**Centroidal Trajectory Generation and Stabilization based on Preview Control for Humanoid Multi-contact Motion**|Unconfirmed|[2505.23499](http://arxiv.org/abs/2505.23499)|**[link](https://github.com/isri-aist/MultiContactController)**|
 |**2025-06-01**|**FastTD3: Simple, Fast, and Capable Reinforcement Learning for Humanoid Control**|Unconfirmed|[2505.22642](http://arxiv.org/abs/2505.22642)|**[link](https://younggyo.me/fast_td3)**|
 |**2025-05-27**|**Learning Unified Force and Position Control for Legged Loco-Manipulation**|Unconfirmed|[2505.20829](http://arxiv.org/abs/2505.20829)|**[link](https://unified-force.github.io/)**|
 |**2025-05-27**|**Gait-Conditioned Reinforcement Learning with Multi-Phase Curriculum for Humanoid Locomotion**|Unconfirmed|[2505.20619](http://arxiv.org/abs/2505.20619)|null|
@@ -74,18 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-14**|**PreCi: Pretraining and Continual Improvement of Humanoid Locomotion via Model-Assumption-Based Regularization**|Unconfirmed|[2504.09833](http://arxiv.org/abs/2504.09833)|null|
 |**2025-04-13**|**Embodied Chain of Action Reasoning with Multi-Modal Foundation Model for Humanoid Loco-manipulation**|Unconfirmed|[2504.09532](http://arxiv.org/abs/2504.09532)|**[link](https://humanoid-coa.github.io/)**|
 |**2025-04-11**|**Spectral Normalization for Lipschitz-Constrained Policies on Learning Humanoid Locomotion**|Unconfirmed|[2504.08246](http://arxiv.org/abs/2504.08246)|null|
-|**2025-04-07**|**MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond**|Unconfirmed|[2504.05046](http://arxiv.org/abs/2504.05046)|null|
-|**2025-04-07**|**A High-Force Gripper with Embedded Multimodal Sensing for Powerful and Perception Driven Grasping**|Unconfirmed|[2504.04970](http://arxiv.org/abs/2504.04970)|null|
-|**2025-04-06**|**Public speech recognition transcripts as a configuring parameter**|Unconfirmed|[2504.04488](http://arxiv.org/abs/2504.04488)|null|
-|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
-|**2025-04-01**|**Extended Hybrid Zero Dynamics for Bipedal Walking of the Knee-less Robot SLIDER**|Unconfirmed|[2504.01165](http://arxiv.org/abs/2504.01165)|null|
-|**2025-04-11**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
-|**2025-03-30**|**Exploring GPT-4 for Robotic Agent Strategy with Real-Time State Feedback and a Reactive Behaviour Framework**|Unconfirmed|[2503.23601](http://arxiv.org/abs/2503.23601)|null|
-|**2025-03-28**|**Control of Humanoid Robots with Parallel Mechanisms using Kinematic Actuation Models**|Unconfirmed|[2503.22459](http://arxiv.org/abs/2503.22459)|null|
 
 </div>
 
-<p class="page-summary">共 932 篇 · 第 18 / 19 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 940 篇 · 第 18 / 19 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

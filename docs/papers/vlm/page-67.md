@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 67 / 129 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 67 / 130 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-68.html">68</a>
 <a href="./page-69.html">69</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-68.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-03**|**VLMFusionOcc3D: VLM Assisted Multi-Modal 3D Semantic Occupancy Prediction**|Unconfirmed|[2603.02609](http://arxiv.org/abs/2603.02609)|null|
+|**2026-03-03**|**CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment**|Unconfirmed|[2603.02557](http://arxiv.org/abs/2603.02557)|**[link](https://github.com/greatest-gourmet/CAPT)**|
+|**2026-03-03**|**Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs**|Unconfirmed|[2603.02556](http://arxiv.org/abs/2603.02556)|**[link](https://github.com/zhiyupan42/VC-STaR)**|
+|**2026-03-03**|**Give me scissors: Collision-Free Dual-Arm Surgical Assistive Robot for Instrument Delivery**|Unconfirmed|[2603.02553](http://arxiv.org/abs/2603.02553)|null|
+|**2026-03-03**|**Agentic Mixed-Source Multi-Modal Misinformation Detection with Adaptive Test-Time Scaling**|Unconfirmed|[2603.02519](http://arxiv.org/abs/2603.02519)|null|
+|**2026-03-02**|**Video TokenCom: Textual Intent-Guided Multi-Rate Video Token Communications with UEP-Based Adaptive Source-Channel Coding**|Unconfirmed|[2603.02470](http://arxiv.org/abs/2603.02470)|null|
+|**2026-03-02**|**ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering**|Unconfirmed|[2603.02438](http://arxiv.org/abs/2603.02438)|null|
+|**2026-03-02**|**OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens**|Unconfirmed|[2603.02138](http://arxiv.org/abs/2603.02138)|**[link](https://openvglab.github.io/OmniLottie/)**|
+|**2026-03-02**|**Recursive Think-Answer Process for LLMs and VLMs**|Unconfirmed|[2603.02099](http://arxiv.org/abs/2603.02099)|**[link](https://litcoderr.github.io/rtap_page/)**|
+|**2026-03-02**|**Learning to Read Where to Look: Disease-Aware Vision-Language Pretraining for 3D CT**|Unconfirmed|[2603.02026](http://arxiv.org/abs/2603.02026)|null|
+|**2026-03-02**|**Semantic Similarity is a Spurious Measure of Comic Understanding: Lessons Learned from Hallucinations in a Benchmarking Experiment**|Unconfirmed|[2603.01950](http://arxiv.org/abs/2603.01950)|null|
+|**2026-03-02**|**FireRed-OCR Technical Report**|Unconfirmed|[2603.01840](http://arxiv.org/abs/2603.01840)|null|
+|**2026-03-02**|**SSMG-Nav: Enhancing Lifelong Object Navigation with Semantic Skeleton Memory Graph**|Unconfirmed|[2603.01813](http://arxiv.org/abs/2603.01813)|null|
+|**2026-03-02**|**Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning**|Unconfirmed|[2603.01696](http://arxiv.org/abs/2603.01696)|null|
 |**2026-03-02**|**MVR: Multi-view Video Reward Shaping for Reinforcement Learning**|Unconfirmed|[2603.01694](http://arxiv.org/abs/2603.01694)|null|
 |**2026-03-02**|**Learning Structured Reasoning via Tractable Trajectory Control**|Unconfirmed|[2603.01641](http://arxiv.org/abs/2603.01641)|null|
 |**2026-03-02**|**Measuring What VLMs Don't Say: Validation Metrics Hide Clinical Terminology Erasure in Radiology Report Generation**|Unconfirmed|[2603.01625](http://arxiv.org/abs/2603.01625)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-26**|**Cytoarchitecture in Words: Weakly Supervised Vision-Language Modeling for Human Brain Microscopy**|Unconfirmed|[2602.23088](http://arxiv.org/abs/2602.23088)|null|
 |**2026-02-26**|**SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling**|Unconfirmed|[2602.23013](http://arxiv.org/abs/2602.23013)|**[link](https://github.com/CLendering/SubspaceAD)**|
 |**2026-02-26**|**Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models**|Unconfirmed|[2602.22918](http://arxiv.org/abs/2602.22918)|null|
-|**2026-02-26**|**TrajTok: Learning Trajectory Tokens enables better Video Understanding**|Unconfirmed|[2602.22779](http://arxiv.org/abs/2602.22779)|null|
-|**2026-02-26**|**HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models**|Unconfirmed|[2602.22727](http://arxiv.org/abs/2602.22727)|null|
-|**2026-02-26**|**SoPE: Spherical Coordinate-Based Positional Embedding for Enhancing Spatial Perception of 3D LVLMs**|Unconfirmed|[2602.22716](http://arxiv.org/abs/2602.22716)|null|
-|**2026-02-26**|**Enhancing Geometric Perception in VLMs via Translator-Guided Reinforcement Learning**|Unconfirmed|[2602.22703](http://arxiv.org/abs/2602.22703)|**[link](https://github.com/Longin-Yu/GeoPerceive)**|
-|**2026-02-26**|**No Caption, No Problem: Caption-Free Membership Inference via Model-Fitted Embeddings**|Unconfirmed|[2602.22689](http://arxiv.org/abs/2602.22689)|null|
-|**2026-02-26**|**SUPERGLASSES: Benchmarking Vision Language Models as Intelligent Agents for AI Smart Glasses**|Unconfirmed|[2602.22683](http://arxiv.org/abs/2602.22683)|null|
-|**2026-02-26**|**ViCLIP-OT: The First Foundation Vision-Language Model for Vietnamese Image-Text Retrieval with Optimal Transport**|Unconfirmed|[2602.22678](http://arxiv.org/abs/2602.22678)|null|
-|**2026-02-25**|**When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering**|Unconfirmed|[2602.22474](http://arxiv.org/abs/2602.22474)|null|
-|**2026-02-25**|**Beyond Dominant Patches: Spatial Credit Redistribution For Grounded Vision-Language Models**|Unconfirmed|[2602.22469](http://arxiv.org/abs/2602.22469)|null|
-|**2026-02-25**|**MammoWise: Multi-Model Local RAG Pipeline for Mammography Report Generation**|Unconfirmed|[2602.22462](http://arxiv.org/abs/2602.22462)|null|
-|**2026-02-25**|**CLIP Is Shortsighted: Paying Attention Beyond the First Sentence**|Unconfirmed|[2602.22419](http://arxiv.org/abs/2602.22419)|null|
-|**2026-02-25**|**NoLan: Mitigating Object Hallucinations in Large Vision-Language Models via Dynamic Suppression of Language Priors**|Unconfirmed|[2602.22144](http://arxiv.org/abs/2602.22144)|**[link](https://github.com/lingfengren/NoLan)**|
-|**2026-02-25**|**GeoDiv: Framework For Measuring Geographical Diversity In Text-To-Image Models**|Unconfirmed|[2602.22120](http://arxiv.org/abs/2602.22120)|null|
-|**2026-02-25**|**Brain3D: Brain Report Automation via Inflated Vision Transformers in 3D**|Unconfirmed|[2602.22098](http://arxiv.org/abs/2602.22098)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 67 / 129 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 67 / 130 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-68.html">68</a>
 <a href="./page-69.html">69</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-68.html" rel="next">下一页</a>
 </nav>
 

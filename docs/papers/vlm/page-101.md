@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 101 / 129 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-102.html">102</a>
 <a href="./page-103.html">103</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-102.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-23**|**Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation**|Unconfirmed|[2509.19524](http://arxiv.org/abs/2509.19524)|null|
+|**2025-09-23**|**DRISHTIKON: A Multimodal Multilingual Benchmark for Testing Language Models' Understanding on Indian Culture**|Unconfirmed|[2509.19274](http://arxiv.org/abs/2509.19274)|null|
+|**2025-09-23**|**Long Story Short: Disentangling Compositionality and Long-Caption Understanding in VLMs**|Unconfirmed|[2509.19207](http://arxiv.org/abs/2509.19207)|null|
+|**2025-09-23**|**Vision-Free Retrieval: Rethinking Multimodal Search with Textual Scene Descriptions**|Unconfirmed|[2509.19203](http://arxiv.org/abs/2509.19203)|**[link](https://github.com/IoannaNti/LexiCLIP)**|
+|**2025-09-23**|**Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models**|Unconfirmed|[2509.19191](http://arxiv.org/abs/2509.19191)|null|
+|**2025-09-23**|**FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation**|Unconfirmed|[2509.19102](http://arxiv.org/abs/2509.19102)|**[link](https://sites.google.com/view/funcanon)**|
+|**2025-09-23**|**ColorBlindnessEval: Can Vision-Language Models Pass Color Blindness Tests?**|Unconfirmed|[2509.19070](http://arxiv.org/abs/2509.19070)|null|
+|**2025-09-23**|**Pure Vision Language Action (VLA) Models: A Comprehensive Survey**|Unconfirmed|[2509.19012](http://arxiv.org/abs/2509.19012)|null|
+|**2025-09-23**|**Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards**|Unconfirmed|[2509.19003](http://arxiv.org/abs/2509.19003)|**[link](https://github.com/baaivision/CoS)**|
+|**2025-09-23**|**No Labels Needed: Zero-Shot Image Classification with Collaborative Self-Learning**|Unconfirmed|[2509.18938](http://arxiv.org/abs/2509.18938)|null|
+|**2025-09-23**|**How Far are VLMs from Visual Spatial Intelligence? A Benchmark-Driven Perspective**|Unconfirmed|[2509.18905](http://arxiv.org/abs/2509.18905)|null|
+|**2025-09-23**|**Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography**|Unconfirmed|[2509.18839](http://arxiv.org/abs/2509.18839)|null|
+|**2025-09-23**|**Bi-VLM: Pushing Ultra-Low Precision Post-Training Quantization Boundaries in Vision-Language Models**|Unconfirmed|[2509.18763](http://arxiv.org/abs/2509.18763)|null|
+|**2025-09-23**|**Knowledge Transfer from Interaction Learning**|Unconfirmed|[2509.18733](http://arxiv.org/abs/2509.18733)|null|
 |**2025-09-23**|**What Makes You Unique? Attribute Prompt Composition for Object Re-Identification**|Unconfirmed|[2509.18715](http://arxiv.org/abs/2509.18715)|**[link](https://github.com/AWangYQ/APC)**|
 |**2025-09-23**|**RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images**|Unconfirmed|[2509.18711](http://arxiv.org/abs/2509.18711)|null|
 |**2025-09-23**|**NaviSense: A Multimodal Assistive Mobile application for Object Retrieval by Persons with Visual Impairment**|Unconfirmed|[2509.18672](http://arxiv.org/abs/2509.18672)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-19**|**Training-Free Pyramid Token Pruning for Efficient Large Vision-Language Models via Region, Token, and Instruction-Guided Importance**|Unconfirmed|[2509.15704](http://arxiv.org/abs/2509.15704)|null|
 |**2025-09-19**|**ORIC: Benchmarking Object Recognition in Incongruous Context for Large Vision-Language Models**|Unconfirmed|[2509.15695](http://arxiv.org/abs/2509.15695)|**[link](https://github.com/ZhaoyangLi-1/ORIC)**|
 |**2025-09-19**|**SightSound-R1: Cross-Modal Reasoning Distillation from Vision to Audio Language Models**|Unconfirmed|[2509.15661](http://arxiv.org/abs/2509.15661)|null|
-|**2025-09-19**|**PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models**|Unconfirmed|[2509.15607](http://arxiv.org/abs/2509.15607)|null|
-|**2025-09-18**|**SmolRGPT: Efficient Spatial Reasoning for Warehouse Environments with 600M Parameters**|Unconfirmed|[2509.15490](http://arxiv.org/abs/2509.15490)|**[link](https://github.com/abtraore/SmolRGPT)**|
-|**2025-09-18**|**Comparing Computational Pathology Foundation Models using Representational Similarity Analysis**|Unconfirmed|[2509.15482](http://arxiv.org/abs/2509.15482)|null|
-|**2025-09-18**|**ORCA: Agentic Reasoning For Hallucination and Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2509.15435](http://arxiv.org/abs/2509.15435)|null|
-|**2025-09-18**|**SERVAL: Surprisingly Effective Zero-Shot Visual Document Retrieval Powered by Large Vision and Language Models**|Unconfirmed|[2509.15432](http://arxiv.org/abs/2509.15432)|null|
-|**2025-09-18**|**CoDoL: Conditional Domain Prompt Learning for Out-of-Distribution Generalization**|Unconfirmed|[2509.15330](http://arxiv.org/abs/2509.15330)|null|
-|**2025-09-18**|**Calibration-Aware Prompt Learning for Medical Vision-Language Models**|Unconfirmed|[2509.15226](http://arxiv.org/abs/2509.15226)|**[link](https://github.com/iabh1shekbasu/CalibPrompt)**|
-|**2025-09-19**|**ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data**|Unconfirmed|[2509.15221](http://arxiv.org/abs/2509.15221)|**[link](https://github.com/OpenGVLab/ScaleCUA)**|
-|**2025-09-18**|**What's the Best Way to Retrieve Slides? A Comparative Study of Multimodal, Caption-Based, and Hybrid Retrieval Techniques**|Unconfirmed|[2509.15211](http://arxiv.org/abs/2509.15211)|null|
-|**2025-09-18**|**MedFact-R1: Towards Factual Medical Reasoning via Pseudo-Label Augmentation**|Unconfirmed|[2509.15154](http://arxiv.org/abs/2509.15154)|**[link](https://github.com/Garfieldgengliang/MEDFACT-R1)**|
-|**2025-09-18**|**Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models**|Unconfirmed|[2509.15076](http://arxiv.org/abs/2509.15076)|null|
-|**2025-09-18**|**QuizRank: Picking Images by Quizzing VLMs**|Unconfirmed|[2509.15059](http://arxiv.org/abs/2509.15059)|null|
-|**2025-09-18**|**PRISM: Product Retrieval In Shopping Carts using Hybrid Matching**|Unconfirmed|[2509.14985](http://arxiv.org/abs/2509.14985)|null|
-|**2025-09-18**|**EchoVLM: Dynamic Mixture-of-Experts Vision-Language Model for Universal Ultrasound Intelligence**|Unconfirmed|[2509.14977](http://arxiv.org/abs/2509.14977)|**[link](https://github.com/Asunatan/EchoVLM)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 101 / 129 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-102.html">102</a>
 <a href="./page-103.html">103</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-102.html" rel="next">下一页</a>
 </nav>
 

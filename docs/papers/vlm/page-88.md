@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 88 / 129 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 88 / 130 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-89.html">89</a>
 <a href="./page-90.html">90</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-89.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
+|**2025-11-25**|**LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight**|Unconfirmed|[2511.20648](http://arxiv.org/abs/2511.20648)|**[link](https://nvlabs.github.io/LocateAnything3D/)**|
+|**2025-11-25**|**Vision-Language Memory for Spatial Reasoning**|Unconfirmed|[2511.20644](http://arxiv.org/abs/2511.20644)|null|
+|**2025-11-25**|**Concept-Aware Batch Sampling Improves Language-Image Pretraining**|Unconfirmed|[2511.20643](http://arxiv.org/abs/2511.20643)|null|
+|**2025-11-25**|**Unleashing the Power of Vision-Language Models for Long-Tailed Multi-Label Visual Recognition**|Unconfirmed|[2511.20641](http://arxiv.org/abs/2511.20641)|null|
+|**2025-11-25**|**Reinforcing Action Policies by Prophesying**|Unconfirmed|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
+|**2025-11-25**|**MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models**|Unconfirmed|[2511.20629](http://arxiv.org/abs/2511.20629)|**[link](https://github.com/SHI-Labs/MapReduce-LoRA)**|
+|**2025-11-25**|**Fighting AI with AI: Leveraging Foundation Models for Assuring AI-Enabled Safety-Critical Systems**|Unconfirmed|[2511.20627](http://arxiv.org/abs/2511.20627)|null|
+|**2025-11-25**|**Does Understanding Inform Generation in Unified Multimodal Models? From Analysis to Path Forward**|Unconfirmed|[2511.20561](http://arxiv.org/abs/2511.20561)|null|
+|**2025-11-25**|**Beyond Generation: Multi-Hop Reasoning for Factual Accuracy in Vision-Language Models**|Unconfirmed|[2511.20531](http://arxiv.org/abs/2511.20531)|null|
+|**2025-11-25**|**Adam Simplified: Bias Correction Simplified**|Unconfirmed|[2511.20516](http://arxiv.org/abs/2511.20516)|null|
+|**2025-11-25**|**DesignPref: Capturing Personal Preferences in Visual Design Generation**|Unconfirmed|[2511.20513](http://arxiv.org/abs/2511.20513)|null|
+|**2025-11-25**|**NVIDIA Nemotron Parse 1.1**|Unconfirmed|[2511.20478](http://arxiv.org/abs/2511.20478)|null|
+|**2025-11-25**|**Object-Centric Vision Token Pruning for Vision Language Models**|Unconfirmed|[2511.20439](http://arxiv.org/abs/2511.20439)|**[link](https://github.com/GarryLarry010131/OC-VTP)**|
 |**2025-11-25**|**VibraVerse: A Large-Scale Geometry-Acoustics Alignment Dataset for Physically-Consistent Multimodal Learning**|Unconfirmed|[2511.20422](http://arxiv.org/abs/2511.20422)|null|
 |**2025-11-25**|**NNGPT: Rethinking AutoML with Large Language Models**|Unconfirmed|[2511.20333](http://arxiv.org/abs/2511.20333)|null|
 |**2025-11-25**|**Bootstrapping Physics-Grounded Video Generation through VLM-Guided Iterative Self-Refinement**|Unconfirmed|[2511.20280](http://arxiv.org/abs/2511.20280)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-21**|**IndustryNav: Exploring Spatial Reasoning of Embodied Agents in Dynamic Industrial Navigation**|Unconfirmed|[2511.17384](http://arxiv.org/abs/2511.17384)|null|
 |**2025-11-21**|**METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model**|Unconfirmed|[2511.17366](http://arxiv.org/abs/2511.17366)|null|
 |**2025-11-21**|**UAM: A Unified Attention-Mamba Backbone of Multimodal Framework for Tumor Cell Classification**|Unconfirmed|[2511.17355](http://arxiv.org/abs/2511.17355)|null|
-|**2025-11-21**|**Agentic Program Verification**|Unconfirmed|[2511.17330](http://arxiv.org/abs/2511.17330)|null|
-|**2025-11-21**|**SpatialGeo:Boosting Spatial Reasoning in Multimodal LLMs via Geometry-Semantics Fusion**|Unconfirmed|[2511.17308](http://arxiv.org/abs/2511.17308)|null|
-|**2025-11-21**|**MolSight: Optical Chemical Structure Recognition with SMILES Pretraining, Multi-Granularity Learning and Reinforcement Learning**|Unconfirmed|[2511.17300](http://arxiv.org/abs/2511.17300)|null|
-|**2025-11-21**|**Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation**|Unconfirmed|[2511.17282](http://arxiv.org/abs/2511.17282)|null|
-|**2025-11-21**|**A Little More Like This: Text-to-Image Retrieval with Vision-Language Models Using Relevance Feedback**|Unconfirmed|[2511.17255](http://arxiv.org/abs/2511.17255)|null|
-|**2025-11-21**|**Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats**|Unconfirmed|[2511.17254](http://arxiv.org/abs/2511.17254)|**[link](https://github.com/SooLab/AllPath)**|
-|**2025-11-21**|**Lost in Translation and Noise: A Deep Dive into the Failure Modes of VLMs on Real-World Tables**|Unconfirmed|[2511.17238](http://arxiv.org/abs/2511.17238)|**[link](https://github.com/anshulsc/MirageTVQA)**|
-|**2025-11-21**|**Scaling Self-Supervised and Cross-Modal Pretraining for Volumetric CT Transformers**|Unconfirmed|[2511.17209](http://arxiv.org/abs/2511.17209)|null|
-|**2025-11-21**|**VLA-4D: Embedding 4D Awareness into Vision-Language-Action Models for SpatioTemporally Coherent Robotic Manipulation**|Unconfirmed|[2511.17199](http://arxiv.org/abs/2511.17199)|null|
-|**2025-11-21**|**Device-Guided Music Transfer**|Unconfirmed|[2511.17136](http://arxiv.org/abs/2511.17136)|null|
-|**2025-11-20**|**Learning to Think Fast and Slow for Visual Language Models**|Unconfirmed|[2511.16670](http://arxiv.org/abs/2511.16670)|null|
-|**2025-11-20**|**Video-as-Answer: Predict and Generate Next Video Event with Joint-GRPO**|Unconfirmed|[2511.16669](http://arxiv.org/abs/2511.16669)|**[link](https://video-as-answer.github.io/)**|
-|**2025-11-20**|**Cognitive Foundations for Reasoning and Their Manifestation in LLMs**|Unconfirmed|[2511.16660](http://arxiv.org/abs/2511.16660)|null|
-|**2025-11-20**|**InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy**|Unconfirmed|[2511.16651](http://arxiv.org/abs/2511.16651)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 88 / 129 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 88 / 130 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-89.html">89</a>
 <a href="./page-90.html">90</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-89.html" rel="next">下一页</a>
 </nav>
 

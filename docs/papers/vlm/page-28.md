@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 28 / 130 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-29.html">29</a>
 <a href="./page-30.html">30</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-29.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-17**|**Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models**|Unconfirmed|[2608.16805](http://arxiv.org/abs/2608.16805)|null|
+|**2026-08-17**|**Neurosymbolic Embodied Agents**|Unconfirmed|[2608.16794](http://arxiv.org/abs/2608.16794)|null|
+|**2026-08-17**|**TransAnyText: Translating Arbitrary Text in E-commerce Images via Structured Visual Generation**|Unconfirmed|[2608.16284](http://arxiv.org/abs/2608.16284)|null|
+|**2026-08-17**|**Seeing Before Answering: Training-Free Visual Layer Profiling for Vision-Language Models**|Unconfirmed|[2608.16263](http://arxiv.org/abs/2608.16263)|null|
+|**2026-08-17**|**AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts**|Unconfirmed|[2608.16188](http://arxiv.org/abs/2608.16188)|null|
+|**2026-08-17**|**SafeGesture: Evaluating Fine-Grained Hand Gesture Understanding in Vision-Language Models through Scenario-Conditioned Safety Interpretation**|Unconfirmed|[2608.16081](http://arxiv.org/abs/2608.16081)|**[link](https://github.com/The-Responsible-AI-Initiative/SafeGesture)**|
+|**2026-08-16**|**SEER: Long-Context Reasoning via Selective Visual-Text Compression**|Unconfirmed|[2608.15962](http://arxiv.org/abs/2608.15962)|**[link](https://github.com/jiaweixu98/SEER)**|
+|**2026-08-16**|**Conjunctive Poisoning in AI Supply-Chain Applications**|Unconfirmed|[2608.15913](http://arxiv.org/abs/2608.15913)|**[link](https://github.com/N-H-Arif/llm_temp)**|
+|**2026-08-16**|**ConceptFormer: Learning Adaptive Latent Concepts for Query-Document Alignment in Visual Document Retrieval**|Unconfirmed|[2608.15698](http://arxiv.org/abs/2608.15698)|**[link](https://github.com/Neuir/ConceptFormer)**|
+|**2026-08-16**|**AlloEgo-VLM: Disambiguating Allocentric and Egocentric Reference Frames in Vision-Language Models**|Unconfirmed|[2608.15605](http://arxiv.org/abs/2608.15605)|**[link](https://github.com/CKL9001/AlloEgo-VLM)**|
+|**2026-08-16**|**From Generalist to Specialist: A Context-Fusion Framework for Endoscopic Polyp Reporting with a Frozen VLM**|Unconfirmed|[2608.15580](http://arxiv.org/abs/2608.15580)|null|
+|**2026-08-16**|**Catching Hallucinated Citations in Video-LLM Question Answering: A Self-Verification Pipeline and Verifier Ablation Study**|Unconfirmed|[2608.15574](http://arxiv.org/abs/2608.15574)|**[link](https://github.com/yogesh-iitj/grounded-video-qa)**|
+|**2026-08-16**|**CrossView: Can Vision-Language Models Reason Across Cameras?**|Unconfirmed|[2608.15539](http://arxiv.org/abs/2608.15539)|null|
+|**2026-08-16**|**UniFed-VLM: Federated Instruction Tuning for Vision-Language Models with Multiple Heterogeneity**|Unconfirmed|[2608.15516](http://arxiv.org/abs/2608.15516)|**[link](https://github.com/wangpengyu2004/UniFed-VLM)**|
 |**2026-08-15**|**NumerosityVLM: A Cognitively Inspired Benchmark for Interpreting Numerosity Representations in Vision-Language Models**|Unconfirmed|[2608.15425](http://arxiv.org/abs/2608.15425)|**[link](https://github.com/fuy3/NumerosityVLM-Benchmark)**|
 |**2026-08-15**|**FloodReasonBench: Benchmarking VLM Reasoning Segmentation for Embodied Flood Response at the Edge**|Unconfirmed|[2608.15410](http://arxiv.org/abs/2608.15410)|null|
 |**2026-08-15**|**SA-GEM: Scale-Adaptive and Geospatial Evidence-Modulated Token Pruning for Efficient Remote Sensing Large Vision-Language Models**|Unconfirmed|[2608.15075](http://arxiv.org/abs/2608.15075)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-12**|**Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models**|Unconfirmed|[2608.11907](http://arxiv.org/abs/2608.11907)|null|
 |**2026-08-12**|**LookBack: Where and How to Score LVLM Responses via Visual Reference Usage**|Unconfirmed|[2608.11847](http://arxiv.org/abs/2608.11847)|**[link](https://github.com/bscho333/LookBack)**|
 |**2026-08-12**|**How China-Origin Vision-Language Models Move from Refusal to Reframing in State Alignment**|Unconfirmed|[2608.11816](http://arxiv.org/abs/2608.11816)|null|
-|**2026-08-12**|**HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting**|Unconfirmed|[2608.11692](http://arxiv.org/abs/2608.11692)|null|
-|**2026-08-12**|**Learning from Multimodal Pseudo-Labels for Robust Open-Vocabulary Instance and Panoptic Segmentation**|Unconfirmed|[2608.11681](http://arxiv.org/abs/2608.11681)|null|
-|**2026-08-12**|**Low-Interaction-Rank Learning: Unifying Multiplicative Dual-Encoder Heads**|Unconfirmed|[2608.11661](http://arxiv.org/abs/2608.11661)|**[link](https://github.com/RS2002/Mul-Net)**|
-|**2026-08-12**|**CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications**|Unconfirmed|[2608.11588](http://arxiv.org/abs/2608.11588)|null|
-|**2026-08-12**|**CT- $Δ$ Bench: A Benchmark for Longitudinal 3D Medical Imaging Difference Reporting with Vision-Language Models**|Unconfirmed|[2608.11534](http://arxiv.org/abs/2608.11534)|null|
-|**2026-08-11**|**Test-Time Hallucination Control in Large Vision-Language Models**|Unconfirmed|[2608.11474](http://arxiv.org/abs/2608.11474)|**[link](https://github.com/Mehran-TAM/TTH)**|
-|**2026-08-11**|**VLMs Win a Systematic Evaluation of Underwater Image Reconstruction**|Unconfirmed|[2608.11425](http://arxiv.org/abs/2608.11425)|null|
-|**2026-08-11**|**Click2Poly: A VLM for vector mapping buildings and walls**|Unconfirmed|[2608.11424](http://arxiv.org/abs/2608.11424)|null|
-|**2026-08-11**|**Qwen-MusicAVQA-7B: A Multimodal Model for Music Audio-Visual QA**|Unconfirmed|[2608.11329](http://arxiv.org/abs/2608.11329)|**[link](https://github.com/MKDehdashti/Qwen2-vl-audio)**|
-|**2026-08-12**|**CausalSplat: Towards Comprehensive Hierarchical Reasoning in 3D Gaussian Splatting**|Unconfirmed|[2608.11150](http://arxiv.org/abs/2608.11150)|null|
-|**2026-08-11**|**CapProbe: Evaluating Detailed Image Captions via Full-Scene Dense Question Answering**|Unconfirmed|[2608.11074](http://arxiv.org/abs/2608.11074)|null|
-|**2026-08-11**|**When Visual Signals Mislead: A Mechanistic Study of Attribute Hallucination in Vision-Language Models**|Unconfirmed|[2608.11024](http://arxiv.org/abs/2608.11024)|null|
-|**2026-08-11**|**ThinkAfford: Affordance-Centric Reasoning for Fine-Grained 3D Grounding in Cluttered Scenes**|Unconfirmed|[2608.10981](http://arxiv.org/abs/2608.10981)|null|
-|**2026-08-11**|**Once Poisoned, Arbitrarily Controlled: A Programmable Backdoor in VLMs**|Unconfirmed|[2608.10959](http://arxiv.org/abs/2608.10959)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 28 / 129 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 28 / 130 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-29.html">29</a>
 <a href="./page-30.html">30</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-29.html" rel="next">下一页</a>
 </nav>
 

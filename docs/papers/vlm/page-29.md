@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 29 / 130 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-12**|**HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting**|Unconfirmed|[2608.11692](http://arxiv.org/abs/2608.11692)|null|
+|**2026-08-12**|**Learning from Multimodal Pseudo-Labels for Robust Open-Vocabulary Instance and Panoptic Segmentation**|Unconfirmed|[2608.11681](http://arxiv.org/abs/2608.11681)|null|
+|**2026-08-12**|**Low-Interaction-Rank Learning: Unifying Multiplicative Dual-Encoder Heads**|Unconfirmed|[2608.11661](http://arxiv.org/abs/2608.11661)|**[link](https://github.com/RS2002/Mul-Net)**|
+|**2026-08-12**|**CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications**|Unconfirmed|[2608.11588](http://arxiv.org/abs/2608.11588)|null|
+|**2026-08-12**|**CT- $Δ$ Bench: A Benchmark for Longitudinal 3D Medical Imaging Difference Reporting with Vision-Language Models**|Unconfirmed|[2608.11534](http://arxiv.org/abs/2608.11534)|null|
+|**2026-08-11**|**Test-Time Hallucination Control in Large Vision-Language Models**|Unconfirmed|[2608.11474](http://arxiv.org/abs/2608.11474)|**[link](https://github.com/Mehran-TAM/TTH)**|
+|**2026-08-11**|**VLMs Win a Systematic Evaluation of Underwater Image Reconstruction**|Unconfirmed|[2608.11425](http://arxiv.org/abs/2608.11425)|null|
+|**2026-08-11**|**Click2Poly: A VLM for vector mapping buildings and walls**|Unconfirmed|[2608.11424](http://arxiv.org/abs/2608.11424)|null|
+|**2026-08-11**|**Qwen-MusicAVQA-7B: A Multimodal Model for Music Audio-Visual QA**|Unconfirmed|[2608.11329](http://arxiv.org/abs/2608.11329)|**[link](https://github.com/MKDehdashti/Qwen2-vl-audio)**|
+|**2026-08-12**|**CausalSplat: Towards Comprehensive Hierarchical Reasoning in 3D Gaussian Splatting**|Unconfirmed|[2608.11150](http://arxiv.org/abs/2608.11150)|null|
+|**2026-08-11**|**CapProbe: Evaluating Detailed Image Captions via Full-Scene Dense Question Answering**|Unconfirmed|[2608.11074](http://arxiv.org/abs/2608.11074)|null|
+|**2026-08-11**|**When Visual Signals Mislead: A Mechanistic Study of Attribute Hallucination in Vision-Language Models**|Unconfirmed|[2608.11024](http://arxiv.org/abs/2608.11024)|null|
+|**2026-08-11**|**ThinkAfford: Affordance-Centric Reasoning for Fine-Grained 3D Grounding in Cluttered Scenes**|Unconfirmed|[2608.10981](http://arxiv.org/abs/2608.10981)|null|
+|**2026-08-11**|**Once Poisoned, Arbitrarily Controlled: A Programmable Backdoor in VLMs**|Unconfirmed|[2608.10959](http://arxiv.org/abs/2608.10959)|null|
 |**2026-08-11**|**Order Matters: LVLMs as Judges for Temporal Reasoning in Image Sequences**|Unconfirmed|[2608.10908](http://arxiv.org/abs/2608.10908)|null|
 |**2026-08-11**|**NullEdit: Stealthy Image Protection via VLM Condition Redirection**|Unconfirmed|[2608.10870](http://arxiv.org/abs/2608.10870)|null|
 |**2026-08-11**|**Multi-View Relational Distillation for Spatial Reasoning with Vision-Language Models**|Unconfirmed|[2608.10864](http://arxiv.org/abs/2608.10864)|**[link](https://github.com/kietngt00/MVRD)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-07**|**SABRE: Scalable and Automated Benchmarking of VLMs under Stress**|Unconfirmed|[2608.07435](http://arxiv.org/abs/2608.07435)|**[link](https://zesearch.github.io/vlm-SABRE/)**|
 |**2026-08-07**|**A Picture is Worth a Thousand Tokens: How Vision Language Models Cut AI Energy Costs While Improving Accuracy**|Unconfirmed|[2608.07427](http://arxiv.org/abs/2608.07427)|null|
 |**2026-08-07**|**Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination**|Unconfirmed|[2608.07302](http://arxiv.org/abs/2608.07302)|null|
-|**2026-08-07**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Unconfirmed|[2608.07267](http://arxiv.org/abs/2608.07267)|null|
-|**2026-08-07**|**Human-AI Perceptual Alignment by Playing Hues and Cues**|Unconfirmed|[2608.07141](http://arxiv.org/abs/2608.07141)|null|
-|**2026-08-07**|**Beyond Fluency: A Clinical Benchmark and Anomaly-Enhanced Baseline for Spine MRI Report Generation**|Unconfirmed|[2608.07117](http://arxiv.org/abs/2608.07117)|null|
-|**2026-08-07**|**Summarize First, Download Later: Onboard VLMs for Bandwidth-Efficient Earth Observation**|Unconfirmed|[2608.06959](http://arxiv.org/abs/2608.06959)|null|
-|**2026-08-07**|**Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal**|Unconfirmed|[2608.06939](http://arxiv.org/abs/2608.06939)|**[link](https://github.com/fanamber831/DCMPC-Net)**|
-|**2026-08-07**|**MuST-VAD: Mutual Structured Learning for Video Anomaly Detection**|Unconfirmed|[2608.06913](http://arxiv.org/abs/2608.06913)|null|
-|**2026-08-07**|**Prune Once: Retraining-Free Task-Agnostic Pruning for Vision-Language Models**|Unconfirmed|[2608.06901](http://arxiv.org/abs/2608.06901)|**[link](https://github.com/cau-hai-lab/PORTA.git)**|
-|**2026-08-07**|**FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition**|Unconfirmed|[2608.06876](http://arxiv.org/abs/2608.06876)|null|
-|**2026-08-07**|**Gated-BEPO: Confidence-Gated Bellman Credit Assignment for Large Language Model Agents**|Unconfirmed|[2608.06861](http://arxiv.org/abs/2608.06861)|null|
-|**2026-08-07**|**Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence**|Unconfirmed|[2608.06756](http://arxiv.org/abs/2608.06756)|null|
-|**2026-08-07**|**When Semantics Saturate or Emerge: Adaptation-Conditional Semantic Utility in Source-Free Cross-Domain Few-Shot Learning**|Unconfirmed|[2608.06673](http://arxiv.org/abs/2608.06673)|null|
-|**2026-08-06**|**Model Confidence Under Answer-Preserving Attacks: An Informativeness-Manipulability Frontier**|Unconfirmed|[2608.06571](http://arxiv.org/abs/2608.06571)|null|
-|**2026-08-06**|**Confidence Estimation for Financial Vision-Language Models in Chart and Document Understanding**|Unconfirmed|[2608.06532](http://arxiv.org/abs/2608.06532)|null|
-|**2026-08-06**|**Test-Time Adaptation with Online Personalized Energy-Based Cache for Fine-Grained Video Expression Recognition**|Unconfirmed|[2608.06467](http://arxiv.org/abs/2608.06467)|**[link](https://github.com/MasoumehSharafi/EB-CaP)**|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 29 / 129 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 29 / 130 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 

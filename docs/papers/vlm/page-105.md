@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 105 / 129 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 105 / 130 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-106.html">106</a>
 <a href="./page-107.html">107</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-106.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-02**|**Structure-aware Contrastive Learning for Diagram Understanding of Multimodal Models**|Unconfirmed|[2509.01959](http://arxiv.org/abs/2509.01959)|null|
+|**2025-09-02**|**RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events**|Unconfirmed|[2509.01907](http://arxiv.org/abs/2509.01907)|**[link](https://github.com/Bili-Sakura/RSCC)**|
+|**2025-09-02**|**Automated Wildfire Damage Assessment from Multi view Ground level Imagery Via Vision Language Models**|Unconfirmed|[2509.01895](http://arxiv.org/abs/2509.01895)|null|
+|**2025-09-01**|**MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation**|Unconfirmed|[2509.01658](http://arxiv.org/abs/2509.01658)|**[link](https://gary3410.github.io/MoTo/)**|
+|**2025-09-01**|**Unified Supervision For Vision-Language Modeling in 3D Computed Tomography**|Unconfirmed|[2509.01554](http://arxiv.org/abs/2509.01554)|null|
+|**2025-09-01**|**Variation-aware Vision Token Dropping for Faster Large Vision-Language Models**|Unconfirmed|[2509.01552](http://arxiv.org/abs/2509.01552)|**[link](https://github.com/xuyang-liu16/V2Drop})**|
+|**2025-09-01**|**Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models**|Unconfirmed|[2509.01350](http://arxiv.org/abs/2509.01350)|null|
+|**2025-09-03**|**Novel Category Discovery with X-Agent Attention for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2509.01275](http://arxiv.org/abs/2509.01275)|null|
+|**2025-09-01**|**ReCap: Event-Aware Image Captioning with Article Retrieval and Semantic Gaussian Normalization**|Unconfirmed|[2509.01259](http://arxiv.org/abs/2509.01259)|**[link](https://github.com/Noridom1/EVENTA2025-Event-Enriched-Image-Captioning)**|
+|**2025-09-01**|**POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models for Document Conversion**|Unconfirmed|[2509.01215](http://arxiv.org/abs/2509.01215)|**[link](https://github.com/Tencent/POINTS-Reader)**|
+|**2025-09-01**|**Measuring Image-Relation Alignment: Reference-Free Evaluation of VLMs and Synthetic Pre-training for Open-Vocabulary Scene Graph Generation**|Unconfirmed|[2509.01209](http://arxiv.org/abs/2509.01209)|null|
+|**2025-08-29**|**VoCap: Video Object Captioning and Segmentation from Any Prompt**|Unconfirmed|[2508.21809](http://arxiv.org/abs/2508.21809)|**[link](https://github.com/google-deepmind/vocap)**|
+|**2025-08-29**|**CAD2DMD-SET: Synthetic Generation Tool of Digital Measurement Device CAD Model Datasets for fine-tuning Large Vision-Language Models**|Unconfirmed|[2508.21732](http://arxiv.org/abs/2508.21732)|null|
+|**2025-08-29**|**How Well Do Vision--Language Models Understand Cities? A Comparative Study on Spatial Reasoning from Street-View Images**|Unconfirmed|[2508.21565](http://arxiv.org/abs/2508.21565)|null|
 |**2025-08-29**|**HCCM: Hierarchical Cross-Granularity Contrastive and Matching Learning for Natural Language-Guided Drones**|Unconfirmed|[2508.21539](http://arxiv.org/abs/2508.21539)|null|
 |**2025-08-28**|**OneReward: Unified Mask-Guided Image Generation via Multi-Task Human Preference Learning**|Unconfirmed|[2508.21066](http://arxiv.org/abs/2508.21066)|**[link](https://one-reward.github.io)**|
 |**2025-08-28**|**CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification**|Unconfirmed|[2508.21046](http://arxiv.org/abs/2508.21046)|**[link](https://jiutian-vl.github.io/CogVLA-page)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-26**|**Knowing or Guessing? Robust Medical Visual Question Answering via Joint Consistency and Contrastive Learning**|Unconfirmed|[2508.18687](http://arxiv.org/abs/2508.18687)|null|
 |**2025-08-26**|**PRISM: Robust VLM Alignment with Principled Reasoning for Integrated Safety in Multimodality**|Unconfirmed|[2508.18649](http://arxiv.org/abs/2508.18649)|**[link](https://github.com/SaFoLab-WISC/PRISM)**|
 |**2025-08-25**|**CLARIFY: A Specialist-Generalist Framework for Accurate and Lightweight Dermatological Visual Question Answering**|Unconfirmed|[2508.18430](http://arxiv.org/abs/2508.18430)|null|
-|**2025-08-25**|**Language-Specific Layer Matters: Efficient Multilingual Enhancement for Large Vision-Language Models**|Unconfirmed|[2508.18381](http://arxiv.org/abs/2508.18381)|null|
-|**2025-08-25**|**SafeBimanual: Diffusion-based Trajectory Optimization for Safe Bimanual Manipulation**|Unconfirmed|[2508.18268](http://arxiv.org/abs/2508.18268)|**[link](https://denghaoyuan123.github.io/SafeBimanip/)**|
-|**2025-08-25**|**MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs**|Unconfirmed|[2508.18264](http://arxiv.org/abs/2508.18264)|**[link](https://project.ironieser.cc/mmtok)**|
-|**2025-08-25**|**SEAM: Semantically Equivalent Across Modalities Benchmark for Vision-Language Models**|Unconfirmed|[2508.18179](http://arxiv.org/abs/2508.18179)|null|
-|**2025-08-25**|**Scene-Aware Vectorized Memory Multi-Agent Framework with Cross-Modal Differentiated Quantization VLMs for Visually Impaired Assistance**|Unconfirmed|[2508.18177](http://arxiv.org/abs/2508.18177)|null|
-|**2025-08-25**|**ArgusCogito: Chain-of-Thought for Cross-Modal Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation**|Unconfirmed|[2508.18050](http://arxiv.org/abs/2508.18050)|null|
-|**2025-08-25**|**PerPilot: Personalizing VLM-based Mobile Agents via Memory and Exploration**|Unconfirmed|[2508.18040](http://arxiv.org/abs/2508.18040)|**[link](https://github.com/xinwang-nwpu/PerPilot)**|
-|**2025-08-25**|**Alternating Training-based Label Smoothing Enhances Prompt Generalization**|Unconfirmed|[2508.17846](http://arxiv.org/abs/2508.17846)|null|
-|**2025-08-25**|**PoRe: Position-Reweighted Visual Token Pruning for Vision Language Models**|Unconfirmed|[2508.17807](http://arxiv.org/abs/2508.17807)|**[link](https://github.com/intcomp/attention-bias)**|
-|**2025-08-25**|**F2RVLM: Boosting Fine-grained Fragment Retrieval for Multi-Modal Long-form Dialogue with Vision Language Model**|Unconfirmed|[2508.17714](http://arxiv.org/abs/2508.17714)|null|
-|**2025-08-25**|**Language-Guided Temporal Token Pruning for Efficient VideoLLM Processing**|Unconfirmed|[2508.17686](http://arxiv.org/abs/2508.17686)|null|
-|**2025-08-25**|**Hierarchical Vision-Language Learning for Medical Out-of-Distribution Detection**|Unconfirmed|[2508.17667](http://arxiv.org/abs/2508.17667)|null|
-|**2025-08-25**|**Dynamic Embedding of Hierarchical Visual Features for Efficient Vision-Language Fine-Tuning**|Unconfirmed|[2508.17638](http://arxiv.org/abs/2508.17638)|null|
-|**2025-08-25**|**TinyGiantVLM: A Lightweight Vision-Language Architecture for Spatial Reasoning under Resource Constraints**|Unconfirmed|[2508.17595](http://arxiv.org/abs/2508.17595)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 105 / 129 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 105 / 130 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-106.html">106</a>
 <a href="./page-107.html">107</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-106.html" rel="next">下一页</a>
 </nav>
 

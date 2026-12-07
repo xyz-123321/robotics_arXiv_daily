@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-06 15:26（北京时间）。
+最近成功抓取：2026-12-07 15:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6437 篇 · 第 95 / 129 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 95 / 130 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-94.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-96.html">96</a>
 <a href="./page-97.html">97</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-96.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-21**|**DSI-Bench: A Benchmark for Dynamic Spatial Intelligence**|Unconfirmed|[2510.18873](http://arxiv.org/abs/2510.18873)|null|
+|**2025-10-21**|**FedDEAP: Adaptive Dual-Prompt Tuning for Multi-Domain Federated Learning**|Unconfirmed|[2510.18837](http://arxiv.org/abs/2510.18837)|null|
+|**2025-10-21**|**Seg the HAB: Language-Guided Geospatial Algae Bloom Reasoning and Segmentation**|Unconfirmed|[2510.18751](http://arxiv.org/abs/2510.18751)|null|
+|**2025-10-21**|**Exploring a Unified Vision-Centric Contrastive Alternatives on Multi-Modal Web Documents**|Unconfirmed|[2510.18703](http://arxiv.org/abs/2510.18703)|**[link](https://linyq17.github.io/VC2L/)**|
+|**2025-10-21**|**Think with 3D: Geometric Imagination Grounded Spatial Reasoning from Limited Views**|Unconfirmed|[2510.18632](http://arxiv.org/abs/2510.18632)|**[link](https://github.com/zhangquanchen/3DThinker)**|
+|**2025-10-21**|**CUARewardBench: A Benchmark for Evaluating Reward Models on Computer-using Agent**|Unconfirmed|[2510.18596](http://arxiv.org/abs/2510.18596)|null|
+|**2025-10-21**|**CovMatch: Cross-Covariance Guided Multimodal Dataset Distillation with Trainable Text Encoder**|Unconfirmed|[2510.18583](http://arxiv.org/abs/2510.18583)|null|
+|**2025-10-21**|**Zero-Shot Vehicle Model Recognition via Text-Based Retrieval-Augmented Generation**|Unconfirmed|[2510.18502](http://arxiv.org/abs/2510.18502)|null|
+|**2025-10-21**|**StarBench: A Turn-Based RPG Benchmark for Agentic Multimodal Decision-Making and Information Seeking**|Unconfirmed|[2510.18483](http://arxiv.org/abs/2510.18483)|null|
+|**2025-10-21**|**Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation**|Unconfirmed|[2510.18439](http://arxiv.org/abs/2510.18439)|**[link](https://github.com/yhamidullah/hallucination-slt)**|
+|**2025-10-21**|**ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization**|Unconfirmed|[2510.18433](http://arxiv.org/abs/2510.18433)|null|
+|**2025-10-21**|**Beyond Single Models: Mitigating Multimodal Hallucinations via Adaptive Token Ensemble Decoding**|Unconfirmed|[2510.18321](http://arxiv.org/abs/2510.18321)|**[link](https://github.com/jinlin2021/ATED)**|
+|**2025-10-21**|**StreamingTOM: Streaming Token Compression for Efficient Video Understanding**|Unconfirmed|[2510.18269](http://arxiv.org/abs/2510.18269)|**[link](https://yige24.github.io/StreamingTOM)**|
+|**2025-10-21**|**UWBench: A Comprehensive Vision-Language Benchmark for Underwater Understanding**|Unconfirmed|[2510.18262](http://arxiv.org/abs/2510.18262)|null|
 |**2025-10-21**|**RadDiagSeg-M: A Vision Language Model for Joint Diagnosis and Multi-Target Segmentation in Radiology**|Unconfirmed|[2510.18188](http://arxiv.org/abs/2510.18188)|null|
 |**2025-10-20**|**Online In-Context Distillation for Low-Resource Vision Language Models**|Unconfirmed|[2510.18117](http://arxiv.org/abs/2510.18117)|null|
 |**2025-10-20**|**HouseTour: A Virtual Real Estate A(I)gent**|Unconfirmed|[2510.18054](http://arxiv.org/abs/2510.18054)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-16**|**Free-Grained Hierarchical Recognition**|Unconfirmed|[2510.14737](http://arxiv.org/abs/2510.14737)|null|
 |**2025-10-16**|**Efficient Video Sampling: Pruning Temporally Redundant Tokens for Faster VLM Inference**|Unconfirmed|[2510.14624](http://arxiv.org/abs/2510.14624)|null|
 |**2025-10-16**|**Talking Points: Describing and Localizing Pixels**|Unconfirmed|[2510.14583](http://arxiv.org/abs/2510.14583)|**[link](https://github.com/matanr/Talking_Points)**|
-|**2025-10-16**|**Exploring Cross-Modal Flows for Few-Shot Learning**|Unconfirmed|[2510.14543](http://arxiv.org/abs/2510.14543)|null|
-|**2025-10-17**|**PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model**|Unconfirmed|[2510.14528](http://arxiv.org/abs/2510.14528)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
-|**2025-10-16**|**Noise Projection: Closing the Prompt-Agnostic Gap Behind Text-to-Image Misalignment in Diffusion Models**|Unconfirmed|[2510.14526](http://arxiv.org/abs/2510.14526)|null|
-|**2025-10-16**|**Hi-Agent: Hierarchical Vision-Language Agents for Mobile Device Control**|Unconfirmed|[2510.14388](http://arxiv.org/abs/2510.14388)|null|
-|**2025-10-16**|**Watermarking for Factuality: Guiding Vision-Language Models Toward Truth via Tri-layer Contrastive Decoding**|Unconfirmed|[2510.14304](http://arxiv.org/abs/2510.14304)|**[link](https://github.com/KR-0822/TCD)**|
-|**2025-10-15**|**Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models**|Unconfirmed|[2510.13993](http://arxiv.org/abs/2510.13993)|null|
-|**2025-10-15**|**VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models**|Unconfirmed|[2510.13808](http://arxiv.org/abs/2510.13808)|**[link](https://github.com/dominickrei/VisCoP)**|
-|**2025-10-15**|**Generative Universal Verifier as Multimodal Meta-Reasoner**|Unconfirmed|[2510.13804](http://arxiv.org/abs/2510.13804)|null|
-|**2025-10-15**|**Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2510.13394](http://arxiv.org/abs/2510.13394)|**[link](https://shinmohuang.github.io/spatialdise_page/)**|
-|**2025-10-15**|**DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning**|Unconfirmed|[2510.13375](http://arxiv.org/abs/2510.13375)|null|
-|**2025-10-15**|**Language as a Label: Zero-Shot Multimodal Classification of Everyday Postures under Data Scarcity**|Unconfirmed|[2510.13364](http://arxiv.org/abs/2510.13364)|null|
-|**2025-10-15**|**Improving Visual Recommendation on E-commerce Platforms Using Vision-Language Models**|Unconfirmed|[2510.13359](http://arxiv.org/abs/2510.13359)|null|
-|**2025-10-15**|**Self-Augmented Visual Contrastive Decoding**|Unconfirmed|[2510.13315](http://arxiv.org/abs/2510.13315)|null|
-|**2025-10-15**|**MMLongCite: A Benchmark for Evaluating Fidelity of Long-Context Vision-Language Models**|Unconfirmed|[2510.13276](http://arxiv.org/abs/2510.13276)|null|
 
 </div>
 
-<p class="page-summary">共 6437 篇 · 第 95 / 129 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6451 篇 · 第 95 / 130 页 · 显示 4701–4750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-94.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-96.html">96</a>
 <a href="./page-97.html">97</a>
 <span class="page-gap">…</span>
-<a href="./page-129.html">129</a>
+<a href="./page-130.html">130</a>
 <a href="./page-96.html" rel="next">下一页</a>
 </nav>
 
