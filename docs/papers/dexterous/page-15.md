@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-07 15:59（北京时间）。
+最近成功抓取：2026-12-08 18:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 763 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 783 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -32,6 +32,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-05**|**GEX: Democratizing Dexterity with Fully-Actuated Dexterous Hand and Exoskeleton Glove**|Unconfirmed|[2506.04982](http://arxiv.org/abs/2506.04982)|**[link](https://github.com/democratizing-dexterous/libgex)**|
+|**2025-06-06**|**ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning**|Unconfirmed|[2506.04941](http://arxiv.org/abs/2506.04941)|null|
+|**2025-06-03**|**Reachability Weighted Offline Goal-conditioned Resampling**|Unconfirmed|[2506.02577](http://arxiv.org/abs/2506.02577)|null|
+|**2025-05-30**|**Interactive Imitation Learning for Dexterous Robotic Manipulation: Challenges and Perspectives -- A Survey**|Unconfirmed|[2506.00098](http://arxiv.org/abs/2506.00098)|null|
+|**2025-05-30**|**DexMachina: Functional Retargeting for Bimanual Dexterous Manipulation**|Unconfirmed|[2505.24853](http://arxiv.org/abs/2505.24853)|null|
+|**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
+|**2025-10-03**|**DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation**|Unconfirmed|[2505.21864](http://arxiv.org/abs/2505.21864)|null|
+|**2025-05-27**|**Learning Generalizable Robot Policy with Human Demonstration Video as a Prompt**|Unconfirmed|[2505.20795](http://arxiv.org/abs/2505.20795)|null|
+|**2025-05-25**|**MaskedManipulator: Versatile Whole-Body Control for Loco-Manipulation**|Unconfirmed|[2505.19086](http://arxiv.org/abs/2505.19086)|**[link](https://research.nvidia.com/labs/par/maskedmanipulator/)**|
+|**2025-05-24**|**Beyond Domain Randomization: Event-Inspired Perception for Visually Robust Adversarial Imitation from Videos**|Unconfirmed|[2505.18899](http://arxiv.org/abs/2505.18899)|**[link](https://github.com/vittoriogiammarino/eb-laifo)**|
+|**2025-05-24**|**DiffusionRL: Efficient Training of Diffusion Policies for Robotic Grasping Using RL-Adapted Large-Scale Datasets**|Unconfirmed|[2505.18876](http://arxiv.org/abs/2505.18876)|null|
+|**2025-05-27**|**GenPO: Generative Diffusion Models Meet On-Policy Reinforcement Learning**|Unconfirmed|[2505.18763](http://arxiv.org/abs/2505.18763)|null|
+|**2025-05-22**|**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**|Unconfirmed|[2505.16289](http://arxiv.org/abs/2505.16289)|null|
+|**2025-05-21**|**Object-Focus Actor for Data-efficient Robot Generalization Dexterous Manipulation**|Unconfirmed|[2505.15098](http://arxiv.org/abs/2505.15098)|null|
+|**2025-05-20**|**Adaptive Visuo-Tactile Fusion with Predictive Force Attention for Dexterous Manipulation**|Unconfirmed|[2505.13982](http://arxiv.org/abs/2505.13982)|null|
+|**2025-05-19**|**Approximating Global Contact-Implicit MPC via Sampling and Local Complementarity**|Unconfirmed|[2505.13350](http://arxiv.org/abs/2505.13350)|**[link](https://approximating-global-ci-mpc.github.io)**|
+|**2025-05-19**|**TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation**|Unconfirmed|[2505.12748](http://arxiv.org/abs/2505.12748)|**[link](https://github.com/cyjdlhy/TeleOpBench)**|
+|**2025-05-18**|**PartDexTOG: Generating Dexterous Task-Oriented Grasping via Language-driven Part Analysis**|Unconfirmed|[2505.12294](http://arxiv.org/abs/2505.12294)|null|
+|**2025-05-17**|**OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning**|Unconfirmed|[2505.11917](http://arxiv.org/abs/2505.11917)|null|
+|**2025-05-16**|**EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video**|Unconfirmed|[2505.11709](http://arxiv.org/abs/2505.11709)|**[link](https://github.com/apple/ml-egodex)**|
 |**2025-05-16**|**Self-supervised perception for tactile skin covered dexterous hands**|Unconfirmed|[2505.11420](http://arxiv.org/abs/2505.11420)|null|
 |**2025-05-16**|**Learning Multimodal AI Algorithms for Amplifying Limited User Input into High-dimensional Control Space**|Unconfirmed|[2505.11366](http://arxiv.org/abs/2505.11366)|**[link](https://github.com/abirilab/aras)**|
 |**2025-05-16**|**Estimating Deformable-Rigid Contact Interactions for a Deformable Tool via Learning and Model-Based Optimization**|Unconfirmed|[2505.10884](http://arxiv.org/abs/2505.10884)|null|
@@ -62,30 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|Unconfirmed|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
 |**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|Unconfirmed|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
 |**2025-09-11**|**Dexterous Manipulation through Imitation Learning: A Survey**|Unconfirmed|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
-|**2025-03-29**|**Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity**|Unconfirmed|[2503.23120](http://arxiv.org/abs/2503.23120)|null|
-|**2025-03-27**|**ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning**|Unconfirmed|[2503.21860](http://arxiv.org/abs/2503.21860)|null|
-|**2025-03-25**|**G-DexGrasp: Generalizable Dexterous Grasping Synthesis Via Part-Aware Prior Retrieval and Prior-Assisted Generation**|Unconfirmed|[2503.19457](http://arxiv.org/abs/2503.19457)|null|
-|**2025-03-16**|**Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills**|Unconfirmed|[2503.12533](http://arxiv.org/abs/2503.12533)|null|
-|**2025-03-14**|**Is Your Imitation Learning Policy Better than Mine? Policy Comparison with Near-Optimal Stopping**|Unconfirmed|[2503.10966](http://arxiv.org/abs/2503.10966)|null|
-|**2025-03-12**|**Sequential Multi-Object Grasping with One Dexterous Hand**|Unconfirmed|[2503.09078](http://arxiv.org/abs/2503.09078)|**[link](https://hesic73.github.io/SeqMultiGrasp/)**|
-|**2025-03-16**|**DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness**|Unconfirmed|[2503.08257](http://arxiv.org/abs/2503.08257)|**[link](https://github.com/4DVLab/DexGrasp-Anything)**|
-|**2025-03-13**|**AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems**|Unconfirmed|[2503.06669](http://arxiv.org/abs/2503.06669)|**[link](https://github.com/opendrivelab/agibot-world)**|
-|**2025-03-08**|**ReJSHand: Efficient Real-Time Hand Pose Estimation and Mesh Reconstruction Using Refined Joint and Skeleton Features**|Unconfirmed|[2503.05995](http://arxiv.org/abs/2503.05995)|**[link](https://github.com/daishipeng/rejshand)**|
-|**2025-03-07**|**Kaiwu: A Multimodal Manipulation Dataset and Framework for Robot Learning and Human-Robot Interaction**|Unconfirmed|[2503.05231](http://arxiv.org/abs/2503.05231)|null|
-|**2025-03-06**|**Dexterous Hand Manipulation via Efficient Imitation-Bootstrapped Online Reinforcement Learning**|Unconfirmed|[2503.04014](http://arxiv.org/abs/2503.04014)|null|
-|**2025-03-05**|**LensDFF: Language-enhanced Sparse Feature Distillation for Efficient Few-Shot Dexterous Manipulation**|Unconfirmed|[2503.03890](http://arxiv.org/abs/2503.03890)|null|
-|**2025-03-05**|**Selective Tweezing and Immobilization of Colloids for Dexterous Manipulation of Biological Materials**|Unconfirmed|[2503.03102](http://arxiv.org/abs/2503.03102)|null|
-|**2025-03-03**|**TacCap: A Wearable FBG-Based Tactile Sensor for Seamless Human-to-Robot Skill Transfer**|Unconfirmed|[2503.01789](http://arxiv.org/abs/2503.01789)|null|
-|**2025-03-03**|**RoboDexVLM: Visual Language Model-Enabled Task Planning and Motion Control for Dexterous Robot Manipulation**|Unconfirmed|[2503.01616](http://arxiv.org/abs/2503.01616)|null|
-|**2025-03-03**|**Exo-ViHa: A Cross-Platform Exoskeleton System with Visual and Haptic Feedback for Efficient Dexterous Skill Learning**|Unconfirmed|[2503.01543](http://arxiv.org/abs/2503.01543)|null|
-|**2025-03-03**|**KineSoft: Learning Proprioceptive Manipulation Policies with Soft Robot Hands**|Unconfirmed|[2503.01078](http://arxiv.org/abs/2503.01078)|null|
-|**2025-02-27**|**Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids**|Unconfirmed|[2502.20396](http://arxiv.org/abs/2502.20396)|**[link](https://toruowo.github.io/recipe/)**|
-|**2025-02-28**|**ObjectVLA: End-to-End Open-World Object Manipulation Without Demonstration**|Unconfirmed|[2502.19250](http://arxiv.org/abs/2502.19250)|**[link](https://objectvla.github.io/)**|
-|**2025-02-26**|**Retrieval Dexterity: Efficient Object Retrieval in Clutters with Dexterous Hand**|Unconfirmed|[2502.18423](http://arxiv.org/abs/2502.18423)|null|
 
 </div>
 
-<p class="page-summary">共 763 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 783 篇 · 第 15 / 16 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

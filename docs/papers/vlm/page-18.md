@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-07 15:59（北京时间）。
+最近成功抓取：2026-12-08 18:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6451 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6484 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,39 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|Unconfirmed|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
+|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|Unconfirmed|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
+|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|Unconfirmed|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
+|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|Unconfirmed|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
+|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|Unconfirmed|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
+|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
+|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|Unconfirmed|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
+|**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|Unconfirmed|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
+|**2026-09-28**|**SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization**|Unconfirmed|[2609.34884](http://arxiv.org/abs/2609.34884)|null|
+|**2026-09-28**|**P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration**|Unconfirmed|[2609.34867](http://arxiv.org/abs/2609.34867)|null|
+|**2026-09-28**|**When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model**|Unconfirmed|[2609.34861](http://arxiv.org/abs/2609.34861)|**[link](https://github.com/kmc3661/DeFT)**|
+|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|Unconfirmed|[2609.34826](http://arxiv.org/abs/2609.34826)|**[link](https://github.com/yuh-zha/WM-VLM)**|
+|**2026-09-28**|**From Perception to Integration: Revisiting the Internal Dynamics of Reasoning in Vision-Language Models**|Unconfirmed|[2609.34809](http://arxiv.org/abs/2609.34809)|**[link](https://github.com/allenxu09/from-perception-to-integration)**|
+|**2026-09-28**|**ControlTrace: Recovering Control Fields for Hidden-Content Recognition**|Unconfirmed|[2609.34807](http://arxiv.org/abs/2609.34807)|null|
+|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|Unconfirmed|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
+|**2026-09-28**|**When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**|Unconfirmed|[2609.34781](http://arxiv.org/abs/2609.34781)|null|
+|**2026-09-28**|**Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models**|Unconfirmed|[2609.34765](http://arxiv.org/abs/2609.34765)|**[link](https://github.com/kmc3661/BFQ)**|
+|**2026-09-28**|**PanoVLN: Towards Effective Panoramic Vision-and-Language Navigation**|Unconfirmed|[2609.34759](http://arxiv.org/abs/2609.34759)|**[link](https://wangzhen-w.github.io/PanoVLN/)**|
+|**2026-09-28**|**Do Emotion Concepts Generalize Across Sources, Modalities, and Architectures in Vision-Language Models?**|Unconfirmed|[2609.34742](http://arxiv.org/abs/2609.34742)|null|
+|**2026-09-28**|**Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective**|Unconfirmed|[2609.34652](http://arxiv.org/abs/2609.34652)|**[link](https://github.com/Levi-Ackman/ViRe)**|
+|**2026-09-28**|**Backdoor as Probe: Test-Time Adversarial Defense for CLIP**|Unconfirmed|[2609.34641](http://arxiv.org/abs/2609.34641)|null|
+|**2026-09-25**|**Structured Reasoning Agentic Framework for Interpretable Critical View of Safety Assessment**|Unconfirmed|[2609.31524](http://arxiv.org/abs/2609.31524)|null|
+|**2026-09-25**|**SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery**|Unconfirmed|[2609.31507](http://arxiv.org/abs/2609.31507)|**[link](https://eku127.github.io/SatNav/)**|
+|**2026-09-25**|**Diagnosing the Sources of Compositional Failure in Vision-Language Models: A Controlled Analysis**|Unconfirmed|[2609.31456](http://arxiv.org/abs/2609.31456)|null|
+|**2026-09-25**|**From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training**|Unconfirmed|[2609.31450](http://arxiv.org/abs/2609.31450)|null|
+|**2026-09-25**|**ViSTA: A Simple Bridge Extends Visual Alignment to Clinical Time-Series Understanding in Multimodal LLMs**|Unconfirmed|[2609.31448](http://arxiv.org/abs/2609.31448)|null|
+|**2026-09-25**|**Sorry Robot, Happy Human: Vision-Language Models Read Only One of Two Legible Typographic Layers**|Unconfirmed|[2609.31403](http://arxiv.org/abs/2609.31403)|null|
+|**2026-09-25**|**Open Vocabulary Domain Unlearning**|Unconfirmed|[2609.31356](http://arxiv.org/abs/2609.31356)|null|
+|**2026-09-25**|**The Right Information Extraction Pipeline Depends on the Document: Accuracy-Energy Trade-offs for Small, Local Models**|Unconfirmed|[2609.31341](http://arxiv.org/abs/2609.31341)|null|
+|**2026-09-25**|**Can Linguistic Reasoning Vectors Enhance Multimodal Reasoning Ability?**|Unconfirmed|[2609.31140](http://arxiv.org/abs/2609.31140)|null|
+|**2026-09-25**|**DualManip: Agentic Dynamic Manipulation via Dual-Path Semantic Reasoning and Geometric Adaptation**|Unconfirmed|[2609.31112](http://arxiv.org/abs/2609.31112)|null|
+|**2026-09-25**|**Exploiting Spatial Structure for Transductive Few-Shot Classification of Whole-Slide Images**|Unconfirmed|[2609.31040](http://arxiv.org/abs/2609.31040)|null|
+|**2026-09-25**|**Refining Cytology Predictions with Conditional Random Fields**|Unconfirmed|[2609.31028](http://arxiv.org/abs/2609.31028)|null|
 |**2026-09-25**|**FLIP: Final Layer Inference-Time Probing for Vision-Language Models**|Unconfirmed|[2609.30993](http://arxiv.org/abs/2609.30993)|**[link](https://github.com/earl-juanico/flip-qwen3vl/)**|
 |**2026-09-25**|**CCRV-Bench: Constraint-Based Evaluation of Causal Reasoning in Vision-Language Models**|Unconfirmed|[2609.30979](http://arxiv.org/abs/2609.30979)|**[link](https://github.com/0815linyuan/CCRVBench)**|
 |**2026-09-25**|**MVVBench: Benchmarking 4D Reasoning in Vision-Language Models**|Unconfirmed|[2609.30952](http://arxiv.org/abs/2609.30952)|null|
@@ -52,43 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-24**|**Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs**|Unconfirmed|[2609.29382](http://arxiv.org/abs/2609.29382)|null|
 |**2026-09-24**|**Domain Recentering and Confidence-Weighted Prior Calibration for Vision-Language Models**|Unconfirmed|[2609.29358](http://arxiv.org/abs/2609.29358)|null|
 |**2026-09-24**|**Reasoning Instructions Can Break Answer Decoding in Vision--Language Models**|Unconfirmed|[2609.29278](http://arxiv.org/abs/2609.29278)|null|
-|**2026-09-24**|**HistoRAG: A Citation-Grounded Question Answering Assistant for Teaching with Scanned Local History and Heritage Archives**|Unconfirmed|[2609.29184](http://arxiv.org/abs/2609.29184)|null|
-|**2026-09-24**|**Through Human Eyes and Machine Eyes: Understanding View Mismatch in Video See-Through Extended Reality**|Unconfirmed|[2609.29173](http://arxiv.org/abs/2609.29173)|null|
-|**2026-09-24**|**Med-AR: Autoregressive Vision-Language Pretraining for Long-Tailed Chest X-Ray Classification and Uncertainty-Aware Evaluation**|Unconfirmed|[2609.29156](http://arxiv.org/abs/2609.29156)|null|
-|**2026-09-24**|**TraceGuard: Adaptive Multimodal Poison Filtering through Cross-Feature Rank Agreement**|Unconfirmed|[2609.29099](http://arxiv.org/abs/2609.29099)|null|
-|**2026-09-24**|**Seeing Is Not Measuring: Tool-Augmented Metric Spatial Reasoning for Vision-Language Models**|Unconfirmed|[2609.29073](http://arxiv.org/abs/2609.29073)|null|
-|**2026-09-24**|**Where Hallucinations Live: A Cross-Architecture Circuit in VQ-Tokenized Vision-Language Models**|Unconfirmed|[2609.29048](http://arxiv.org/abs/2609.29048)|**[link](https://shamanthak-hegde.github.io/where-hallucinations-live)**|
-|**2026-09-24**|**Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge**|Unconfirmed|[2609.29029](http://arxiv.org/abs/2609.29029)|null|
-|**2026-09-23**|**MEVL-STP: Multi-Encoder and Vision Language Model for Arbitrarily Shaped Scene Text Spotting**|Unconfirmed|[2609.28857](http://arxiv.org/abs/2609.28857)|**[link](https://github.com/doubleblind-afk/MEVL-STP)**|
-|**2026-09-23**|**Looks the Same, Answers Differently: Flip-Direction Steering for Robust Vision-Language Reasoning**|Unconfirmed|[2609.28851](http://arxiv.org/abs/2609.28851)|null|
-|**2026-09-23**|**CinematicVQA: Benchmarking Film-Grammar Reasoning in Large Vision-Language Models**|Unconfirmed|[2609.28813](http://arxiv.org/abs/2609.28813)|null|
-|**2026-09-23**|**TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning**|Unconfirmed|[2609.28314](http://arxiv.org/abs/2609.28314)|**[link](https://prpl-group.com/tandem/.)**|
-|**2026-09-23**|**A Unified Framework and Dataset for Oriented Object Visual Grounding in Remote Sensing**|Unconfirmed|[2609.28230](http://arxiv.org/abs/2609.28230)|**[link](https://github.com/wokaikaixinxin/ai4rs)**|
-|**2026-09-23**|**VLMs Can Describe, But Not Measure: Object-Centric Scene Understanding for Robotic Manipulation**|Unconfirmed|[2609.28184](http://arxiv.org/abs/2609.28184)|null|
-|**2026-09-23**|**Prompt, Probe, Train, or Annotate? Single-camera sports video understanding in amateur settings**|Unconfirmed|[2609.28049](http://arxiv.org/abs/2609.28049)|null|
-|**2026-09-23**|**FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology**|Unconfirmed|[2609.27710](http://arxiv.org/abs/2609.27710)|null|
-|**2026-09-23**|**Gender Bias in Vision-Language In-Context Learning**|Unconfirmed|[2609.27682](http://arxiv.org/abs/2609.27682)|null|
-|**2026-09-23**|**NV-Reason-CT: 3D Visual Language Model for CT Analysis**|Unconfirmed|[2609.27511](http://arxiv.org/abs/2609.27511)|null|
-|**2026-09-23**|**Beyond Balanced Accuracy: A Resolution and Parity-Controlled Benchmark for Vision-Language and Vision-Only Defect Assessment in UAV Power-Line Inspection**|Unconfirmed|[2609.27457](http://arxiv.org/abs/2609.27457)|null|
-|**2026-09-23**|**What Looks Like a Capability Limit in Vision-Language Models Is a Readout Limit**|Unconfirmed|[2609.27408](http://arxiv.org/abs/2609.27408)|null|
-|**2026-09-23**|**PRISM-VLM: A Multi-Axis Discriminative Benchmark for Compact Vision-Language Models**|Unconfirmed|[2609.27395](http://arxiv.org/abs/2609.27395)|null|
-|**2026-09-23**|**Can Vision-Language Models Analyze Human-Centered Video? Mapping Model Capabilities and Human-AI Collaborative Workflows**|Unconfirmed|[2609.27327](http://arxiv.org/abs/2609.27327)|null|
-|**2026-09-23**|**What Converges in the Platonic Representation Hypothesis? Structure over Geometry**|Unconfirmed|[2609.27252](http://arxiv.org/abs/2609.27252)|null|
-|**2026-09-22**|**Feed the Panel Dimensions, Not Verdicts: Rubric-Decomposed Fusion of Vision-Language Aesthetic Judges**|Unconfirmed|[2609.27110](http://arxiv.org/abs/2609.27110)|null|
-|**2026-09-22**|**Evaluating the Semantic-to-Geometric Gap in Adversarial Defenses Against Vision-Language Model-Based Plagiarism**|Unconfirmed|[2609.26733](http://arxiv.org/abs/2609.26733)|null|
-|**2026-09-22**|**Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding**|Unconfirmed|[2609.26638](http://arxiv.org/abs/2609.26638)|null|
-|**2026-09-22**|**Semantically-Guided Domain Randomization for Industrial Object Detection in Low-Image-Budget Regimes**|Unconfirmed|[2609.26505](http://arxiv.org/abs/2609.26505)|null|
-|**2026-09-22**|**Generalizing Manipulation Skills with a Local Coding Agent**|Unconfirmed|[2609.26499](http://arxiv.org/abs/2609.26499)|null|
-|**2026-09-22**|**SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation**|Unconfirmed|[2609.26408](http://arxiv.org/abs/2609.26408)|null|
-|**2026-09-22**|**Hierarchical Floorplan-Guided Vision-Language Exploration for Embodied Question Answering**|Unconfirmed|[2609.26360](http://arxiv.org/abs/2609.26360)|null|
-|**2026-09-22**|**Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes**|Unconfirmed|[2609.25841](http://arxiv.org/abs/2609.25841)|null|
-|**2026-09-22**|**Reading Right, Answering Wrong: How Visual Configuration Changes Affect Evidence Use in VLMs**|Unconfirmed|[2609.25770](http://arxiv.org/abs/2609.25770)|null|
-|**2026-09-22**|**SurgGraph: Quantitative Laparoscopic Video Understanding via Geometry-Grounded Scene Graphs**|Unconfirmed|[2609.25651](http://arxiv.org/abs/2609.25651)|null|
-|**2026-09-22**|**Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs**|Unconfirmed|[2609.25635](http://arxiv.org/abs/2609.25635)|**[link](https://github.com/Twilight03/STD)**|
 
 </div>
 
-<p class="page-summary">共 6451 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6484 篇 · 第 18 / 130 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

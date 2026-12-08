@@ -1,0 +1,57 @@
+---
+layout: default
+generated_by: robotics-arxiv-pagination
+---
+
+<link rel="stylesheet" href="../../assets/pagination.css">
+
+[返回首页栏目](../../index.html#robot-rl) · [使用说明](../../README.html#usage)
+
+<h1>Robot RL and Adaptation</h1>
+
+机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
+
+最近成功抓取：2026-12-08 18:53（北京时间）。
+
+Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<p class="page-summary">共 511 篇 · 第 11 / 11 页 · 显示 501–511 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-10.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-9.html">9</a>
+<a href="./page-10.html">10</a>
+<span aria-current="page">11</span>
+</nav>
+
+<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+
+| Publish Date | Title | Institutions | PDF | Code |
+|:---|:---|:---|:---|:---|
+|**2026-10-26**|**The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents**|Unconfirmed|[2610.36077](https://arxiv.org/abs/2610.36077)|null|
+|**2026-10-26**|**OmniBrain-0: A Unified Agentic Model for Embodied Intelligence**|Unconfirmed|[2610.36013](https://arxiv.org/abs/2610.36013)|**[link](https://public-bots.github.io/OmniBrain-0/)**|
+|**2026-10-26**|**Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution**|Unconfirmed|[2610.35733](https://arxiv.org/abs/2610.35733)|null|
+|**2026-10-26**|**Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation**|Unconfirmed|[2610.35636](https://arxiv.org/abs/2610.35636)|null|
+|**2026-10-26**|**RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies**|Unconfirmed|[2610.35604](https://arxiv.org/abs/2610.35604)|**[link](https://robodoctor-rsi.github.io/)**|
+|**2026-10-26**|**Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition**|Unconfirmed|[2610.35494](https://arxiv.org/abs/2610.35494)|null|
+|**2026-10-26**|**MemVLN: Streaming Episodic Memory for Vision-Language Navigation**|Unconfirmed|[2610.35066](https://arxiv.org/abs/2610.35066)|**[link](https://memvln.github.io/)**|
+|**2026-10-26**|**VISTA: Active Exploration for Self-Improvement in Embodied Agents**|Unconfirmed|[2610.35051](https://arxiv.org/abs/2610.35051)|**[link](https://github.com/AgenticEI/VISTA)**|
+|**2026-10-26**|**Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning**|Unconfirmed|[2610.34839](https://arxiv.org/abs/2610.34839)|**[link](https://objective-mismatch-hri.github.io/supplementary/)**|
+|**2026-10-26**|**Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control**|Unconfirmed|[2610.34650](https://arxiv.org/abs/2610.34650)|null|
+|**2026-10-26**|**RobotAgentBench: Towards Open-world Robot Autonomy**|Unconfirmed|[2610.34649](https://arxiv.org/abs/2610.34649)|**[link](https://aetherlabsai.github.io/RobotAgentBench/)**|
+
+</div>
+
+<p class="page-summary">共 511 篇 · 第 11 / 11 页 · 显示 501–511 篇 · 每页 50 篇</p>
+
+<nav class="paper-pagination" aria-label="论文分页">
+<a href="./page-10.html" rel="prev">上一页</a>
+<a href="./page-1.html">1</a>
+<span class="page-gap">…</span>
+<a href="./page-9.html">9</a>
+<a href="./page-10.html">10</a>
+<span aria-current="page">11</span>
+</nav>
+

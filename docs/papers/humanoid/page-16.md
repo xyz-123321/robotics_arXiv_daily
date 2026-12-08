@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-07 15:59（北京时间）。
+最近成功抓取：2026-12-08 18:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 940 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 963 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -26,7 +26,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">16</span>
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
-<a href="./page-19.html">19</a>
+<span class="page-gap">…</span>
+<a href="./page-20.html">20</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-02**|**Like Playing a Video Game: Spatial-Temporal Optimization of Foot Trajectories for Controlled Football Kicking in Bipedal Robots**|Unconfirmed|[2510.01843](http://arxiv.org/abs/2510.01843)|null|
+|**2025-09-30**|**Learning Human Reaching Optimality Principles from Minimal Observation Inverse Reinforcement Learning**|Unconfirmed|[2510.00329](http://arxiv.org/abs/2510.00329)|null|
+|**2025-10-08**|**OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction**|Unconfirmed|[2509.26633](http://arxiv.org/abs/2509.26633)|**[link](https://omniretarget.github.io)**|
+|**2025-09-30**|**ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm**|Unconfirmed|[2509.26236](http://arxiv.org/abs/2509.26236)|null|
+|**2025-09-30**|**Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance**|Unconfirmed|[2509.26082](http://arxiv.org/abs/2509.26082)|null|
+|**2025-10-06**|**CoTaP: Compliant Task Pipeline and Reinforcement Learning of Its Controller with Compliance Modulation**|Unconfirmed|[2509.25443](http://arxiv.org/abs/2509.25443)|null|
+|**2025-09-29**|**Stabilizing Humanoid Robot Trajectory Generation via Physics-Informed Learning and Control-Informed Steering**|Unconfirmed|[2509.24697](http://arxiv.org/abs/2509.24697)|null|
+|**2025-09-29**|**Game Theory to Study Cooperation in Human-Robot Mixed Groups: Exploring the Potential of the Public Good Game**|Unconfirmed|[2509.24530](http://arxiv.org/abs/2509.24530)|null|
+|**2025-09-29**|**Preference-Based Long-Horizon Robotic Stacking with Multimodal Large Language Models**|Unconfirmed|[2509.24163](http://arxiv.org/abs/2509.24163)|null|
+|**2025-09-28**|**SIG-Chat: Spatial Intent-Guided Conversational Gesture Generation Involving How, When and Where**|Unconfirmed|[2509.23852](http://arxiv.org/abs/2509.23852)|null|
+|**2025-09-25**|**SEEC: Stable End-Effector Control with Model-Enhanced Residual Learning for Humanoid Loco-Manipulation**|Unconfirmed|[2509.21231](http://arxiv.org/abs/2509.21231)|null|
+|**2025-09-25**|**RuN: Residual Policy for Natural Humanoid Locomotion**|Unconfirmed|[2509.20696](http://arxiv.org/abs/2509.20696)|null|
+|**2025-09-24**|**Large Pre-Trained Models for Bimanual Manipulation in 3D**|Unconfirmed|[2509.20579](http://arxiv.org/abs/2509.20579)|null|
+|**2025-09-24**|**VisualMimic: Visual Humanoid Loco-Manipulation via Motion Tracking and Generation**|Unconfirmed|[2509.20322](http://arxiv.org/abs/2509.20322)|**[link](https://visualmimic.github.io)**|
+|**2025-09-25**|**HL-IK: A Lightweight Implementation of Human-Like Inverse Kinematics in Humanoid Arms**|Unconfirmed|[2509.20263](http://arxiv.org/abs/2509.20263)|null|
+|**2025-09-23**|**Chasing Stability: Humanoid Running via Control Lyapunov Function Guided Reinforcement Learning**|Unconfirmed|[2509.19573](http://arxiv.org/abs/2509.19573)|null|
+|**2025-09-23**|**RoMoCo: Robotic Motion Control Toolbox for Reduced-Order Model-Based Locomotion on Bipedal and Humanoid Robots**|Unconfirmed|[2509.19545](http://arxiv.org/abs/2509.19545)|null|
+|**2025-09-25**|**Residual Off-Policy RL for Finetuning Behavior Cloning Policies**|Unconfirmed|[2509.19301](http://arxiv.org/abs/2509.19301)|**[link](https://residual-offpolicy-rl.github.io)**|
+|**2025-09-27**|**HDMI: Learning Interactive Humanoid Whole-Body Control from Human Videos**|Unconfirmed|[2509.16757](http://arxiv.org/abs/2509.16757)|null|
+|**2025-09-20**|**KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control**|Unconfirmed|[2509.16638](http://arxiv.org/abs/2509.16638)|null|
+|**2025-09-19**|**A Framework for Optimal Ankle Design of Humanoid Robots**|Unconfirmed|[2509.16469](http://arxiv.org/abs/2509.16469)|null|
+|**2025-09-19**|**A Matter of Height: The Impact of a Robotic Object on Human Compliance**|Unconfirmed|[2509.16032](http://arxiv.org/abs/2509.16032)|null|
+|**2025-09-18**|**Implicit Kinodynamic Motion Retargeting for Human-to-humanoid Imitation Learning**|Unconfirmed|[2509.15443](http://arxiv.org/abs/2509.15443)|**[link](https://cybercal.github.io/webpage.ikmr)**|
 |**2025-09-18**|**CAD-Driven Co-Design for Flight-Ready Jet-Powered Humanoids**|Unconfirmed|[2509.14935](http://arxiv.org/abs/2509.14935)|null|
 |**2025-09-18**|**RealMirror: A Comprehensive, Open-Source Vision-Language-Action Platform for Embodied AI**|Unconfirmed|[2509.14687](http://arxiv.org/abs/2509.14687)|null|
 |**2025-09-23**|**Cybersecurity AI: Humanoid Robots as Attack Vectors**|Unconfirmed|[2509.14139](http://arxiv.org/abs/2509.14139)|null|
@@ -61,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-20**|**LookOut: Real-World Humanoid Egocentric Navigation**|Unconfirmed|[2508.14466](http://arxiv.org/abs/2508.14466)|null|
 |**2025-08-18**|**Scaling Whole-body Multi-contact Manipulation with Contact Optimization**|Unconfirmed|[2508.12980](http://arxiv.org/abs/2508.12980)|null|
 |**2025-08-18**|**Foundation Model for Skeleton-Based Human Action Understanding**|Unconfirmed|[2508.12586](http://arxiv.org/abs/2508.12586)|**[link](https://github.com/wengwanjiang/FoundSkelModel)**|
-|**2025-08-27**|**Robot Trains Robot: Automatic Real-World Policy Adaptation and Learning for Humanoids**|Unconfirmed|[2508.12252](http://arxiv.org/abs/2508.12252)|null|
-|**2025-08-17**|**Humanoid Motion Scripting with Postural Synergies**|Unconfirmed|[2508.12184](http://arxiv.org/abs/2508.12184)|null|
-|**2025-08-16**|**Contact-Rich and Deformable Foot Modeling for Locomotion Control of the Human Musculoskeletal System**|Unconfirmed|[2508.11885](http://arxiv.org/abs/2508.11885)|null|
-|**2025-08-16**|**From Screen to Stage: Kid Cosmo, A Life-Like, Torque-Controlled Humanoid for Entertainment Robotics**|Unconfirmed|[2508.11884](http://arxiv.org/abs/2508.11884)|null|
-|**2025-08-15**|**Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots**|Unconfirmed|[2508.11802](http://arxiv.org/abs/2508.11802)|null|
-|**2025-08-15**|**A Comparative Study of Floating-Base Space Parameterizations for Agile Whole-Body Motion Planning**|Unconfirmed|[2508.11520](http://arxiv.org/abs/2508.11520)|null|
-|**2025-08-15**|**Learning Differentiable Reachability Maps for Optimization-based Humanoid Motion Generation**|Unconfirmed|[2508.11275](http://arxiv.org/abs/2508.11275)|null|
-|**2025-08-15**|**Geometry-Aware Predictive Safety Filters on Humanoids: From Poisson Safety Functions to CBF Constrained MPC**|Unconfirmed|[2508.11129](http://arxiv.org/abs/2508.11129)|null|
-|**2025-08-14**|**MASH: Cooperative-Heterogeneous Multi-Agent Reinforcement Learning for Single Humanoid Robot Locomotion**|Unconfirmed|[2508.10423](http://arxiv.org/abs/2508.10423)|null|
-|**2025-08-13**|**GBC: Generalized Behavior-Cloning Framework for Whole-Body Humanoid Imitation**|Unconfirmed|[2508.09960](http://arxiv.org/abs/2508.09960)|null|
-|**2025-08-11**|**PCHands: PCA-based Hand Pose Synergy Representation on Manipulators with N-DoF**|Unconfirmed|[2508.07945](http://arxiv.org/abs/2508.07945)|null|
-|**2025-08-11**|**End-to-End Humanoid Robot Safe and Comfortable Locomotion Policy**|Unconfirmed|[2508.07611](http://arxiv.org/abs/2508.07611)|null|
-|**2025-08-09**|**Learning a Vision-Based Footstep Planner for Hierarchical Walking Control**|Unconfirmed|[2508.06779](http://arxiv.org/abs/2508.06779)|null|
-|**2025-08-07**|**Examining the legibility of humanoid robot arm movements in a pointing task**|Unconfirmed|[2508.05104](http://arxiv.org/abs/2508.05104)|null|
-|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|Unconfirmed|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
-|**2025-08-06**|**On the causality between affective impact and coordinated human-robot reactions**|Unconfirmed|[2508.04834](http://arxiv.org/abs/2508.04834)|null|
-|**2025-08-06**|**Binaural Sound Event Localization and Detection Neural Network based on HRTF Localization Cues for Humanoid Robots**|Unconfirmed|[2508.04333](http://arxiv.org/abs/2508.04333)|null|
-|**2025-08-08**|**Would you let a humanoid play storytelling with your child? A usability study on LLM-powered narrative Human-Robot Interaction**|Unconfirmed|[2508.02505](http://arxiv.org/abs/2508.02505)|null|
-|**2025-08-04**|**Towards Immersive Human-X Interaction: A Real-Time Framework for Physically Plausible Motion Synthesis**|Unconfirmed|[2508.02106](http://arxiv.org/abs/2508.02106)|null|
-|**2025-08-02**|**Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy**|Unconfirmed|[2508.01247](http://arxiv.org/abs/2508.01247)|null|
-|**2025-08-01**|**A Whole-Body Motion Imitation Framework from Human Data for Full-Size Humanoid Robot**|Unconfirmed|[2508.00362](http://arxiv.org/abs/2508.00362)|null|
-|**2025-08-01**|**TOP: Time Optimization Policy for Stable and Accurate Standing Manipulation with Humanoid Robots**|Unconfirmed|[2508.00355](http://arxiv.org/abs/2508.00355)|null|
-|**2025-07-31**|**CHILD (Controller for Humanoid Imitation and Live Demonstration): a Whole-Body Humanoid Teleoperation System**|Unconfirmed|[2508.00162](http://arxiv.org/abs/2508.00162)|null|
 
 </div>
 
-<p class="page-summary">共 940 篇 · 第 16 / 19 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 963 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -98,7 +99,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">16</span>
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
-<a href="./page-19.html">19</a>
+<span class="page-gap">…</span>
+<a href="./page-20.html">20</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 
