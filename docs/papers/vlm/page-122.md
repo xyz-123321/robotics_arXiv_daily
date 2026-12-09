@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 122 / 130 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 122 / 130 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-121.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-26**|**Attention! You Vision Language Model Could Be Maliciously Manipulated**|Unconfirmed|[2505.19911](http://arxiv.org/abs/2505.19911)|**[link](https://github.com/Trustworthy-AI-Group/VMA)**|
+|**2025-05-26**|**Underwater Diffusion Attention Network with Contrastive Language-Image Joint Learning for Underwater Image Enhancement**|Unconfirmed|[2505.19895](http://arxiv.org/abs/2505.19895)|null|
+|**2025-05-26**|**One Surrogate to Fool Them All: Universal, Transferable, and Targeted Adversarial Attacks with CLIP**|Unconfirmed|[2505.19840](http://arxiv.org/abs/2505.19840)|null|
+|**2025-05-26**|**TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning**|Unconfirmed|[2505.19769](http://arxiv.org/abs/2505.19769)|null|
+|**2025-05-26**|**Modeling Beyond MOS: Quality Assessment Models Must Integrate Context, Reasoning, and Multimodality**|Unconfirmed|[2505.19696](http://arxiv.org/abs/2505.19696)|null|
+|**2025-05-26**|**Grounding Language with Vision: A Conditional Mutual Information Calibrated Decoding Strategy for Reducing Hallucinations in LVLMs**|Unconfirmed|[2505.19678](http://arxiv.org/abs/2505.19678)|null|
+|**2025-05-26**|**JailBound: Jailbreaking Internal Safety Boundaries of Vision-Language Models**|Unconfirmed|[2505.19610](http://arxiv.org/abs/2505.19610)|null|
+|**2025-05-26**|**What You Perceive Is What You Conceive: A Cognition-Inspired Framework for Open Vocabulary Image Segmentation**|Unconfirmed|[2505.19569](http://arxiv.org/abs/2505.19569)|null|
+|**2025-05-26**|**FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models**|Unconfirmed|[2505.19536](http://arxiv.org/abs/2505.19536)|**[link](https://github.com/TungChintao/FlowCut)**|
+|**2025-05-26**|**Locality-Aware Zero-Shot Human-Object Interaction Detection**|Unconfirmed|[2505.19503](http://arxiv.org/abs/2505.19503)|**[link](https://github.com/OreoChocolate/LAIN)**|
+|**2025-05-26**|**Enhancing Visual Reliance in Text Generation: A Bayesian Perspective on Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2505.19498](http://arxiv.org/abs/2505.19498)|null|
 |**2025-05-26**|**Unveiling the Compositional Ability Gap in Vision-Language Reasoning Model**|Unconfirmed|[2505.19406](http://arxiv.org/abs/2505.19406)|null|
 |**2025-05-26**|**DiSa: Directional Saliency-Aware Prompt Learning for Generalizable Vision-Language Models**|Unconfirmed|[2505.19373](http://arxiv.org/abs/2505.19373)|null|
 |**2025-05-23**|**VideoGameBench: Can Vision-Language Models complete popular video games?**|Unconfirmed|[2505.18134](http://arxiv.org/abs/2505.18134)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-22**|**MM-MovieDubber: Towards Multi-Modal Learning for Multi-Modal Movie Dubbing**|Unconfirmed|[2505.16279](http://arxiv.org/abs/2505.16279)|null|
 |**2025-05-22**|**When VLMs Meet Image Classification: Test Sets Renovation via Missing Label Identification**|Unconfirmed|[2505.16149](http://arxiv.org/abs/2505.16149)|null|
 |**2025-05-22**|**Steering LVLMs via Sparse Autoencoder for Hallucination Mitigation**|Unconfirmed|[2505.16146](http://arxiv.org/abs/2505.16146)|**[link](https://github.com/huazhenglin2003/SSL)**|
-|**2025-05-21**|**InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition**|Unconfirmed|[2505.15818](http://arxiv.org/abs/2505.15818)|null|
-|**2025-05-21**|**From Grounding to Manipulation: Case Studies of Foundation Model Integration in Embodied Robotic Systems**|Unconfirmed|[2505.15685](http://arxiv.org/abs/2505.15685)|null|
-|**2025-05-21**|**FragFake: A Dataset for Fine-Grained Detection of Edited Images with Vision Language Models**|Unconfirmed|[2505.15644](http://arxiv.org/abs/2505.15644)|null|
-|**2025-05-21**|**Visual Perturbation and Adaptive Hard Negative Contrastive Learning for Compositional Reasoning in Vision-Language Models**|Unconfirmed|[2505.15576](http://arxiv.org/abs/2505.15576)|**[link](https://github.com/nynu-bdai/ahnpl)**|
-|**2025-05-21**|**Clapper: Compact Learning and Video Representation in VLMs**|Unconfirmed|[2505.15529](http://arxiv.org/abs/2505.15529)|null|
-|**2025-05-21**|**Robo2VLM: Visual Question Answering from Large-Scale In-the-Wild Robot Manipulation Datasets**|Unconfirmed|[2505.15517](http://arxiv.org/abs/2505.15517)|null|
-|**2025-05-21**|**Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought**|Unconfirmed|[2505.15510](http://arxiv.org/abs/2505.15510)|null|
-|**2025-05-21**|**Prompt Tuning Vision Language Models with Margin Regularizer for Few-Shot Learning under Distribution Shifts**|Unconfirmed|[2505.15506](http://arxiv.org/abs/2505.15506)|**[link](https://github.com/debarshigit/promptmargin)**|
-|**2025-05-21**|**Beyond Linearity: Squeeze-and-Recalibrate Blocks for Few-Shot Whole Slide Image Classification**|Unconfirmed|[2505.15504](http://arxiv.org/abs/2505.15504)|**[link](https://github.com/BearCleverProud/MR-Block)**|
-|**2025-05-21**|**Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models**|Unconfirmed|[2505.15489](http://arxiv.org/abs/2505.15489)|null|
-|**2025-05-21**|**Chain-of-Focus: Adaptive Visual Search and Zooming for Multimodal Reasoning via RL**|Unconfirmed|[2505.15436](http://arxiv.org/abs/2505.15436)|**[link](https://github.com/xtong-zhang/Chain-of-Focus)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 122 / 130 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 122 / 130 页 · 显示 6051–6100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-121.html" rel="prev">上一页</a>

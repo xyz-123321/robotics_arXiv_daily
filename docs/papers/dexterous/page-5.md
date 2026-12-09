@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 783 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 789 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-15**|**Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation**|Unconfirmed|[2610.22342](http://arxiv.org/abs/2610.22342)|**[link](https://xsparkai.com/Spark-0)**|
+|**2026-10-15**|**Dexterity from Supervised Play**|Unconfirmed|[2610.22340](http://arxiv.org/abs/2610.22340)|**[link](https://play-policy.github.io/)**|
+|**2026-10-15**|**Whole-Body Dexterity**|Unconfirmed|[2610.22184](http://arxiv.org/abs/2610.22184)|null|
+|**2026-10-15**|**Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation**|Unconfirmed|[2610.21180](http://arxiv.org/abs/2610.21180)|null|
+|**2026-10-14**|**EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos**|Unconfirmed|[2610.20904](http://arxiv.org/abs/2610.20904)|null|
+|**2026-10-14**|**KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation**|Unconfirmed|[2610.20552](http://arxiv.org/abs/2610.20552)|null|
 |**2026-10-14**|**TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation**|Unconfirmed|[2610.20320](http://arxiv.org/abs/2610.20320)|**[link](https://github.com/tacclaw-infinity/TacClaw-Infinity)**|
 |**2026-10-14**|**Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation**|Unconfirmed|[2610.19753](http://arxiv.org/abs/2610.19753)|null|
 |**2026-10-14**|**HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning**|Unconfirmed|[2610.19518](http://arxiv.org/abs/2610.19518)|null|
@@ -79,16 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**DITTO-X: Forward and Reverse Teleoperation for Dexterous Manipulation and Human Intervention**|Unconfirmed|[2610.00781](http://arxiv.org/abs/2610.00781)|null|
 |**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|Unconfirmed|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
 |**2026-09-30**|**DexPolicy: Scheduled Exploration for Trajectory-Guided Dexterous Manipulation**|Unconfirmed|[2610.00360](http://arxiv.org/abs/2610.00360)|**[link](https://github.com/AIGeeksGroup/DexPolicy)**|
-|**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|Unconfirmed|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
-|**2026-09-30**|**OccluDex: Hierarchical 3D Visuo-Tactile Representation Learning for Egocentric Dexterous Manipulation under Self-Occlusion**|Unconfirmed|[2609.39017](http://arxiv.org/abs/2609.39017)|null|
-|**2026-09-29**|**Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies**|Unconfirmed|[2609.38537](http://arxiv.org/abs/2609.38537)|null|
-|**2026-09-29**|**Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation**|Unconfirmed|[2609.37398](http://arxiv.org/abs/2609.37398)|null|
-|**2026-09-29**|**Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations**|Unconfirmed|[2609.36676](http://arxiv.org/abs/2609.36676)|null|
-|**2026-09-29**|**HACo: Learning Haptic Active Compliance for Force-Aware Dexterous Manipulation**|Unconfirmed|[2609.36596](http://arxiv.org/abs/2609.36596)|null|
 
 </div>
 
-<p class="page-summary">共 783 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 789 篇 · 第 5 / 16 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

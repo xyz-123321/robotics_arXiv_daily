@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 34 / 130 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 34 / 130 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-29**|**HumanCLAW: Can Vision-Language Models Act Through a Body?**|Unconfirmed|[2607.27180](http://arxiv.org/abs/2607.27180)|**[link](https://human-claw.github.io/)**|
+|**2026-07-29**|**Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs**|Unconfirmed|[2607.27122](http://arxiv.org/abs/2607.27122)|null|
+|**2026-07-29**|**Prior Directions: Why GUI Grounding Gets Locked in the Past**|Unconfirmed|[2607.26913](http://arxiv.org/abs/2607.26913)|**[link](https://github.com/phare111/prior-directions)**|
+|**2026-07-29**|**Hearsay: Vision-Language Medical Diagnoses Without an Image**|Unconfirmed|[2607.26886](http://arxiv.org/abs/2607.26886)|null|
+|**2026-07-29**|**Dual Inversion for Text-to-Image Diffusion Models: From Both Prompt and Noise Perspectives**|Unconfirmed|[2607.26735](http://arxiv.org/abs/2607.26735)|null|
+|**2026-07-29**|**Level, Sharpness, and Corpus: Why Zero-Shot OOD Detector Rankings Do Not Transfer**|Unconfirmed|[2607.26582](http://arxiv.org/abs/2607.26582)|null|
+|**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|Unconfirmed|[2607.26579](http://arxiv.org/abs/2607.26579)|null|
+|**2026-07-29**|**Recover, Decode, Reguard: Guard-Agnostic Defense Amplification againstEncoded VLM Jailbreaks**|Unconfirmed|[2607.26574](http://arxiv.org/abs/2607.26574)|null|
+|**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|Unconfirmed|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
+|**2026-07-29**|**MedARC: Training-Free Adaptive Redundancy Compression of Visual Tokens for 3D Medical Vision-Language Models**|Unconfirmed|[2607.26554](http://arxiv.org/abs/2607.26554)|null|
+|**2026-07-29**|**TPCD: Tone-Pressure Contrastive Decoding and the Label-Free Gating Bottleneck in Vision-Language Models**|Unconfirmed|[2607.26536](http://arxiv.org/abs/2607.26536)|null|
 |**2026-07-29**|**EgoSafe: A First-Person Mobile-Captured Benchmark for Visual Safety Understanding**|Unconfirmed|[2607.26518](http://arxiv.org/abs/2607.26518)|null|
 |**2026-07-28**|**Rethinking Clinical Relevance in Chest X-ray Machine Learning: How Evaluation References Define Performance**|Unconfirmed|[2607.26333](http://arxiv.org/abs/2607.26333)|null|
 |**2026-07-28**|**VetClaw: An Edge-Cloud Multimodal Agentic System for Veterinary Disease Screening**|Unconfirmed|[2607.26042](http://arxiv.org/abs/2607.26042)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-24**|**Small Vision-Language Models Know When They Are Wrong But Cannot Say So: A Two-Model Study of Stated versus Internal Confidence Under Realistic Image Degradation**|Unconfirmed|[2607.22034](http://arxiv.org/abs/2607.22034)|null|
 |**2026-07-24**|**EVL-MCoT: Enhanced Vision-Language Multi-CoT for Harmful Meme Detection**|Unconfirmed|[2607.22016](http://arxiv.org/abs/2607.22016)|**[link](https://github.com/BGWH123/EVL-MCoT)**|
 |**2026-07-24**|**TextSLIP: Text Self-Supervised CLIP for Medical Report Generation**|Unconfirmed|[2607.21970](http://arxiv.org/abs/2607.21970)|null|
-|**2026-07-24**|**Low-Altitude Channel Multipath Prediction via Panoramic Perception and Vision-Language Model**|Unconfirmed|[2607.21953](http://arxiv.org/abs/2607.21953)|null|
-|**2026-07-23**|**Be Consistent! Enhancing Robust Visual Reasoning in LVLMs with Consistency Constraints**|Unconfirmed|[2607.21722](http://arxiv.org/abs/2607.21722)|null|
-|**2026-07-23**|**Pixels for Programs? A Cross-Provider Case Study of Input-Token Accounting for Source Code as Text and Images**|Unconfirmed|[2607.21672](http://arxiv.org/abs/2607.21672)|null|
-|**2026-07-23**|**Ordered Action Tokens for Visuomotor Policy Learning**|Unconfirmed|[2607.21670](http://arxiv.org/abs/2607.21670)|null|
-|**2026-07-23**|**3D-Aware VLMs with Implicit and Explicit Geometries**|Unconfirmed|[2607.21595](http://arxiv.org/abs/2607.21595)|**[link](https://github.com/Vegetebird/VLM-IE3D)**|
-|**2026-07-23**|**MIRROR: Learning from the Other View for Multi-Modal Reasoning**|Unconfirmed|[2607.21552](http://arxiv.org/abs/2607.21552)|null|
-|**2026-07-23**|**Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach**|Unconfirmed|[2607.21417](http://arxiv.org/abs/2607.21417)|null|
-|**2026-07-23**|**When Are Reasoning-Based Guardrails Not Efficient? ResponseGuard: A Fast Vision-Language Guard for Real-Time Moderation**|Unconfirmed|[2607.21401](http://arxiv.org/abs/2607.21401)|**[link](https://ndb796.github.io/ResponseGuard)**|
-|**2026-07-23**|**CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA**|Unconfirmed|[2607.21155](http://arxiv.org/abs/2607.21155)|null|
-|**2026-07-23**|**Do Pathology Vision-Language Models Truly See Pathology?**|Unconfirmed|[2607.21065](http://arxiv.org/abs/2607.21065)|null|
-|**2026-07-23**|**GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Models for Remote Sensing Image Interpretation**|Unconfirmed|[2607.21036](http://arxiv.org/abs/2607.21036)|**[link](https://github.com/fuyimin96/GeoThreat)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 34 / 130 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 34 / 130 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

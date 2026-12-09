@@ -1,37 +1,37 @@
 {
-  "last_successful_fetch": "2026-12-08T10:53:50.690389+00:00",
+  "last_successful_fetch": "2026-12-09T11:13:31.881398+00:00",
   "topics": {
     "Agentic Robotics": {
       "fetched": 163,
-      "since": "2026-11-24"
+      "since": "2026-11-25"
     },
     "VLA": {
-      "fetched": 314,
-      "since": "2026-11-24"
+      "fetched": 319,
+      "since": "2026-11-25"
     },
     "Robot-Free Data": {
-      "fetched": 26,
-      "since": "2026-11-24"
+      "fetched": 25,
+      "since": "2026-11-25"
     },
     "Robot RL": {
       "fetched": 220,
-      "since": "2026-11-24"
+      "since": "2026-11-25"
     },
     "VLM": {
-      "fetched": 188,
-      "since": "2026-11-24"
+      "fetched": 186,
+      "since": "2026-11-25"
     },
     "Manipulation": {
-      "fetched": 258,
-      "since": "2026-11-24"
+      "fetched": 251,
+      "since": "2026-11-25"
     },
     "Humanoid": {
-      "fetched": 129,
-      "since": "2026-11-24"
+      "fetched": 138,
+      "since": "2026-11-25"
     },
     "Dexterous": {
-      "fetched": 87,
-      "since": "2026-11-24"
+      "fetched": 86,
+      "since": "2026-11-25"
     }
   }
 }

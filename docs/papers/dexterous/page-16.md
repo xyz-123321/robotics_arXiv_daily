@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 783 篇 · 第 16 / 16 页 · 显示 751–783 篇 · 每页 50 篇</p>
+<p class="page-summary">共 789 篇 · 第 16 / 16 页 · 显示 751–789 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -30,6 +30,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-08**|**Functionally graded keratin facilitates tactile sensing in elephant whiskers**|Unconfirmed|[2504.07143](http://arxiv.org/abs/2504.07143)|null|
+|**2025-04-08**|**ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface**|Unconfirmed|[2504.06156](http://arxiv.org/abs/2504.06156)|null|
+|**2025-04-06**|**DexTOG: Learning Task-Oriented Dexterous Grasp with Language**|Unconfirmed|[2504.04573](http://arxiv.org/abs/2504.04573)|null|
+|**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|Unconfirmed|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
+|**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|Unconfirmed|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
+|**2025-09-11**|**Dexterous Manipulation through Imitation Learning: A Survey**|Unconfirmed|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
 |**2025-03-29**|**Dexterous Non-Prehensile Manipulation for Ungraspable Object via Extrinsic Dexterity**|Unconfirmed|[2503.23120](http://arxiv.org/abs/2503.23120)|null|
 |**2025-03-27**|**ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning**|Unconfirmed|[2503.21860](http://arxiv.org/abs/2503.21860)|null|
 |**2025-03-25**|**G-DexGrasp: Generalizable Dexterous Grasping Synthesis Via Part-Aware Prior Retrieval and Prior-Assisted Generation**|Unconfirmed|[2503.19457](http://arxiv.org/abs/2503.19457)|null|
@@ -66,7 +72,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 783 篇 · 第 16 / 16 页 · 显示 751–783 篇 · 每页 50 篇</p>
+<p class="page-summary">共 789 篇 · 第 16 / 16 页 · 显示 751–789 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

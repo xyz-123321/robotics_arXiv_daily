@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-24**|**Low-Altitude Channel Multipath Prediction via Panoramic Perception and Vision-Language Model**|Unconfirmed|[2607.21953](http://arxiv.org/abs/2607.21953)|null|
+|**2026-07-23**|**Be Consistent! Enhancing Robust Visual Reasoning in LVLMs with Consistency Constraints**|Unconfirmed|[2607.21722](http://arxiv.org/abs/2607.21722)|null|
+|**2026-07-23**|**Pixels for Programs? A Cross-Provider Case Study of Input-Token Accounting for Source Code as Text and Images**|Unconfirmed|[2607.21672](http://arxiv.org/abs/2607.21672)|null|
+|**2026-07-23**|**Ordered Action Tokens for Visuomotor Policy Learning**|Unconfirmed|[2607.21670](http://arxiv.org/abs/2607.21670)|null|
+|**2026-07-23**|**3D-Aware VLMs with Implicit and Explicit Geometries**|Unconfirmed|[2607.21595](http://arxiv.org/abs/2607.21595)|**[link](https://github.com/Vegetebird/VLM-IE3D)**|
+|**2026-07-23**|**MIRROR: Learning from the Other View for Multi-Modal Reasoning**|Unconfirmed|[2607.21552](http://arxiv.org/abs/2607.21552)|null|
+|**2026-07-23**|**Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach**|Unconfirmed|[2607.21417](http://arxiv.org/abs/2607.21417)|null|
+|**2026-07-23**|**When Are Reasoning-Based Guardrails Not Efficient? ResponseGuard: A Fast Vision-Language Guard for Real-Time Moderation**|Unconfirmed|[2607.21401](http://arxiv.org/abs/2607.21401)|**[link](https://ndb796.github.io/ResponseGuard)**|
+|**2026-07-23**|**CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA**|Unconfirmed|[2607.21155](http://arxiv.org/abs/2607.21155)|null|
+|**2026-07-23**|**Do Pathology Vision-Language Models Truly See Pathology?**|Unconfirmed|[2607.21065](http://arxiv.org/abs/2607.21065)|null|
+|**2026-07-23**|**GeoThreat: Transferable Targeted Adversarial Attacks on Large Vision-Language Models for Remote Sensing Image Interpretation**|Unconfirmed|[2607.21036](http://arxiv.org/abs/2607.21036)|**[link](https://github.com/fuyimin96/GeoThreat)**|
 |**2026-07-23**|**ZONDA: Zero-shot Object Navigation with Dynamic Avoidance in Multi-floor Environments**|Unconfirmed|[2607.21025](http://arxiv.org/abs/2607.21025)|null|
 |**2026-07-23**|**ProCap: Prominence-guided Object Rectification for Faithful and Comprehensive Video Captioning**|Unconfirmed|[2607.21022](http://arxiv.org/abs/2607.21022)|null|
 |**2026-07-23**|**Sparse Concept Channels in Frozen 3D CT Vision Encoders**|Unconfirmed|[2607.20993](http://arxiv.org/abs/2607.20993)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-20**|**Simple Domain Generalization for Strong Pixel-Level Image Tampering Detection in Modern VLMs**|Unconfirmed|[2607.18230](http://arxiv.org/abs/2607.18230)|**[link](https://github.com/VILA-Lab/PIXAR-DG)**|
 |**2026-07-20**|**SEE: Structure-aware Exploring \& Exploiting for Long-horizon GUI Agent Trajectory Synthesis**|Unconfirmed|[2607.18046](http://arxiv.org/abs/2607.18046)|null|
 |**2026-07-20**|**Anticipate Before Acting: Future-State-Conditioned Vision-Language Navigation**|Unconfirmed|[2607.18042](http://arxiv.org/abs/2607.18042)|null|
-|**2026-07-20**|**ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding**|Unconfirmed|[2607.17884](http://arxiv.org/abs/2607.17884)|null|
-|**2026-07-20**|**PRiSM: Prototype Regularization for Few-Shot VLMs**|Unconfirmed|[2607.17820](http://arxiv.org/abs/2607.17820)|null|
-|**2026-07-20**|**Measuring Monosemanticity in Sparse Autoencoders via Latent Activation Coherence**|Unconfirmed|[2607.17770](http://arxiv.org/abs/2607.17770)|null|
-|**2026-07-20**|**VLN-AVP: Zero-Shot Vision-Language Navigation with Hybrid Long-Short-Term Memory for Autonomous Valet Parking**|Unconfirmed|[2607.17767](http://arxiv.org/abs/2607.17767)|null|
-|**2026-07-20**|**Learning to Detect Cross-Modal Negation: An Analysis of Latent Representations and an Attention-Based Solution**|Unconfirmed|[2607.17712](http://arxiv.org/abs/2607.17712)|**[link](https://ieeexplore.ieee.org/abstract/document/11527861)**|
-|**2026-07-20**|**Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation**|Unconfirmed|[2607.17693](http://arxiv.org/abs/2607.17693)|null|
-|**2026-07-20**|**LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation**|Unconfirmed|[2607.17653](http://arxiv.org/abs/2607.17653)|**[link](https://github.com/iamjingli/LFM)**|
-|**2026-07-20**|**Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation**|Unconfirmed|[2607.17499](http://arxiv.org/abs/2607.17499)|null|
-|**2026-07-19**|**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**|Unconfirmed|[2607.17323](http://arxiv.org/abs/2607.17323)|null|
-|**2026-07-19**|**LenGuard-GPC: Length Guarding with Guided-Prompt Consistency for Spatial Reasoning Reinforce Learning**|Unconfirmed|[2607.17243](http://arxiv.org/abs/2607.17243)|null|
-|**2026-07-19**|**Searching for Task-Specific Vision Paths: Evolutionary Block Pruning Across Vision-Language Models**|Unconfirmed|[2607.17052](http://arxiv.org/abs/2607.17052)|**[link](https://github.com/TarunTomar122/vision-pathways)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 35 / 130 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

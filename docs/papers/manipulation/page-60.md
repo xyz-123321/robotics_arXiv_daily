@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4285 篇 · 第 60 / 86 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 60 / 87 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-61.html">61</a>
 <a href="./page-62.html">62</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-61.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-25**|**Collaborate sim and real: Robot Bin Packing Learning in Real-world and Physical Engine**|Unconfirmed|[2511.19932](http://arxiv.org/abs/2511.19932)|null|
+|**2025-11-25**|**GigaWorld-0: World Models as Data Engine to Empower Embodied AI**|Unconfirmed|[2511.19861](http://arxiv.org/abs/2511.19861)|**[link](https://gigaworld0.github.io/)**|
+|**2025-11-25**|**Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation**|Unconfirmed|[2511.19859](http://arxiv.org/abs/2511.19859)|null|
+|**2025-11-24**|**Multi-Hypotheses Ego-Tracking for Resilient Navigation**|Unconfirmed|[2511.19770](http://arxiv.org/abs/2511.19770)|null|
+|**2025-11-24**|**Robot-Powered Data Flywheels: Deploying Robots in the Wild for Continual Data Collection and Foundation Model Adaptation**|Unconfirmed|[2511.19647](http://arxiv.org/abs/2511.19647)|null|
+|**2025-11-24**|**Mixture of Horizons in Action Chunking**|Unconfirmed|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
+|**2025-11-24**|**Real-Time Object Tracking with On-Device Deep Learning for Adaptive Beamforming in Dynamic Acoustic Environments**|Unconfirmed|[2511.19396](http://arxiv.org/abs/2511.19396)|null|
+|**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|Unconfirmed|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
+|**2025-11-24**|**Efficient Optimization of a Permanent Magnet Array for a Stable 2D Trap**|Unconfirmed|[2511.19201](http://arxiv.org/abs/2511.19201)|null|
+|**2025-11-24**|**Analysis of Deep-Learning Methods in an ISO/TS 15066-Compliant Human-Robot Safety Framework**|Unconfirmed|[2511.19094](http://arxiv.org/abs/2511.19094)|null|
+|**2025-11-24**|**ReEXplore: Improving MLLMs for Embodied Exploration with Contextualized Retrospective Experience Replay**|Unconfirmed|[2511.19033](http://arxiv.org/abs/2511.19033)|null|
+|**2025-11-24**|**Multi-Agent Monocular Dense SLAM With 3D Reconstruction Priors**|Unconfirmed|[2511.19031](http://arxiv.org/abs/2511.19031)|null|
+|**2025-11-24**|**AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention**|Unconfirmed|[2511.18960](http://arxiv.org/abs/2511.18960)|null|
+|**2025-11-24**|**Learning to Compress Graphs via Dual Agents for Consistent Topological Robustness Evaluation**|Unconfirmed|[2511.18958](http://arxiv.org/abs/2511.18958)|null|
+|**2025-11-24**|**Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation**|Unconfirmed|[2511.18950](http://arxiv.org/abs/2511.18950)|null|
+|**2025-11-24**|**Accelerating Reinforcement Learning via Error-Related Human Brain Signals**|Unconfirmed|[2511.18878](http://arxiv.org/abs/2511.18878)|null|
+|**2025-11-24**|**AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion**|Unconfirmed|[2511.18857](http://arxiv.org/abs/2511.18857)|null|
+|**2025-11-24**|**Any4D: Open-Prompt 4D Generation from Natural Language and Images**|Unconfirmed|[2511.18746](http://arxiv.org/abs/2511.18746)|null|
+|**2025-11-23**|**AutoFocus-IL: VLM-based Saliency Maps for Data-Efficient Visual Imitation Learning without Extra Human Annotations**|Unconfirmed|[2511.18617](http://arxiv.org/abs/2511.18617)|**[link](http://autofocus-il.github.io/)**|
+|**2025-11-23**|**Object-centric Task Representation and Transfer using Diffused Orientation Fields**|Unconfirmed|[2511.18563](http://arxiv.org/abs/2511.18563)|**[link](https://github.com/idiap/diffused_fields_robotics)**|
+|**2025-11-23**|**SafeFall: Learning Protective Control for Humanoid Robots**|Unconfirmed|[2511.18509](http://arxiv.org/abs/2511.18509)|null|
 |**2025-11-23**|**ORIGAMISPACE: Benchmarking Multimodal LLMs in Multi-Step Spatial Reasoning with Mathematical Constraints**|Unconfirmed|[2511.18450](http://arxiv.org/abs/2511.18450)|null|
 |**2025-11-23**|**Learning Visually Interpretable Oscillator Networks for Soft Continuum Robots from Video**|Unconfirmed|[2511.18322](http://arxiv.org/abs/2511.18322)|**[link](https://github.com/UThenrik/visual_oscillators_for_SCR)**|
 |**2025-11-23**|**MicCheck: Repurposing Off-the-Shelf Pin Microphones for Easy and Low-Cost Contact Sensing**|Unconfirmed|[2511.18299](http://arxiv.org/abs/2511.18299)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
 |**2025-11-20**|**DynaMimicGen: A Data Generation Framework for Robot Learning of Dynamic Tasks**|Unconfirmed|[2511.16223](http://arxiv.org/abs/2511.16223)|null|
 |**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
-|**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|Unconfirmed|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
-|**2025-11-20**|**EvoVLA: Self-Evolving Vision-Language-Action Model**|Unconfirmed|[2511.16166](http://arxiv.org/abs/2511.16166)|**[link](https://github.com/AIGeeksGroup/EvoVLA)**|
-|**2025-11-20**|**MagBotSim: Physics-Based Simulation and Reinforcement Learning Environments for Magnetic Robotics**|Unconfirmed|[2511.16158](http://arxiv.org/abs/2511.16158)|null|
-|**2025-11-20**|**Real-Time 3D Object Detection with Inference-Aligned Learning**|Unconfirmed|[2511.16140](http://arxiv.org/abs/2511.16140)|null|
-|**2025-11-20**|**Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers**|Unconfirmed|[2511.16050](http://arxiv.org/abs/2511.16050)|null|
-|**2025-11-20**|**PushingBots: Collaborative Pushing via Neural Accelerated Combinatorial Hybrid Optimization**|Unconfirmed|[2511.15995](http://arxiv.org/abs/2511.15995)|null|
-|**2025-11-19**|**Optimus-Q: Utilizing Federated Learning in Adaptive Robots for Intelligent Nuclear Power Plant Operations through Quantum Cryptography**|Unconfirmed|[2511.15614](http://arxiv.org/abs/2511.15614)|null|
-|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
-|**2025-11-19**|**Learning from Mistakes: Loss-Aware Memory Enhanced Continual Learning for LiDAR Place Recognition**|Unconfirmed|[2511.15597](http://arxiv.org/abs/2511.15597)|**[link](https://github.com/repo/KDF-plus)**|
-|**2025-11-19**|**NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**|Unconfirmed|[2511.15532](http://arxiv.org/abs/2511.15532)|null|
-|**2025-11-19**|**Decentralized Gaussian Process Classification and an Application in Subsea Robotics**|Unconfirmed|[2511.15529](http://arxiv.org/abs/2511.15529)|null|
-|**2025-11-19**|**Theoretical Closed-loop Stability Bounds for Dynamical System Coupled with Diffusion Policies**|Unconfirmed|[2511.15520](http://arxiv.org/abs/2511.15520)|null|
-|**2025-11-19**|**IPR-1: Interactive Physical Reasoner**|Unconfirmed|[2511.15407](http://arxiv.org/abs/2511.15407)|**[link](https://mybearyzhang.github.io/ipr-1)**|
-|**2025-11-19**|**Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention**|Unconfirmed|[2511.15358](http://arxiv.org/abs/2511.15358)|null|
-|**2025-11-19**|**Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation**|Unconfirmed|[2511.15292](http://arxiv.org/abs/2511.15292)|null|
-|**2025-11-19**|**Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments**|Unconfirmed|[2511.15284](http://arxiv.org/abs/2511.15284)|null|
-|**2025-11-19**|**Look, Zoom, Understand: The Robotic Eyeball for Embodied Perception**|Unconfirmed|[2511.15279](http://arxiv.org/abs/2511.15279)|null|
-|**2025-11-19**|**Behavior Trees vs Executable Ontologies: a Comparative Analysis of Robot Control Paradigms**|Unconfirmed|[2511.15274](http://arxiv.org/abs/2511.15274)|null|
-|**2025-11-19**|**Symmetry-Breaking in Multi-Agent Navigation: Winding Number-Aware MPC with a Learned Topological Strategy**|Unconfirmed|[2511.15239](http://arxiv.org/abs/2511.15239)|**[link](https://github.com/omron-sinicx/WNumMPC)**|
-|**2025-11-19**|**Efficient Transformer-Integrated Deep Neural Architectures for Robust EEG Decoding of Complex Visual Imagery**|Unconfirmed|[2511.15218](http://arxiv.org/abs/2511.15218)|null|
-|**2025-11-19**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 4285 篇 · 第 60 / 86 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 60 / 87 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-61.html">61</a>
 <a href="./page-62.html">62</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-61.html" rel="next">下一页</a>
 </nav>
 

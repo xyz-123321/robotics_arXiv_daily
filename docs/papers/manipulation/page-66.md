@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4285 篇 · 第 66 / 86 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 66 / 87 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-67.html">67</a>
 <a href="./page-68.html">68</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-67.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-14**|**Fast Visuomotor Policy for Robotic Manipulation**|Unconfirmed|[2510.12483](http://arxiv.org/abs/2510.12483)|null|
+|**2025-10-14**|**Robot Learning: A Tutorial**|Unconfirmed|[2510.12403](http://arxiv.org/abs/2510.12403)|null|
+|**2025-10-14**|**Improving Generative Behavior Cloning via Self-Guidance and Adaptive Chunking**|Unconfirmed|[2510.12392](http://arxiv.org/abs/2510.12392)|**[link](https://github.com/junhyukso/SGAC)**|
+|**2025-10-14**|**Learning Social Navigation from Positive and Negative Demonstrations and Rule-Based Specifications**|Unconfirmed|[2510.12215](http://arxiv.org/abs/2510.12215)|**[link](https://chanwookim971024.github.io/PioneeR/)**|
+|**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|Unconfirmed|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
+|**2025-10-14**|**ManiAgent: An Agentic Framework for General Robotic Manipulation**|Unconfirmed|[2510.11660](http://arxiv.org/abs/2510.11660)|null|
+|**2025-10-13**|**HiMaCon: Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data**|Unconfirmed|[2510.11321](http://arxiv.org/abs/2510.11321)|null|
+|**2025-10-13**|**FOSSIL: Harnessing Feedback on Suboptimal Samples for Data-Efficient Generalisation with Imitation Learning for Embodied Vision-and-Language Tasks**|Unconfirmed|[2510.11307](http://arxiv.org/abs/2510.11307)|null|
+|**2025-10-13**|**DemoHLM: From One Demonstration to Generalizable Humanoid Loco-Manipulation**|Unconfirmed|[2510.11258](http://arxiv.org/abs/2510.11258)|null|
+|**2025-10-13**|**Towards a Unified Understanding of Robot Manipulation: A Comprehensive Survey**|Unconfirmed|[2510.10903](http://arxiv.org/abs/2510.10903)|**[link](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation)**|
+|**2025-10-12**|**High-Fidelity Simulated Data Generation for Real-World Zero-Shot Robotic Manipulation Learning with Gaussian Splatting**|Unconfirmed|[2510.10637](http://arxiv.org/abs/2510.10637)|null|
+|**2025-10-12**|**Population-Coded Spiking Neural Networks for High-Dimensional Robotic Control**|Unconfirmed|[2510.10516](http://arxiv.org/abs/2510.10516)|null|
+|**2025-10-12**|**Data-driven simulator of multi-animal behavior with unknown dynamics via offline and online reinforcement learning**|Unconfirmed|[2510.10451](http://arxiv.org/abs/2510.10451)|null|
+|**2025-10-11**|**X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model**|Unconfirmed|[2510.10274](http://arxiv.org/abs/2510.10274)|null|
+|**2025-10-11**|**A3RNN: Bi-directional Fusion of Bottom-up and Top-down Process for Developmental Visual Attention in Robots**|Unconfirmed|[2510.10221](http://arxiv.org/abs/2510.10221)|null|
+|**2025-10-11**|**UF-RNN: Real-Time Adaptive Motion Generation Using Uncertainty-Driven Foresight Prediction**|Unconfirmed|[2510.10217](http://arxiv.org/abs/2510.10217)|null|
+|**2025-10-15**|**Ctrl-World: A Controllable Generative World Model for Robot Manipulation**|Unconfirmed|[2510.10125](http://arxiv.org/abs/2510.10125)|null|
+|**2025-10-10**|**VITA-VLA: Efficiently Teaching Vision-Language Models to Act via Action Expert Distillation**|Unconfirmed|[2510.09607](http://arxiv.org/abs/2510.09607)|**[link](https://ltbai.github.io/VITA-VLA/)**|
+|**2025-10-13**|**Guiding Energy-Efficient Locomotion through Impact Mitigation Rewards**|Unconfirmed|[2510.09543](http://arxiv.org/abs/2510.09543)|null|
+|**2025-10-10**|**Autonomous Soft Robotic Guidewire Navigation via Imitation Learning**|Unconfirmed|[2510.09497](http://arxiv.org/abs/2510.09497)|null|
+|**2025-10-13**|**Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning**|Unconfirmed|[2510.09487](http://arxiv.org/abs/2510.09487)|null|
 |**2025-10-13**|**Failure Prediction at Runtime for Generative Robot Policies**|Unconfirmed|[2510.09459](http://arxiv.org/abs/2510.09459)|**[link](https://tum-lsy.github.io/fiper_website.)**|
 |**2025-10-10**|**Rate optimal learning of equilibria from data**|Unconfirmed|[2510.09325](http://arxiv.org/abs/2510.09325)|null|
 |**2025-10-10**|**Glovity: Learning Dexterous Contact-Rich Manipulation via Spatial Wrench Feedback Teleoperation System**|Unconfirmed|[2510.09229](http://arxiv.org/abs/2510.09229)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-07**|**Teaching Machines to Speak Using Articulatory Control**|Unconfirmed|[2510.05619](http://arxiv.org/abs/2510.05619)|null|
 |**2025-10-07**|**Correlation-Aware Dual-View Pose and Velocity Estimation for Dynamic Robotic Manipulation**|Unconfirmed|[2510.05536](http://arxiv.org/abs/2510.05536)|null|
 |**2025-10-06**|**VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing**|Unconfirmed|[2510.05213](http://arxiv.org/abs/2510.05213)|null|
-|**2025-10-06**|**Curiosity-Driven Co-Development of Action and Language in Robots Through Self-Exploration**|Unconfirmed|[2510.05013](http://arxiv.org/abs/2510.05013)|null|
-|**2025-10-06**|**Hands-Free Heritage: Automated 3D Scanning for Cultural Heritage Digitization**|Unconfirmed|[2510.04781](http://arxiv.org/abs/2510.04781)|null|
-|**2025-10-06**|**MobRT: A Digital Twin-Based Framework for Scalable Learning in Mobile Manipulation**|Unconfirmed|[2510.04592](http://arxiv.org/abs/2510.04592)|null|
-|**2025-10-05**|**Reliable and Scalable Robot Policy Evaluation with Imperfect Simulators**|Unconfirmed|[2510.04354](http://arxiv.org/abs/2510.04354)|null|
-|**2025-10-05**|**RAP: 3D Rasterization Augmented End-to-End Planning**|Unconfirmed|[2510.04333](http://arxiv.org/abs/2510.04333)|null|
-|**2025-10-04**|**NoTVLA: Narrowing of Dense Action Trajectories for Generalizable Robot Manipulation**|Unconfirmed|[2510.03895](http://arxiv.org/abs/2510.03895)|null|
-|**2025-10-04**|**EmbodiSwap for Zero-Shot Robot Imitation Learning**|Unconfirmed|[2510.03706](http://arxiv.org/abs/2510.03706)|**[link](https://drive.google.com/file/d/1UccngwgPqUwPMhBja7JrXfZoTquCx_Qe/view?usp=sharing)**|
-|**2025-10-04**|**Dissecting Larval Zebrafish Hunting using Deep Reinforcement Learning Trained RNN Agents**|Unconfirmed|[2510.03699](http://arxiv.org/abs/2510.03699)|null|
-|**2025-10-04**|**Learning to Act Through Contact: A Unified View of Multi-Task Robot Learning**|Unconfirmed|[2510.03599](http://arxiv.org/abs/2510.03599)|null|
-|**2025-10-03**|**Warm-Starting Optimization-Based Motion Planning for Robotic Manipulators via Point Cloud-Conditioned Flow Matching**|Unconfirmed|[2510.03460](http://arxiv.org/abs/2510.03460)|null|
-|**2025-10-03**|**Mask2IV: Interaction-Centric Video Generation via Mask Trajectories**|Unconfirmed|[2510.03135](http://arxiv.org/abs/2510.03135)|**[link](https://reagan1311.github.io/mask2iv)**|
-|**2025-10-03**|**Learning Stability Certificate for Robotics in Real-World Environments**|Unconfirmed|[2510.03123](http://arxiv.org/abs/2510.03123)|**[link](https://github.com/HansOersted/stability)**|
-|**2025-10-06**|**Distributional Inverse Reinforcement Learning**|Unconfirmed|[2510.03013](http://arxiv.org/abs/2510.03013)|null|
-|**2025-10-03**|**Action Deviation-Aware Inference for Low-Latency Wireless Robots**|Unconfirmed|[2510.02851](http://arxiv.org/abs/2510.02851)|null|
-|**2025-10-03**|**Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data**|Unconfirmed|[2510.02738](http://arxiv.org/abs/2510.02738)|null|
-|**2025-10-02**|**A Recipe for Efficient Sim-to-Real Transfer in Manipulation with Online Imitation-Pretrained World Models**|Unconfirmed|[2510.02538](http://arxiv.org/abs/2510.02538)|null|
-|**2025-10-02**|**U-LAG: Uncertainty-Aware, Lag-Adaptive Goal Retargeting for Robotic Manipulation**|Unconfirmed|[2510.02526](http://arxiv.org/abs/2510.02526)|null|
-|**2025-10-02**|**Beyond Imitation: Recovering Dense Rewards from Demonstrations**|Unconfirmed|[2510.02493](http://arxiv.org/abs/2510.02493)|null|
-|**2025-10-02**|**ARMADA: Autonomous Online Failure Detection and Human Shared Control Empower Scalable Real-world Deployment and Adaptation**|Unconfirmed|[2510.02298](http://arxiv.org/abs/2510.02298)|null|
-|**2025-10-02**|**Do You Know Where Your Camera Is? View-Invariant Policy Learning with Camera Conditioning**|Unconfirmed|[2510.02268](http://arxiv.org/abs/2510.02268)|null|
-|**2025-10-02**|**GRACE: A Language Model Framework for Explainable Inverse Reinforcement Learning**|Unconfirmed|[2510.02180](http://arxiv.org/abs/2510.02180)|null|
 
 </div>
 
-<p class="page-summary">共 4285 篇 · 第 66 / 86 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 66 / 87 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-67.html">67</a>
 <a href="./page-68.html">68</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-67.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-15**|**VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models**|Unconfirmed|[2510.13808](http://arxiv.org/abs/2510.13808)|**[link](https://github.com/dominickrei/VisCoP)**|
+|**2025-10-15**|**Generative Universal Verifier as Multimodal Meta-Reasoner**|Unconfirmed|[2510.13804](http://arxiv.org/abs/2510.13804)|null|
+|**2025-10-15**|**Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2510.13394](http://arxiv.org/abs/2510.13394)|**[link](https://shinmohuang.github.io/spatialdise_page/)**|
+|**2025-10-15**|**DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning**|Unconfirmed|[2510.13375](http://arxiv.org/abs/2510.13375)|null|
+|**2025-10-15**|**Language as a Label: Zero-Shot Multimodal Classification of Everyday Postures under Data Scarcity**|Unconfirmed|[2510.13364](http://arxiv.org/abs/2510.13364)|null|
+|**2025-10-15**|**Improving Visual Recommendation on E-commerce Platforms Using Vision-Language Models**|Unconfirmed|[2510.13359](http://arxiv.org/abs/2510.13359)|null|
+|**2025-10-15**|**Self-Augmented Visual Contrastive Decoding**|Unconfirmed|[2510.13315](http://arxiv.org/abs/2510.13315)|null|
+|**2025-10-15**|**MMLongCite: A Benchmark for Evaluating Fidelity of Long-Context Vision-Language Models**|Unconfirmed|[2510.13276](http://arxiv.org/abs/2510.13276)|null|
+|**2025-10-15**|**Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs**|Unconfirmed|[2510.13251](http://arxiv.org/abs/2510.13251)|null|
+|**2025-10-15**|**What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging**|Unconfirmed|[2510.13232](http://arxiv.org/abs/2510.13232)|null|
+|**2025-10-15**|**SHIELD: Classifier-Guided Prompting for Robust and Safer LVLMs**|Unconfirmed|[2510.13190](http://arxiv.org/abs/2510.13190)|null|
 |**2025-10-15**|**VLA-0: Building State-of-the-Art VLAs with Zero Modification**|Unconfirmed|[2510.13054](http://arxiv.org/abs/2510.13054)|null|
 |**2025-10-14**|**SVAG-Bench: A Large-Scale Benchmark for Multi-Instance Spatio-temporal Video Action Grounding**|Unconfirmed|[2510.13016](http://arxiv.org/abs/2510.13016)|null|
 |**2025-10-14**|**Scope: Selective Cross-modal Orchestration of Visual Perception Experts**|Unconfirmed|[2510.12974](http://arxiv.org/abs/2510.12974)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**IUT-Plug: A Plug-in tool for Interleaved Image-Text Generation**|Unconfirmed|[2510.10969](http://arxiv.org/abs/2510.10969)|null|
 |**2025-10-13**|**MC#: Mixture Compressor for Mixture-of-Experts Large Models**|Unconfirmed|[2510.10962](http://arxiv.org/abs/2510.10962)|null|
 |**2025-10-13**|**FG-CLIP 2: A Bilingual Fine-grained Vision-Language Alignment Model**|Unconfirmed|[2510.10921](http://arxiv.org/abs/2510.10921)|null|
-|**2025-10-13**|**Topological Alignment of Shared Vision-Language Embedding Space**|Unconfirmed|[2510.10889](http://arxiv.org/abs/2510.10889)|**[link](https://github.com/junwon0/ToMCLIP.git)**|
-|**2025-10-10**|**StreamingVLM: Real-Time Understanding for Infinite Video Streams**|Unconfirmed|[2510.09608](http://arxiv.org/abs/2510.09608)|**[link](https://github.com/mit-han-lab/streaming-vlm)**|
-|**2025-10-10**|**VITA-VLA: Efficiently Teaching Vision-Language Models to Act via Action Expert Distillation**|Unconfirmed|[2510.09607](http://arxiv.org/abs/2510.09607)|**[link](https://ltbai.github.io/VITA-VLA/)**|
-|**2025-10-10**|**Vision Language Models: A Survey of 26K Papers**|Unconfirmed|[2510.09586](http://arxiv.org/abs/2510.09586)|null|
-|**2025-10-10**|**D-TPT: Dimensional Entropy Maximization for Calibrating Test-Time Prompt Tuning in Vision-Language Models**|Unconfirmed|[2510.09473](http://arxiv.org/abs/2510.09473)|null|
-|**2025-10-10**|**Boosting Multi-modal Keyphrase Prediction with Dynamic Chain-of-Thought in Vision-Language Models**|Unconfirmed|[2510.09358](http://arxiv.org/abs/2510.09358)|**[link](https://github.com/bytedance/DynamicCoT)**|
-|**2025-10-10**|**Spotlight on Token Perception for Multimodal Reinforcement Learning**|Unconfirmed|[2510.09285](http://arxiv.org/abs/2510.09285)|**[link](https://github.com/huaixuheqing/VPPO-RL)**|
-|**2025-10-10**|**Hallucination Filtering in Radiology Vision-Language Models Using Discrete Semantic Entropy**|Unconfirmed|[2510.09256](http://arxiv.org/abs/2510.09256)|**[link](https://github.com/TruhnLab/VisionSemanticEntropy)**|
-|**2025-10-10**|**Zero-shot image privacy classification with Vision-Language Models**|Unconfirmed|[2510.09253](http://arxiv.org/abs/2510.09253)|null|
-|**2025-10-10**|**Clear Roads, Clear Vision: Advancements in Multi-Weather Restoration for Smart Transportation**|Unconfirmed|[2510.09228](http://arxiv.org/abs/2510.09228)|**[link](https://github.com/ChaudharyUPES/A-comprehensive-review-on-Multi-weather-restoration)**|
-|**2025-10-10**|**MCMC: Bridging Rendering, Optimization and Generative AI**|Unconfirmed|[2510.09078](http://arxiv.org/abs/2510.09078)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 97 / 130 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>

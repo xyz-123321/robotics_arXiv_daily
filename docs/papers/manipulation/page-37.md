@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4285 篇 · 第 37 / 86 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 37 / 87 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-38.html">38</a>
 <a href="./page-39.html">39</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-38.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-08**|**GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation**|Unconfirmed|[2606.10025](http://arxiv.org/abs/2606.10025)|null|
+|**2026-06-08**|**MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models**|Unconfirmed|[2606.09827](http://arxiv.org/abs/2606.09827)|**[link](https://shihao1895.github.io/MemoryVLA-PP-Web)**|
+|**2026-06-08**|**AHA-WAM:Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing**|Unconfirmed|[2606.09811](http://arxiv.org/abs/2606.09811)|**[link](https://serene-sivy.github.io/aha-wam/)**|
+|**2026-06-08**|**AetheRock: An Arm-Worn Robot Teaching System for Force-Guided Vision-Tactile Learning**|Unconfirmed|[2606.09777](http://arxiv.org/abs/2606.09777)|null|
+|**2026-06-08**|**Difference-Aware Retrieval Policies for Imitation Learning**|Unconfirmed|[2606.09758](http://arxiv.org/abs/2606.09758)|**[link](https://weirdlabuw.github.io/darp-site/)**|
+|**2026-06-08**|**Your Model Already Knows: Attention-Guided Safety Filter for Vision-Language-Action Models**|Unconfirmed|[2606.09749](http://arxiv.org/abs/2606.09749)|null|
+|**2026-06-08**|**ProbeAct: Probe-Guided Training-Free Failure Recovery in Vision-Language-Action Models**|Unconfirmed|[2606.09740](http://arxiv.org/abs/2606.09740)|null|
+|**2026-06-08**|**DexPIE: Stable Dexterous Policy Improvement from Real-World Experience**|Unconfirmed|[2606.09615](http://arxiv.org/abs/2606.09615)|**[link](https://siiuuuuuu.github.io/DexPIE)**|
+|**2026-06-08**|**CT-VAM: A Cerebello-Thalamic-Inspired Vision-Action Model for Efficient Visuomotor Control**|Unconfirmed|[2606.09572](http://arxiv.org/abs/2606.09572)|null|
+|**2026-06-08**|**Targeting World Models to Compromise Robot Learning Pipelines**|Unconfirmed|[2606.09499](http://arxiv.org/abs/2606.09499)|null|
+|**2026-06-08**|**Goal Sets, Not Goal States: Queryable Robot Goals through Goal-Set Hindsight Relabeling**|Unconfirmed|[2606.09476](http://arxiv.org/abs/2606.09476)|null|
+|**2026-06-08**|**ReGIL: Retrieval-Guided Imitation Learning from a Single Demonstration**|Unconfirmed|[2606.09381](http://arxiv.org/abs/2606.09381)|null|
+|**2026-06-08**|**TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation**|Unconfirmed|[2606.09337](http://arxiv.org/abs/2606.09337)|**[link](https://torl-vla.github.io/)**|
+|**2026-06-08**|**EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video**|Unconfirmed|[2606.09243](http://arxiv.org/abs/2606.09243)|null|
+|**2026-06-08**|**EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation**|Unconfirmed|[2606.08980](http://arxiv.org/abs/2606.08980)|**[link](https://github.com/Runsong123/EPS3D}{https://github.com/Runsong123/EPS3D})**|
+|**2026-06-07**|**Benchmarking Vision-Language-Action Models on SO-101: Failure and Recovery Analysis**|Unconfirmed|[2606.08881](http://arxiv.org/abs/2606.08881)|null|
+|**2026-06-07**|**Video2Sim2Real: Full-Stack Autonomous Dexterous Skill Acquisition from a Single Human Video**|Unconfirmed|[2606.08828](http://arxiv.org/abs/2606.08828)|**[link](https://video2sim2real.github.io/)**|
+|**2026-06-07**|**Unifying Object-Centric World Models and Diffusion Policy: A Hierarchical Framework for Multi-Stage Robotic Tasks**|Unconfirmed|[2606.08775](http://arxiv.org/abs/2606.08775)|null|
+|**2026-06-07**|**Dream-Tac: A Unified Tactile World Action Model for Contact-Rich Robot Manipulation**|Unconfirmed|[2606.08737](http://arxiv.org/abs/2606.08737)|**[link](https://github.com/LYFCLOUDFAN/Dream-Tac)**|
+|**2026-06-07**|**IR-SIM: A Lightweight Skill-Native Simulator for Navigation, Learning, and Benchmarking**|Unconfirmed|[2606.08729](http://arxiv.org/abs/2606.08729)|**[link](https://github.com/hanruihua/ir-sim)**|
+|**2026-06-07**|**Latent Diffusion Policy: Shaping Latent Spaces for Diffusion-Based Robotic Manipulation**|Unconfirmed|[2606.08657](http://arxiv.org/abs/2606.08657)|null|
 |**2026-06-05**|**Simulation-Driven Imitation Learning for Biosignals-Free Shared-Autonomy Prosthetic Grasping**|Unconfirmed|[2606.07389](http://arxiv.org/abs/2606.07389)|null|
 |**2026-06-05**|**Spline Policy: A Structured Representation for Robot Policies**|Unconfirmed|[2606.07386](http://arxiv.org/abs/2606.07386)|null|
 |**2026-06-05**|**RhinoVLA Technical Report**|Unconfirmed|[2606.07383](http://arxiv.org/abs/2606.07383)|**[link](https://github.com/HuixiAI/RhinoVLA)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-03**|**Inverse Manipulation through Symbolic Planning and Residual Operator Learning**|Unconfirmed|[2606.05248](http://arxiv.org/abs/2606.05248)|null|
 |**2026-06-03**|**X4Val: Learning Neural Surrogates for Variance-Reduced Policy Evaluation**|Unconfirmed|[2606.05159](http://arxiv.org/abs/2606.05159)|null|
 |**2026-06-03**|**Reinforcement Learning from Rich Feedback with Distributional DAgger**|Unconfirmed|[2606.05152](http://arxiv.org/abs/2606.05152)|null|
-|**2026-06-03**|**Generalization of World Models under Environmental Variability for Vision-based Quadrotor Navigation**|Unconfirmed|[2606.05015](http://arxiv.org/abs/2606.05015)|null|
-|**2026-06-03**|**HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning**|Unconfirmed|[2606.04825](http://arxiv.org/abs/2606.04825)|null|
-|**2026-06-04**|**Dream.exe: Can Video Generation Models Dream Executable Robot Manipulation?**|Unconfirmed|[2606.04811](http://arxiv.org/abs/2606.04811)|**[link](https://github.com/showlab/Dream.exe)**|
-|**2026-06-03**|**A model-free approach to control barrier functions for higher-order systems**|Unconfirmed|[2606.04790](http://arxiv.org/abs/2606.04790)|null|
-|**2026-06-02**|**Instant-Fold: In-Context Imitation Learning for Deformable Object Manipulation**|Unconfirmed|[2606.04269](http://arxiv.org/abs/2606.04269)|**[link](https://instant-fold.github.io)**|
-|**2026-06-02**|**What Are We Actually Benchmarking in Robot Manipulation?**|Unconfirmed|[2606.04233](http://arxiv.org/abs/2606.04233)|null|
-|**2026-06-02**|**CoPark: Learning Reactive Parking via Self-Play**|Unconfirmed|[2606.04149](http://arxiv.org/abs/2606.04149)|null|
-|**2026-06-02**|**CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization**|Unconfirmed|[2606.04130](http://arxiv.org/abs/2606.04130)|null|
-|**2026-06-02**|**SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image**|Unconfirmed|[2606.03994](http://arxiv.org/abs/2606.03994)|**[link](https://snuvclab.github.io/SimuScene/)**|
-|**2026-06-02**|**Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories**|Unconfirmed|[2606.03979](http://arxiv.org/abs/2606.03979)|null|
-|**2026-06-02**|**Preference-Calibrated Human-in-the-Loop Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2606.03949](http://arxiv.org/abs/2606.03949)|null|
-|**2026-06-02**|**PointAction: 3D Points as Universal Action Representations for Robot Control**|Unconfirmed|[2606.03943](http://arxiv.org/abs/2606.03943)|**[link](https://oriontmt.github.io/pointaction/)**|
-|**2026-06-02**|**Let the Dynamics Flow: Stable Flow Matching Dynamical Systems**|Unconfirmed|[2606.03834](http://arxiv.org/abs/2606.03834)|null|
-|**2026-06-03**|**Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation**|Unconfirmed|[2606.03784](http://arxiv.org/abs/2606.03784)|null|
-|**2026-06-03**|**PHASER: Phase-Aware and Semantic Experience Replay for Vision-Language-Action Models**|Unconfirmed|[2606.03598](http://arxiv.org/abs/2606.03598)|null|
-|**2026-06-02**|**NVIDIA Isaac Sim: Enabling Scalable, GPU-Accelerated Simulation for Robotics**|Unconfirmed|[2606.03551](http://arxiv.org/abs/2606.03551)|null|
-|**2026-06-02**|**Static and Dynamic Representations for Tactile Contact-Angle Estimation with Event-Based Sensors**|Unconfirmed|[2606.03545](http://arxiv.org/abs/2606.03545)|null|
-|**2026-06-02**|**SPADE: Sketch-guided Path Planning Augmented with Diffusion Experts**|Unconfirmed|[2606.03512](http://arxiv.org/abs/2606.03512)|null|
-|**2026-05-14**|**Hand-in-the-Loop: Improving Dexterous VLA via Seamless Interventional Correction**|Unconfirmed|[2605.15157](http://arxiv.org/abs/2605.15157)|null|
-|**2026-05-14**|**Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model**|Unconfirmed|[2605.14950](http://arxiv.org/abs/2605.14950)|null|
-|**2026-05-14**|**Slot-MPC: Goal-Conditioned Model Predictive Control with Object-Centric Representations**|Unconfirmed|[2605.14937](http://arxiv.org/abs/2605.14937)|null|
 
 </div>
 
-<p class="page-summary">共 4285 篇 · 第 37 / 86 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 37 / 87 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-38.html">38</a>
 <a href="./page-39.html">39</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-38.html" rel="next">下一页</a>
 </nav>
 

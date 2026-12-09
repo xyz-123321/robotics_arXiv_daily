@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 511 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 525 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -34,6 +34,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|Korea Institute of Science and Technology (KIST)<br>Yonsei University <small>[Source](https://arxiv.org/html/2611.18003)</small>|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
+|**2026-11-13**|**When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning**|Wuhan University<br>University of Adelaide <small>[Source](https://arxiv.org/html/2611.17917)</small>|[2611.17917](https://arxiv.org/abs/2611.17917)|null|
+|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Unconfirmed|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
+|**2026-11-12**|**UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight**|Unconfirmed|[2611.17163](https://arxiv.org/abs/2611.17163)|null|
+|**2026-11-12**|**SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models**|Unconfirmed|[2611.17110](https://arxiv.org/abs/2611.17110)|null|
+|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Unconfirmed|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
+|**2026-11-12**|**Memory-Efficient Parallel Policy Learning for Collapse-Reactive Retreat via Hybrid Terrain Modeling**|Unconfirmed|[2611.16337](https://arxiv.org/abs/2611.16337)|null|
+|**2026-11-11**|**Imitating the Imperfect: Offline-to-Online Robust Imitation Learning from Heterogeneous Demonstrators**|Unconfirmed|[2611.16020](https://arxiv.org/abs/2611.16020)|null|
+|**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|Unconfirmed|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
+|**2026-11-11**|**What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation**|Unconfirmed|[2611.15491](https://arxiv.org/abs/2611.15491)|null|
+|**2026-11-11**|**A physics-constrained deep reinforcement learning method for autonomous mission planning of Titan deep space probes**|Unconfirmed|[2611.15389](https://arxiv.org/abs/2611.15389)|null|
+|**2026-11-11**|**APG-Planner: Learning Vision-Based High-Speed Trajectory Planning via Analytic Policy Gradient**|Unconfirmed|[2611.15296](https://arxiv.org/abs/2611.15296)|null|
+|**2026-11-11**|**Elastra: A Simulation Framework for Elastic Bodies**|Unconfirmed|[2611.15112](https://arxiv.org/abs/2611.15112)|**[link](https://github.com/yichg/elastra)**|
+|**2026-11-11**|**FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks**|Unconfirmed|[2611.14880](https://arxiv.org/abs/2611.14880)|null|
 |**2026-11-10**|**A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents**|Unconfirmed|[2611.14256](https://arxiv.org/abs/2611.14256)|null|
 |**2026-11-10**|**Koopman Model-Based Reinforcement Learning**|Unconfirmed|[2611.14186](https://arxiv.org/abs/2611.14186)|null|
 |**2026-11-10**|**Model-Free Runtime Measurement of Task-Relevant Information**|Unconfirmed|[2611.14111](https://arxiv.org/abs/2611.14111)|null|
@@ -70,24 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-06**|**Autonomous Particle Image Velocimetry Using Zero-Shot Sim-to-Real Reinforcement Learning**|Unconfirmed|[2611.09679](https://arxiv.org/abs/2611.09679)|null|
 |**2026-11-06**|**DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control**|Unconfirmed|[2611.09605](https://arxiv.org/abs/2611.09605)|null|
 |**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|Unconfirmed|[2611.09266](https://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
-|**2026-11-06**|**FASTFUNNELS: Agile Multi Robot Navigation in Narrow Spaces via Adaptive Dynamic Funnels**|Unconfirmed|[2611.09005](https://arxiv.org/abs/2611.09005)|null|
-|**2026-11-06**|**Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents**|Unconfirmed|[2611.08946](https://arxiv.org/abs/2611.08946)|**[link](https://flex-rsi.github.io)**|
-|**2026-11-06**|**Lodos: A Lightweight Simulator Designed for Contact-Rich Interactions with Detailed Meshes**|Unconfirmed|[2611.08872](https://arxiv.org/abs/2611.08872)|**[link](https://github.com/martius-lab/lodos)**|
-|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Unconfirmed|[2611.08857](https://arxiv.org/abs/2611.08857)|null|
-|**2026-11-06**|**It Takes Two to Tangram: Multi-Agent Object Centric Reinforcement Learning for Assembly**|Unconfirmed|[2611.08814](https://arxiv.org/abs/2611.08814)|null|
-|**2026-11-05**|**VICTR: Value-Informed In-Context Learning for Vision-Language-Action Models**|Unconfirmed|[2611.08698](https://arxiv.org/abs/2611.08698)|**[link](https://ai4ce.github.io/VICTR/)**|
-|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](https://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
-|**2026-11-05**|**Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation**|Unconfirmed|[2611.08577](https://arxiv.org/abs/2611.08577)|**[link](https://github.com/Meituan-Robotics/Meituan-Robotics-0)**|
-|**2026-11-05**|**Q-OIL: Optimistic Exploration in Learning from Human Interventions**|Unconfirmed|[2611.08576](https://arxiv.org/abs/2611.08576)|**[link](https://weirdlabuw.github.io/qoil)**|
-|**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|Unconfirmed|[2611.08458](https://arxiv.org/abs/2611.08458)|null|
-|**2026-11-05**|**SLA: Scaling Spatial-Language-Action Model via Continual Pre-training**|Unconfirmed|[2611.08373](https://arxiv.org/abs/2611.08373)|**[link](https://github.com/OpenHelix-Team/Spatial-Forcing/tree/master/SLA)**|
-|**2026-11-05**|**SHORE: Stability-Hybrid On-Policy Reinforcement Learning for Online Bin Packing**|Unconfirmed|[2611.08364](https://arxiv.org/abs/2611.08364)|null|
-|**2026-11-05**|**Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement**|Unconfirmed|[2611.08318](https://arxiv.org/abs/2611.08318)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge)**|
-|**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](https://arxiv.org/abs/2611.08308)|null|
 
 </div>
 
-<p class="page-summary">共 511 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 525 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

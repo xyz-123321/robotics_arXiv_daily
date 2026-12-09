@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 93 / 130 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 93 / 130 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-07**|**ThaiOCRBench: A Task-Diverse Benchmark for Vision-Language Understanding in Thai**|Unconfirmed|[2511.04479](http://arxiv.org/abs/2511.04479)|null|
+|**2025-11-06**|**GUI-360: A Comprehensive Dataset and Benchmark for Computer-Using Agents**|Unconfirmed|[2511.04307](http://arxiv.org/abs/2511.04307)|null|
+|**2025-11-07**|**On the Brittleness of CLIP Text Encoders**|Unconfirmed|[2511.04247](http://arxiv.org/abs/2511.04247)|**[link](https://github.com/allie-tran/clip-brittleness)**|
+|**2025-11-06**|**Text to Sketch Generation with Multi-Styles**|Unconfirmed|[2511.04123](http://arxiv.org/abs/2511.04123)|**[link](https://github.com/CMACH508/M3S)**|
+|**2025-11-05**|**Context informs pragmatic interpretation in vision-language models**|Unconfirmed|[2511.03908](http://arxiv.org/abs/2511.03908)|null|
+|**2025-11-05**|**Contamination Detection for VLMs using Multi-Modal Semantic Perturbation**|Unconfirmed|[2511.03774](http://arxiv.org/abs/2511.03774)|**[link](https://github.com/jadenpark0/mm-perturb)**|
+|**2025-11-05**|**GUIDES: Guidance Using Instructor-Distilled Embeddings for Pre-trained Robot Policy Enhancement**|Unconfirmed|[2511.03400](http://arxiv.org/abs/2511.03400)|null|
+|**2025-11-05**|**Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models**|Unconfirmed|[2511.03367](http://arxiv.org/abs/2511.03367)|**[link](https://github.com/Gahyeonkim09/AAPL)**|
+|**2025-11-04**|**LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied Environments with Tool Augmentation**|Unconfirmed|[2511.03001](http://arxiv.org/abs/2511.03001)|null|
+|**2025-11-04**|**SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics**|Unconfirmed|[2511.02996](http://arxiv.org/abs/2511.02996)|null|
+|**2025-11-04**|**XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations**|Unconfirmed|[2511.02776](http://arxiv.org/abs/2511.02776)|null|
 |**2025-11-04**|**Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes**|Unconfirmed|[2511.02503](http://arxiv.org/abs/2511.02503)|null|
 |**2025-11-04**|**RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning**|Unconfirmed|[2511.02384](http://arxiv.org/abs/2511.02384)|null|
 |**2025-11-04**|**The Pervasive Blind Spot: Benchmarking VLM Inference Risks on Everyday Personal Videos**|Unconfirmed|[2511.02367](http://arxiv.org/abs/2511.02367)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-03**|**Representation-Level Counterfactual Calibration for Debiased Zero-Shot Recognition**|Unconfirmed|[2510.26466](http://arxiv.org/abs/2510.26466)|null|
 |**2025-10-30**|**Towards Fine-Grained Vision-Language Alignment for Few-Shot Anomaly Detection**|Unconfirmed|[2510.26464](http://arxiv.org/abs/2510.26464)|null|
 |**2025-10-30**|**A-TPT: Angular Diversity Calibration Properties for Test-Time Prompt Tuning of Vision-Language Models**|Unconfirmed|[2510.26441](http://arxiv.org/abs/2510.26441)|null|
-|**2025-10-30**|**MedSAE: Dissecting MedCLIP Representations with Sparse Autoencoders**|Unconfirmed|[2510.26411](http://arxiv.org/abs/2510.26411)|**[link](https://github.com/EIDOSLAB/MedSAE)**|
-|**2025-10-30**|**Distilling Multilingual Vision-Language Models: When Smaller Models Stay Multilingual**|Unconfirmed|[2510.26271](http://arxiv.org/abs/2510.26271)|null|
-|**2025-10-30**|**Which Way Does Time Flow? A Psychophysics-Grounded Evaluation for Vision-Language Models**|Unconfirmed|[2510.26241](http://arxiv.org/abs/2510.26241)|null|
-|**2025-10-30**|**MV-MLM: Bridging Multi-View Mammography and Language for Breast Cancer Diagnosis and Risk Prediction**|Unconfirmed|[2510.26151](http://arxiv.org/abs/2510.26151)|null|
-|**2025-10-30**|**GUI Knowledge Bench: Revealing the Knowledge Gap Behind VLM Failures in GUI Tasks**|Unconfirmed|[2510.26098](http://arxiv.org/abs/2510.26098)|null|
-|**2025-10-30**|**Dynamic VLM-Guided Negative Prompting for Diffusion Models**|Unconfirmed|[2510.26052](http://arxiv.org/abs/2510.26052)|null|
-|**2025-10-29**|**CAVE: Detecting and Explaining Commonsense Anomalies in Visual Environments**|Unconfirmed|[2510.26006](http://arxiv.org/abs/2510.26006)|null|
-|**2025-10-30**|**PairUni: Pairwise Training for Unified Multimodal Language Models**|Unconfirmed|[2510.25682](http://arxiv.org/abs/2510.25682)|**[link](https://github.com/Haochen-Wang409/PairUni)**|
-|**2025-10-29**|**ALDEN: Reinforcement Learning for Active Navigation and Evidence Gathering in Long Documents**|Unconfirmed|[2510.25668](http://arxiv.org/abs/2510.25668)|null|
-|**2025-10-29**|**Don't Blind Your VLA: Aligning Visual Representations for OOD Generalization**|Unconfirmed|[2510.25616](http://arxiv.org/abs/2510.25616)|null|
-|**2025-10-29**|**Using VLM Reasoning to Constrain Task and Motion Planning**|Unconfirmed|[2510.25548](http://arxiv.org/abs/2510.25548)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 93 / 130 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 93 / 130 页 · 显示 4601–4650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-92.html" rel="prev">上一页</a>

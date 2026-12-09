@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 13 / 130 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 13 / 130 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-22**|**Zero-Shot Domain Generalization via Domain Prompt Learning**|Unconfirmed|[2610.30680](http://arxiv.org/abs/2610.30680)|**[link](https://github.com/shiming-chen/DoP)**|
+|**2026-10-22**|**FedBST: Bilateral Self-Training for Unsupervised Federated Classification**|Unconfirmed|[2610.30634](http://arxiv.org/abs/2610.30634)|null|
+|**2026-10-21**|**Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation**|Unconfirmed|[2610.30540](http://arxiv.org/abs/2610.30540)|null|
+|**2026-10-21**|**ViBMR: A Large-Scale Multi-Sequence Brain MRI Dataset and Comprehensive Evaluation for Vietnamese Radiology Report Generation**|Unconfirmed|[2610.29905](http://arxiv.org/abs/2610.29905)|null|
+|**2026-10-21**|**Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models**|Unconfirmed|[2610.29811](http://arxiv.org/abs/2610.29811)|**[link](https://github.com/nis-research/Compositionality-with-Primitives)**|
+|**2026-10-21**|**OMAR: Open-World Multi-Attribute Reasoning for Scene-Conditioned Shelf Organization**|Unconfirmed|[2610.29761](http://arxiv.org/abs/2610.29761)|null|
+|**2026-10-21**|**Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos**|Unconfirmed|[2610.29716](http://arxiv.org/abs/2610.29716)|**[link](https://spatial-dex.github.io/)**|
+|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|Unconfirmed|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
+|**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|Unconfirmed|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
+|**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|Unconfirmed|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
+|**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|Unconfirmed|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
 |**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
 |**2026-10-21**|**DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering**|Unconfirmed|[2610.29231](http://arxiv.org/abs/2610.29231)|null|
 |**2026-10-21**|**A Unified Evaluation Framework of Physical Adversarial Robustness in the Edge VLM Era**|Unconfirmed|[2610.29196](http://arxiv.org/abs/2610.29196)|**[link](https://github.com/ericliang1/physical-adversarial-robustness)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-16**|**LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence**|Unconfirmed|[2610.23334](http://arxiv.org/abs/2610.23334)|null|
 |**2026-10-16**|**CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models**|Unconfirmed|[2610.23324](http://arxiv.org/abs/2610.23324)|**[link](https://github.com/pej0918/CatchUp)**|
 |**2026-10-16**|**Look, Reason, Draw a Region: Recursive Refinement for Spatial Context Prediction**|Unconfirmed|[2610.23302](http://arxiv.org/abs/2610.23302)|null|
-|**2026-10-16**|**MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025**|Unconfirmed|[2610.23214](http://arxiv.org/abs/2610.23214)|null|
-|**2026-10-16**|**Knowledge-Guided Distributional Prompt Learning with Visual Hierarchy for Zero-Shot Anomaly Detection**|Unconfirmed|[2610.23172](http://arxiv.org/abs/2610.23172)|null|
-|**2026-10-16**|**Domain-specific language alignment of multimodal embeddings towards explainable predictions**|Unconfirmed|[2610.23110](http://arxiv.org/abs/2610.23110)|null|
-|**2026-10-16**|**How Murky Before a VLM Knows It Cannot See? Accuracy, Confidence and Abstention on a Physical Visibility Axis**|Unconfirmed|[2610.22981](http://arxiv.org/abs/2610.22981)|null|
-|**2026-10-16**|**Query-adaptive Recurrent Tokenization**|Unconfirmed|[2610.22957](http://arxiv.org/abs/2610.22957)|null|
-|**2026-10-16**|**MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2610.22951](http://arxiv.org/abs/2610.22951)|**[link](https://github.com/giakhuyendihoc/MambaAct)**|
-|**2026-10-16**|**DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection**|Unconfirmed|[2610.22929](http://arxiv.org/abs/2610.22929)|**[link](https://github.com/DaErwen1/WICWD)**|
-|**2026-10-13**|**Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?**|Unconfirmed|[2610.18836](http://arxiv.org/abs/2610.18836)|**[link](https://github.com/MinneFeng/Plan-Bench)**|
-|**2026-10-13**|**Game2Real-Bench: Do Toy Games Reveal and Transfer to Real-World Visual Reasoning?**|Unconfirmed|[2610.18834](http://arxiv.org/abs/2610.18834)|**[link](https://github.com/QingAnLiu/Game2Real-Bench)**|
-|**2026-10-13**|**OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding**|Unconfirmed|[2610.18829](http://arxiv.org/abs/2610.18829)|**[link](https://omnicompass.netlify.app/)**|
-|**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|Unconfirmed|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 13 / 130 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 13 / 130 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

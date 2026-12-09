@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-18**|**Calibration-Aware Prompt Learning for Medical Vision-Language Models**|Unconfirmed|[2509.15226](http://arxiv.org/abs/2509.15226)|**[link](https://github.com/iabh1shekbasu/CalibPrompt)**|
+|**2025-09-19**|**ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data**|Unconfirmed|[2509.15221](http://arxiv.org/abs/2509.15221)|**[link](https://github.com/OpenGVLab/ScaleCUA)**|
+|**2025-09-18**|**What's the Best Way to Retrieve Slides? A Comparative Study of Multimodal, Caption-Based, and Hybrid Retrieval Techniques**|Unconfirmed|[2509.15211](http://arxiv.org/abs/2509.15211)|null|
+|**2025-09-18**|**MedFact-R1: Towards Factual Medical Reasoning via Pseudo-Label Augmentation**|Unconfirmed|[2509.15154](http://arxiv.org/abs/2509.15154)|**[link](https://github.com/Garfieldgengliang/MEDFACT-R1)**|
+|**2025-09-18**|**Forecasting and Visualizing Air Quality from Sky Images with Vision-Language Models**|Unconfirmed|[2509.15076](http://arxiv.org/abs/2509.15076)|null|
+|**2025-09-18**|**QuizRank: Picking Images by Quizzing VLMs**|Unconfirmed|[2509.15059](http://arxiv.org/abs/2509.15059)|null|
+|**2025-09-18**|**PRISM: Product Retrieval In Shopping Carts using Hybrid Matching**|Unconfirmed|[2509.14985](http://arxiv.org/abs/2509.14985)|null|
+|**2025-09-18**|**EchoVLM: Dynamic Mixture-of-Experts Vision-Language Model for Universal Ultrasound Intelligence**|Unconfirmed|[2509.14977](http://arxiv.org/abs/2509.14977)|**[link](https://github.com/Asunatan/EchoVLM)**|
+|**2025-09-19**|**Affordance-Based Disambiguation of Surgical Instructions for Collaborative Robot-Assisted Surgery**|Unconfirmed|[2509.14967](http://arxiv.org/abs/2509.14967)|null|
+|**2025-09-18**|**MARIC: Multi-Agent Reasoning for Image Classification**|Unconfirmed|[2509.14860](http://arxiv.org/abs/2509.14860)|null|
+|**2025-09-18**|**V-SEAM: Visual Semantic Editing and Attention Modulating for Causal Interpretability of Vision-Language Models**|Unconfirmed|[2509.14837](http://arxiv.org/abs/2509.14837)|**[link](https://github.com/petergit1/V-SEAM)**|
 |**2025-09-18**|**Frame Sampling Strategies Matter: A Benchmark for small vision language models**|Unconfirmed|[2509.14769](http://arxiv.org/abs/2509.14769)|null|
 |**2025-09-18**|**Do Vision-Language Models See Urban Scenes as People Do? An Urban Perception Benchmark**|Unconfirmed|[2509.14574](http://arxiv.org/abs/2509.14574)|null|
 |**2025-09-18**|**VisMoDAl: Visual Analytics for Evaluating and Improving Corruption Robustness of Vision-Language Models**|Unconfirmed|[2509.14571](http://arxiv.org/abs/2509.14571)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-15**|**SpecVLM: Fast Speculative Decoding in Vision-Language Models**|Unconfirmed|[2509.11815](http://arxiv.org/abs/2509.11815)|**[link](https://github.com/haiduo/SpecVLM)**|
 |**2025-09-15**|**Igniting VLMs toward the Embodied Space**|Unconfirmed|[2509.11766](http://arxiv.org/abs/2509.11766)|null|
 |**2025-09-15**|**EMeRALDS: Electronic Medical Record Driven Automated Lung Nodule Detection and Classification in Thoracic CT Images**|Unconfirmed|[2509.11714](http://arxiv.org/abs/2509.11714)|null|
-|**2025-09-15**|**How Auxiliary Reasoning Unleashes GUI Grounding in VLMs**|Unconfirmed|[2509.11548](http://arxiv.org/abs/2509.11548)|**[link](https://github.com/liweim/AuxiliaryReasoning)**|
-|**2025-09-15**|**LVLMs are Bad at Overhearing Human Referential Communication**|Unconfirmed|[2509.11514](http://arxiv.org/abs/2509.11514)|null|
-|**2025-09-14**|**CEMTM: Contextual Embedding-based Multimodal Topic Modeling**|Unconfirmed|[2509.11465](http://arxiv.org/abs/2509.11465)|null|
-|**2025-09-14**|**Enhancing Generalization in Vision-Language-Action Models by Preserving Pretrained Representations**|Unconfirmed|[2509.11417](http://arxiv.org/abs/2509.11417)|**[link](https://gen-vla.github.io/)**|
-|**2025-09-14**|**ActivePose: Active 6D Object Pose Estimation and Tracking for Robotic Manipulation**|Unconfirmed|[2509.11364](http://arxiv.org/abs/2509.11364)|null|
-|**2025-09-14**|**Mitigating Hallucinations in Large Vision-Language Models by Self-Injecting Hallucinations**|Unconfirmed|[2509.11287](http://arxiv.org/abs/2509.11287)|**[link](https://github.com/davidluciolu/APASI)**|
-|**2025-09-14**|**ViScratch: Using Large Language Models and Gameplay Videos for Automated Feedback in Scratch**|Unconfirmed|[2509.11065](http://arxiv.org/abs/2509.11065)|null|
-|**2025-09-13**|**Language-based Color ISP Tuning**|Unconfirmed|[2509.10765](http://arxiv.org/abs/2509.10765)|null|
-|**2025-09-12**|**TASC: Task-Aware Shared Control for Teleoperated Manipulation**|Unconfirmed|[2509.10416](http://arxiv.org/abs/2509.10416)|**[link](https://github.com/fitz0401/tasc)**|
-|**2025-09-12**|**Towards Understanding Visual Grounding in Visual Language Models**|Unconfirmed|[2509.10345](http://arxiv.org/abs/2509.10345)|null|
-|**2025-09-12**|**Detecting Text Manipulation in Images using Vision Language Models**|Unconfirmed|[2509.10278](http://arxiv.org/abs/2509.10278)|**[link](https://www.idiap.ch/paper/textvlmdet/)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>

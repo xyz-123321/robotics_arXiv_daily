@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 9 / 130 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 9 / 130 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation**|Unconfirmed|[2611.11510](http://arxiv.org/abs/2611.11510)|null|
+|**2026-11-08**|**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**|Unconfirmed|[2611.11421](http://arxiv.org/abs/2611.11421)|null|
+|**2026-11-08**|**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**|Unconfirmed|[2611.11344](http://arxiv.org/abs/2611.11344)|**[link](https://github.com/tmlr-group/Spatial-Harness)**|
+|**2026-11-08**|**MOSU2: Long-range Navigation System with Multi-modal Scene Understanding**|Unconfirmed|[2611.11148](http://arxiv.org/abs/2611.11148)|null|
+|**2026-11-06**|**Seeing What Matters: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation**|Unconfirmed|[2611.09794](http://arxiv.org/abs/2611.09794)|null|
+|**2026-11-06**|**Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models**|Unconfirmed|[2611.09655](http://arxiv.org/abs/2611.09655)|**[link](https://github.com/IemProg/DMC)**|
+|**2026-11-06**|**SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration**|Unconfirmed|[2611.09380](http://arxiv.org/abs/2611.09380)|null|
+|**2026-11-06**|**Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning**|Unconfirmed|[2611.09154](http://arxiv.org/abs/2611.09154)|**[link](https://github.com/HongbinLin3589/DR-BOLT)**|
+|**2026-11-06**|**PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation**|Unconfirmed|[2611.09117](http://arxiv.org/abs/2611.09117)|null|
+|**2026-11-06**|**Training-Free Active Test-Time Adaptation for Vision-Language Models**|Unconfirmed|[2611.09084](http://arxiv.org/abs/2611.09084)|**[link](https://github.com/kaist-dmlab/ACTOR)**|
+|**2026-11-06**|**Did I See It or Think It? Probing Reality Monitoring in Vision-Language Models with Concept Injection**|Unconfirmed|[2611.09014](http://arxiv.org/abs/2611.09014)|null|
 |**2026-11-06**|**HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety**|Unconfirmed|[2611.08914](http://arxiv.org/abs/2611.08914)|null|
 |**2026-11-06**|**Segmenting Geometric Textures of 3D Meshes**|Unconfirmed|[2611.08897](http://arxiv.org/abs/2611.08897)|null|
 |**2026-11-05**|**On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need**|Unconfirmed|[2611.08800](http://arxiv.org/abs/2611.08800)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**CAPTOR: text-encoder-free grounding by counting caption co-occurrence over the visual words of a frozen encoder**|Unconfirmed|[2611.05599](http://arxiv.org/abs/2611.05599)|null|
 |**2026-11-03**|**Discarded or Unreachable? Diagnosing and Repairing Spatial Relation Failure in Vision--Language Similarity**|Unconfirmed|[2611.05565](http://arxiv.org/abs/2611.05565)|**[link](https://github.com/mahdims/vl-spatial-moment)**|
 |**2026-11-03**|**How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning**|Unconfirmed|[2611.05559](http://arxiv.org/abs/2611.05559)|null|
-|**2026-11-03**|**Recasting Visual Language Models as EEG Foundation Models for Clinical Neurodiagnostics**|Unconfirmed|[2611.05538](http://arxiv.org/abs/2611.05538)|null|
-|**2026-11-03**|**GUILD: Guided Iterative Data Collection for Imitation Learning**|Unconfirmed|[2611.05368](http://arxiv.org/abs/2611.05368)|null|
-|**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Unconfirmed|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
-|**2026-11-03**|**Asynchronous Robot Policies**|Unconfirmed|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
-|**2026-11-03**|**WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation**|Unconfirmed|[2611.05129](http://arxiv.org/abs/2611.05129)|null|
-|**2026-11-03**|**VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models**|Unconfirmed|[2611.05066](http://arxiv.org/abs/2611.05066)|**[link](https://github.com/THU-BPM/Vigor)**|
-|**2026-11-03**|**Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture**|Unconfirmed|[2611.04972](http://arxiv.org/abs/2611.04972)|null|
-|**2026-11-03**|**Learning Where to Look: Observation Policy Optimization for Thinking with Images**|Unconfirmed|[2611.04943](http://arxiv.org/abs/2611.04943)|**[link](https://github.com/Yann0122/Observation-Policy-Optimization)**|
-|**2026-11-03**|**Heads That Write, Not Just Point: Image Retrieval Heads in Vision-Language Models**|Unconfirmed|[2611.04903](http://arxiv.org/abs/2611.04903)|**[link](https://github.com/parkquasar/Image-Retrieval-Heads)**|
-|**2026-11-03**|**OCR in the Foundation Model Era: From Specialist Models to Unified Models**|Unconfirmed|[2611.04874](http://arxiv.org/abs/2611.04874)|**[link](https://github.com/zhihengli-casia/Awesome-OCR-in-the-Foundation-Model-Era)**|
-|**2026-11-03**|**The Pen is Mightier than the Pixel: Natural Textual Unlearnable Example for Large Vision Language Models**|Unconfirmed|[2611.04817](http://arxiv.org/abs/2611.04817)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 9 / 130 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 9 / 130 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

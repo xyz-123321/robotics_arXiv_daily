@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2594 篇 · 第 7 / 52 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2625 篇 · 第 7 / 53 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-8.html">8</a>
 <a href="./page-9.html">9</a>
 <span class="page-gap">…</span>
-<a href="./page-52.html">52</a>
+<a href="./page-53.html">53</a>
 <a href="./page-8.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,37 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-25**|**M $^{2}$ AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation**|Unconfirmed|[2611.34560](https://arxiv.org/abs/2611.34560)|null|
+|**2026-11-25**|**Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation**|CSIRO Technology<br>Monash University <small>[Source](https://arxiv.org/html/2611.34538)</small>|[2611.34538](https://arxiv.org/abs/2611.34538)|null|
+|**2026-11-25**|**HoloBrain-0.5 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.34449)</small>|[2611.34449](https://arxiv.org/abs/2611.34449)|**[link](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)**|
+|**2026-11-25**|**Can Visual World Models See Force?**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.34422)</small>|[2611.34422](https://arxiv.org/abs/2611.34422)|null|
+|**2026-11-25**|**One Patch, Many Policies: Object-Associated Physical Patch Attacks on Robotic Manipulation**|Unconfirmed|[2611.34360](https://arxiv.org/abs/2611.34360)|null|
+|**2026-11-25**|**Beyond Natural-Language Instructions: Temporal Logic as a Task Language for VLA Models with Visual-Logical Fusion**|Nankai University<br>Beijing Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.34352)</small>|[2611.34352](https://arxiv.org/abs/2611.34352)|null|
+|**2026-11-25**|**DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training**|Skolkovo Institute of Science and Technology<br>MWS <small>[Source](https://arxiv.org/html/2611.34287)</small>|[2611.34287](https://arxiv.org/abs/2611.34287)|**[link](https://huggingface.co/datasets/mws-physical-ai/dataforgevla-340)**|
+|**2026-11-25**|**Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes**|Wuhan University<br>Style3D Research <small>[Source](https://arxiv.org/html/2611.34280)</small>|[2611.34280](https://arxiv.org/abs/2611.34280)|null|
+|**2026-11-25**|**CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion**|Harbin Institute of Technology<br>ACE Robotics <small>[Source](https://arxiv.org/html/2611.34257)</small>|[2611.34257](https://arxiv.org/abs/2611.34257)|null|
+|**2026-11-25**|**WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration**|The University of Hong Kong<br>LMU Munich <small>[Source](https://arxiv.org/html/2611.34043)</small>|[2611.34043](https://arxiv.org/abs/2611.34043)|null|
+|**2026-11-25**|**Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation**|Unconfirmed|[2611.34014](https://arxiv.org/abs/2611.34014)|null|
+|**2026-11-25**|**Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation**|Harbin Institute of Technology<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.33993)</small>|[2611.33993](https://arxiv.org/abs/2611.33993)|null|
+|**2026-11-25**|**Towards 360 $^\circ$ Embodied UAV Tracking Without Turning**|University of Science and Technology of China<br>Northwestern Polytechnical University <small>[Source](https://arxiv.org/html/2611.33934)</small>|[2611.33934](https://arxiv.org/abs/2611.33934)|null|
+|**2026-11-25**|**Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data**|Toyota Central R&amp;D Labs <small>[Source](https://arxiv.org/html/2611.33880)</small>|[2611.33880](https://arxiv.org/abs/2611.33880)|null|
+|**2026-11-25**|**$\widetilde{\varepsilon}$ : Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?**|Unconfirmed|[2611.33816](https://arxiv.org/abs/2611.33816)|**[link](https://june65.github.io/Epsilon-Tilde)**|
+|**2026-11-25**|**FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips**|Institute of Computing Technology, CAS<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.33810)</small>|[2611.33810](https://arxiv.org/abs/2611.33810)|null|
+|**2026-11-25**|**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2611.33769)</small>|[2611.33769](https://arxiv.org/abs/2611.33769)|**[link](https://github.com/yujieyan81/failpoint-x)**|
+|**2026-11-25**|**RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills**|Xiamen University Malaysia<br>AI <small>[Source](https://arxiv.org/html/2611.33739)</small>|[2611.33739](https://arxiv.org/abs/2611.33739)|null|
+|**2026-11-25**|**FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models**|Unconfirmed|[2611.33635](https://arxiv.org/abs/2611.33635)|null|
+|**2026-11-24**|**SplatWAM: Splatting World Action Models for Real-Time 3D Imagination**|Unconfirmed|[2611.33467](https://arxiv.org/abs/2611.33467)|**[link](https://frankcholula.com/splatwam)**|
+|**2026-11-24**|**Best-of- $N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models**|Virginia Tech<br>Mitsubishi Electric Research Laboratories <small>[Source](https://arxiv.org/html/2611.33398)</small>|[2611.33398](https://arxiv.org/abs/2611.33398)|null|
+|**2026-11-24**|**RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints**|Northwestern University<br>Microsoft <small>[Source](https://arxiv.org/html/2611.33390)</small>|[2611.33390](https://arxiv.org/abs/2611.33390)|null|
+|**2026-11-24**|**Why Does Sensor Depth Fail Learned Manipulation Policies? Finding the Failure Mode with ACT**|South Dakota State University <small>[Source](https://arxiv.org/html/2611.33352)</small>|[2611.33352](https://arxiv.org/abs/2611.33352)|null|
+|**2026-11-24**|**OmniAct: One Policy, One Million Embodiments**|University of Washington<br>Allen Institute for Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.33158)</small>|[2611.33158](https://arxiv.org/abs/2611.33158)|null|
+|**2026-11-24**|**Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action**|Technical University of Munich <small>[Source](https://arxiv.org/html/2611.33137)</small>|[2611.33137](https://arxiv.org/abs/2611.33137)|**[link](https://liu115.github.io/physicl)**|
+|**2026-11-24**|**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**|Unconfirmed|[2611.33010](https://arxiv.org/abs/2611.33010)|**[link](https://github.com/iPPLab/robodojo-mirror)**|
+|**2026-11-24**|**What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions**|Karlsruhe Institute of Technology (KIT)<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.32858)</small>|[2611.32858](https://arxiv.org/abs/2611.32858)|**[link](https://intuitive-robots.github.io/mpq)**|
+|**2026-11-24**|**Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs**|Ben-Gurion University of the Negev <small>[Source](https://arxiv.org/html/2611.32705)</small>|[2611.32705](https://arxiv.org/abs/2611.32705)|null|
+|**2026-11-24**|**DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models**|Unconfirmed|[2611.32665](https://arxiv.org/abs/2611.32665)|null|
+|**2026-11-24**|**DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation**|University of California, San Diego<br>EPFL <small>[Source](https://arxiv.org/html/2611.32654)</small>|[2611.32654](https://arxiv.org/abs/2611.32654)|null|
+|**2026-11-24**|**ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2611.32639)</small>|[2611.32639](https://arxiv.org/abs/2611.32639)|null|
 |**2026-11-24**|**MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory**|Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.32564)</small>|[2611.32564](https://arxiv.org/abs/2611.32564)|**[link](https://jialong-peng.github.io/mxi-memicl/)**|
 |**2026-11-24**|**Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations**|The University of Hong Kong<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.32353)</small>|[2611.32353](https://arxiv.org/abs/2611.32353)|**[link](https://any2act.github.io/)**|
 |**2026-11-24**|**Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.32304)</small>|[2611.32304](https://arxiv.org/abs/2611.32304)|**[link](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack)**|
@@ -54,41 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs**|Computer Vision Center<br>Universitat Autònoma de Barcelona <small>[Source](https://arxiv.org/html/2611.31511)</small>|[2611.31511](https://arxiv.org/abs/2611.31511)|**[link](https://adrrp.github.io/vla-ood-robustness)**|
 |**2026-11-23**|**Embodied Neuro-symbolic AI: Making Robot Behavior Auditable, Safe, and Scalable**|Bosch Center for Artificial Intelligence<br>PA <small>[Source](https://arxiv.org/html/2611.31488)</small>|[2611.31488](https://arxiv.org/abs/2611.31488)|null|
 |**2026-11-23**|**Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.31452)</small>|[2611.31452](https://arxiv.org/abs/2611.31452)|null|
-|**2026-11-23**|**FATCAT: Fault Injection Attacks Targeting Chip-level Alignment**|Radboud University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.31129)</small>|[2611.31129](https://arxiv.org/abs/2611.31129)|null|
-|**2026-11-23**|**WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models**|The Hong Kong University of Science and Technology<br>Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2611.31126)</small>|[2611.31126](https://arxiv.org/abs/2611.31126)|null|
-|**2026-11-23**|**NoveltyGate: Robots Should Compute What They Haven&#x27;t Seen**|Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.31099)</small>|[2611.31099](https://arxiv.org/abs/2611.31099)|null|
-|**2026-11-23**|**Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine**|Beijing QBoson Quantum Technology Co<br>Beihang University <small>[Source](https://arxiv.org/html/2611.31038)</small>|[2611.31038](https://arxiv.org/abs/2611.31038)|null|
-|**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.30989)</small>|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
-|**2026-11-23**|**World Models as Native Latent Action Models**|Unconfirmed|[2611.30898](https://arxiv.org/abs/2611.30898)|**[link](https://pawteam-eai.github.io/native-lam/)**|
-|**2026-11-23**|**HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation**|{HIVEaffiliationblock}\\affitem1The Hong Kong University of Science and Technology (Guangzhou)<br>\\affitem2Xense Robotics \\affitem3 <small>[Source](https://arxiv.org/html/2611.30813)</small>|[2611.30813](https://arxiv.org/abs/2611.30813)|null|
-|**2026-11-23**|**SWEEP-Bench: Do Embodied Policies Act on the Speed They See?**|The University of Tokyo <small>[Source](https://arxiv.org/html/2611.30637)</small>|[2611.30637](https://arxiv.org/abs/2611.30637)|**[link](https://damin3927.github.io/SWEEP-Bench)**|
-|**2026-11-23**|**GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models**|Sun Yat-sen University<br>City University of Hong Kong <small>[Source](https://arxiv.org/html/2611.30632)</small>|[2611.30632](https://arxiv.org/abs/2611.30632)|null|
-|**2026-11-23**|**Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero**|Polyadic Research Group<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2611.30550)</small>|[2611.30550](https://arxiv.org/abs/2611.30550)|null|
-|**2026-11-23**|**DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies**|Korea Advanced Institute of Science and Technology<br>KAIST <small>[Source](https://arxiv.org/html/2611.30534)</small>|[2611.30534](https://arxiv.org/abs/2611.30534)|**[link](https://github.com/present091/DelayOPSD)**|
-|**2026-11-23**|**JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation**|Unconfirmed|[2611.30516](https://arxiv.org/abs/2611.30516)|null|
-|**2026-11-23**|**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**|Tsinghua University<br>Shanghai Qi Zhi Institute <small>[Source](https://arxiv.org/html/2611.30490)</small>|[2611.30490](https://arxiv.org/abs/2611.30490)|**[link](https://puzhenyuan.github.io/EgoStudy-website)**|
-|**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|Institute of Computing TechnologyChinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.30477)</small>|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
-|**2026-11-23**|**SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation**|Unconfirmed|[2611.30363](https://arxiv.org/abs/2611.30363)|null|
-|**2026-11-23**|**ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models**|Xidian University<br>Beihang University <small>[Source](https://arxiv.org/html/2611.30308)</small>|[2611.30308](https://arxiv.org/abs/2611.30308)|null|
-|**2026-11-23**|**Beyond Which: Where, How, and When in Vision-Language-Action Models**|Xidian University <small>[Source](https://arxiv.org/html/2611.30291)</small>|[2611.30291](https://arxiv.org/abs/2611.30291)|null|
-|**2026-11-23**|**RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See**|Unconfirmed|[2611.30209](https://arxiv.org/abs/2611.30209)|**[link](https://RoboAda.github.io/)**|
-|**2026-11-23**|**Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2611.30178)</small>|[2611.30178](https://arxiv.org/abs/2611.30178)|**[link](https://github.com/ForeverBlue816/LoopQ)**|
-|**2026-11-23**|**Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI**|Shanghai Jiao Tong University<br>ICT <small>[Source](https://arxiv.org/html/2611.30177)</small>|[2611.30177](http://arxiv.org/abs/2611.30177)|null|
-|**2026-11-23**|**RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models**|Unconfirmed|[2611.30145](https://arxiv.org/abs/2611.30145)|null|
-|**2026-11-23**|**RoboThink: Let the Agent Think, Let the Policy Act**|Unconfirmed|[2611.30111](https://arxiv.org/abs/2611.30111)|**[link](https://robo-think.github.io/)**|
-|**2026-11-23**|**MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack**|Unconfirmed|[2611.30083](https://arxiv.org/abs/2611.30083)|null|
-|**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.29873)</small>|[2611.29873](https://arxiv.org/abs/2611.29873)|null|
-|**2026-11-22**|**Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models**|University of Alabama at Birmingham <small>[Source](https://arxiv.org/html/2611.29813)</small>|[2611.29813](https://arxiv.org/abs/2611.29813)|null|
-|**2026-11-22**|**JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs**|IN <small>[Source](https://arxiv.org/html/2611.29646)</small>|[2611.29646](https://arxiv.org/abs/2611.29646)|null|
-|**2026-11-22**|**Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe**|Unconfirmed|[2611.29553](https://arxiv.org/abs/2611.29553)|**[link](https://openreview.net/forum?id=oIzsAcOuYl)**|
-|**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|University of Science and Technology of China<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.29501)</small>|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
-|**2026-11-22**|**Representation Alignment Is Only as Good as the Teacher&#x27;s Behavioral Structure**|The University of Tokyo<br>University of the Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.29483)</small>|[2611.29483](https://arxiv.org/abs/2611.29483)|null|
-|**2026-11-22**|**Self-Refining VLA Sampling**|Unconfirmed|[2611.29383](https://arxiv.org/abs/2611.29383)|null|
-|**2026-11-22**|**Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation**|Unconfirmed|[2611.29377](https://arxiv.org/abs/2611.29377)|null|
 
 </div>
 
-<p class="page-summary">共 2594 篇 · 第 7 / 52 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2625 篇 · 第 7 / 53 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-8.html">8</a>
 <a href="./page-9.html">9</a>
 <span class="page-gap">…</span>
-<a href="./page-52.html">52</a>
+<a href="./page-53.html">53</a>
 <a href="./page-8.html" rel="next">下一页</a>
 </nav>
 

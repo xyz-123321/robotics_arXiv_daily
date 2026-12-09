@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-27**|**The Cost of Avoiding Backpropagation**|Unconfirmed|[2506.21833](http://arxiv.org/abs/2506.21833)|**[link](https://github.com/Astuary/Gradient_Estimation_Methods)**|
+|**2025-06-26**|**ViStruct: Simulating Expert-Like Reasoning Through Task Decomposition and Visual Attention Cues**|Unconfirmed|[2506.21762](http://arxiv.org/abs/2506.21762)|null|
+|**2025-06-26**|**Fine-Grained Preference Optimization Improves Spatial Reasoning in VLMs**|Unconfirmed|[2506.21656](http://arxiv.org/abs/2506.21656)|null|
+|**2025-06-26**|**Mitigating Hallucination of Large Vision-Language Models via Dynamic Logits Calibration**|Unconfirmed|[2506.21509](http://arxiv.org/abs/2506.21509)|**[link](https://github.com/JiaheChen2002/DLC)**|
+|**2025-06-26**|**Global and Local Entailment Learning for Natural World Imagery**|Unconfirmed|[2506.21476](http://arxiv.org/abs/2506.21476)|null|
+|**2025-06-26**|**Spatial Mental Modeling from Limited Views**|Unconfirmed|[2506.21458](http://arxiv.org/abs/2506.21458)|null|
+|**2025-06-27**|**ShotBench: Expert-Level Cinematic Understanding in Vision-Language Models**|Unconfirmed|[2506.21356](http://arxiv.org/abs/2506.21356)|null|
+|**2025-06-26**|**LLaVA-Pose: Enhancing Human Pose and Action Understanding via Keypoint-Integrated Instruction Tuning**|Unconfirmed|[2506.21317](http://arxiv.org/abs/2506.21317)|**[link](https://github.com/Ody-trek/LLaVA-Pose)**|
+|**2025-06-26**|**DrishtiKon: Multi-Granular Visual Grounding for Text-Rich Document Images**|Unconfirmed|[2506.21316](http://arxiv.org/abs/2506.21316)|null|
+|**2025-06-26**|**World-aware Planning Narratives Enhance Large Vision-Language Model Planner**|Unconfirmed|[2506.21230](http://arxiv.org/abs/2506.21230)|null|
+|**2025-06-26**|**Personalized Federated Learning via Dual-Prompt Optimization and Cross Fusion**|Unconfirmed|[2506.21144](http://arxiv.org/abs/2506.21144)|null|
 |**2025-06-26**|**Multimodal Prompt Alignment for Facial Expression Recognition**|Unconfirmed|[2506.21017](http://arxiv.org/abs/2506.21017)|null|
 |**2025-06-26**|**Style-Aligned Image Composition for Robust Detection of Abnormal Cells in Cytopathology**|Unconfirmed|[2506.21001](http://arxiv.org/abs/2506.21001)|**[link](https://github.com/Joey-Qi/SAIC)**|
 |**2025-06-26**|**TSDASeg: A Two-Stage Model with Direct Alignment for Interactive Point Cloud Segmentation**|Unconfirmed|[2506.20991](http://arxiv.org/abs/2506.20991)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-23**|**Taming Vision-Language Models for Medical Image Analysis: A Comprehensive Review**|Unconfirmed|[2506.18378](http://arxiv.org/abs/2506.18378)|**[link](https://github.com/haonenglin/Awesome-VLM-for-MIA)**|
 |**2025-06-23**|**Escaping the SpuriVerse: Can Large Vision-Language Models Generalize Beyond Seen Spurious Correlations?**|Unconfirmed|[2506.18322](http://arxiv.org/abs/2506.18322)|null|
 |**2025-06-24**|**Referring Expression Instance Retrieval and A Strong End-to-End Baseline**|Unconfirmed|[2506.18246](http://arxiv.org/abs/2506.18246)|null|
-|**2025-06-22**|**See-in-Pairs: Reference Image-Guided Comparative Vision-Language Models for Medical Diagnosis**|Unconfirmed|[2506.18140](http://arxiv.org/abs/2506.18140)|null|
-|**2025-06-22**|**CLGRPO: Reasoning Ability Enhancement for Small VLMs**|Unconfirmed|[2506.18048](http://arxiv.org/abs/2506.18048)|null|
-|**2025-06-22**|**Adapting Vision-Language Models for Evaluating World Models**|Unconfirmed|[2506.17967](http://arxiv.org/abs/2506.17967)|null|
-|**2025-06-21**|**RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models**|Unconfirmed|[2506.17811](http://arxiv.org/abs/2506.17811)|null|
-|**2025-06-21**|**MDSAM:Memory-Driven Sparse Attention Matrix for LVLMs Hallucination Mitigation**|Unconfirmed|[2506.17664](http://arxiv.org/abs/2506.17664)|null|
-|**2025-06-21**|**Histopathology Image Report Generation by Vision Language Model with Multimodal In-Context Learning**|Unconfirmed|[2506.17645](http://arxiv.org/abs/2506.17645)|null|
-|**2025-06-21**|**CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning**|Unconfirmed|[2506.17629](http://arxiv.org/abs/2506.17629)|**[link](https://github.com/Teacher-Tom/CLiViS)**|
-|**2025-06-21**|**HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models**|Unconfirmed|[2506.17587](http://arxiv.org/abs/2506.17587)|null|
-|**2025-06-20**|**Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction**|Unconfirmed|[2506.17503](http://arxiv.org/abs/2506.17503)|**[link](https://github.com/jusiro/SCA-T)**|
-|**2025-06-20**|**Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation**|Unconfirmed|[2506.17500](http://arxiv.org/abs/2506.17500)|**[link](https://github.com/jusiro/SS-Text)**|
-|**2025-06-20**|**General-Purpose Robotic Navigation via LVLM-Orchestrated Perception, Reasoning, and Acting**|Unconfirmed|[2506.17462](http://arxiv.org/abs/2506.17462)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 115 / 130 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>

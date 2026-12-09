@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 963 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 978 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-11**|**It Takes Two: Learning Interactive Whole-Body Control Between Humanoid Robots**|Unconfirmed|[2510.10206](http://arxiv.org/abs/2510.10206)|null|
+|**2025-10-10**|**Enhancing Diffusion Policy with Classifier-Free Guidance for Temporal Robotic Tasks**|Unconfirmed|[2510.09786](http://arxiv.org/abs/2510.09786)|null|
+|**2025-10-09**|**Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation**|Unconfirmed|[2510.08807](http://arxiv.org/abs/2510.08807)|null|
+|**2025-10-09**|**DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos**|Unconfirmed|[2510.08475](http://arxiv.org/abs/2510.08475)|**[link](https://embodiedai-ntu.github.io/dexman/index.html)**|
+|**2025-10-09**|**Reliability of Single-Level Equality-Constrained Inverse Optimal Control**|Unconfirmed|[2510.08406](http://arxiv.org/abs/2510.08406)|null|
+|**2025-10-15**|**Towards Proprioception-Aware Embodied Planning for Dual-Arm Humanoid Robots**|Unconfirmed|[2510.07882](http://arxiv.org/abs/2510.07882)|null|
+|**2025-10-10**|**DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction**|Unconfirmed|[2510.07152](http://arxiv.org/abs/2510.07152)|null|
+|**2025-10-07**|**A Co-Design Framework for Energy-Aware Monoped Jumping with Detailed Actuator Modeling**|Unconfirmed|[2510.05923](http://arxiv.org/abs/2510.05923)|null|
+|**2025-10-06**|**Walking, Rolling, and Beyond: First-Principles and RL Locomotion on a TARS-Inspired Robot**|Unconfirmed|[2510.05001](http://arxiv.org/abs/2510.05001)|null|
+|**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|Unconfirmed|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
+|**2025-10-03**|**LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy**|Unconfirmed|[2510.03529](http://arxiv.org/abs/2510.03529)|null|
+|**2025-10-03**|**Embracing Evolution: A Call for Body-Control Co-Design in Embodied Humanoid Robot**|Unconfirmed|[2510.03081](http://arxiv.org/abs/2510.03081)|null|
+|**2025-10-03**|**HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton**|Unconfirmed|[2510.03022](http://arxiv.org/abs/2510.03022)|null|
+|**2025-10-02**|**Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking**|Unconfirmed|[2510.02252](http://arxiv.org/abs/2510.02252)|**[link](https://github.com/YanjieZe/GMR)**|
+|**2025-10-02**|**Stand Up, NAO! Increasing the Reliability of Stand-Up Motions Through Error Compensation in Position Control**|Unconfirmed|[2510.02129](http://arxiv.org/abs/2510.02129)|null|
 |**2025-10-02**|**Like Playing a Video Game: Spatial-Temporal Optimization of Foot Trajectories for Controlled Football Kicking in Bipedal Robots**|Unconfirmed|[2510.01843](http://arxiv.org/abs/2510.01843)|null|
 |**2025-09-30**|**Learning Human Reaching Optimality Principles from Minimal Observation Inverse Reinforcement Learning**|Unconfirmed|[2510.00329](http://arxiv.org/abs/2510.00329)|null|
 |**2025-10-08**|**OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction**|Unconfirmed|[2509.26633](http://arxiv.org/abs/2509.26633)|**[link](https://omniretarget.github.io)**|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-16**|**FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers**|Unconfirmed|[2509.11109](http://arxiv.org/abs/2509.11109)|null|
 |**2025-09-16**|**Data-fused Model Predictive Control with Guarantees: Application to Flying Humanoid Robots**|Unconfirmed|[2509.10353](http://arxiv.org/abs/2509.10353)|null|
 |**2025-09-11**|**MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos**|Unconfirmed|[2509.09769](http://arxiv.org/abs/2509.09769)|null|
-|**2025-09-11**|**AGILOped: Agile Open-Source Humanoid Robot for Research**|Unconfirmed|[2509.09364](http://arxiv.org/abs/2509.09364)|null|
-|**2025-09-09**|**Attribute-based Object Grounding and Robot Grasp Detection with Spatial Reasoning**|Unconfirmed|[2509.08126](http://arxiv.org/abs/2509.08126)|null|
-|**2025-09-09**|**Interactive Shaping of Granular Media Using Reinforcement Learning**|Unconfirmed|[2509.06469](http://arxiv.org/abs/2509.06469)|null|
-|**2025-09-06**|**Learning to Walk in Costume: Adversarial Motion Priors for Aesthetically Constrained Humanoids**|Unconfirmed|[2509.05581](http://arxiv.org/abs/2509.05581)|null|
-|**2025-09-08**|**Hierarchical Reduced-Order Model Predictive Control for Robust Locomotion on Humanoid Robots**|Unconfirmed|[2509.04722](http://arxiv.org/abs/2509.04722)|null|
-|**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
-|**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
-|**2025-09-04**|**HITTER: A HumanoId Table TEnnis Robot via Hierarchical Planning and Learning**|Unconfirmed|[2508.21043](http://arxiv.org/abs/2508.21043)|null|
-|**2025-09-16**|**Traversing the Narrow Path: A Two-Stage Reinforcement Learning Framework for Humanoid Beam Walking**|Unconfirmed|[2508.20661](http://arxiv.org/abs/2508.20661)|**[link](https://huangtc233.github.io/Traversing-the-Narrow-Path/)**|
-|**2025-08-26**|**HuBE: Cross-Embodiment Human-like Behavior Execution for Humanoid Robots**|Unconfirmed|[2508.19002](http://arxiv.org/abs/2508.19002)|null|
-|**2025-08-21**|**PriorFormer: A Transformer for Real-time Monocular 3D Human Pose Estimation with Versatile Geometric Priors**|Unconfirmed|[2508.18238](http://arxiv.org/abs/2508.18238)|null|
-|**2025-09-01**|**SoK: Cybersecurity Assessment of Humanoid Ecosystem**|Unconfirmed|[2508.17481](http://arxiv.org/abs/2508.17481)|null|
-|**2025-08-20**|**LookOut: Real-World Humanoid Egocentric Navigation**|Unconfirmed|[2508.14466](http://arxiv.org/abs/2508.14466)|null|
-|**2025-08-18**|**Scaling Whole-body Multi-contact Manipulation with Contact Optimization**|Unconfirmed|[2508.12980](http://arxiv.org/abs/2508.12980)|null|
-|**2025-08-18**|**Foundation Model for Skeleton-Based Human Action Understanding**|Unconfirmed|[2508.12586](http://arxiv.org/abs/2508.12586)|**[link](https://github.com/wengwanjiang/FoundSkelModel)**|
 
 </div>
 
-<p class="page-summary">共 963 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 978 篇 · 第 16 / 20 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

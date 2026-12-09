@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 94 / 130 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 94 / 130 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-30**|**MedSAE: Dissecting MedCLIP Representations with Sparse Autoencoders**|Unconfirmed|[2510.26411](http://arxiv.org/abs/2510.26411)|**[link](https://github.com/EIDOSLAB/MedSAE)**|
+|**2025-10-30**|**Distilling Multilingual Vision-Language Models: When Smaller Models Stay Multilingual**|Unconfirmed|[2510.26271](http://arxiv.org/abs/2510.26271)|null|
+|**2025-10-30**|**Which Way Does Time Flow? A Psychophysics-Grounded Evaluation for Vision-Language Models**|Unconfirmed|[2510.26241](http://arxiv.org/abs/2510.26241)|null|
+|**2025-10-30**|**MV-MLM: Bridging Multi-View Mammography and Language for Breast Cancer Diagnosis and Risk Prediction**|Unconfirmed|[2510.26151](http://arxiv.org/abs/2510.26151)|null|
+|**2025-10-30**|**GUI Knowledge Bench: Revealing the Knowledge Gap Behind VLM Failures in GUI Tasks**|Unconfirmed|[2510.26098](http://arxiv.org/abs/2510.26098)|null|
+|**2025-10-30**|**Dynamic VLM-Guided Negative Prompting for Diffusion Models**|Unconfirmed|[2510.26052](http://arxiv.org/abs/2510.26052)|null|
+|**2025-10-29**|**CAVE: Detecting and Explaining Commonsense Anomalies in Visual Environments**|Unconfirmed|[2510.26006](http://arxiv.org/abs/2510.26006)|null|
+|**2025-10-30**|**PairUni: Pairwise Training for Unified Multimodal Language Models**|Unconfirmed|[2510.25682](http://arxiv.org/abs/2510.25682)|**[link](https://github.com/Haochen-Wang409/PairUni)**|
+|**2025-10-29**|**ALDEN: Reinforcement Learning for Active Navigation and Evidence Gathering in Long Documents**|Unconfirmed|[2510.25668](http://arxiv.org/abs/2510.25668)|null|
+|**2025-10-29**|**Don't Blind Your VLA: Aligning Visual Representations for OOD Generalization**|Unconfirmed|[2510.25616](http://arxiv.org/abs/2510.25616)|null|
+|**2025-10-29**|**Using VLM Reasoning to Constrain Task and Motion Planning**|Unconfirmed|[2510.25548](http://arxiv.org/abs/2510.25548)|null|
 |**2025-10-29**|**Seeing, Signing, and Saying: A Vision-Language Model-Assisted Pipeline for Sign Language Data Acquisition and Curation from Social Media**|Unconfirmed|[2510.25413](http://arxiv.org/abs/2510.25413)|null|
 |**2025-10-29**|**SoraNav: Adaptive UAV Task-Centric Navigation via Zeroshot VLM Reasoning**|Unconfirmed|[2510.25191](http://arxiv.org/abs/2510.25191)|null|
 |**2025-10-29**|**Agentic Moderation: Multi-Agent Design for Safer Vision-Language Models**|Unconfirmed|[2510.25179](http://arxiv.org/abs/2510.25179)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-26**|**Seeing the Unseen: Towards Zero-Shot Inspection for Wind Turbine Blades using Knowledge-Augmented Vision Language Models**|Unconfirmed|[2510.22868](http://arxiv.org/abs/2510.22868)|null|
 |**2025-10-26**|**Semantic-Preserving Cross-Style Visual Reasoning for Robust Multi-Modal Understanding in Large Vision-Language Models**|Unconfirmed|[2510.22838](http://arxiv.org/abs/2510.22838)|null|
 |**2025-10-26**|**VEHME: A Vision-Language Model For Evaluating Handwritten Mathematics Expressions**|Unconfirmed|[2510.22798](http://arxiv.org/abs/2510.22798)|**[link](https://vehme.github.io/)**|
-|**2025-10-26**|**Self-Calibrated Consistency can Fight Back for Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2510.22785](http://arxiv.org/abs/2510.22785)|null|
-|**2025-10-26**|**MMPersuade: A Dataset and Evaluation Framework for Multimodal Persuasion**|Unconfirmed|[2510.22768](http://arxiv.org/abs/2510.22768)|null|
-|**2025-10-26**|**Jarvis: Towards Personalized AI Assistant via Personal KV-Cache Retrieval**|Unconfirmed|[2510.22765](http://arxiv.org/abs/2510.22765)|null|
-|**2025-10-26**|**S-Chain: Structured Visual Chain-of-Thought For Medicine**|Unconfirmed|[2510.22728](http://arxiv.org/abs/2510.22728)|null|
-|**2025-10-26**|**Atlas Urban Index: A VLM-Based Approach for Spatially and Temporally Calibrated Urban Development Monitoring**|Unconfirmed|[2510.22702](http://arxiv.org/abs/2510.22702)|null|
-|**2025-10-24**|**A Multimodal Benchmark for Framing of Oil & Gas Advertising and Potential Greenwashing Detection**|Unconfirmed|[2510.21679](http://arxiv.org/abs/2510.21679)|null|
-|**2025-10-24**|**Modest-Align: Data-Efficient Alignment for Vision-Language Models**|Unconfirmed|[2510.21606](http://arxiv.org/abs/2510.21606)|null|
-|**2025-10-24**|**Head Pursuit: Probing Attention Specialization in Multimodal Transformers**|Unconfirmed|[2510.21518](http://arxiv.org/abs/2510.21518)|null|
-|**2025-10-24**|**MoniTor: Exploiting Large Language Models with Instruction for Online Video Anomaly Detection**|Unconfirmed|[2510.21449](http://arxiv.org/abs/2510.21449)|**[link](https://github.com/YsTvT/MoniTor)**|
-|**2025-10-24**|**Vision Language Models for Dynamic Human Activity Recognition in Healthcare Settings**|Unconfirmed|[2510.21424](http://arxiv.org/abs/2510.21424)|null|
-|**2025-10-24**|**Bridging the gap to real-world language-grounded visual concept learning**|Unconfirmed|[2510.21412](http://arxiv.org/abs/2510.21412)|**[link](https://github.com/whieya/Language-grounded-VCL)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 94 / 130 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 94 / 130 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-10**|**Adapting Vision-Language Models from Iconic to Inclusive for Multi-Label Recognition Without Labels**|Unconfirmed|[2606.11626](http://arxiv.org/abs/2606.11626)|**[link](https://github.com/iCVTEAM/TailorCLIP)**|
+|**2026-06-10**|**AVIS: Adaptive Test-Time Scaling for Vision-Language Models**|Unconfirmed|[2606.11576](http://arxiv.org/abs/2606.11576)|**[link](https://avis-vlm.github.io/)**|
+|**2026-06-10**|**4DP-QA: Scalable QA for 4D Perception in Vision Language Models**|Unconfirmed|[2606.11568](http://arxiv.org/abs/2606.11568)|**[link](https://research.nvidia.com/labs/lpr/4dpqa)**|
+|**2026-06-10**|**VL-DINO: Leveraging CLIP Vision-Language Knowledge for Open-Vocabulary Object Detectio**|Unconfirmed|[2606.11546](http://arxiv.org/abs/2606.11546)|null|
+|**2026-06-09**|**JOIN: Anchor-Grasp-Conditioned Joining via Opposition, Inference, and Navigation for Bimanual Assistive Manipulation**|Unconfirmed|[2606.11151](http://arxiv.org/abs/2606.11151)|null|
+|**2026-06-09**|**FADA: Accessible fetal ultrasound interpretation and annotation with a selectively distilled unified vision-language model**|Unconfirmed|[2606.11106](http://arxiv.org/abs/2606.11106)|**[link](https://github.com/mahmoodphd/FADA)**|
+|**2026-06-10**|**Modeling Complex Behaviors: Multi-Personality Composition and Dynamic Switching in Vision-Language Models**|Unconfirmed|[2606.11074](http://arxiv.org/abs/2606.11074)|null|
+|**2026-06-09**|**What Fits (Into Few Tokens) Doesn't Overfit: Compression and Generalization in ML Research Agents**|Unconfirmed|[2606.11045](http://arxiv.org/abs/2606.11045)|null|
+|**2026-06-09**|**Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans**|Unconfirmed|[2606.10953](http://arxiv.org/abs/2606.10953)|null|
+|**2026-06-09**|**Task Robustness via Re-Labelling Vision-Action Robot Data**|Unconfirmed|[2606.10918](http://arxiv.org/abs/2606.10918)|**[link](https://akuramshin.github.io/tread)**|
+|**2026-06-09**|**Do VLMs Reason Like Engineers? A Benchmark and a Stage-wise Evaluation**|Unconfirmed|[2606.10833](http://arxiv.org/abs/2606.10833)|null|
 |**2026-06-09**|**MemVenom: Triggered Poisoning of Multimodal Memories in Web Agents**|Unconfirmed|[2606.10742](http://arxiv.org/abs/2606.10742)|null|
 |**2026-06-09**|**AgenticNav: Zero-Shot Vision-and-Language Navigation as a Tool-Calling Harness**|Unconfirmed|[2606.10577](http://arxiv.org/abs/2606.10577)|null|
 |**2026-06-09**|**One Token per Multimodal Evidence: Latent Memory for Resource-Constrained QA**|Unconfirmed|[2606.10572](http://arxiv.org/abs/2606.10572)|**[link](https://github.com/zz1358m/Latent-Memory-Master)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-05**|**Teaching the Way, Not the Answer: Privileged Tutoring Distillation for Multimodal Policy Optimization**|Unconfirmed|[2606.07000](http://arxiv.org/abs/2606.07000)|null|
 |**2026-06-05**|**SS-TPT: Stability and Suitability-Guided Test-Time Prompt Tuning for Adversarially Robust Vision-Language Models**|Unconfirmed|[2606.06943](http://arxiv.org/abs/2606.06943)|**[link](https://github.com/sunoh-kim/SS-TPT)**|
 |**2026-06-05**|**When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness**|Unconfirmed|[2606.06938](http://arxiv.org/abs/2606.06938)|**[link](https://github.com/sunoh-kim/MAC)**|
-|**2026-06-05**|**Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors**|Unconfirmed|[2606.06891](http://arxiv.org/abs/2606.06891)|**[link](https://stream3d-vlm.github.io/)**|
-|**2026-06-05**|**Diagnosing Visual Ignorance in Vision-Language Models**|Unconfirmed|[2606.06890](http://arxiv.org/abs/2606.06890)|null|
-|**2026-06-05**|**MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models**|Unconfirmed|[2606.06853](http://arxiv.org/abs/2606.06853)|null|
-|**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|Unconfirmed|[2606.06836](http://arxiv.org/abs/2606.06836)|null|
-|**2026-06-04**|**MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models**|Unconfirmed|[2606.06760](http://arxiv.org/abs/2606.06760)|null|
-|**2026-06-04**|**Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception**|Unconfirmed|[2606.06714](http://arxiv.org/abs/2606.06714)|null|
-|**2026-06-04**|**MMBU: A Massive Multi-modal Biomedical Understanding Benchmark to Probe the Perception Capabilities of Vision-Language Models**|Unconfirmed|[2606.06696](http://arxiv.org/abs/2606.06696)|null|
-|**2026-06-04**|**Thinking with Imagination: Agentic Visual Spatial Reasoning with World Simulators**|Unconfirmed|[2606.06476](http://arxiv.org/abs/2606.06476)|**[link](https://zcmax.github.io/projects/Thinking-With-Imagination)**|
-|**2026-06-04**|**EasyLens: A Training-Free Plug-and-Play Subtle-Lesion Representation Amplifier for Medical Vision-Language Models**|Unconfirmed|[2606.06379](http://arxiv.org/abs/2606.06379)|null|
-|**2026-06-04**|**Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models**|Unconfirmed|[2606.06186](http://arxiv.org/abs/2606.06186)|null|
-|**2026-06-04**|**AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding**|Unconfirmed|[2606.06155](http://arxiv.org/abs/2606.06155)|**[link](https://github.com/Skywalker-yqz/AffordanceVLA)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>

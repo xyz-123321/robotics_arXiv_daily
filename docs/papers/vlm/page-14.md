@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 14 / 130 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 14 / 130 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-16**|**MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025**|Unconfirmed|[2610.23214](http://arxiv.org/abs/2610.23214)|null|
+|**2026-10-16**|**Knowledge-Guided Distributional Prompt Learning with Visual Hierarchy for Zero-Shot Anomaly Detection**|Unconfirmed|[2610.23172](http://arxiv.org/abs/2610.23172)|null|
+|**2026-10-16**|**Domain-specific language alignment of multimodal embeddings towards explainable predictions**|Unconfirmed|[2610.23110](http://arxiv.org/abs/2610.23110)|null|
+|**2026-10-16**|**How Murky Before a VLM Knows It Cannot See? Accuracy, Confidence and Abstention on a Physical Visibility Axis**|Unconfirmed|[2610.22981](http://arxiv.org/abs/2610.22981)|null|
+|**2026-10-16**|**Query-adaptive Recurrent Tokenization**|Unconfirmed|[2610.22957](http://arxiv.org/abs/2610.22957)|null|
+|**2026-10-16**|**MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2610.22951](http://arxiv.org/abs/2610.22951)|**[link](https://github.com/giakhuyendihoc/MambaAct)**|
+|**2026-10-16**|**DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection**|Unconfirmed|[2610.22929](http://arxiv.org/abs/2610.22929)|**[link](https://github.com/DaErwen1/WICWD)**|
+|**2026-10-13**|**Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?**|Unconfirmed|[2610.18836](http://arxiv.org/abs/2610.18836)|**[link](https://github.com/MinneFeng/Plan-Bench)**|
+|**2026-10-13**|**Game2Real-Bench: Do Toy Games Reveal and Transfer to Real-World Visual Reasoning?**|Unconfirmed|[2610.18834](http://arxiv.org/abs/2610.18834)|**[link](https://github.com/QingAnLiu/Game2Real-Bench)**|
+|**2026-10-13**|**OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding**|Unconfirmed|[2610.18829](http://arxiv.org/abs/2610.18829)|**[link](https://omnicompass.netlify.app/)**|
+|**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|Unconfirmed|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
 |**2026-10-13**|**Segment Where You Look: Attention as the Interface Between Language Models and Segmenters**|Unconfirmed|[2610.18729](http://arxiv.org/abs/2610.18729)|null|
 |**2026-10-13**|**GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.18694](http://arxiv.org/abs/2610.18694)|**[link](https://iris0329.github.io/georeader-homepage/)**|
 |**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Unconfirmed|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-09**|**When VLMs Destroy What They Know: Spatial Representations Fall Below Lexical Priors**|Unconfirmed|[2610.13910](http://arxiv.org/abs/2610.13910)|null|
 |**2026-10-09**|**HorizonNav: Geometry-Guided Video Diffusion for Anticipatory 3D Robot Navigation**|Unconfirmed|[2610.13849](http://arxiv.org/abs/2610.13849)|null|
 |**2026-10-09**|**Studying Comics at Scale with Artificial Intelligence: The PAGE Framework and Three Studies of American Comics and Japanese Manga**|Unconfirmed|[2610.13840](http://arxiv.org/abs/2610.13840)|null|
-|**2026-10-09**|**SpatialASM: Internalizing Active Mentalization for Spatial Reasoning**|Unconfirmed|[2610.13832](http://arxiv.org/abs/2610.13832)|null|
-|**2026-10-09**|**OccludeBench: Can VLMs Find What's Missing?**|Unconfirmed|[2610.13790](http://arxiv.org/abs/2610.13790)|null|
-|**2026-10-09**|**UkrMeme: Multimodal Explainable Persuasion Detection in Ukrainian Memes**|Unconfirmed|[2610.13783](http://arxiv.org/abs/2610.13783)|null|
-|**2026-10-09**|**Improving Semantic Coverage in AI Test & Evaluation through Generative Augmentation**|Unconfirmed|[2610.13697](http://arxiv.org/abs/2610.13697)|**[link](https://github.com/Hashe037/DEDUCE)**|
-|**2026-10-09**|**Benchmarking Answer-Grounding Consistency in Remote Sensing Visual Question Answering**|Unconfirmed|[2610.13636](http://arxiv.org/abs/2610.13636)|**[link](https://github.com/pingggg516/AESP-Evaluation)**|
-|**2026-10-09**|**Auditing VLM Benchmarks from Existing Evaluation Runs**|Unconfirmed|[2610.13548](http://arxiv.org/abs/2610.13548)|**[link](https://github.com/avos-rnd/vlm-bench)**|
-|**2026-10-09**|**MHR-Router: Multimodal Heterogeneous Retrieval-Enhanced Adaptive Routing for VLM Inference**|Unconfirmed|[2610.13278](http://arxiv.org/abs/2610.13278)|null|
-|**2026-10-09**|**Beyond a Single Crop: Contextualized Embeddings for Player Re-Identification**|Unconfirmed|[2610.13259](http://arxiv.org/abs/2610.13259)|null|
-|**2026-10-09**|**Forward Dynamics Models**|Unconfirmed|[2610.13117](http://arxiv.org/abs/2610.13117)|**[link](https://logosroboticsgroup.github.io/FDM/)**|
-|**2026-10-09**|**What Do Visual-Head Discovery Scores Actually Find? Attention Source, Necessity, and Random-Control Pitfalls in Vision-Language Models**|Unconfirmed|[2610.13111](http://arxiv.org/abs/2610.13111)|null|
-|**2026-10-09**|**GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs**|Unconfirmed|[2610.13035](http://arxiv.org/abs/2610.13035)|**[link](https://github.com/EIT-NLP/GeoGR)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 14 / 130 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 14 / 130 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

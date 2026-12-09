@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 71 / 130 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 71 / 130 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-17**|**Sparrow: Text-Anchored Window Attention with Visual-Semantic Glimpsing for Speculative Decoding in Video LLMs**|Unconfirmed|[2602.15318](http://arxiv.org/abs/2602.15318)|null|
+|**2026-02-17**|**Training-Free Zero-Shot Anomaly Detection in 3D Brain MRI with 2D Foundation Models**|Unconfirmed|[2602.15315](http://arxiv.org/abs/2602.15315)|null|
+|**2026-02-17**|**EAA: Automating materials characterization with vision language model agents**|Unconfirmed|[2602.15294](http://arxiv.org/abs/2602.15294)|null|
+|**2026-02-17**|**Visual Persuasion: What Influences Decisions of Vision-Language Models?**|Unconfirmed|[2602.15278](http://arxiv.org/abs/2602.15278)|null|
+|**2026-02-16**|**How to Train Your Long-Context Visual Document Model**|Unconfirmed|[2602.15257](http://arxiv.org/abs/2602.15257)|null|
+|**2026-02-16**|**Ground-Truth Depth in Vision Language Models: Spatial Context Understanding in Conversational AI for XR-Robotic Support in Emergency First Response**|Unconfirmed|[2602.15237](http://arxiv.org/abs/2602.15237)|null|
+|**2026-02-16**|**Seeing to Generalize: How Visual Data Corrects Binding Shortcuts**|Unconfirmed|[2602.15183](http://arxiv.org/abs/2602.15183)|null|
+|**2026-02-16**|**Zero-shot HOI Detection with MLLM-based Detector-agnostic Interaction Recognition**|Unconfirmed|[2602.15124](http://arxiv.org/abs/2602.15124)|**[link](https://github.com/SY-Xuan/DA-HOI)**|
+|**2026-02-16**|**BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames**|Unconfirmed|[2602.15010](http://arxiv.org/abs/2602.15010)|null|
+|**2026-02-16**|**ThermEval: A Structured Benchmark for Evaluation of Vision-Language Models on Thermal Imagery**|Unconfirmed|[2602.14989](http://arxiv.org/abs/2602.14989)|null|
+|**2026-02-16**|**DM0: An Embodied-Native Vision-Language-Action Model towards Physical AI**|Unconfirmed|[2602.14974](http://arxiv.org/abs/2602.14974)|**[link](https://github.com/Dexmal/dexbotic)**|
 |**2026-02-16**|**MATEO: A Multimodal Benchmark for Temporal Reasoning and Planning in LVLMs**|Unconfirmed|[2602.14589](http://arxiv.org/abs/2602.14589)|null|
 |**2026-02-16**|**Replanning Human-Robot Collaborative Tasks with Vision-Language Models via Semantic and Physical Dual-Correction**|Unconfirmed|[2602.14551](http://arxiv.org/abs/2602.14551)|null|
 |**2026-02-16**|**Error Patterns in Historical OCR: A Comparative Analysis of TrOCR and a Vision-Language Model**|Unconfirmed|[2602.14524](http://arxiv.org/abs/2602.14524)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-12**|**3DGSNav: Enhancing Vision-Language Model Reasoning for Object Navigation via Active 3D Gaussian Splatting**|Unconfirmed|[2602.12159](http://arxiv.org/abs/2602.12159)|null|
 |**2026-02-12**|**Affordance-Graphed Task Worlds: Self-Evolving Task Generation for Scalable Embodied Learning**|Unconfirmed|[2602.12065](http://arxiv.org/abs/2602.12065)|null|
 |**2026-02-12**|**Can Local Vision-Language Models improve Activity Recognition over Vision Transformers? -- Case Study on Newborn Resuscitation**|Unconfirmed|[2602.12002](http://arxiv.org/abs/2602.12002)|null|
-|**2026-02-12**|**Benchmarking Vision-Language Models for French PDF-to-Markdown Conversion**|Unconfirmed|[2602.11960](http://arxiv.org/abs/2602.11960)|null|
-|**2026-02-12**|**Are Two LLMs Better Than One? A Student-Teacher Dual-Head LLMs Architecture for Pharmaceutical Content Optimization**|Unconfirmed|[2602.11957](http://arxiv.org/abs/2602.11957)|null|
-|**2026-02-12**|**LAMP: Implicit Language Map for Robot Navigation**|Unconfirmed|[2602.11862](http://arxiv.org/abs/2602.11862)|**[link](https://lab-of-ai-and-robotics.github.io/LAMP/)**|
-|**2026-02-12**|**JEPA-VLA: Video Predictive Embedding is Needed for VLA Models**|Unconfirmed|[2602.11832](http://arxiv.org/abs/2602.11832)|null|
-|**2026-02-12**|**Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models**|Unconfirmed|[2602.11824](http://arxiv.org/abs/2602.11824)|null|
-|**2026-02-12**|**Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation**|Unconfirmed|[2602.11743](http://arxiv.org/abs/2602.11743)|**[link](https://github.com/Jinx630/ADTE)**|
-|**2026-02-12**|**Adapting Vision-Language Models for E-commerce Understanding at Scale**|Unconfirmed|[2602.11733](http://arxiv.org/abs/2602.11733)|null|
-|**2026-02-12**|**STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning**|Unconfirmed|[2602.11730](http://arxiv.org/abs/2602.11730)|null|
-|**2026-02-12**|**ScalSelect: Scalable Training-Free Multimodal Data Selection for Efficient Visual Instruction Tuning**|Unconfirmed|[2602.11636](http://arxiv.org/abs/2602.11636)|**[link](https://github.com/ChangtiWu/ScalSelect}{ScalSelect})**|
-|**2026-02-12**|**SkillRater: Untangling Capabilities in Multimodal Data**|Unconfirmed|[2602.11615](http://arxiv.org/abs/2602.11615)|null|
-|**2026-02-11**|**Hierarchical Concept Embedding & Pursuit for Interpretable Image Classification**|Unconfirmed|[2602.11448](http://arxiv.org/abs/2602.11448)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 71 / 130 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 71 / 130 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>

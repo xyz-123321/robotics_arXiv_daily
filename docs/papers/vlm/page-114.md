@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-02**|**Following the Clues: Experiments on Person Re-ID using Cross-Modal Intelligence**|Unconfirmed|[2507.01504](http://arxiv.org/abs/2507.01504)|**[link](https://github.com/RAufschlaeger/cRID)**|
+|**2025-07-02**|**BioMARS: A Multi-Agent Robotic System for Autonomous Biological Experiments**|Unconfirmed|[2507.01485](http://arxiv.org/abs/2507.01485)|null|
+|**2025-07-03**|**TriVLA: A Triple-System-Based Unified Vision-Language-Action Model for General Robot Control**|Unconfirmed|[2507.01424](http://arxiv.org/abs/2507.01424)|null|
+|**2025-07-02**|**CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning**|Unconfirmed|[2507.01409](http://arxiv.org/abs/2507.01409)|**[link](https://github.com/omron-sinicx/captionsmiths)**|
+|**2025-07-02**|**Long-Tailed Distribution-Aware Router For Mixture-of-Experts in Large Vision-Language Model**|Unconfirmed|[2507.01351](http://arxiv.org/abs/2507.01351)|null|
+|**2025-07-02**|**AIGVE-MACS: Unified Multi-Aspect Commenting and Scoring Model for AI-Generated Video Evaluation**|Unconfirmed|[2507.01255](http://arxiv.org/abs/2507.01255)|null|
+|**2025-07-02**|**GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning**|Unconfirmed|[2507.01006](http://arxiv.org/abs/2507.01006)|**[link](https://github.com/zai-org/GLM-V)**|
+|**2025-07-04**|**Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**|Unconfirmed|[2507.00990](http://arxiv.org/abs/2507.00990)|**[link](https://rigvid-robot.github.io/)**|
+|**2025-07-01**|**Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact**|Unconfirmed|[2507.00951](http://arxiv.org/abs/2507.00951)|null|
+|**2025-07-01**|**The Age of Sensorial Zero Trust: Why We Can No Longer Trust Our Senses**|Unconfirmed|[2507.00907](http://arxiv.org/abs/2507.00907)|null|
+|**2025-07-01**|**ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models**|Unconfirmed|[2507.00898](http://arxiv.org/abs/2507.00898)|**[link](https://github.com/zifuwan/ONLY)**|
 |**2025-07-01**|**GaussianVLM: Scene-centric 3D Vision-Language Models using Language-aligned Gaussian Splats for Embodied Reasoning and Beyond**|Unconfirmed|[2507.00886](http://arxiv.org/abs/2507.00886)|null|
 |**2025-07-01**|**UPRE: Zero-Shot Domain Adaptation for Object Detection via Unified Prompt and Representation Enhancement**|Unconfirmed|[2507.00721](http://arxiv.org/abs/2507.00721)|**[link](https://github.com/AMAP-ML/UPRE)**|
 |**2025-07-01**|**Contrasting Cognitive Styles in Vision-Language Models: Holistic Attention in Japanese Versus Analytical Focus in English**|Unconfirmed|[2507.00700](http://arxiv.org/abs/2507.00700)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-27**|**On the Feasibility of Poisoning Text-to-Image AI Models via Adversarial Mislabeling**|Unconfirmed|[2506.21874](http://arxiv.org/abs/2506.21874)|null|
 |**2025-06-27**|**Remote Sensing Large Vision-Language Model: Semantic-augmented Multi-level Alignment and Semantic-aware Expert Modeling**|Unconfirmed|[2506.21863](http://arxiv.org/abs/2506.21863)|null|
 |**2025-06-27**|**Embodied Domain Adaptation for Object Detection**|Unconfirmed|[2506.21860](http://arxiv.org/abs/2506.21860)|null|
-|**2025-06-27**|**The Cost of Avoiding Backpropagation**|Unconfirmed|[2506.21833](http://arxiv.org/abs/2506.21833)|**[link](https://github.com/Astuary/Gradient_Estimation_Methods)**|
-|**2025-06-26**|**ViStruct: Simulating Expert-Like Reasoning Through Task Decomposition and Visual Attention Cues**|Unconfirmed|[2506.21762](http://arxiv.org/abs/2506.21762)|null|
-|**2025-06-26**|**Fine-Grained Preference Optimization Improves Spatial Reasoning in VLMs**|Unconfirmed|[2506.21656](http://arxiv.org/abs/2506.21656)|null|
-|**2025-06-26**|**Mitigating Hallucination of Large Vision-Language Models via Dynamic Logits Calibration**|Unconfirmed|[2506.21509](http://arxiv.org/abs/2506.21509)|**[link](https://github.com/JiaheChen2002/DLC)**|
-|**2025-06-26**|**Global and Local Entailment Learning for Natural World Imagery**|Unconfirmed|[2506.21476](http://arxiv.org/abs/2506.21476)|null|
-|**2025-06-26**|**Spatial Mental Modeling from Limited Views**|Unconfirmed|[2506.21458](http://arxiv.org/abs/2506.21458)|null|
-|**2025-06-27**|**ShotBench: Expert-Level Cinematic Understanding in Vision-Language Models**|Unconfirmed|[2506.21356](http://arxiv.org/abs/2506.21356)|null|
-|**2025-06-26**|**LLaVA-Pose: Enhancing Human Pose and Action Understanding via Keypoint-Integrated Instruction Tuning**|Unconfirmed|[2506.21317](http://arxiv.org/abs/2506.21317)|**[link](https://github.com/Ody-trek/LLaVA-Pose)**|
-|**2025-06-26**|**DrishtiKon: Multi-Granular Visual Grounding for Text-Rich Document Images**|Unconfirmed|[2506.21316](http://arxiv.org/abs/2506.21316)|null|
-|**2025-06-26**|**World-aware Planning Narratives Enhance Large Vision-Language Model Planner**|Unconfirmed|[2506.21230](http://arxiv.org/abs/2506.21230)|null|
-|**2025-06-26**|**Personalized Federated Learning via Dual-Prompt Optimization and Cross Fusion**|Unconfirmed|[2506.21144](http://arxiv.org/abs/2506.21144)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>

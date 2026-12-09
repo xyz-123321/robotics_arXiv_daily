@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-09**|**T-Gated Adapter: A Lightweight Temporal Adapter for Vision-Language Medical Segmentation**|Unconfirmed|[2604.08167](http://arxiv.org/abs/2604.08167)|null|
+|**2026-04-09**|**Small Vision-Language Models are Smart Compressors for Long Video Understanding**|Unconfirmed|[2604.08120](http://arxiv.org/abs/2604.08120)|**[link](https://FeiElysia.github.io/tempo-page/)**|
+|**2026-04-09**|**OV-Stitcher: A Global Context-Aware Framework for Training-Free Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2604.08110](http://arxiv.org/abs/2604.08110)|null|
+|**2026-04-09**|**AtlasOCR: Building the First Open-Source Darija OCR Model with Vision Language Models**|Unconfirmed|[2604.08070](http://arxiv.org/abs/2604.08070)|null|
+|**2026-04-09**|**Few-Shot Incremental 3D Object Detection in Dynamic Indoor Environments**|Unconfirmed|[2604.07997](http://arxiv.org/abs/2604.07997)|**[link](https://github.com/zyrant/FI3Det)**|
+|**2026-04-09**|**DSCA: Dynamic Subspace Concept Alignment for Lifelong VLM Editing**|Unconfirmed|[2604.07965](http://arxiv.org/abs/2604.07965)|null|
+|**2026-04-09**|**WorldMAP: Bootstrapping Vision-Language Navigation Trajectory Prediction with Generative World Models**|Unconfirmed|[2604.07957](http://arxiv.org/abs/2604.07957)|null|
+|**2026-04-09**|**Mitigating Entangled Steering in Large Vision-Language Models for Hallucination Reduction**|Unconfirmed|[2604.07914](http://arxiv.org/abs/2604.07914)|null|
+|**2026-04-09**|**ParkSense: Where Should a Delivery Driver Park? Leveraging Idle AV Compute and Vision-Language Models**|Unconfirmed|[2604.07912](http://arxiv.org/abs/2604.07912)|null|
+|**2026-04-09**|**AgriChain Visually Grounded Expert Verified Reasoning for Interpretable Agricultural Vision Language Models**|Unconfirmed|[2604.07814](http://arxiv.org/abs/2604.07814)|**[link](https://github.com/hazzanabeel12-netizen/agrichain)**|
+|**2026-04-09**|**Latent Anomaly Knowledge Excavation: Unveiling Sparse Sensitive Neurons in Vision-Language Models**|Unconfirmed|[2604.07802](http://arxiv.org/abs/2604.07802)|null|
 |**2026-04-09**|**RoboAgent: Chaining Basic Capabilities for Embodied Task Planning**|Unconfirmed|[2604.07774](http://arxiv.org/abs/2604.07774)|**[link](https://github.com/woyut/RoboAgent_CVPR26)**|
 |**2026-04-09**|**Towards Knowledgeable Deep Research: Framework and Benchmark**|Unconfirmed|[2604.07720](http://arxiv.org/abs/2604.07720)|null|
 |**2026-04-09**|**Vision-Language Navigation for Aerial Robots: Towards the Era of Large Language Models**|Unconfirmed|[2604.07705](http://arxiv.org/abs/2604.07705)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-07**|**A Synthetic Eye Movement Dataset for Script Reading Detection: Real Trajectory Replay on a 3D Simulator**|Unconfirmed|[2604.05475](http://arxiv.org/abs/2604.05475)|null|
 |**2026-04-07**|**UAVReason: A Unified, Large-Scale Benchmark for Multimodal Aerial Scene Reasoning and Generation**|Unconfirmed|[2604.05377](http://arxiv.org/abs/2604.05377)|null|
 |**2026-04-07**|**ExpressMM: Expressive Mobile Manipulation Behaviors in Human-Robot Interactions**|Unconfirmed|[2604.05320](http://arxiv.org/abs/2604.05320)|null|
-|**2026-04-06**|**Integration of Object Detection and Small VLMs for Construction Safety Hazard Identification**|Unconfirmed|[2604.05210](http://arxiv.org/abs/2604.05210)|null|
-|**2026-04-06**|**MIRAGE: Benchmarking and Aligning Multi-Instance Image Editing**|Unconfirmed|[2604.05180](http://arxiv.org/abs/2604.05180)|**[link](https://github.com/ZiqianLiu666/MIRAGE)**|
-|**2026-04-06**|**Watch Before You Answer: Learning from Visually Grounded Post-Training**|Unconfirmed|[2604.05117](http://arxiv.org/abs/2604.05117)|null|
-|**2026-04-06**|**Rethinking Model Efficiency: Multi-Agent Inference with Large Models**|Unconfirmed|[2604.04929](http://arxiv.org/abs/2604.04929)|null|
-|**2026-04-06**|**Vero: An Open RL Recipe for General Visual Reasoning**|Unconfirmed|[2604.04917](http://arxiv.org/abs/2604.04917)|**[link](https://vero-reasoning.github.io/)**|
-|**2026-04-06**|**ClickAIXR: On-Device Multimodal Vision-Language Interaction with Real-World Objects in Extended Reality**|Unconfirmed|[2604.04905](http://arxiv.org/abs/2604.04905)|null|
-|**2026-04-06**|**Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations**|Unconfirmed|[2604.04863](http://arxiv.org/abs/2604.04863)|null|
-|**2026-04-06**|**Less Detail, Better Answers: Degradation-Driven Prompting for VQA**|Unconfirmed|[2604.04838](http://arxiv.org/abs/2604.04838)|**[link](https://github.com/ziplab/DDP)**|
-|**2026-04-06**|**Discovering Failure Modes in Vision-Language Models using RL**|Unconfirmed|[2604.04733](http://arxiv.org/abs/2604.04733)|null|
-|**2026-04-06**|**ROSClaw: A Hierarchical Semantic-Physical Framework for Heterogeneous Multi-Agent Collaboration**|Unconfirmed|[2604.04664](http://arxiv.org/abs/2604.04664)|null|
-|**2026-04-06**|**InCTRLv2: Generalist Residual Models for Few-Shot Anomaly Detection and Segmentation**|Unconfirmed|[2604.04632](http://arxiv.org/abs/2604.04632)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 56 / 130 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>

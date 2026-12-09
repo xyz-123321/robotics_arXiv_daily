@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4285 篇 · 第 53 / 86 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-29**|**When does predictive inverse dynamics outperform behavior cloning?**|Unconfirmed|[2601.21718](http://arxiv.org/abs/2601.21718)|null|
+|**2026-01-29**|**Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation**|Unconfirmed|[2601.21416](http://arxiv.org/abs/2601.21416)|null|
+|**2026-01-29**|**Towards Space-Based Environmentally-Adaptive Grasping**|Unconfirmed|[2601.21394](http://arxiv.org/abs/2601.21394)|null|
+|**2026-01-29**|**Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies**|Unconfirmed|[2601.21251](http://arxiv.org/abs/2601.21251)|null|
+|**2026-01-28**|**Learning From a Steady Hand: A Weakly Supervised Agent for Robot Assistance under Microscopy**|Unconfirmed|[2601.20776](http://arxiv.org/abs/2601.20776)|null|
+|**2026-01-28**|**Vibro-Sense: Robust Vibration-based Impulse Response Localization and Trajectory Tracking for Robotic Hands**|Unconfirmed|[2601.20555](http://arxiv.org/abs/2601.20555)|null|
+|**2026-01-28**|**Advancing Open-source World Models**|Unconfirmed|[2601.20540](http://arxiv.org/abs/2601.20540)|**[link](https://technology.robbyant.com/lingbot-world)**|
+|**2026-01-28**|**STORM: Slot-based Task-aware Object-centric Representation for robotic Manipulation**|Unconfirmed|[2601.20381](http://arxiv.org/abs/2601.20381)|null|
+|**2026-01-28**|**Demonstration-Free Robotic Control via LLM Agents**|Unconfirmed|[2601.20334](http://arxiv.org/abs/2601.20334)|**[link](https://github.com/robiemusketeer/faea-sim)**|
+|**2026-01-28**|**Tactile-Force Alignment in Vision-Language-Action Models for Force-aware Manipulation**|Unconfirmed|[2601.20321](http://arxiv.org/abs/2601.20321)|null|
+|**2026-01-28**|**TRACER: Texture-Robust Affordance Chain-of-Thought for Deformable-Object Refinement**|Unconfirmed|[2601.20208](http://arxiv.org/abs/2601.20208)|**[link](https://github.com/Dikay1/TRACER)**|
+|**2026-01-27**|**Real-Time Robot Execution with Masked Action Chunking**|Unconfirmed|[2601.20130](http://arxiv.org/abs/2601.20130)|**[link](https://remac-async.github.io/)**|
+|**2026-01-27**|**In-Context Reinforcement Learning From Suboptimal Historical Data**|Unconfirmed|[2601.20116](http://arxiv.org/abs/2601.20116)|null|
+|**2026-01-27**|**Just in time Informed Trees: Manipulability-Aware Asymptotically Optimized Motion Planning**|Unconfirmed|[2601.19972](http://arxiv.org/abs/2601.19972)|null|
+|**2026-01-27**|**NeuroAI and Beyond**|Unconfirmed|[2601.19955](http://arxiv.org/abs/2601.19955)|null|
+|**2026-01-27**|**AC^2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation**|Unconfirmed|[2601.19634](http://arxiv.org/abs/2601.19634)|null|
+|**2026-01-27**|**ALRM: Agentic LLM for Robotic Manipulation**|Unconfirmed|[2601.19510](http://arxiv.org/abs/2601.19510)|null|
+|**2026-01-27**|**Task-Centric Policy Optimization from Misaligned Motion Priors**|Unconfirmed|[2601.19411](http://arxiv.org/abs/2601.19411)|null|
+|**2026-01-27**|**Sim-and-Human Co-training for Data-Efficient and Generalizable Robotic Manipulation**|Unconfirmed|[2601.19406](http://arxiv.org/abs/2601.19406)|null|
+|**2026-01-26**|**DeFM: Learning Foundation Representations from Depth for Robotics**|Unconfirmed|[2601.18923](http://arxiv.org/abs/2601.18923)|null|
+|**2026-01-26**|**Advances and Innovations in the Multi-Agent Robotic System (MARS) Challenge**|Unconfirmed|[2601.18733](http://arxiv.org/abs/2601.18733)|**[link](https://mars-eai.github.io/MARS-Challenge-Webpage/)**|
 |**2026-01-26**|**Trustworthy Evaluation of Robotic Manipulation: A New Benchmark and AutoEval Methods**|Unconfirmed|[2601.18723](http://arxiv.org/abs/2601.18723)|**[link](https://github.com/LogSSim/TERM-Bench.git)**|
 |**2026-01-26**|**A Pragmatic VLA Foundation Model**|Unconfirmed|[2601.18692](http://arxiv.org/abs/2601.18692)|**[link](https://technology.robbyant.com/lingbot-vla/)**|
 |**2026-01-26**|**ExoGS: A 4D Real-to-Sim-to-Real Framework for Scalable Manipulation Data Collection**|Unconfirmed|[2601.18629](http://arxiv.org/abs/2601.18629)|**[link](https://github.com/zaixiabalala/ExoGS)**|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-19**|**Imitation learning-based spacecraft rendezvous and docking method with Expert Demonstration**|Unconfirmed|[2601.12952](http://arxiv.org/abs/2601.12952)|**[link](https://github.com/Dongzhou-1996/IL-SRD)**|
 |**2026-01-19**|**ForeDiffusion: Foresight-Conditioned Diffusion Policy via Future View Construction for Robot Manipulation**|Unconfirmed|[2601.12925](http://arxiv.org/abs/2601.12925)|null|
 |**2026-01-19**|**Dynamic Hand Gesture Recognition for Robot Manipulator Tasks**|Unconfirmed|[2601.12918](http://arxiv.org/abs/2601.12918)|null|
-|**2026-01-19**|**Contact-Aware Neural Dynamics**|Unconfirmed|[2601.12796](http://arxiv.org/abs/2601.12796)|null|
-|**2026-01-18**|**ReWorld: Multi-Dimensional Reward Modeling for Embodied World Models**|Unconfirmed|[2601.12428](http://arxiv.org/abs/2601.12428)|null|
-|**2026-01-18**|**Learning Diverse Skills for Behavior Models with Mixture of Experts**|Unconfirmed|[2601.12397](http://arxiv.org/abs/2601.12397)|**[link](https://github.com/robotnav-bot/Di-BM)**|
-|**2026-01-17**|**BiKC+: Bimanual Hierarchical Imitation with Keypose-Conditioned Coordination-Aware Consistency Policies**|Unconfirmed|[2601.12116](http://arxiv.org/abs/2601.12116)|**[link](https://github.com/JoanaHXU/BiKC-plus)**|
-|**2026-01-16**|**The Great March 100: 100 Detail-oriented Tasks for Evaluating Embodied AI Agents**|Unconfirmed|[2601.11421](http://arxiv.org/abs/2601.11421)|null|
-|**2026-01-16**|**The Mini Wheelbot Dataset: High-Fidelity Data for Robot Learning**|Unconfirmed|[2601.11394](http://arxiv.org/abs/2601.11394)|null|
-|**2026-01-16**|**X-Distill: Cross-Architecture Vision Distillation for Visuomotor Learning**|Unconfirmed|[2601.11269](http://arxiv.org/abs/2601.11269)|null|
-|**2026-01-16**|**Skill-Aware Diffusion for Generalizable Robotic Manipulation**|Unconfirmed|[2601.11266](http://arxiv.org/abs/2601.11266)|null|
-|**2026-01-15**|**Future Optical Flow Prediction Improves Robot Control & Video Generation**|Unconfirmed|[2601.10781](http://arxiv.org/abs/2601.10781)|**[link](https://fofpred.github.io)**|
-|**2026-01-15**|**Combinatorial Optimization Augmented Machine Learning**|Unconfirmed|[2601.10583](http://arxiv.org/abs/2601.10583)|null|
-|**2026-01-14**|**SyncTwin: Fast Digital Twin Construction and Synchronization for Safe Robotic Grasping**|Unconfirmed|[2601.09920](http://arxiv.org/abs/2601.09920)|**[link](https://sync-twin.github.io/)**|
-|**2026-01-14**|**Sim2real Image Translation Enables Viewpoint-Robust Policies from Fixed-Camera Datasets**|Unconfirmed|[2601.09605](http://arxiv.org/abs/2601.09605)|null|
-|**2026-01-14**|**Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations**|Unconfirmed|[2601.09518](http://arxiv.org/abs/2601.09518)|null|
-|**2026-01-14**|**A Canonical Internal Model for Disturbance Rejection for a Class of Nonlinear Systems Subject to Trigonometric-Polynomial Disturbances**|Unconfirmed|[2601.09471](http://arxiv.org/abs/2601.09471)|null|
-|**2026-01-14**|**Data Scaling for Navigation in Unknown Environments**|Unconfirmed|[2601.09444](http://arxiv.org/abs/2601.09444)|null|
-|**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|Unconfirmed|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
-|**2026-01-13**|**Learning from Demonstrations via Capability-Aware Goal Sampling**|Unconfirmed|[2601.08731](http://arxiv.org/abs/2601.08731)|null|
-|**2026-01-13**|**VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory**|Unconfirmed|[2601.08665](http://arxiv.org/abs/2601.08665)|**[link](https://wsakobe.github.io/VLingNav-web/)**|
-|**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|Unconfirmed|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
-|**2026-01-12**|**Video Generation Models in Robotics -- Applications, Research Challenges, Future Directions**|Unconfirmed|[2601.07823](http://arxiv.org/abs/2601.07823)|**[link](https://github.com/irom-princeton/awesome-robotics-video-world-model-papers)**|
-|**2026-01-12**|**LOONG: Online Time-Optimal Autonomous Flight for MAVs in Cluttered Environments**|Unconfirmed|[2601.07434](http://arxiv.org/abs/2601.07434)|null|
 
 </div>
 
-<p class="page-summary">共 4285 篇 · 第 53 / 86 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 86 / 130 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 86 / 130 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-08**|**Using Vision-Language Models as Proxies for Social Intelligence in Human-Robot Interaction**|Unconfirmed|[2512.07177](http://arxiv.org/abs/2512.07177)|null|
+|**2025-12-08**|**CHIMERA: Adaptive Cache Injection and Semantic Anchor Prompting for Zero-shot Image Morphing with Morphing-oriented Metrics**|Unconfirmed|[2512.07155](http://arxiv.org/abs/2512.07155)|**[link](https://cmlab-korea.github.io/CHIMERA/)**|
+|**2025-12-08**|**Think-Reflect-Revise: A Policy-Guided Reflective Framework for Safety Alignment in Large Vision Language Models**|Unconfirmed|[2512.07141](http://arxiv.org/abs/2512.07141)|null|
+|**2025-12-08**|**A Large-Scale Multimodal Dataset and Benchmarks for Human Activity Scene Understanding and Reasoning**|Unconfirmed|[2512.07136](http://arxiv.org/abs/2512.07136)|**[link](https://github.com/openaiotlab/CUHK-X)**|
+|**2025-12-08**|**DART: Leveraging Multi-Agent Disagreement for Tool Recruitment in Multimodal Reasoning**|Unconfirmed|[2512.07132](http://arxiv.org/abs/2512.07132)|**[link](https://github.com/nsivaku/dart)**|
+|**2025-12-08**|**MulCLIP: A Multi-level Alignment Framework for Enhancing Fine-grained Long-context CLIP**|Unconfirmed|[2512.07128](http://arxiv.org/abs/2512.07128)|null|
+|**2025-12-07**|**Structural and Disentangled Adaptation of Large Vision Language Models for Multimodal Recommendation**|Unconfirmed|[2512.06883](http://arxiv.org/abs/2512.06883)|**[link](https://github.com/RaoZhongtao/SDA)**|
+|**2025-12-05**|**Training-Time Action Conditioning for Efficient Real-Time Chunking**|Unconfirmed|[2512.05964](http://arxiv.org/abs/2512.05964)|null|
+|**2025-12-05**|**M4-RAG: A Massive-Scale Multilingual Multi-Cultural Multimodal RAG**|Unconfirmed|[2512.05959](http://arxiv.org/abs/2512.05959)|**[link](https://github.com/davidanugraha/M4-RAG)**|
+|**2025-12-05**|**SIMPACT: Simulation-Enabled Action Planning using Vision-Language Models**|Unconfirmed|[2512.05955](http://arxiv.org/abs/2512.05955)|null|
+|**2025-12-05**|**TRACE: A Framework for Analyzing and Enhancing Stepwise Reasoning in Vision-Language Models**|Unconfirmed|[2512.05943](http://arxiv.org/abs/2512.05943)|null|
 |**2025-12-05**|**Zoom in, Click out: Unlocking and Evaluating the Potential of Zooming for GUI Grounding**|Unconfirmed|[2512.05941](http://arxiv.org/abs/2512.05941)|**[link](https://github.com/Princeton-AI2-Lab/ZoomClick)**|
 |**2025-12-05**|**PRiSM: An Agentic Multimodal Benchmark for Scientific Reasoning via Python-Grounded Evaluation**|Unconfirmed|[2512.05930](http://arxiv.org/abs/2512.05930)|null|
 |**2025-12-05**|**VRSA: Jailbreaking Multimodal Large Language Models through Visual Reasoning Sequential Attack**|Unconfirmed|[2512.05853](http://arxiv.org/abs/2512.05853)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-03**|**SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL**|Unconfirmed|[2512.04069](http://arxiv.org/abs/2512.04069)|null|
 |**2025-12-03**|**Stable Signer: Hierarchical Sign Language Generative Model**|Unconfirmed|[2512.04048](http://arxiv.org/abs/2512.04048)|**[link](https://stablesigner.github.io)**|
 |**2025-12-03**|**Jina-VLM: Small Multilingual Vision Language Model**|Unconfirmed|[2512.04032](http://arxiv.org/abs/2512.04032)|null|
-|**2025-12-03**|**DIQ-H: Evaluating Hallucination Persistence in VLMs Under Temporal Visual Degradation**|Unconfirmed|[2512.03992](http://arxiv.org/abs/2512.03992)|null|
-|**2025-12-03**|**TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning**|Unconfirmed|[2512.03963](http://arxiv.org/abs/2512.03963)|null|
-|**2025-12-03**|**Hierarchical Vision Language Action Model Using Success and Failure Demonstrations**|Unconfirmed|[2512.03913](http://arxiv.org/abs/2512.03913)|**[link](https://vine-vla.github.io/)**|
-|**2025-12-03**|**OmniDexVLG: Learning Dexterous Grasp Generation from Vision Language Model-Guided Grasp Semantics, Taxonomy and Functional Affordance**|Unconfirmed|[2512.03874](http://arxiv.org/abs/2512.03874)|**[link](https://sites.google.com/view/omnidexvlg)**|
-|**2025-12-03**|**PULSE: A Unified Multi-Task Architecture for Cardiac Segmentation, Diagnosis, and Few-Shot Cross-Modality Clinical Adaptation**|Unconfirmed|[2512.03848](http://arxiv.org/abs/2512.03848)|null|
-|**2025-12-03**|**AdaptVision: Efficient Vision-Language Models via Adaptive Visual Acquisition**|Unconfirmed|[2512.03794](http://arxiv.org/abs/2512.03794)|**[link](https://github.com/AdaptVision/AdaptVision)**|
-|**2025-12-03**|**Universally Converging Representations of Matter Across Scientific Foundation Models**|Unconfirmed|[2512.03750](http://arxiv.org/abs/2512.03750)|null|
-|**2025-12-03**|**Thinking with Programming Vision: Towards a Unified View for Thinking with Images**|Unconfirmed|[2512.03746](http://arxiv.org/abs/2512.03746)|**[link](https://github.com/ByteDance-BandAI/CodeVision)**|
-|**2025-12-03**|**PosA-VLA: Enhancing Action Generation via Pose-Conditioned Anchor Attention**|Unconfirmed|[2512.03724](http://arxiv.org/abs/2512.03724)|null|
-|**2025-12-03**|**ConvRot: Rotation-Based Plug-and-Play 4-bit Quantization for Diffusion Transformers**|Unconfirmed|[2512.03673](http://arxiv.org/abs/2512.03673)|null|
-|**2025-12-03**|**Colon-X: Advancing Intelligent Colonoscopy from Multimodal Understanding to Clinical Reasoning**|Unconfirmed|[2512.03667](http://arxiv.org/abs/2512.03667)|**[link](https://github.com/ai4colonoscopy/Colon-X)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 86 / 130 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 86 / 130 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>

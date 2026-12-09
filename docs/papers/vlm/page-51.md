@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 51 / 130 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 51 / 130 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-27**|**AutoGUI-v2: A Comprehensive Multi-Modal GUI Functionality Understanding Benchmark**|Unconfirmed|[2604.24441](http://arxiv.org/abs/2604.24441)|null|
+|**2026-04-27**|**Global Context or Local Detail? Adaptive Visual Grounding for Hallucination Mitigation**|Unconfirmed|[2604.24396](http://arxiv.org/abs/2604.24396)|null|
+|**2026-04-27**|**Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs**|Unconfirmed|[2604.24395](http://arxiv.org/abs/2604.24395)|null|
+|**2026-04-27**|**Structural Pruning of Large Vision Language Models: A Comprehensive Study on Pruning Dynamics, Recovery, and Data Efficiency**|Unconfirmed|[2604.24380](http://arxiv.org/abs/2604.24380)|**[link](https://github.com/YiranHuangIrene/VLMCompression.git)**|
+|**2026-04-27**|**SycoPhantasy: Quantifying Sycophancy and Hallucination in Small Open Weight VLMs for Vision-Language Scoring of Fantasy Characters**|Unconfirmed|[2604.24346](http://arxiv.org/abs/2604.24346)|null|
+|**2026-04-27**|**See Further, Think Deeper: Advancing VLM's Reasoning Ability with Low-level Visual Cues and Reflection**|Unconfirmed|[2604.24339](http://arxiv.org/abs/2604.24339)|null|
+|**2026-04-27**|**ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning**|Unconfirmed|[2604.24300](http://arxiv.org/abs/2604.24300)|**[link](https://3dlg-hcvc.github.io/revsi/)**|
+|**2026-04-27**|**$M^2$ -VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills**|Unconfirmed|[2604.24182](http://arxiv.org/abs/2604.24182)|null|
+|**2026-04-27**|**MemeScouts@LT-EDI 2026: Asking the Right Questions -- Prompted Weak Supervision for Meme Hate Speech Detection**|Unconfirmed|[2604.24179](http://arxiv.org/abs/2604.24179)|null|
+|**2026-04-27**|**Jailbreaking Frontier Foundation Models Through Intention Deception**|Unconfirmed|[2604.24082](http://arxiv.org/abs/2604.24082)|null|
+|**2026-04-27**|**Grounding Before Generalizing: How AI Differs from Humans in Causal Transfer**|Unconfirmed|[2604.24062](http://arxiv.org/abs/2604.24062)|null|
 |**2026-04-27**|**SMoES: Soft Modality-Guided Expert Specialization in MoE-VLMs**|Unconfirmed|[2604.23996](http://arxiv.org/abs/2604.23996)|null|
 |**2026-04-27**|**Hindsight Preference Optimization for Financial Time Series Advisory**|Unconfirmed|[2604.23988](http://arxiv.org/abs/2604.23988)|null|
 |**2026-04-27**|**Multi-View Synergistic Learning with Vision-Language Adaption for Low-Resource Biomedical Image Classification**|Unconfirmed|[2604.23977](http://arxiv.org/abs/2604.23977)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-21**|**DistortBench: Benchmarking Vision Language Models on Image Distortion Identification**|Unconfirmed|[2604.19966](http://arxiv.org/abs/2604.19966)|null|
 |**2026-04-21**|**Infection-Reasoner: A Compact Vision-Language Model for Wound Infection Classification with Evidence-Grounded Clinical Reasoning**|Unconfirmed|[2604.19937](http://arxiv.org/abs/2604.19937)|null|
 |**2026-04-21**|**ViBR: Automated Bug Replay from Video-based Reports using Vision-Language Models**|Unconfirmed|[2604.19905](http://arxiv.org/abs/2604.19905)|null|
-|**2026-04-21**|**MMCORE: MultiModal COnnection with Representation Aligned Latent Embeddings**|Unconfirmed|[2604.19902](http://arxiv.org/abs/2604.19902)|null|
-|**2026-04-21**|**Rethinking Reinforcement Fine-Tuning in LVLM: Convergence, Reward Decomposition, and Generalization**|Unconfirmed|[2604.19857](http://arxiv.org/abs/2604.19857)|null|
-|**2026-04-21**|**InHabit: Leveraging Image Foundation Models for Scalable 3D Human Placement**|Unconfirmed|[2604.19673](http://arxiv.org/abs/2604.19673)|null|
-|**2026-04-21**|**A Gesture-Based Visual Learning Model for Acoustophoretic Interactions using a Swarm of AcoustoBots**|Unconfirmed|[2604.19643](http://arxiv.org/abs/2604.19643)|null|
-|**2026-04-21**|**CreatiParser: Generative Image Parsing of Raster Graphic Designs into Editable Layers**|Unconfirmed|[2604.19632](http://arxiv.org/abs/2604.19632)|null|
-|**2026-04-21**|**Multi-modal Reasoning with LLMs for Visual Semantic Arithmetic**|Unconfirmed|[2604.19567](http://arxiv.org/abs/2604.19567)|null|
-|**2026-04-21**|**FOCAL: Filtered On-device Continuous Activity Logging for Efficient Personal Desktop Summarization**|Unconfirmed|[2604.19541](http://arxiv.org/abs/2604.19541)|null|
-|**2026-04-21**|**GenerativeMPC: VLM-RAG-guided Whole-Body MPC with Virtual Impedance for Bimanual Mobile Manipulation**|Unconfirmed|[2604.19522](http://arxiv.org/abs/2604.19522)|null|
-|**2026-04-21**|**Assessing VLM-Driven Semantic-Affordance Inference for Non-Humanoid Robot Morphologies**|Unconfirmed|[2604.19509](http://arxiv.org/abs/2604.19509)|null|
-|**2026-04-21**|**VCE: A zero-cost hallucination mitigation method of LVLMs via visual contrastive editing**|Unconfirmed|[2604.19412](http://arxiv.org/abs/2604.19412)|null|
-|**2026-04-21**|**Lost in Translation: Do LVLM Judges Generalize Across Languages?**|Unconfirmed|[2604.19405](http://arxiv.org/abs/2604.19405)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 51 / 130 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 51 / 130 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>

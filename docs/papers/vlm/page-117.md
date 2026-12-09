@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-17**|**Can Pretrained Vision-Language Embeddings Alone Guide Robot Navigation?**|Unconfirmed|[2506.14507](http://arxiv.org/abs/2506.14507)|**[link](https://github.com/oadamharoon/text2nav)**|
+|**2025-06-17**|**Adapting Lightweight Vision Language Models for Radiological Visual Question Answering**|Unconfirmed|[2506.14451](http://arxiv.org/abs/2506.14451)|null|
+|**2025-06-17**|**Causally Steered Diffusion for Automated Video Counterfactual Generation**|Unconfirmed|[2506.14404](http://arxiv.org/abs/2506.14404)|null|
+|**2025-06-17**|**Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments**|Unconfirmed|[2506.14233](http://arxiv.org/abs/2506.14233)|null|
+|**2025-06-17**|**Interpreting Biomedical VLMs on High-Imbalance Out-of-Distributions: An Insight into BiomedCLIP on Radiology**|Unconfirmed|[2506.14136](http://arxiv.org/abs/2506.14136)|**[link](https://github.com/Nafiz95/BioVLM_Eval_CXR)**|
+|**2025-06-16**|**Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation**|Unconfirmed|[2506.14015](http://arxiv.org/abs/2506.14015)|null|
+|**2025-06-16**|**GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics**|Unconfirmed|[2506.14009](http://arxiv.org/abs/2506.14009)|null|
+|**2025-06-16**|**Comparison of ConvNeXt and Vision-Language Models for Breast Density Assessment in Screening Mammography**|Unconfirmed|[2506.13964](http://arxiv.org/abs/2506.13964)|null|
+|**2025-06-16**|**HierVL: Semi-Supervised Segmentation leveraging Hierarchical Vision-Language Synergy with Dynamic Text-Spatial Query Alignment**|Unconfirmed|[2506.13925](http://arxiv.org/abs/2506.13925)|null|
+|**2025-06-16**|**Touch begins where vision ends: Generalizable policies for contact-rich manipulation**|Unconfirmed|[2506.13762](http://arxiv.org/abs/2506.13762)|null|
+|**2025-06-16**|**Prompting with the Future: Open-World Model Predictive Control with Interactive Digital Twins**|Unconfirmed|[2506.13761](http://arxiv.org/abs/2506.13761)|null|
 |**2025-06-16**|**OTFusion: Bridging Vision-only and Vision-Language Models via Optimal Transport for Transductive Zero-Shot Learning**|Unconfirmed|[2506.13723](http://arxiv.org/abs/2506.13723)|**[link](https://github.com/Afleve/self-adaptive-Optimal-Transport)**|
 |**2025-06-16**|**ROSA: Harnessing Robot States for Vision-Language and Action Alignment**|Unconfirmed|[2506.13679](http://arxiv.org/abs/2506.13679)|null|
 |**2025-06-16**|**DualEdit: Dual Editing for Knowledge Updating in Vision-Language Models**|Unconfirmed|[2506.13638](http://arxiv.org/abs/2506.13638)|**[link](https://github.com/zhiyiscs/DualEdit)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-11**|**Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval**|Unconfirmed|[2506.10202](http://arxiv.org/abs/2506.10202)|null|
 |**2025-06-11**|**Improving Personalized Search with Regularized Low-Rank Parameter Updates**|Unconfirmed|[2506.10182](http://arxiv.org/abs/2506.10182)|**[link](http://github.com/adobe-research/polar-vl)**|
 |**2025-06-11**|**A Navigation Framework Utilizing Vision-Language Models**|Unconfirmed|[2506.10172](http://arxiv.org/abs/2506.10172)|null|
-|**2025-06-11**|**One Patient, Many Contexts: Scaling Medical AI Through Contextual Intelligence**|Unconfirmed|[2506.10157](http://arxiv.org/abs/2506.10157)|null|
-|**2025-06-11**|**ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual Perception in VLMs**|Unconfirmed|[2506.10128](http://arxiv.org/abs/2506.10128)|null|
-|**2025-06-11**|**Test-Time Adaptation for Generalizable Task Progress Estimation**|Unconfirmed|[2506.10085](http://arxiv.org/abs/2506.10085)|null|
-|**2025-06-11**|**Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing**|Unconfirmed|[2506.09965](http://arxiv.org/abs/2506.09965)|**[link](https://github.com/antresearchnlp/vilasr)**|
-|**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|Unconfirmed|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
-|**2025-06-11**|**3D-Aware Vision-Language Models Fine-Tuning with Geometric Distillation**|Unconfirmed|[2506.09883](http://arxiv.org/abs/2506.09883)|**[link](https://github.com/kaist-cvml/3d-vlm-gd)**|
-|**2025-06-11**|**Adding simple structure at inference improves Vision-Language Compositionality**|Unconfirmed|[2506.09691](http://arxiv.org/abs/2506.09691)|**[link](https://github.com/imirandam/structure-inference-compositionality)**|
-|**2025-06-11**|**FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models**|Unconfirmed|[2506.09638](http://arxiv.org/abs/2506.09638)|null|
-|**2025-06-11**|**Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs**|Unconfirmed|[2506.09522](http://arxiv.org/abs/2506.09522)|**[link](https://github.com/bscho333/ReVisiT)**|
-|**2025-06-11**|**Provoking Multi-modal Few-Shot LVLM via Exploration-Exploitation In-Context Learning**|Unconfirmed|[2506.09473](http://arxiv.org/abs/2506.09473)|null|
-|**2025-06-11**|**TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision**|Unconfirmed|[2506.09445](http://arxiv.org/abs/2506.09445)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 117 / 130 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>

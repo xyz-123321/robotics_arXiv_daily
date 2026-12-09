@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-05**|**Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors**|Unconfirmed|[2606.06891](http://arxiv.org/abs/2606.06891)|**[link](https://stream3d-vlm.github.io/)**|
+|**2026-06-05**|**Diagnosing Visual Ignorance in Vision-Language Models**|Unconfirmed|[2606.06890](http://arxiv.org/abs/2606.06890)|null|
+|**2026-06-05**|**MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models**|Unconfirmed|[2606.06853](http://arxiv.org/abs/2606.06853)|null|
+|**2026-06-05**|**Think Like a Pilot: Fine-Grained Long-Horizon UAV Navigation**|Unconfirmed|[2606.06836](http://arxiv.org/abs/2606.06836)|null|
+|**2026-06-04**|**MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models**|Unconfirmed|[2606.06760](http://arxiv.org/abs/2606.06760)|null|
+|**2026-06-04**|**Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception**|Unconfirmed|[2606.06714](http://arxiv.org/abs/2606.06714)|null|
+|**2026-06-04**|**MMBU: A Massive Multi-modal Biomedical Understanding Benchmark to Probe the Perception Capabilities of Vision-Language Models**|Unconfirmed|[2606.06696](http://arxiv.org/abs/2606.06696)|null|
+|**2026-06-04**|**Thinking with Imagination: Agentic Visual Spatial Reasoning with World Simulators**|Unconfirmed|[2606.06476](http://arxiv.org/abs/2606.06476)|**[link](https://zcmax.github.io/projects/Thinking-With-Imagination)**|
+|**2026-06-04**|**EasyLens: A Training-Free Plug-and-Play Subtle-Lesion Representation Amplifier for Medical Vision-Language Models**|Unconfirmed|[2606.06379](http://arxiv.org/abs/2606.06379)|null|
+|**2026-06-04**|**Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models**|Unconfirmed|[2606.06186](http://arxiv.org/abs/2606.06186)|null|
+|**2026-06-04**|**AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding**|Unconfirmed|[2606.06155](http://arxiv.org/abs/2606.06155)|**[link](https://github.com/Skywalker-yqz/AffordanceVLA)**|
 |**2026-06-04**|**RedEdit: Agentic Red-Teaming of Image Safety Classifiers via MCTS-Guided Photo-Editing**|Unconfirmed|[2606.06140](http://arxiv.org/abs/2606.06140)|null|
 |**2026-06-04**|**Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback**|Unconfirmed|[2606.06113](http://arxiv.org/abs/2606.06113)|null|
 |**2026-06-04**|**HyperVis: Continuous Latent Visual Relational Graphs on the Lorentz Hyperboloid for Compositional Reasoning**|Unconfirmed|[2606.06100](http://arxiv.org/abs/2606.06100)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-13**|**Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2605.13835](http://arxiv.org/abs/2605.13835)|null|
 |**2026-05-13**|**Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context**|Unconfirmed|[2605.13831](http://arxiv.org/abs/2605.13831)|**[link](https://github.com/zhaowei-wang-nlp/MMProLong)**|
 |**2026-05-13**|**RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data**|Unconfirmed|[2605.13775](http://arxiv.org/abs/2605.13775)|null|
-|**2026-05-13**|**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**|Unconfirmed|[2605.13667](http://arxiv.org/abs/2605.13667)|**[link](https://github.com/markus0440/SceneGraphVLM.git)**|
-|**2026-05-13**|**ProjGuard: Safety Monitoring for Computer-Use Agents via Low-Dimensional Projections**|Unconfirmed|[2605.13631](http://arxiv.org/abs/2605.13631)|**[link](https://github.com/kebincontreras/ProjGuard)**|
-|**2026-05-13**|**GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models**|Unconfirmed|[2605.13375](http://arxiv.org/abs/2605.13375)|null|
-|**2026-05-13**|**GeoFlowVLM: Geometry-Aware Joint Uncertainty for Frozen Vision-Language Embedding**|Unconfirmed|[2605.13352](http://arxiv.org/abs/2605.13352)|null|
-|**2026-05-13**|**KamonBench: A Grammar-Based Dataset for Evaluating Compositional Factor Recovery in Vision-Language Models**|Unconfirmed|[2605.13322](http://arxiv.org/abs/2605.13322)|null|
-|**2026-05-13**|**HCSG: Human-Centric Semantic-Geometric Reasoning for Vision-Language Navigation**|Unconfirmed|[2605.13321](http://arxiv.org/abs/2605.13321)|null|
-|**2026-05-13**|**STAR: Semantic-Temporal Adaptive Representation Learning for Few-Shot Action Recognition**|Unconfirmed|[2605.13202](http://arxiv.org/abs/2605.13202)|**[link](https://github.com/HongliLiu1/STAR-main)**|
-|**2026-05-13**|**CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large VIsion-Language Models**|Unconfirmed|[2605.13178](http://arxiv.org/abs/2605.13178)|**[link](https://github.com/sejong-rcv/LiteLVLM)**|
-|**2026-05-13**|**A $_3$B$_2$ : Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning**|Unconfirmed|[2605.13161](http://arxiv.org/abs/2605.13161)|null|
-|**2026-05-13**|**Dual-Pathway Circuits of Object Hallucination in Vision-Language Models**|Unconfirmed|[2605.13156](http://arxiv.org/abs/2605.13156)|**[link](https://github.com/jiaxin26/DualPath-VLM)**|
-|**2026-05-13**|**Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models**|Unconfirmed|[2605.13119](http://arxiv.org/abs/2605.13119)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 46 / 130 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

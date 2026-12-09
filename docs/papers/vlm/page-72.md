@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 72 / 130 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 72 / 130 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-12**|**Benchmarking Vision-Language Models for French PDF-to-Markdown Conversion**|Unconfirmed|[2602.11960](http://arxiv.org/abs/2602.11960)|null|
+|**2026-02-12**|**Are Two LLMs Better Than One? A Student-Teacher Dual-Head LLMs Architecture for Pharmaceutical Content Optimization**|Unconfirmed|[2602.11957](http://arxiv.org/abs/2602.11957)|null|
+|**2026-02-12**|**LAMP: Implicit Language Map for Robot Navigation**|Unconfirmed|[2602.11862](http://arxiv.org/abs/2602.11862)|**[link](https://lab-of-ai-and-robotics.github.io/LAMP/)**|
+|**2026-02-12**|**JEPA-VLA: Video Predictive Embedding is Needed for VLA Models**|Unconfirmed|[2602.11832](http://arxiv.org/abs/2602.11832)|null|
+|**2026-02-12**|**Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models**|Unconfirmed|[2602.11824](http://arxiv.org/abs/2602.11824)|null|
+|**2026-02-12**|**Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation**|Unconfirmed|[2602.11743](http://arxiv.org/abs/2602.11743)|**[link](https://github.com/Jinx630/ADTE)**|
+|**2026-02-12**|**Adapting Vision-Language Models for E-commerce Understanding at Scale**|Unconfirmed|[2602.11733](http://arxiv.org/abs/2602.11733)|null|
+|**2026-02-12**|**STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning**|Unconfirmed|[2602.11730](http://arxiv.org/abs/2602.11730)|null|
+|**2026-02-12**|**ScalSelect: Scalable Training-Free Multimodal Data Selection for Efficient Visual Instruction Tuning**|Unconfirmed|[2602.11636](http://arxiv.org/abs/2602.11636)|**[link](https://github.com/ChangtiWu/ScalSelect}{ScalSelect})**|
+|**2026-02-12**|**SkillRater: Untangling Capabilities in Multimodal Data**|Unconfirmed|[2602.11615](http://arxiv.org/abs/2602.11615)|null|
+|**2026-02-11**|**Hierarchical Concept Embedding & Pursuit for Interpretable Image Classification**|Unconfirmed|[2602.11448](http://arxiv.org/abs/2602.11448)|null|
 |**2026-02-11**|**Active Zero: Self-Evolving Vision-Language Models through Active Environment Exploration**|Unconfirmed|[2602.11241](http://arxiv.org/abs/2602.11241)|null|
 |**2026-02-11**|**Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling**|Unconfirmed|[2602.11146](http://arxiv.org/abs/2602.11146)|**[link](https://github.com/HKUST-C4G/diffusion-rm)**|
 |**2026-02-12**|**Chatting with Images for Introspective Visual Thinking**|Unconfirmed|[2602.11073](http://arxiv.org/abs/2602.11073)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-09**|**From Obstacles to Etiquette: Robot Social Navigation with VLM-Informed Path Selection**|Unconfirmed|[2602.09002](http://arxiv.org/abs/2602.09002)|null|
 |**2026-02-09**|**Learning Self-Correction in Vision-Language Models via Rollout Augmentation**|Unconfirmed|[2602.08503](http://arxiv.org/abs/2602.08503)|null|
 |**2026-02-09**|**What, Whether and How? Unveiling Process Reward Models for Thinking with Images Reasoning**|Unconfirmed|[2602.08346](http://arxiv.org/abs/2602.08346)|null|
-|**2026-02-09**|**CoTZero: Annotation-Free Human-Like Vision Reasoning via Hierarchical Synthetic CoT**|Unconfirmed|[2602.08339](http://arxiv.org/abs/2602.08339)|null|
-|**2026-02-09**|**Moral Sycophancy in Vision Language Models**|Unconfirmed|[2602.08311](http://arxiv.org/abs/2602.08311)|null|
-|**2026-02-08**|**Robustness of Vision Language Models Against Split-Image Harmful Input Attacks**|Unconfirmed|[2602.08136](http://arxiv.org/abs/2602.08136)|null|
-|**2026-02-08**|**Rethinking Practical and Efficient Quantization Calibration for Vision-Language Models**|Unconfirmed|[2602.07899](http://arxiv.org/abs/2602.07899)|null|
-|**2026-02-08**|**Thinking in Structures: Evaluating Spatial Intelligence through Reasoning on Constrained Manifolds**|Unconfirmed|[2602.07864](http://arxiv.org/abs/2602.07864)|**[link](https://ssi-bench.github.io)**|
-|**2026-02-08**|**LQA: A Lightweight Quantized-Adaptive Framework for Vision-Language Models on the Edge**|Unconfirmed|[2602.07849](http://arxiv.org/abs/2602.07849)|null|
-|**2026-02-08**|**Out of the box age estimation through facial imagery: A Comprehensive Benchmark of Vision-Language Models vs. out-of-the-box Traditional Architectures**|Unconfirmed|[2602.07815](http://arxiv.org/abs/2602.07815)|null|
-|**2026-02-08**|**MaD-Mix: Multi-Modal Data Mixtures via Latent Space Coupling for Vision-Language Model Training**|Unconfirmed|[2602.07790](http://arxiv.org/abs/2602.07790)|null|
-|**2026-02-08**|**PAND: Prompt-Aware Neighborhood Distillation for Lightweight Fine-Grained Visual Classification**|Unconfirmed|[2602.07768](http://arxiv.org/abs/2602.07768)|**[link](https://github.com/LLLVTA/PAND)**|
-|**2026-02-07**|**From Dead Pixels to Editable Slides: Infographic Reconstruction into Native Google Slides via Vision-Language Region Understanding**|Unconfirmed|[2602.07645](http://arxiv.org/abs/2602.07645)|null|
-|**2026-02-07**|**LCLA: Language-Conditioned Latent Alignment for Vision-Language Navigation**|Unconfirmed|[2602.07629](http://arxiv.org/abs/2602.07629)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 72 / 130 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 72 / 130 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>

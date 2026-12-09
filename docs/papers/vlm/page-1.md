@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 1 / 130 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 1 / 130 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Unconfirmed|[2612.13645](https://arxiv.org/abs/2612.13645)|**[link](https://github.com/sweta-98/RSAI_VLA_interp)**|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
+|**2026-12-08**|**PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding**|Unconfirmed|[2612.13404](https://arxiv.org/abs/2612.13404)|**[link](https://pbench-team.github.io/PrototypeBench/)**|
+|**2026-12-08**|**ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models**|Beihang University<br>Peking University <small>[Source](https://arxiv.org/html/2612.13170)</small>|[2612.13170](https://arxiv.org/abs/2612.13170)|**[link](https://actrefiner.github.io/)**|
+|**2026-12-08**|**Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning**|LAAS-RIS<br>LAAS <small>[Source](https://arxiv.org/abs/2612.13060)</small>|[2612.13060](https://arxiv.org/abs/2612.13060)|null|
+|**2026-12-08**|**PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12919)</small>|[2612.12919](https://arxiv.org/abs/2612.12919)|null|
+|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12606)</small>|[2612.12606](https://arxiv.org/abs/2612.12606)|null|
+|**2026-12-08**|**Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools**|Unconfirmed|[2612.12425](https://arxiv.org/abs/2612.12425)|null|
+|**2026-12-08**|**SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions**|Unconfirmed|[2612.12251](https://arxiv.org/abs/2612.12251)|null|
+|**2026-12-07**|**SPECTRE: Skeleton Priority Estimation Conditioned on TAMP Refinement Evidence**|Princeton University <small>[Source](https://arxiv.org/html/2612.12126)</small>|[2612.12126](https://arxiv.org/abs/2612.12126)|**[link](https://spectre-tamp.github.io/)**|
+|**2026-12-07**|**Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin**|Massachusetts Institute of Technology<br>Boston University <small>[Source](https://arxiv.org/html/2612.12095)</small>|[2612.12095](https://arxiv.org/abs/2612.12095)|null|
 |**2026-12-07**|**WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**|Unconfirmed|[2612.11709](https://arxiv.org/abs/2612.11709)|**[link](https://github.com/PolyU-VCLab/WorldGround3D)**|
 |**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.11628)</small>|[2612.11628](https://arxiv.org/abs/2612.11628)|**[link](https://blinleaf.github.io/spavla)**|
 |**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Unconfirmed|[2612.11564](https://arxiv.org/abs/2612.11564)|null|
@@ -69,21 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-04**|**Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety**|Unconfirmed|[2612.06981](https://arxiv.org/abs/2612.06981)|null|
 |**2026-12-04**|**AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments**|Unconfirmed|[2612.06980](https://arxiv.org/abs/2612.06980)|null|
 |**2026-12-04**|**Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work**|AGIBOT Innovation (Shanghai) Technology Co<br>Peking University <small>[Source](https://arxiv.org/html/2612.06958)</small>|[2612.06958](https://arxiv.org/abs/2612.06958)|null|
-|**2026-12-04**|**TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection**|Unconfirmed|[2612.06941](https://arxiv.org/abs/2612.06941)|null|
-|**2026-12-04**|**SpecMotion: Toward Open-Ended Robot Motion Control**|Unconfirmed|[2612.06860](https://arxiv.org/abs/2612.06860)|null|
-|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Ocean University of China<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.06836)</small>|[2612.06836](https://arxiv.org/abs/2612.06836)|null|
-|**2026-12-04**|**GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models**|Xiamen University <small>[Source](https://arxiv.org/html/2612.06802)</small>|[2612.06802](https://arxiv.org/abs/2612.06802)|null|
-|**2026-12-04**|**DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation**|The Hong Kong University of Science and Technology<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.06747)</small>|[2612.06747](https://arxiv.org/abs/2612.06747)|null|
-|**2026-12-03**|**FAR-1: a robotics-native omni-model**|Unconfirmed|[2612.06623](https://arxiv.org/abs/2612.06623)|null|
-|**2026-12-03**|**Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution**|Unconfirmed|[2612.06597](https://arxiv.org/abs/2612.06597)|null|
-|**2026-12-03**|**Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models**|Unconfirmed|[2612.06518](https://arxiv.org/abs/2612.06518)|null|
-|**2026-12-03**|**Agentic Policies: A Tutorial**|Unconfirmed|[2612.06301](https://arxiv.org/abs/2612.06301)|null|
-|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Technical University of Munich <small>[Source](https://arxiv.org/html/2612.06237)</small>|[2612.06237](https://arxiv.org/abs/2612.06237)|null|
-|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Unconfirmed|[2612.06133](https://arxiv.org/abs/2612.06133)|**[link](https://jiahangbai.github.io/S2Mem/)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 1 / 130 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 1 / 130 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

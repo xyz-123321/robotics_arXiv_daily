@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 92 / 130 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 92 / 130 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-13**|**Enhancing the Outcome Reward-based RL Training of MLLMs with Self-Consistency Sampling**|Unconfirmed|[2511.10648](http://arxiv.org/abs/2511.10648)|null|
+|**2025-11-13**|**Querying Labeled Time Series Data with Scenario Programs**|Unconfirmed|[2511.10627](http://arxiv.org/abs/2511.10627)|null|
+|**2025-11-13**|**Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals**|Unconfirmed|[2511.10615](http://arxiv.org/abs/2511.10615)|null|
+|**2025-11-13**|**Impact of Layer Norm on Memorization and Generalization in Transformers**|Unconfirmed|[2511.10566](http://arxiv.org/abs/2511.10566)|null|
+|**2025-11-13**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded**|Unconfirmed|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-offcial/)**|
+|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
+|**2025-11-13**|**LLM-YOLOMS: Large Language Model-based Semantic Interpretation and Fault Diagnosis for Wind Turbine Components**|Unconfirmed|[2511.10394](http://arxiv.org/abs/2511.10394)|null|
+|**2025-11-13**|**MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns**|Unconfirmed|[2511.10390](http://arxiv.org/abs/2511.10390)|**[link](https://github.com/Yuliang-Liu/MonkeyOCR)**|
+|**2025-11-13**|**Rethinking Visual Information Processing in Multimodal LLMs**|Unconfirmed|[2511.10301](http://arxiv.org/abs/2511.10301)|null|
+|**2025-11-13**|**Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models**|Unconfirmed|[2511.10292](http://arxiv.org/abs/2511.10292)|**[link](https://github.com/Akko000/RUDDER-Residual-Update-Directed-DEcoding-Regulation-)**|
+|**2025-11-13**|**PROPA: Toward Process-level Optimization in Visual Reasoning via Reinforcement Learning**|Unconfirmed|[2511.10279](http://arxiv.org/abs/2511.10279)|**[link](https://github.com/YanbeiJiang/PROPA)**|
 |**2025-11-13**|**Causal-HalBench: Uncovering LVLMs Object Hallucinations Through Causal Intervention**|Unconfirmed|[2511.10268](http://arxiv.org/abs/2511.10268)|null|
 |**2025-11-13**|**Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis**|Unconfirmed|[2511.10254](http://arxiv.org/abs/2511.10254)|null|
 |**2025-11-13**|**TubeRMC: Tube-conditioned Reconstruction with Mutual Constraints for Weakly-supervised Spatio-Temporal Video Grounding**|Unconfirmed|[2511.10241](http://arxiv.org/abs/2511.10241)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|Unconfirmed|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
 |**2025-11-06**|**Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm**|Unconfirmed|[2511.04570](http://arxiv.org/abs/2511.04570)|null|
 |**2025-11-06**|**Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment**|Unconfirmed|[2511.04555](http://arxiv.org/abs/2511.04555)|**[link](https://github.com/MINT-SJTU/Evo-1)**|
-|**2025-11-07**|**ThaiOCRBench: A Task-Diverse Benchmark for Vision-Language Understanding in Thai**|Unconfirmed|[2511.04479](http://arxiv.org/abs/2511.04479)|null|
-|**2025-11-06**|**GUI-360: A Comprehensive Dataset and Benchmark for Computer-Using Agents**|Unconfirmed|[2511.04307](http://arxiv.org/abs/2511.04307)|null|
-|**2025-11-07**|**On the Brittleness of CLIP Text Encoders**|Unconfirmed|[2511.04247](http://arxiv.org/abs/2511.04247)|**[link](https://github.com/allie-tran/clip-brittleness)**|
-|**2025-11-06**|**Text to Sketch Generation with Multi-Styles**|Unconfirmed|[2511.04123](http://arxiv.org/abs/2511.04123)|**[link](https://github.com/CMACH508/M3S)**|
-|**2025-11-05**|**Context informs pragmatic interpretation in vision-language models**|Unconfirmed|[2511.03908](http://arxiv.org/abs/2511.03908)|null|
-|**2025-11-05**|**Contamination Detection for VLMs using Multi-Modal Semantic Perturbation**|Unconfirmed|[2511.03774](http://arxiv.org/abs/2511.03774)|**[link](https://github.com/jadenpark0/mm-perturb)**|
-|**2025-11-05**|**GUIDES: Guidance Using Instructor-Distilled Embeddings for Pre-trained Robot Policy Enhancement**|Unconfirmed|[2511.03400](http://arxiv.org/abs/2511.03400)|null|
-|**2025-11-05**|**Decoupling Augmentation Bias in Prompt Learning for Vision-Language Models**|Unconfirmed|[2511.03367](http://arxiv.org/abs/2511.03367)|**[link](https://github.com/Gahyeonkim09/AAPL)**|
-|**2025-11-04**|**LEGO-Eval: Towards Fine-Grained Evaluation on Synthesizing 3D Embodied Environments with Tool Augmentation**|Unconfirmed|[2511.03001](http://arxiv.org/abs/2511.03001)|null|
-|**2025-11-04**|**SCALE-VLP: Soft-Weighted Contrastive Volumetric Vision-Language Pre-training with Spatial-Knowledge Semantics**|Unconfirmed|[2511.02996](http://arxiv.org/abs/2511.02996)|null|
-|**2025-11-04**|**XR-1: Towards Versatile Vision-Language-Action Models via Learning Unified Vision-Motion Representations**|Unconfirmed|[2511.02776](http://arxiv.org/abs/2511.02776)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 92 / 130 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 92 / 130 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>

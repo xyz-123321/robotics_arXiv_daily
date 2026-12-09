@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 113 / 130 页 · 显示 5601–5650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 113 / 130 页 · 显示 5601–5650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-112.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-09**|**Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu**|Unconfirmed|[2507.06761](http://arxiv.org/abs/2507.06761)|**[link](https://github.com/mic7ch1/ManchuAI-OCR)**|
+|**2025-07-09**|**Text-promptable Object Counting via Quantity Awareness Enhancement**|Unconfirmed|[2507.06679](http://arxiv.org/abs/2507.06679)|**[link](https://github.com/viscom-tongji/QUANet)**|
+|**2025-07-09**|**Cross-Modal Dual-Causal Learning for Long-Term Action Recognition**|Unconfirmed|[2507.06603](http://arxiv.org/abs/2507.06603)|**[link](https://github.com/xushaowu/CMDCL)**|
+|**2025-07-09**|**Bilateral Collaboration with Large Vision-Language Models for Open Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2507.06510](http://arxiv.org/abs/2507.06510)|null|
+|**2025-07-09**|**3D-Generalist: Self-Improving Vision-Language-Action Models for Crafting 3D Worlds**|Unconfirmed|[2507.06484](http://arxiv.org/abs/2507.06484)|**[link](https://ai.stanford.edu/~sunfanyun/3d-generalist/)**|
+|**2025-07-08**|**VisioPath: Vision-Language Enhanced Model Predictive Control for Safe Autonomous Navigation in Mixed Traffic**|Unconfirmed|[2507.06441](http://arxiv.org/abs/2507.06441)|null|
+|**2025-07-08**|**CultureCLIP: Empowering CLIP with Cultural Awareness through Synthetic Images and Contextualized Captions**|Unconfirmed|[2507.06210](http://arxiv.org/abs/2507.06210)|null|
+|**2025-07-08**|**Enhancing Scientific Visual Question Answering through Multimodal Reasoning and Ensemble Modeling**|Unconfirmed|[2507.06183](http://arxiv.org/abs/2507.06183)|null|
+|**2025-07-10**|**Skywork-R1V3 Technical Report**|Unconfirmed|[2507.06167](http://arxiv.org/abs/2507.06167)|null|
+|**2025-07-08**|**LangMamba: A Language-driven Mamba Framework for Low-dose CT Denoising with Vision-language Models**|Unconfirmed|[2507.06140](http://arxiv.org/abs/2507.06140)|**[link](https://github.com/hao1635/LangMamba)**|
+|**2025-07-08**|**GeoMag: A Vision-Language Model for Pixel-level Fine-Grained Remote Sensing Image Parsing**|Unconfirmed|[2507.05887](http://arxiv.org/abs/2507.05887)|null|
 |**2025-07-08**|**Bridging Perception and Language: A Systematic Benchmark for LVLMs' Understanding of Amodal Completion Reports**|Unconfirmed|[2507.05799](http://arxiv.org/abs/2507.05799)|null|
 |**2025-07-08**|**SPADE: Spatial-Aware Denoising Network for Open-vocabulary Panoptic Scene Graph Generation with Long- and Local-range Context Reasoning**|Unconfirmed|[2507.05798](http://arxiv.org/abs/2507.05798)|null|
 |**2025-07-08**|**A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation**|Unconfirmed|[2507.05731](http://arxiv.org/abs/2507.05731)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-02**|**How Do Vision-Language Models Process Conflicting Information Across Modalities?**|Unconfirmed|[2507.01790](http://arxiv.org/abs/2507.01790)|**[link](https://github.com/ethahtz/vlm_conflicting_info_processing)**|
 |**2025-07-02**|**Facial Emotion Learning with Text-Guided Multiview Fusion via Vision-Language Model for 3D/4D Facial Expression Recognition**|Unconfirmed|[2507.01673](http://arxiv.org/abs/2507.01673)|null|
 |**2025-07-02**|**MARVIS: Modality Adaptive Reasoning over VISualizations**|Unconfirmed|[2507.01544](http://arxiv.org/abs/2507.01544)|**[link](https://github.com/penfever/marvis)**|
-|**2025-07-02**|**Following the Clues: Experiments on Person Re-ID using Cross-Modal Intelligence**|Unconfirmed|[2507.01504](http://arxiv.org/abs/2507.01504)|**[link](https://github.com/RAufschlaeger/cRID)**|
-|**2025-07-02**|**BioMARS: A Multi-Agent Robotic System for Autonomous Biological Experiments**|Unconfirmed|[2507.01485](http://arxiv.org/abs/2507.01485)|null|
-|**2025-07-03**|**TriVLA: A Triple-System-Based Unified Vision-Language-Action Model for General Robot Control**|Unconfirmed|[2507.01424](http://arxiv.org/abs/2507.01424)|null|
-|**2025-07-02**|**CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning**|Unconfirmed|[2507.01409](http://arxiv.org/abs/2507.01409)|**[link](https://github.com/omron-sinicx/captionsmiths)**|
-|**2025-07-02**|**Long-Tailed Distribution-Aware Router For Mixture-of-Experts in Large Vision-Language Model**|Unconfirmed|[2507.01351](http://arxiv.org/abs/2507.01351)|null|
-|**2025-07-02**|**AIGVE-MACS: Unified Multi-Aspect Commenting and Scoring Model for AI-Generated Video Evaluation**|Unconfirmed|[2507.01255](http://arxiv.org/abs/2507.01255)|null|
-|**2025-07-02**|**GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning**|Unconfirmed|[2507.01006](http://arxiv.org/abs/2507.01006)|**[link](https://github.com/zai-org/GLM-V)**|
-|**2025-07-04**|**Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**|Unconfirmed|[2507.00990](http://arxiv.org/abs/2507.00990)|**[link](https://rigvid-robot.github.io/)**|
-|**2025-07-01**|**Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact**|Unconfirmed|[2507.00951](http://arxiv.org/abs/2507.00951)|null|
-|**2025-07-01**|**The Age of Sensorial Zero Trust: Why We Can No Longer Trust Our Senses**|Unconfirmed|[2507.00907](http://arxiv.org/abs/2507.00907)|null|
-|**2025-07-01**|**ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models**|Unconfirmed|[2507.00898](http://arxiv.org/abs/2507.00898)|**[link](https://github.com/zifuwan/ONLY)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 113 / 130 页 · 显示 5601–5650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 113 / 130 页 · 显示 5601–5650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-112.html" rel="prev">上一页</a>

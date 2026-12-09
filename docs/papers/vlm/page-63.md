@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-18**|**Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos**|Unconfirmed|[2603.17693](http://arxiv.org/abs/2603.17693)|null|
+|**2026-03-18**|**WeatherReasonSeg: A Benchmark for Weather-Aware Reasoning Segmentation in Visual Language Models**|Unconfirmed|[2603.17680](http://arxiv.org/abs/2603.17680)|null|
+|**2026-03-18**|**AgentVLN: Towards Agentic Vision-and-Language Navigation**|Unconfirmed|[2603.17670](http://arxiv.org/abs/2603.17670)|**[link](https://github.com/Allenxinn/AgentVLN)**|
+|**2026-03-18**|**Interpretable Cross-Domain Few-Shot Learning with Rectified Target-Domain Local Alignment**|Unconfirmed|[2603.17655](http://arxiv.org/abs/2603.17655)|null|
+|**2026-03-18**|**MM-OVSeg:Multimodal Optical-SAR Fusion for Open-Vocabulary Segmentation in Remote Sensing**|Unconfirmed|[2603.17528](http://arxiv.org/abs/2603.17528)|**[link](https://github.com/Jimmyxichen/MM-OVSeg)**|
+|**2026-03-18**|**PCA-Seg: Revisiting Cost Aggregation for Open-Vocabulary Semantic and Part Segmentation**|Unconfirmed|[2603.17520](http://arxiv.org/abs/2603.17520)|null|
+|**2026-03-18**|**Interpreting Context-Aware Human Preferences for Multi-Objective Robot Navigation**|Unconfirmed|[2603.17510](http://arxiv.org/abs/2603.17510)|null|
+|**2026-03-18**|**VLM2Rec: Resolving Modality Collapse in Vision-Language Model Embedders for Multimodal Sequential Recommendation**|Unconfirmed|[2603.17450](http://arxiv.org/abs/2603.17450)|null|
+|**2026-03-18**|**AdaZoom-GUI: Adaptive Zoom-based GUI Grounding with Instruction Refinement**|Unconfirmed|[2603.17441](http://arxiv.org/abs/2603.17441)|null|
+|**2026-03-18**|**Harnessing the Power of Foundation Models for Accurate Material Classification**|Unconfirmed|[2603.17390](http://arxiv.org/abs/2603.17390)|null|
+|**2026-03-18**|**Shot-Aware Frame Sampling for Video Understanding**|Unconfirmed|[2603.17374](http://arxiv.org/abs/2603.17374)|null|
 |**2026-03-18**|**Understanding and Defending VLM Jailbreaks via Jailbreak-Related Representation Shift**|Unconfirmed|[2603.17372](http://arxiv.org/abs/2603.17372)|**[link](https://github.com/LeeQueue513/JRS-Rem)**|
 |**2026-03-18**|**Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress**|Unconfirmed|[2603.17312](http://arxiv.org/abs/2603.17312)|null|
 |**2026-03-18**|**On the Cone Effect and Modality Gap in Medical Vision-Language Embeddings**|Unconfirmed|[2603.17246](http://arxiv.org/abs/2603.17246)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-16**|**Multi-turn Physics-informed Vision-language Model for Physics-grounded Anomaly Detection**|Unconfirmed|[2603.15237](http://arxiv.org/abs/2603.15237)|null|
 |**2026-03-16**|**Efficient Document Parsing via Parallel Token Prediction**|Unconfirmed|[2603.15206](http://arxiv.org/abs/2603.15206)|null|
 |**2026-03-16**|**DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer**|Unconfirmed|[2603.15166](http://arxiv.org/abs/2603.15166)|null|
-|**2026-03-16**|**Vision-Language Model Based Multi-Expert Fusion for CT Image Classification**|Unconfirmed|[2603.15154](http://arxiv.org/abs/2603.15154)|null|
-|**2026-03-16**|**Confusion-Aware In-Context-Learning for Vision-Language Models in Robotic Manipulation**|Unconfirmed|[2603.15134](http://arxiv.org/abs/2603.15134)|null|
-|**2026-03-16**|**Molecular Identifier Visual Prompt and Verifiable Reinforcement Learning for Chemical Reaction Diagram Parsing**|Unconfirmed|[2603.15011](http://arxiv.org/abs/2603.15011)|null|
-|**2026-03-16**|**MMSpec: Benchmarking Speculative Decoding for Vision-Language Models**|Unconfirmed|[2603.14989](http://arxiv.org/abs/2603.14989)|null|
-|**2026-03-16**|**Balancing Saliency and Coverage: Semantic Prominence-Aware Budgeting for Visual Token Compression in VLMs**|Unconfirmed|[2603.14892](http://arxiv.org/abs/2603.14892)|null|
-|**2026-03-16**|**LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models**|Unconfirmed|[2603.14882](http://arxiv.org/abs/2603.14882)|null|
-|**2026-03-16**|**RealVLG-R1: A Large-Scale Real-World Visual-Language Grounding Benchmark for Robotic Perception and Manipulation**|Unconfirmed|[2603.14880](http://arxiv.org/abs/2603.14880)|**[link](https://github.com/lif314/RealVLG-R1)**|
-|**2026-03-16**|**Two Birds, One Projection: Harmonizing Safety and Utility in LVLMs via Inference-time Feature Projection**|Unconfirmed|[2603.14825](http://arxiv.org/abs/2603.14825)|null|
-|**2026-03-16**|**RAZOR: Ratio-Aware Layer Editing for Targeted Unlearning in Vision Transformers and Diffusion Models**|Unconfirmed|[2603.14819](http://arxiv.org/abs/2603.14819)|null|
-|**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Unconfirmed|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
-|**2026-03-14**|**Improving Visual Reasoning with Iterative Evidence Refinement**|Unconfirmed|[2603.14117](http://arxiv.org/abs/2603.14117)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>

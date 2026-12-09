@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 108 / 130 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 108 / 130 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-18**|**IntelliCap: Intelligent Guidance for Consistent View Sampling**|Unconfirmed|[2508.13043](http://arxiv.org/abs/2508.13043)|**[link](https://mediated-reality.github.io/projects/yasunaga_ismar25/)**|
+|**2025-08-18**|**Breaking Reward Collapse: Adaptive Reinforcement for Open-ended Medical Reasoning with Enhanced Semantic Discrimination**|Unconfirmed|[2508.12957](http://arxiv.org/abs/2508.12957)|null|
+|**2025-08-18**|**RoboRetriever: Single-Camera Robot Object Retrieval via Active and Interactive Perception with Dynamic Scene Graph**|Unconfirmed|[2508.12916](http://arxiv.org/abs/2508.12916)|null|
+|**2025-08-18**|**Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning**|Unconfirmed|[2508.12877](http://arxiv.org/abs/2508.12877)|null|
+|**2025-08-18**|**Cross-Domain Few-Shot Learning via Multi-View Collaborative Optimization with Vision-Language Models**|Unconfirmed|[2508.12861](http://arxiv.org/abs/2508.12861)|null|
+|**2025-08-18**|**HeteroRAG: A Heterogeneous Retrieval-Augmented Generation Framework for Medical Vision Language Tasks**|Unconfirmed|[2508.12778](http://arxiv.org/abs/2508.12778)|null|
+|**2025-08-18**|**Drifting Away from Truth: GenAI-Driven News Diversity Challenges LVLM-Based Misinformation Detection**|Unconfirmed|[2508.12711](http://arxiv.org/abs/2508.12711)|null|
+|**2025-08-18**|**WP-CLIP: Leveraging CLIP to Predict Wölfflin's Principles in Visual Art**|Unconfirmed|[2508.12668](http://arxiv.org/abs/2508.12668)|**[link](https://github.com/abhijay9/wpclip)**|
+|**2025-08-18**|**SpotVLM: Cloud-edge Collaborative Real-time VLM based on Context Transfer**|Unconfirmed|[2508.12638](http://arxiv.org/abs/2508.12638)|null|
+|**2025-08-18**|**Multimodal Chain of Continuous Thought for Latent-Space Reasoning in Vision-Language Models**|Unconfirmed|[2508.12587](http://arxiv.org/abs/2508.12587)|**[link](https://github.com/Hanhpt23/OmniMod)**|
+|**2025-08-18**|**REVEAL -- Reasoning and Evaluation of Visual Evidence through Aligned Language**|Unconfirmed|[2508.12543](http://arxiv.org/abs/2508.12543)|null|
 |**2025-08-17**|**LangVision-LoRA-NAS: Neural Architecture Search for Variable LoRA Rank in Vision Language Models**|Unconfirmed|[2508.12512](http://arxiv.org/abs/2508.12512)|**[link](https://github.com/krishnateja95/LangVision-NAS}{)**|
 |**2025-08-17**|**Standardization of Neuromuscular Reflex Analysis -- Role of Fine-Tuned Vision-Language Model Consortium and OpenAI gpt-oss Reasoning LLM Enabled Decision Support System**|Unconfirmed|[2508.12473](http://arxiv.org/abs/2508.12473)|null|
 |**2025-08-17**|**M3PO: Multimodal-Model-Guided Preference Optimization for Visual Instruction Following**|Unconfirmed|[2508.12458](http://arxiv.org/abs/2508.12458)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-13**|**January Food Benchmark (JFB): A Public Benchmark Dataset and Evaluation Suite for Multimodal Food Analysis**|Unconfirmed|[2508.09966](http://arxiv.org/abs/2508.09966)|null|
 |**2025-08-14**|**Prototype-Guided Diffusion: Visual Conditioning without External Memory**|Unconfirmed|[2508.09922](http://arxiv.org/abs/2508.09922)|null|
 |**2025-08-12**|**OpenCUA: Open Foundations for Computer-Use Agents**|Unconfirmed|[2508.09123](http://arxiv.org/abs/2508.09123)|null|
-|**2025-08-12**|**Bridging Formal Language with Chain-of-Thought Reasoning to Geometry Problem Solving**|Unconfirmed|[2508.09099](http://arxiv.org/abs/2508.09099)|null|
-|**2025-08-12**|**Addressing Bias in VLMs for Glaucoma Detection Without Protected Attribute Supervision**|Unconfirmed|[2508.09087](http://arxiv.org/abs/2508.09087)|null|
-|**2025-08-13**|**GeoVLA: Empowering 3D Representations in Vision-Language-Action Models**|Unconfirmed|[2508.09071](http://arxiv.org/abs/2508.09071)|**[link](https://linsun449.github.io/GeoVLA/)**|
-|**2025-08-12**|**VLM-3D:End-to-End Vision-Language Models for Open-World 3D Perception**|Unconfirmed|[2508.09061](http://arxiv.org/abs/2508.09061)|null|
-|**2025-08-12**|**MVISU-Bench: Benchmarking Mobile Agents for Real-World Tasks by Multi-App, Vague, Interactive, Single-App and Unethical Instructions**|Unconfirmed|[2508.09057](http://arxiv.org/abs/2508.09057)|null|
-|**2025-08-12**|**Rational Inverse Reasoning**|Unconfirmed|[2508.08983](http://arxiv.org/abs/2508.08983)|null|
-|**2025-08-12**|**How Does a Virtual Agent Decide Where to Look? -- Symbolic Cognitive Reasoning for Embodied Head Rotation**|Unconfirmed|[2508.08930](http://arxiv.org/abs/2508.08930)|null|
-|**2025-08-12**|**Safe Semantics, Unsafe Interpretations: Tackling Implicit Reasoning Safety in Large Vision-Language Models**|Unconfirmed|[2508.08926](http://arxiv.org/abs/2508.08926)|null|
-|**2025-08-12**|**3DFroMLLM: 3D Prototype Generation only from Pretrained Multimodal LLMs**|Unconfirmed|[2508.08821](http://arxiv.org/abs/2508.08821)|null|
-|**2025-08-12**|**SafeFix: Targeted Model Repair via Controlled Image Generation**|Unconfirmed|[2508.08701](http://arxiv.org/abs/2508.08701)|**[link](https://github.com/oxu2/SafeFix)**|
-|**2025-08-12**|**STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision**|Unconfirmed|[2508.08688](http://arxiv.org/abs/2508.08688)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 108 / 130 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 108 / 130 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>

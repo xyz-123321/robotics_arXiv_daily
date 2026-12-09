@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-21**|**INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing**|Unconfirmed|[2609.24813](http://arxiv.org/abs/2609.24813)|null|
+|**2026-09-21**|**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**|Unconfirmed|[2609.24768](http://arxiv.org/abs/2609.24768)|null|
+|**2026-09-21**|**What do VLM-Based Vision-Language Navigation Models Rely on: Interpreting and Steering Policy Behavior**|Unconfirmed|[2609.24576](http://arxiv.org/abs/2609.24576)|null|
+|**2026-09-21**|**HyperCLIP++: Fine-tuning CLIP forOpen-vocabulary Semantic Segmentation in Hyperbolic Space**|Unconfirmed|[2609.24564](http://arxiv.org/abs/2609.24564)|null|
+|**2026-09-21**|**ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination**|Unconfirmed|[2609.24526](http://arxiv.org/abs/2609.24526)|**[link](https://github.com/MachEmbodied/ME-VLM)**|
+|**2026-09-21**|**AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos**|Unconfirmed|[2609.24487](http://arxiv.org/abs/2609.24487)|null|
+|**2026-09-21**|**VPRune: Efficient Training-free Pre-LLM Visual Token Pruning**|Unconfirmed|[2609.24485](http://arxiv.org/abs/2609.24485)|null|
+|**2026-09-21**|**VLM-in-Sandbox: Visual Workspaces for Agentic Visual Reasoning**|Unconfirmed|[2609.24362](http://arxiv.org/abs/2609.24362)|null|
+|**2026-09-21**|**Multitask Jet Analysis with Vision-Language Models: A Physics-Informed Four-Panel Representation**|Unconfirmed|[2609.24334](http://arxiv.org/abs/2609.24334)|null|
+|**2026-09-21**|**Hierarchical Prompt Learning for Hyperbolic Vision-Language Models**|Unconfirmed|[2609.24276](http://arxiv.org/abs/2609.24276)|null|
+|**2026-09-21**|**Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation Enforcement**|Unconfirmed|[2609.24243](http://arxiv.org/abs/2609.24243)|**[link](https://github.com/henrymao2004/TAME)**|
 |**2026-09-21**|**SKstars at SHROOM: Visions Agreement-Guided Ensembling of Zero-Shot and LoRA-Adapted Vision--Language Models**|Unconfirmed|[2609.24198](http://arxiv.org/abs/2609.24198)|**[link](https://github.com/aliathar1401/SK-Stars-shroom-visions-2026)**|
 |**2026-09-21**|**LegendBench: A Diagnostic Benchmark for Legend Understanding with Counterfactual Interventions**|Unconfirmed|[2609.24172](http://arxiv.org/abs/2609.24172)|null|
 |**2026-09-21**|**WidgetVA: A Widget-Centric Framework and Benchmark for Agentic Visual Analytics**|Unconfirmed|[2609.24094](http://arxiv.org/abs/2609.24094)|**[link](https://github.com/Hiverwin/widgetva)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-17**|**Perception, Layout, and Validation: Calibrated Confidence for Reliable Straight-Through Processing of Financial Documents**|Unconfirmed|[2609.20110](http://arxiv.org/abs/2609.20110)|null|
 |**2026-09-17**|**A Free Lunch? Adapting PP-OCRv6 for Historical Text Recognition**|Unconfirmed|[2609.20064](http://arxiv.org/abs/2609.20064)|null|
 |**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
-|**2026-09-17**|**TADreamer: Zero-Shot Language-Guided 3D Navigation for Terrestrial-Aerial Bimodal Robots via Video Imagination**|Unconfirmed|[2609.19824](http://arxiv.org/abs/2609.19824)|null|
-|**2026-09-17**|**SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes**|Unconfirmed|[2609.19815](http://arxiv.org/abs/2609.19815)|null|
-|**2026-09-17**|**Absence is Presence: Understanding Visual Scene Negative Events Under Safety Cognitive Constraint**|Unconfirmed|[2609.19812](http://arxiv.org/abs/2609.19812)|null|
-|**2026-09-17**|**IMFD: End-to-end Multi-Face Forgery Detection through Instruction-based Large Vision-Language Models**|Unconfirmed|[2609.19693](http://arxiv.org/abs/2609.19693)|null|
-|**2026-09-17**|**MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration**|Unconfirmed|[2609.19683](http://arxiv.org/abs/2609.19683)|null|
-|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
-|**2026-09-17**|**TacSushi: Tactile-Grounded World-Action Modeling for Dexterous Sushi Manipulation**|Unconfirmed|[2609.19613](http://arxiv.org/abs/2609.19613)|null|
-|**2026-09-17**|**Learning from Success and Failure: Acquiring Adaptive Dialogue Strategies for Social Robots**|Unconfirmed|[2609.19570](http://arxiv.org/abs/2609.19570)|null|
-|**2026-09-16**|**SCOUT: Sim-to-Real Text-Based Person Retrieval by Embedding-Space Prediction over Frozen Video Features**|Unconfirmed|[2609.19483](http://arxiv.org/abs/2609.19483)|**[link](https://github.com/abtraore/SCOUT-ECCV)**|
-|**2026-09-16**|**Pose-aware Legged Robot Semantic Exploration with Omnidirectional Perception in Confined Unknown Environments**|Unconfirmed|[2609.19460](http://arxiv.org/abs/2609.19460)|null|
-|**2026-09-16**|**From Wizard-of-Oz Human-Robot Dialogue Collection to a Taxonomy of Robot Response Decisions: A Retrospective Analysis of Assistive Pilot Interactions**|Unconfirmed|[2609.19447](http://arxiv.org/abs/2609.19447)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

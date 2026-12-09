@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-17**|**S-GRPO: Unified Post-Training for Large Vision-Language Models**|Unconfirmed|[2604.16557](http://arxiv.org/abs/2604.16557)|null|
+|**2026-04-17**|**VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects**|Unconfirmed|[2604.16272](http://arxiv.org/abs/2604.16272)|null|
+|**2026-04-17**|**Information Router for Mitigating Modality Dominance in Vision-Language Models**|Unconfirmed|[2604.16264](http://arxiv.org/abs/2604.16264)|null|
+|**2026-04-17**|**Do Vision-Language Models Truly Perform Vision Reasoning? A Rigorous Study of the Modality Gap**|Unconfirmed|[2604.16256](http://arxiv.org/abs/2604.16256)|**[link](https://github.com/xuyige/CrossMath)**|
+|**2026-04-17**|**Where Do Vision-Language Models Fail? World Scale Analysis for Image Geolocalization**|Unconfirmed|[2604.16248](http://arxiv.org/abs/2604.16248)|null|
+|**2026-04-17**|**MARCH: Multi-Agent Radiology Clinical Hierarchy for CT Report Generation**|Unconfirmed|[2604.16175](http://arxiv.org/abs/2604.16175)|null|
+|**2026-04-17**|**DenTab: A Dataset for Table Recognition and Visual QA on Real-World Dental Estimates**|Unconfirmed|[2604.16099](http://arxiv.org/abs/2604.16099)|**[link](https://github.com/hamdilaziz/DenTab)**|
+|**2026-04-17**|**AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning**|Unconfirmed|[2604.16067](http://arxiv.org/abs/2604.16067)|null|
+|**2026-04-17**|**AstroVLM: Expert Multi-agent Collaborative Reasoning for Astronomical Imaging Quality Diagnosis**|Unconfirmed|[2604.16024](http://arxiv.org/abs/2604.16024)|null|
+|**2026-04-17**|**SENSE: Stereo OpEN Vocabulary SEmantic Segmentation**|Unconfirmed|[2604.15946](http://arxiv.org/abs/2604.15946)|null|
+|**2026-04-17**|**Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow**|Unconfirmed|[2604.15809](http://arxiv.org/abs/2604.15809)|**[link](https://cxliu0.github.io/AIF/)**|
 |**2026-04-17**|**Beyond a Single Frame: Multi-Frame Spatially Grounded Reasoning Across Volumetric MRI**|Unconfirmed|[2604.15808](http://arxiv.org/abs/2604.15808)|null|
 |**2026-04-17**|**TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models**|Unconfirmed|[2604.15756](http://arxiv.org/abs/2604.15756)|**[link](https://github.com/figec/TTL)**|
 |**2026-04-17**|**Concept-wise Attention for Fine-grained Concept Bottleneck Models**|Unconfirmed|[2604.15748](http://arxiv.org/abs/2604.15748)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-15**|**Failure Identification in Imitation Learning Via Statistical and Semantic Filtering**|Unconfirmed|[2604.13788](http://arxiv.org/abs/2604.13788)|null|
 |**2026-04-15**|**Vision-and-Language Navigation for UAVs: Progress, Challenges, and a Research Roadmap**|Unconfirmed|[2604.13654](http://arxiv.org/abs/2604.13654)|null|
 |**2026-04-15**|**SocialMirror: Reconstructing 3D Human Interaction Behaviors from Monocular Videos with Semantic and Geometric Guidance**|Unconfirmed|[2604.13581](http://arxiv.org/abs/2604.13581)|null|
-|**2026-04-15**|**UHR-BAT: Budget-Aware Token Compression Vision-Language model for Ultra-High-Resolution Remote Sensing**|Unconfirmed|[2604.13565](http://arxiv.org/abs/2604.13565)|**[link](https://github.com/Yunkaidang/UHR)**|
-|**2026-04-15**|**CLIP Architecture for Abdominal CT Image-Text Alignment and Zero-Shot Learning: Investigating Batch Composition and Data Scaling**|Unconfirmed|[2604.13561](http://arxiv.org/abs/2604.13561)|null|
-|**2026-04-15**|**Evolvable Embodied Agent for Robotic Manipulation via Long Short-Term Reflection and Optimization**|Unconfirmed|[2604.13533](http://arxiv.org/abs/2604.13533)|null|
-|**2026-04-15**|**From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines**|Unconfirmed|[2604.13468](http://arxiv.org/abs/2604.13468)|null|
-|**2026-04-14**|**Concrete Jungle: Towards Concreteness Paved Contrastive Negative Mining for Compositional Understanding**|Unconfirmed|[2604.13313](http://arxiv.org/abs/2604.13313)|null|
-|**2026-04-14**|**See&Say: Vision Language Guided Safe Zone Detection for Autonomous Package Delivery Drones**|Unconfirmed|[2604.13292](http://arxiv.org/abs/2604.13292)|null|
-|**2026-04-14**|**SemiFA: An Agentic Multi-Modal Framework for Autonomous Semiconductor Failure Analysis Report Generation**|Unconfirmed|[2604.13236](http://arxiv.org/abs/2604.13236)|**[link](https://huggingface.co/datasets/ShivamChand/SemiFA-930.)**|
-|**2026-04-14**|**SceneCritic: A Symbolic Evaluator for 3D Indoor Scene Synthesis**|Unconfirmed|[2604.13035](http://arxiv.org/abs/2604.13035)|**[link](https://lab-spell.github.io/SceneCritic/)**|
-|**2026-04-14**|**Representation geometry shapes task performance in vision-language modeling for CT enterography**|Unconfirmed|[2604.13021](http://arxiv.org/abs/2604.13021)|null|
-|**2026-04-14**|**GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts**|Unconfirmed|[2604.12978](http://arxiv.org/abs/2604.12978)|**[link](https://github.com/cisnlp/glotocr-bench)**|
-|**2026-04-14**|**Challenging Vision-Language Models with Physically Deployable Multimodal Semantic Lighting Attacks**|Unconfirmed|[2604.12833](http://arxiv.org/abs/2604.12833)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

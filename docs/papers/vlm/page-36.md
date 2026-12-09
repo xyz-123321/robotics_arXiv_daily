@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 36 / 130 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 36 / 130 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-20**|**ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding**|Unconfirmed|[2607.17884](http://arxiv.org/abs/2607.17884)|null|
+|**2026-07-20**|**PRiSM: Prototype Regularization for Few-Shot VLMs**|Unconfirmed|[2607.17820](http://arxiv.org/abs/2607.17820)|null|
+|**2026-07-20**|**Measuring Monosemanticity in Sparse Autoencoders via Latent Activation Coherence**|Unconfirmed|[2607.17770](http://arxiv.org/abs/2607.17770)|null|
+|**2026-07-20**|**VLN-AVP: Zero-Shot Vision-Language Navigation with Hybrid Long-Short-Term Memory for Autonomous Valet Parking**|Unconfirmed|[2607.17767](http://arxiv.org/abs/2607.17767)|null|
+|**2026-07-20**|**Learning to Detect Cross-Modal Negation: An Analysis of Latent Representations and an Attention-Based Solution**|Unconfirmed|[2607.17712](http://arxiv.org/abs/2607.17712)|**[link](https://ieeexplore.ieee.org/abstract/document/11527861)**|
+|**2026-07-20**|**Memory-Supported Synergistic Adaptation for Training-Free Test-Time Medical Image Segmentation**|Unconfirmed|[2607.17693](http://arxiv.org/abs/2607.17693)|null|
+|**2026-07-20**|**LFM: Leveraging Foundation Models for Source-Free Universal Domain Adaptation**|Unconfirmed|[2607.17653](http://arxiv.org/abs/2607.17653)|**[link](https://github.com/iamjingli/LFM)**|
+|**2026-07-20**|**Pailitao-MMSearch: Building Native E-Commerce Multimodal Search Foundation**|Unconfirmed|[2607.17499](http://arxiv.org/abs/2607.17499)|null|
+|**2026-07-19**|**From Perception to Assistance: Open-Vocabulary Shared Autonomy for Robotic Manipulation**|Unconfirmed|[2607.17323](http://arxiv.org/abs/2607.17323)|null|
+|**2026-07-19**|**LenGuard-GPC: Length Guarding with Guided-Prompt Consistency for Spatial Reasoning Reinforce Learning**|Unconfirmed|[2607.17243](http://arxiv.org/abs/2607.17243)|null|
+|**2026-07-19**|**Searching for Task-Specific Vision Paths: Evolutionary Block Pruning Across Vision-Language Models**|Unconfirmed|[2607.17052](http://arxiv.org/abs/2607.17052)|**[link](https://github.com/TarunTomar122/vision-pathways)**|
 |**2026-07-19**|**EvoGUI: An Evolution-Aware Benchmark for GUI State-Transition Understanding**|Unconfirmed|[2607.17050](http://arxiv.org/abs/2607.17050)|**[link](https://github.com/Yyhhh6/EvoGUI)**|
 |**2026-07-18**|**G2-Nav: Grounded and Guarded Vision-Language Costmaps for Robot Social Navigation**|Unconfirmed|[2607.16956](http://arxiv.org/abs/2607.16956)|**[link](https://github.com/centiLinda/G2-Nav)**|
 |**2026-07-18**|**Look Clearly Before Answering: Mitigating Hallucinations in LVLMs via Saliency-Driven Perceptual Realignment**|Unconfirmed|[2607.16841](http://arxiv.org/abs/2607.16841)|**[link](https://github.com/PengSyuChen/SDPR}{)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-15**|**Attention-Free and Lightweight Token Reduction for Efficient Vision-Language Models**|Unconfirmed|[2607.13500](http://arxiv.org/abs/2607.13500)|null|
 |**2026-07-15**|**Joint On-and-Off Policy Learning for Vision-and-Language Navigation**|Unconfirmed|[2607.13461](http://arxiv.org/abs/2607.13461)|null|
 |**2026-07-15**|**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**|Unconfirmed|[2607.13429](http://arxiv.org/abs/2607.13429)|**[link](https://github.com/dwipddalal/Anchor-Align)**|
-|**2026-07-15**|**Self-Improving is Often Sudden: Enlightenment-style Finetuning for Large-Scale Models**|Unconfirmed|[2607.13395](http://arxiv.org/abs/2607.13395)|null|
-|**2026-07-14**|**Cost-Optimal Foundation Model Deployment Portfolio for Transportation Management**|Unconfirmed|[2607.13239](http://arxiv.org/abs/2607.13239)|null|
-|**2026-07-14**|**How You Ask Shapes What You Get: Auditing Breast-Cancer Misinformation in TikTok Search**|Unconfirmed|[2607.13147](http://arxiv.org/abs/2607.13147)|null|
-|**2026-07-15**|**Breaking Déjà Vu: Independent Auditing of Visual Place Recognition through Vision-Language Reasoning**|Unconfirmed|[2607.12818](http://arxiv.org/abs/2607.12818)|null|
-|**2026-07-14**|**Visual Access Boundaries in Vision-Language Model Reasoning**|Unconfirmed|[2607.12815](http://arxiv.org/abs/2607.12815)|null|
-|**2026-07-14**|**CoRe: A Comprehensive Framework for Cross-Image Comparative Reasoning in Vision-Language Models**|Unconfirmed|[2607.12786](http://arxiv.org/abs/2607.12786)|null|
-|**2026-07-14**|**VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression**|Unconfirmed|[2607.12756](http://arxiv.org/abs/2607.12756)|**[link](https://github.com/Zyvpeng/VisCo}{)**|
-|**2026-07-14**|**MaxSAT-Based Feedback for Guiding Vision-Language Models in Sudoku**|Unconfirmed|[2607.12711](http://arxiv.org/abs/2607.12711)|null|
-|**2026-07-14**|**A Learning-Rate-Gated Failure of GRPO in a Small Language and Vision-Language Model Web Agent: A Controlled Null and Its Mechanism**|Unconfirmed|[2607.12640](http://arxiv.org/abs/2607.12640)|null|
-|**2026-07-14**|**Gaussian Mixture Modeling for Event-Aware Visual Allocation in Long Video Understanding**|Unconfirmed|[2607.12557](http://arxiv.org/abs/2607.12557)|null|
-|**2026-07-14**|**MQAdapter: Multi-Modal Quantum Adapter for Coarse-to-Fine VLM Fine-tuning**|Unconfirmed|[2607.12418](http://arxiv.org/abs/2607.12418)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 36 / 130 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 36 / 130 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>

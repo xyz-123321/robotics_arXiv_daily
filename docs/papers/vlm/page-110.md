@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-07**|**Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions**|Unconfirmed|[2508.05430](http://arxiv.org/abs/2508.05430)|**[link](https://github.com/hbaniecki/fixlip)**|
+|**2025-08-07**|**From Detection to Correction: Backdoor-Resilient Face Recognition via Vision-Language Trigger Detection and Noise-Based Neutralization**|Unconfirmed|[2508.05409](http://arxiv.org/abs/2508.05409)|null|
+|**2025-08-07**|**DeepPHY: Benchmarking Agentic VLMs on Physical Reasoning**|Unconfirmed|[2508.05405](http://arxiv.org/abs/2508.05405)|null|
+|**2025-08-07**|**StructVRM: Aligning Multimodal Reasoning with Structured and Verifiable Reward Models**|Unconfirmed|[2508.05383](http://arxiv.org/abs/2508.05383)|null|
+|**2025-08-07**|**Textual Inversion for Efficient Adaptation of Open-Vocabulary Object Detectors Without Forgetting**|Unconfirmed|[2508.05323](http://arxiv.org/abs/2508.05323)|null|
+|**2025-08-07**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
+|**2025-08-07**|**RegionMed-CLIP: A Region-Aware Multimodal Contrastive Learning Pre-trained Model for Medical Image Understanding**|Unconfirmed|[2508.05244](http://arxiv.org/abs/2508.05244)|null|
+|**2025-08-07**|**Navigating the Trade-off: A Synthesis of Defensive Strategies for Zero-Shot Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2508.05237](http://arxiv.org/abs/2508.05237)|null|
+|**2025-08-07**|**ReasoningTrack: Chain-of-Thought Reasoning for Long-term Vision-Language Tracking**|Unconfirmed|[2508.05221](http://arxiv.org/abs/2508.05221)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
+|**2025-08-07**|**SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images**|Unconfirmed|[2508.05202](http://arxiv.org/abs/2508.05202)|**[link](https://github.com/MiliLab/SPEX)**|
+|**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|Unconfirmed|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
 |**2025-08-07**|**Multimodal Causal-Driven Representation Learning for Generalizable Medical Image Segmentation**|Unconfirmed|[2508.05008](http://arxiv.org/abs/2508.05008)|null|
 |**2025-08-07**|**Attribute Guidance With Inherent Pseudo-label For Occluded Person Re-identification**|Unconfirmed|[2508.04998](http://arxiv.org/abs/2508.04998)|null|
 |**2025-08-07**|**Unified modality separation: A vision-language framework for unsupervised domain adaptation**|Unconfirmed|[2508.04987](http://arxiv.org/abs/2508.04987)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-22**|**Controllable Hybrid Captioner for Improved Long-form Video Understanding**|Unconfirmed|[2507.17047](http://arxiv.org/abs/2507.17047)|null|
 |**2025-07-22**|**Semi-off-Policy Reinforcement Learning for Vision-Language Slow-thinking Reasoning**|Unconfirmed|[2507.16814](http://arxiv.org/abs/2507.16814)|null|
 |**2025-07-22**|**Cooling Matters: Benchmarking Large Language Models and Vision-Language Models on Liquid-Cooled Versus Air-Cooled H100 GPU Systems**|Unconfirmed|[2507.16781](http://arxiv.org/abs/2507.16781)|null|
-|**2025-07-22**|**Enhancing Remote Sensing Vision-Language Models Through MLLM and LLM-Based High-Quality Image-Text Dataset Generation**|Unconfirmed|[2507.16716](http://arxiv.org/abs/2507.16716)|**[link](https://github.com/YiguoHe/HQRS-210K-and-HQRS-CLIP)**|
-|**2025-07-22**|**Experience is the Best Teacher: Grounding VLMs for Robotics through Self-Generated Memory**|Unconfirmed|[2507.16713](http://arxiv.org/abs/2507.16713)|null|
-|**2025-07-22**|**Spatial 3D-LLM: Exploring Spatial Awareness in 3D Vision-Language Models**|Unconfirmed|[2507.16524](http://arxiv.org/abs/2507.16524)|**[link](https://github.com/bjshuyuan/Spatial-3D-LLM)**|
-|**2025-07-22**|**SceneLoom: Communicating Data with Scene Context**|Unconfirmed|[2507.16466](http://arxiv.org/abs/2507.16466)|null|
-|**2025-07-22**|**Quality Text, Robust Vision: The Role of Language in Enhancing Visual Robustness of Vision-Language Models**|Unconfirmed|[2507.16257](http://arxiv.org/abs/2507.16257)|**[link](https://github.com/futakw/QTAFT)**|
-|**2025-07-22**|**SeC: Advancing Complex Video Object Segmentation via Progressive Concept Construction**|Unconfirmed|[2507.15852](http://arxiv.org/abs/2507.15852)|**[link](https://github.com/OpenIXCLab/SeC)**|
-|**2025-07-21**|**Can Your Model Separate Yolks with a Water Bottle? Benchmarking Physical Commonsense Understanding in Video Generation Models**|Unconfirmed|[2507.15824](http://arxiv.org/abs/2507.15824)|null|
-|**2025-07-23**|**Visual-Language Model Knowledge Distillation Method for Image Quality Assessment**|Unconfirmed|[2507.15680](http://arxiv.org/abs/2507.15680)|null|
-|**2025-07-21**|**Smart Eyes for Silent Threats: VLMs and In-Context Learning for THz Imaging**|Unconfirmed|[2507.15576](http://arxiv.org/abs/2507.15576)|**[link](https://github.com/Nicolas-Poggi/Project_THz_Classification/tree/main}{GitHub)**|
-|**2025-07-21**|**HOLa: Zero-Shot HOI Detection with Low-Rank Decomposed VLM Feature Adaptation**|Unconfirmed|[2507.15542](http://arxiv.org/abs/2507.15542)|**[link](https://github.com/ChelsieLei/HOLa)**|
-|**2025-07-21**|**Chart-R1: Chain-of-Thought Supervision and Reinforcement for Advanced Chart Reasoner**|Unconfirmed|[2507.15509](http://arxiv.org/abs/2507.15509)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>

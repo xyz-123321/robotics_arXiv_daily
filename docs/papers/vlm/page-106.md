@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 106 / 130 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 106 / 130 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-01**|**Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models**|Unconfirmed|[2509.01350](http://arxiv.org/abs/2509.01350)|null|
+|**2025-09-03**|**Novel Category Discovery with X-Agent Attention for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2509.01275](http://arxiv.org/abs/2509.01275)|null|
+|**2025-09-01**|**ReCap: Event-Aware Image Captioning with Article Retrieval and Semantic Gaussian Normalization**|Unconfirmed|[2509.01259](http://arxiv.org/abs/2509.01259)|**[link](https://github.com/Noridom1/EVENTA2025-Event-Enriched-Image-Captioning)**|
+|**2025-09-01**|**POINTS-Reader: Distillation-Free Adaptation of Vision-Language Models for Document Conversion**|Unconfirmed|[2509.01215](http://arxiv.org/abs/2509.01215)|**[link](https://github.com/Tencent/POINTS-Reader)**|
+|**2025-09-01**|**Measuring Image-Relation Alignment: Reference-Free Evaluation of VLMs and Synthetic Pre-training for Open-Vocabulary Scene Graph Generation**|Unconfirmed|[2509.01209](http://arxiv.org/abs/2509.01209)|null|
+|**2025-08-29**|**VoCap: Video Object Captioning and Segmentation from Any Prompt**|Unconfirmed|[2508.21809](http://arxiv.org/abs/2508.21809)|**[link](https://github.com/google-deepmind/vocap)**|
+|**2025-08-29**|**CAD2DMD-SET: Synthetic Generation Tool of Digital Measurement Device CAD Model Datasets for fine-tuning Large Vision-Language Models**|Unconfirmed|[2508.21732](http://arxiv.org/abs/2508.21732)|null|
+|**2025-08-29**|**How Well Do Vision--Language Models Understand Cities? A Comparative Study on Spatial Reasoning from Street-View Images**|Unconfirmed|[2508.21565](http://arxiv.org/abs/2508.21565)|null|
+|**2025-08-29**|**HCCM: Hierarchical Cross-Granularity Contrastive and Matching Learning for Natural Language-Guided Drones**|Unconfirmed|[2508.21539](http://arxiv.org/abs/2508.21539)|null|
+|**2025-08-28**|**OneReward: Unified Mask-Guided Image Generation via Multi-Task Human Preference Learning**|Unconfirmed|[2508.21066](http://arxiv.org/abs/2508.21066)|**[link](https://one-reward.github.io)**|
+|**2025-08-28**|**CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification**|Unconfirmed|[2508.21046](http://arxiv.org/abs/2508.21046)|**[link](https://jiutian-vl.github.io/CogVLA-page)**|
 |**2025-08-28**|**Learning Primitive Embodied World Models: Towards Scalable Robotic Learning**|Unconfirmed|[2508.20840](http://arxiv.org/abs/2508.20840)|null|
 |**2025-08-28**|**Estimating 2D Keypoints of Surgical Tools Using Vision-Language Models with Low-Rank Adaptation**|Unconfirmed|[2508.20830](http://arxiv.org/abs/2508.20830)|null|
 |**2025-08-28**|**Evaluating Compositional Generalisation in VLMs and Diffusion Models**|Unconfirmed|[2508.20783](http://arxiv.org/abs/2508.20783)|**[link](https://github.com/otmive/diffusion_classifier_clip)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-25**|**SEAM: Semantically Equivalent Across Modalities Benchmark for Vision-Language Models**|Unconfirmed|[2508.18179](http://arxiv.org/abs/2508.18179)|null|
 |**2025-08-25**|**Scene-Aware Vectorized Memory Multi-Agent Framework with Cross-Modal Differentiated Quantization VLMs for Visually Impaired Assistance**|Unconfirmed|[2508.18177](http://arxiv.org/abs/2508.18177)|null|
 |**2025-08-25**|**ArgusCogito: Chain-of-Thought for Cross-Modal Synergy and Omnidirectional Reasoning in Camouflaged Object Segmentation**|Unconfirmed|[2508.18050](http://arxiv.org/abs/2508.18050)|null|
-|**2025-08-25**|**PerPilot: Personalizing VLM-based Mobile Agents via Memory and Exploration**|Unconfirmed|[2508.18040](http://arxiv.org/abs/2508.18040)|**[link](https://github.com/xinwang-nwpu/PerPilot)**|
-|**2025-08-25**|**Alternating Training-based Label Smoothing Enhances Prompt Generalization**|Unconfirmed|[2508.17846](http://arxiv.org/abs/2508.17846)|null|
-|**2025-08-25**|**PoRe: Position-Reweighted Visual Token Pruning for Vision Language Models**|Unconfirmed|[2508.17807](http://arxiv.org/abs/2508.17807)|**[link](https://github.com/intcomp/attention-bias)**|
-|**2025-08-25**|**F2RVLM: Boosting Fine-grained Fragment Retrieval for Multi-Modal Long-form Dialogue with Vision Language Model**|Unconfirmed|[2508.17714](http://arxiv.org/abs/2508.17714)|null|
-|**2025-08-25**|**Language-Guided Temporal Token Pruning for Efficient VideoLLM Processing**|Unconfirmed|[2508.17686](http://arxiv.org/abs/2508.17686)|null|
-|**2025-08-25**|**Hierarchical Vision-Language Learning for Medical Out-of-Distribution Detection**|Unconfirmed|[2508.17667](http://arxiv.org/abs/2508.17667)|null|
-|**2025-08-25**|**Dynamic Embedding of Hierarchical Visual Features for Efficient Vision-Language Fine-Tuning**|Unconfirmed|[2508.17638](http://arxiv.org/abs/2508.17638)|null|
-|**2025-08-25**|**TinyGiantVLM: A Lightweight Vision-Language Architecture for Spatial Reasoning under Resource Constraints**|Unconfirmed|[2508.17595](http://arxiv.org/abs/2508.17595)|null|
-|**2025-08-25**|**MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation**|Unconfirmed|[2508.17568](http://arxiv.org/abs/2508.17568)|null|
-|**2025-08-24**|**MoE-Inference-Bench: Performance Evaluation of Mixture of Expert Large Language and Vision Models**|Unconfirmed|[2508.17467](http://arxiv.org/abs/2508.17467)|null|
-|**2025-08-24**|**Multi-Level LVLM Guidance for Untrimmed Video Action Recognition**|Unconfirmed|[2508.17442](http://arxiv.org/abs/2508.17442)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 106 / 130 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 106 / 130 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>

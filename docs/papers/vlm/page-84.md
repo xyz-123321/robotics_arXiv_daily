@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-16**|**A4-Agent: An Agentic Framework for Zero-Shot Affordance Reasoning**|Unconfirmed|[2512.14442](http://arxiv.org/abs/2512.14442)|null|
+|**2025-12-16**|**DISCODE: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning**|Unconfirmed|[2512.14420](http://arxiv.org/abs/2512.14420)|null|
+|**2025-12-16**|**Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure**|Unconfirmed|[2512.14336](http://arxiv.org/abs/2512.14336)|null|
+|**2025-12-16**|**From YOLO to VLMs: Advancing Zero-Shot and Few-Shot Detection of Wastewater Treatment Plants Using Satellite Imagery in MENA Region**|Unconfirmed|[2512.14312](http://arxiv.org/abs/2512.14312)|null|
+|**2025-12-16**|**Improving Semantic Uncertainty Quantification in LVLMs with Semantic Gaussian Processes**|Unconfirmed|[2512.14177](http://arxiv.org/abs/2512.14177)|null|
+|**2025-12-16**|**UIXPOSE: Mobile Malware Detection via Intention-Behaviour Discrepancy Analysis**|Unconfirmed|[2512.14130](http://arxiv.org/abs/2512.14130)|null|
+|**2025-12-16**|**Neurosymbolic Inference On Foundation Models For Remote Sensing Text-to-image Retrieval With Complex Queries**|Unconfirmed|[2512.14102](http://arxiv.org/abs/2512.14102)|null|
+|**2025-12-16**|**SDAR-VL: Stable and Efficient Block-wise Diffusion for Vision-Language Understanding**|Unconfirmed|[2512.14068](http://arxiv.org/abs/2512.14068)|null|
+|**2025-12-16**|**MobileWorldBench: Towards Semantic World Modeling For Mobile Agents**|Unconfirmed|[2512.14014](http://arxiv.org/abs/2512.14014)|**[link](https://github.com/jacklishufan/MobileWorld)**|
+|**2025-12-16**|**Autonomous Construction-Site Safety Inspection Using Mobile Robots: A Multilayer VLM-LLM Pipeline**|Unconfirmed|[2512.13974](http://arxiv.org/abs/2512.13974)|null|
+|**2025-12-15**|**From Unlearning to UNBRANDING: A Benchmark for Trademark-Safe Text-to-Image Generation**|Unconfirmed|[2512.13953](http://arxiv.org/abs/2512.13953)|null|
 |**2025-12-15**|**Improvise, Adapt, Overcome -- Telescopic Adapters for Efficient Fine-tuning of Vision Language Models in Medical Imaging**|Unconfirmed|[2512.13855](http://arxiv.org/abs/2512.13855)|**[link](https://github.com/Ujjwal238/Telescopic_adapters)**|
 |**2025-12-15**|**AgentIAD: Tool-Augmented Single-Agent for Industrial Anomaly Detection**|Unconfirmed|[2512.13671](http://arxiv.org/abs/2512.13671)|null|
 |**2025-12-15**|**RoboTracer: Mastering Spatial Trace with Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2512.13660](http://arxiv.org/abs/2512.13660)|**[link](https://zhoues.github.io/RoboTracer)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-11**|**DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance**|Unconfirmed|[2512.10894](http://arxiv.org/abs/2512.10894)|**[link](https://intchous.github.io/DuetSVG-site)**|
 |**2025-12-11**|**PubTables-v2: A new large-scale dataset for full-page and multi-page table extraction**|Unconfirmed|[2512.10888](http://arxiv.org/abs/2512.10888)|null|
 |**2025-12-12**|**From Macro to Micro: Benchmarking Microscopic Spatial Intelligence on Molecules via Vision-Language Models**|Unconfirmed|[2512.10867](http://arxiv.org/abs/2512.10867)|null|
-|**2025-12-11**|**Enhancing Radiology Report Generation and Visual Grounding using Reinforcement Learning**|Unconfirmed|[2512.10691](http://arxiv.org/abs/2512.10691)|null|
-|**2025-12-11**|**DOCR-Inspector: Fine-Grained and Automated Evaluation of Document Parsing with VLM**|Unconfirmed|[2512.10619](http://arxiv.org/abs/2512.10619)|**[link](https://github.com/ZZZZZQT/DOCR-Inspector)**|
-|**2025-12-11**|**Beyond Pixels: A Training-Free, Text-to-Text Framework for Remote Sensing Image Retrieval**|Unconfirmed|[2512.10596](http://arxiv.org/abs/2512.10596)|null|
-|**2025-12-11**|**Boosting RL-Based Visual Reasoning with Selective Adversarial Entropy Intervention**|Unconfirmed|[2512.10414](http://arxiv.org/abs/2512.10414)|null|
-|**2025-12-11**|**Towards Fine-Grained Recognition with Large Visual Language Models: Benchmark and Optimization Strategies**|Unconfirmed|[2512.10384](http://arxiv.org/abs/2512.10384)|**[link](https://github.com/pc-inno/FROW)**|
-|**2025-12-11**|**CoSPlan: Corrective Sequential Planning via Scene Graph Incremental Updates**|Unconfirmed|[2512.10342](http://arxiv.org/abs/2512.10342)|null|
-|**2025-12-11**|**Multilingual VLM Training: Adapting an English-Trained VLM to French**|Unconfirmed|[2512.10336](http://arxiv.org/abs/2512.10336)|null|
-|**2025-12-11**|**ConStruct: Structural Distillation of Foundation Models for Prototype-Based Weakly Supervised Histopathology Segmentation**|Unconfirmed|[2512.10316](http://arxiv.org/abs/2512.10316)|null|
-|**2025-12-11**|**Investigating The Functional Roles of Attention Heads in Vision Language Models: Evidence for Reasoning Modules**|Unconfirmed|[2512.10300](http://arxiv.org/abs/2512.10300)|null|
-|**2025-12-11**|**Solving Semi-Supervised Few-Shot Learning from an Auto-Annotation Perspective**|Unconfirmed|[2512.10244](http://arxiv.org/abs/2512.10244)|**[link](https://tian1327.github.io/SWIFT)**|
-|**2025-12-10**|**Independent Density Estimation**|Unconfirmed|[2512.10067](http://arxiv.org/abs/2512.10067)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>

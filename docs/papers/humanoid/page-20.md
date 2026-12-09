@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 963 篇 · 第 20 / 20 页 · 显示 951–963 篇 · 每页 50 篇</p>
+<p class="page-summary">共 978 篇 · 第 20 / 20 页 · 显示 951–978 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -30,6 +30,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-03-19**|**StyleLoco: Generative Adversarial Distillation for Natural Humanoid Robot Locomotion**|Unconfirmed|[2503.15082](http://arxiv.org/abs/2503.15082)|null|
+|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
+|**2025-03-24**|**Humanoid Policy ~ Human Policy**|Unconfirmed|[2503.13441](http://arxiv.org/abs/2503.13441)|**[link](https://human-as-robot.github.io/)**|
+|**2025-03-17**|**Humanoids in Hospitals: A Technical Study of Humanoid Surrogates for Dexterous Medical Interventions**|Unconfirmed|[2503.12725](http://arxiv.org/abs/2503.12725)|null|
+|**2025-03-16**|**Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills**|Unconfirmed|[2503.12533](http://arxiv.org/abs/2503.12533)|null|
+|**2025-03-14**|**Fast and Robust Localization for Humanoid Soccer Robot via Iterative Landmark Matching**|Unconfirmed|[2503.11020](http://arxiv.org/abs/2503.11020)|null|
+|**2025-03-13**|**NIL: No-data Imitation Learning by Leveraging Pre-trained Video Diffusion Models**|Unconfirmed|[2503.10626](http://arxiv.org/abs/2503.10626)|null|
+|**2025-03-13**|**NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots**|Unconfirmed|[2503.10554](http://arxiv.org/abs/2503.10554)|null|
+|**2025-03-12**|**Natural Humanoid Robot Locomotion with Generative Motion Prior**|Unconfirmed|[2503.09015](http://arxiv.org/abs/2503.09015)|null|
+|**2025-03-13**|**HumanoidPano: Hybrid Spherical Panoramic-LiDAR Cross-Modal Perception for Humanoid Robots**|Unconfirmed|[2503.09010](http://arxiv.org/abs/2503.09010)|null|
+|**2025-03-11**|**LiPS: Large-Scale Humanoid Robot Reinforcement Learning with Parallel-Series Structures**|Unconfirmed|[2503.08349](http://arxiv.org/abs/2503.08349)|null|
+|**2025-04-29**|**Learning Getting-Up Policies for Real-World Humanoid Robots**|Unconfirmed|[2502.12152](http://arxiv.org/abs/2502.12152)|**[link](https://humanoid-getup.github.io/)**|
+|**2024-10-17**|**Harmon: Whole-Body Motion Generation of Humanoid Robots from Language Descriptions**|Unconfirmed|[2410.12773](http://arxiv.org/abs/2410.12773)|**[link](https://ut-austin-rpl.github.io/Harmon/)**|
+|**2023-12-29**|**How to Raise a Robot -- A Case for Neuro-Symbolic AI in Constrained Task Planning for Humanoid Assistive Robots**|Unconfirmed|[2312.08820](http://arxiv.org/abs/2312.08820)|**[link](https://dl.acm.org/doi/abs/10.1145/3589608.3595078)**|
+|**2022-11-28**|**Optimization of Humanoid Robot Designs for Human-Robot Ergonomic Payload Lifting**|Unconfirmed|[2211.13503](http://arxiv.org/abs/2211.13503)|null|
 |**2022-10-20**|**Dialogue system with humanoid robot**|Unconfirmed|[2210.10151](http://arxiv.org/abs/2210.10151)|null|
 |**2021-04-20**|**The MIT Humanoid Robot: Design, Motion Planning, and Control For Acrobatic Behaviors**|Unconfirmed|[2104.09025](http://arxiv.org/abs/2104.09025)|null|
 |**2019-09-24**|**Whole-Body Geometric Retargeting for Humanoid Robots**|Unconfirmed|[1909.10080](http://arxiv.org/abs/1909.10080)|null|
@@ -46,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 963 篇 · 第 20 / 20 页 · 显示 951–963 篇 · 每页 50 篇</p>
+<p class="page-summary">共 978 篇 · 第 20 / 20 页 · 显示 951–978 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

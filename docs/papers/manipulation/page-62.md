@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4285 篇 · 第 62 / 86 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-63.html">63</a>
 <a href="./page-64.html">64</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-63.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-17**|**Structured Imitation Learning of Interactive Policies through Inverse Games**|Unconfirmed|[2511.12848](http://arxiv.org/abs/2511.12848)|**[link](https://sites.google.com/view/gai-hri/)**|
+|**2025-11-17**|**Mapping fNIRS Signals to Agent Performance: Toward Reinforcement Learning from Neural Feedback**|Unconfirmed|[2511.12844](http://arxiv.org/abs/2511.12844)|null|
+|**2025-11-16**|**Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation**|Unconfirmed|[2511.12779](http://arxiv.org/abs/2511.12779)|null|
+|**2025-11-16**|**Task-Aware Morphology Optimization of Planar Manipulators via Reinforcement Learning**|Unconfirmed|[2511.12650](http://arxiv.org/abs/2511.12650)|null|
+|**2025-11-16**|**Botany Meets Robotics in Alpine Scree Monitoring**|Unconfirmed|[2511.12526](http://arxiv.org/abs/2511.12526)|null|
+|**2025-11-16**|**RoboAfford++: A Generative AI-Enhanced Dataset for Multimodal Affordance Learning in Robotic Manipulation and Navigation**|Unconfirmed|[2511.12436](http://arxiv.org/abs/2511.12436)|null|
+|**2025-11-14**|**Volumetric Ergodic Control**|Unconfirmed|[2511.11533](http://arxiv.org/abs/2511.11533)|**[link](https://murpheylab.github.io/vec/)**|
+|**2025-11-14**|**Terrain Costmap Generation via Scaled Preference Conditioning**|Unconfirmed|[2511.11529](http://arxiv.org/abs/2511.11529)|null|
+|**2025-11-14**|**Scalable Policy Evaluation with Video World Models**|Unconfirmed|[2511.11520](http://arxiv.org/abs/2511.11520)|null|
+|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
+|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
+|**2025-11-14**|**Simulating an Autonomous System in CARLA using ROS 2**|Unconfirmed|[2511.11310](http://arxiv.org/abs/2511.11310)|null|
+|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
+|**2025-11-14**|**Sashimi-Bot: Autonomous Tri-manual Advanced Manipulation and Cutting of Deformable Objects**|Unconfirmed|[2511.11223](http://arxiv.org/abs/2511.11223)|null|
+|**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|Unconfirmed|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
+|**2025-11-14**|**One-to-N Backdoor Attack in 3D Point Cloud via Spherical Trigger**|Unconfirmed|[2511.11210](http://arxiv.org/abs/2511.11210)|null|
+|**2025-11-14**|**Viper-F1: Fast and Fine-Grained Multimodal Understanding with Cross-Modal State-Space Modulation**|Unconfirmed|[2511.11177](http://arxiv.org/abs/2511.11177)|null|
+|**2025-11-14**|**Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids**|Unconfirmed|[2511.11077](http://arxiv.org/abs/2511.11077)|**[link](https://github.com/dualtransparency/Phys-Liquid-AAAI)**|
+|**2025-11-14**|**AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation**|Unconfirmed|[2511.11052](http://arxiv.org/abs/2511.11052)|null|
+|**2025-11-14**|**Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment**|Unconfirmed|[2511.10987](http://arxiv.org/abs/2511.10987)|null|
+|**2025-11-14**|**Collaborative Multi-Robot Non-Prehensile Manipulation via Flow-Matching Co-Generation**|Unconfirmed|[2511.10874](http://arxiv.org/abs/2511.10874)|null|
 |**2025-11-14**|**WetExplorer: Automating Wetland Greenhouse-Gas Surveys with an Autonomous Mobile Robot**|Unconfirmed|[2511.10864](http://arxiv.org/abs/2511.10864)|null|
 |**2025-11-13**|**SURFACEBENCH: Can Self-Evolving LLMs Find the Equations of 3D Scientific Surfaces?**|Unconfirmed|[2511.10833](http://arxiv.org/abs/2511.10833)|null|
 |**2025-11-13**|**Expert Consensus-based Video-Based Assessment Tool for Workflow Analysis in Minimally Invasive Colorectal Surgery: Development and Validation of ColoWorkflow**|Unconfirmed|[2511.10766](http://arxiv.org/abs/2511.10766)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-10**|**Enabling Off-Policy Imitation Learning with Deep Actor Critic Stabilization**|Unconfirmed|[2511.07288](http://arxiv.org/abs/2511.07288)|null|
 |**2025-11-10**|**SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation**|Unconfirmed|[2511.06754](http://arxiv.org/abs/2511.06754)|null|
 |**2025-11-10**|**Physically-Grounded Goal Imagination: Physics-Informed Variational Autoencoder for Self-Supervised Reinforcement Learning**|Unconfirmed|[2511.06745](http://arxiv.org/abs/2511.06745)|null|
-|**2025-11-10**|**Rapidly Learning Soft Robot Control via Implicit Time-Stepping**|Unconfirmed|[2511.06667](http://arxiv.org/abs/2511.06667)|**[link](https://github.com/QuantuMope/dismech-rl)**|
-|**2025-11-09**|**Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation featuring a High-Fidelity Scalable Simulator**|Unconfirmed|[2511.06434](http://arxiv.org/abs/2511.06434)|null|
-|**2025-11-09**|**ExpReS-VLA: Specializing Vision-Language-Action Models Through Experience Replay and Retrieval**|Unconfirmed|[2511.06202](http://arxiv.org/abs/2511.06202)|null|
-|**2025-11-08**|**Exploring Category-level Articulated Object Pose Tracking on SE(3) Manifolds**|Unconfirmed|[2511.05996](http://arxiv.org/abs/2511.05996)|**[link](https://github.com/mengxh20/PPFTracker)**|
-|**2025-11-08**|**Gentle Manipulation Policy Learning via Demonstrations from VLM Planned Atomic Skills**|Unconfirmed|[2511.05855](http://arxiv.org/abs/2511.05855)|null|
-|**2025-11-08**|**VLAD-Grasp: Zero-shot Grasp Detection via Vision-Language Models**|Unconfirmed|[2511.05791](http://arxiv.org/abs/2511.05791)|null|
-|**2025-11-07**|**VLM-driven Skill Selection for Robotic Assembly Tasks**|Unconfirmed|[2511.05680](http://arxiv.org/abs/2511.05680)|null|
-|**2025-11-07**|**EveryDayVLA: A Vision-Language-Action Model for Affordable Robotic Manipulation**|Unconfirmed|[2511.05397](http://arxiv.org/abs/2511.05397)|null|
-|**2025-11-07**|**ETHOS: A Robotic Encountered-Type Haptic Display for Social Interaction in Virtual Reality**|Unconfirmed|[2511.05379](http://arxiv.org/abs/2511.05379)|null|
-|**2025-11-07**|**Force-Safe Environment Maps and Real-Time Detection for Soft Robot Manipulators**|Unconfirmed|[2511.05307](http://arxiv.org/abs/2511.05307)|null|
-|**2025-11-07**|**Context-aware Learned Mesh-based Simulation via Trajectory-Level Meta-Learning**|Unconfirmed|[2511.05234](http://arxiv.org/abs/2511.05234)|null|
-|**2025-11-07**|**Let Me Show You: Learning by Retrieving from Egocentric Video for Robotic Manipulation**|Unconfirmed|[2511.05199](http://arxiv.org/abs/2511.05199)|null|
-|**2025-11-07**|**Follow-Me in Micro-Mobility with End-to-End Imitation Learning**|Unconfirmed|[2511.05158](http://arxiv.org/abs/2511.05158)|null|
-|**2025-11-07**|**TAPOM: Task-Space Topology-Guided Motion Planning for Manipulating Elongated Object in Cluttered Environments**|Unconfirmed|[2511.05052](http://arxiv.org/abs/2511.05052)|null|
-|**2025-11-07**|**MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery**|Unconfirmed|[2511.05007](http://arxiv.org/abs/2511.05007)|null|
-|**2025-11-06**|**Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning**|Unconfirmed|[2511.04831](http://arxiv.org/abs/2511.04831)|**[link](https://github.com/isaac-sim/IsaacLab)**|
-|**2025-11-06**|**Unified Multimodal Diffusion Forcing for Forceful Manipulation**|Unconfirmed|[2511.04812](http://arxiv.org/abs/2511.04812)|**[link](https://unified-df.github.io)**|
-|**2025-11-06**|**ReGen: Generative Robot Simulation via Inverse Design**|Unconfirmed|[2511.04769](http://arxiv.org/abs/2511.04769)|null|
-|**2025-11-06**|**X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations**|Unconfirmed|[2511.04671](http://arxiv.org/abs/2511.04671)|null|
-|**2025-11-06**|**Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions**|Unconfirmed|[2511.04665](http://arxiv.org/abs/2511.04665)|**[link](https://real2sim-eval.github.io/)**|
-|**2025-11-06**|**ForeRobo: Unlocking Infinite Simulation Data for 3D Goal-driven Robotic Manipulation**|Unconfirmed|[2511.04381](http://arxiv.org/abs/2511.04381)|null|
 
 </div>
 
-<p class="page-summary">共 4285 篇 · 第 62 / 86 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4306 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-63.html">63</a>
 <a href="./page-64.html">64</a>
 <span class="page-gap">…</span>
-<a href="./page-86.html">86</a>
+<a href="./page-87.html">87</a>
 <a href="./page-63.html" rel="next">下一页</a>
 </nav>
 

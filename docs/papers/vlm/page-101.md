@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-26**|**Chimera: Diagnosing Shortcut Learning in Visual-Language Understanding**|Unconfirmed|[2509.22437](http://arxiv.org/abs/2509.22437)|**[link](https://github.com/CHIzhP/Chimera))**|
+|**2025-09-26**|**RAU: Reference-based Anatomical Understanding with Vision Language Models**|Unconfirmed|[2509.22404](http://arxiv.org/abs/2509.22404)|null|
+|**2025-09-26**|**Zero-Effort Image-to-Music Generation: An Interpretable RAG-based VLM Approach**|Unconfirmed|[2509.22378](http://arxiv.org/abs/2509.22378)|**[link](https://github.com/RS2002/Image2Music)**|
+|**2025-09-26**|**Rule-Based Reinforcement Learning for Document Image Classification with Vision Language Models**|Unconfirmed|[2509.22283](http://arxiv.org/abs/2509.22283)|**[link](https://github.com/jungomi/vision-finetune)**|
+|**2025-09-26**|**Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks**|Unconfirmed|[2509.22258](http://arxiv.org/abs/2509.22258)|null|
+|**2025-09-26**|**A Tale of Two Experts: Cooperative Learning for Source-Free Unsupervised Domain Adaptation**|Unconfirmed|[2509.22229](http://arxiv.org/abs/2509.22229)|null|
+|**2025-09-26**|**Polysemous Language Gaussian Splatting via Matching-based Mask Lifting**|Unconfirmed|[2509.22225](http://arxiv.org/abs/2509.22225)|null|
+|**2025-09-26**|**Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded GeoSpatial Chain-of-Thought for Vision-Language Models**|Unconfirmed|[2509.22221](http://arxiv.org/abs/2509.22221)|null|
+|**2025-09-26**|**Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting**|Unconfirmed|[2509.22195](http://arxiv.org/abs/2509.22195)|null|
+|**2025-09-26**|**MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing**|Unconfirmed|[2509.22186](http://arxiv.org/abs/2509.22186)|**[link](https://github.com/opendatalab/MinerU)**|
+|**2025-09-26**|**Multilingual Vision-Language Models, A Survey**|Unconfirmed|[2509.22123](http://arxiv.org/abs/2509.22123)|null|
 |**2025-09-26**|**Lightweight Structured Multimodal Reasoning for Clinical Scene Understanding in Robotics**|Unconfirmed|[2509.22014](http://arxiv.org/abs/2509.22014)|null|
 |**2025-09-26**|**CoFFT: Chain of Foresight-Focus Thought for Visual Language Models**|Unconfirmed|[2509.22010](http://arxiv.org/abs/2509.22010)|null|
 |**2025-09-25**|**Nova: Real-Time Agentic Vision-Language Model Serving with Adaptive Cross-Stage Parallelization**|Unconfirmed|[2509.21301](http://arxiv.org/abs/2509.21301)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-23**|**Vision-Free Retrieval: Rethinking Multimodal Search with Textual Scene Descriptions**|Unconfirmed|[2509.19203](http://arxiv.org/abs/2509.19203)|**[link](https://github.com/IoannaNti/LexiCLIP)**|
 |**2025-09-23**|**Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models**|Unconfirmed|[2509.19191](http://arxiv.org/abs/2509.19191)|null|
 |**2025-09-23**|**FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation**|Unconfirmed|[2509.19102](http://arxiv.org/abs/2509.19102)|**[link](https://sites.google.com/view/funcanon)**|
-|**2025-09-23**|**ColorBlindnessEval: Can Vision-Language Models Pass Color Blindness Tests?**|Unconfirmed|[2509.19070](http://arxiv.org/abs/2509.19070)|null|
-|**2025-09-23**|**Pure Vision Language Action (VLA) Models: A Comprehensive Survey**|Unconfirmed|[2509.19012](http://arxiv.org/abs/2509.19012)|null|
-|**2025-09-23**|**Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards**|Unconfirmed|[2509.19003](http://arxiv.org/abs/2509.19003)|**[link](https://github.com/baaivision/CoS)**|
-|**2025-09-23**|**No Labels Needed: Zero-Shot Image Classification with Collaborative Self-Learning**|Unconfirmed|[2509.18938](http://arxiv.org/abs/2509.18938)|null|
-|**2025-09-23**|**How Far are VLMs from Visual Spatial Intelligence? A Benchmark-Driven Perspective**|Unconfirmed|[2509.18905](http://arxiv.org/abs/2509.18905)|null|
-|**2025-09-23**|**Benchmarking Vision-Language and Multimodal Large Language Models in Zero-shot and Few-shot Scenarios: A study on Christian Iconography**|Unconfirmed|[2509.18839](http://arxiv.org/abs/2509.18839)|null|
-|**2025-09-23**|**Bi-VLM: Pushing Ultra-Low Precision Post-Training Quantization Boundaries in Vision-Language Models**|Unconfirmed|[2509.18763](http://arxiv.org/abs/2509.18763)|null|
-|**2025-09-23**|**Knowledge Transfer from Interaction Learning**|Unconfirmed|[2509.18733](http://arxiv.org/abs/2509.18733)|null|
-|**2025-09-23**|**What Makes You Unique? Attribute Prompt Composition for Object Re-Identification**|Unconfirmed|[2509.18715](http://arxiv.org/abs/2509.18715)|**[link](https://github.com/AWangYQ/APC)**|
-|**2025-09-23**|**RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images**|Unconfirmed|[2509.18711](http://arxiv.org/abs/2509.18711)|null|
-|**2025-09-23**|**NaviSense: A Multimodal Assistive Mobile application for Object Retrieval by Persons with Visual Impairment**|Unconfirmed|[2509.18672](http://arxiv.org/abs/2509.18672)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 101 / 130 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-12**|**Bridging Formal Language with Chain-of-Thought Reasoning to Geometry Problem Solving**|Unconfirmed|[2508.09099](http://arxiv.org/abs/2508.09099)|null|
+|**2025-08-12**|**Addressing Bias in VLMs for Glaucoma Detection Without Protected Attribute Supervision**|Unconfirmed|[2508.09087](http://arxiv.org/abs/2508.09087)|null|
+|**2025-08-13**|**GeoVLA: Empowering 3D Representations in Vision-Language-Action Models**|Unconfirmed|[2508.09071](http://arxiv.org/abs/2508.09071)|**[link](https://linsun449.github.io/GeoVLA/)**|
+|**2025-08-12**|**VLM-3D:End-to-End Vision-Language Models for Open-World 3D Perception**|Unconfirmed|[2508.09061](http://arxiv.org/abs/2508.09061)|null|
+|**2025-08-12**|**MVISU-Bench: Benchmarking Mobile Agents for Real-World Tasks by Multi-App, Vague, Interactive, Single-App and Unethical Instructions**|Unconfirmed|[2508.09057](http://arxiv.org/abs/2508.09057)|null|
+|**2025-08-12**|**Rational Inverse Reasoning**|Unconfirmed|[2508.08983](http://arxiv.org/abs/2508.08983)|null|
+|**2025-08-12**|**How Does a Virtual Agent Decide Where to Look? -- Symbolic Cognitive Reasoning for Embodied Head Rotation**|Unconfirmed|[2508.08930](http://arxiv.org/abs/2508.08930)|null|
+|**2025-08-12**|**Safe Semantics, Unsafe Interpretations: Tackling Implicit Reasoning Safety in Large Vision-Language Models**|Unconfirmed|[2508.08926](http://arxiv.org/abs/2508.08926)|null|
+|**2025-08-12**|**3DFroMLLM: 3D Prototype Generation only from Pretrained Multimodal LLMs**|Unconfirmed|[2508.08821](http://arxiv.org/abs/2508.08821)|null|
+|**2025-08-12**|**SafeFix: Targeted Model Repair via Controlled Image Generation**|Unconfirmed|[2508.08701](http://arxiv.org/abs/2508.08701)|**[link](https://github.com/oxu2/SafeFix)**|
+|**2025-08-12**|**STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision**|Unconfirmed|[2508.08688](http://arxiv.org/abs/2508.08688)|null|
 |**2025-08-12**|**AME: Aligned Manifold Entropy for Robust Vision-Language Distillation**|Unconfirmed|[2508.08644](http://arxiv.org/abs/2508.08644)|null|
 |**2025-08-13**|**Transferable Model-agnostic Vision-Language Model Adaptation for Efficient Weak-to-Strong Generalization**|Unconfirmed|[2508.08604](http://arxiv.org/abs/2508.08604)|null|
 |**2025-08-12**|**Superclass-Guided Representation Disentanglement for Spurious Correlation Mitigation**|Unconfirmed|[2508.08570](http://arxiv.org/abs/2508.08570)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-07**|**ETTA: Efficient Test-Time Adaptation for Vision-Language Models through Dynamic Embedding Updates**|Unconfirmed|[2508.05898](http://arxiv.org/abs/2508.05898)|**[link](https://github.com/hamidreza-dastmalchi/ETTA)**|
 |**2025-08-07**|**Follow-Your-Instruction: A Comprehensive MLLM Agent for World Data Synthesis**|Unconfirmed|[2508.05580](http://arxiv.org/abs/2508.05580)|null|
 |**2025-08-07**|**Adapting Vision-Language Models Without Labels: A Comprehensive Survey**|Unconfirmed|[2508.05547](http://arxiv.org/abs/2508.05547)|**[link](https://github.com/tim-learn/Awesome-LabelFree-VLMs})**|
-|**2025-08-07**|**Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions**|Unconfirmed|[2508.05430](http://arxiv.org/abs/2508.05430)|**[link](https://github.com/hbaniecki/fixlip)**|
-|**2025-08-07**|**From Detection to Correction: Backdoor-Resilient Face Recognition via Vision-Language Trigger Detection and Noise-Based Neutralization**|Unconfirmed|[2508.05409](http://arxiv.org/abs/2508.05409)|null|
-|**2025-08-07**|**DeepPHY: Benchmarking Agentic VLMs on Physical Reasoning**|Unconfirmed|[2508.05405](http://arxiv.org/abs/2508.05405)|null|
-|**2025-08-07**|**StructVRM: Aligning Multimodal Reasoning with Structured and Verifiable Reward Models**|Unconfirmed|[2508.05383](http://arxiv.org/abs/2508.05383)|null|
-|**2025-08-07**|**Textual Inversion for Efficient Adaptation of Open-Vocabulary Object Detectors Without Forgetting**|Unconfirmed|[2508.05323](http://arxiv.org/abs/2508.05323)|null|
-|**2025-08-07**|**Towards Embodied Agentic AI: Review and Classification of LLM- and VLM-Driven Robot Autonomy and Interaction**|Unconfirmed|[2508.05294](http://arxiv.org/abs/2508.05294)|null|
-|**2025-08-07**|**RegionMed-CLIP: A Region-Aware Multimodal Contrastive Learning Pre-trained Model for Medical Image Understanding**|Unconfirmed|[2508.05244](http://arxiv.org/abs/2508.05244)|null|
-|**2025-08-07**|**Navigating the Trade-off: A Synthesis of Defensive Strategies for Zero-Shot Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2508.05237](http://arxiv.org/abs/2508.05237)|null|
-|**2025-08-07**|**ReasoningTrack: Chain-of-Thought Reasoning for Long-term Vision-Language Tracking**|Unconfirmed|[2508.05221](http://arxiv.org/abs/2508.05221)|**[link](https://github.com/Event-AHU/Open_VLTrack)**|
-|**2025-08-07**|**SPEX: A Vision-Language Model for Land Cover Extraction on Spectral Remote Sensing Images**|Unconfirmed|[2508.05202](http://arxiv.org/abs/2508.05202)|**[link](https://github.com/MiliLab/SPEX)**|
-|**2025-08-07**|**Chemist Eye: A Visual Language Model-Powered System for Safety Monitoring and Robot Decision-Making in Self-Driving Laboratories**|Unconfirmed|[2508.05148](http://arxiv.org/abs/2508.05148)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>

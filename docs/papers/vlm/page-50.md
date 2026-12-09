@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-02**|**Exploring Prompt Alignment with Clinical Factors in Zero-Shot Segmentation VLMs for NSCLC Tumor Segmentation**|Unconfirmed|[2605.01266](http://arxiv.org/abs/2605.01266)|null|
+|**2026-05-02**|**Faithful Mobile GUI Agents with Guided Advantage Estimator**|Unconfirmed|[2605.01208](http://arxiv.org/abs/2605.01208)|null|
+|**2026-05-01**|**A Knowledge-Driven LLM-Based Decision-Support System for Explainable Defect Analysis and Mitigation Guidance in Laser Powder Bed Fusion**|Unconfirmed|[2605.01100](http://arxiv.org/abs/2605.01100)|null|
+|**2026-05-01**|**Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs**|Unconfirmed|[2605.00814](http://arxiv.org/abs/2605.00814)|null|
+|**2026-05-01**|**Make Your LVLM KV Cache More Lightweight**|Unconfirmed|[2605.00789](http://arxiv.org/abs/2605.00789)|null|
+|**2026-05-01**|**STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack**|Unconfirmed|[2605.00699](http://arxiv.org/abs/2605.00699)|null|
+|**2026-04-30**|**PhyCo: Learning Controllable Physical Priors for Generative Motion**|Unconfirmed|[2604.28169](http://arxiv.org/abs/2604.28169)|**[link](https://phyco-video.github.io/)**|
+|**2026-04-30**|**FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction**|Unconfirmed|[2604.28115](http://arxiv.org/abs/2604.28115)|null|
+|**2026-04-30**|**TransVLM: A Vision-Language Framework and Benchmark for Detecting Any Shot Transitions**|Unconfirmed|[2604.27975](http://arxiv.org/abs/2604.27975)|**[link](https://www.heygen.com/research))**|
+|**2026-04-30**|**FineState-Bench: Benchmarking State-Conditioned Grounding for Fine-grained GUI State Setting**|Unconfirmed|[2604.27974](http://arxiv.org/abs/2604.27974)|**[link](https://github.com/FengxianJi/FineState-Bench}{Github)**|
+|**2026-04-30**|**The Effects of Visual Priming on Cooperative Behavior in Vision-Language Models**|Unconfirmed|[2604.27953](http://arxiv.org/abs/2604.27953)|null|
 |**2026-04-30**|**Dynamic Cluster Data Sampling for Efficient and Long-Tail-Aware Vision-Language Pre-training**|Unconfirmed|[2604.27932](http://arxiv.org/abs/2604.27932)|**[link](https://github.com/MingliangLiang3/DynamiCS)**|
 |**2026-04-30**|**Iterative Multimodal Retrieval-Augmented Generation for Medical Question Answering**|Unconfirmed|[2604.27724](http://arxiv.org/abs/2604.27724)|null|
 |**2026-04-30**|**Auditing Frontier Vision-Language Models for Trustworthy Medical VQA: Grounding Failures, Format Collapse, and Domain Adaptation**|Unconfirmed|[2604.27720](http://arxiv.org/abs/2604.27720)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-27**|**Improving Vision-language Models with Perception-centric Process Reward Models**|Unconfirmed|[2604.24583](http://arxiv.org/abs/2604.24583)|**[link](https://github.com/RUCAIBox/Perceval)**|
 |**2026-04-27**|**Zero-to-CAD: Agentic Synthesis of Interpretable CAD Programs at Million-Scale Without Real Data**|Unconfirmed|[2604.24479](http://arxiv.org/abs/2604.24479)|null|
 |**2026-04-27**|**PhysNote: Self-Knowledge Notes for Evolvable Physical Reasoning in Vision-Language Model**|Unconfirmed|[2604.24443](http://arxiv.org/abs/2604.24443)|null|
-|**2026-04-27**|**AutoGUI-v2: A Comprehensive Multi-Modal GUI Functionality Understanding Benchmark**|Unconfirmed|[2604.24441](http://arxiv.org/abs/2604.24441)|null|
-|**2026-04-27**|**Global Context or Local Detail? Adaptive Visual Grounding for Hallucination Mitigation**|Unconfirmed|[2604.24396](http://arxiv.org/abs/2604.24396)|null|
-|**2026-04-27**|**Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs**|Unconfirmed|[2604.24395](http://arxiv.org/abs/2604.24395)|null|
-|**2026-04-27**|**Structural Pruning of Large Vision Language Models: A Comprehensive Study on Pruning Dynamics, Recovery, and Data Efficiency**|Unconfirmed|[2604.24380](http://arxiv.org/abs/2604.24380)|**[link](https://github.com/YiranHuangIrene/VLMCompression.git)**|
-|**2026-04-27**|**SycoPhantasy: Quantifying Sycophancy and Hallucination in Small Open Weight VLMs for Vision-Language Scoring of Fantasy Characters**|Unconfirmed|[2604.24346](http://arxiv.org/abs/2604.24346)|null|
-|**2026-04-27**|**See Further, Think Deeper: Advancing VLM's Reasoning Ability with Low-level Visual Cues and Reflection**|Unconfirmed|[2604.24339](http://arxiv.org/abs/2604.24339)|null|
-|**2026-04-27**|**ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning**|Unconfirmed|[2604.24300](http://arxiv.org/abs/2604.24300)|**[link](https://3dlg-hcvc.github.io/revsi/)**|
-|**2026-04-27**|**$M^2$ -VLA: Boosting Vision-Language Models for Generalizable Manipulation via Layer Mixture and Meta-Skills**|Unconfirmed|[2604.24182](http://arxiv.org/abs/2604.24182)|null|
-|**2026-04-27**|**MemeScouts@LT-EDI 2026: Asking the Right Questions -- Prompted Weak Supervision for Meme Hate Speech Detection**|Unconfirmed|[2604.24179](http://arxiv.org/abs/2604.24179)|null|
-|**2026-04-27**|**Jailbreaking Frontier Foundation Models Through Intention Deception**|Unconfirmed|[2604.24082](http://arxiv.org/abs/2604.24082)|null|
-|**2026-04-27**|**Grounding Before Generalizing: How AI Differs from Humans in Causal Transfer**|Unconfirmed|[2604.24062](http://arxiv.org/abs/2604.24062)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 50 / 130 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

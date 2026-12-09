@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-24**|**A Tool Bottleneck Framework for Clinically-Informed and Interpretable Medical Image Understanding**|Unconfirmed|[2512.21414](http://arxiv.org/abs/2512.21414)|null|
+|**2025-12-24**|**Beyond Memorization: A Multi-Modal Ordinal Regression Benchmark to Expose Popularity Bias in Vision-Language Models**|Unconfirmed|[2512.21337](http://arxiv.org/abs/2512.21337)|**[link](https://sytwu.github.io/BeyondMemo/)**|
+|**2025-12-24**|**Your Reasoning Benchmark May Not Test Reasoning: Revealing Perception Bottleneck in Abstract Reasoning Benchmarks**|Unconfirmed|[2512.21329](http://arxiv.org/abs/2512.21329)|null|
+|**2025-12-24**|**LookPlanGraph: Embodied Instruction Following Method with VLM Graph Augmentation**|Unconfirmed|[2512.21243](http://arxiv.org/abs/2512.21243)|null|
+|**2025-12-24**|**Leveraging Lightweight Entity Extraction for Scalable Event-Based Image Retrieval**|Unconfirmed|[2512.21221](http://arxiv.org/abs/2512.21221)|**[link](https://github.com/PhamPhuHoa-23/Event-Based-Image-Retrieval)**|
+|**2025-12-24**|**RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic**|Unconfirmed|[2512.21220](http://arxiv.org/abs/2512.21220)|null|
+|**2025-12-24**|**VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs**|Unconfirmed|[2512.21194](http://arxiv.org/abs/2512.21194)|null|
+|**2025-12-24**|**MarineEval: Assessing the Marine Intelligence of Vision-Language Models**|Unconfirmed|[2512.21126](http://arxiv.org/abs/2512.21126)|null|
+|**2025-12-24**|**UniRec-0.1B: Unified Text and Formula Recognition with 0.1B Parameters**|Unconfirmed|[2512.21095](http://arxiv.org/abs/2512.21095)|**[link](https://github.com/Topdu/OpenOCR)**|
+|**2025-12-24**|**GateBreaker: Gate-Guided Attacks on Mixture-of-Expert LLMs**|Unconfirmed|[2512.21008](http://arxiv.org/abs/2512.21008)|null|
+|**2025-12-24**|**ETP-R1: Evolving Topological Planning with Reinforcement Fine-tuning for Vision-Language Navigation in Continuous Environments**|Unconfirmed|[2512.20940](http://arxiv.org/abs/2512.20940)|**[link](https://github.com/Cepillar/ETP-R1)**|
 |**2025-12-24**|**Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning**|Unconfirmed|[2512.20934](http://arxiv.org/abs/2512.20934)|**[link](https://transductive-visualprogram.github.io/)**|
 |**2025-12-24**|**PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding**|Unconfirmed|[2512.20907](http://arxiv.org/abs/2512.20907)|null|
 |**2025-12-24**|**Benchmarking and Enhancing VLM for Compressed Image Understanding**|Unconfirmed|[2512.20901](http://arxiv.org/abs/2512.20901)|**[link](https://github.com/bblgbr/CompressVLMBench)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-20**|**Adaptive-VoCo: Complexity-Aware Visual Token Compression for Vision-Language Models**|Unconfirmed|[2512.18496](http://arxiv.org/abs/2512.18496)|null|
 |**2025-12-20**|**AmPLe: Supporting Vision-Language Models via Adaptive-Debiased Ensemble Multi-Prompt Learning**|Unconfirmed|[2512.18411](http://arxiv.org/abs/2512.18411)|null|
 |**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|Unconfirmed|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
-|**2025-12-19**|**AdaptPrompt: Parameter-Efficient Adaptation of VLMs for Generalizable Deepfake Detection**|Unconfirmed|[2512.17730](http://arxiv.org/abs/2512.17730)|null|
-|**2025-12-19**|**PathFLIP: Fine-grained Language-Image Pretraining for Versatile Computational Pathology**|Unconfirmed|[2512.17621](http://arxiv.org/abs/2512.17621)|null|
-|**2025-12-19**|**Xiaomi MiMo-VL-Miloco Technical Report**|Unconfirmed|[2512.17436](http://arxiv.org/abs/2512.17436)|**[link](https://github.com/XiaoMi/xiaomi-mimo-vl-miloco)**|
-|**2025-12-19**|**ImagineNav++: Prompting Vision-Language Models as Embodied Navigator through Scene Imagination**|Unconfirmed|[2512.17435](http://arxiv.org/abs/2512.17435)|null|
-|**2025-12-19**|**RadImageNet-VQA: A Large-Scale CT and MRI Dataset for Radiologic Visual Question Answering**|Unconfirmed|[2512.17396](http://arxiv.org/abs/2512.17396)|null|
-|**2025-12-19**|**Are Vision Language Models Cross-Cultural Theory of Mind Reasoners?**|Unconfirmed|[2512.17394](http://arxiv.org/abs/2512.17394)|null|
-|**2025-12-19**|**Democratizing Pathology Co-Pilots: An Open Pipeline and Dataset for Whole-Slide Vision-Language Modelling**|Unconfirmed|[2512.17326](http://arxiv.org/abs/2512.17326)|null|
-|**2025-12-19**|**A Benchmark for Ultra-High-Resolution Remote Sensing MLLMs**|Unconfirmed|[2512.17319](http://arxiv.org/abs/2512.17319)|**[link](https://github.com/Yunkaidang/RSHR)**|
-|**2025-12-19**|**Auxiliary Descriptive Knowledge for Few-Shot Adaptation of Vision-Language Model**|Unconfirmed|[2512.17313](http://arxiv.org/abs/2512.17313)|null|
-|**2025-12-19**|**Deep But Reliable: Advancing Multi-turn Reasoning for Thinking with Images**|Unconfirmed|[2512.17306](http://arxiv.org/abs/2512.17306)|null|
-|**2025-12-19**|**Vision-Language Model Guided Image Restoration**|Unconfirmed|[2512.17292](http://arxiv.org/abs/2512.17292)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 82 / 130 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

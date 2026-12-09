@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 32 / 130 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 32 / 130 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-04**|**UniEvo-RS: Omni-Prompt Unified Remote Sensing Segmentation with Representative Exemplar-Driven Prototype Evolution**|Unconfirmed|[2608.03911](http://arxiv.org/abs/2608.03911)|null|
+|**2026-08-04**|**CARE-X: Towards Clinically Useful Radiology VLMs with Auxiliary Supervision, Reward-Aligned Learning, and Tool-Augmented Measurement**|Unconfirmed|[2608.03890](http://arxiv.org/abs/2608.03890)|null|
+|**2026-08-04**|**MuRA: Multi-Rank Adaptation for Efficient and Effective Test-Time Vision-Language Generalization**|Unconfirmed|[2608.03885](http://arxiv.org/abs/2608.03885)|null|
+|**2026-08-04**|**BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models**|Unconfirmed|[2608.03884](http://arxiv.org/abs/2608.03884)|**[link](https://github.com/SadabShiper/BanglaWild)**|
+|**2026-08-04**|**Enhancing VLM Reward Models Through Structure-Aware Fine-Tuning**|Unconfirmed|[2608.03875](http://arxiv.org/abs/2608.03875)|null|
+|**2026-08-04**|**UHP Detection: LVLMs have their Unique Hallucination Pattern in the Consistency Space**|Unconfirmed|[2608.03817](http://arxiv.org/abs/2608.03817)|**[link](https://github.com/amirezzati/uhpdet)**|
+|**2026-08-04**|**Does Forgetting Transfer Across Modalities? A Real-World Benchmark for Cross-Modal Knowledge Unlearning Evaluation**|Unconfirmed|[2608.03791](http://arxiv.org/abs/2608.03791)|null|
+|**2026-08-04**|**Attention is Case-Sensitive**|Unconfirmed|[2608.03711](http://arxiv.org/abs/2608.03711)|null|
+|**2026-08-04**|**When Teachers Mislead: Spurious-Signal-Aware On-Policy Distillation**|Unconfirmed|[2608.03632](http://arxiv.org/abs/2608.03632)|null|
+|**2026-08-04**|**SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models**|Unconfirmed|[2608.03580](http://arxiv.org/abs/2608.03580)|null|
+|**2026-08-04**|**MT-Web2Code: Benchmarking Coding Agents on Multi-Turn Regional Reconstruction and Localized Modification**|Unconfirmed|[2608.03474](http://arxiv.org/abs/2608.03474)|null|
 |**2026-08-04**|**Hi-Token: Hierarchical Coordinate Tokenization for Generative Visual Grounding**|Unconfirmed|[2608.03471](http://arxiv.org/abs/2608.03471)|null|
 |**2026-08-04**|**OliveGemma: A 3 Billion Visual Language Model for Recognising the Mediterranean & European Diet**|Unconfirmed|[2608.03428](http://arxiv.org/abs/2608.03428)|**[link](https://github.com/tsiokris/OliveGemma)**|
 |**2026-08-04**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-02**|**MonitorVLM-v2: A Deployed Vision-Language Framework for Real-Time Safety Violation Detection**|Unconfirmed|[2608.00975](http://arxiv.org/abs/2608.00975)|null|
 |**2026-08-01**|**MIDAL: Math Image Descriptions for Accessible Learning**|Unconfirmed|[2608.00868](http://arxiv.org/abs/2608.00868)|null|
 |**2026-08-01**|**ORCESTRA: VLM-driven Visual Robot programming in Mixed Reality**|Unconfirmed|[2608.00775](http://arxiv.org/abs/2608.00775)|null|
-|**2026-08-01**|**MDTD-ArtIR: Benchmarking Image Editing and Restoration Models for Art Image Restoration under Texture-Overlay Degradations**|Unconfirmed|[2608.00736](http://arxiv.org/abs/2608.00736)|null|
-|**2026-08-01**|**Coverage-Driven Adaptive Keyframe Selection for Video Understanding**|Unconfirmed|[2608.00714](http://arxiv.org/abs/2608.00714)|null|
-|**2026-08-01**|**Element-Aware Group Learning for E-Commerce Image Generation**|Unconfirmed|[2608.00584](http://arxiv.org/abs/2608.00584)|null|
-|**2026-08-01**|**Through the LENS: Local Geometric Decomposition of Vision-Language Model Representations**|Unconfirmed|[2608.00561](http://arxiv.org/abs/2608.00561)|null|
-|**2026-08-01**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|Unconfirmed|[2608.00518](http://arxiv.org/abs/2608.00518)|null|
-|**2026-08-01**|**SpatialAfford: Teaching Compact VLMs Where to Look and Where to Ground for Affordance**|Unconfirmed|[2608.00502](http://arxiv.org/abs/2608.00502)|null|
-|**2026-08-01**|**CrossProjection: Geometric Grounding Beyond Viewpoint Change in Architectural Drawings**|Unconfirmed|[2608.00473](http://arxiv.org/abs/2608.00473)|null|
-|**2026-08-01**|**Scene2Sound: Auditory-Grounded Soundscape Generation for 3D Gaussian Worlds**|Unconfirmed|[2608.00463](http://arxiv.org/abs/2608.00463)|**[link](https://masaki-lmd.github.io/scene2sound/)**|
-|**2026-07-31**|**ORCA: ORgan-Centroid Aggregation for Training-Free 3D CT Visual Token Compression**|Unconfirmed|[2608.00345](http://arxiv.org/abs/2608.00345)|**[link](https://github.com/renjie-liang/ORCA-3DCT)**|
-|**2026-07-31**|**Hybrid Attention Estimation Pipeline for Adaptive HRI Using an Expressive Robotic Head**|Unconfirmed|[2608.00284](http://arxiv.org/abs/2608.00284)|null|
-|**2026-07-31**|**Learning to See Locally and Align Clinically with Pathology Semantics for Radiology Report Generation**|Unconfirmed|[2608.00279](http://arxiv.org/abs/2608.00279)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 32 / 130 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 32 / 130 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

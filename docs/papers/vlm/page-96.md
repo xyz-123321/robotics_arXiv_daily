@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-21**|**CovMatch: Cross-Covariance Guided Multimodal Dataset Distillation with Trainable Text Encoder**|Unconfirmed|[2510.18583](http://arxiv.org/abs/2510.18583)|null|
+|**2025-10-21**|**Zero-Shot Vehicle Model Recognition via Text-Based Retrieval-Augmented Generation**|Unconfirmed|[2510.18502](http://arxiv.org/abs/2510.18502)|null|
+|**2025-10-21**|**StarBench: A Turn-Based RPG Benchmark for Agentic Multimodal Decision-Making and Information Seeking**|Unconfirmed|[2510.18483](http://arxiv.org/abs/2510.18483)|null|
+|**2025-10-21**|**Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation**|Unconfirmed|[2510.18439](http://arxiv.org/abs/2510.18439)|**[link](https://github.com/yhamidullah/hallucination-slt)**|
+|**2025-10-21**|**ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization**|Unconfirmed|[2510.18433](http://arxiv.org/abs/2510.18433)|null|
+|**2025-10-21**|**Beyond Single Models: Mitigating Multimodal Hallucinations via Adaptive Token Ensemble Decoding**|Unconfirmed|[2510.18321](http://arxiv.org/abs/2510.18321)|**[link](https://github.com/jinlin2021/ATED)**|
+|**2025-10-21**|**StreamingTOM: Streaming Token Compression for Efficient Video Understanding**|Unconfirmed|[2510.18269](http://arxiv.org/abs/2510.18269)|**[link](https://yige24.github.io/StreamingTOM)**|
+|**2025-10-21**|**UWBench: A Comprehensive Vision-Language Benchmark for Underwater Understanding**|Unconfirmed|[2510.18262](http://arxiv.org/abs/2510.18262)|null|
+|**2025-10-21**|**RadDiagSeg-M: A Vision Language Model for Joint Diagnosis and Multi-Target Segmentation in Radiology**|Unconfirmed|[2510.18188](http://arxiv.org/abs/2510.18188)|null|
+|**2025-10-20**|**Online In-Context Distillation for Low-Resource Vision Language Models**|Unconfirmed|[2510.18117](http://arxiv.org/abs/2510.18117)|null|
+|**2025-10-20**|**HouseTour: A Virtual Real Estate A(I)gent**|Unconfirmed|[2510.18054](http://arxiv.org/abs/2510.18054)|null|
 |**2025-10-20**|**SAVANT: Semantic Analysis with Vision-Augmented Anomaly deTection**|Unconfirmed|[2510.18034](http://arxiv.org/abs/2510.18034)|null|
 |**2025-10-21**|**Glyph: Scaling Context Windows via Visual-Text Compression**|Unconfirmed|[2510.17800](http://arxiv.org/abs/2510.17800)|**[link](https://github.com/thu-coai/Glyph)**|
 |**2025-10-20**|**SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference**|Unconfirmed|[2510.17777](http://arxiv.org/abs/2510.17777)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-16**|**Hi-Agent: Hierarchical Vision-Language Agents for Mobile Device Control**|Unconfirmed|[2510.14388](http://arxiv.org/abs/2510.14388)|null|
 |**2025-10-16**|**Watermarking for Factuality: Guiding Vision-Language Models Toward Truth via Tri-layer Contrastive Decoding**|Unconfirmed|[2510.14304](http://arxiv.org/abs/2510.14304)|**[link](https://github.com/KR-0822/TCD)**|
 |**2025-10-15**|**Efficient Few-Shot Learning in Remote Sensing: Fusing Vision and Vision-Language Models**|Unconfirmed|[2510.13993](http://arxiv.org/abs/2510.13993)|null|
-|**2025-10-15**|**VisCoP: Visual Probing for Video Domain Adaptation of Vision Language Models**|Unconfirmed|[2510.13808](http://arxiv.org/abs/2510.13808)|**[link](https://github.com/dominickrei/VisCoP)**|
-|**2025-10-15**|**Generative Universal Verifier as Multimodal Meta-Reasoner**|Unconfirmed|[2510.13804](http://arxiv.org/abs/2510.13804)|null|
-|**2025-10-15**|**Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2510.13394](http://arxiv.org/abs/2510.13394)|**[link](https://shinmohuang.github.io/spatialdise_page/)**|
-|**2025-10-15**|**DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning**|Unconfirmed|[2510.13375](http://arxiv.org/abs/2510.13375)|null|
-|**2025-10-15**|**Language as a Label: Zero-Shot Multimodal Classification of Everyday Postures under Data Scarcity**|Unconfirmed|[2510.13364](http://arxiv.org/abs/2510.13364)|null|
-|**2025-10-15**|**Improving Visual Recommendation on E-commerce Platforms Using Vision-Language Models**|Unconfirmed|[2510.13359](http://arxiv.org/abs/2510.13359)|null|
-|**2025-10-15**|**Self-Augmented Visual Contrastive Decoding**|Unconfirmed|[2510.13315](http://arxiv.org/abs/2510.13315)|null|
-|**2025-10-15**|**MMLongCite: A Benchmark for Evaluating Fidelity of Long-Context Vision-Language Models**|Unconfirmed|[2510.13276](http://arxiv.org/abs/2510.13276)|null|
-|**2025-10-15**|**Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs**|Unconfirmed|[2510.13251](http://arxiv.org/abs/2510.13251)|null|
-|**2025-10-15**|**What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging**|Unconfirmed|[2510.13232](http://arxiv.org/abs/2510.13232)|null|
-|**2025-10-15**|**SHIELD: Classifier-Guided Prompting for Robust and Safer LVLMs**|Unconfirmed|[2510.13190](http://arxiv.org/abs/2510.13190)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 96 / 130 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>

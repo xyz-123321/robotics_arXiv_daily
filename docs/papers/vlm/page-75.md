@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 75 / 130 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 75 / 130 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-02**|**Preserving Localized Patch Semantics in VLMs**|Unconfirmed|[2602.01530](http://arxiv.org/abs/2602.01530)|null|
+|**2026-02-02**|**Toward a Machine Bertin: Why Visualization Needs Design Principles for Machine Cognition**|Unconfirmed|[2602.01527](http://arxiv.org/abs/2602.01527)|null|
+|**2026-02-01**|**Cross-Paradigm Evaluation of Gaze-Based Semantic Object Identification for Intelligent Vehicles**|Unconfirmed|[2602.01452](http://arxiv.org/abs/2602.01452)|null|
+|**2026-01-30**|**User Prompting Strategies and Prompt Enhancement Methods for Open-Set Object Detection in XR Environments**|Unconfirmed|[2601.23281](http://arxiv.org/abs/2601.23281)|null|
+|**2026-01-30**|**Training-Free Test-Time Adaptation with Brownian Distance Covariance in Vision-Language Models**|Unconfirmed|[2601.23253](http://arxiv.org/abs/2601.23253)|null|
+|**2026-01-30**|**Structured Over Scale: Learning Spatial Reasoning from Educational Video**|Unconfirmed|[2601.23251](http://arxiv.org/abs/2601.23251)|null|
+|**2026-01-30**|**Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO**|Unconfirmed|[2601.23149](http://arxiv.org/abs/2601.23149)|null|
+|**2026-01-30**|**One-shot Optimized Steering Vector for Hallucination Mitigation for VLMs**|Unconfirmed|[2601.23041](http://arxiv.org/abs/2601.23041)|null|
+|**2026-01-30**|**Triage: Hierarchical Visual Budgeting for Efficient Video Reasoning in Vision-Language Models**|Unconfirmed|[2601.22959](http://arxiv.org/abs/2601.22959)|null|
+|**2026-01-30**|**Alignment among Language, Vision and Action Representations**|Unconfirmed|[2601.22948](http://arxiv.org/abs/2601.22948)|null|
+|**2026-01-30**|**A Comparative Evaluation of Large Vision-Language Models for 2D Object Detection under SOTIF Conditions**|Unconfirmed|[2601.22830](http://arxiv.org/abs/2601.22830)|null|
 |**2026-01-30**|**Decomposing and Composing: Towards Efficient Vision-Language Continual Learning via Rank-1 Expert Pool in a Single LoRA**|Unconfirmed|[2601.22828](http://arxiv.org/abs/2601.22828)|null|
 |**2026-01-30**|**HeatMat: Simulation of City Material Impact on Urban Heat Island Effect**|Unconfirmed|[2601.22796](http://arxiv.org/abs/2601.22796)|null|
 |**2026-01-30**|**Procedural Knowledge Extraction from Industrial Troubleshooting Guides Using Vision Language Models**|Unconfirmed|[2601.22754](http://arxiv.org/abs/2601.22754)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-28**|**DeepSeek-OCR 2: Visual Causal Flow**|Unconfirmed|[2601.20552](http://arxiv.org/abs/2601.20552)|**[link](http://github.com/deepseek-ai/DeepSeek-OCR-2)**|
 |**2026-01-28**|**AnomalyVFM -- Transforming Vision Foundation Models into Zero-Shot Anomaly Detectors**|Unconfirmed|[2601.20524](http://arxiv.org/abs/2601.20524)|null|
 |**2026-01-28**|**MARE: Multimodal Alignment and Reinforcement for Explainable Deepfake Detection via Vision-Language Models**|Unconfirmed|[2601.20433](http://arxiv.org/abs/2601.20433)|null|
-|**2026-01-28**|**Let's Roll a BiFTA: Bi-refinement for Fine-grained Text-visual Alignment in Vision-Language Models**|Unconfirmed|[2601.20419](http://arxiv.org/abs/2601.20419)|null|
-|**2026-01-28**|**TABED: Test-Time Adaptive Ensemble Drafting for Robust Speculative Decoding in LVLMs**|Unconfirmed|[2601.20357](http://arxiv.org/abs/2601.20357)|**[link](https://github.com/furiosa-ai/TABED)**|
-|**2026-01-28**|**Physically Guided Visual Mass Estimation from a Single RGB Image**|Unconfirmed|[2601.20303](http://arxiv.org/abs/2601.20303)|null|
-|**2026-01-28**|**Hallucination Begins Where Saliency Drops**|Unconfirmed|[2601.20279](http://arxiv.org/abs/2601.20279)|**[link](https://github.com/zhangbaijin/LVLMs-Saliency)**|
-|**2026-01-27**|**Look in the Middle: Structural Anchor Pruning for Scalable Visual RAG Indexing**|Unconfirmed|[2601.20107](http://arxiv.org/abs/2601.20107)|null|
-|**2026-01-27**|**Quantization-Aware Distillation for NVFP4 Inference Accuracy Recovery**|Unconfirmed|[2601.20088](http://arxiv.org/abs/2601.20088)|null|
-|**2026-01-27**|**Sparse CLIP: Co-Optimizing Interpretability and Performance in Contrastive Learning**|Unconfirmed|[2601.20075](http://arxiv.org/abs/2601.20075)|null|
-|**2026-01-27**|**DiSa: Saliency-Aware Foreground-Background Disentangled Framework for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2601.20064](http://arxiv.org/abs/2601.20064)|null|
-|**2026-01-27**|**EgoHandICL: Egocentric 3D Hand Reconstruction with In-Context Learning**|Unconfirmed|[2601.19850](http://arxiv.org/abs/2601.19850)|**[link](https://github.com/Nicous20/EgoHandICL)**|
-|**2026-01-27**|**Youtu-VL: Unleashing Visual Potential via Unified Vision-Language Supervision**|Unconfirmed|[2601.19798](http://arxiv.org/abs/2601.19798)|null|
-|**2026-01-27**|**Physics-Aware Novel-View Acoustic Synthesis with Vision-Language Priors and 3D Acoustic Environment Modeling**|Unconfirmed|[2601.19712](http://arxiv.org/abs/2601.19712)|**[link](https://physnvas.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 75 / 130 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 75 / 130 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>

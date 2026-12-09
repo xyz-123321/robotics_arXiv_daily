@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 21 / 130 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 21 / 130 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-17**|**TADreamer: Zero-Shot Language-Guided 3D Navigation for Terrestrial-Aerial Bimodal Robots via Video Imagination**|Unconfirmed|[2609.19824](http://arxiv.org/abs/2609.19824)|null|
+|**2026-09-17**|**SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes**|Unconfirmed|[2609.19815](http://arxiv.org/abs/2609.19815)|null|
+|**2026-09-17**|**Absence is Presence: Understanding Visual Scene Negative Events Under Safety Cognitive Constraint**|Unconfirmed|[2609.19812](http://arxiv.org/abs/2609.19812)|null|
+|**2026-09-17**|**IMFD: End-to-end Multi-Face Forgery Detection through Instruction-based Large Vision-Language Models**|Unconfirmed|[2609.19693](http://arxiv.org/abs/2609.19693)|null|
+|**2026-09-17**|**MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration**|Unconfirmed|[2609.19683](http://arxiv.org/abs/2609.19683)|null|
+|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
+|**2026-09-17**|**TacSushi: Tactile-Grounded World-Action Modeling for Dexterous Sushi Manipulation**|Unconfirmed|[2609.19613](http://arxiv.org/abs/2609.19613)|null|
+|**2026-09-17**|**Learning from Success and Failure: Acquiring Adaptive Dialogue Strategies for Social Robots**|Unconfirmed|[2609.19570](http://arxiv.org/abs/2609.19570)|null|
+|**2026-09-16**|**SCOUT: Sim-to-Real Text-Based Person Retrieval by Embedding-Space Prediction over Frozen Video Features**|Unconfirmed|[2609.19483](http://arxiv.org/abs/2609.19483)|**[link](https://github.com/abtraore/SCOUT-ECCV)**|
+|**2026-09-16**|**Pose-aware Legged Robot Semantic Exploration with Omnidirectional Perception in Confined Unknown Environments**|Unconfirmed|[2609.19460](http://arxiv.org/abs/2609.19460)|null|
+|**2026-09-16**|**From Wizard-of-Oz Human-Robot Dialogue Collection to a Taxonomy of Robot Response Decisions: A Retrospective Analysis of Assistive Pilot Interactions**|Unconfirmed|[2609.19447](http://arxiv.org/abs/2609.19447)|null|
 |**2026-09-16**|**Can Vision-Language Models Judge Olympic Diving? From Reasoning to Scores in Zero-Shot Action Quality Assessment**|Unconfirmed|[2609.19354](http://arxiv.org/abs/2609.19354)|**[link](https://github.com/hvelesaca/olympic)**|
 |**2026-09-16**|**PANORAMA: Panoptic Grounded Captioning via Mask Proposal Selection**|Unconfirmed|[2609.19143](http://arxiv.org/abs/2609.19143)|null|
 |**2026-09-16**|**In-Context Robot Learning with VLM Agents**|Unconfirmed|[2609.19138](http://arxiv.org/abs/2609.19138)|**[link](https://cheng-haha.github.io/GPT-Policy)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-15**|**What Do Hallucinations Reveal About Multimodal Reasoning? Diagnosing Visual Grounding Failures via Contrastive Decoding Probes**|Unconfirmed|[2609.16646](http://arxiv.org/abs/2609.16646)|**[link](https://github.com/zhaozhipeng1997/SAFE_public)**|
 |**2026-09-15**|**EgoPathBench: Evaluating Zero-Shot Egocentric Waypoint Decision-Making in Vision-Language Models**|Unconfirmed|[2609.16610](http://arxiv.org/abs/2609.16610)|null|
 |**2026-09-15**|**VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation**|Unconfirmed|[2609.16486](http://arxiv.org/abs/2609.16486)|**[link](https://github.com/quanweiliu/VPRef)**|
-|**2026-09-14**|**UDAV: Uncertainty-Driven Adaptive VLM Waypoint Planner**|Unconfirmed|[2609.16368](http://arxiv.org/abs/2609.16368)|null|
-|**2026-09-14**|**ProtoLIP: From Sentence-Level to Object-Level Evidence Disentanglement**|Unconfirmed|[2609.16284](http://arxiv.org/abs/2609.16284)|null|
-|**2026-09-14**|**Beyond Accuracy: Robustness, Cost, and Governance Trade-offs for Vision-Language Models in Templated Document Extraction**|Unconfirmed|[2609.15706](http://arxiv.org/abs/2609.15706)|null|
-|**2026-09-14**|**NoteVQA: Benchmarking VLMs on Real-Life Questions from Human Communities**|Unconfirmed|[2609.15695](http://arxiv.org/abs/2609.15695)|null|
-|**2026-09-14**|**Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models**|Unconfirmed|[2609.15671](http://arxiv.org/abs/2609.15671)|null|
-|**2026-09-14**|**From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning**|Unconfirmed|[2609.15649](http://arxiv.org/abs/2609.15649)|**[link](https://github.com/buptLwz/CLEAR)**|
-|**2026-09-14**|**Human-Grounded Calibration for Long-Text Image-Text Congruence in Vision-Language Models**|Unconfirmed|[2609.15640](http://arxiv.org/abs/2609.15640)|null|
-|**2026-09-14**|**ModaLens: Measuring Image Sensitivity in Report-Conditioned Medical VLMs**|Unconfirmed|[2609.15635](http://arxiv.org/abs/2609.15635)|**[link](https://github.com/criticaldata/MODALENS)**|
-|**2026-09-14**|**A Unified Vision-Language Model for PSMA PET/CT Report Generation, Visual Question Answering, and Lesion Segmentation**|Unconfirmed|[2609.15603](http://arxiv.org/abs/2609.15603)|null|
-|**2026-09-14**|**AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation**|Unconfirmed|[2609.15457](http://arxiv.org/abs/2609.15457)|null|
-|**2026-09-14**|**A Conservative OCR-Enabled Workflow for R214 Sodium Screening of South African Packaged Foods**|Unconfirmed|[2609.15427](http://arxiv.org/abs/2609.15427)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 21 / 130 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 21 / 130 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

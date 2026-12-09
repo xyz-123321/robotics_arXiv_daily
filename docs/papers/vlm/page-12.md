@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 12 / 130 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 12 / 130 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-26**|**Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks**|Unconfirmed|[2610.35244](http://arxiv.org/abs/2610.35244)|null|
+|**2026-10-26**|**Improving VLMs on Scientific Chart Analysis via Autonomous Evolution**|Unconfirmed|[2610.35077](http://arxiv.org/abs/2610.35077)|**[link](https://github.com/AbhinavDubey30/VLM-Autonomous-Evolution)**|
+|**2026-10-26**|**LOCUS: Locate Once, Check Until Settled. Draft-and-Verify Visual Grounding with a Box Head and Coordinate-Token Verification**|Unconfirmed|[2610.35053](http://arxiv.org/abs/2610.35053)|**[link](https://github.com/muhammad-talha-ad/LOCUS)**|
+|**2026-10-26**|**Reason or Recite: Complementary Specialists with an LLM Judge for Traffic Anomaly Reasoning**|Unconfirmed|[2610.34993](http://arxiv.org/abs/2610.34993)|null|
+|**2026-10-26**|**GUIFlow: Temporal Redundancy-Aware Incremental Inference for GUI Agents**|Unconfirmed|[2610.34959](http://arxiv.org/abs/2610.34959)|null|
+|**2026-10-26**|**PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds**|Unconfirmed|[2610.34921](http://arxiv.org/abs/2610.34921)|null|
+|**2026-10-26**|**LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation**|Unconfirmed|[2610.34901](http://arxiv.org/abs/2610.34901)|**[link](https://github.com/pavodi-NM/le-gda)**|
+|**2026-10-26**|**DecoyCount: Evaluating Visual-Reasoning Misalignment in Counting**|Unconfirmed|[2610.34855](http://arxiv.org/abs/2610.34855)|**[link](https://github.com/elorian-ai/DecoyCount)**|
+|**2026-10-26**|**Seeing Before Naming: Context-Grounded Learning of Novel Visual Concepts**|Unconfirmed|[2610.34846](http://arxiv.org/abs/2610.34846)|null|
+|**2026-10-26**|**Good Rankings, Poor Choices? Rethinking Language-Only Vision-Language Model Selection**|Unconfirmed|[2610.34685](http://arxiv.org/abs/2610.34685)|null|
+|**2026-10-26**|**Video World Models Need Predictable Latents**|Unconfirmed|[2610.34663](http://arxiv.org/abs/2610.34663)|**[link](https://github.com/mattia-scardecchia/predictable-latents)**|
 |**2026-10-26**|**StreamVibe: Proactive Video Agents for Evolving User Intent**|Unconfirmed|[2610.34662](http://arxiv.org/abs/2610.34662)|null|
 |**2026-10-25**|**Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks**|Unconfirmed|[2610.34609](http://arxiv.org/abs/2610.34609)|null|
 |**2026-10-23**|**MiD-VLM: Detecting and Grounding Global Semantic Misinformation in Image-Caption Pairs**|Unconfirmed|[2610.32967](http://arxiv.org/abs/2610.32967)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-22**|**Loop to Look Better: Learning Adaptive Depth for Question-Guided Perception in Vision-Language Models**|Unconfirmed|[2610.30824](http://arxiv.org/abs/2610.30824)|null|
 |**2026-10-22**|**VLTest: Finding Joint Image-Text Failures in Vision-Language Models**|Unconfirmed|[2610.30794](http://arxiv.org/abs/2610.30794)|null|
 |**2026-10-22**|**Where Did the Light Come From? Diagnosing Cast-Shadow Reasoning in VLMs and Borrowing the Missing Shadow Prior from Image Generation Models**|Unconfirmed|[2610.30740](http://arxiv.org/abs/2610.30740)|null|
-|**2026-10-22**|**Zero-Shot Domain Generalization via Domain Prompt Learning**|Unconfirmed|[2610.30680](http://arxiv.org/abs/2610.30680)|**[link](https://github.com/shiming-chen/DoP)**|
-|**2026-10-22**|**FedBST: Bilateral Self-Training for Unsupervised Federated Classification**|Unconfirmed|[2610.30634](http://arxiv.org/abs/2610.30634)|null|
-|**2026-10-21**|**Motion Retargeting with Spatiotemporal Preferences for Humanoid Loco-Manipulation**|Unconfirmed|[2610.30540](http://arxiv.org/abs/2610.30540)|null|
-|**2026-10-21**|**ViBMR: A Large-Scale Multi-Sequence Brain MRI Dataset and Comprehensive Evaluation for Vietnamese Radiology Report Generation**|Unconfirmed|[2610.29905](http://arxiv.org/abs/2610.29905)|null|
-|**2026-10-21**|**Compositionality with Primitives: A Unified View from Euclidean to Hyperbolic Vision-Language Models**|Unconfirmed|[2610.29811](http://arxiv.org/abs/2610.29811)|**[link](https://github.com/nis-research/Compositionality-with-Primitives)**|
-|**2026-10-21**|**OMAR: Open-World Multi-Attribute Reasoning for Scene-Conditioned Shelf Organization**|Unconfirmed|[2610.29761](http://arxiv.org/abs/2610.29761)|null|
-|**2026-10-21**|**Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos**|Unconfirmed|[2610.29716](http://arxiv.org/abs/2610.29716)|**[link](https://spatial-dex.github.io/)**|
-|**2026-10-21**|**Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control**|Unconfirmed|[2610.29329](http://arxiv.org/abs/2610.29329)|null|
-|**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|Unconfirmed|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
-|**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|Unconfirmed|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
-|**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|Unconfirmed|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 12 / 130 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 12 / 130 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

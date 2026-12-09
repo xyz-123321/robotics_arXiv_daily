@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-08 18:53（北京时间）。
+最近成功抓取：2026-12-09 19:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6484 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|Unconfirmed|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
+|**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|Unconfirmed|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
+|**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|Unconfirmed|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
+|**2026-08-25**|**When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs**|Unconfirmed|[2608.23978](http://arxiv.org/abs/2608.23978)|null|
+|**2026-08-25**|**RefineRank: Joint Box Refinement and Ranking for Surgical Spatio-Temporal Grounding**|Unconfirmed|[2608.23928](http://arxiv.org/abs/2608.23928)|**[link](https://github.com/linzhe001/RefineRank](https://github.com/linzhe001/RefineRank)**|
+|**2026-08-24**|**HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment**|Unconfirmed|[2608.23921](http://arxiv.org/abs/2608.23921)|**[link](https://github.com/baokou-fw2/HAP)**|
+|**2026-08-24**|**LG-GER: Language-Guided Group Emotion Recognition via Multimodal Evidence Distillation**|Unconfirmed|[2608.23880](http://arxiv.org/abs/2608.23880)|null|
+|**2026-08-24**|**Gen2Physics: Grounding Generated 3D Meshes in Physics via Multi-View Material Decomposition**|Unconfirmed|[2608.23869](http://arxiv.org/abs/2608.23869)|null|
+|**2026-08-24**|**LUX: A Lesion-Aware Graph-Conditioned Visual - Language Architecture for Explainable Endoscopic Captioning**|Unconfirmed|[2608.23853](http://arxiv.org/abs/2608.23853)|null|
+|**2026-08-24**|**EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings**|Unconfirmed|[2608.23563](http://arxiv.org/abs/2608.23563)|null|
+|**2026-08-24**|**Investigating Relational Reasoning in VLMs**|Unconfirmed|[2608.23518](http://arxiv.org/abs/2608.23518)|null|
 |**2026-08-24**|**Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search**|Unconfirmed|[2608.23503](http://arxiv.org/abs/2608.23503)|null|
 |**2026-08-24**|**What's the Catch? Evaluating Temporal Consistency in Vision-Language Models**|Unconfirmed|[2608.23474](http://arxiv.org/abs/2608.23474)|null|
 |**2026-08-24**|**OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation**|Unconfirmed|[2608.23354](http://arxiv.org/abs/2608.23354)|**[link](https://github.com/avanalperen/OptiSight-Python-Multimodal-CoT-for-Visual-Reasoning)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-20**|**From Street View Imagery to Street Quality Indicators: Vision Language Inference for the Suburban 15-minute City**|Unconfirmed|[2608.20026](http://arxiv.org/abs/2608.20026)|null|
 |**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
 |**2026-08-20**|**DIFFCZSL: Compositional Zero-Shot Learning Regularized by Diffusion Representations**|Unconfirmed|[2608.19871](http://arxiv.org/abs/2608.19871)|null|
-|**2026-08-20**|**Towards Clinically Faithful Medical Image Captioning via Enhanced Vision-Language Alignment**|Unconfirmed|[2608.19825](http://arxiv.org/abs/2608.19825)|null|
-|**2026-08-20**|**Answer-Level Trust Selection for Physical Vision-Language Reasoning**|Unconfirmed|[2608.19807](http://arxiv.org/abs/2608.19807)|null|
-|**2026-08-20**|**A Fully Automated, Deployment-Aware Testing Pipeline for IoT-Based Automotive Applications**|Unconfirmed|[2608.19752](http://arxiv.org/abs/2608.19752)|null|
-|**2026-08-20**|**TempJail: Temporal Jailbreak Attack against Large Vision-Language Models via Subtitle Scheduling**|Unconfirmed|[2608.19737](http://arxiv.org/abs/2608.19737)|null|
-|**2026-08-20**|**SafeBranch: Branch-Pair Safety Alignment for Embodied Agents**|Unconfirmed|[2608.19729](http://arxiv.org/abs/2608.19729)|**[link](https://github.com/98hyunse/SafeBranch)**|
-|**2026-08-20**|**World-Model-Grounded LLM Planning for AUV and ASV Navigation Near Offshore Wind Farms**|Unconfirmed|[2608.19661](http://arxiv.org/abs/2608.19661)|null|
-|**2026-08-20**|**What Matters for Latent Actions in Robot Learning**|Unconfirmed|[2608.19613](http://arxiv.org/abs/2608.19613)|**[link](https://carldegio.github.io/latent_action.github.io)**|
-|**2026-08-20**|**Where Grounding Accuracy Lives on the IoU Curve: Label-Free Inference-Time Boundary Refinement**|Unconfirmed|[2608.19553](http://arxiv.org/abs/2608.19553)|null|
-|**2026-08-19**|**CAViAR: A Causal Video Dataset for Fine-Grained Accident Reasoning in Real-World Scenarios**|Unconfirmed|[2608.19380](http://arxiv.org/abs/2608.19380)|**[link](https://github.com/nec-labs-ma/CAViAR)**|
-|**2026-08-19**|**Does Marginal Coverage Guarantee Class-Conditional Safety for Zero-Shot VLMs Under Shift?**|Unconfirmed|[2608.19376](http://arxiv.org/abs/2608.19376)|null|
-|**2026-08-19**|**ReWEIGH the Evidence: Calibrating Token-Level Ordinal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models**|Unconfirmed|[2608.19075](http://arxiv.org/abs/2608.19075)|null|
 
 </div>
 
-<p class="page-summary">共 6484 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6495 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
