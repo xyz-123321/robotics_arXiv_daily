@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 81 / 130 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 81 / 131 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-82.html">82</a>
 <a href="./page-83.html">83</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-82.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-04**|**Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization**|Unconfirmed|[2601.01483](http://arxiv.org/abs/2601.01483)|null|
+|**2026-01-04**|**AirSpatialBot: A Spatially-Aware Aerial Agent for Fine-Grained Vehicle Attribute Recognization and Retrieval**|Unconfirmed|[2601.01416](http://arxiv.org/abs/2601.01416)|**[link](https://github.com/VisionXLab/AirSpatialBot)**|
+|**2026-01-04**|**LinMU: Multimodal Understanding Made Linear**|Unconfirmed|[2601.01322](http://arxiv.org/abs/2601.01322)|null|
+|**2026-01-03**|**SPoRC-VIST: A Benchmark for Evaluating Generative Natural Narrative in Vision-Language Models**|Unconfirmed|[2601.01062](http://arxiv.org/abs/2601.01062)|null|
+|**2026-01-03**|**ITSELF: Attention Guided Fine-Grained Alignment for Vision-Language Retrieval**|Unconfirmed|[2601.01024](http://arxiv.org/abs/2601.01024)|null|
+|**2026-01-02**|**Investigating the Viability of Employing Multi-modal Large Language Models in the Context of Audio Deepfake Detection**|Unconfirmed|[2601.00777](http://arxiv.org/abs/2601.00777)|null|
+|**2026-01-02**|**Detecting Performance Degradation under Data Shift in Pathology Vision-Language Model**|Unconfirmed|[2601.00716](http://arxiv.org/abs/2601.00716)|null|
+|**2026-01-02**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|Unconfirmed|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
+|**2026-01-02**|**CRoPS: A Training-Free Hallucination Mitigation Framework for Vision-Language Models**|Unconfirmed|[2601.00659](http://arxiv.org/abs/2601.00659)|null|
+|**2026-01-02**|**DA-DPO: Cost-efficient Difficulty-aware Preference Optimization for Reducing MLLM Hallucinations**|Unconfirmed|[2601.00623](http://arxiv.org/abs/2601.00623)|null|
+|**2026-01-01**|**CPPO: Contrastive Perception for Vision Language Policy Optimization**|Unconfirmed|[2601.00501](http://arxiv.org/abs/2601.00501)|null|
+|**2026-01-01**|**Vision-Language Reasoning for Geolocalization: A Reinforcement Learning Approach**|Unconfirmed|[2601.00388](http://arxiv.org/abs/2601.00388)|**[link](https://github.com/aialt/geo-r)**|
+|**2026-01-01**|**FaithSCAN: Model-Driven Single-Pass Hallucination Detection for Faithful Visual Question Answering**|Unconfirmed|[2601.00269](http://arxiv.org/abs/2601.00269)|null|
+|**2026-01-01**|**TotalFM: An Organ-Separated Framework for 3D-CT Vision Foundation Models**|Unconfirmed|[2601.00260](http://arxiv.org/abs/2601.00260)|**[link](https://github.com/jichi-labo/TotalFM)**|
+|**2026-01-01**|**Focal-RegionFace: Generating Fine-Grained Multi-attribute Descriptions for Arbitrarily Selected Face Focal Regions**|Unconfirmed|[2601.00156](http://arxiv.org/abs/2601.00156)|null|
+|**2026-01-01**|**FCMBench: A Comprehensive Financial Credit Multimodal Benchmark for Real-world Applications**|Unconfirmed|[2601.00150](http://arxiv.org/abs/2601.00150)|null|
 |**2025-12-31**|**Explicit Abstention Knobs for Predictable Reliability in Video Question Answering**|Unconfirmed|[2601.00138](http://arxiv.org/abs/2601.00138)|null|
 |**2025-12-31**|**DarkEQA: Benchmarking Vision-Language Models for Embodied Question Answering in Low-Light Indoor Environments**|Unconfirmed|[2512.24985](http://arxiv.org/abs/2512.24985)|null|
 |**2025-12-31**|**CPJ: Explainable Agricultural Pest Diagnosis via Caption-Prompt-Judge with LLM-Judged Refinement**|Unconfirmed|[2512.24947](http://arxiv.org/abs/2512.24947)|**[link](https://github.com/CPJ-Agricultural/CPJ-Agricultural-Diagnosis)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-26**|**See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning**|Unconfirmed|[2512.22120](http://arxiv.org/abs/2512.22120)|null|
 |**2025-12-26**|**Look Closer! An Adversarial Parametric Editing Framework for Hallucination Mitigation in VLMs**|Unconfirmed|[2512.21999](http://arxiv.org/abs/2512.21999)|**[link](https://github.com/hujiayu1223/ALEAHallu)**|
 |**2025-12-26**|**LVLM-Aided Alignment of Task-Specific Vision Models**|Unconfirmed|[2512.21985](http://arxiv.org/abs/2512.21985)|null|
-|**2025-12-26**|**Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?**|Unconfirmed|[2512.21871](http://arxiv.org/abs/2512.21871)|null|
-|**2025-12-26**|**Frozen LVLMs for Micro-Video Recommendation: A Systematic Study of Feature Extraction and Fusion**|Unconfirmed|[2512.21863](http://arxiv.org/abs/2512.21863)|null|
-|**2025-12-26**|**Training-free Conditional Image Embedding Framework Leveraging Large Vision Language Models**|Unconfirmed|[2512.21860](http://arxiv.org/abs/2512.21860)|null|
-|**2025-12-26**|**Few Tokens Matter: Entropy Guided Attacks on Vision-Language Models**|Unconfirmed|[2512.21815](http://arxiv.org/abs/2512.21815)|null|
-|**2025-12-25**|**Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models**|Unconfirmed|[2512.21778](http://arxiv.org/abs/2512.21778)|null|
-|**2025-12-25**|**MAction-SocialNav: Multi-Action Socially Compliant Navigation via Reasoning-enhanced Prompt Tuning**|Unconfirmed|[2512.21722](http://arxiv.org/abs/2512.21722)|null|
-|**2025-12-25**|**Towards Responsible and Explainable AI Agents with Consensus-Driven Reasoning**|Unconfirmed|[2512.21699](http://arxiv.org/abs/2512.21699)|null|
-|**2025-12-25**|**SlideChain: Semantic Provenance for Lecture Understanding via Blockchain Registration**|Unconfirmed|[2512.21684](http://arxiv.org/abs/2512.21684)|null|
-|**2025-12-25**|**The Deepfake Detective: Interpreting Neural Forensics Through Sparse Features and Manifolds**|Unconfirmed|[2512.21670](http://arxiv.org/abs/2512.21670)|null|
-|**2025-12-25**|**Training-Free Disentangled Text-Guided Image Editing via Sparse Latent Constraints**|Unconfirmed|[2512.21637](http://arxiv.org/abs/2512.21637)|null|
-|**2025-12-25**|**A Medical Multimodal Diagnostic Framework Integrating Vision-Language Models and Logic Tree Reasoning**|Unconfirmed|[2512.21583](http://arxiv.org/abs/2512.21583)|null|
-|**2025-12-25**|**Towards Long-window Anchoring in Vision-Language Model Distillation**|Unconfirmed|[2512.21576](http://arxiv.org/abs/2512.21576)|null|
-|**2025-12-25**|**Toward Intelligent Scene Augmentation for Context-Aware Object Placement and Sponsor-Logo Integration**|Unconfirmed|[2512.21560](http://arxiv.org/abs/2512.21560)|null|
-|**2025-12-25**|**Hierarchy-Aware Fine-Tuning of Vision-Language Models**|Unconfirmed|[2512.21529](http://arxiv.org/abs/2512.21529)|null|
-|**2025-12-25**|**Fixed-Budget Parameter-Efficient Training with Frozen Encoders Improves Multimodal Chest X-Ray Classification**|Unconfirmed|[2512.21508](http://arxiv.org/abs/2512.21508)|null|
-|**2025-12-25**|**RLLaVA: An RL-central Framework for Language and Vision Assistants**|Unconfirmed|[2512.21450](http://arxiv.org/abs/2512.21450)|**[link](https://github.com/TinyLoopX/RLLaVA)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 81 / 130 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 81 / 131 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-82.html">82</a>
 <a href="./page-83.html">83</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-82.html" rel="next">下一页</a>
 </nav>
 

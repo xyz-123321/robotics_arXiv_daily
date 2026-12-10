@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 29 / 130 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-18**|**SemComp-Bench: Benchmarking Semantic Task Completion in Video Generation**|Unconfirmed|[2608.17426](http://arxiv.org/abs/2608.17426)|null|
+|**2026-08-18**|**MoE-ViE: Mixture of Experts Vision Encoder for Efficient Image and Video Understanding**|Unconfirmed|[2608.17402](http://arxiv.org/abs/2608.17402)|**[link](https://github.com/facebookresearch/moe_vie)**|
+|**2026-08-18**|**Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**|Unconfirmed|[2608.17306](http://arxiv.org/abs/2608.17306)|**[link](https://github.com/cheny02/ADAPT-ACMMM2026)**|
+|**2026-08-18**|**Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL**|Unconfirmed|[2608.17253](http://arxiv.org/abs/2608.17253)|**[link](https://github.com/DrStranded/Co-RL)**|
+|**2026-08-17**|**Which Source Wins? Task-Dependent Reliance in Vision-Language Models**|Unconfirmed|[2608.17205](http://arxiv.org/abs/2608.17205)|**[link](https://github.com/Ro-netizen004/multimodal-arbitration-artifact)**|
+|**2026-08-17**|**Expressivity In Multimodal Contrastive Learning**|Unconfirmed|[2608.17203](http://arxiv.org/abs/2608.17203)|null|
+|**2026-08-17**|**PDDL-ART: Autonomous Symbolic Abstraction From Demonstration For Long-Horizon Robotic Manipulation Using Vision-Language Models**|Unconfirmed|[2608.17146](http://arxiv.org/abs/2608.17146)|null|
+|**2026-08-17**|**PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents**|Unconfirmed|[2608.17129](http://arxiv.org/abs/2608.17129)|**[link](https://github.com/vineet2104/MG-VQA)**|
+|**2026-08-17**|**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**|Unconfirmed|[2608.16978](http://arxiv.org/abs/2608.16978)|null|
+|**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|Unconfirmed|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
+|**2026-08-17**|**Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models**|Unconfirmed|[2608.16805](http://arxiv.org/abs/2608.16805)|null|
+|**2026-08-17**|**Neurosymbolic Embodied Agents**|Unconfirmed|[2608.16794](http://arxiv.org/abs/2608.16794)|null|
+|**2026-08-17**|**TransAnyText: Translating Arbitrary Text in E-commerce Images via Structured Visual Generation**|Unconfirmed|[2608.16284](http://arxiv.org/abs/2608.16284)|null|
+|**2026-08-17**|**Seeing Before Answering: Training-Free Visual Layer Profiling for Vision-Language Models**|Unconfirmed|[2608.16263](http://arxiv.org/abs/2608.16263)|null|
+|**2026-08-17**|**AdaSprite: Resource-efficient Online Co-Adaptation for V2I Systems Under Large-scale Data Drifts**|Unconfirmed|[2608.16188](http://arxiv.org/abs/2608.16188)|null|
+|**2026-08-17**|**SafeGesture: Evaluating Fine-Grained Hand Gesture Understanding in Vision-Language Models through Scenario-Conditioned Safety Interpretation**|Unconfirmed|[2608.16081](http://arxiv.org/abs/2608.16081)|**[link](https://github.com/The-Responsible-AI-Initiative/SafeGesture)**|
 |**2026-08-16**|**SEER: Long-Context Reasoning via Selective Visual-Text Compression**|Unconfirmed|[2608.15962](http://arxiv.org/abs/2608.15962)|**[link](https://github.com/jiaweixu98/SEER)**|
 |**2026-08-16**|**Conjunctive Poisoning in AI Supply-Chain Applications**|Unconfirmed|[2608.15913](http://arxiv.org/abs/2608.15913)|**[link](https://github.com/N-H-Arif/llm_temp)**|
 |**2026-08-16**|**ConceptFormer: Learning Adaptive Latent Concepts for Query-Document Alignment in Visual Document Retrieval**|Unconfirmed|[2608.15698](http://arxiv.org/abs/2608.15698)|**[link](https://github.com/Neuir/ConceptFormer)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-13**|**TRAPSBench: Vision-Language Models Encode but Fail to Express Epistemic Restraint**|Unconfirmed|[2608.13167](http://arxiv.org/abs/2608.13167)|null|
 |**2026-08-13**|**QuISE: Defense against Typographic Attacks on VLMs via Query-Irrelevant Semantic Editing**|Unconfirmed|[2608.13119](http://arxiv.org/abs/2608.13119)|null|
 |**2026-08-13**|**Polish Medical Visual Question Answering: Vision-Language Models Underutilize Visual Evidence**|Unconfirmed|[2608.12928](http://arxiv.org/abs/2608.12928)|null|
-|**2026-08-13**|**NaviDC-OCR: Navigating Document Parsing Across Digital and Camera-Captured Documents**|Unconfirmed|[2608.12898](http://arxiv.org/abs/2608.12898)|null|
-|**2026-08-13**|**The Role of Natural Language Understanding in Multimodal Video-Based Dengue Diagnosis**|Unconfirmed|[2608.12677](http://arxiv.org/abs/2608.12677)|null|
-|**2026-08-12**|**StrAD: A Streaming Method and Benchmark for Audio Description Generation for Long-form Videos**|Unconfirmed|[2608.12549](http://arxiv.org/abs/2608.12549)|null|
-|**2026-08-12**|**MASCOT: Model-Aware Submodular Coverage for Composite-Attribute Text-to-Image Retrieval**|Unconfirmed|[2608.12532](http://arxiv.org/abs/2608.12532)|null|
-|**2026-08-12**|**Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?**|Unconfirmed|[2608.12515](http://arxiv.org/abs/2608.12515)|null|
-|**2026-08-12**|**SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward**|Unconfirmed|[2608.12220](http://arxiv.org/abs/2608.12220)|null|
-|**2026-08-12**|**Look What the Probes Dragged In! Real-World Chest X-ray Shortcuts in MedCLIP**|Unconfirmed|[2608.12086](http://arxiv.org/abs/2608.12086)|**[link](https://github.com/nikodice4/MedCLIP_shortcuts)**|
-|**2026-08-12**|**Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models**|Unconfirmed|[2608.11907](http://arxiv.org/abs/2608.11907)|null|
-|**2026-08-12**|**LookBack: Where and How to Score LVLM Responses via Visual Reference Usage**|Unconfirmed|[2608.11847](http://arxiv.org/abs/2608.11847)|**[link](https://github.com/bscho333/LookBack)**|
-|**2026-08-12**|**How China-Origin Vision-Language Models Move from Refusal to Reframing in State Alignment**|Unconfirmed|[2608.11816](http://arxiv.org/abs/2608.11816)|null|
-|**2026-08-12**|**HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting**|Unconfirmed|[2608.11692](http://arxiv.org/abs/2608.11692)|null|
-|**2026-08-12**|**Learning from Multimodal Pseudo-Labels for Robust Open-Vocabulary Instance and Panoptic Segmentation**|Unconfirmed|[2608.11681](http://arxiv.org/abs/2608.11681)|null|
-|**2026-08-12**|**Low-Interaction-Rank Learning: Unifying Multiplicative Dual-Encoder Heads**|Unconfirmed|[2608.11661](http://arxiv.org/abs/2608.11661)|**[link](https://github.com/RS2002/Mul-Net)**|
-|**2026-08-12**|**CoAdapt-GUI: Joint Workflow Context and Policy Adaptation for Unseen GUI Applications**|Unconfirmed|[2608.11588](http://arxiv.org/abs/2608.11588)|null|
-|**2026-08-12**|**CT- $Δ$ Bench: A Benchmark for Longitudinal 3D Medical Imaging Difference Reporting with Vision-Language Models**|Unconfirmed|[2608.11534](http://arxiv.org/abs/2608.11534)|null|
-|**2026-08-11**|**Test-Time Hallucination Control in Large Vision-Language Models**|Unconfirmed|[2608.11474](http://arxiv.org/abs/2608.11474)|**[link](https://github.com/Mehran-TAM/TTH)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 29 / 130 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 29 / 131 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 

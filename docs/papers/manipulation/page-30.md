@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 30 / 87 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 30 / 87 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-18**|**User-Driven Learning from Demonstration: A Trajectory and Impedance Learning Method**|Unconfirmed|[2607.16998](http://arxiv.org/abs/2607.16998)|null|
+|**2026-07-18**|**Scene-SAM3D: Multi-View Scene Asset Generation Without Fine-Tuning**|Unconfirmed|[2607.16805](http://arxiv.org/abs/2607.16805)|**[link](https://github.com/xibi777/Scene-SAM3D)**|
+|**2026-07-17**|**Foresight Residual RL for Long-Horizon Robot Manipulation with Vision-Language-Action Models**|Unconfirmed|[2607.16506](http://arxiv.org/abs/2607.16506)|**[link](https://jaysparrow.github.io/foresight-residual-rl)**|
+|**2026-07-17**|**When to Plan: Learning to Select Between Reactive Control and Deliberative Planning**|Unconfirmed|[2607.16421](http://arxiv.org/abs/2607.16421)|null|
+|**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|Unconfirmed|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
+|**2026-07-17**|**Dynamic Constraint Reconstruction Based Control Barrier Functions for Safety-Critical Control of High-Dimensional Manipulators**|Unconfirmed|[2607.15961](http://arxiv.org/abs/2607.15961)|null|
+|**2026-07-17**|**Exo2EgoPose: Leveraging Exocentric Demonstrations for Vision-Language guided Egocentric 3D Hand Pose Forecasting**|Unconfirmed|[2607.15890](http://arxiv.org/abs/2607.15890)|null|
+|**2026-07-17**|**Dynamics-Aware Meta-Imitation for Generalization to Unseen Robotic Manipulation**|Unconfirmed|[2607.15880](http://arxiv.org/abs/2607.15880)|null|
+|**2026-07-17**|**A Task-Space Receding Horizon Controller for Fast Collision Avoidance**|Unconfirmed|[2607.15733](http://arxiv.org/abs/2607.15733)|null|
+|**2026-07-17**|**AC-VLA: Robust Out-of-Distribution Action Execution via Compositional Learning**|Unconfirmed|[2607.15714](http://arxiv.org/abs/2607.15714)|null|
+|**2026-07-17**|**IMBench: A Benchmark for Intuitive Robotic Manipulation**|Unconfirmed|[2607.15641](http://arxiv.org/abs/2607.15641)|**[link](https://imbench.org/)**|
+|**2026-07-16**|**Risk-Aware Preference Learning for Stochastic Outcomes**|Unconfirmed|[2607.15483](http://arxiv.org/abs/2607.15483)|null|
+|**2026-07-16**|**NeuroCommitSSM: Decision-Centric Shared Autonomy for Safe Assistive Manipulation via EEG-EMG-ET Commit Readiness**|Unconfirmed|[2607.15395](http://arxiv.org/abs/2607.15395)|null|
+|**2026-07-16**|**RoboTTT: Context Scaling for Robot Policies**|Unconfirmed|[2607.15275](http://arxiv.org/abs/2607.15275)|**[link](http://research.nvidia.com/labs/gear/robottt/)**|
+|**2026-07-16**|**DriftWorld: Fast World Modeling through Drifting**|Unconfirmed|[2607.15065](http://arxiv.org/abs/2607.15065)|**[link](https://susie-lu.github.io/driftworld/)**|
+|**2026-07-16**|**Towards Human-like Physical Intelligence: LifelongVision-Language-Action Learning for Robotic Manipulation**|Unconfirmed|[2607.14852](http://arxiv.org/abs/2607.14852)|null|
+|**2026-07-16**|**Lights, Camera, Malfunction: When Illumination Robustness Leaves VLA Models Blind to Color**|Unconfirmed|[2607.14698](http://arxiv.org/abs/2607.14698)|null|
+|**2026-07-16**|**Representation-Aligned Tactile Grounding for Contact-Rich Robotic Manipulation**|Unconfirmed|[2607.14609](http://arxiv.org/abs/2607.14609)|null|
 |**2026-07-16**|**Active Real-World Factor-Based Evaluation for Generalist Robot Policies**|Unconfirmed|[2607.14439](http://arxiv.org/abs/2607.14439)|null|
 |**2026-07-15**|**ConFlow: Constraints-Guided Learning with Flow Matching for Motion Generation**|Unconfirmed|[2607.14424](http://arxiv.org/abs/2607.14424)|null|
 |**2026-07-15**|**An offline approach to fNIRS-guided reinforcement learning for robot behavior**|Unconfirmed|[2607.14393](http://arxiv.org/abs/2607.14393)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-12**|**A Single Diffusion-Policy Controller for Multi-Task Block Pushing with Zero-Shot Sim-to-Real Transfer**|Unconfirmed|[2607.10892](http://arxiv.org/abs/2607.10892)|null|
 |**2026-07-12**|**Action Map Policy: Learning 3D Closed-loop Manipulation via Pixel Classification**|Unconfirmed|[2607.10706](http://arxiv.org/abs/2607.10706)|**[link](https://haojhuang.github.io/amp_page/)**|
 |**2026-07-12**|**Dual-Process Atomic Skill Learning: Decoupling Semantic Reasoning and Real-Time Control**|Unconfirmed|[2607.10625](http://arxiv.org/abs/2607.10625)|**[link](https://github.com/Hatakekaka/DASL)**|
-|**2026-07-11**|**SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation**|Unconfirmed|[2607.10504](http://arxiv.org/abs/2607.10504)|**[link](https://github.com/tanvirnwu/SUREFlow)**|
-|**2026-07-11**|**VINE: Taming Generative Control Policies for Reinforcement Learning**|Unconfirmed|[2607.10369](http://arxiv.org/abs/2607.10369)|null|
-|**2026-07-11**|**Source-Lifted Flow Matching for Intervenable Multimodal Imitation**|Unconfirmed|[2607.10206](http://arxiv.org/abs/2607.10206)|null|
-|**2026-07-11**|**On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation**|Unconfirmed|[2607.10172](http://arxiv.org/abs/2607.10172)|null|
-|**2026-07-11**|**TAC-LOCO: Unified Whole-Body Control for Quadrupedal TACtile-Informed LOCO-Manipulation**|Unconfirmed|[2607.10132](http://arxiv.org/abs/2607.10132)|null|
-|**2026-07-10**|**Robo-ValueRL: Reliable Value Estimation for Offline-to-Online Reinforcement Learning**|Unconfirmed|[2607.09866](http://arxiv.org/abs/2607.09866)|**[link](https://gewu-lab.github.io/Robo-ValueRL/)**|
-|**2026-07-10**|**B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations**|Unconfirmed|[2607.09648](http://arxiv.org/abs/2607.09648)|null|
-|**2026-07-10**|**One-Shot Multimodal Learning from Demonstration with Force-Constrained Elastic Maps**|Unconfirmed|[2607.09515](http://arxiv.org/abs/2607.09515)|null|
-|**2026-07-10**|**PhysV2A: Reachability-Gated and Semantic-Mask-Constrained Feasibility Completion for Video-to-Robot Manipulation**|Unconfirmed|[2607.09365](http://arxiv.org/abs/2607.09365)|null|
-|**2026-07-10**|**Risk-Aware General-Utility Markov Decision Processes**|Unconfirmed|[2607.09298](http://arxiv.org/abs/2607.09298)|null|
-|**2026-07-10**|**GenVid2Robot: From Video Generation to Robot Manipulation via Rigid-Geometric Consistency**|Unconfirmed|[2607.09191](http://arxiv.org/abs/2607.09191)|null|
-|**2026-07-09**|**SplatCtrl: Perception-Action Coupling via Gaussian Scene Representations and Reactive Robot Control**|Unconfirmed|[2607.08948](http://arxiv.org/abs/2607.08948)|null|
-|**2026-07-09**|**Do Egocentric Video-Language Models Capture Both Hand- and Object-Centric Cues?**|Unconfirmed|[2607.08514](http://arxiv.org/abs/2607.08514)|null|
-|**2026-07-08**|**EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Human Data**|Unconfirmed|[2607.08436](http://arxiv.org/abs/2607.08436)|null|
-|**2026-07-09**|**SkillPlug: Unsupervised Skill Mining for Few-Shot Adaptation in Robotic Manipulation**|Unconfirmed|[2607.08354](http://arxiv.org/abs/2607.08354)|null|
-|**2026-07-09**|**AnyDexRT: Calibration-Free Dexterous Hand Retargeting with Few-Shot Human Guidance**|Unconfirmed|[2607.08341](http://arxiv.org/abs/2607.08341)|null|
-|**2026-07-08**|**Feedback Manipulation Regularization: Enabling Offline Agent Alignment for Imitation Learning**|Unconfirmed|[2607.07859](http://arxiv.org/abs/2607.07859)|null|
-|**2026-07-08**|**Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2607.07608](http://arxiv.org/abs/2607.07608)|**[link](https://github.com/quhongyu/LaMem-VLA)**|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 30 / 87 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 30 / 87 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 32 / 87 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 32 / 87 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-05**|**XS-VLA: Coupling Coarse-grained Spatial Distillation with Latent Flow Matching for Lightweight Robotic Control**|Unconfirmed|[2607.04171](http://arxiv.org/abs/2607.04171)|**[link](https://999tom.github.io/xs-vla/)**|
+|**2026-07-05**|**ACE: Agentic Control for Embodied Manipulation via Zero-shot Workflow Reasoning**|Unconfirmed|[2607.04162](http://arxiv.org/abs/2607.04162)|null|
+|**2026-07-04**|**Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control**|Unconfirmed|[2607.03964](http://arxiv.org/abs/2607.03964)|null|
+|**2026-07-04**|**WSA $_1$ : a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control**|Unconfirmed|[2607.03941](http://arxiv.org/abs/2607.03941)|null|
+|**2026-07-04**|**Occluding the Solution Space: Planner-Agnostic Adversarial Attacks on Tolerance-Aware Manipulation**|Unconfirmed|[2607.03758](http://arxiv.org/abs/2607.03758)|null|
+|**2026-07-04**|**CoRE-VLA: Towards Scalable and Robust Vision-Language-Action Modeling via Conditional Routing of Experts**|Unconfirmed|[2607.03693](http://arxiv.org/abs/2607.03693)|null|
+|**2026-07-03**|**ROBOCYCLE: Autonomous Dual-Arm Robotic Manipulation and Coordination for Recycling Applications**|Unconfirmed|[2607.03616](http://arxiv.org/abs/2607.03616)|null|
+|**2026-07-03**|**Cross-Embodiment Robot Manipulation via a Unified Hand Action Space**|Unconfirmed|[2607.03570](http://arxiv.org/abs/2607.03570)|null|
+|**2026-07-03**|**WorldBagel: Uncovering the Power of Unified Multimodal Models for Vision-Language-Action-World Modeling**|Unconfirmed|[2607.03461](http://arxiv.org/abs/2607.03461)|null|
+|**2026-07-03**|**HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control**|Unconfirmed|[2607.03449](http://arxiv.org/abs/2607.03449)|null|
+|**2026-07-03**|**Beyond Point-Attached Semantics: Object-Centric Semantic Fields for Generalizable Manipulation**|Unconfirmed|[2607.03163](http://arxiv.org/abs/2607.03163)|null|
+|**2026-07-03**|**Differential Amplifier-Inspired AmpAttention for Multi-View Robotic Manipulation**|Unconfirmed|[2607.02845](http://arxiv.org/abs/2607.02845)|null|
+|**2026-07-02**|**WorldSample: Closed-loop Real-robot RL with World Modelling**|Unconfirmed|[2607.02431](http://arxiv.org/abs/2607.02431)|null|
+|**2026-07-02**|**The Moving Eye: Enhancing VLA Spatial Generalization via Hybrid Dynamic Data Collection**|Unconfirmed|[2607.02322](http://arxiv.org/abs/2607.02322)|null|
+|**2026-07-02**|**Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning**|Unconfirmed|[2607.02205](http://arxiv.org/abs/2607.02205)|null|
+|**2026-07-02**|**Influence of Radial Basis Activation Functions on Intelligent Controller for Robotic Manipulators**|Unconfirmed|[2607.02167](http://arxiv.org/abs/2607.02167)|**[link](https://eurodiname.sciencesconf.org/))**|
+|**2026-07-02**|**ComplexMimic: Human-Scene Interaction Imitation in Complex 3D Environments**|Unconfirmed|[2607.02034](http://arxiv.org/abs/2607.02034)|null|
+|**2026-07-02**|**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**|Unconfirmed|[2607.01804](http://arxiv.org/abs/2607.01804)|null|
 |**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Unconfirmed|[2607.01721](http://arxiv.org/abs/2607.01721)|null|
 |**2026-07-02**|**Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations**|Unconfirmed|[2607.01684](http://arxiv.org/abs/2607.01684)|**[link](https://tacimag.github.io/)**|
 |**2026-07-02**|**One Demonstration Is Enough for Real-World Robotic Reinforcement Learning**|Unconfirmed|[2607.01651](http://arxiv.org/abs/2607.01651)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-29**|**Multisensory Continual Learning: Adapting Pretrained Visuomotor Policies to Force**|Unconfirmed|[2606.30988](http://arxiv.org/abs/2606.30988)|null|
 |**2026-06-29**|**Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback**|Unconfirmed|[2606.30923](http://arxiv.org/abs/2606.30923)|null|
 |**2026-06-29**|**The Quadruped Soft Tail: Compliant Grasping and Swabbing for Contamination Surveys in Harsh Environments**|Unconfirmed|[2606.30900](http://arxiv.org/abs/2606.30900)|null|
-|**2026-06-29**|**From Grasps to Dexterity: Large-Scale Grasp Pretraining for Dexterous Manipulation**|Unconfirmed|[2606.30749](http://arxiv.org/abs/2606.30749)|**[link](https://yingyuan0414.github.io/grasp2dexterity/)**|
-|**2026-06-29**|**When Does Online Imitation Learning Help in LLM Post-Training? The Role of (Non-)Realizability Beyond Horizon**|Unconfirmed|[2606.30445](http://arxiv.org/abs/2606.30445)|null|
-|**2026-06-29**|**Toward an Energy-Optimized Operation of Data Centers Located in Wind Farms Using Reinforcement Learning**|Unconfirmed|[2606.30316](http://arxiv.org/abs/2606.30316)|null|
-|**2026-06-29**|**X-Morph: Human Motion Priors for Scalable Robot Learning Across Morphologies**|Unconfirmed|[2606.30290](http://arxiv.org/abs/2606.30290)|null|
-|**2026-06-29**|**ConCent: Contact-Centric Real-to-Sim-to-Real Learning from One Demonstration**|Unconfirmed|[2606.30268](http://arxiv.org/abs/2606.30268)|null|
-|**2026-06-29**|**SIR: Structured Image Representations for Explainable Robot Learning**|Unconfirmed|[2606.30101](http://arxiv.org/abs/2606.30101)|**[link](https://github.com/intuitive-robots/SIR_Model)**|
-|**2026-06-29**|**OpenSPM: An Environment-Transferable Robotic Key Spatial Pose Memory and Closed-Loop High-Frequency Flow-Matching Action Generation Model**|Unconfirmed|[2606.29936](http://arxiv.org/abs/2606.29936)|null|
-|**2026-06-29**|**Critical Interval MSE: Toward Reliable Offline Validation for Robot Manipulation Policies**|Unconfirmed|[2606.29898](http://arxiv.org/abs/2606.29898)|null|
-|**2026-06-29**|**Trust Your Instincts: Confidence-Driven Test-Time RL for Vision-Language-Action Models**|Unconfirmed|[2606.29892](http://arxiv.org/abs/2606.29892)|null|
-|**2026-06-29**|**AI Training Manager: Bounded Closed-Loop Control of Adaptive Training Recipes**|Unconfirmed|[2606.29871](http://arxiv.org/abs/2606.29871)|null|
-|**2026-06-29**|**STEAM: Self-Supervised Temporal Ensemble Advantage Modeling for Real-World Robot Learning**|Unconfirmed|[2606.29834](http://arxiv.org/abs/2606.29834)|null|
-|**2026-06-28**|**CORE: Common Outcome Regularities from Action-Free Visual Demonstrations for Robot Manipulation**|Unconfirmed|[2606.29517](http://arxiv.org/abs/2606.29517)|null|
-|**2026-06-28**|**Learning Transferable Dynamics Priors from Action to World Modeling**|Unconfirmed|[2606.29501](http://arxiv.org/abs/2606.29501)|null|
-|**2026-06-28**|**Event-VLA: Action-Conditioned Event Fusion for Robust Vision-Language-Action Model**|Unconfirmed|[2606.29384](http://arxiv.org/abs/2606.29384)|null|
-|**2026-06-28**|**LAMP: Long-Horizon Adaptive Manipulation Planning for Multi-Robot Collaboration in Cluttered Space**|Unconfirmed|[2606.29358](http://arxiv.org/abs/2606.29358)|null|
-|**2026-06-28**|**Enhancing Part-Level Point Grounding for Any Open-Source MLLMs**|Unconfirmed|[2606.29267](http://arxiv.org/abs/2606.29267)|null|
-|**2026-06-27**|**HJ-SafeDMP: Hamilton-Jacobi Reachability-Guided Dynamic Movement Primitives for Provably Safe Robot Motion**|Unconfirmed|[2606.28995](http://arxiv.org/abs/2606.28995)|null|
-|**2026-06-27**|**You Only Touch Once: 6-DoF Object Pose Estimation from Single Tactile Contact**|Unconfirmed|[2606.28899](http://arxiv.org/abs/2606.28899)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 32 / 87 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 32 / 87 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

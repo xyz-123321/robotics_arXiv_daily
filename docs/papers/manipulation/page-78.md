@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 78 / 87 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 78 / 87 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-25**|**AnchorDP3: 3D Affordance Guided Sparse Diffusion Policy for Robotic Manipulation**|Unconfirmed|[2506.19269](http://arxiv.org/abs/2506.19269)|null|
+|**2025-06-24**|**Robust Behavior Cloning Via Global Lipschitz Regularization**|Unconfirmed|[2506.19250](http://arxiv.org/abs/2506.19250)|null|
+|**2025-06-23**|**CUPID: Curating Data your Robot Loves with Influence Functions**|Unconfirmed|[2506.19121](http://arxiv.org/abs/2506.19121)|**[link](https://cupid-curation.github.io)**|
+|**2025-06-23**|**Multimodal Anomaly Detection with a Mixture-of-Experts**|Unconfirmed|[2506.19077](http://arxiv.org/abs/2506.19077)|null|
+|**2025-06-25**|**FORTE: Tactile Force and Slip Sensing on Compliant Fingers for Delicate Manipulation**|Unconfirmed|[2506.18960](http://arxiv.org/abs/2506.18960)|null|
+|**2025-06-23**|**RAG-6DPose: Retrieval-Augmented 6D Pose Estimation via Leveraging CAD as Knowledge Base**|Unconfirmed|[2506.18856](http://arxiv.org/abs/2506.18856)|null|
+|**2025-06-23**|**SViP: Sequencing Bimanual Visuomotor Policies with Object-Centric Motion Primitives**|Unconfirmed|[2506.18825](http://arxiv.org/abs/2506.18825)|**[link](https://sites.google.com/view/svip-bimanual)**|
+|**2025-06-23**|**Learning Point Correspondences In Radar 3D Point Clouds For Radar-Inertial Odometry**|Unconfirmed|[2506.18580](http://arxiv.org/abs/2506.18580)|**[link](https://github.com/aau-cns/radar_transformer)**|
+|**2025-06-23**|**Robots and Children that Learn Together : Improving Knowledge Retention by Teaching Peer-Like Interactive Robots**|Unconfirmed|[2506.18365](http://arxiv.org/abs/2506.18365)|null|
+|**2025-06-23**|**Robotic Manipulation of a Rotating Chain with Bottom End Fixed**|Unconfirmed|[2506.18355](http://arxiv.org/abs/2506.18355)|null|
+|**2025-06-23**|**Learning Approach to Efficient Vision-based Active Tracking of a Flying Target by an Unmanned Aerial Vehicle**|Unconfirmed|[2506.18264](http://arxiv.org/abs/2506.18264)|null|
+|**2025-06-22**|**RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation**|Unconfirmed|[2506.18088](http://arxiv.org/abs/2506.18088)|**[link](https://github.com/robotwin-Platform/robotwin)**|
+|**2025-06-21**|**RLRC: Reinforcement Learning-based Recovery for Compressed Vision-Language-Action Models**|Unconfirmed|[2506.17639](http://arxiv.org/abs/2506.17639)|null|
+|**2025-06-21**|**Imitation Learning for Active Neck Motion Enabling Robot Manipulation beyond the Field of View**|Unconfirmed|[2506.17624](http://arxiv.org/abs/2506.17624)|null|
+|**2025-06-20**|**Kinematic Model Optimization via Differentiable Contact Manifold for In-Space Manipulation**|Unconfirmed|[2506.17458](http://arxiv.org/abs/2506.17458)|**[link](https://albee.github.io/space-robotics-rss/)**|
+|**2025-06-20**|**Monocular One-Shot Metric-Depth Alignment for RGB-Based Robot Grasping**|Unconfirmed|[2506.17110](http://arxiv.org/abs/2506.17110)|null|
+|**2025-06-24**|**Learning Accurate Whole-body Throwing with High-frequency Residual Policy and Pullback Tube Acceleration**|Unconfirmed|[2506.16986](http://arxiv.org/abs/2506.16986)|null|
+|**2025-06-20**|**Compliant Residual DAgger: Improving Real-World Contact-Rich Manipulation with Human Corrections**|Unconfirmed|[2506.16685](http://arxiv.org/abs/2506.16685)|null|
 |**2025-06-19**|**CodeDiffuser: Attention-Enhanced Diffusion Policy via VLM-Generated Code for Instruction Ambiguity**|Unconfirmed|[2506.16652](http://arxiv.org/abs/2506.16652)|**[link](https://robopil.github.io/code-diffuser/)**|
 |**2025-06-19**|**Reimagination with Test-time Observation Interventions: Distractor-Robust World Model Predictions for Visual Model Predictive Control**|Unconfirmed|[2506.16565](http://arxiv.org/abs/2506.16565)|null|
 |**2025-06-19**|**An Optimization-Augmented Control Framework for Single and Coordinated Multi-Arm Robotic Manipulation**|Unconfirmed|[2506.16555](http://arxiv.org/abs/2506.16555)|**[link](https://sites.google.com/view/komo-force/home)**|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-16**|**Learning Swing-up Maneuvers for a Suspended Aerial Manipulation Platform in a Hierarchical Control Framework**|Unconfirmed|[2506.13478](http://arxiv.org/abs/2506.13478)|null|
 |**2025-06-16**|**VLM-SFD: VLM-Assisted Siamese Flow Diffusion Framework for Dual-Arm Cooperative Manipulation**|Unconfirmed|[2506.13428](http://arxiv.org/abs/2506.13428)|null|
 |**2025-06-15**|**SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration**|Unconfirmed|[2506.12723](http://arxiv.org/abs/2506.12723)|null|
-|**2025-06-15**|**Adapting by Analogy: OOD Generalization of Visuomotor Policies via Functional Correspondence**|Unconfirmed|[2506.12678](http://arxiv.org/abs/2506.12678)|null|
-|**2025-06-15**|**Goal-based Self-Adaptive Generative Adversarial Imitation Learning (Goal-SAGAIL) for Multi-goal Robotic Manipulation Tasks**|Unconfirmed|[2506.12676](http://arxiv.org/abs/2506.12676)|null|
-|**2025-06-14**|**AntiGrounding: Lifting Robotic Actions into VLM Representation Space for Decision Making**|Unconfirmed|[2506.12374](http://arxiv.org/abs/2506.12374)|null|
-|**2025-06-13**|**Role of Uncertainty in Model Development and Control Design for a Manufacturing Process**|Unconfirmed|[2506.12273](http://arxiv.org/abs/2506.12273)|null|
-|**2025-06-13**|**SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies**|Unconfirmed|[2506.11948](http://arxiv.org/abs/2506.11948)|null|
-|**2025-06-13**|**mimic-one: a Scalable Model Recipe for General Purpose Robot Dexterity**|Unconfirmed|[2506.11916](http://arxiv.org/abs/2506.11916)|null|
-|**2025-06-13**|**ExoStart: Efficient learning for dexterous manipulation with sensorized exoskeleton demonstrations**|Unconfirmed|[2506.11775](http://arxiv.org/abs/2506.11775)|null|
-|**2025-06-13**|**Control Architecture and Design for a Multi-robotic Visual Servoing System in Automated Manufacturing Environment**|Unconfirmed|[2506.11387](http://arxiv.org/abs/2506.11387)|null|
-|**2025-06-12**|**Influence Functions for Data Attribution in Linear System Identification and LQR Control**|Unconfirmed|[2506.11293](http://arxiv.org/abs/2506.11293)|null|
-|**2025-06-12**|**Gondola: Grounded Vision Language Planning for Generalizable Robotic Manipulation**|Unconfirmed|[2506.11261](http://arxiv.org/abs/2506.11261)|null|
-|**2025-06-12**|**Eye, Robot: Learning to Look to Act with a BC-RL Perception-Action Loop**|Unconfirmed|[2506.10968](http://arxiv.org/abs/2506.10968)|**[link](https://www.eyerobot.net/)**|
-|**2025-06-12**|**GENMANIP: LLM-driven Simulation for Generalizable Instruction-Following Manipulation**|Unconfirmed|[2506.10966](http://arxiv.org/abs/2506.10966)|null|
-|**2025-06-12**|**Human-Robot Navigation using Event-based Cameras and Reinforcement Learning**|Unconfirmed|[2506.10790](http://arxiv.org/abs/2506.10790)|**[link](https://ibugueno.github.io/hr-navigation-using-event-cameras-and-rl/)**|
-|**2025-06-12**|**Demonstrating Multi-Suction Item Picking at Scale via Multi-Modal Learning of Pick Success**|Unconfirmed|[2506.10359](http://arxiv.org/abs/2506.10359)|null|
-|**2025-06-11**|**Innovative Adaptive Imaged Based Visual Servoing Control of 6 DoFs Industrial Robot Manipulators**|Unconfirmed|[2506.10240](http://arxiv.org/abs/2506.10240)|null|
-|**2025-06-11**|**One For All: LLM-based Heterogeneous Mission Planning in Precision Agriculture**|Unconfirmed|[2506.10106](http://arxiv.org/abs/2506.10106)|null|
-|**2025-06-11**|**eFlesh: Highly customizable Magnetic Touch Sensing using Cut-Cell Microstructures**|Unconfirmed|[2506.09994](http://arxiv.org/abs/2506.09994)|null|
-|**2025-06-11**|**Chain-of-Action: Trajectory Autoregressive Modeling for Robotic Manipulation**|Unconfirmed|[2506.09990](http://arxiv.org/abs/2506.09990)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 78 / 87 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 78 / 87 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>

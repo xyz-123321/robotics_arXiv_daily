@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 16 / 130 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 16 / 131 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|Unconfirmed|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
+|**2026-10-08**|**Rethinking Contrastive Loss in CLIP Post-training: A Complementary Framework with Frozen Text Encoder**|Unconfirmed|[2610.11374](http://arxiv.org/abs/2610.11374)|**[link](https://github.com/showstarpro/ComCLIP.git)**|
+|**2026-10-07**|**Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models**|Unconfirmed|[2610.10526](http://arxiv.org/abs/2610.10526)|**[link](https://sttawm.github.io/rephrase-before-you-act)**|
+|**2026-10-07**|**Detecting Adversarial Images through Response Profiles of Vision-Language Models**|Unconfirmed|[2610.10436](http://arxiv.org/abs/2610.10436)|null|
+|**2026-10-07**|**$Δ$ Representation: Geometry Supervised Representation Learning of Phenotypes via Counterfactual Reasoning for Medical VLMs**|Unconfirmed|[2610.10286](http://arxiv.org/abs/2610.10286)|null|
+|**2026-10-07**|**Geometry-Supervised Visual Representation Learning for Multi-Phenotype Lesion Interpretation in Medical VLMs**|Unconfirmed|[2610.10238](http://arxiv.org/abs/2610.10238)|null|
+|**2026-10-07**|**Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding**|Unconfirmed|[2610.10178](http://arxiv.org/abs/2610.10178)|null|
+|**2026-10-07**|**Beyond Anonymous Captions: Grounding Character Identity in Video Captioning and Question Answering**|Unconfirmed|[2610.10163](http://arxiv.org/abs/2610.10163)|**[link](https://github.com/momentslab/beyond-anonymous-captions)**|
+|**2026-10-07**|**HeiCo-FOCUS: A Clinically Grounded Dataset for Long-Context Video Understanding**|Unconfirmed|[2610.10156](http://arxiv.org/abs/2610.10156)|**[link](https://github.com/IMSY-DKFZ/orena-focus)**|
+|**2026-10-07**|**Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions**|Unconfirmed|[2610.09941](http://arxiv.org/abs/2610.09941)|**[link](https://github.com/womeimingzi/OrthoPurify)**|
+|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|Unconfirmed|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
+|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Unconfirmed|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
+|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|Unconfirmed|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
+|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|Unconfirmed|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
+|**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
+|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|Unconfirmed|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
 |**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|Unconfirmed|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
 |**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|Unconfirmed|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
 |**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Unconfirmed|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|Unconfirmed|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
 |**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|Unconfirmed|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
 |**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|Unconfirmed|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
-|**2026-10-05**|**ReMem: Streaming Video Understanding With Long Context Retention**|Unconfirmed|[2610.05940](http://arxiv.org/abs/2610.05940)|null|
-|**2026-10-05**|**Fitting Vision Adapters at Frontier Scales**|Unconfirmed|[2610.05897](http://arxiv.org/abs/2610.05897)|null|
-|**2026-10-05**|**Imagine to Act: High-Fidelity Data Synthesis via Image Editing World Model for Scalable GUI Agent Training**|Unconfirmed|[2610.05861](http://arxiv.org/abs/2610.05861)|**[link](https://github.com/swaydy-n/Infinite-Dreamer)**|
-|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Unconfirmed|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
-|**2026-10-05**|**Implementation of Zero-shot Semantic Communication on Software Defined Radio**|Unconfirmed|[2610.05764](http://arxiv.org/abs/2610.05764)|**[link](https://github.com/thanhlexyz/zsscsdr)**|
-|**2026-10-05**|**Rotated, but How Far? Diagnosing and Improving Object-Rotation Reasoning in VLMs**|Unconfirmed|[2610.05715](http://arxiv.org/abs/2610.05715)|null|
-|**2026-10-05**|**StageVLN: Spatial and Trajectory Auxiliary Guidance for Efficient Vision-Language Navigation**|Unconfirmed|[2610.05664](http://arxiv.org/abs/2610.05664)|null|
-|**2026-10-05**|**Visual Grounding Safety in Vision-Language Models**|Unconfirmed|[2610.05637](http://arxiv.org/abs/2610.05637)|null|
-|**2026-10-04**|**Atomic Visual Entailment: Enhancing Zero-Shot Vision-Language Reasoning through Atomic Fact Decomposition and Learned Selection**|Unconfirmed|[2610.05630](http://arxiv.org/abs/2610.05630)|null|
-|**2026-10-04**|**Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants**|Unconfirmed|[2610.05526](http://arxiv.org/abs/2610.05526)|null|
-|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
-|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Unconfirmed|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
-|**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
-|**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
-|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
-|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 16 / 130 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 16 / 131 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-17.html">17</a>
 <a href="./page-18.html">18</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-17.html" rel="next">下一页</a>
 </nav>
 

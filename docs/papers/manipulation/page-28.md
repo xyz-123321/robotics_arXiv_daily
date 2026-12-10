@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 28 / 87 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 28 / 87 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-04**|**SiMDex: Mining Similar Egocentric Videos for Cross-Embodiment Dexterous Manipulation**|Unconfirmed|[2608.04196](http://arxiv.org/abs/2608.04196)|**[link](https://lin-nie.github.io/SiMDex/)**|
+|**2026-08-04**|**Kitchen Robotic Manipulation utilizing Foundation Models**|Unconfirmed|[2608.04042](http://arxiv.org/abs/2608.04042)|null|
+|**2026-08-04**|**Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent**|Unconfirmed|[2608.03979](http://arxiv.org/abs/2608.03979)|**[link](https://github.com/Osilly/Vision-DeepResearch)**|
+|**2026-08-04**|**Bimanual Manipulation Within an 8 GB Budget: Zero-Copy Sensing and Quantized ACT on an Entry-Level Jetson**|Unconfirmed|[2608.03938](http://arxiv.org/abs/2608.03938)|null|
+|**2026-08-04**|**LiLa-WAM: Lightweight Latent Reasoning World-Action Model for Robotic Manipulation**|Unconfirmed|[2608.03701](http://arxiv.org/abs/2608.03701)|null|
+|**2026-08-04**|**Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking**|Unconfirmed|[2608.03231](http://arxiv.org/abs/2608.03231)|null|
+|**2026-08-04**|**Accelerating Human-Aware Robot Trajectory Generation via Diffusion and Consistency Distillation**|Unconfirmed|[2608.03159](http://arxiv.org/abs/2608.03159)|null|
+|**2026-08-04**|**DigitCode: Symbolic Tokenization of Hand Motion by Anatomical Units**|Unconfirmed|[2608.03127](http://arxiv.org/abs/2608.03127)|null|
+|**2026-08-04**|**A Hierarchical Approach to Imitation Learning for Manipulation Tasks Requiring Time Varying Forces**|Unconfirmed|[2608.03103](http://arxiv.org/abs/2608.03103)|null|
+|**2026-08-04**|**EmbodiedVAE: Disentangled Video VAE for Efficient and Controllable Embodied Manipulation**|Unconfirmed|[2608.02990](http://arxiv.org/abs/2608.02990)|null|
+|**2026-08-03**|**Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data**|Unconfirmed|[2608.02580](http://arxiv.org/abs/2608.02580)|null|
+|**2026-08-03**|**Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models**|Unconfirmed|[2608.02497](http://arxiv.org/abs/2608.02497)|null|
+|**2026-08-03**|**Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models**|Unconfirmed|[2608.02197](http://arxiv.org/abs/2608.02197)|null|
+|**2026-08-03**|**Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills**|Unconfirmed|[2608.01851](http://arxiv.org/abs/2608.01851)|null|
+|**2026-08-03**|**Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies**|Unconfirmed|[2608.01826](http://arxiv.org/abs/2608.01826)|null|
+|**2026-08-03**|**TWINS: A Tactile Wearable Isomorphic Arm Networked System for Contact-Rich Manipulation Learning**|Unconfirmed|[2608.01733](http://arxiv.org/abs/2608.01733)|null|
+|**2026-08-03**|**AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation**|Unconfirmed|[2608.01603](http://arxiv.org/abs/2608.01603)|null|
+|**2026-08-03**|**Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models**|Unconfirmed|[2608.01573](http://arxiv.org/abs/2608.01573)|null|
 |**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|Unconfirmed|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
 |**2026-08-02**|**Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions**|Unconfirmed|[2608.01083](http://arxiv.org/abs/2608.01083)|null|
 |**2026-08-02**|**OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation**|Unconfirmed|[2608.01066](http://arxiv.org/abs/2608.01066)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-29**|**Practice Makes Policies: Bootstrapping and Consolidating Robotic Capabilities from Zero Human Demonstrations**|Unconfirmed|[2607.26809](http://arxiv.org/abs/2607.26809)|null|
 |**2026-07-30**|**Fully distributed singularity-free prescribed-time stabilization of the continuous-time generalized adaptive Bellman-Ford algorithm**|Unconfirmed|[2607.26424](http://arxiv.org/abs/2607.26424)|null|
 |**2026-07-28**|**MoMo: Dial Motion Mode in Robot Manipulation with Spatiotemporal Action Tokenization**|Unconfirmed|[2607.26315](http://arxiv.org/abs/2607.26315)|null|
-|**2026-07-28**|**S2A2: Audio-Visual Imitation Learning for Manipulation Tasks Using Acoustic Spatial Information**|Unconfirmed|[2607.26047](http://arxiv.org/abs/2607.26047)|**[link](https://azuma413.github.io/projects/s2a2)**|
-|**2026-07-28**|**SAM3D-Guided Object-Centric Representation Alignment for Vision-Language-Action Models**|Unconfirmed|[2607.25912](http://arxiv.org/abs/2607.25912)|null|
-|**2026-07-28**|**HiFi-UMI: Learning Deployable Manipulation Policies from High-Fidelity UMI Data Alone**|Unconfirmed|[2607.25895](http://arxiv.org/abs/2607.25895)|**[link](https://cloud.simpleai.tech/simple-world-lab/hifi-umi/)**|
-|**2026-07-28**|**Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-design**|Unconfirmed|[2607.25798](http://arxiv.org/abs/2607.25798)|**[link](https://transformer-transformer.github.io)**|
-|**2026-07-29**|**Tri-Manual Visuomotor Imitation Learning of Robot Policies**|Unconfirmed|[2607.25731](http://arxiv.org/abs/2607.25731)|**[link](https://aus.bot/research/trimanpolicy/)**|
-|**2026-07-28**|**When Does Legacy Data Start to Help? Emergent Transfer in Cross-Configuration Robot Learning**|Unconfirmed|[2607.25593](http://arxiv.org/abs/2607.25593)|null|
-|**2026-07-28**|**P3: Probabilistic Policy Propagation for Stable VAE-Based Robot Learning**|Unconfirmed|[2607.25541](http://arxiv.org/abs/2607.25541)|**[link](https://github.com/ylyem9x/P3_Open)**|
-|**2026-07-28**|**A Causality-aware Infer-diagnose-refine Framework for Test-time Modality Adaptation in VLA Models**|Unconfirmed|[2607.25516](http://arxiv.org/abs/2607.25516)|null|
-|**2026-07-28**|**Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations**|Unconfirmed|[2607.25397](http://arxiv.org/abs/2607.25397)|**[link](https://dr-lfd.github.io/DR-LfD-website)**|
-|**2026-07-27**|**Data Pyramid for Embodied Manipulation**|Unconfirmed|[2607.24744](http://arxiv.org/abs/2607.24744)|**[link](https://jasper-aaa.github.io/embodied-data-pyramid/)**|
-|**2026-07-27**|**NEO: NeRF It Once, Edit It Many Times for Continuous Object Manipulation**|Unconfirmed|[2607.24538](http://arxiv.org/abs/2607.24538)|null|
-|**2026-07-27**|**ArmnetBench v0.1: Parallel Real-World Evaluation of Manipulation Policies on a Low-Cost Arm Farm**|Unconfirmed|[2607.24481](http://arxiv.org/abs/2607.24481)|**[link](https://huggingface.co/collections/armnet/armnetbench-v01)**|
-|**2026-07-27**|**PAC-DP: PAC-Bayesian Diffusion Policy Learning**|Unconfirmed|[2607.24296](http://arxiv.org/abs/2607.24296)|null|
-|**2026-07-27**|**DeVA: Decoupled Video-Action Model with physical guidance for robot policy learning**|Unconfirmed|[2607.24159](http://arxiv.org/abs/2607.24159)|**[link](https://deva-model.github.io/)**|
-|**2026-07-26**|**Learning Input-Constrained Funnel Controllers from State Trajectory Data**|Unconfirmed|[2607.23876](http://arxiv.org/abs/2607.23876)|null|
-|**2026-07-26**|**A Few Words Go a Long Way: Language Guided Robot Policy Synthesis**|Unconfirmed|[2607.23784](http://arxiv.org/abs/2607.23784)|null|
-|**2026-07-26**|**$N_0$ -TWAM: Scaling Tactile-Native World-Action Model for Contact-Rich Manipulation**|Unconfirmed|[2607.23783](http://arxiv.org/abs/2607.23783)|null|
-|**2026-07-26**|**PRISM: Polynomial Representations for Interaction-Structured Motor Control**|Unconfirmed|[2607.23473](http://arxiv.org/abs/2607.23473)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 28 / 87 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 28 / 87 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 68 / 87 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 68 / 87 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-01**|**AFFORD2ACT: Affordance-Guided Automatic Keypoint Selection for Generalizable and Lightweight Robotic Manipulation**|Unconfirmed|[2510.01433](http://arxiv.org/abs/2510.01433)|null|
+|**2025-10-01**|**How Well do Diffusion Policies Learn Kinematic Constraint Manifolds?**|Unconfirmed|[2510.01404](http://arxiv.org/abs/2510.01404)|**[link](https://diffusion-learns-kinematic.github.io)**|
+|**2025-10-01**|**Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models**|Unconfirmed|[2510.01184](http://arxiv.org/abs/2510.01184)|**[link](https://temporalscorerescaling.github.io/)**|
+|**2025-10-01**|**Prometheus: Universal, Open-Source Mocap-Based Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|Unconfirmed|[2510.01023](http://arxiv.org/abs/2510.01023)|null|
+|**2025-10-01**|**On Discovering Algorithms for Adversarial Imitation Learning**|Unconfirmed|[2510.00922](http://arxiv.org/abs/2510.00922)|**[link](https://github.com/shshnkreddy/DAIL)**|
+|**2025-10-01**|**TubeDAgger: Reducing the Number of Expert Interventions with Stochastic Reach-Tubes**|Unconfirmed|[2510.00906](http://arxiv.org/abs/2510.00906)|null|
+|**2025-09-30**|**MLA: A Multisensory Language-Action Model for Multimodal Understanding and Forecasting in Robotic Manipulation**|Unconfirmed|[2509.26642](http://arxiv.org/abs/2509.26642)|**[link](https://robotic-mla.github.io/)**|
+|**2025-09-30**|**Learning from Hallucinating Critical Points for Navigation in Dynamic Environments**|Unconfirmed|[2509.26513](http://arxiv.org/abs/2509.26513)|null|
+|**2025-09-30**|**Anomaly detection for generic failure monitoring in robotic assembly, screwing and manipulation**|Unconfirmed|[2509.26308](http://arxiv.org/abs/2509.26308)|null|
+|**2025-09-30**|**Noise-Guided Transport for Imitation Learning**|Unconfirmed|[2509.26294](http://arxiv.org/abs/2509.26294)|**[link](https://github.com/lionelblonde/ngt)**|
+|**2025-09-30**|**Reinforced Embodied Planning with Verifiable Reward for Real-World Robotic Manipulation**|Unconfirmed|[2509.25852](http://arxiv.org/abs/2509.25852)|null|
+|**2025-10-01**|**Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies**|Unconfirmed|[2509.25822](http://arxiv.org/abs/2509.25822)|null|
+|**2025-09-30**|**Point-It-Out: Benchmarking Embodied Reasoning for Vision Language Models in Multi-Stage Visual Grounding**|Unconfirmed|[2509.25794](http://arxiv.org/abs/2509.25794)|null|
+|**2025-09-30**|**SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling**|Unconfirmed|[2509.25756](http://arxiv.org/abs/2509.25756)|null|
+|**2025-09-30**|**Best of Sim and Real: Decoupled Visuomotor Manipulation via Learning Control in Simulation and Perception in Real**|Unconfirmed|[2509.25747](http://arxiv.org/abs/2509.25747)|null|
+|**2025-09-29**|**Boolean Satisfiability via Imitation Learning**|Unconfirmed|[2509.25411](http://arxiv.org/abs/2509.25411)|**[link](https://github.com/zewei-zhang/ImitSAT)**|
+|**2025-09-29**|**Parallel Heuristic Search as Inference for Actor-Critic Reinforcement Learning Models**|Unconfirmed|[2509.25402](http://arxiv.org/abs/2509.25402)|null|
+|**2025-09-29**|**SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation**|Unconfirmed|[2509.25358](http://arxiv.org/abs/2509.25358)|null|
 |**2025-09-29**|**SRMP: Search-Based Robot Motion Planning Library**|Unconfirmed|[2509.25352](http://arxiv.org/abs/2509.25352)|null|
 |**2025-10-01**|**Curriculum Imitation Learning of Distributed Multi-Robot Policies**|Unconfirmed|[2509.25097](http://arxiv.org/abs/2509.25097)|null|
 |**2025-09-29**|**Annotation-Free One-Shot Imitation Learning for Multi-Step Manipulation Tasks**|Unconfirmed|[2509.24972](http://arxiv.org/abs/2509.24972)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-26**|**Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation**|Unconfirmed|[2509.22093](http://arxiv.org/abs/2509.22093)|null|
 |**2025-09-26**|**Teaching Transformers to Solve Combinatorial Problems through Efficient Trial & Error**|Unconfirmed|[2509.22023](http://arxiv.org/abs/2509.22023)|null|
 |**2025-09-26**|**WAVE: Worm Gear-based Adaptive Variable Elasticity for Decoupling Actuators from External Forces**|Unconfirmed|[2509.21878](http://arxiv.org/abs/2509.21878)|null|
-|**2025-09-26**|**Learning Multi-Skill Legged Locomotion Using Conditional Adversarial Motion Priors**|Unconfirmed|[2509.21810](http://arxiv.org/abs/2509.21810)|null|
-|**2025-09-26**|**The Turkish Ice Cream Robot: Examining Playful Deception in Social Human-Robot Interactions**|Unconfirmed|[2509.21776](http://arxiv.org/abs/2509.21776)|**[link](https://hyeonseong-kim98.github.io/turkish-ice-cream-robot/)**|
-|**2025-09-25**|**Generating Stable Placements via Physics-guided Diffusion Models**|Unconfirmed|[2509.21664](http://arxiv.org/abs/2509.21664)|null|
-|**2025-09-25**|**Inverse Reinforcement Learning Using Just Classification and a Few Regressions**|Unconfirmed|[2509.21172](http://arxiv.org/abs/2509.21172)|null|
-|**2025-09-25**|**ImaginationPolicy: Towards Generalizable, Precise and Reliable End-to-End Policy for Robotic Manipulation**|Unconfirmed|[2509.20841](http://arxiv.org/abs/2509.20841)|**[link](https://sites.google.com/view/imaginationpolicy)**|
-|**2025-09-25**|**Joint Flow Trajectory Optimization For Feasible Robot Motion Generation from Video Demonstrations**|Unconfirmed|[2509.20703](http://arxiv.org/abs/2509.20703)|null|
-|**2025-09-24**|**Large Pre-Trained Models for Bimanual Manipulation in 3D**|Unconfirmed|[2509.20579](http://arxiv.org/abs/2509.20579)|null|
-|**2025-09-24**|**Selective Progress-Aware Querying for Human-in-the-Loop Reinforcement Learning**|Unconfirmed|[2509.20541](http://arxiv.org/abs/2509.20541)|null|
-|**2025-09-26**|**mindmap: Spatial Memory in Deep Feature Maps for 3D Action Policies**|Unconfirmed|[2509.20297](http://arxiv.org/abs/2509.20297)|null|
-|**2025-09-24**|**LLM Trainer: Automated Robotic Data Generating via Demonstration Augmentation using LLMs**|Unconfirmed|[2509.20070](http://arxiv.org/abs/2509.20070)|null|
-|**2025-09-25**|**Generalist Robot Manipulation beyond Action Labeled Data**|Unconfirmed|[2509.19958](http://arxiv.org/abs/2509.19958)|null|
-|**2025-09-24**|**SAGE:State-Aware Guided End-to-End Policy for Multi-Stage Sequential Tasks via Hidden Markov Decision Process**|Unconfirmed|[2509.19853](http://arxiv.org/abs/2509.19853)|null|
-|**2025-09-24**|**TopoCut: Learning Multi-Step Cutting with Spectral Rewards and Discrete Diffusion Policies**|Unconfirmed|[2509.19712](http://arxiv.org/abs/2509.19712)|null|
-|**2025-09-24**|**RoboSSM: Scalable In-context Imitation Learning via State-Space Models**|Unconfirmed|[2509.19658](http://arxiv.org/abs/2509.19658)|**[link](https://github.com/youngjuY/RoboSSM)**|
-|**2025-09-23**|**EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data**|Unconfirmed|[2509.19626](http://arxiv.org/abs/2509.19626)|null|
-|**2025-09-23**|**From Space to Time: Enabling Adaptive Safety with Learned Value Functions via Disturbance Recasting**|Unconfirmed|[2509.19597](http://arxiv.org/abs/2509.19597)|null|
-|**2025-09-23**|**Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action**|Unconfirmed|[2509.19571](http://arxiv.org/abs/2509.19571)|**[link](https://montrealrobotics.ca/agentic-scene-policies.github.io/)**|
-|**2025-09-23**|**Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation**|Unconfirmed|[2509.19524](http://arxiv.org/abs/2509.19524)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 68 / 87 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 68 / 87 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

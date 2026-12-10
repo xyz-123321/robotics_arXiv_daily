@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 104 / 130 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-105.html">105</a>
 <a href="./page-106.html">106</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-105.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-16**|**Cross-Layer Vision Smoothing: Enhancing Visual Understanding via Sustained Focus on Key Objects in Large Vision-Language Models**|Unconfirmed|[2509.12897](http://arxiv.org/abs/2509.12897)|null|
+|**2025-09-16**|**Benchmarking and Improving LVLMs on Event Extraction from Multimedia Documents**|Unconfirmed|[2509.12876](http://arxiv.org/abs/2509.12876)|null|
+|**2025-09-16**|**Defense-to-Attack: Bypassing Weak Defenses Enables Stronger Jailbreaks in Vision-Language Models**|Unconfirmed|[2509.12724](http://arxiv.org/abs/2509.12724)|null|
+|**2025-09-16**|**AsyMoE: Leveraging Modal Asymmetry for Enhanced Expert Specialization in Large Vision-Language Models**|Unconfirmed|[2509.12715](http://arxiv.org/abs/2509.12715)|null|
+|**2025-09-15**|**Evaluating Robustness of Vision-Language Models Under Noisy Conditions**|Unconfirmed|[2509.12492](http://arxiv.org/abs/2509.12492)|null|
+|**2025-09-15**|**An integrated process for design and control of lunar robotics using AI and simulation**|Unconfirmed|[2509.12367](http://arxiv.org/abs/2509.12367)|null|
+|**2025-09-15**|**Open-ended Hierarchical Streaming Video Understanding with Vision Language Models**|Unconfirmed|[2509.12145](http://arxiv.org/abs/2509.12145)|null|
+|**2025-09-15**|**Look Again, Think Slowly: Enhancing Visual Reflection in Vision-Language Models**|Unconfirmed|[2509.12132](http://arxiv.org/abs/2509.12132)|null|
+|**2025-09-16**|**Embodied Navigation Foundation Model**|Unconfirmed|[2509.12129](http://arxiv.org/abs/2509.12129)|**[link](https://pku-epic.github.io/NavFoM-Web/)**|
+|**2025-09-15**|**Lost in Embeddings: Information Loss in Vision-Language Models**|Unconfirmed|[2509.11986](http://arxiv.org/abs/2509.11986)|null|
+|**2025-09-15**|**Spec-LLaVA: Accelerating Vision-Language Models with Dynamic Tree-Based Speculative Decoding**|Unconfirmed|[2509.11961](http://arxiv.org/abs/2509.11961)|null|
+|**2025-09-15**|**Bridging Vision Language Models and Symbolic Grounding for Video Question Answering**|Unconfirmed|[2509.11862](http://arxiv.org/abs/2509.11862)|null|
+|**2025-09-15**|**Synthetic Captions for Open-Vocabulary Zero-Shot Segmentation**|Unconfirmed|[2509.11840](http://arxiv.org/abs/2509.11840)|null|
+|**2025-09-15**|**SpecVLM: Fast Speculative Decoding in Vision-Language Models**|Unconfirmed|[2509.11815](http://arxiv.org/abs/2509.11815)|**[link](https://github.com/haiduo/SpecVLM)**|
+|**2025-09-15**|**Igniting VLMs toward the Embodied Space**|Unconfirmed|[2509.11766](http://arxiv.org/abs/2509.11766)|null|
+|**2025-09-15**|**EMeRALDS: Electronic Medical Record Driven Automated Lung Nodule Detection and Classification in Thoracic CT Images**|Unconfirmed|[2509.11714](http://arxiv.org/abs/2509.11714)|null|
 |**2025-09-15**|**How Auxiliary Reasoning Unleashes GUI Grounding in VLMs**|Unconfirmed|[2509.11548](http://arxiv.org/abs/2509.11548)|**[link](https://github.com/liweim/AuxiliaryReasoning)**|
 |**2025-09-15**|**LVLMs are Bad at Overhearing Human Referential Communication**|Unconfirmed|[2509.11514](http://arxiv.org/abs/2509.11514)|null|
 |**2025-09-14**|**CEMTM: Contextual Embedding-based Multimodal Topic Modeling**|Unconfirmed|[2509.11465](http://arxiv.org/abs/2509.11465)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-10**|**RewardDance: Reward Scaling in Visual Generation**|Unconfirmed|[2509.08826](http://arxiv.org/abs/2509.08826)|null|
 |**2025-09-10**|**RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation**|Unconfirmed|[2509.08820](http://arxiv.org/abs/2509.08820)|**[link](https://zzongzheng0918.github.io/RoboChemist.github.io/)**|
 |**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
-|**2025-09-10**|**TCPO: Thought-Centric Preference Optimization for Effective Embodied Decision-making**|Unconfirmed|[2509.08500](http://arxiv.org/abs/2509.08500)|null|
-|**2025-09-10**|**A Structured Review of Underwater Object Detection Challenges and Solutions: From Traditional to Large Vision Language Models**|Unconfirmed|[2509.08490](http://arxiv.org/abs/2509.08490)|null|
-|**2025-09-11**|**Adapting Vision-Language Models for Neutrino Event Classification in High-Energy Physics**|Unconfirmed|[2509.08461](http://arxiv.org/abs/2509.08461)|null|
-|**2025-09-10**|**Retrieval-Augmented VLMs for Multimodal Melanoma Diagnosis**|Unconfirmed|[2509.08338](http://arxiv.org/abs/2509.08338)|null|
-|**2025-09-10**|**Interpretable Physics Reasoning and Performance Taxonomy in Vision-Language Models**|Unconfirmed|[2509.08270](http://arxiv.org/abs/2509.08270)|null|
-|**2025-09-10**|**Examining Vision Language Models through Multi-dimensional Experiments with Vision and Text Features**|Unconfirmed|[2509.08266](http://arxiv.org/abs/2509.08266)|null|
-|**2025-09-10**|**Vector embedding of multi-modal texts: a tool for discovery?**|Unconfirmed|[2509.08216](http://arxiv.org/abs/2509.08216)|null|
-|**2025-09-09**|**Privacy Preserving Semantic Communications Using Vision Language Models: A Segmentation and Generation Approach**|Unconfirmed|[2509.08142](http://arxiv.org/abs/2509.08142)|null|
-|**2025-09-09**|**Visual-TableQA: Open-Domain Benchmark for Reasoning over Table Images**|Unconfirmed|[2509.07966](http://arxiv.org/abs/2509.07966)|**[link](https://github.com/AI-4-Everyone/Visual-TableQA)**|
-|**2025-09-09**|**Data-Efficient Fine-Tuning of Vision-Language Models for Diagnosis of Alzheimer's Disease**|Unconfirmed|[2509.07613](http://arxiv.org/abs/2509.07613)|**[link](https://github.com/CFQ666312/DEFT-VLM-AD)**|
-|**2025-09-09**|**Fine-Tuning Vision-Language Models for Visual Navigation Assistance**|Unconfirmed|[2509.07488](http://arxiv.org/abs/2509.07488)|null|
-|**2025-09-09**|**DepthVision: Robust Vision-Language Understanding through GAN-Based LiDAR-to-RGB Synthesis**|Unconfirmed|[2509.07463](http://arxiv.org/abs/2509.07463)|null|
-|**2025-09-09**|**SpecifyUI: Supporting Iterative UI Design Intent Expression through Structured Specifications and Generative AI**|Unconfirmed|[2509.07334](http://arxiv.org/abs/2509.07334)|null|
-|**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
-|**2025-09-08**|**D-HUMOR: Dark Humor Understanding via Multimodal Open-ended Reasoning**|Unconfirmed|[2509.06771](http://arxiv.org/abs/2509.06771)|**[link](https://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning)**|
-|**2025-09-08**|**Embodied Hazard Mitigation using Vision-Language Models for Autonomous Mobile Robots**|Unconfirmed|[2509.06768](http://arxiv.org/abs/2509.06768)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 104 / 130 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-105.html">105</a>
 <a href="./page-106.html">106</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-105.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 77 / 130 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 77 / 131 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-78.html">78</a>
 <a href="./page-79.html">79</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-78.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-26**|**Spatial-Conditioned Reasoning in Long-Egocentric Videos**|Unconfirmed|[2601.18100](http://arxiv.org/abs/2601.18100)|null|
+|**2026-01-26**|**Grounded Concreteness: Human-Like Concreteness Sensitivity in Vision-Language Models**|Unconfirmed|[2601.18065](http://arxiv.org/abs/2601.18065)|null|
+|**2026-01-25**|**RemEdit: Efficient Diffusion Editing with Riemannian Geometry**|Unconfirmed|[2601.17927](http://arxiv.org/abs/2601.17927)|**[link](https://www.github.com/eashanadhikarla/RemEdit)**|
+|**2026-01-25**|**Benchmarking Direct Preference Optimization for Medical Large Vision-Language Models**|Unconfirmed|[2601.17918](http://arxiv.org/abs/2601.17918)|**[link](https://github.com/dmis-lab/med-vlm-dpo)**|
+|**2026-01-25**|**RAICL: Retrieval-Augmented In-Context Learning for Vision-Language-Model Based EEG Seizure Detection**|Unconfirmed|[2601.17844](http://arxiv.org/abs/2601.17844)|null|
+|**2026-01-25**|**ViTCoP: Accelerating Large Vision-Language Models via Visual and Textual Semantic Collaborative Pruning**|Unconfirmed|[2601.17818](http://arxiv.org/abs/2601.17818)|null|
+|**2026-01-25**|**A Computational Approach to Visual Metonymy**|Unconfirmed|[2601.17706](http://arxiv.org/abs/2601.17706)|**[link](https://github.com/cincynlp/ViMET)**|
+|**2026-01-25**|**StyleDecoupler: Generalizable Artistic Style Disentanglement**|Unconfirmed|[2601.17697](http://arxiv.org/abs/2601.17697)|null|
+|**2026-01-23**|**VisGym: Diverse, Customizable, Scalable Environments for Multimodal Agents**|Unconfirmed|[2601.16973](http://arxiv.org/abs/2601.16973)|**[link](https://visgym.github.io/)**|
+|**2026-01-23**|**Evaluating Large Vision-language Models for Surgical Tool Detection**|Unconfirmed|[2601.16895](http://arxiv.org/abs/2601.16895)|null|
+|**2026-01-23**|**X-Aligner: Composed Visual Retrieval without the Bells and Whistles**|Unconfirmed|[2601.16582](http://arxiv.org/abs/2601.16582)|null|
+|**2026-01-23**|**LLM is Not All You Need: A Systematic Evaluation of ML vs. Foundation Models for text and image based Medical Classification**|Unconfirmed|[2601.16549](http://arxiv.org/abs/2601.16549)|null|
+|**2026-01-23**|**AlphaFace: High Fidelity and Real-time Face Swapper Robust to Facial Pose**|Unconfirmed|[2601.16429](http://arxiv.org/abs/2601.16429)|**[link](https://github.com/andrewyu90/Alphaface_Official.git')**|
+|**2026-01-23**|**Gen-DBA: Generative Database Agents (Towards a Move 37 for Databases)**|Unconfirmed|[2601.16409](http://arxiv.org/abs/2601.16409)|null|
+|**2026-01-22**|**Point Bridge: 3D Representations for Cross Domain Policy Learning**|Unconfirmed|[2601.16212](http://arxiv.org/abs/2601.16212)|null|
+|**2026-01-22**|**Multimodal Climate Disinformation Detection: Integrating Vision-Language Models with External Knowledge Sources**|Unconfirmed|[2601.16108](http://arxiv.org/abs/2601.16108)|null|
 |**2026-01-22**|**DTP: A Simple yet Effective Distracting Token Pruning Framework for Vision-Language Action Models**|Unconfirmed|[2601.16065](http://arxiv.org/abs/2601.16065)|null|
 |**2026-01-22**|**DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning**|Unconfirmed|[2601.16046](http://arxiv.org/abs/2601.16046)|**[link](https://junha-l.github.io/dexter/)**|
 |**2026-01-22**|**RadJEPA: Radiology Encoder for Chest X-Rays via Joint Embedding Predictive Architecture**|Unconfirmed|[2601.15891](http://arxiv.org/abs/2601.15891)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-20**|**IIR-VLM: In-Context Instance-level Recognition for Large Vision-Language Models**|Unconfirmed|[2601.14188](http://arxiv.org/abs/2601.14188)|null|
 |**2026-01-20**|**TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers**|Unconfirmed|[2601.14133](http://arxiv.org/abs/2601.14133)|**[link](https://github.com/ZGC-EmbodyAI/TwinBrainVLA)**|
 |**2026-01-20**|**Zero-shot adaptable task planning for autonomous construction robots: a comparative study of lightweight single and multi-AI agent systems**|Unconfirmed|[2601.14091](http://arxiv.org/abs/2601.14091)|null|
-|**2026-01-20**|**DermaBench: A Clinician-Annotated Benchmark Dataset for Dermatology Visual Question Answering and Reasoning**|Unconfirmed|[2601.14084](http://arxiv.org/abs/2601.14084)|null|
-|**2026-01-20**|**Feature-Aware Test Generation for Deep Learning Models**|Unconfirmed|[2601.14081](http://arxiv.org/abs/2601.14081)|null|
-|**2026-01-20**|**Weather-R1: Logically Consistent Reinforcement Fine-Tuning for Multimodal Reasoning in Meteorology**|Unconfirmed|[2601.14044](http://arxiv.org/abs/2601.14044)|**[link](https://github.com/Marcowky/Weather-R1)**|
-|**2026-01-20**|**HyperWalker: Dynamic Hypergraph-Based Deep Diagnosis for Multi-Hop Clinical Modeling across EHR and X-Ray in Medical VLMs**|Unconfirmed|[2601.13919](http://arxiv.org/abs/2601.13919)|**[link](https://github.com/Bean-Young/HyperWalker)**|
-|**2026-01-20**|**Revisiting Multi-Task Visual Representation Learning**|Unconfirmed|[2601.13886](http://arxiv.org/abs/2601.13886)|**[link](https://github.com/Becomebright/MTV)**|
-|**2026-01-20**|**DisasterVQA: A Visual Question Answering Benchmark Dataset for Disaster Scenes**|Unconfirmed|[2601.13839](http://arxiv.org/abs/2601.13839)|null|
-|**2026-01-20**|**PREGEN: Uncovering Latent Thoughts in Composed Video Retrieval**|Unconfirmed|[2601.13797](http://arxiv.org/abs/2601.13797)|null|
-|**2026-01-20**|**Hierarchical Long Video Understanding with Audiovisual Entity Cohesion and Agentic Search**|Unconfirmed|[2601.13719](http://arxiv.org/abs/2601.13719)|null|
-|**2026-01-20**|**Attention-space Contrastive Guidance for Efficient Hallucination Mitigation in LVLMs**|Unconfirmed|[2601.13707](http://arxiv.org/abs/2601.13707)|**[link](https://github.com/ZoYujin/ACG)**|
-|**2026-01-20**|**Reasoning or Pattern Matching? Probing Large Vision-Language Models with Visual Puzzles**|Unconfirmed|[2601.13705](http://arxiv.org/abs/2601.13705)|null|
-|**2026-01-20**|**CARPE: Context-Aware Image Representation Prioritization via Ensemble for Large Vision-Language Models**|Unconfirmed|[2601.13622](http://arxiv.org/abs/2601.13622)|null|
-|**2026-01-20**|**ChartVerse: Scaling Chart Reasoning via Reliable Programmatic Synthesis from Scratch**|Unconfirmed|[2601.13606](http://arxiv.org/abs/2601.13606)|null|
-|**2026-01-19**|**PhysicsSolutionAgent: Towards Multimodal Explanations for Numerical Physics Problem Solving**|Unconfirmed|[2601.13453](http://arxiv.org/abs/2601.13453)|null|
-|**2026-01-19**|**Analyzing VLM-Based Approaches for Anomaly Classification and Segmentation**|Unconfirmed|[2601.13440](http://arxiv.org/abs/2601.13440)|null|
-|**2026-01-19**|**Reasoning with Pixel-level Precision: QVLM Architecture and SQuID Dataset for Quantitative Geospatial Analytics**|Unconfirmed|[2601.13401](http://arxiv.org/abs/2601.13401)|null|
-|**2026-01-16**|**ShapeR: Robust Conditional 3D Shape Generation from Casual Captures**|Unconfirmed|[2601.11514](http://arxiv.org/abs/2601.11514)|**[link](http://facebookresearch.github.io/ShapeR)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 77 / 130 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 77 / 131 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-78.html">78</a>
 <a href="./page-79.html">79</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-78.html" rel="next">下一页</a>
 </nav>
 

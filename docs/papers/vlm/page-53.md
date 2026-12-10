@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 53 / 131 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-19**|**RS-HyRe-R1: A Hybrid Reward Mechanism to Overcome Perceptual Inertia for Remote Sensing Images Understanding**|Unconfirmed|[2604.17504](http://arxiv.org/abs/2604.17504)|**[link](https://github.com/geox-lab/RS-HyRe-R1)**|
+|**2026-04-19**|**SkillGraph: Self-Evolving Multi-Agent Collaboration with Multimodal Graph Topology**|Unconfirmed|[2604.17503](http://arxiv.org/abs/2604.17503)|**[link](https://github.com/niez233/skillgraph)**|
+|**2026-04-19**|**AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation**|Unconfirmed|[2604.17488](http://arxiv.org/abs/2604.17488)|**[link](https://github.com/rohnson1999/AutoVQA-G)**|
+|**2026-04-19**|**Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories for Grounded Visual Perception**|Unconfirmed|[2604.17475](http://arxiv.org/abs/2604.17475)|null|
+|**2026-04-19**|**Think before Go: Hierarchical Reasoning for Image-goal Navigation**|Unconfirmed|[2604.17407](http://arxiv.org/abs/2604.17407)|null|
+|**2026-04-19**|**When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models**|Unconfirmed|[2604.17375](http://arxiv.org/abs/2604.17375)|null|
+|**2026-04-19**|**GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning**|Unconfirmed|[2604.17241](http://arxiv.org/abs/2604.17241)|null|
+|**2026-04-19**|**Cross-Modal Attention Analysis and Optimization in Vision-Language Models: A Study on Visual Reliability**|Unconfirmed|[2604.17217](http://arxiv.org/abs/2604.17217)|null|
+|**2026-04-19**|**DREAM: Dynamic Retinal Enhancement with Adaptive Multi-modal Fusion for Expert Precision Medical Report Generation**|Unconfirmed|[2604.17209](http://arxiv.org/abs/2604.17209)|null|
+|**2026-04-19**|**RosettaSearch: Multi-Objective Inference-Time Search for Protein Sequence Design**|Unconfirmed|[2604.17175](http://arxiv.org/abs/2604.17175)|null|
+|**2026-04-18**|**Prompt Sensitivity in Vision-Language Grounding: How Small Changes in Wording Affect Object Detection**|Unconfirmed|[2604.17126](http://arxiv.org/abs/2604.17126)|null|
+|**2026-04-18**|**SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models**|Unconfirmed|[2604.17041](http://arxiv.org/abs/2604.17041)|**[link](https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint)**|
+|**2026-04-18**|**DOSE: Data Selection for Multi-Modal LLMs via Off-the-Shelf Models**|Unconfirmed|[2604.16979](http://arxiv.org/abs/2604.16979)|null|
+|**2026-04-18**|**Freshness-Aware Prioritized Experience Replay for LLM/VLM Reinforcement Learning**|Unconfirmed|[2604.16918](http://arxiv.org/abs/2604.16918)|**[link](https://github.com/Vision-CAIR/Freshness-Aware-PER)**|
+|**2026-04-18**|**EasyVideoR1: Easier RL for Video Understanding**|Unconfirmed|[2604.16893](http://arxiv.org/abs/2604.16893)|null|
+|**2026-04-17**|**Rewind-IL: Online Failure Detection and State Respawning for Imitation Learning**|Unconfirmed|[2604.16683](http://arxiv.org/abs/2604.16683)|**[link](https://sjay05.github.io/rewind-il)**|
 |**2026-04-17**|**S-GRPO: Unified Post-Training for Large Vision-Language Models**|Unconfirmed|[2604.16557](http://arxiv.org/abs/2604.16557)|null|
 |**2026-04-17**|**VEFX-Bench: A Holistic Benchmark for Generic Video Editing and Visual Effects**|Unconfirmed|[2604.16272](http://arxiv.org/abs/2604.16272)|null|
 |**2026-04-17**|**Information Router for Mitigating Modality Dominance in Vision-Language Models**|Unconfirmed|[2604.16264](http://arxiv.org/abs/2604.16264)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-16**|**Knowing When Not to Answer: Evaluating Abstention in Multimodal Reasoning Systems**|Unconfirmed|[2604.14799](http://arxiv.org/abs/2604.14799)|null|
 |**2026-04-16**|**AIM: Asymmetric Information Masking for Visual Question Answering Continual Learning**|Unconfirmed|[2604.14779](http://arxiv.org/abs/2604.14779)|null|
 |**2026-04-16**|**Rethinking Patient Education as Multi-turn Multi-modal Interaction**|Unconfirmed|[2604.14656](http://arxiv.org/abs/2604.14656)|null|
-|**2026-04-16**|**Targeted Exploration via Unified Entropy Control for Reinforcement Learning**|Unconfirmed|[2604.14646](http://arxiv.org/abs/2604.14646)|**[link](https://github.com/597358816/UEC-RL)**|
-|**2026-04-16**|**Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2604.14629](http://arxiv.org/abs/2604.14629)|null|
-|**2026-04-16**|**H2VLR: Heterogeneous Hypergraph Vision-Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2604.14507](http://arxiv.org/abs/2604.14507)|null|
-|**2026-04-15**|**Scouting By Reward: VLM-TO-IRL-Driven Player Selection For Esports**|Unconfirmed|[2604.14474](http://arxiv.org/abs/2604.14474)|null|
-|**2026-04-15**|**SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing**|Unconfirmed|[2604.14399](http://arxiv.org/abs/2604.14399)|**[link](https://github.com/wuaodi/SpaceMind)**|
-|**2026-04-15**|**Seeing Through Experts Eyes A Foundational Vision Language Model Trained on Radiologists Gaze and Reasoning**|Unconfirmed|[2604.14316](http://arxiv.org/abs/2604.14316)|null|
-|**2026-04-16**|**One Token per Highly Selective Frame: Towards Extreme Compression for Long Video Understanding**|Unconfirmed|[2604.14149](http://arxiv.org/abs/2604.14149)|null|
-|**2026-04-15**|**HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System**|Unconfirmed|[2604.14125](http://arxiv.org/abs/2604.14125)|**[link](https://tianshuoy.github.io/HiVLA-page/)**|
-|**2026-04-15**|**Training-Free Semantic Multi-Object Tracking with Vision-Language Models**|Unconfirmed|[2604.14074](http://arxiv.org/abs/2604.14074)|null|
-|**2026-04-15**|**Reward Design for Physical Reasoning in Vision-Language Models**|Unconfirmed|[2604.13993](http://arxiv.org/abs/2604.13993)|null|
-|**2026-04-15**|**MApLe: Multi-instance Alignment of Diagnostic Reports and Large Medical Images**|Unconfirmed|[2604.13970](http://arxiv.org/abs/2604.13970)|**[link](https://openreview.net/forum?id=M8OO3CRbL9#discussion)**|
-|**2026-04-15**|**GeoAgentBench: A Dynamic Execution Benchmark for Tool-Augmented Agents in Spatial Analysis**|Unconfirmed|[2604.13888](http://arxiv.org/abs/2604.13888)|null|
-|**2026-04-15**|**Gaslight, Gatekeep, V1-V3: Early Visual Cortex Alignment Shields Vision-Language Models from Sycophantic Manipulation**|Unconfirmed|[2604.13803](http://arxiv.org/abs/2604.13803)|**[link](https://github.com/aryashah2k/Gaslight-Gatekeep-Sycophantic-Manipulation}{GitHub)**|
-|**2026-04-15**|**Failure Identification in Imitation Learning Via Statistical and Semantic Filtering**|Unconfirmed|[2604.13788](http://arxiv.org/abs/2604.13788)|null|
-|**2026-04-15**|**Vision-and-Language Navigation for UAVs: Progress, Challenges, and a Research Roadmap**|Unconfirmed|[2604.13654](http://arxiv.org/abs/2604.13654)|null|
-|**2026-04-15**|**SocialMirror: Reconstructing 3D Human Interaction Behaviors from Monocular Videos with Semantic and Geometric Guidance**|Unconfirmed|[2604.13581](http://arxiv.org/abs/2604.13581)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 53 / 130 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 53 / 131 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 

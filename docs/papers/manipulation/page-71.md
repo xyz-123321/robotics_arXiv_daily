@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 71 / 87 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 71 / 87 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-17**|**TrajBooster: Boosting Humanoid Whole-Body Manipulation via Trajectory-Centric Learning**|Unconfirmed|[2509.11839](http://arxiv.org/abs/2509.11839)|null|
+|**2025-09-15**|**Inference-stage Adaptation-projection Strategy Adapts Diffusion Policy to Cross-manipulators Scenarios**|Unconfirmed|[2509.11621](http://arxiv.org/abs/2509.11621)|null|
+|**2025-09-15**|**RAPTOR: A Foundation Policy for Quadrotor Control**|Unconfirmed|[2509.11481](http://arxiv.org/abs/2509.11481)|null|
+|**2025-09-17**|**Enhancing Generalization in Vision-Language-Action Models by Preserving Pretrained Representations**|Unconfirmed|[2509.11417](http://arxiv.org/abs/2509.11417)|**[link](https://gen-vla.github.io/)**|
+|**2025-09-14**|**ActivePose: Active 6D Object Pose Estimation and Tracking for Robotic Manipulation**|Unconfirmed|[2509.11364](http://arxiv.org/abs/2509.11364)|null|
+|**2025-09-14**|**MEMBOT: Memory-Based Robot in Intermittent POMDP**|Unconfirmed|[2509.11225](http://arxiv.org/abs/2509.11225)|null|
+|**2025-09-14**|**SAMP: Spatial Anchor-based Motion Policy for Collision-Aware Robotic Manipulators**|Unconfirmed|[2509.11185](http://arxiv.org/abs/2509.11185)|null|
+|**2025-09-14**|**ManiVID-3D: Generalizable View-Invariant Reinforcement Learning for Robotic Manipulation via Disentangled 3D Representations**|Unconfirmed|[2509.11125](http://arxiv.org/abs/2509.11125)|**[link](https://zheng-joe-lee.github.io/manivid3d/)**|
+|**2025-09-16**|**FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers**|Unconfirmed|[2509.11109](http://arxiv.org/abs/2509.11109)|null|
+|**2025-09-14**|**End-to-End Visual Autonomous Parking via Control-Aided Attention**|Unconfirmed|[2509.11090](http://arxiv.org/abs/2509.11090)|**[link](https://github.com/ai4ce/CAAPolicy)**|
+|**2025-09-14**|**FragmentGPT: A Unified GPT Model for Fragment Growing, Linking, and Merging in Molecular Design**|Unconfirmed|[2509.11044](http://arxiv.org/abs/2509.11044)|null|
+|**2025-09-13**|**ImMimic: Cross-Domain Imitation from Human Videos via Mapping and Interpolation**|Unconfirmed|[2509.10952](http://arxiv.org/abs/2509.10952)|null|
+|**2025-09-11**|**Self-Augmented Robot Trajectory: Efficient Imitation Learning via Safe Self-augmentation with Demonstrator-annotated Precision**|Unconfirmed|[2509.09893](http://arxiv.org/abs/2509.09893)|null|
+|**2025-09-11**|**Off Policy Lyapunov Stability in Reinforcement Learning**|Unconfirmed|[2509.09863](http://arxiv.org/abs/2509.09863)|null|
+|**2025-09-11**|**MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos**|Unconfirmed|[2509.09769](http://arxiv.org/abs/2509.09769)|null|
+|**2025-09-11**|**SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning**|Unconfirmed|[2509.09674](http://arxiv.org/abs/2509.09674)|**[link](https://github.com/PRIME-RL/SimpleVLA-RL)**|
+|**2025-09-11**|**Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference-Scoped Exploration**|Unconfirmed|[2509.09671](http://arxiv.org/abs/2509.09671)|null|
+|**2025-09-11**|**A Neuromorphic Incipient Slip Detection System using Papillae Morphology**|Unconfirmed|[2509.09546](http://arxiv.org/abs/2509.09546)|null|
 |**2025-09-11**|**KoopMotion: Learning Almost Divergence Free Koopman Flow Fields for Motion Planning**|Unconfirmed|[2509.09074](http://arxiv.org/abs/2509.09074)|null|
 |**2025-09-11**|**Joint Model-based Model-free Diffusion for Planning with Constraints**|Unconfirmed|[2509.08775](http://arxiv.org/abs/2509.08775)|null|
 |**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-04**|**EMMA: Scaling Mobile Manipulation via Egocentric Human Data**|Unconfirmed|[2509.04443](http://arxiv.org/abs/2509.04443)|null|
 |**2025-09-04**|**Balancing Signal and Variance: Adaptive Offline RL Post-Training for VLA Flow Models**|Unconfirmed|[2509.04063](http://arxiv.org/abs/2509.04063)|null|
 |**2025-09-04**|**FPC-VLA: A Vision-Language-Action Framework with a Supervisor for Failure Prediction and Correction**|Unconfirmed|[2509.04018](http://arxiv.org/abs/2509.04018)|null|
-|**2025-09-04**|**Weakly-Supervised Learning of Dense Functional Correspondences**|Unconfirmed|[2509.03893](http://arxiv.org/abs/2509.03893)|**[link](https://dense-functional-correspondence.github.io/)**|
-|**2025-09-05**|**Learning Multi-Stage Pick-and-Place with a Legged Mobile Manipulator**|Unconfirmed|[2509.03859](http://arxiv.org/abs/2509.03859)|null|
-|**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
-|**2025-09-03**|**Autonomous Learning From Success and Failure: Goal-Conditioned Supervised Learning with Negative Feedback**|Unconfirmed|[2509.03206](http://arxiv.org/abs/2509.03206)|null|
-|**2025-09-03**|**Forbal: Force Balanced 2-5 Degree of Freedom Robot Manipulator Built from a Five Bar Linkage**|Unconfirmed|[2509.03119](http://arxiv.org/abs/2509.03119)|null|
-|**2025-09-02**|**Generalizable Skill Learning for Construction Robots with Crowdsourced Natural Language Instructions, Composable Skills Standardization, and Large Language Model**|Unconfirmed|[2509.02876](http://arxiv.org/abs/2509.02876)|null|
-|**2025-09-02**|**Power Grid Control with Graph-Based Distributed Reinforcement Learning**|Unconfirmed|[2509.02861](http://arxiv.org/abs/2509.02861)|null|
-|**2025-09-04**|**Plan Verification for LLM-Based Embodied Task Completion Agents**|Unconfirmed|[2509.02761](http://arxiv.org/abs/2509.02761)|null|
-|**2025-09-02**|**Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots**|Unconfirmed|[2509.02530](http://arxiv.org/abs/2509.02530)|**[link](https://manipulation-as-in-simulation.github.io/)**|
-|**2025-09-02**|**U-ARM : Ultra low-cost general teleoperation interface for robot manipulation**|Unconfirmed|[2509.02437](http://arxiv.org/abs/2509.02437)|**[link](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm)**|
-|**2025-09-05**|**Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance**|Unconfirmed|[2509.02055](http://arxiv.org/abs/2509.02055)|null|
-|**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
-|**2025-09-01**|**Non-conflicting Energy Minimization in Reinforcement Learning based Robot Control**|Unconfirmed|[2509.01765](http://arxiv.org/abs/2509.01765)|null|
-|**2025-09-01**|**Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference**|Unconfirmed|[2509.01746](http://arxiv.org/abs/2509.01746)|null|
-|**2025-09-01**|**Articulated Object Estimation in the Wild**|Unconfirmed|[2509.01708](http://arxiv.org/abs/2509.01708)|null|
-|**2025-09-01**|**Data Retrieval with Importance Weights for Few-Shot Imitation Learning**|Unconfirmed|[2509.01657](http://arxiv.org/abs/2509.01657)|null|
-|**2025-09-01**|**Disentangled Multi-Context Meta-Learning: Unlocking robust and Generalized Task Learning**|Unconfirmed|[2509.01297](http://arxiv.org/abs/2509.01297)|null|
-|**2025-08-31**|**One-Step Model Predictive Path Integral for Manipulator Motion Planning Using Configuration Space Distance Fields**|Unconfirmed|[2509.00836](http://arxiv.org/abs/2509.00836)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 71 / 87 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 71 / 87 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>

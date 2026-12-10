@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 26 / 87 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 26 / 87 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-19**|**Dream2Reward: Transition-Alignment Reward Models from Positive Demonstrations for Robotic Manipulation**|Unconfirmed|[2608.18787](http://arxiv.org/abs/2608.18787)|null|
+|**2026-08-19**|**Reinforced Planning with Latent World Models**|Unconfirmed|[2608.18669](http://arxiv.org/abs/2608.18669)|null|
+|**2026-08-19**|**LabDex: A Hierarchical Benchmark for Dexterous Manipulation in Laboratories**|Unconfirmed|[2608.18618](http://arxiv.org/abs/2608.18618)|null|
+|**2026-08-19**|**HarvestPoint-ACT: Explicit Target Selection and Harvest-Point Conditioning for Robotic Fruit Harvesting under Occlusion**|Unconfirmed|[2608.18446](http://arxiv.org/abs/2608.18446)|null|
+|**2026-08-18**|**VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models**|Unconfirmed|[2608.18258](http://arxiv.org/abs/2608.18258)|**[link](https://github.com/AmanuelErgogo/VERAGMIL.git)**|
+|**2026-08-18**|**Revisiting the "Push-T" Robot Manipulation Task with Agentic Robotics**|Unconfirmed|[2608.18227](http://arxiv.org/abs/2608.18227)|null|
+|**2026-08-18**|**PRISM: Precision and contact-rich Real-world Industrial Skill dataset with Multimodal sensing**|Unconfirmed|[2608.17962](http://arxiv.org/abs/2608.17962)|null|
+|**2026-08-18**|**CompCPZ: Preserving Multi-Modal Intent in Language-Guided Robot Manipulation**|Unconfirmed|[2608.17717](http://arxiv.org/abs/2608.17717)|null|
+|**2026-08-18**|**LIBERO-VIFO: Benchmarking the Capability and Safety of Visual Cue Following in Vision-Language-Action Models**|Unconfirmed|[2608.17600](http://arxiv.org/abs/2608.17600)|null|
+|**2026-08-18**|**UniReflex: Plug-and-Play Force Control for Pretrained Generative Policies via Fast-Slow Reflex**|Unconfirmed|[2608.17432](http://arxiv.org/abs/2608.17432)|null|
+|**2026-08-18**|**MANIGUARD: A Benchmark and Data Suite for Specification-Grounded Safety Evaluation and Improvement of Robotic Manipulation**|Unconfirmed|[2608.17386](http://arxiv.org/abs/2608.17386)|null|
+|**2026-08-18**|**Repetition as Reinforcement: Enhancing Sample Efficiency via Instant Episode Repetition in Reinforcement Learning**|Unconfirmed|[2608.17347](http://arxiv.org/abs/2608.17347)|**[link](https://github.com/UoA-CARES/instant-episode-repetition)**|
+|**2026-08-18**|**ORPA: Online Residual Policy Adaptation for Robot Manipulation Control with Human Feedback**|Unconfirmed|[2608.17323](http://arxiv.org/abs/2608.17323)|null|
+|**2026-08-18**|**Robust Brachiation on a Life-Sized Dual-Arm Robot Using Waypoint-Guided Reinforcement Learning**|Unconfirmed|[2608.17320](http://arxiv.org/abs/2608.17320)|null|
+|**2026-08-17**|**Teach and Grow: An Agent-Centered Architecture for General Robot Learning**|Unconfirmed|[2608.17209](http://arxiv.org/abs/2608.17209)|**[link](https://tgl.changnie.top)**|
+|**2026-08-17**|**PDDL-ART: Autonomous Symbolic Abstraction From Demonstration For Long-Horizon Robotic Manipulation Using Vision-Language Models**|Unconfirmed|[2608.17146](http://arxiv.org/abs/2608.17146)|null|
+|**2026-08-17**|**PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents**|Unconfirmed|[2608.17129](http://arxiv.org/abs/2608.17129)|**[link](https://github.com/vineet2104/MG-VQA)**|
+|**2026-08-17**|**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**|Unconfirmed|[2608.16978](http://arxiv.org/abs/2608.16978)|null|
 |**2026-08-17**|**Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory**|Unconfirmed|[2608.16889](http://arxiv.org/abs/2608.16889)|null|
 |**2026-08-17**|**$τ_0$ -VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation**|Unconfirmed|[2608.16885](http://arxiv.org/abs/2608.16885)|**[link](https://tau0-vla.github.io/)**|
 |**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|Unconfirmed|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-12**|**Redistribution-based Cost Inference Improves Sparse Safe Offline RL**|Unconfirmed|[2608.12306](http://arxiv.org/abs/2608.12306)|null|
 |**2026-08-12**|**HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing**|Unconfirmed|[2608.12122](http://arxiv.org/abs/2608.12122)|**[link](https://handedit.github.io/)**|
 |**2026-08-12**|**Enhancing Visual Domain Robustness in Behaviour Cloning via Saliency-Guided Augmentation**|Unconfirmed|[2608.11870](http://arxiv.org/abs/2608.11870)|**[link](https://github.com/Zheyu-Zhuang/RoboSaGA)**|
-|**2026-08-12**|**Motion-as-Prompt: Enhancing Motion Reasoning in Multimodal Large Language Models via Motion-Guided Cross-Frame Visual Prompting**|Unconfirmed|[2608.11655](http://arxiv.org/abs/2608.11655)|**[link](https://github.com/SunVictor23/MaP)**|
-|**2026-08-11**|**Adaptation of Generalist Robot Policies with Minimal Data**|Unconfirmed|[2608.11363](http://arxiv.org/abs/2608.11363)|null|
-|**2026-08-11**|**Surgical WAM: A World-Action Model for Data-Efficient Surgical Robot Learning**|Unconfirmed|[2608.11204](http://arxiv.org/abs/2608.11204)|null|
-|**2026-08-11**|**Enabling Scalable Kinesthetic Teaching via Observer-based Hand-guiding with Active Support**|Unconfirmed|[2608.10847](http://arxiv.org/abs/2608.10847)|null|
-|**2026-08-14**|**StageWAM: Joint-Embedding Stage Prediction for World-Action Models in Robot Manipulation**|Unconfirmed|[2608.10780](http://arxiv.org/abs/2608.10780)|null|
-|**2026-08-11**|**Precise Top-Layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks**|Unconfirmed|[2608.10648](http://arxiv.org/abs/2608.10648)|**[link](https://github.com/bhattner143/top-layer-fab-seg)**|
-|**2026-08-11**|**BooST: Bridging Semantics and Motions for Efficient Skill Transfer**|Unconfirmed|[2608.10600](http://arxiv.org/abs/2608.10600)|**[link](https://boost-robots.github.io/)**|
-|**2026-08-13**|**Real-World Cooperative Bimanual Dexterous Grasp of Large Objects from Single-View Observations**|Unconfirmed|[2608.10383](http://arxiv.org/abs/2608.10383)|null|
-|**2026-08-10**|**Chain of Spatial Thoughts: Modality-Agnostic Spatial Grounding for Vision Language Models**|Unconfirmed|[2608.10278](http://arxiv.org/abs/2608.10278)|null|
-|**2026-08-10**|**RynnValue: Scaling Robotic Value Foundation Models with Temporal Distance**|Unconfirmed|[2608.09853](http://arxiv.org/abs/2608.09853)|null|
-|**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|Unconfirmed|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
-|**2026-08-10**|**SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation**|Unconfirmed|[2608.09771](http://arxiv.org/abs/2608.09771)|**[link](https://kzz1031.github.io/slim-project-page/)**|
-|**2026-08-10**|**Efficient Real-World Online Reinforcement Learning for Robot Manipulation via Centralized Training and Critic Decomposition**|Unconfirmed|[2608.09762](http://arxiv.org/abs/2608.09762)|null|
-|**2026-08-10**|**Skills in Weights, Memory in Code: Hybrid Learning for Memory-Dependent Robot Manipulation**|Unconfirmed|[2608.09410](http://arxiv.org/abs/2608.09410)|null|
-|**2026-08-10**|**SAFE-CHEM: Uncertainty-Aware Policy Switching for Robust Robotic Chemistry**|Unconfirmed|[2608.09303](http://arxiv.org/abs/2608.09303)|null|
-|**2026-08-11**|**SpeedTuning: Speeding Up Policy Execution with Lightweight Reinforcement Learning**|Unconfirmed|[2608.09138](http://arxiv.org/abs/2608.09138)|null|
-|**2026-08-10**|**Trajectory Divergence Horizon Decision for Reliable Dual-Arm Surgical Subtask Manipulation**|Unconfirmed|[2608.09125](http://arxiv.org/abs/2608.09125)|null|
-|**2026-08-09**|**SG-WAM: Text-Grounded and Spatial-aware Semantic Guidance for World-Action Models**|Unconfirmed|[2608.08839](http://arxiv.org/abs/2608.08839)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 26 / 87 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 26 / 87 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>

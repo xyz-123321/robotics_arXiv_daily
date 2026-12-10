@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-01**|**Your Self-Play Algorithm is Secretly an Adversarial Imitator: Understanding LLM Self-Play through the Lens of Imitation Learning**|Unconfirmed|[2602.01357](http://arxiv.org/abs/2602.01357)|null|
+|**2026-02-01**|**Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models**|Unconfirmed|[2602.01166](http://arxiv.org/abs/2602.01166)|null|
+|**2026-02-01**|**Improving Robustness of Vision-Language-Action Models by Restoring Corrupted Visual Inputs**|Unconfirmed|[2602.01158](http://arxiv.org/abs/2602.01158)|null|
+|**2026-02-01**|**UniForce: A Unified Latent Force Model for Robot Manipulation with Diverse Tactile Sensors**|Unconfirmed|[2602.01153](http://arxiv.org/abs/2602.01153)|null|
+|**2026-02-01**|**KAN We Flow? Advancing Robotic Manipulation with 3D Flow Matching via KAN & RWKV**|Unconfirmed|[2602.01115](http://arxiv.org/abs/2602.01115)|null|
+|**2026-02-01**|**StreamVLA: Breaking the Reason-Act Cycle via Completion-State Gating**|Unconfirmed|[2602.01100](http://arxiv.org/abs/2602.01100)|null|
+|**2026-02-01**|**Estimating Force Interactions of Deformable Linear Objects from their Shapes**|Unconfirmed|[2602.01085](http://arxiv.org/abs/2602.01085)|null|
+|**2026-02-01**|**A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation**|Unconfirmed|[2602.01067](http://arxiv.org/abs/2602.01067)|null|
+|**2026-01-30**|**Temporally Coherent Imitation Learning via Latent Action Flow Matching for Robotic Manipulation**|Unconfirmed|[2601.23087](http://arxiv.org/abs/2601.23087)|null|
+|**2026-01-30**|**Learning Geometrically-Grounded 3D Visual Representations for View-Generalizable Robotic Manipulation**|Unconfirmed|[2601.22988](http://arxiv.org/abs/2601.22988)|null|
+|**2026-01-30**|**Self-Imitated Diffusion Policy for Efficient and Robust Visual Navigation**|Unconfirmed|[2601.22965](http://arxiv.org/abs/2601.22965)|null|
+|**2026-01-29**|**PoSafeNet: Safe Learning with Poset-Structured Neural Nets**|Unconfirmed|[2601.22356](http://arxiv.org/abs/2601.22356)|null|
+|**2026-01-29**|**Causal Imitation Learning Under Measurement Error and Distribution Shift**|Unconfirmed|[2601.22206](http://arxiv.org/abs/2601.22206)|null|
+|**2026-01-29**|**mjlab: A Lightweight Framework for GPU-Accelerated Robot Learning**|Unconfirmed|[2601.22074](http://arxiv.org/abs/2601.22074)|**[link](https://github.com/mujocolab/mjlab)**|
+|**2026-01-30**|**PocketDP3: Efficient Pocket-Scale 3D Visuomotor Policy**|Unconfirmed|[2601.22018](http://arxiv.org/abs/2601.22018)|null|
+|**2026-01-29**|**Causal World Modeling for Robot Control**|Unconfirmed|[2601.21998](http://arxiv.org/abs/2601.21998)|**[link](https://technology.robbyant.com/lingbot-va)**|
+|**2026-01-29**|**MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts**|Unconfirmed|[2601.21971](http://arxiv.org/abs/2601.21971)|null|
+|**2026-01-29**|**Information Filtering via Variational Regularization for Robot Manipulation**|Unconfirmed|[2601.21926](http://arxiv.org/abs/2601.21926)|null|
 |**2026-01-29**|**When does predictive inverse dynamics outperform behavior cloning?**|Unconfirmed|[2601.21718](http://arxiv.org/abs/2601.21718)|null|
 |**2026-01-29**|**Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation**|Unconfirmed|[2601.21416](http://arxiv.org/abs/2601.21416)|null|
 |**2026-01-29**|**Towards Space-Based Environmentally-Adaptive Grasping**|Unconfirmed|[2601.21394](http://arxiv.org/abs/2601.21394)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-24**|**Scaling Rough Terrain Locomotion with Automatic Curriculum Reinforcement Learning**|Unconfirmed|[2601.17428](http://arxiv.org/abs/2601.17428)|null|
 |**2026-01-24**|**EMPM: Embodied MPM for Modeling and Simulation of Deformable Objects**|Unconfirmed|[2601.17251](http://arxiv.org/abs/2601.17251)|null|
 |**2026-01-23**|**Advancing Improvisation in Human-Robot Construction Collaboration: Taxonomy and Research Roadmap**|Unconfirmed|[2601.17219](http://arxiv.org/abs/2601.17219)|null|
-|**2026-01-23**|**ConceptACT: Episode-Level Concepts for Sample-Efficient Robotic Imitation Learning**|Unconfirmed|[2601.17135](http://arxiv.org/abs/2601.17135)|null|
-|**2026-01-23**|**Boosting Deep Reinforcement Learning with Semantic Knowledge for Robotic Manipulators**|Unconfirmed|[2601.16866](http://arxiv.org/abs/2601.16866)|null|
-|**2026-01-23**|**Sim-to-Real Transfer via a Style-Identified Cycle Consistent Generative Adversarial Network: Zero-Shot Deployment on Robotic Manipulators through Visual Domain Adaptation**|Unconfirmed|[2601.16677](http://arxiv.org/abs/2601.16677)|null|
-|**2026-01-23**|**ReWeaver: Towards Simulation-Ready and Topology-Accurate Garment Reconstruction**|Unconfirmed|[2601.16672](http://arxiv.org/abs/2601.16672)|null|
-|**2026-01-23**|**ReViP: Reducing False Completion in Vision-Language-Action Models with Vision-Proprioception Rebalance**|Unconfirmed|[2601.16667](http://arxiv.org/abs/2601.16667)|null|
-|**2026-01-22**|**Scalable Screw-Theoretic Synthesis for PDE-Based Dynamic Modeling of Multibody Flexible Manipulators**|Unconfirmed|[2601.16242](http://arxiv.org/abs/2601.16242)|null|
-|**2026-01-22**|**DTP: A Simple yet Effective Distracting Token Pruning Framework for Vision-Language Action Models**|Unconfirmed|[2601.16065](http://arxiv.org/abs/2601.16065)|null|
-|**2026-01-22**|**Off-Policy Actor-Critic with Sigmoid-Bounded Entropy for Real-World Robot Learning**|Unconfirmed|[2601.15761](http://arxiv.org/abs/2601.15761)|null|
-|**2026-01-21**|**CompliantVLA-adaptor: VLM-Guided Variable Impedance Action for Safe Contact-Rich Manipulation**|Unconfirmed|[2601.15541](http://arxiv.org/abs/2601.15541)|null|
-|**2026-01-22**|**BayesianVLA: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries**|Unconfirmed|[2601.15197](http://arxiv.org/abs/2601.15197)|null|
-|**2026-01-21**|**UniCon: A Unified System for Efficient Robot Learning Transfers**|Unconfirmed|[2601.14617](http://arxiv.org/abs/2601.14617)|null|
-|**2026-01-20**|**Active Cross-Modal Visuo-Tactile Perception of Deformable Linear Objects**|Unconfirmed|[2601.13979](http://arxiv.org/abs/2601.13979)|null|
-|**2026-01-20**|**A General One-Shot Multimodal Active Perception Framework for Robotic Manipulation: Learning to Predict Optimal Viewpoint**|Unconfirmed|[2601.13639](http://arxiv.org/abs/2601.13639)|null|
-|**2026-01-19**|**Static Is Not Enough: A Comparative Study of VR and SpaceMouse in Static and Dynamic Teleoperation Tasks**|Unconfirmed|[2601.13042](http://arxiv.org/abs/2601.13042)|null|
-|**2026-01-19**|**Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization**|Unconfirmed|[2601.12993](http://arxiv.org/abs/2601.12993)|null|
-|**2026-01-19**|**Imitation learning-based spacecraft rendezvous and docking method with Expert Demonstration**|Unconfirmed|[2601.12952](http://arxiv.org/abs/2601.12952)|**[link](https://github.com/Dongzhou-1996/IL-SRD)**|
-|**2026-01-19**|**ForeDiffusion: Foresight-Conditioned Diffusion Policy via Future View Construction for Robot Manipulation**|Unconfirmed|[2601.12925](http://arxiv.org/abs/2601.12925)|null|
-|**2026-01-19**|**Dynamic Hand Gesture Recognition for Robot Manipulator Tasks**|Unconfirmed|[2601.12918](http://arxiv.org/abs/2601.12918)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 53 / 87 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

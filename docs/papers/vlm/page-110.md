@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-111.html">111</a>
 <a href="./page-112.html">112</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-111.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-10**|**AgriVLN: Vision-and-Language Navigation for Agricultural Robots**|Unconfirmed|[2508.07406](http://arxiv.org/abs/2508.07406)|**[link](https://github.com/AlexTraveling/AgriVLN)**|
+|**2025-08-10**|**Small-Large Collaboration: Training-efficient Concept Personalization for Large VLM using a Meta Personalized Small VLM**|Unconfirmed|[2508.07260](http://arxiv.org/abs/2508.07260)|**[link](https://github.com/Hhankyangg/SLC)**|
+|**2025-08-08**|**Uncertainty-quantified Rollout Policy Adaptation for Unlabelled Cross-domain Temporal Grounding**|Unconfirmed|[2508.06317](http://arxiv.org/abs/2508.06317)|null|
+|**2025-08-08**|**Real-Time 3D Vision-Language Embedding Mapping**|Unconfirmed|[2508.06291](http://arxiv.org/abs/2508.06291)|null|
+|**2025-08-08**|**InfoCausalQA:Can Models Perform Non-explicit Causal Reasoning Based on Infographic?**|Unconfirmed|[2508.06220](http://arxiv.org/abs/2508.06220)|null|
+|**2025-08-08**|**VISTAR:A User-Centric and Role-Driven Benchmark for Text-to-Image Evaluation**|Unconfirmed|[2508.06152](http://arxiv.org/abs/2508.06152)|null|
+|**2025-08-08**|**Q-CLIP: Unleashing the Power of Vision-Language Models for Video Quality Assessment through Unified Cross-Modal Adaptation**|Unconfirmed|[2508.06092](http://arxiv.org/abs/2508.06092)|null|
+|**2025-08-08**|**AdaptInfer: Adaptive Token Pruning for Vision-Language Model Inference with Dynamical Text Guidance**|Unconfirmed|[2508.06084](http://arxiv.org/abs/2508.06084)|**[link](https://github.com/weiczh02/AdaptInfer-base)**|
+|**2025-08-08**|**Fourier-VLM: Compressing Vision Tokens in the Frequency Domain for Large Vision-Language Models**|Unconfirmed|[2508.06038](http://arxiv.org/abs/2508.06038)|null|
+|**2025-08-08**|**More Is Better: A MoE-Based Emotion Recognition Framework with Human Preference Alignment**|Unconfirmed|[2508.06036](http://arxiv.org/abs/2508.06036)|**[link](https://github.com/zhuyjan/MER2025-MRAC25)**|
+|**2025-08-08**|**Mediator-Guided Multi-Agent Collaboration among Open-Source Models for Medical Decision-Making**|Unconfirmed|[2508.05996](http://arxiv.org/abs/2508.05996)|null|
+|**2025-08-08**|**PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation**|Unconfirmed|[2508.05976](http://arxiv.org/abs/2508.05976)|null|
+|**2025-08-07**|**HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing**|Unconfirmed|[2508.05899](http://arxiv.org/abs/2508.05899)|**[link](https://github.com/bzx20/Holodeck2.0)**|
+|**2025-08-07**|**ETTA: Efficient Test-Time Adaptation for Vision-Language Models through Dynamic Embedding Updates**|Unconfirmed|[2508.05898](http://arxiv.org/abs/2508.05898)|**[link](https://github.com/hamidreza-dastmalchi/ETTA)**|
+|**2025-08-07**|**Follow-Your-Instruction: A Comprehensive MLLM Agent for World Data Synthesis**|Unconfirmed|[2508.05580](http://arxiv.org/abs/2508.05580)|null|
+|**2025-08-07**|**Adapting Vision-Language Models Without Labels: A Comprehensive Survey**|Unconfirmed|[2508.05547](http://arxiv.org/abs/2508.05547)|**[link](https://github.com/tim-learn/Awesome-LabelFree-VLMs})**|
 |**2025-08-07**|**Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions**|Unconfirmed|[2508.05430](http://arxiv.org/abs/2508.05430)|**[link](https://github.com/hbaniecki/fixlip)**|
 |**2025-08-07**|**From Detection to Correction: Backdoor-Resilient Face Recognition via Vision-Language Trigger Detection and Noise-Based Neutralization**|Unconfirmed|[2508.05409](http://arxiv.org/abs/2508.05409)|null|
 |**2025-08-07**|**DeepPHY: Benchmarking Agentic VLMs on Physical Reasoning**|Unconfirmed|[2508.05405](http://arxiv.org/abs/2508.05405)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-01**|**Analyze-Prompt-Reason: A Collaborative Agent-Based Framework for Multi-Image Vision-Language Reasoning**|Unconfirmed|[2508.00356](http://arxiv.org/abs/2508.00356)|null|
 |**2025-08-01**|**Evaluating the Efficacy of Large Language Models for Generating Fine-Grained Visual Privacy Policies in Homes**|Unconfirmed|[2508.00321](http://arxiv.org/abs/2508.00321)|null|
 |**2025-08-01**|**DocTron-Formula: Generalized Formula Recognition in Complex and Structured Scenarios**|Unconfirmed|[2508.00311](http://arxiv.org/abs/2508.00311)|null|
-|**2025-08-01**|**Instruction-Grounded Visual Projectors for Continual Learning of Generative Vision-Language Models**|Unconfirmed|[2508.00260](http://arxiv.org/abs/2508.00260)|null|
-|**2025-08-01**|**Towards Higher Effective Rank in Parameter-efficient Fine-tuning using Khatri--Rao Product**|Unconfirmed|[2508.00230](http://arxiv.org/abs/2508.00230)|null|
-|**2025-07-31**|**On the Risk of Misleading Reports: Diagnosing Textual Biases in Multimodal Clinical AI**|Unconfirmed|[2508.00171](http://arxiv.org/abs/2508.00171)|null|
-|**2025-07-31**|**ART: Adaptive Relation Tuning for Generalized Relation Prediction**|Unconfirmed|[2507.23543](http://arxiv.org/abs/2507.23543)|null|
-|**2025-07-23**|**InstructVLA: Vision-Language-Action Instruction Tuning from Understanding to Manipulation**|Unconfirmed|[2507.17520](http://arxiv.org/abs/2507.17520)|null|
-|**2025-07-23**|**Dynamic Scoring with Enhanced Semantics for Training-Free Human-Object Interaction Detection**|Unconfirmed|[2507.17456](http://arxiv.org/abs/2507.17456)|**[link](https://github.com/francescotonini/dysco)**|
-|**2025-07-23**|**VLM-Guided Visual Place Recognition for Planet-Scale Geo-Localization**|Unconfirmed|[2507.17455](http://arxiv.org/abs/2507.17455)|null|
-|**2025-07-23**|**Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection**|Unconfirmed|[2507.17436](http://arxiv.org/abs/2507.17436)|null|
-|**2025-07-23**|**Language-Conditioned Open-Vocabulary Mobile Manipulation with Pretrained Models**|Unconfirmed|[2507.17379](http://arxiv.org/abs/2507.17379)|null|
-|**2025-07-23**|**RoadBench: A Vision-Language Foundation Model and Benchmark for Road Damage Understanding**|Unconfirmed|[2507.17353](http://arxiv.org/abs/2507.17353)|null|
-|**2025-07-23**|**HySafe-AI: Hybrid Safety Architectural Analysis Framework for AI Systems: A Case Study**|Unconfirmed|[2507.17118](http://arxiv.org/abs/2507.17118)|null|
-|**2025-07-23**|**FedVLM: Scalable Personalized Vision-Language Models through Federated Learning**|Unconfirmed|[2507.17088](http://arxiv.org/abs/2507.17088)|null|
-|**2025-07-22**|**VL-CLIP: Enhancing Multimodal Recommendations via Visual Grounding and LLM-Augmented CLIP Embeddings**|Unconfirmed|[2507.17080](http://arxiv.org/abs/2507.17080)|null|
-|**2025-07-22**|**Controllable Hybrid Captioner for Improved Long-form Video Understanding**|Unconfirmed|[2507.17047](http://arxiv.org/abs/2507.17047)|null|
-|**2025-07-22**|**Semi-off-Policy Reinforcement Learning for Vision-Language Slow-thinking Reasoning**|Unconfirmed|[2507.16814](http://arxiv.org/abs/2507.16814)|null|
-|**2025-07-22**|**Cooling Matters: Benchmarking Large Language Models and Vision-Language Models on Liquid-Cooled Versus Air-Cooled H100 GPU Systems**|Unconfirmed|[2507.16781](http://arxiv.org/abs/2507.16781)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 110 / 130 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-111.html">111</a>
 <a href="./page-112.html">112</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-111.html" rel="next">下一页</a>
 </nav>
 

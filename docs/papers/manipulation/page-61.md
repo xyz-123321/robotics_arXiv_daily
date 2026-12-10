@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 61 / 87 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 61 / 87 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-21**|**VLA-4D: Embedding 4D Awareness into Vision-Language-Action Models for SpatioTemporally Coherent Robotic Manipulation**|Unconfirmed|[2511.17199](http://arxiv.org/abs/2511.17199)|null|
+|**2025-11-21**|**H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation**|Unconfirmed|[2511.17079](http://arxiv.org/abs/2511.17079)|**[link](https://github.com/JiuTian-VL/H-GAR)**|
+|**2025-11-21**|**MfNeuPAN: Proactive End-to-End Navigation in Dynamic Environments via Direct Multi-Frame Point Constraints**|Unconfirmed|[2511.17013](http://arxiv.org/abs/2511.17013)|null|
+|**2025-11-21**|**Stable Offline Hand-Eye Calibration for any Robot with Just One Mark**|Unconfirmed|[2511.17001](http://arxiv.org/abs/2511.17001)|null|
+|**2025-11-20**|**Dexterity from Smart Lenses: Multi-Fingered Robot Manipulation with In-the-Wild Human Demonstrations**|Unconfirmed|[2511.16661](http://arxiv.org/abs/2511.16661)|null|
+|**2025-11-20**|**InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy**|Unconfirmed|[2511.16651](http://arxiv.org/abs/2511.16651)|null|
+|**2025-11-20**|**Toward Artificial Palpation: Representation Learning of Touch on Soft Bodies**|Unconfirmed|[2511.16596](http://arxiv.org/abs/2511.16596)|null|
+|**2025-11-20**|**Green Resilience of Cyber-Physical Systems: Doctoral Dissertation**|Unconfirmed|[2511.16593](http://arxiv.org/abs/2511.16593)|null|
+|**2025-11-21**|**VLA-Pruner: Temporal-Aware Dual-Level Visual Token Pruning for Efficient Vision-Language-Action Inference**|Unconfirmed|[2511.16449](http://arxiv.org/abs/2511.16449)|null|
+|**2025-11-20**|**Graph Neural Networks for Surgical Scene Segmentation**|Unconfirmed|[2511.16430](http://arxiv.org/abs/2511.16430)|null|
+|**2025-11-20**|**LAOF: Robust Latent Action Learning with Optical Flow Constraints**|Unconfirmed|[2511.16407](http://arxiv.org/abs/2511.16407)|**[link](https://github.com/XizoB/LAOF)**|
+|**2025-11-20**|**Homogeneous Proportional-Integral-Derivative Controller in Mobile Robotic Manipulators**|Unconfirmed|[2511.16406](http://arxiv.org/abs/2511.16406)|null|
+|**2025-11-20**|**Robot Metacognition: Decision Making with Confidence for Tool Invention**|Unconfirmed|[2511.16390](http://arxiv.org/abs/2511.16390)|null|
+|**2025-11-20**|**Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning**|Unconfirmed|[2511.16333](http://arxiv.org/abs/2511.16333)|null|
+|**2025-11-20**|**Safe and Optimal Variable Impedance Control via Certified Reinforcement Learning**|Unconfirmed|[2511.16330](http://arxiv.org/abs/2511.16330)|null|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-20**|**DynaMimicGen: A Data Generation Framework for Robot Learning of Dynamic Tasks**|Unconfirmed|[2511.16223](http://arxiv.org/abs/2511.16223)|null|
+|**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
 |**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|Unconfirmed|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
 |**2025-11-20**|**EvoVLA: Self-Evolving Vision-Language-Action Model**|Unconfirmed|[2511.16166](http://arxiv.org/abs/2511.16166)|**[link](https://github.com/AIGeeksGroup/EvoVLA)**|
 |**2025-11-20**|**MagBotSim: Physics-Based Simulation and Reinforcement Learning Environments for Magnetic Robotics**|Unconfirmed|[2511.16158](http://arxiv.org/abs/2511.16158)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-18**|**Achieving Safe Control Online through Integration of Harmonic Control Lyapunov-Barrier Functions with Unsafe Object-Centric Action Policies**|Unconfirmed|[2511.14434](http://arxiv.org/abs/2511.14434)|null|
 |**2025-11-18**|**Self-Supervised Multisensory Pretraining for Contact-Rich Robot Reinforcement Learning**|Unconfirmed|[2511.14427](http://arxiv.org/abs/2511.14427)|null|
 |**2025-11-18**|**Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning**|Unconfirmed|[2511.14396](http://arxiv.org/abs/2511.14396)|**[link](https://qhemu.github.io/CCoL/)**|
-|**2025-11-18**|**MA-SLAM: Active SLAM in Large-Scale Unknown Environment using Map Aware Deep Reinforcement Learning**|Unconfirmed|[2511.14330](http://arxiv.org/abs/2511.14330)|null|
-|**2025-11-18**|**NeuralBoneReg: A Novel Self-Supervised Method for Robust and Accurate Multi-Modal Bone Surface Registration**|Unconfirmed|[2511.14286](http://arxiv.org/abs/2511.14286)|null|
-|**2025-11-18**|**Towards Deploying VLA without Fine-Tuning: Plug-and-Play Inference-Time VLA Policy Steering via Embodied Evolutionary Diffusion**|Unconfirmed|[2511.14178](http://arxiv.org/abs/2511.14178)|null|
-|**2025-11-18**|**RoboTidy : A 3D Gaussian Splatting Household Tidying Benchmark for Embodied Navigation and Action**|Unconfirmed|[2511.14161](http://arxiv.org/abs/2511.14161)|null|
-|**2025-11-18**|**AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2511.14148](http://arxiv.org/abs/2511.14148)|**[link](https://github.com/YuhuaJiang2002/AsyncVLA)**|
-|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|Unconfirmed|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
-|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|Unconfirmed|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
-|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|Unconfirmed|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
-|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|Unconfirmed|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
-|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|Unconfirmed|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
-|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|Unconfirmed|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
-|**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|Unconfirmed|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
-|**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|Unconfirmed|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
-|**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|Unconfirmed|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
-|**2025-11-17**|**Learning Branching Policies for MILPs with Proximal Policy Optimization**|Unconfirmed|[2511.12986](http://arxiv.org/abs/2511.12986)|null|
-|**2025-11-17**|**ArtiWorld: LLM-Driven Articulation of 3D Objects in Scenes**|Unconfirmed|[2511.12977](http://arxiv.org/abs/2511.12977)|null|
-|**2025-11-17**|**DiffuDepGrasp: Diffusion-based Depth Noise Modeling Empowers Sim2Real Robotic Grasping**|Unconfirmed|[2511.12912](http://arxiv.org/abs/2511.12912)|null|
-|**2025-11-17**|**Uni-Hand: Universal Hand Motion Forecasting in Egocentric Views**|Unconfirmed|[2511.12878](http://arxiv.org/abs/2511.12878)|**[link](https://github.com/IRMVLab/UniHand)**|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 61 / 87 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 61 / 87 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 48 / 130 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 48 / 131 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-49.html">49</a>
 <a href="./page-50.html">50</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-49.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-12**|**20/20 Vision Language Models: A Prescription for Better VLMs through Data Curation Alone**|Unconfirmed|[2605.11405](http://arxiv.org/abs/2605.11405)|**[link](https://www.datologyai.com/)**|
+|**2026-05-11**|**Vision2Code: A Multi-Domain Benchmark for Evaluating Image-to-Code Generation**|Unconfirmed|[2605.11307](http://arxiv.org/abs/2605.11307)|**[link](https://image2code.github.io/vision2code/)**|
+|**2026-05-11**|**RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark**|Unconfirmed|[2605.10921](http://arxiv.org/abs/2605.10921)|**[link](https://robomemarena.github.io)**|
+|**2026-05-11**|**WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation**|Unconfirmed|[2605.10912](http://arxiv.org/abs/2605.10912)|**[link](https://github.com/internlm/WildClawBench)**|
+|**2026-05-11**|**Grounded or Guessing? LVLM Confidence Estimation via Blind-Image Contrastive Ranking**|Unconfirmed|[2605.10893](http://arxiv.org/abs/2605.10893)|null|
+|**2026-05-11**|**Count Anything at Any Granularity**|Unconfirmed|[2605.10887](http://arxiv.org/abs/2605.10887)|**[link](https://verg-avesta.github.io/KubriCount/)**|
+|**2026-05-11**|**Learning More from Less: Exploiting Counterfactuals for Data-Efficient Chart Understanding**|Unconfirmed|[2605.10855](http://arxiv.org/abs/2605.10855)|null|
+|**2026-05-11**|**Verification Mirage: Mapping the Reliability Boundary of Self-Verification in Medical VQA**|Unconfirmed|[2605.10850](http://arxiv.org/abs/2605.10850)|null|
+|**2026-05-11**|**Probing Cross-modal Information Hubs in Audio-Visual LLMs**|Unconfirmed|[2605.10815](http://arxiv.org/abs/2605.10815)|**[link](https://github.com/kaistmm/crossmodal-hub)**|
+|**2026-05-11**|**Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization**|Unconfirmed|[2605.10764](http://arxiv.org/abs/2605.10764)|null|
+|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|Unconfirmed|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
+|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
+|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|Unconfirmed|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
+|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|Unconfirmed|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
+|**2026-05-11**|**Progressive Photorealistic Simplification**|Unconfirmed|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
+|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|Unconfirmed|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
 |**2026-05-11**|**AnomalyClaw: A Universal Visual Anomaly Detection Agent via Tool-Grounded Refutation**|Unconfirmed|[2605.10397](http://arxiv.org/abs/2605.10397)|**[link](https://github.com/jam-cc/AnomalyClaw)**|
 |**2026-05-11**|**SleepWalk: A Three-Tier Benchmark for Stress-Testing Instruction-Guided Vision-Language Navigation**|Unconfirmed|[2605.10376](http://arxiv.org/abs/2605.10376)|null|
 |**2026-05-11**|**How Mobile World Model Guides GUI Agents?**|Unconfirmed|[2605.10347](http://arxiv.org/abs/2605.10347)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-07**|**PlotPick: AI-powered batch extraction of numerical data from scientific figures**|Unconfirmed|[2605.06021](http://arxiv.org/abs/2605.06021)|**[link](https://plotpick.streamlit.app)**|
 |**2026-05-07**|**4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding**|Unconfirmed|[2605.05997](http://arxiv.org/abs/2605.05997)|**[link](https://github.com/zhangquanchen/4DThinker)**|
 |**2026-05-07**|**Plug-and-play Class-aware Knowledge Injection for Prompt Learning with Visual-Language Model**|Unconfirmed|[2605.05910](http://arxiv.org/abs/2605.05910)|**[link](https://github.com/yjh576/CAKI}{this)**|
-|**2026-05-07**|**Unifying Scientific Communication: Fine-Grained Correspondence Across Scientific Media**|Unconfirmed|[2605.05831](http://arxiv.org/abs/2605.05831)|**[link](https://github.com/meghamariamkm2002/MCD)**|
-|**2026-05-07**|**ChartZero: Synthetic Priors Enable Zero Shot Chart Data Extraction**|Unconfirmed|[2605.05820](http://arxiv.org/abs/2605.05820)|null|
-|**2026-05-07**|**CXR-ContraBench: Benchmarking Negated-Option Attraction in Medical VLMs**|Unconfirmed|[2605.05810](http://arxiv.org/abs/2605.05810)|**[link](https://github.com/fangzr/cxr-contrabench-code)**|
-|**2026-05-07**|**Large Vision-Language Models Get Lost in Attention**|Unconfirmed|[2605.05668](http://arxiv.org/abs/2605.05668)|null|
-|**2026-05-07**|**AffectSeek: Agentic Affective Understanding in Long Videos under Vague User Queries**|Unconfirmed|[2605.05640](http://arxiv.org/abs/2605.05640)|null|
-|**2026-05-07**|**Leveraging Image Generators to Address Training Data Scarcity: The Gen4Regen Dataset for Forest Regeneration Mapping**|Unconfirmed|[2605.05627](http://arxiv.org/abs/2605.05627)|null|
-|**2026-05-07**|**SPARK: Self-Play with Asymmetric Reward from Knowledge Graphs**|Unconfirmed|[2605.05546](http://arxiv.org/abs/2605.05546)|null|
-|**2026-05-06**|**FoodCHA: Multi-Modal LLM Agent for Fine-Grained Food Analysis**|Unconfirmed|[2605.05499](http://arxiv.org/abs/2605.05499)|null|
-|**2026-05-06**|**PRISM: Perception Reasoning Interleaved for Sequential Decision Making**|Unconfirmed|[2605.05407](http://arxiv.org/abs/2605.05407)|null|
-|**2026-05-06**|**Open-SAT: LLM-Guided Query Embedding Refinement for Open-Vocabulary Object Retrieval in Satellite Imagery**|Unconfirmed|[2605.05344](http://arxiv.org/abs/2605.05344)|null|
-|**2026-05-06**|**Wasserstein-Aligned Localisation for VLM-Based Distributional OOD Detection in Medical Imaging**|Unconfirmed|[2605.05161](http://arxiv.org/abs/2605.05161)|**[link](https://github.com/bkainz/WALDO_MICCAI26_demo)**|
-|**2026-05-06**|**Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation**|Unconfirmed|[2605.05054](http://arxiv.org/abs/2605.05054)|null|
-|**2026-05-06**|**When Relations Break: Analyzing Relation Hallucination in Vision-Language Model Under Rotation and Noise**|Unconfirmed|[2605.05045](http://arxiv.org/abs/2605.05045)|null|
-|**2026-05-06**|**Prompt-Anchored Vision-Text Distillation for Lifelong Person Re-identification**|Unconfirmed|[2605.05027](http://arxiv.org/abs/2605.05027)|**[link](https://github.com/zu-zi/PAD)**|
-|**2026-05-06**|**FairEnc: A Fair Vision-Language Model with Fair Vision and Text Encoders for Glaucoma Detection**|Unconfirmed|[2605.04882](http://arxiv.org/abs/2605.04882)|**[link](https://github.com/Mohamed-Elhabebe/FairEnc)**|
-|**2026-05-06**|**Reward-Decomposed Reinforcement Learning for Immersive Video Role-Playing**|Unconfirmed|[2605.04733](http://arxiv.org/abs/2605.04733)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 48 / 130 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 48 / 131 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-49.html">49</a>
 <a href="./page-50.html">50</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-49.html" rel="next">下一页</a>
 </nav>
 

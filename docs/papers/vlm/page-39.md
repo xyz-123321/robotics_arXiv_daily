@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 39 / 130 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-40.html">40</a>
 <a href="./page-41.html">41</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-40.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-07**|**Structured-Condensed Prompt Tuning in Vision-Language Models for Fine-grained Image Recognition**|Unconfirmed|[2607.06185](http://arxiv.org/abs/2607.06185)|null|
+|**2026-07-07**|**EAGOR: Embodied Reasoning in Omni-direction**|Unconfirmed|[2607.06165](http://arxiv.org/abs/2607.06165)|null|
+|**2026-07-07**|**DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control**|Unconfirmed|[2607.05883](http://arxiv.org/abs/2607.05883)|null|
+|**2026-07-07**|**AVA-VLM: Adaptive Visual Attention-Vision Language Model for In-the-Wild Construction Site Monitoring**|Unconfirmed|[2607.05859](http://arxiv.org/abs/2607.05859)|null|
+|**2026-07-07**|**SAMPLe: SAM-based Optimizer for Prompt Learning in VLMs**|Unconfirmed|[2607.05727](http://arxiv.org/abs/2607.05727)|null|
+|**2026-07-07**|**Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding**|Unconfirmed|[2607.05722](http://arxiv.org/abs/2607.05722)|null|
+|**2026-07-06**|**Cross-Contextual Vision-Language Adaptation with LoRA for Personalized Severe Adverse Event Detection in Clinical Wound Monitoring**|Unconfirmed|[2607.05625](http://arxiv.org/abs/2607.05625)|null|
+|**2026-07-06**|**Foundation Models for Automatic CAD Generation**|Unconfirmed|[2607.05573](http://arxiv.org/abs/2607.05573)|null|
+|**2026-07-06**|**Harnessing Generative Image Models for Training-Free Primitive Shape Abstraction**|Unconfirmed|[2607.05568](http://arxiv.org/abs/2607.05568)|null|
+|**2026-07-06**|**Beyond Isolated Objects: Relationship-aware Open Vocabulary Scene Understanding via 3D Scene Graph Analysis**|Unconfirmed|[2607.05348](http://arxiv.org/abs/2607.05348)|**[link](https://cxavireh.github.io/relgraphov-projectpage)**|
+|**2026-07-06**|**Evaluating and Understanding Model Editing for Medical Vision Language Models**|Unconfirmed|[2607.05310](http://arxiv.org/abs/2607.05310)|**[link](https://github.com/BioMed-AI-Lab-U-Michgan/M3Bench)**|
+|**2026-07-06**|**Is the Geometry Doing the Work? An Operating-Point Audit of Hierarchy in Hyperbolic Vision-Language Models**|Unconfirmed|[2607.05268](http://arxiv.org/abs/2607.05268)|**[link](https://openreview.net/forum?id=Rj5ewBz62j)**|
+|**2026-07-06**|**SteelBench: Evaluating Vision-Language Models in Real-World Industrial Environments**|Unconfirmed|[2607.05264](http://arxiv.org/abs/2607.05264)|null|
+|**2026-07-06**|**Repurposing CLIP to Localize at Pixel Level**|Unconfirmed|[2607.05253](http://arxiv.org/abs/2607.05253)|null|
+|**2026-07-06**|**A Multimodal Reasoning Typology for Grounding Chart-Image Coherence in Science Communication**|Unconfirmed|[2607.05222](http://arxiv.org/abs/2607.05222)|null|
+|**2026-07-06**|**HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better**|Unconfirmed|[2607.04884](http://arxiv.org/abs/2607.04884)|null|
 |**2026-07-06**|**DeGenseGS: Geometrically and Semantically Decoupled Surgical Scene Understanding in 4D Gaussian Splatting**|Unconfirmed|[2607.04761](http://arxiv.org/abs/2607.04761)|null|
 |**2026-07-06**|**Solve the Missing First Step: Can VLMs Standardize Raw Heterogeneous Medical Data?**|Unconfirmed|[2607.04694](http://arxiv.org/abs/2607.04694)|null|
 |**2026-07-06**|**Does It Fail to See or Fail to Know? Attributing Errors in Vision-Language Models**|Unconfirmed|[2607.04683](http://arxiv.org/abs/2607.04683)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-01**|**Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning**|Unconfirmed|[2607.01191](http://arxiv.org/abs/2607.01191)|**[link](https://github.com/ZJU-REAL/Perceive-to-Reason)**|
 |**2026-07-01**|**Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach**|Unconfirmed|[2607.01115](http://arxiv.org/abs/2607.01115)|null|
 |**2026-07-01**|**LongVQUBench: Benchmarking Long-Term Video Quality Understanding of Vision-Language Models**|Unconfirmed|[2607.01086](http://arxiv.org/abs/2607.01086)|null|
-|**2026-07-01**|**Where Am I? Semantic Map Grounding via Vision-Language Models for Multi-Modal Localization**|Unconfirmed|[2607.01079](http://arxiv.org/abs/2607.01079)|null|
-|**2026-07-01**|**RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation**|Unconfirmed|[2607.01060](http://arxiv.org/abs/2607.01060)|**[link](https://byeongguks.github.io/RoboWorld/)**|
-|**2026-07-01**|**GenAU: Language-Grounded Industrial Anomaly Understanding with Vision-Language Models**|Unconfirmed|[2607.01049](http://arxiv.org/abs/2607.01049)|null|
-|**2026-07-01**|**GMO-E $^2$ DIT: Grounded Multi-Operation Editing for E-Commerce Images**|Unconfirmed|[2607.00920](http://arxiv.org/abs/2607.00920)|null|
-|**2026-07-01**|**LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives**|Unconfirmed|[2607.00784](http://arxiv.org/abs/2607.00784)|null|
-|**2026-07-01**|**M2Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning**|Unconfirmed|[2607.00685](http://arxiv.org/abs/2607.00685)|null|
-|**2026-07-01**|**AdaBoosting Text Prompts for Vision-Language Models**|Unconfirmed|[2607.00684](http://arxiv.org/abs/2607.00684)|null|
-|**2026-07-01**|**DART: Difficulty-Adaptive Routing for Zero-Shot Video Temporal Grounding**|Unconfirmed|[2607.00672](http://arxiv.org/abs/2607.00672)|null|
-|**2026-07-01**|**Checked Program Recovery from Execution Video: A Sound Oracle for Untrusted Generators**|Unconfirmed|[2607.00635](http://arxiv.org/abs/2607.00635)|null|
-|**2026-07-01**|**MindEdit-Bench: Benchmarking Object-Level Counterfactual Spatial Reasoning in VLMs from In-the-Wild Photos**|Unconfirmed|[2607.00491](http://arxiv.org/abs/2607.00491)|**[link](https://huggingface.co/datasets/ZODAOfficial/MindEdit-Bench)**|
-|**2026-07-01**|**VLM-AR3L: Vision-Language Models for Absolute and Relative Rewards in Reinforcement Learning**|Unconfirmed|[2607.00483](http://arxiv.org/abs/2607.00483)|**[link](https://vlm-ar3l.github.io/})**|
-|**2026-07-01**|**StochasT: Learning with Stochastic Turn Depth for Visual Instruction Tuning**|Unconfirmed|[2607.00465](http://arxiv.org/abs/2607.00465)|**[link](https://yuanqing-ai.github.io/StochasT)**|
-|**2026-07-01**|**Information-Regularized Attention for Visual-Centric Reasoning**|Unconfirmed|[2607.00434](http://arxiv.org/abs/2607.00434)|null|
-|**2026-07-01**|**Selective Test-Time Debiasing for CLIP via Reward Gating**|Unconfirmed|[2607.00423](http://arxiv.org/abs/2607.00423)|null|
-|**2026-07-01**|**ReShift: Aha-Moment-Driven Reasoning-Level Backdoor Attacks on Vision-Language Models**|Unconfirmed|[2607.00361](http://arxiv.org/abs/2607.00361)|null|
-|**2026-07-01**|**Personalized Object Identification and Localization via In-Context Inference with Vision-Language Models**|Unconfirmed|[2607.00357](http://arxiv.org/abs/2607.00357)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 39 / 130 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-40.html">40</a>
 <a href="./page-41.html">41</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-40.html" rel="next">下一页</a>
 </nav>
 

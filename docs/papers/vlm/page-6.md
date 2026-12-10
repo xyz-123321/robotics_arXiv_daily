@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 6 / 130 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.29112)</small>|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
+|**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|Purdue University <small>[Source](https://arxiv.org/html/2611.28917)</small>|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
+|**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.28775)</small>|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Northwestern Polytechnical University<br>Alibaba Cloud Computing <small>[Source](https://arxiv.org/html/2611.28551)</small>|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|Unconfirmed|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
+|**2026-11-20**|**StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning**|The Hong Kong University of Science and Technology<br>HKUST <small>[Source](https://arxiv.org/html/2611.27915)</small>|[2611.27915](https://arxiv.org/abs/2611.27915)|**[link](https://xpeng-robotics.github.io/stereovlm/)**|
+|**2026-11-20**|**An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory**|Unconfirmed|[2611.27782](https://arxiv.org/abs/2611.27782)|null|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Zhejiang University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.27689)</small>|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
+|**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|Zhiyuan College<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.27639)</small>|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
+|**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
+|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Tongji University<br>Peking University <small>[Source](https://arxiv.org/html/2611.27187)</small>|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
+|**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|University of Massachusetts at Amherst<br>University of Minnesota - Twin Cities <small>[Source](https://arxiv.org/html/2611.27182)</small>|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
+|**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
+|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|University of Pittsburgh<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2611.26902)</small>|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
+|**2026-11-19**|**TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?**|Meta Reality Labs<br>Yale University <small>[Source](https://arxiv.org/html/2611.26883)</small>|[2611.26883](https://arxiv.org/abs/2611.26883)|null|
 |**2026-11-19**|**3D Open-Vocabulary Detection via Visual Alignment and Generative Captions**|Unconfirmed|[2611.26842](https://arxiv.org/abs/2611.26842)|null|
 |**2026-11-19**|**MomentMem: Memorizing Key Moments for Robot Manipulation**|Peking University<br>Li Auto Inc <small>[Source](https://arxiv.org/html/2611.26745)</small>|[2611.26745](https://arxiv.org/abs/2611.26745)|**[link](https://github.com/PKU-VaLuE-Lab/MomentMem)**|
 |**2026-11-19**|**Probing the "Conscious" Mind: Selective Access and Global Workspace in Vision-Language Models**|Unconfirmed|[2611.26590](http://arxiv.org/abs/2611.26590)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
 |**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Beijing Institute of Technology<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.25436)</small>|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
 |**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
-|**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|George Mason University <small>[Source](https://arxiv.org/html/2611.25389)</small>|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
-|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Beijing Normal University<br>Beijing Jiaotong University <small>[Source](https://arxiv.org/html/2611.25369)</small>|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
-|**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|University of Technology Sydney<br>Adelaide University <small>[Source](https://arxiv.org/html/2611.25297)</small>|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
-|**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|Unconfirmed|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
-|**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|Oklahoma State University<br>OK <small>[Source](https://arxiv.org/html/2611.25243)</small>|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
-|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|ETH Zurich<br>Apple <small>[Source](https://arxiv.org/html/2611.25215)</small>|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
-|**2026-11-18**|**Recurrent Vision Language Models Solve the Shell Game**|Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.25210)</small>|[2611.25210](http://arxiv.org/abs/2611.25210)|null|
-|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.25199)</small>|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
-|**2026-11-18**|**UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation**|SSE<br>CUHKSZ <small>[Source](https://arxiv.org/html/2611.24941)</small>|[2611.24941](http://arxiv.org/abs/2611.24941)|**[link](https://ultratex.vercel.app/)**|
-|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|Unconfirmed|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
-|**2026-11-18**|**Read Together, Answer Apart: How Earlier Questions Help Vision-Language Models Look**|South China Normal University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24785)</small>|[2611.24785](http://arxiv.org/abs/2611.24785)|null|
-|**2026-11-18**|**Jeveration: System One Models Now Generate**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.24738)</small>|[2611.24738](http://arxiv.org/abs/2611.24738)|**[link](https://github.com/Carol-lyh/Jeveration)**|
-|**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Unconfirmed|[2611.24643](http://arxiv.org/abs/2611.24643)|null|
-|**2026-11-18**|**EgoJev: Finding Evidence in Egocentric Video by Reading VLM Decisions**|Harvard University <small>[Source](https://arxiv.org/html/2611.24616)</small>|[2611.24616](http://arxiv.org/abs/2611.24616)|null|
-|**2026-11-18**|**Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models**|Kotak IISc AI-ML Centre<br>Indian Institute of Science <small>[Source](https://arxiv.org/html/2611.24327)</small>|[2611.24327](https://arxiv.org/abs/2611.24327)|null|
-|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|University of Science and Technology of China<br>Institute of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.24182)</small>|[2611.24182](https://arxiv.org/abs/2611.24182)|**[link](https://derek0907.github.io/ART/)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 6 / 130 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 

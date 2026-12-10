@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-115.html">115</a>
 <a href="./page-116.html">116</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-115.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-06**|**VLM-TDP: VLM-guided Trajectory-conditioned Diffusion Policy for Robust Long-Horizon Manipulation**|Unconfirmed|[2507.04524](http://arxiv.org/abs/2507.04524)|null|
+|**2025-07-08**|**FA: Forced Prompt Learning of Vision-Language Models for Out-of-Distribution Detection**|Unconfirmed|[2507.04511](http://arxiv.org/abs/2507.04511)|**[link](https://github.com/0xFAFA/FA)**|
+|**2025-07-06**|**MVL-Loc: Leveraging Vision-Language Model for Generalizable Multi-Scene Camera Relocalization**|Unconfirmed|[2507.04509](http://arxiv.org/abs/2507.04509)|null|
+|**2025-07-06**|**Think Twice Before You Judge: Mixture of Dual Reasoning Experts for Multimodal Sarcasm Detection**|Unconfirmed|[2507.04458](http://arxiv.org/abs/2507.04458)|null|
+|**2025-07-06**|**Multi-Modal Semantic Parsing for the Interpretation of Tombstone Inscriptions**|Unconfirmed|[2507.04377](http://arxiv.org/abs/2507.04377)|null|
+|**2025-07-05**|**LVLM-Composer's Explicit Planning for Image Generation**|Unconfirmed|[2507.04152](http://arxiv.org/abs/2507.04152)|null|
+|**2025-07-05**|**Unlocking Compositional Control: Self-Supervision for LVLM-Based Image Generation**|Unconfirmed|[2507.04151](http://arxiv.org/abs/2507.04151)|null|
+|**2025-07-05**|**PresentAgent: Multimodal Agent for Presentation Video Generation**|Unconfirmed|[2507.04036](http://arxiv.org/abs/2507.04036)|**[link](https://github.com/AIGeeksGroup/PresentAgent)**|
+|**2025-07-05**|**A Comparative Study of Specialized LLMs as Dense Retrievers**|Unconfirmed|[2507.03958](http://arxiv.org/abs/2507.03958)|null|
+|**2025-07-03**|**ArtGS:3D Gaussian Splatting for Interactive Visual-Physical Modeling and Manipulation of Articulated Objects**|Unconfirmed|[2507.02600](http://arxiv.org/abs/2507.02600)|null|
+|**2025-07-02**|**cVLA: Towards Efficient Camera-Space VLAs**|Unconfirmed|[2507.02190](http://arxiv.org/abs/2507.02190)|null|
+|**2025-07-02**|**Large Language Models for Crash Detection in Video: A Survey of Methods, Datasets, and Challenges**|Unconfirmed|[2507.02074](http://arxiv.org/abs/2507.02074)|null|
+|**2025-07-01**|**Temporal Chain of Thought: Long-Video Understanding by Thinking in Frames**|Unconfirmed|[2507.02001](http://arxiv.org/abs/2507.02001)|null|
+|**2025-07-02**|**How Do Vision-Language Models Process Conflicting Information Across Modalities?**|Unconfirmed|[2507.01790](http://arxiv.org/abs/2507.01790)|**[link](https://github.com/ethahtz/vlm_conflicting_info_processing)**|
+|**2025-07-02**|**Facial Emotion Learning with Text-Guided Multiview Fusion via Vision-Language Model for 3D/4D Facial Expression Recognition**|Unconfirmed|[2507.01673](http://arxiv.org/abs/2507.01673)|null|
+|**2025-07-02**|**MARVIS: Modality Adaptive Reasoning over VISualizations**|Unconfirmed|[2507.01544](http://arxiv.org/abs/2507.01544)|**[link](https://github.com/penfever/marvis)**|
 |**2025-07-02**|**Following the Clues: Experiments on Person Re-ID using Cross-Modal Intelligence**|Unconfirmed|[2507.01504](http://arxiv.org/abs/2507.01504)|**[link](https://github.com/RAufschlaeger/cRID)**|
 |**2025-07-02**|**BioMARS: A Multi-Agent Robotic System for Autonomous Biological Experiments**|Unconfirmed|[2507.01485](http://arxiv.org/abs/2507.01485)|null|
 |**2025-07-03**|**TriVLA: A Triple-System-Based Unified Vision-Language-Action Model for General Robot Control**|Unconfirmed|[2507.01424](http://arxiv.org/abs/2507.01424)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-29**|**Decoding Memes: Benchmarking Narrative Role Classification across Multilingual and Multimodal Models**|Unconfirmed|[2506.23122](http://arxiv.org/abs/2506.23122)|null|
 |**2025-06-29**|**MoCa: Modality-aware Continual Pre-training Makes Better Bidirectional Multimodal Embeddings**|Unconfirmed|[2506.23115](http://arxiv.org/abs/2506.23115)|**[link](https://haon-chen.github.io/MoCa/)**|
 |**2025-06-29**|**Empowering Small VLMs to Think with Dynamic Memorization and Exploration**|Unconfirmed|[2506.23061](http://arxiv.org/abs/2506.23061)|**[link](https://github.com/HKUST-LongGroup/DyME)**|
-|**2025-06-29**|**SoMi-ToM: Evaluating Multi-Perspective Theory of Mind in Embodied Social Interactions**|Unconfirmed|[2506.23046](http://arxiv.org/abs/2506.23046)|null|
-|**2025-06-28**|**Revisiting CroPA: A Reproducibility Study and Enhancements for Cross-Prompt Adversarial Transferability in Vision-Language Models**|Unconfirmed|[2506.22982](http://arxiv.org/abs/2506.22982)|null|
-|**2025-06-27**|**MiCo: Multi-image Contrast for Reinforcement Visual Reasoning**|Unconfirmed|[2506.22434](http://arxiv.org/abs/2506.22434)|null|
-|**2025-06-27**|**Test-Time Consistency in Vision Language Models**|Unconfirmed|[2506.22395](http://arxiv.org/abs/2506.22395)|null|
-|**2025-06-27**|**Exploiting Vision Language Model for Training-Free 3D Point Cloud OOD Detection via Graph Score Propagation**|Unconfirmed|[2506.22375](http://arxiv.org/abs/2506.22375)|null|
-|**2025-06-27**|**Rethinking Visual Token Reduction in LVLMs under Cross-modal Misalignment**|Unconfirmed|[2506.22283](http://arxiv.org/abs/2506.22283)|null|
-|**2025-06-27**|**COOCO -- Common Objects Out-of-Context -- Semantic Violation in Scenes: Investigating Multimodal Context in Referential Communication**|Unconfirmed|[2506.22274](http://arxiv.org/abs/2506.22274)|**[link](https://github.com/cs-nlp-uu/scenereg}{https://github.com/cs-nlp-uu/scenereg}$)**|
-|**2025-06-27**|**Visual Structures Helps Visual Reasoning: Addressing the Binding Problem in VLMs**|Unconfirmed|[2506.22146](http://arxiv.org/abs/2506.22146)|null|
-|**2025-06-27**|**Universal Retrieval for Multimodal Trajectory Modeling**|Unconfirmed|[2506.22056](http://arxiv.org/abs/2506.22056)|null|
-|**2025-06-27**|**Partial CLIP is Enough: Chimera-Seg for Zero-shot Semantic Segmentation**|Unconfirmed|[2506.22032](http://arxiv.org/abs/2506.22032)|null|
-|**2025-06-27**|**SODA: Out-of-Distribution Detection in Domain-Shifted Point Clouds via Neighborhood Propagation**|Unconfirmed|[2506.21892](http://arxiv.org/abs/2506.21892)|null|
-|**2025-06-27**|**Integrating Multi-Modal Sensors: A Review of Fusion Techniques for Intelligent Vehicles**|Unconfirmed|[2506.21885](http://arxiv.org/abs/2506.21885)|null|
-|**2025-06-27**|**Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation**|Unconfirmed|[2506.21876](http://arxiv.org/abs/2506.21876)|null|
-|**2025-06-27**|**On the Feasibility of Poisoning Text-to-Image AI Models via Adversarial Mislabeling**|Unconfirmed|[2506.21874](http://arxiv.org/abs/2506.21874)|null|
-|**2025-06-27**|**Remote Sensing Large Vision-Language Model: Semantic-augmented Multi-level Alignment and Semantic-aware Expert Modeling**|Unconfirmed|[2506.21863](http://arxiv.org/abs/2506.21863)|null|
-|**2025-06-27**|**Embodied Domain Adaptation for Object Detection**|Unconfirmed|[2506.21860](http://arxiv.org/abs/2506.21860)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 114 / 130 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 114 / 131 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-115.html">115</a>
 <a href="./page-116.html">116</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-115.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 105 / 130 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-106.html">106</a>
 <a href="./page-107.html">107</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-106.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-10**|**TCPO: Thought-Centric Preference Optimization for Effective Embodied Decision-making**|Unconfirmed|[2509.08500](http://arxiv.org/abs/2509.08500)|null|
+|**2025-09-10**|**A Structured Review of Underwater Object Detection Challenges and Solutions: From Traditional to Large Vision Language Models**|Unconfirmed|[2509.08490](http://arxiv.org/abs/2509.08490)|null|
+|**2025-09-11**|**Adapting Vision-Language Models for Neutrino Event Classification in High-Energy Physics**|Unconfirmed|[2509.08461](http://arxiv.org/abs/2509.08461)|null|
+|**2025-09-10**|**Retrieval-Augmented VLMs for Multimodal Melanoma Diagnosis**|Unconfirmed|[2509.08338](http://arxiv.org/abs/2509.08338)|null|
+|**2025-09-10**|**Interpretable Physics Reasoning and Performance Taxonomy in Vision-Language Models**|Unconfirmed|[2509.08270](http://arxiv.org/abs/2509.08270)|null|
+|**2025-09-10**|**Examining Vision Language Models through Multi-dimensional Experiments with Vision and Text Features**|Unconfirmed|[2509.08266](http://arxiv.org/abs/2509.08266)|null|
+|**2025-09-10**|**Vector embedding of multi-modal texts: a tool for discovery?**|Unconfirmed|[2509.08216](http://arxiv.org/abs/2509.08216)|null|
+|**2025-09-09**|**Privacy Preserving Semantic Communications Using Vision Language Models: A Segmentation and Generation Approach**|Unconfirmed|[2509.08142](http://arxiv.org/abs/2509.08142)|null|
+|**2025-09-09**|**Visual-TableQA: Open-Domain Benchmark for Reasoning over Table Images**|Unconfirmed|[2509.07966](http://arxiv.org/abs/2509.07966)|**[link](https://github.com/AI-4-Everyone/Visual-TableQA)**|
+|**2025-09-09**|**Data-Efficient Fine-Tuning of Vision-Language Models for Diagnosis of Alzheimer's Disease**|Unconfirmed|[2509.07613](http://arxiv.org/abs/2509.07613)|**[link](https://github.com/CFQ666312/DEFT-VLM-AD)**|
+|**2025-09-09**|**Fine-Tuning Vision-Language Models for Visual Navigation Assistance**|Unconfirmed|[2509.07488](http://arxiv.org/abs/2509.07488)|null|
+|**2025-09-09**|**DepthVision: Robust Vision-Language Understanding through GAN-Based LiDAR-to-RGB Synthesis**|Unconfirmed|[2509.07463](http://arxiv.org/abs/2509.07463)|null|
+|**2025-09-09**|**SpecifyUI: Supporting Iterative UI Design Intent Expression through Structured Specifications and Generative AI**|Unconfirmed|[2509.07334](http://arxiv.org/abs/2509.07334)|null|
+|**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
+|**2025-09-08**|**D-HUMOR: Dark Humor Understanding via Multimodal Open-ended Reasoning**|Unconfirmed|[2509.06771](http://arxiv.org/abs/2509.06771)|**[link](https://github.com/Sai-Kartheek-Reddy/D-Humor-Dark-Humor-Understanding-via-Multimodal-Open-ended-Reasoning)**|
+|**2025-09-08**|**Embodied Hazard Mitigation using Vision-Language Models for Autonomous Mobile Robots**|Unconfirmed|[2509.06768](http://arxiv.org/abs/2509.06768)|null|
 |**2025-09-08**|**Aligning Large Vision-Language Models by Deep Reinforcement Learning and Direct Preference Optimization**|Unconfirmed|[2509.06759](http://arxiv.org/abs/2509.06759)|null|
 |**2025-09-08**|**Focusing by Contrastive Attention: Enhancing VLMs' Visual Reasoning**|Unconfirmed|[2509.06461](http://arxiv.org/abs/2509.06461)|null|
 |**2025-09-08**|**When Language Model Guides Vision: Grounding DINO for Cattle Muzzle Detection**|Unconfirmed|[2509.06427](http://arxiv.org/abs/2509.06427)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-04**|**Expedition & Expansion: Leveraging Semantic Representations for Goal-Directed Exploration in Continuous Cellular Automata**|Unconfirmed|[2509.03863](http://arxiv.org/abs/2509.03863)|null|
 |**2025-09-04**|**Measuring How (Not Just Whether) VLMs Build Common Ground**|Unconfirmed|[2509.03805](http://arxiv.org/abs/2509.03805)|null|
 |**2025-09-04**|**Causality-guided Prompt Learning for Vision-language Models via Visual Granulation**|Unconfirmed|[2509.03803](http://arxiv.org/abs/2509.03803)|null|
-|**2025-09-04**|**MedVista3D: Vision-Language Modeling for Reducing Diagnostic Errors in 3D CT Disease Detection, Understanding and Reporting**|Unconfirmed|[2509.03800](http://arxiv.org/abs/2509.03800)|null|
-|**2025-09-03**|**Singular Value Few-shot Adaptation of Vision-Language Models**|Unconfirmed|[2509.03740](http://arxiv.org/abs/2509.03740)|**[link](https://github.com/HealthX-Lab/CLIP-SVD)**|
-|**2025-09-03**|**E-ARMOR: Edge case Assessment and Review of Multilingual Optical Character Recognition**|Unconfirmed|[2509.03615](http://arxiv.org/abs/2509.03615)|null|
-|**2025-09-05**|**Unveiling the Response of Large Vision-Language Models to Visually Absent Tokens**|Unconfirmed|[2509.03025](http://arxiv.org/abs/2509.03025)|null|
-|**2025-09-02**|**A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation**|Unconfirmed|[2509.02864](http://arxiv.org/abs/2509.02864)|null|
-|**2025-09-02**|**Challenges in Understanding Modality Conflict in Vision-Language Models**|Unconfirmed|[2509.02805](http://arxiv.org/abs/2509.02805)|null|
-|**2025-08-31**|**Radio Astronomy in the Era of Vision-Language Models: Prompt Sensitivity and Adaptation**|Unconfirmed|[2509.02615](http://arxiv.org/abs/2509.02615)|null|
-|**2025-09-02**|**Language-Guided Long Horizon Manipulation with LLM-based Planning and Visual Perception**|Unconfirmed|[2509.02324](http://arxiv.org/abs/2509.02324)|null|
-|**2025-09-02**|**RS-OOD: A Vision-Language Augmented Framework for Out-of-Distribution Detection in Remote Sensing**|Unconfirmed|[2509.02273](http://arxiv.org/abs/2509.02273)|null|
-|**2025-09-02**|**E-THER: A PCT-Grounded Dataset for Benchmarking Empathic AI**|Unconfirmed|[2509.02100](http://arxiv.org/abs/2509.02100)|null|
-|**2025-09-02**|**Structure-aware Contrastive Learning for Diagram Understanding of Multimodal Models**|Unconfirmed|[2509.01959](http://arxiv.org/abs/2509.01959)|null|
-|**2025-09-02**|**RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events**|Unconfirmed|[2509.01907](http://arxiv.org/abs/2509.01907)|**[link](https://github.com/Bili-Sakura/RSCC)**|
-|**2025-09-02**|**Automated Wildfire Damage Assessment from Multi view Ground level Imagery Via Vision Language Models**|Unconfirmed|[2509.01895](http://arxiv.org/abs/2509.01895)|null|
-|**2025-09-01**|**MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation**|Unconfirmed|[2509.01658](http://arxiv.org/abs/2509.01658)|**[link](https://gary3410.github.io/MoTo/)**|
-|**2025-09-01**|**Unified Supervision For Vision-Language Modeling in 3D Computed Tomography**|Unconfirmed|[2509.01554](http://arxiv.org/abs/2509.01554)|null|
-|**2025-09-01**|**Variation-aware Vision Token Dropping for Faster Large Vision-Language Models**|Unconfirmed|[2509.01552](http://arxiv.org/abs/2509.01552)|**[link](https://github.com/xuyang-liu16/V2Drop})**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 105 / 130 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 105 / 131 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-106.html">106</a>
 <a href="./page-107.html">107</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-106.html" rel="next">下一页</a>
 </nav>
 

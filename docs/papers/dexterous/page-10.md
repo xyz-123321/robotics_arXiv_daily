@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 789 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 795 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-18**|**DexHoldem: Playing Texas Hold'em with Dexterous Embodied System**|Unconfirmed|[2605.18727](http://arxiv.org/abs/2605.18727)|null|
+|**2026-05-18**|**Dexora: Open-source VLA for High-DoF Bimanual Dexterity**|Unconfirmed|[2605.18722](http://arxiv.org/abs/2605.18722)|null|
+|**2026-05-18**|**A Dexterous and Compliant Gripper With Soft Hydraulic Actuation for Microgravity Manipulation**|Unconfirmed|[2605.17851](http://arxiv.org/abs/2605.17851)|null|
+|**2026-05-17**|**Visual Sculpting: Visually-Aligned Planning Representations for Long-Horizon Robot Clay Sculpting**|Unconfirmed|[2605.17556](http://arxiv.org/abs/2605.17556)|null|
+|**2026-05-14**|**Hand-in-the-Loop: Improving Dexterous VLA via Seamless Interventional Correction**|Unconfirmed|[2605.15157](http://arxiv.org/abs/2605.15157)|null|
+|**2026-05-13**|**Towards Robotic Dexterous Hand Intelligence: A Survey**|Unconfirmed|[2605.13925](http://arxiv.org/abs/2605.13925)|null|
 |**2026-05-12**|**DexTwist: Dexterous Hand Retargeting for Twist Motion via Mixed Reality-based Teleoperation**|Unconfirmed|[2605.12182](http://arxiv.org/abs/2605.12182)|null|
 |**2026-05-10**|**Zero-Shot Sim-to-Real Robot Learning: A Dexterous Manipulation Study on Reactive Catching**|Unconfirmed|[2605.09789](http://arxiv.org/abs/2605.09789)|null|
 |**2026-05-10**|**SABER: A Scalable Action-Based Embodied Dataset for Real-World VLA Adaptation**|Unconfirmed|[2605.09613](http://arxiv.org/abs/2605.09613)|null|
@@ -79,16 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-30**|**Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration**|Unconfirmed|[2603.22273](http://arxiv.org/abs/2603.22273)|null|
 |**2026-03-23**|**UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos**|Unconfirmed|[2603.22264](http://arxiv.org/abs/2603.22264)|null|
 |**2026-03-23**|**DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming**|Unconfirmed|[2603.22263](http://arxiv.org/abs/2603.22263)|**[link](https://dexdrummer.github.io/)**|
-|**2026-03-22**|**Geometrically Plausible Object Pose Refinement using Differentiable Simulation**|Unconfirmed|[2603.20992](http://arxiv.org/abs/2603.20992)|null|
-|**2026-03-18**|**DexViTac: Collecting Human Visuo-Tactile-Kinematic Demonstrations for Contact-Rich Dexterous Manipulation**|Unconfirmed|[2603.17851](http://arxiv.org/abs/2603.17851)|**[link](https://xitong-c.github.io/DexViTac/)**|
-|**2026-03-20**|**TeleDex: Accessible Dexterous Teleoperation**|Unconfirmed|[2603.17065](http://arxiv.org/abs/2603.17065)|**[link](https://www.orayyan.com/teledex)**|
-|**2026-03-18**|**DexGrasp-Zero: A Morphology-Aligned Policy for Zero-Shot Cross-Embodiment Dexterous Grasping**|Unconfirmed|[2603.16806](http://arxiv.org/abs/2603.16806)|null|
-|**2026-03-17**|**Beyond Cybathlon: On-demand Quadrupedal Assistance for People with Limited Mobility**|Unconfirmed|[2603.16772](http://arxiv.org/abs/2603.16772)|null|
-|**2026-03-17**|**Fast and Reliable Gradients for Deformables Across Frictional Contact Regimes**|Unconfirmed|[2603.16478](http://arxiv.org/abs/2603.16478)|null|
 
 </div>
 
-<p class="page-summary">共 789 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 795 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

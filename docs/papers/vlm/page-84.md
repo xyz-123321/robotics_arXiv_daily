@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 84 / 131 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-85.html">85</a>
 <a href="./page-86.html">86</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-85.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-17**|**From Words to Wavelengths: VLMs for Few-Shot Multispectral Object Detection**|Unconfirmed|[2512.15971](http://arxiv.org/abs/2512.15971)|null|
+|**2025-12-17**|**Seeing is Believing (and Predicting): Context-Aware Multi-Human Behavior Prediction with Vision Language Models**|Unconfirmed|[2512.15957](http://arxiv.org/abs/2512.15957)|null|
+|**2025-12-17**|**R4: Retrieval-Augmented Reasoning for Vision-Language Models in 4D Spatio-Temporal Space**|Unconfirmed|[2512.15940](http://arxiv.org/abs/2512.15940)|null|
+|**2025-12-17**|**DSO: Direct Steering Optimization for Bias Mitigation**|Unconfirmed|[2512.15926](http://arxiv.org/abs/2512.15926)|null|
+|**2025-12-17**|**DiffusionVL: Translating Any Autoregressive Models into Diffusion Vision Language Models**|Unconfirmed|[2512.15713](http://arxiv.org/abs/2512.15713)|**[link](https://github.com/hustvl/DiffusionVL)**|
+|**2025-12-17**|**VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image Compression**|Unconfirmed|[2512.15701](http://arxiv.org/abs/2512.15701)|null|
+|**2025-12-17**|**VTCBench: Can Vision-Language Models Understand Long Context with Vision-Text Compression?**|Unconfirmed|[2512.15649](http://arxiv.org/abs/2512.15649)|null|
+|**2025-12-17**|**Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models**|Unconfirmed|[2512.15372](http://arxiv.org/abs/2512.15372)|null|
+|**2025-12-17**|**SynthSeg-Agents: Multi-Agent Synthetic Data Generation for Zero-Shot Weakly Supervised Semantic Segmentation**|Unconfirmed|[2512.15310](http://arxiv.org/abs/2512.15310)|null|
+|**2025-12-17**|**Assessing the Visual Enumeration Abilities of Specialized Counting Architectures and Vision-Language Models**|Unconfirmed|[2512.15254](http://arxiv.org/abs/2512.15254)|null|
+|**2025-12-17**|**Intersectional Fairness in Vision-Language Models for Medical Image Disease Classification**|Unconfirmed|[2512.15249](http://arxiv.org/abs/2512.15249)|null|
+|**2025-12-17**|**EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence**|Unconfirmed|[2512.15160](http://arxiv.org/abs/2512.15160)|null|
+|**2025-12-16**|**Puzzle Curriculum GRPO for Vision-Centric Reasoning**|Unconfirmed|[2512.14944](http://arxiv.org/abs/2512.14944)|**[link](https://pcgrpo.github.io)**|
+|**2025-12-16**|**Parameter Efficient Multimodal Instruction Tuning for Romanian Vision Language Models**|Unconfirmed|[2512.14926](http://arxiv.org/abs/2512.14926)|null|
+|**2025-12-16**|**Improving VQA Reliability: A Dual-Assessment Approach with Self-Reflection and Cross-Model Verification**|Unconfirmed|[2512.14770](http://arxiv.org/abs/2512.14770)|null|
+|**2025-12-16**|**Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models**|Unconfirmed|[2512.14661](http://arxiv.org/abs/2512.14661)|**[link](https://github.com/dubcyfor3/Focus)**|
 |**2025-12-16**|**A4-Agent: An Agentic Framework for Zero-Shot Affordance Reasoning**|Unconfirmed|[2512.14442](http://arxiv.org/abs/2512.14442)|null|
 |**2025-12-16**|**DISCODE: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning**|Unconfirmed|[2512.14420](http://arxiv.org/abs/2512.14420)|null|
 |**2025-12-16**|**Vector Prism: Animating Vector Graphics by Stratifying Semantic Structure**|Unconfirmed|[2512.14336](http://arxiv.org/abs/2512.14336)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-13**|**More Than the Final Answer: Improving Visual Extraction and Logical Consistency in Vision-Language Models**|Unconfirmed|[2512.12487](http://arxiv.org/abs/2512.12487)|null|
 |**2025-12-12**|**Extending a Parliamentary Corpus with MPs' Tweets: Automatic Annotation and Evaluation Using MultiParTweet**|Unconfirmed|[2512.11567](http://arxiv.org/abs/2512.11567)|null|
 |**2025-12-12**|**VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing**|Unconfirmed|[2512.11490](http://arxiv.org/abs/2512.11490)|**[link](https://github.com/emasa/VLM2GeoVec)**|
-|**2025-12-12**|**Minimal Clips, Maximum Salience: Long Video Summarization via Key Moment Extraction**|Unconfirmed|[2512.11399](http://arxiv.org/abs/2512.11399)|null|
-|**2025-12-12**|**The N-Body Problem: Parallel Execution from Single-Person Egocentric Video**|Unconfirmed|[2512.11393](http://arxiv.org/abs/2512.11393)|**[link](https://zhifanzhu.github.io/ego-nbody)**|
-|**2025-12-12**|**Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture**|Unconfirmed|[2512.11350](http://arxiv.org/abs/2512.11350)|null|
-|**2025-12-12**|**Benchmarking the Generality of Vision-Language-Action Models**|Unconfirmed|[2512.11315](http://arxiv.org/abs/2512.11315)|null|
-|**2025-12-12**|**Towards Logic-Aware Manipulation: A Knowledge Primitive for VLM-Based Assistants in Smart Manufacturing**|Unconfirmed|[2512.11275](http://arxiv.org/abs/2512.11275)|null|
-|**2025-12-12**|**Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy**|Unconfirmed|[2512.11218](http://arxiv.org/abs/2512.11218)|null|
-|**2025-12-11**|**Image Tiling for High-Resolution Reasoning: Balancing Local Detail with Global Context**|Unconfirmed|[2512.11167](http://arxiv.org/abs/2512.11167)|null|
-|**2025-12-11**|**Limits and Gains of Test-Time Scaling in Vision-Language Reasoning**|Unconfirmed|[2512.11109](http://arxiv.org/abs/2512.11109)|null|
-|**2025-12-11**|**Vision-Language Models for Infrared Industrial Sensing in Additive Manufacturing Scene Description**|Unconfirmed|[2512.11098](http://arxiv.org/abs/2512.11098)|null|
-|**2025-12-11**|**VDAWorld: World Modelling via VLM-Directed Abstraction and Simulation**|Unconfirmed|[2512.11061](http://arxiv.org/abs/2512.11061)|**[link](https://felixomahony.github.io/vdaworld/)**|
-|**2025-12-11**|**Synthetic Vasculature and Pathology Enhance Vision-Language Model Reasoning**|Unconfirmed|[2512.11060](http://arxiv.org/abs/2512.11060)|null|
-|**2025-12-11**|**VL-JEPA: Joint Embedding Predictive Architecture for Vision-language**|Unconfirmed|[2512.10942](http://arxiv.org/abs/2512.10942)|null|
-|**2025-12-11**|**BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models**|Unconfirmed|[2512.10932](http://arxiv.org/abs/2512.10932)|null|
-|**2025-12-11**|**DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance**|Unconfirmed|[2512.10894](http://arxiv.org/abs/2512.10894)|**[link](https://intchous.github.io/DuetSVG-site)**|
-|**2025-12-11**|**PubTables-v2: A new large-scale dataset for full-page and multi-page table extraction**|Unconfirmed|[2512.10888](http://arxiv.org/abs/2512.10888)|null|
-|**2025-12-12**|**From Macro to Micro: Benchmarking Microscopic Spatial Intelligence on Molecules via Vision-Language Models**|Unconfirmed|[2512.10867](http://arxiv.org/abs/2512.10867)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 84 / 130 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 84 / 131 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-85.html">85</a>
 <a href="./page-86.html">86</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-85.html" rel="next">下一页</a>
 </nav>
 

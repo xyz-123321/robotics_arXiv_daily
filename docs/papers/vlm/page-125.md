@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 125 / 130 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 125 / 131 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-126.html">126</a>
 <a href="./page-127.html">127</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-126.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-14**|**Beyond General Prompts: Automated Prompt Refinement using Contrastive Class Alignment Scores for Disambiguating Objects in Vision-Language Models**|Unconfirmed|[2505.09139](http://arxiv.org/abs/2505.09139)|null|
+|**2025-05-14**|**Seeing Beyond the Scene: Enhancing Vision-Language Models with Interactional Reasoning**|Unconfirmed|[2505.09118](http://arxiv.org/abs/2505.09118)|null|
+|**2025-05-13**|**Prioritizing Image-Related Tokens Enhances Vision-Language Pre-Training**|Unconfirmed|[2505.08971](http://arxiv.org/abs/2505.08971)|**[link](https://github.com/yangyi-chen/prior)**|
+|**2025-05-15**|**Behind Maya: Building a Multilingual Vision Language Model**|Unconfirmed|[2505.08910](http://arxiv.org/abs/2505.08910)|**[link](https://github.com/nahidalam/maya)**|
+|**2025-05-12**|**Position: Restructuring of Categories and Implementation of Guidelines Essential for VLM Adoption in Healthcare**|Unconfirmed|[2505.08818](http://arxiv.org/abs/2505.08818)|null|
+|**2025-05-13**|**OpenThinkIMG: Learning to Think with Images via Visual Tool Reinforcement Learning**|Unconfirmed|[2505.08617](http://arxiv.org/abs/2505.08617)|**[link](https://github.com/zhaochen0110/openthinkimg)**|
+|**2025-05-13**|**From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation**|Unconfirmed|[2505.08548](http://arxiv.org/abs/2505.08548)|**[link](https://embodied-fsd.github.io/)**|
+|**2025-05-13**|**Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?**|Unconfirmed|[2505.08468](http://arxiv.org/abs/2505.08468)|**[link](https://github.com/tahmedge/chart_lvlm_judge)**|
+|**2025-05-13**|**MA-ROESL: Motion-aware Rapid Reward Optimization for Efficient Robot Skill Learning from Single Videos**|Unconfirmed|[2505.08367](http://arxiv.org/abs/2505.08367)|null|
+|**2025-05-13**|**Removing Watermarks with Partial Regeneration using Semantic Information**|Unconfirmed|[2505.08234](http://arxiv.org/abs/2505.08234)|**[link](https://github.com/krtit/semanticregen)**|
+|**2025-05-13**|**CLTP: Contrastive Language-Tactile Pre-training for 3D Contact Geometry Understanding**|Unconfirmed|[2505.08194](http://arxiv.org/abs/2505.08194)|null|
+|**2025-05-13**|**DSADF: Thinking Fast and Slow for Decision Making**|Unconfirmed|[2505.08189](http://arxiv.org/abs/2505.08189)|null|
+|**2025-05-12**|**Imagine, Verify, Execute: Memory-Guided Agentic Exploration with Vision-Language Models**|Unconfirmed|[2505.07815](http://arxiv.org/abs/2505.07815)|**[link](https://ive-robot.github.io/)**|
+|**2025-05-12**|**Reproducibility, Replicability, and Insights into Visual Document Retrieval with Late Interaction**|Unconfirmed|[2505.07730](http://arxiv.org/abs/2505.07730)|null|
+|**2025-05-12**|**Through the Looking Glass: Common Sense Consistency Evaluation of Weird Images**|Unconfirmed|[2505.07704](http://arxiv.org/abs/2505.07704)|null|
+|**2025-05-12**|**Beyond CLIP Generalization: Against Forward&Backward Forgetting Adapter for Continual Learning of Vision-Language Models**|Unconfirmed|[2505.07690](http://arxiv.org/abs/2505.07690)|null|
 |**2025-05-12**|**Simple Semi-supervised Knowledge Distillation from Vision-Language Models via $\mathbf{\texttt{D}}$ual-$\mathbf{\texttt{H}}$ead $\mathbf{\texttt{O}}$ ptimization**|Unconfirmed|[2505.07675](http://arxiv.org/abs/2505.07675)|**[link](https://github.com/erjui/DHO)**|
 |**2025-05-12**|**Discrete Visual Tokens of Autoregression, by Diffusion, and for Reasoning**|Unconfirmed|[2505.07538](http://arxiv.org/abs/2505.07538)|null|
 |**2025-05-12**|**AI-Enabled Accurate Non-Invasive Assessment of Pulmonary Hypertension Progression via Multi-Modal Echocardiography**|Unconfirmed|[2505.07347](http://arxiv.org/abs/2505.07347)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-09**|**G-FOCUS: Towards a Robust Method for Assessing UI Design Persuasiveness**|Unconfirmed|[2505.05026](http://arxiv.org/abs/2505.05026)|**[link](https://github.com/jeochris/wiserui-bench)**|
 |**2025-05-08**|**Split Matching for Inductive Zero-shot Semantic Segmentation**|Unconfirmed|[2505.05023](http://arxiv.org/abs/2505.05023)|null|
 |**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
-|**2025-05-07**|**"I Can See Forever!": Evaluating Real-time VideoLLMs for Assisting Individuals with Visual Impairments**|Unconfirmed|[2505.04488](http://arxiv.org/abs/2505.04488)|null|
-|**2025-05-07**|**DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception**|Unconfirmed|[2505.04410](http://arxiv.org/abs/2505.04410)|**[link](https://github.com/xiaomoguhz/declip)**|
-|**2025-05-07**|**CM1 -- A Dataset for Evaluating Few-Shot Information Extraction with Large Vision Language Models**|Unconfirmed|[2505.04214](http://arxiv.org/abs/2505.04214)|null|
-|**2025-05-07**|**R^3-VQA: "Read the Room" by Video Social Reasoning**|Unconfirmed|[2505.04147](http://arxiv.org/abs/2505.04147)|null|
-|**2025-05-06**|**X-Reasoner: Towards Generalizable Reasoning Across Modalities and Domains**|Unconfirmed|[2505.03981](http://arxiv.org/abs/2505.03981)|null|
-|**2025-05-06**|**Fill the Gap: Quantifying and Reducing the Modality Gap in Image-Text Representation Learning**|Unconfirmed|[2505.03703](http://arxiv.org/abs/2505.03703)|null|
-|**2025-05-06**|**Distribution-Conditional Generation: From Class Distribution to Creative Generation**|Unconfirmed|[2505.03667](http://arxiv.org/abs/2505.03667)|null|
-|**2025-05-06**|**Learning Unknown Spoof Prompts for Generalized Face Anti-Spoofing Using Only Real Face Images**|Unconfirmed|[2505.03611](http://arxiv.org/abs/2505.03611)|null|
-|**2025-05-06**|**Learning Knowledge-based Prompts for Robust 3D Mask Presentation Attack Detection**|Unconfirmed|[2505.03610](http://arxiv.org/abs/2505.03610)|null|
-|**2025-05-06**|**Mitigating Image Captioning Hallucinations in Vision-Language Models**|Unconfirmed|[2505.03420](http://arxiv.org/abs/2505.03420)|null|
-|**2025-05-07**|**Enhancing Target-unspecific Tasks through a Features Matrix**|Unconfirmed|[2505.03414](http://arxiv.org/abs/2505.03414)|null|
-|**2025-05-06**|**Reducing Annotation Burden in Physical Activity Research Using Vision-Language Models**|Unconfirmed|[2505.03374](http://arxiv.org/abs/2505.03374)|null|
-|**2025-05-06**|**A Vision-Language Model for Focal Liver Lesion Classification**|Unconfirmed|[2505.03350](http://arxiv.org/abs/2505.03350)|null|
-|**2025-05-06**|**From Word to Sentence: A Large-Scale Multi-Instance Dataset for Open-Set Aerial Detection**|Unconfirmed|[2505.03334](http://arxiv.org/abs/2505.03334)|**[link](https://github.com/GT-Wei/MI-OAD)**|
-|**2025-05-06**|**Seeing the Abstract: Translating the Abstract Language for Vision Language Models**|Unconfirmed|[2505.03242](http://arxiv.org/abs/2505.03242)|**[link](https://github.com/davidetalon/fashionact)**|
-|**2025-05-06**|**VLM Q-Learning: Aligning Vision-Language Models for Interactive Decision-Making**|Unconfirmed|[2505.03181](http://arxiv.org/abs/2505.03181)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 125 / 130 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 125 / 131 页 · 显示 6201–6250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-124.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-126.html">126</a>
 <a href="./page-127.html">127</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-126.html" rel="next">下一页</a>
 </nav>
 

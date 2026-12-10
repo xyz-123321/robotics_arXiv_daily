@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-46.html">46</a>
 <a href="./page-47.html">47</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-46.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-11**|**Perceive, Interact, Reason: Building Tool-Augmented Visual Agents for Spatial Reasoning**|Unconfirmed|[2606.12830](http://arxiv.org/abs/2606.12830)|null|
+|**2026-06-11**|**Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics**|Unconfirmed|[2606.12828](http://arxiv.org/abs/2606.12828)|**[link](https://github.com/KurbanIntelligenceLab/ai-phase-transitions)**|
+|**2026-06-11**|**Teach-and-Repeat: Accurately Extracting Operational Knowledge from Mobile Screen Demonstrations to Empower GUI Agents**|Unconfirmed|[2606.12817](http://arxiv.org/abs/2606.12817)|null|
+|**2026-06-10**|**SalArt-VQA: Diagnosing Whether VLMs Understand Salient Artifacts in Generated Images**|Unconfirmed|[2606.12671](http://arxiv.org/abs/2606.12671)|**[link](https://huggingface.co/datasets/salartvqa/SalArt-VQA)**|
+|**2026-06-10**|**Analyzing and Improving Fine-grained Preference Optimization in Medical LVLMs**|Unconfirmed|[2606.12590](http://arxiv.org/abs/2606.12590)|null|
+|**2026-06-10**|**Foresight: Iterative Reasoning About Clues that Matter for Navigation**|Unconfirmed|[2606.12550](http://arxiv.org/abs/2606.12550)|null|
+|**2026-06-10**|**Reroute, Don't Remove: Recoverable Visual Token Routing for Vision-Language Models**|Unconfirmed|[2606.12412](http://arxiv.org/abs/2606.12412)|**[link](https://github.com/elmma/mllm-reroute/)**|
+|**2026-06-10**|**DIRECT: When and Where Should You Allocate Test-Time Compute in Embodied Planners?**|Unconfirmed|[2606.12402](http://arxiv.org/abs/2606.12402)|null|
+|**2026-06-10**|**APT: Action Expert Pretraining Improves Instruction Generalization of Vision-Language-Action Policies**|Unconfirmed|[2606.12366](http://arxiv.org/abs/2606.12366)|null|
+|**2026-06-10**|**Bridging Day and Night: Unsupervised Cross-Domain Re-Identification with Synergistic Prompt and Prototype Learning**|Unconfirmed|[2606.12258](http://arxiv.org/abs/2606.12258)|null|
+|**2026-06-10**|**OpenMedReason: Scientific Reasoning Supervision for Medical Vision-Language Models**|Unconfirmed|[2606.12169](http://arxiv.org/abs/2606.12169)|**[link](https://huggingface.co/datasets/neginb/OpenMedReason)**|
+|**2026-06-10**|**MSUE: Multi-Modal Soccer Understanding Expert**|Unconfirmed|[2606.12106](http://arxiv.org/abs/2606.12106)|null|
+|**2026-06-10**|**World Model Self-Distillation: Training World Models to Solve General Tasks**|Unconfirmed|[2606.12072](http://arxiv.org/abs/2606.12072)|null|
+|**2026-06-10**|**Metadata-Aware Multi-Prompt Reasoning for Zero-Shot Accident Understanding**|Unconfirmed|[2606.12047](http://arxiv.org/abs/2606.12047)|null|
+|**2026-06-10**|**From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations**|Unconfirmed|[2606.11913](http://arxiv.org/abs/2606.11913)|null|
+|**2026-06-10**|**From Prompts to Tokens: Internalizing Causal Supervision in Vision-Language Model for Multi-Image Causal Reasoning**|Unconfirmed|[2606.11745](http://arxiv.org/abs/2606.11745)|null|
 |**2026-06-10**|**Adapting Vision-Language Models from Iconic to Inclusive for Multi-Label Recognition Without Labels**|Unconfirmed|[2606.11626](http://arxiv.org/abs/2606.11626)|**[link](https://github.com/iCVTEAM/TailorCLIP)**|
 |**2026-06-10**|**AVIS: Adaptive Test-Time Scaling for Vision-Language Models**|Unconfirmed|[2606.11576](http://arxiv.org/abs/2606.11576)|**[link](https://avis-vlm.github.io/)**|
 |**2026-06-10**|**4DP-QA: Scalable QA for 4D Perception in Vision Language Models**|Unconfirmed|[2606.11568](http://arxiv.org/abs/2606.11568)|**[link](https://research.nvidia.com/labs/lpr/4dpqa)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-08**|**ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification**|Unconfirmed|[2606.09360](http://arxiv.org/abs/2606.09360)|null|
 |**2026-06-08**|**MAGIS: Evidence-Based Multi-Agent Reasoning for Interpretable Strabismus Clinical Decision-Making**|Unconfirmed|[2606.09249](http://arxiv.org/abs/2606.09249)|null|
 |**2026-06-08**|**Explicit Representation Alignment for Multimodal Sentiment Analysis**|Unconfirmed|[2606.09148](http://arxiv.org/abs/2606.09148)|null|
-|**2026-06-08**|**Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models**|Unconfirmed|[2606.09142](http://arxiv.org/abs/2606.09142)|null|
-|**2026-06-08**|**Vision Language Model Helps Private Information De-Identification in Vision Data**|Unconfirmed|[2606.09132](http://arxiv.org/abs/2606.09132)|null|
-|**2026-06-08**|**Stage-1 Controls the Entropy Regime, Not the Outcome**|Unconfirmed|[2606.09059](http://arxiv.org/abs/2606.09059)|null|
-|**2026-06-08**|**An Effective Router for Vision-Language Model Selection**|Unconfirmed|[2606.08970](http://arxiv.org/abs/2606.08970)|null|
-|**2026-06-08**|**ChinaHeritaQA: A Culturally-Grounded Visual Question Answering Dataset for World Heritage Sites in China**|Unconfirmed|[2606.08959](http://arxiv.org/abs/2606.08959)|null|
-|**2026-06-08**|**NutriMLLM: Multimodal Large Language Models for Dietary Micronutrient Analysis**|Unconfirmed|[2606.08948](http://arxiv.org/abs/2606.08948)|null|
-|**2026-06-08**|**Failure-Aware Refinement of Vision-Language Model for Lithography Defect Detection**|Unconfirmed|[2606.08908](http://arxiv.org/abs/2606.08908)|null|
-|**2026-06-05**|**MemDreamer: Decoupling Perception and Reasoning for Long Video Understanding via Hierarchical Graph Memory and Agentic Retrieval Mechanism**|Unconfirmed|[2606.07512](http://arxiv.org/abs/2606.07512)|null|
-|**2026-06-05**|**TEVI: Text-Conditioned Editing of Visual Representations via Sparse Autoencoders for Improved Vision-Language Alignment**|Unconfirmed|[2606.07451](http://arxiv.org/abs/2606.07451)|**[link](https://github.com/neuroexplicit-saar/TEVI)**|
-|**2026-06-05**|**Defending Jailbreak Attacks on Large Language Models via Manifold Trajectory Kinetics**|Unconfirmed|[2606.07335](http://arxiv.org/abs/2606.07335)|**[link](https://github.com/Rookie143/mtk)**|
-|**2026-06-05**|**Textual Supervision Enhances Geospatial Representations in Vision-Language Models**|Unconfirmed|[2606.07172](http://arxiv.org/abs/2606.07172)|null|
-|**2026-06-05**|**TraRA: Trajectory-level Recognition Aggregation for Video Text Spotting in Urban Surveillance**|Unconfirmed|[2606.07161](http://arxiv.org/abs/2606.07161)|**[link](https://github.com/trid2912/TraRA)**|
-|**2026-06-05**|**GP-Adapter: Gaussian Process CLIP-Adapter for Few-Shot Out-of-Distribution Detection**|Unconfirmed|[2606.07102](http://arxiv.org/abs/2606.07102)|**[link](https://github.com/tms-byte/GP-Adapter)**|
-|**2026-06-05**|**Teaching the Way, Not the Answer: Privileged Tutoring Distillation for Multimodal Policy Optimization**|Unconfirmed|[2606.07000](http://arxiv.org/abs/2606.07000)|null|
-|**2026-06-05**|**SS-TPT: Stability and Suitability-Guided Test-Time Prompt Tuning for Adversarially Robust Vision-Language Models**|Unconfirmed|[2606.06943](http://arxiv.org/abs/2606.06943)|**[link](https://github.com/sunoh-kim/SS-TPT)**|
-|**2026-06-05**|**When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness**|Unconfirmed|[2606.06938](http://arxiv.org/abs/2606.06938)|**[link](https://github.com/sunoh-kim/MAC)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 45 / 130 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 45 / 131 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-46.html">46</a>
 <a href="./page-47.html">47</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-46.html" rel="next">下一页</a>
 </nav>
 

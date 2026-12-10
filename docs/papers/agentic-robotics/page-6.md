@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 324 篇 · 第 6 / 7 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 341 篇 · 第 6 / 7 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -32,6 +32,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|Unconfirmed|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
+|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2611.17394)</small>|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
+|**2026-11-12**|**XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction**|Unconfirmed|[2611.17160](https://arxiv.org/abs/2611.17160)|null|
+|**2026-11-12**|**ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience**|Unconfirmed|[2611.16872](https://arxiv.org/abs/2611.16872)|null|
+|**2026-11-12**|**AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents**|Zhejiang University<br>College of Information Science and Electronic Engineering <small>[Source](https://arxiv.org/html/2611.16590)</small>|[2611.16590](https://arxiv.org/abs/2611.16590)|**[link](https://github.com/flyingView/AstroMemBench-v1)**|
+|**2026-11-12**|**HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse**|Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.16487)</small>|[2611.16487](https://arxiv.org/abs/2611.16487)|null|
+|**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|National University of Singapore<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.16374)</small>|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
+|**2026-11-12**|**BWM-Forge: Agentic World Programming for Embodied Intelligence**|BWM<br>Tongji University &amp; Koala Uran <small>[Source](https://arxiv.org/html/2611.16221)</small>|[2611.16221](https://arxiv.org/abs/2611.16221)|null|
+|**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|Huazhong University of Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.16009)</small>|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
+|**2026-11-11**|**What World Model Does Active Object Search Need? A Study under Imperfect Detection**|AI <small>[Source](https://arxiv.org/html/2611.15689)</small>|[2611.15689](https://arxiv.org/abs/2611.15689)|**[link](https://github.com/gokyeongryeol/BAMOS)**|
+|**2026-11-11**|**IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision**|Machine Learning and Computer Vision Lab <small>[Source](https://arxiv.org/html/2611.15429)</small>|[2611.15429](https://arxiv.org/abs/2611.15429)|null|
+|**2026-11-10**|**LEASH: Stay Safe in Agentic Robotics**|Unconfirmed|[2611.14115](https://arxiv.org/abs/2611.14115)|null|
+|**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
+|**2026-11-10**|**Softness is something you also need! Why compliance helps control: information metrics of a passive walker with compliant ankle**|Unconfirmed|[2611.13779](https://arxiv.org/abs/2611.13779)|null|
+|**2026-11-09**|**PneuGen: Task-Driven Agentic Co-Design of Soft Pneumatic Robots**|Unconfirmed|[2611.13344](https://arxiv.org/abs/2611.13344)|null|
+|**2026-11-09**|**ASPIRE: An Agentic System-Identification Platform for Iterative Reasoning and Exploration**|Unconfirmed|[2611.13114](https://arxiv.org/abs/2611.13114)|null|
+|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
 |**2026-11-07**|**Embodied Science Agents: Making Embodied Experimental Design Learnable**|Unconfirmed|[2611.12958](https://arxiv.org/abs/2611.12958)|null|
 |**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Unconfirmed|[2611.12885](https://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)**|
 |**2026-11-09**|**WanderBench: Can World Models Explore Dynamic Worlds from Video?**|Unconfirmed|[2611.12557](https://arxiv.org/abs/2611.12557)|null|
@@ -65,27 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Unconfirmed|[2611.04226](https://arxiv.org/abs/2611.04226)|null|
 |**2026-11-02**|**Physical Experience Builds Continual Spatial World Models**|Unconfirmed|[2611.04016](https://arxiv.org/abs/2611.04016)|null|
 |**2026-11-02**|**VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions**|Unconfirmed|[2611.03765](https://arxiv.org/abs/2611.03765)|null|
-|**2026-11-02**|**TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation**|Unconfirmed|[2611.03584](https://arxiv.org/abs/2611.03584)|**[link](https://umishra.me/TAMPAgent/)**|
-|**2026-11-02**|**Closing the Dynamics Gap through Self-Directed Robotic Interaction**|Unconfirmed|[2611.02691](https://arxiv.org/abs/2611.02691)|**[link](https://cue-dynamics.github.io/)**|
-|**2026-11-02**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Unconfirmed|[2611.02629](https://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
-|**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|Unconfirmed|[2611.02056](https://arxiv.org/abs/2611.02056)|null|
-|**2026-11-01**|**TriPhysBench: Evaluating Physical Intelligence for Embodied Agents**|Unconfirmed|[2611.01934](https://arxiv.org/abs/2611.01934)|null|
-|**2026-11-01**|**SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts**|Unconfirmed|[2611.01600](https://arxiv.org/abs/2611.01600)|null|
-|**2026-11-01**|**Democratizing Robot-Use Agents: A Unified Harness with Open Models**|Unconfirmed|[2611.01560](https://arxiv.org/abs/2611.01560)|null|
-|**2026-11-01**|**Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control**|Unconfirmed|[2611.01404](https://arxiv.org/abs/2611.01404)|null|
-|**2026-10-31**|**WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation**|Unconfirmed|[2611.00513](https://arxiv.org/abs/2611.00513)|null|
-|**2026-10-30**|**Learning to Live: A Step Toward Lifelong Embodied Intelligence**|Unconfirmed|[2611.00180](https://arxiv.org/abs/2611.00180)|null|
-|**2026-10-30**|**Scaling Trusted Autonomy: Towards Generally Capable Verifiable Robots**|Unconfirmed|[2611.00158](https://arxiv.org/abs/2611.00158)|null|
-|**2026-10-30**|**Hierarchical World Models with Implicit Dynamics**|Unconfirmed|[2610.42146](https://arxiv.org/abs/2610.42146)|null|
-|**2026-10-30**|**RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory**|Unconfirmed|[2610.42141](https://arxiv.org/abs/2610.42141)|**[link](https://roboarchitect-ai.github.io/)**|
-|**2026-10-30**|**REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control**|Unconfirmed|[2610.42053](https://arxiv.org/abs/2610.42053)|null|
-|**2026-10-30**|**META-Robot: Self-Cognition and Capability Scaling in Agentic Robots**|Unconfirmed|[2610.41868](https://arxiv.org/abs/2610.41868)|null|
-|**2026-10-30**|**SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion**|Unconfirmed|[2610.41844](https://arxiv.org/abs/2610.41844)|null|
-|**2026-10-30**|**BioAgent: Self-Directed Skill Acquisition and Capability Growth for Long-Horizon Laboratory Protocols**|Unconfirmed|[2610.41383](https://arxiv.org/abs/2610.41383)|null|
 
 </div>
 
-<p class="page-summary">共 324 篇 · 第 6 / 7 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 341 篇 · 第 6 / 7 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

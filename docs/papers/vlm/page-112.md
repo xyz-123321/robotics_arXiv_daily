@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 112 / 130 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 112 / 131 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-113.html">113</a>
 <a href="./page-114.html">114</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-113.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-16**|**NLI4VolVis: Natural Language Interaction for Volume Visualization via LLM Multi-Agents and Editable 3D Gaussian Splatting**|Unconfirmed|[2507.12621](http://arxiv.org/abs/2507.12621)|**[link](https://nli4volvis.github.io/)**|
+|**2025-07-16**|**MindJourney: Test-Time Scaling with World Models for Spatial Reasoning**|Unconfirmed|[2507.12508](http://arxiv.org/abs/2507.12508)|**[link](https://umass-embodied-agi.github.io/MindJourney)**|
+|**2025-07-15**|**Spatially Grounded Explanations in Vision Language Models for Document Visual Question Answering**|Unconfirmed|[2507.12490](http://arxiv.org/abs/2507.12490)|null|
+|**2025-07-20**|**PhysX-3D: Physical-Grounded 3D Asset Generation**|Unconfirmed|[2507.12465](http://arxiv.org/abs/2507.12465)|**[link](https://physx-3d.github.io/)**|
+|**2025-07-16**|**Describe Anything Model for Visual Question Answering on Text-rich Images**|Unconfirmed|[2507.12441](http://arxiv.org/abs/2507.12441)|**[link](https://github.com/Linvyl/DAM-QA.git)**|
+|**2025-07-16**|**AutoVDC: Automated Vision Data Cleaning Using Vision-Language Models**|Unconfirmed|[2507.12414](http://arxiv.org/abs/2507.12414)|null|
+|**2025-07-16**|**Generate to Ground: Multimodal Text Conditioning Boosts Phrase Grounding in Medical Vision-Language Models**|Unconfirmed|[2507.12236](http://arxiv.org/abs/2507.12236)|**[link](https://github.com/Felix-012/generate_to_ground)**|
+|**2025-07-16**|**InstructFLIP: Exploring Unified Vision-Language Model for Face Anti-spoofing**|Unconfirmed|[2507.12060](http://arxiv.org/abs/2507.12060)|null|
+|**2025-07-16**|**GS-Bias: Global-Spatial Bias Learner for Single-Image Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2507.11969](http://arxiv.org/abs/2507.11969)|null|
+|**2025-07-16**|**POLYCHARTQA: Benchmarking Large Vision-Language Models with Multilingual Chart Question Answering**|Unconfirmed|[2507.11939](http://arxiv.org/abs/2507.11939)|null|
+|**2025-07-15**|**Seeing the Signs: A Survey of Edge-Deployable OCR Models for Billboard Visibility Analysis**|Unconfirmed|[2507.11730](http://arxiv.org/abs/2507.11730)|null|
+|**2025-07-18**|**How Far Have Medical Vision-Language Models Come? A Comprehensive Benchmarking Study**|Unconfirmed|[2507.11200](http://arxiv.org/abs/2507.11200)|null|
+|**2025-07-15**|**Bridging the Gap in Vision Language Models in Identifying Unsafe Concepts Across Modalities**|Unconfirmed|[2507.11155](http://arxiv.org/abs/2507.11155)|null|
+|**2025-07-15**|**Assessing Color Vision Test in Large Vision-language Models**|Unconfirmed|[2507.11153](http://arxiv.org/abs/2507.11153)|null|
+|**2025-07-15**|**MSA at ImageCLEF 2025 Multimodal Reasoning: Multilingual Multimodal Reasoning With Ensemble Vision Language Models**|Unconfirmed|[2507.11114](http://arxiv.org/abs/2507.11114)|null|
+|**2025-07-15**|**Tactical Decision for Multi-UGV Confrontation with a Vision-Language Model-Based Commander**|Unconfirmed|[2507.11079](http://arxiv.org/abs/2507.11079)|null|
 |**2025-07-15**|**Bridge Feature Matching and Cross-Modal Alignment with Mutual-filtering for Zero-shot Anomaly Detection**|Unconfirmed|[2507.11003](http://arxiv.org/abs/2507.11003)|null|
 |**2025-07-14**|**EmbRACE-3K: Embodied Reasoning and Action in Complex Environments**|Unconfirmed|[2507.10548](http://arxiv.org/abs/2507.10548)|**[link](https://mxllc.github.io/EmbRACE-3K/)**|
 |**2025-07-14**|**CoralVQA: A Large-Scale Visual Question Answering Dataset for Coral Reef Image Understanding**|Unconfirmed|[2507.10449](http://arxiv.org/abs/2507.10449)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-10**|**SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment**|Unconfirmed|[2507.07939](http://arxiv.org/abs/2507.07939)|**[link](https://github.com/amoreZgx1n/SAGE)**|
 |**2025-07-10**|**Energy-Guided Decoding for Object Hallucination Mitigation**|Unconfirmed|[2507.07731](http://arxiv.org/abs/2507.07731)|null|
 |**2025-07-10**|**One Object, Multiple Lies: A Benchmark for Cross-task Adversarial Attack on Unified Vision-Language Models**|Unconfirmed|[2507.07709](http://arxiv.org/abs/2507.07709)|null|
-|**2025-07-10**|**Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought**|Unconfirmed|[2507.07685](http://arxiv.org/abs/2507.07685)|**[link](https://github.com/yshinya6/red/)**|
-|**2025-07-11**|**ViLU: Learning Vision-Language Uncertainties for Failure Prediction**|Unconfirmed|[2507.07620](http://arxiv.org/abs/2507.07620)|**[link](https://github.com/ykrmm/ViLU)**|
-|**2025-07-10**|**LOSC: LiDAR Open-voc Segmentation Consolidator**|Unconfirmed|[2507.07605](http://arxiv.org/abs/2507.07605)|**[link](https://github.com/valeoai/LOSC)**|
-|**2025-07-10**|**The Synergy Dilemma of Long-CoT SFT and RL: Investigating Post-Training Techniques for Reasoning VLMs**|Unconfirmed|[2507.07562](http://arxiv.org/abs/2507.07562)|null|
-|**2025-07-10**|**ArchiveGPT: A human-centered evaluation of using a vision language model for image cataloguing**|Unconfirmed|[2507.07551](http://arxiv.org/abs/2507.07551)|null|
-|**2025-07-11**|**Entity Re-identification in Visual Storytelling via Contrastive Reinforcement Learning**|Unconfirmed|[2507.07340](http://arxiv.org/abs/2507.07340)|null|
-|**2025-07-09**|**ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation**|Unconfirmed|[2507.07317](http://arxiv.org/abs/2507.07317)|**[link](https://github.com/SherryXTChen/ADIEE.git)**|
-|**2025-07-09**|**LangNavBench: Evaluation of Natural Language Understanding in Semantic Navigation**|Unconfirmed|[2507.07299](http://arxiv.org/abs/2507.07299)|null|
-|**2025-07-09**|**MagiC: Evaluating Multimodal Cognition Toward Grounded Visual Reasoning**|Unconfirmed|[2507.07297](http://arxiv.org/abs/2507.07297)|null|
-|**2025-07-09**|**4KAgent: Agentic Any Image to 4K Super-Resolution**|Unconfirmed|[2507.07105](http://arxiv.org/abs/2507.07105)|**[link](https://4kagent.github.io)**|
-|**2025-07-14**|**Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation from Diffusion Models**|Unconfirmed|[2507.07104](http://arxiv.org/abs/2507.07104)|**[link](https://lambert-x.github.io/Vision-Language-Vision/)**|
-|**2025-07-09**|**Evaluating Attribute Confusion in Fashion Text-to-Image Generation**|Unconfirmed|[2507.07079](http://arxiv.org/abs/2507.07079)|**[link](https://intelligolabs.github.io/L-VQAScore/)**|
-|**2025-07-09**|**Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM**|Unconfirmed|[2507.06973](http://arxiv.org/abs/2507.06973)|null|
-|**2025-07-09**|**CheXPO: Preference Optimization for Chest X-ray VLMs with Counterfactual Rationale**|Unconfirmed|[2507.06959](http://arxiv.org/abs/2507.06959)|null|
-|**2025-07-09**|**VisualTrap: A Stealthy Backdoor Attack on GUI Agents via Visual Grounding Manipulation**|Unconfirmed|[2507.06899](http://arxiv.org/abs/2507.06899)|null|
-|**2025-07-09**|**HVI-CIDNet+: Beyond Extreme Darkness for Low-Light Image Enhancement**|Unconfirmed|[2507.06814](http://arxiv.org/abs/2507.06814)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 112 / 130 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 112 / 131 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-113.html">113</a>
 <a href="./page-114.html">114</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-113.html" rel="next">下一页</a>
 </nav>
 

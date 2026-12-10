@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 60 / 130 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-61.html">61</a>
 <a href="./page-62.html">62</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-61.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-29**|**Difference Feedback: Generating Multimodal Process-Level Supervision for VLM Reinforcement Learning**|Unconfirmed|[2603.27482](http://arxiv.org/abs/2603.27482)|null|
+|**2026-03-29**|**On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models**|Unconfirmed|[2603.27481](http://arxiv.org/abs/2603.27481)|null|
+|**2026-03-28**|**SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning**|Unconfirmed|[2603.27437](http://arxiv.org/abs/2603.27437)|**[link](https://spatial-stack.github.io/)**|
+|**2026-03-28**|**Grounding Social Perception in Intuitive Physics**|Unconfirmed|[2603.27410](http://arxiv.org/abs/2603.27410)|null|
+|**2026-03-28**|**Bridging Visual Representation and Reinforcement Learning from Verifiable Rewards in Large Vision-Language Models**|Unconfirmed|[2603.27375](http://arxiv.org/abs/2603.27375)|**[link](https://kawhiiiileo.github.io/KAWHI_PAGE/})**|
+|**2026-03-28**|**Inference-Time Structural Reasoning for Compositional Vision-Language Understanding**|Unconfirmed|[2603.27349](http://arxiv.org/abs/2603.27349)|**[link](https://github.com/amartyacodes/Inference-Time-Structural-Reasoning-for-Compositional-Vision-Language-Understanding)**|
+|**2026-03-28**|**A Comparative Study in Surgical AI: Datasets, Foundation Models, and Barriers to Med-AGI**|Unconfirmed|[2603.27341](http://arxiv.org/abs/2603.27341)|null|
+|**2026-03-28**|**Seeing the Scene Matters: Revealing Forgetting in Video Understanding Models with a Scene-Aware Long-Video Benchmark**|Unconfirmed|[2603.27259](http://arxiv.org/abs/2603.27259)|null|
+|**2026-03-28**|**Zero-shot Vision-Language Reranking for Cross-View Geolocalization**|Unconfirmed|[2603.27251](http://arxiv.org/abs/2603.27251)|null|
+|**2026-03-28**|**Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection**|Unconfirmed|[2603.27240](http://arxiv.org/abs/2603.27240)|null|
+|**2026-03-28**|**EuraGovExam: A Multilingual Multimodal Benchmark from Real-World Civil Service Exams**|Unconfirmed|[2603.27223](http://arxiv.org/abs/2603.27223)|null|
+|**2026-03-28**|**Understanding and Mitigating Hallucinations in Multimodal Chain-of-Thought Models**|Unconfirmed|[2603.27201](http://arxiv.org/abs/2603.27201)|**[link](https://github.com/ASGO-MM/MCoT-hallucination)**|
+|**2026-03-28**|**MEDIC-AD: Towards Medical Vision-Language Model's Clinical Intelligence**|Unconfirmed|[2603.27176](http://arxiv.org/abs/2603.27176)|null|
+|**2026-03-28**|**The Geometry of Robustness: Optimizing Loss Landscape Curvature and Feature Manifold Alignment for Robust Finetuning of Vision-Language Models**|Unconfirmed|[2603.27139](http://arxiv.org/abs/2603.27139)|null|
+|**2026-03-28**|**LLM Enhanced Action Recognition via Hierarchical Global-Local Skeleton-Language Model**|Unconfirmed|[2603.27103](http://arxiv.org/abs/2603.27103)|null|
+|**2026-03-28**|**Meta-Contrastive Learning for Vision-Language Models via Task-Adaptive CLIP Training**|Unconfirmed|[2603.27091](http://arxiv.org/abs/2603.27091)|null|
 |**2026-03-26**|**Humans vs Vision-Language Models: A Unified Measure of Narrative Coherence**|Unconfirmed|[2603.25537](http://arxiv.org/abs/2603.25537)|**[link](https://github.com/GU-CLASP/coherence-driven-humans)**|
 |**2026-03-26**|**GridVAD: Open-Set Video Anomaly Detection via Spatial Reasoning over Stratified Frame Grids**|Unconfirmed|[2603.25467](http://arxiv.org/abs/2603.25467)|null|
 |**2026-03-26**|**HiSpatial: Taming Hierarchical 3D Spatial Understanding in Vision-Language Models**|Unconfirmed|[2603.25411](http://arxiv.org/abs/2603.25411)|**[link](https://microsoft.github.io/HiSpatial)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|Unconfirmed|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
 |**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|Unconfirmed|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
 |**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|Unconfirmed|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
-|**2026-03-25**|**ELITE: Experiential Learning and Intent-Aware Transfer for Self-improving Embodied Agents**|Unconfirmed|[2603.24018](http://arxiv.org/abs/2603.24018)|null|
-|**2026-03-25**|**Revealing Multi-View Hallucination in Large Vision-Language Models**|Unconfirmed|[2603.23934](http://arxiv.org/abs/2603.23934)|null|
-|**2026-03-25**|**DP^2-VL: Private Photo Dataset Protection by Data Poisoning for Vision-Language Models**|Unconfirmed|[2603.23925](http://arxiv.org/abs/2603.23925)|null|
-|**2026-03-25**|**Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding**|Unconfirmed|[2603.23914](http://arxiv.org/abs/2603.23914)|null|
-|**2026-03-25**|**Can VLMs Reason Robustly? A Neuro-Symbolic Investigation**|Unconfirmed|[2603.23867](http://arxiv.org/abs/2603.23867)|**[link](https://github.com/uiuctml/VLC)**|
-|**2026-03-25**|**SCoOP: Semantic Consistent Opinion Pooling for Uncertainty Quantification in Multiple Vision-Language Model Systems**|Unconfirmed|[2603.23853](http://arxiv.org/abs/2603.23853)|**[link](https://github.com/chungenyu6/SCoOP)**|
-|**2026-03-24**|**Grounding Vision and Language to 3D Masks for Long-Horizon Box Rearrangement**|Unconfirmed|[2603.23676](http://arxiv.org/abs/2603.23676)|null|
-|**2026-03-24**|**MedObvious: Exposing the Medical Moravec's Paradox in VLMs via Clinical Triage**|Unconfirmed|[2603.23501](http://arxiv.org/abs/2603.23501)|null|
-|**2026-03-24**|**VISion On Request: Enhanced VLLM efficiency with sparse, dynamically selected, vision-language interactions**|Unconfirmed|[2603.23495](http://arxiv.org/abs/2603.23495)|null|
-|**2026-03-24**|**ARGENT: Adaptive Hierarchical Image-Text Representations**|Unconfirmed|[2603.23311](http://arxiv.org/abs/2603.23311)|null|
-|**2026-03-24**|**Gaze-Regularized VLMs for Ego-Centric Behavior Understanding**|Unconfirmed|[2603.23190](http://arxiv.org/abs/2603.23190)|null|
-|**2026-03-24**|**Conformal Cross-Modal Active Learning**|Unconfirmed|[2603.23159](http://arxiv.org/abs/2603.23159)|null|
-|**2026-03-24**|**Describe-Then-Act: Proactive Agent Steering via Distilled Language-Action World Models**|Unconfirmed|[2603.23149](http://arxiv.org/abs/2603.23149)|null|
-|**2026-03-24**|**MedCausalX: Adaptive Causal Reasoning with Self-Reflection for Trustworthy Medical Vision-Language Models**|Unconfirmed|[2603.23085](http://arxiv.org/abs/2603.23085)|**[link](https://github.com/zhcz328/MedCausalX)**|
-|**2026-03-24**|**Beyond Hate: Differentiating Uncivil and Intolerant Speech in Multimodal Content Moderation**|Unconfirmed|[2603.22985](http://arxiv.org/abs/2603.22985)|null|
-|**2026-03-24**|**Dual-Teacher Distillation with Subnetwork Rectification for Black-Box Domain Adaptation**|Unconfirmed|[2603.22908](http://arxiv.org/abs/2603.22908)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 60 / 130 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-61.html">61</a>
 <a href="./page-62.html">62</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-61.html" rel="next">下一页</a>
 </nav>
 

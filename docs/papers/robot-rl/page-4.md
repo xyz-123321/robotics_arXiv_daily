@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 525 篇 · 第 4 / 11 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 538 篇 · 第 4 / 11 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-30**|**Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection**|AI<br>AIR <small>[Source](https://arxiv.org/html/2611.41455)</small>|[2611.41455](https://arxiv.org/abs/2611.41455)|null|
+|**2026-11-30**|**ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing**|University of Chinese Academy of Sciences<br>QYRO <small>[Source](https://arxiv.org/html/2611.41252)</small>|[2611.41252](https://arxiv.org/abs/2611.41252)|**[link](https://github.com/zhaChang2/ReCal-VLA)**|
+|**2026-11-30**|**Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies**|Karlsruhe Institute of Technology <small>[Source](https://arxiv.org/html/2611.41246)</small>|[2611.41246](https://arxiv.org/abs/2611.41246)|null|
+|**2026-11-30**|**Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies**|Karlsruhe Institute of Technology <small>[Source](https://arxiv.org/html/2611.41235)</small>|[2611.41235](https://arxiv.org/abs/2611.41235)|null|
+|**2026-11-30**|**GT-VLM: Learning to Reason and Act with Geometry Tokens**|Nanyang Technological University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.41145)</small>|[2611.41145](https://arxiv.org/abs/2611.41145)|null|
+|**2026-11-30**|**VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction**|Nanjing University <small>[Source](https://arxiv.org/html/2611.41137)</small>|[2611.41137](https://arxiv.org/abs/2611.41137)|**[link](https://ruixu15.github.io/vggt-long-plus-plus/)**|
+|**2026-11-30**|**GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?**|Harbin Institute of Technology, Shenzhen<br>X-Era AI Lab <small>[Source](https://arxiv.org/html/2611.41101)</small>|[2611.41101](https://arxiv.org/abs/2611.41101)|null|
+|**2026-11-30**|**Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model**|Shanghai Jiao Tong University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.41056)</small>|[2611.41056](https://arxiv.org/abs/2611.41056)|**[link](https://sanbens.github.io/dexify/)**|
+|**2026-11-30**|**Where Does the Symmetry Break? Retrofitting a Sim-Trained RL Insertion Policy to Tilted Holes**|Unconfirmed|[2611.40898](https://arxiv.org/abs/2611.40898)|null|
+|**2026-11-30**|**AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly**|Unconfirmed|[2611.40798](https://arxiv.org/abs/2611.40798)|**[link](https://alaya-lab.github.io/AgentAssemble/)**|
+|**2026-11-30**|**Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models**|Peking University<br>University of Bristol <small>[Source](https://arxiv.org/html/2611.40749)</small>|[2611.40749](https://arxiv.org/abs/2611.40749)|**[link](https://github.com/AIGeeksGroup/Code2RSI)**|
+|**2026-11-30**|**Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation**|Unconfirmed|[2611.40646](https://arxiv.org/abs/2611.40646)|null|
+|**2026-11-30**|**LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics**|Unconfirmed|[2611.40568](https://arxiv.org/abs/2611.40568)|null|
 |**2026-11-30**|**CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation**|Unconfirmed|[2611.40563](https://arxiv.org/abs/2611.40563)|null|
 |**2026-11-30**|**Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models**|Unconfirmed|[2611.40497](https://arxiv.org/abs/2611.40497)|null|
 |**2026-11-30**|**Dynamic Soft Embodiment Grouping for Cross-Embodiment Offline Reinforcement Learning**|Shanghai Jiao Tong University No. 800 Dongchuan Road<br>China ZTE Corporation <small>[Source](https://arxiv.org/html/2611.40344)</small>|[2611.40344](https://arxiv.org/abs/2611.40344)|null|
@@ -68,26 +81,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Washington University in St. Louis <small>[Source](https://arxiv.org/html/2611.37888)</small>|[2611.37888](https://arxiv.org/abs/2611.37888)|null|
 |**2026-11-27**|**Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning**|University of California, San Diego <small>[Source](https://arxiv.org/html/2611.37831)</small>|[2611.37831](https://arxiv.org/abs/2611.37831)|null|
 |**2026-11-27**|**Reinforcement Learning for VLAs Requires Updating Only a Single Layer**|Unconfirmed|[2611.37735](https://arxiv.org/abs/2611.37735)|null|
-|**2026-11-27**|**Learning Maximal Lyapunov Functions for Deep Reinforcement Learning-based Controllers on Matrix Lie Groups**|New Jersey Institute of Technology<br>KTH Royal Institute of Technology <small>[Source](https://arxiv.org/html/2611.37732)</small>|[2611.37732](https://arxiv.org/abs/2611.37732)|null|
+|**2026-11-27**|**Learning Maximal Lyapunov Functions for Deep Reinforcement Learning-based Controllers on Matrix Lie Groups**|New Jersey Institute of Technology<br>KTH <small>[Source](https://arxiv.org/html/2611.37732)</small>|[2611.37732](https://arxiv.org/abs/2611.37732)|null|
 |**2026-11-27**|**PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching**|University of Hong Kong<br>EngineAI Robotics Inc <small>[Source](https://arxiv.org/html/2611.37622)</small>|[2611.37622](https://arxiv.org/abs/2611.37622)|null|
 |**2026-11-27**|**Computational Design of Customized Tendon-Driven Origami End-Effectors for Enveloping Grasp**|Unconfirmed|[2611.37275](https://arxiv.org/abs/2611.37275)|null|
-|**2026-11-27**|**A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries**|Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2611.37128)</small>|[2611.37128](https://arxiv.org/abs/2611.37128)|null|
-|**2026-11-27**|**GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization**|The Hong Kong University of Science and Technology<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2611.36926)</small>|[2611.36926](https://arxiv.org/abs/2611.36926)|null|
-|**2026-11-27**|**Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning**|Unconfirmed|[2611.36916](https://arxiv.org/abs/2611.36916)|null|
-|**2026-11-27**|**PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces**|Unconfirmed|[2611.36906](https://arxiv.org/abs/2611.36906)|null|
-|**2026-11-27**|**Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation**|University of California, Los Angeles<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.36868)</small>|[2611.36868](https://arxiv.org/abs/2611.36868)|**[link](https://gated-rsi.pages.dev)**|
-|**2026-11-27**|**FlashRFCL: Demonstration-Efficient Sparse Reward RL via Reverse-Forward Curriculum Learning in High-Throughput GPU Simulation**|UC San Diego <small>[Source](https://arxiv.org/html/2611.36860)</small>|[2611.36860](https://arxiv.org/abs/2611.36860)|null|
-|**2026-11-27**|**Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents**|The Chinese University of Hong Kong, Shenzhen<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.36808)</small>|[2611.36808](https://arxiv.org/abs/2611.36808)|null|
-|**2026-11-26**|**The Right Kind of Wrong: Counterfactual Data for Reward Learning in Manipulation**|Unconfirmed|[2611.36563](https://arxiv.org/abs/2611.36563)|null|
-|**2026-11-26**|**Unilateral Adoption of LLM-Written Policy Weights in a Multi-UAV Aerial Base Station Game**|Unconfirmed|[2611.36330](https://arxiv.org/abs/2611.36330)|null|
-|**2026-11-26**|**Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference**|University of Bristol <small>[Source](https://arxiv.org/html/2611.36267)</small>|[2611.36267](https://arxiv.org/abs/2611.36267)|null|
-|**2026-11-26**|**DexGO: Dexterous Grasp Transition with Object Relocation**|ETH Zürich <small>[Source](https://arxiv.org/html/2611.36195)</small>|[2611.36195](https://arxiv.org/abs/2611.36195)|**[link](https://egoista0326.github.io/dexgo/)**|
-|**2026-11-26**|**RoboField: Unstructured Scene Generation and Task-Adaptive Simulation**|Peking University<br>Chang&#x27;an University <small>[Source](https://arxiv.org/html/2611.36161)</small>|[2611.36161](https://arxiv.org/abs/2611.36161)|**[link](http://www.liukepku.com/robofield/index.html)**|
-|**2026-11-26**|**Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation**|University of Science and Technology of China<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.35981)</small>|[2611.35981](https://arxiv.org/abs/2611.35981)|**[link](https://github.com/embodied-manipulation/stage-robotics)**|
 
 </div>
 
-<p class="page-summary">共 525 篇 · 第 4 / 11 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 538 篇 · 第 4 / 11 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

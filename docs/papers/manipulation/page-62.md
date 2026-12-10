@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-18**|**MA-SLAM: Active SLAM in Large-Scale Unknown Environment using Map Aware Deep Reinforcement Learning**|Unconfirmed|[2511.14330](http://arxiv.org/abs/2511.14330)|null|
+|**2025-11-18**|**NeuralBoneReg: A Novel Self-Supervised Method for Robust and Accurate Multi-Modal Bone Surface Registration**|Unconfirmed|[2511.14286](http://arxiv.org/abs/2511.14286)|null|
+|**2025-11-18**|**Towards Deploying VLA without Fine-Tuning: Plug-and-Play Inference-Time VLA Policy Steering via Embodied Evolutionary Diffusion**|Unconfirmed|[2511.14178](http://arxiv.org/abs/2511.14178)|null|
+|**2025-11-18**|**RoboTidy : A 3D Gaussian Splatting Household Tidying Benchmark for Embodied Navigation and Action**|Unconfirmed|[2511.14161](http://arxiv.org/abs/2511.14161)|null|
+|**2025-11-18**|**AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2511.14148](http://arxiv.org/abs/2511.14148)|**[link](https://github.com/YuhuaJiang2002/AsyncVLA)**|
+|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|Unconfirmed|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
+|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|Unconfirmed|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
+|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|Unconfirmed|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
+|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|Unconfirmed|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
+|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|Unconfirmed|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
+|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|Unconfirmed|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
+|**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|Unconfirmed|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
+|**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|Unconfirmed|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
+|**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|Unconfirmed|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
+|**2025-11-17**|**Learning Branching Policies for MILPs with Proximal Policy Optimization**|Unconfirmed|[2511.12986](http://arxiv.org/abs/2511.12986)|null|
+|**2025-11-17**|**ArtiWorld: LLM-Driven Articulation of 3D Objects in Scenes**|Unconfirmed|[2511.12977](http://arxiv.org/abs/2511.12977)|null|
+|**2025-11-17**|**DiffuDepGrasp: Diffusion-based Depth Noise Modeling Empowers Sim2Real Robotic Grasping**|Unconfirmed|[2511.12912](http://arxiv.org/abs/2511.12912)|null|
+|**2025-11-17**|**Uni-Hand: Universal Hand Motion Forecasting in Egocentric Views**|Unconfirmed|[2511.12878](http://arxiv.org/abs/2511.12878)|**[link](https://github.com/IRMVLab/UniHand)**|
 |**2025-11-17**|**Structured Imitation Learning of Interactive Policies through Inverse Games**|Unconfirmed|[2511.12848](http://arxiv.org/abs/2511.12848)|**[link](https://sites.google.com/view/gai-hri/)**|
 |**2025-11-17**|**Mapping fNIRS Signals to Agent Performance: Toward Reinforcement Learning from Neural Feedback**|Unconfirmed|[2511.12844](http://arxiv.org/abs/2511.12844)|null|
 |**2025-11-16**|**Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation**|Unconfirmed|[2511.12779](http://arxiv.org/abs/2511.12779)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-13**|**Learning a Thousand Tasks in a Day**|Unconfirmed|[2511.10110](http://arxiv.org/abs/2511.10110)|**[link](https://www.science.org/doi/10.1126/scirobotics.adv7594.)**|
 |**2025-11-13**|**Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning**|Unconfirmed|[2511.10087](http://arxiv.org/abs/2511.10087)|null|
 |**2025-11-13**|**Physics-informed Machine Learning for Static Friction Modeling in Robotic Manipulators Based on Kolmogorov-Arnold Networks**|Unconfirmed|[2511.10079](http://arxiv.org/abs/2511.10079)|null|
-|**2025-11-13**|**Efficient Verification and Falsification of ReLU Neural Barrier Certificates**|Unconfirmed|[2511.10015](http://arxiv.org/abs/2511.10015)|null|
-|**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
-|**2025-11-13**|**A Study on Enhancing the Generalization Ability of Visuomotor Policies via Data Augmentation**|Unconfirmed|[2511.09932](http://arxiv.org/abs/2511.09932)|null|
-|**2025-11-13**|**Harnessing Bounded-Support Evolution Strategies for Policy Refinement**|Unconfirmed|[2511.09923](http://arxiv.org/abs/2511.09923)|null|
-|**2025-11-13**|**Evolving Rules: Imitation and Best Response Learning in Cournot Oligopoly**|Unconfirmed|[2511.09839](http://arxiv.org/abs/2511.09839)|null|
-|**2025-11-13**|**Provably Safe Stein Variational Clarity-Aware Informative Planning**|Unconfirmed|[2511.09836](http://arxiv.org/abs/2511.09836)|**[link](https://usahai18.github.io/stein_clarity/))**|
-|**2025-11-12**|**A Robust Task-Level Control Architecture for Learned Dynamical Systems**|Unconfirmed|[2511.09790](http://arxiv.org/abs/2511.09790)|null|
-|**2025-11-12**|**Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy**|Unconfirmed|[2511.09737](http://arxiv.org/abs/2511.09737)|**[link](https://github.com/bramgrooten/sparc)**|
-|**2025-11-12**|**Baby Sophia: A Developmental Approach to Self-Exploration through Self-Touch and Hand Regard**|Unconfirmed|[2511.09727](http://arxiv.org/abs/2511.09727)|null|
-|**2025-11-12**|**SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning**|Unconfirmed|[2511.09681](http://arxiv.org/abs/2511.09681)|**[link](https://github.com/tairanhuang/seba)**|
-|**2025-11-12**|**Statistically Consistent Approximate Model Predictive Control**|Unconfirmed|[2511.09661](http://arxiv.org/abs/2511.09661)|null|
-|**2025-11-12**|**IFG: Internet-Scale Guidance for Functional Grasping Generation**|Unconfirmed|[2511.09558](http://arxiv.org/abs/2511.09558)|**[link](https://ifgrasping.github.io/)**|
-|**2025-11-12**|**SpatialActor: Exploring Disentangled Spatial Representations for Robust Robotic Manipulation**|Unconfirmed|[2511.09555](http://arxiv.org/abs/2511.09555)|**[link](https://shihao1895.github.io/SpatialActor)**|
-|**2025-11-10**|**Lightning Grasp: High Performance Procedural Grasp Synthesis with Contact Fields**|Unconfirmed|[2511.07418](http://arxiv.org/abs/2511.07418)|**[link](https://github.com/zhaohengyin/lightning-grasp)**|
-|**2025-11-10**|**Robot Learning from a Physical World Model**|Unconfirmed|[2511.07416](http://arxiv.org/abs/2511.07416)|**[link](https://pointscoder.github.io/PhysWorld_Web/)**|
-|**2025-11-10**|**Enabling Off-Policy Imitation Learning with Deep Actor Critic Stabilization**|Unconfirmed|[2511.07288](http://arxiv.org/abs/2511.07288)|null|
-|**2025-11-10**|**SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation**|Unconfirmed|[2511.06754](http://arxiv.org/abs/2511.06754)|null|
-|**2025-11-10**|**Physically-Grounded Goal Imagination: Physics-Informed Variational Autoencoder for Self-Supervised Reinforcement Learning**|Unconfirmed|[2511.06745](http://arxiv.org/abs/2511.06745)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 62 / 87 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 44 / 130 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-16**|**MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation**|Unconfirmed|[2606.17449](http://arxiv.org/abs/2606.17449)|null|
+|**2026-06-16**|**LADBench: A Benchmark for Logical Fault Detection in Images**|Unconfirmed|[2606.17433](http://arxiv.org/abs/2606.17433)|null|
+|**2026-06-16**|**Martingale Doppelgänger-Eval: An Identification Framework for Auditing Candlestick Understanding in Vision-Language Models**|Unconfirmed|[2606.17423](http://arxiv.org/abs/2606.17423)|null|
+|**2026-06-16**|**Enhancing Pathological VLMs with Cross-scale Reasoning**|Unconfirmed|[2606.17412](http://arxiv.org/abs/2606.17412)|**[link](https://github.com/iMVR-PL/ScaleReasoner-R1)**|
+|**2026-06-16**|**Attention Alignment Between Humans and Vision-Language Models**|Unconfirmed|[2606.17410](http://arxiv.org/abs/2606.17410)|null|
+|**2026-06-15**|**FusionRS: A Large-Scale RGB-Infrared Remote Sensing Dataset for Dual-Modal Vision-Language Foundation Models**|Unconfirmed|[2606.17020](http://arxiv.org/abs/2606.17020)|null|
+|**2026-06-15**|**Binary Tracking for Spatial QA and Navigation with Open Vision-Language Models**|Unconfirmed|[2606.16902](http://arxiv.org/abs/2606.16902)|**[link](https://ndb796.github.io/BinaryTracking)**|
+|**2026-06-15**|**Semantic Flip: Synthetic OOD Generation for Robust Refusal in Embodied Question Answering and Spatial Localization**|Unconfirmed|[2606.16898](http://arxiv.org/abs/2606.16898)|**[link](https://github.com/ndb796/SemanticFlip)**|
+|**2026-06-15**|**LLM-based Visual Code Completion for Aerospace Geometric Design**|Unconfirmed|[2606.16806](http://arxiv.org/abs/2606.16806)|null|
+|**2026-06-15**|**LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control**|Unconfirmed|[2606.16802](http://arxiv.org/abs/2606.16802)|null|
+|**2026-06-15**|**Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment**|Unconfirmed|[2606.16799](http://arxiv.org/abs/2606.16799)|**[link](https://github.com/YMlinfeng/MST-CLIPIQA)**|
+|**2026-06-15**|**Look Again Before You Abstain:Budgeted Conformal Evidence Acquisition for Reliable Vision-Language Model**|Unconfirmed|[2606.16667](http://arxiv.org/abs/2606.16667)|null|
+|**2026-06-15**|**Vision-Language Models as Zero-Annotation Oracles in Histopathology**|Unconfirmed|[2606.16658](http://arxiv.org/abs/2606.16658)|**[link](https://github.com/VishalJ99/vlm-wsi-auto-context)**|
+|**2026-06-15**|**Uncertainty Is Not a Safety Net for Clinical VQA, but Can It Anticipate Model Failure?**|Unconfirmed|[2606.16583](http://arxiv.org/abs/2606.16583)|null|
+|**2026-06-15**|**PROSE: Training-Free Egocentric Scene Registration with Vision-Language Models**|Unconfirmed|[2606.16569](http://arxiv.org/abs/2606.16569)|**[link](https://rckola.github.io/prose/)**|
+|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|Unconfirmed|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
 |**2026-06-15**|**Chronological Blindness: Benchmarking Temporal Reasoning in Vision-Language Models with CHRONOSIGHT**|Unconfirmed|[2606.16334](http://arxiv.org/abs/2606.16334)|null|
 |**2026-06-15**|**VisualClaw: A Real-Time, Personalized Agent for the Physical World**|Unconfirmed|[2606.16295](http://arxiv.org/abs/2606.16295)|null|
 |**2026-06-15**|**KeepLoRA++: Continual Learning with Layer-Scaled Residual Gradient Adaptation**|Unconfirmed|[2606.16256](http://arxiv.org/abs/2606.16256)|**[link](https://github.com/MaolinLuo/KeepLoRA)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-11**|**Multi-Label Test-Time Adaptation with Bayesian Conditional Priors**|Unconfirmed|[2606.12925](http://arxiv.org/abs/2606.12925)|null|
 |**2026-06-11**|**Bounding Boxes as Goals: Language-Conditioned Grasping via Neuro-Symbolic Planning**|Unconfirmed|[2606.12910](http://arxiv.org/abs/2606.12910)|**[link](https://allisonandreyev.github.io/grasp.github.io/)**|
 |**2026-06-11**|**Magnifying What Matters: Attention-Guided Adaptive Rendering for Visual Text Comprehension**|Unconfirmed|[2606.12898](http://arxiv.org/abs/2606.12898)|null|
-|**2026-06-11**|**Perceive, Interact, Reason: Building Tool-Augmented Visual Agents for Spatial Reasoning**|Unconfirmed|[2606.12830](http://arxiv.org/abs/2606.12830)|null|
-|**2026-06-11**|**Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics**|Unconfirmed|[2606.12828](http://arxiv.org/abs/2606.12828)|**[link](https://github.com/KurbanIntelligenceLab/ai-phase-transitions)**|
-|**2026-06-11**|**Teach-and-Repeat: Accurately Extracting Operational Knowledge from Mobile Screen Demonstrations to Empower GUI Agents**|Unconfirmed|[2606.12817](http://arxiv.org/abs/2606.12817)|null|
-|**2026-06-10**|**SalArt-VQA: Diagnosing Whether VLMs Understand Salient Artifacts in Generated Images**|Unconfirmed|[2606.12671](http://arxiv.org/abs/2606.12671)|**[link](https://huggingface.co/datasets/salartvqa/SalArt-VQA)**|
-|**2026-06-10**|**Analyzing and Improving Fine-grained Preference Optimization in Medical LVLMs**|Unconfirmed|[2606.12590](http://arxiv.org/abs/2606.12590)|null|
-|**2026-06-10**|**Foresight: Iterative Reasoning About Clues that Matter for Navigation**|Unconfirmed|[2606.12550](http://arxiv.org/abs/2606.12550)|null|
-|**2026-06-10**|**Reroute, Don't Remove: Recoverable Visual Token Routing for Vision-Language Models**|Unconfirmed|[2606.12412](http://arxiv.org/abs/2606.12412)|**[link](https://github.com/elmma/mllm-reroute/)**|
-|**2026-06-10**|**DIRECT: When and Where Should You Allocate Test-Time Compute in Embodied Planners?**|Unconfirmed|[2606.12402](http://arxiv.org/abs/2606.12402)|null|
-|**2026-06-10**|**APT: Action Expert Pretraining Improves Instruction Generalization of Vision-Language-Action Policies**|Unconfirmed|[2606.12366](http://arxiv.org/abs/2606.12366)|null|
-|**2026-06-10**|**Bridging Day and Night: Unsupervised Cross-Domain Re-Identification with Synergistic Prompt and Prototype Learning**|Unconfirmed|[2606.12258](http://arxiv.org/abs/2606.12258)|null|
-|**2026-06-10**|**OpenMedReason: Scientific Reasoning Supervision for Medical Vision-Language Models**|Unconfirmed|[2606.12169](http://arxiv.org/abs/2606.12169)|**[link](https://huggingface.co/datasets/neginb/OpenMedReason)**|
-|**2026-06-10**|**MSUE: Multi-Modal Soccer Understanding Expert**|Unconfirmed|[2606.12106](http://arxiv.org/abs/2606.12106)|null|
-|**2026-06-10**|**World Model Self-Distillation: Training World Models to Solve General Tasks**|Unconfirmed|[2606.12072](http://arxiv.org/abs/2606.12072)|null|
-|**2026-06-10**|**Metadata-Aware Multi-Prompt Reasoning for Zero-Shot Accident Understanding**|Unconfirmed|[2606.12047](http://arxiv.org/abs/2606.12047)|null|
-|**2026-06-10**|**From Content to Knowledge: Lightning Fast Long-Video Understanding with Neural Knowledge Representations**|Unconfirmed|[2606.11913](http://arxiv.org/abs/2606.11913)|null|
-|**2026-06-10**|**From Prompts to Tokens: Internalizing Causal Supervision in Vision-Language Model for Multi-Image Causal Reasoning**|Unconfirmed|[2606.11745](http://arxiv.org/abs/2606.11745)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 44 / 130 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 

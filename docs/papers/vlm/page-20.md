@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-22**|**Evaluating the Semantic-to-Geometric Gap in Adversarial Defenses Against Vision-Language Model-Based Plagiarism**|Unconfirmed|[2609.26733](http://arxiv.org/abs/2609.26733)|null|
+|**2026-09-22**|**Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding**|Unconfirmed|[2609.26638](http://arxiv.org/abs/2609.26638)|null|
+|**2026-09-22**|**Semantically-Guided Domain Randomization for Industrial Object Detection in Low-Image-Budget Regimes**|Unconfirmed|[2609.26505](http://arxiv.org/abs/2609.26505)|null|
+|**2026-09-22**|**Generalizing Manipulation Skills with a Local Coding Agent**|Unconfirmed|[2609.26499](http://arxiv.org/abs/2609.26499)|null|
+|**2026-09-22**|**SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation**|Unconfirmed|[2609.26408](http://arxiv.org/abs/2609.26408)|null|
+|**2026-09-22**|**Hierarchical Floorplan-Guided Vision-Language Exploration for Embodied Question Answering**|Unconfirmed|[2609.26360](http://arxiv.org/abs/2609.26360)|null|
+|**2026-09-22**|**Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes**|Unconfirmed|[2609.25841](http://arxiv.org/abs/2609.25841)|null|
+|**2026-09-22**|**Reading Right, Answering Wrong: How Visual Configuration Changes Affect Evidence Use in VLMs**|Unconfirmed|[2609.25770](http://arxiv.org/abs/2609.25770)|null|
+|**2026-09-22**|**SurgGraph: Quantitative Laparoscopic Video Understanding via Geometry-Grounded Scene Graphs**|Unconfirmed|[2609.25651](http://arxiv.org/abs/2609.25651)|null|
+|**2026-09-22**|**Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs**|Unconfirmed|[2609.25635](http://arxiv.org/abs/2609.25635)|**[link](https://github.com/Twilight03/STD)**|
+|**2026-09-22**|**HABILIS Brain 0: Geometry-Change Supervision for Vision-Language-Action and Residual Flow Recovery**|Unconfirmed|[2609.25558](http://arxiv.org/abs/2609.25558)|null|
+|**2026-09-21**|**RGSQ: Riemannian Geometry-Sensitive Quantization for Large Vision-Language Models**|Unconfirmed|[2609.25492](http://arxiv.org/abs/2609.25492)|null|
+|**2026-09-21**|**Cloud, Edge, or Split? Profiling Onboard and Split Vision-Language Model Deployment for Drone AI**|Unconfirmed|[2609.25415](http://arxiv.org/abs/2609.25415)|null|
+|**2026-09-21**|**Capability-Aware Arbitration for Semantic Intent-Based Shared Control**|Unconfirmed|[2609.25369](http://arxiv.org/abs/2609.25369)|null|
+|**2026-09-21**|**MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning**|Unconfirmed|[2609.24995](http://arxiv.org/abs/2609.24995)|null|
+|**2026-09-21**|**SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models**|Unconfirmed|[2609.24875](http://arxiv.org/abs/2609.24875)|**[link](https://github.com/Pushazf/SPHQuant)**|
 |**2026-09-21**|**INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing**|Unconfirmed|[2609.24813](http://arxiv.org/abs/2609.24813)|null|
 |**2026-09-21**|**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**|Unconfirmed|[2609.24768](http://arxiv.org/abs/2609.24768)|null|
 |**2026-09-21**|**What do VLM-Based Vision-Language Navigation Models Rely on: Interpreting and Steering Policy Behavior**|Unconfirmed|[2609.24576](http://arxiv.org/abs/2609.24576)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-18**|**ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction**|Unconfirmed|[2609.21755](http://arxiv.org/abs/2609.21755)|null|
 |**2026-09-18**|**Configurable Multi-Stage Vision Pipeline for Crop Disease and Pest Diagnosis**|Unconfirmed|[2609.21651](http://arxiv.org/abs/2609.21651)|null|
 |**2026-09-18**|**From Retrieval to Recognition:How Vision--Language Models Become OCR Specialists**|Unconfirmed|[2609.21543](http://arxiv.org/abs/2609.21543)|null|
-|**2026-09-18**|**FORTE: Task-Adaptive Force Capability Optimization for Mobile Manipulators**|Unconfirmed|[2609.21497](http://arxiv.org/abs/2609.21497)|**[link](https://github.com/yeying256/FORTE)**|
-|**2026-09-18**|**A Scene Language Model for Open-Vocabulary Scene Mapping**|Unconfirmed|[2609.21400](http://arxiv.org/abs/2609.21400)|null|
-|**2026-09-18**|**ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation**|Unconfirmed|[2609.21369](http://arxiv.org/abs/2609.21369)|null|
-|**2026-09-18**|**Hiding in Plain Sight: A Diffusion-based Mitigation of Geolocation Privacy Leakage in Vision-Language Models**|Unconfirmed|[2609.21363](http://arxiv.org/abs/2609.21363)|**[link](https://github.com/RachelWolowitz/Hiding_in_plain_sight)**|
-|**2026-09-18**|**VeriFuse: Bounded Vision-Language Arbitration and Reason-Guided Refinement for Cooperative 3D Perception**|Unconfirmed|[2609.21323](http://arxiv.org/abs/2609.21323)|null|
-|**2026-09-18**|**NaViRrator: Robot Navigation from Human-Readable Maps through a Learned Visual Route**|Unconfirmed|[2609.21316](http://arxiv.org/abs/2609.21316)|null|
-|**2026-09-18**|**Beyond Exact Match: Task-Aware GRPO for Cross-Domain PCBA Visual Question Answering**|Unconfirmed|[2609.21276](http://arxiv.org/abs/2609.21276)|null|
-|**2026-09-18**|**PlaceReasoner-Beta: Reasoning-Driven Macro Placement and Benchmarking**|Unconfirmed|[2609.21263](http://arxiv.org/abs/2609.21263)|**[link](https://github.com/fenggev56/PlaceReasoner-Beta)**|
-|**2026-09-18**|**KnowDemo: Knowledge-Guided Robot Demonstration Generation from Human Videos**|Unconfirmed|[2609.21229](http://arxiv.org/abs/2609.21229)|null|
-|**2026-09-18**|**FOCAL-VLA: Subtask-Guided Geometry Distillation and Implicit World Modeling for Vision-Language-Action Models**|Unconfirmed|[2609.21228](http://arxiv.org/abs/2609.21228)|null|
-|**2026-09-17**|**StageGuard: Learning Stage Transitions for Long-Horizon Robot Tasks via Agentic Distillation**|Unconfirmed|[2609.20791](http://arxiv.org/abs/2609.20791)|null|
-|**2026-09-17**|**Imagine-TAMP: Imagination-Guided Task and Motion Planning in Partial Observability**|Unconfirmed|[2609.20396](http://arxiv.org/abs/2609.20396)|null|
-|**2026-09-17**|**Cross-Modal Attention Acts as a Frequency Filter: Why Verbose Prompts Improve Robustness in Vision-Language Models**|Unconfirmed|[2609.20139](http://arxiv.org/abs/2609.20139)|null|
-|**2026-09-17**|**Perception, Layout, and Validation: Calibrated Confidence for Reliable Straight-Through Processing of Financial Documents**|Unconfirmed|[2609.20110](http://arxiv.org/abs/2609.20110)|null|
-|**2026-09-17**|**A Free Lunch? Adapting PP-OCRv6 for Historical Text Recognition**|Unconfirmed|[2609.20064](http://arxiv.org/abs/2609.20064)|null|
-|**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 20 / 130 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 20 / 131 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 

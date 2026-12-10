@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 31 / 87 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 31 / 87 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-11**|**SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation**|Unconfirmed|[2607.10504](http://arxiv.org/abs/2607.10504)|**[link](https://github.com/tanvirnwu/SUREFlow)**|
+|**2026-07-11**|**VINE: Taming Generative Control Policies for Reinforcement Learning**|Unconfirmed|[2607.10369](http://arxiv.org/abs/2607.10369)|null|
+|**2026-07-11**|**Source-Lifted Flow Matching for Intervenable Multimodal Imitation**|Unconfirmed|[2607.10206](http://arxiv.org/abs/2607.10206)|null|
+|**2026-07-11**|**On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation**|Unconfirmed|[2607.10172](http://arxiv.org/abs/2607.10172)|null|
+|**2026-07-11**|**TAC-LOCO: Unified Whole-Body Control for Quadrupedal TACtile-Informed LOCO-Manipulation**|Unconfirmed|[2607.10132](http://arxiv.org/abs/2607.10132)|null|
+|**2026-07-10**|**Robo-ValueRL: Reliable Value Estimation for Offline-to-Online Reinforcement Learning**|Unconfirmed|[2607.09866](http://arxiv.org/abs/2607.09866)|**[link](https://gewu-lab.github.io/Robo-ValueRL/)**|
+|**2026-07-10**|**B-spline Policy: Accelerating Manipulation Policies via B-spline Action Representations**|Unconfirmed|[2607.09648](http://arxiv.org/abs/2607.09648)|null|
+|**2026-07-10**|**One-Shot Multimodal Learning from Demonstration with Force-Constrained Elastic Maps**|Unconfirmed|[2607.09515](http://arxiv.org/abs/2607.09515)|null|
+|**2026-07-10**|**PhysV2A: Reachability-Gated and Semantic-Mask-Constrained Feasibility Completion for Video-to-Robot Manipulation**|Unconfirmed|[2607.09365](http://arxiv.org/abs/2607.09365)|null|
+|**2026-07-10**|**Risk-Aware General-Utility Markov Decision Processes**|Unconfirmed|[2607.09298](http://arxiv.org/abs/2607.09298)|null|
+|**2026-07-10**|**GenVid2Robot: From Video Generation to Robot Manipulation via Rigid-Geometric Consistency**|Unconfirmed|[2607.09191](http://arxiv.org/abs/2607.09191)|null|
+|**2026-07-09**|**SplatCtrl: Perception-Action Coupling via Gaussian Scene Representations and Reactive Robot Control**|Unconfirmed|[2607.08948](http://arxiv.org/abs/2607.08948)|null|
+|**2026-07-09**|**Do Egocentric Video-Language Models Capture Both Hand- and Object-Centric Cues?**|Unconfirmed|[2607.08514](http://arxiv.org/abs/2607.08514)|null|
+|**2026-07-08**|**EgoWAM: World Action Models Beyond Pixels with In-the-Wild Egocentric Human Data**|Unconfirmed|[2607.08436](http://arxiv.org/abs/2607.08436)|null|
+|**2026-07-09**|**SkillPlug: Unsupervised Skill Mining for Few-Shot Adaptation in Robotic Manipulation**|Unconfirmed|[2607.08354](http://arxiv.org/abs/2607.08354)|null|
+|**2026-07-09**|**AnyDexRT: Calibration-Free Dexterous Hand Retargeting with Few-Shot Human Guidance**|Unconfirmed|[2607.08341](http://arxiv.org/abs/2607.08341)|null|
+|**2026-07-08**|**Feedback Manipulation Regularization: Enabling Offline Agent Alignment for Imitation Learning**|Unconfirmed|[2607.07859](http://arxiv.org/abs/2607.07859)|null|
+|**2026-07-08**|**Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2607.07608](http://arxiv.org/abs/2607.07608)|**[link](https://github.com/quhongyu/LaMem-VLA)**|
 |**2026-07-08**|**Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting**|Unconfirmed|[2607.07491](http://arxiv.org/abs/2607.07491)|null|
 |**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|Unconfirmed|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
 |**2026-07-08**|**Compositional Motion Generation from Demonstration with Object-Centric Neural Fields**|Unconfirmed|[2607.07129](http://arxiv.org/abs/2607.07129)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-05**|**Learning Task-Sufficient World Models by Synergizing Agentic Exploration and Structured Modeling**|Unconfirmed|[2607.04409](http://arxiv.org/abs/2607.04409)|null|
 |**2026-07-05**|**HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models**|Unconfirmed|[2607.04265](http://arxiv.org/abs/2607.04265)|**[link](https://github.com/YeanRoot/HALO-WA)**|
 |**2026-07-05**|**SoftVTBench: A Safety-Aware Visuo-Tactile Benchmark for Physically Constrained Robotic Manipulation of Deformable Objects**|Unconfirmed|[2607.04234](http://arxiv.org/abs/2607.04234)|null|
-|**2026-07-05**|**XS-VLA: Coupling Coarse-grained Spatial Distillation with Latent Flow Matching for Lightweight Robotic Control**|Unconfirmed|[2607.04171](http://arxiv.org/abs/2607.04171)|**[link](https://999tom.github.io/xs-vla/)**|
-|**2026-07-05**|**ACE: Agentic Control for Embodied Manipulation via Zero-shot Workflow Reasoning**|Unconfirmed|[2607.04162](http://arxiv.org/abs/2607.04162)|null|
-|**2026-07-04**|**Worldscape-MoE: A Unified Mixture-of-Experts World Model for Scalable Heterogeneous Action Control**|Unconfirmed|[2607.03964](http://arxiv.org/abs/2607.03964)|null|
-|**2026-07-04**|**WSA $_1$ : a 3D-Centric World-Spatial-Action Model for Generalizable Robot Control**|Unconfirmed|[2607.03941](http://arxiv.org/abs/2607.03941)|null|
-|**2026-07-04**|**Occluding the Solution Space: Planner-Agnostic Adversarial Attacks on Tolerance-Aware Manipulation**|Unconfirmed|[2607.03758](http://arxiv.org/abs/2607.03758)|null|
-|**2026-07-04**|**CoRE-VLA: Towards Scalable and Robust Vision-Language-Action Modeling via Conditional Routing of Experts**|Unconfirmed|[2607.03693](http://arxiv.org/abs/2607.03693)|null|
-|**2026-07-03**|**ROBOCYCLE: Autonomous Dual-Arm Robotic Manipulation and Coordination for Recycling Applications**|Unconfirmed|[2607.03616](http://arxiv.org/abs/2607.03616)|null|
-|**2026-07-03**|**Cross-Embodiment Robot Manipulation via a Unified Hand Action Space**|Unconfirmed|[2607.03570](http://arxiv.org/abs/2607.03570)|null|
-|**2026-07-03**|**WorldBagel: Uncovering the Power of Unified Multimodal Models for Vision-Language-Action-World Modeling**|Unconfirmed|[2607.03461](http://arxiv.org/abs/2607.03461)|null|
-|**2026-07-03**|**HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control**|Unconfirmed|[2607.03449](http://arxiv.org/abs/2607.03449)|null|
-|**2026-07-03**|**Beyond Point-Attached Semantics: Object-Centric Semantic Fields for Generalizable Manipulation**|Unconfirmed|[2607.03163](http://arxiv.org/abs/2607.03163)|null|
-|**2026-07-03**|**Differential Amplifier-Inspired AmpAttention for Multi-View Robotic Manipulation**|Unconfirmed|[2607.02845](http://arxiv.org/abs/2607.02845)|null|
-|**2026-07-02**|**WorldSample: Closed-loop Real-robot RL with World Modelling**|Unconfirmed|[2607.02431](http://arxiv.org/abs/2607.02431)|null|
-|**2026-07-02**|**The Moving Eye: Enhancing VLA Spatial Generalization via Hybrid Dynamic Data Collection**|Unconfirmed|[2607.02322](http://arxiv.org/abs/2607.02322)|null|
-|**2026-07-02**|**Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning**|Unconfirmed|[2607.02205](http://arxiv.org/abs/2607.02205)|null|
-|**2026-07-02**|**Influence of Radial Basis Activation Functions on Intelligent Controller for Robotic Manipulators**|Unconfirmed|[2607.02167](http://arxiv.org/abs/2607.02167)|**[link](https://eurodiname.sciencesconf.org/))**|
-|**2026-07-02**|**ComplexMimic: Human-Scene Interaction Imitation in Complex 3D Environments**|Unconfirmed|[2607.02034](http://arxiv.org/abs/2607.02034)|null|
-|**2026-07-02**|**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**|Unconfirmed|[2607.01804](http://arxiv.org/abs/2607.01804)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 31 / 87 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 31 / 87 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>

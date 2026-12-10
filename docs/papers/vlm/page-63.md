@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-19**|**CoDA: Exploring Chain-of-Distribution Attacks and Post-Hoc Token-Space Repair for Medical Vision-Language Models**|Unconfirmed|[2603.18545](http://arxiv.org/abs/2603.18545)|null|
+|**2026-03-19**|**Scaling Sim-to-Real Reinforcement Learning for Robot VLAs with Generative 3D Worlds**|Unconfirmed|[2603.18532](http://arxiv.org/abs/2603.18532)|**[link](https://horizonrobotics.github.io/gail/scale-vla-rl)**|
+|**2026-03-19**|**Counting Circuits: Mechanistic Interpretability of Visual Reasoning in Large Vision-Language Models**|Unconfirmed|[2603.18523](http://arxiv.org/abs/2603.18523)|null|
+|**2026-03-19**|**Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning**|Unconfirmed|[2603.18495](http://arxiv.org/abs/2603.18495)|null|
+|**2026-03-19**|**T-QPM: Enabling Temporal Out-Of-Distribution Detection and Domain Generalization for Vision-Language Models in Open-World**|Unconfirmed|[2603.18481](http://arxiv.org/abs/2603.18481)|null|
+|**2026-03-19**|**Do Vision Language Models Understand Human Engagement in Games?**|Unconfirmed|[2603.18480](http://arxiv.org/abs/2603.18480)|null|
+|**2026-03-19**|**MedQ-UNI: Toward Unified Medical Image Quality Assessment and Restoration via Vision-Language Modeling**|Unconfirmed|[2603.18465](http://arxiv.org/abs/2603.18465)|null|
+|**2026-03-19**|**Seeking Universal Shot Language Understanding Solutions**|Unconfirmed|[2603.18448](http://arxiv.org/abs/2603.18448)|null|
+|**2026-03-19**|**Mind the Rarities: Can Rare Skin Diseases Be Reliably Diagnosed via Diagnostic Reasoning?**|Unconfirmed|[2603.18418](http://arxiv.org/abs/2603.18418)|null|
+|**2026-03-18**|**GoalVLM: VLM-driven Object Goal Navigation for Multi-Agent System**|Unconfirmed|[2603.18210](http://arxiv.org/abs/2603.18210)|null|
+|**2026-03-18**|**Unified Spatio-Temporal Token Scoring for Efficient Video VLMs**|Unconfirmed|[2603.18004](http://arxiv.org/abs/2603.18004)|null|
+|**2026-03-18**|**Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models**|Unconfirmed|[2603.18002](http://arxiv.org/abs/2603.18002)|**[link](https://kevinqu7.github.io/loc3r-vlm)**|
+|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
+|**2026-03-18**|**Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients**|Unconfirmed|[2603.17809](http://arxiv.org/abs/2603.17809)|**[link](https://github.com/ucas-xiang/QIG)**|
+|**2026-03-18**|**Evidence Packing for Cross-Domain Image Deepfake Detection with LVLMs**|Unconfirmed|[2603.17761](http://arxiv.org/abs/2603.17761)|null|
+|**2026-03-18**|**SARE: Sample-wise Adaptive Reasoning for Training-free Fine-grained Visual Recognition**|Unconfirmed|[2603.17729](http://arxiv.org/abs/2603.17729)|null|
 |**2026-03-18**|**Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos**|Unconfirmed|[2603.17693](http://arxiv.org/abs/2603.17693)|null|
 |**2026-03-18**|**WeatherReasonSeg: A Benchmark for Weather-Aware Reasoning Segmentation in Visual Language Models**|Unconfirmed|[2603.17680](http://arxiv.org/abs/2603.17680)|null|
 |**2026-03-18**|**AgentVLN: Towards Agentic Vision-and-Language Navigation**|Unconfirmed|[2603.17670](http://arxiv.org/abs/2603.17670)|**[link](https://github.com/Allenxinn/AgentVLN)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-17**|**FG-SGL: Fine-Grained Semantic Guidance Learning via Motion Process Decomposition for Micro-Gesture Recognition**|Unconfirmed|[2603.16269](http://arxiv.org/abs/2603.16269)|null|
 |**2026-03-17**|**Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning**|Unconfirmed|[2603.16189](http://arxiv.org/abs/2603.16189)|null|
 |**2026-03-17**|**PathGLS: Evaluating Pathology Vision-Language Models without Ground Truth through Multi-Dimensional Consistency**|Unconfirmed|[2603.16113](http://arxiv.org/abs/2603.16113)|**[link](https://github.com/My13ad/PathGLS)**|
-|**2026-03-17**|**LICA: Layered Image Composition Annotations for Graphic Design Research**|Unconfirmed|[2603.16098](http://arxiv.org/abs/2603.16098)|null|
-|**2026-03-17**|**Parallel In-context Learning for Large Vision Language Models**|Unconfirmed|[2603.16092](http://arxiv.org/abs/2603.16092)|**[link](https://github.com/yshinya6/parallel-icl)**|
-|**2026-03-17**|**Interact3D: Compositional 3D Generation of Interactive Objects**|Unconfirmed|[2603.16085](http://arxiv.org/abs/2603.16085)|null|
-|**2026-03-17**|**Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models**|Unconfirmed|[2603.16065](http://arxiv.org/abs/2603.16065)|null|
-|**2026-03-16**|**Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models**|Unconfirmed|[2603.16001](http://arxiv.org/abs/2603.16001)|**[link](https://github.com/LezJ/ATV-Pruning)**|
-|**2026-03-16**|**Do Not Leave a Gap: Hallucination-Free Object Concealment in Vision-Language Models**|Unconfirmed|[2603.15940](http://arxiv.org/abs/2603.15940)|null|
-|**2026-03-16**|**AsgardBench - Evaluating Visually Grounded Interactive Planning Under Minimal Feedback**|Unconfirmed|[2603.15888](http://arxiv.org/abs/2603.15888)|null|
-|**2026-03-16**|**Anatomy of a Lie: A Multi-Stage Diagnostic Framework for Tracing Hallucinations in Vision-Language Models**|Unconfirmed|[2603.15557](http://arxiv.org/abs/2603.15557)|null|
-|**2026-03-16**|**ViX-Ray: A Vietnamese Chest X-Ray Dataset for Vision-Language Models**|Unconfirmed|[2603.15513](http://arxiv.org/abs/2603.15513)|null|
-|**2026-03-16**|**MA-VLCM: A Vision Language Critic Model for Value Estimation of Policies in Multi-Agent Team Settings**|Unconfirmed|[2603.15418](http://arxiv.org/abs/2603.15418)|null|
-|**2026-03-16**|**Pointing-Based Object Recognition**|Unconfirmed|[2603.15403](http://arxiv.org/abs/2603.15403)|null|
-|**2026-03-16**|**Directional Embedding Smoothing for Robust Vision Language Models**|Unconfirmed|[2603.15259](http://arxiv.org/abs/2603.15259)|null|
-|**2026-03-16**|**HalDec-Bench: Benchmarking Hallucination Detector in Image Captioning**|Unconfirmed|[2603.15253](http://arxiv.org/abs/2603.15253)|null|
-|**2026-03-16**|**Multi-turn Physics-informed Vision-language Model for Physics-grounded Anomaly Detection**|Unconfirmed|[2603.15237](http://arxiv.org/abs/2603.15237)|null|
-|**2026-03-16**|**Efficient Document Parsing via Parallel Token Prediction**|Unconfirmed|[2603.15206](http://arxiv.org/abs/2603.15206)|null|
-|**2026-03-16**|**DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer**|Unconfirmed|[2603.15166](http://arxiv.org/abs/2603.15166)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 63 / 130 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 63 / 131 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 31 / 130 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 31 / 131 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-32.html">32</a>
 <a href="./page-33.html">33</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-32.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-10**|**SafeSceneReason: A Multimodal Reasoning Benchmark Connecting Industrial Hazards with Accident Knowledge**|Unconfirmed|[2608.09230](http://arxiv.org/abs/2608.09230)|null|
+|**2026-08-10**|**Not All Visual Tokens Are Equally Safe to Remove:Consequence-Sensitive Visual Token Compression**|Unconfirmed|[2608.09176](http://arxiv.org/abs/2608.09176)|null|
+|**2026-08-10**|**RefineAny3D: Depth Refinement as Semantic Alignment for Monocular 3D Detection**|Unconfirmed|[2608.09147](http://arxiv.org/abs/2608.09147)|**[link](https://github.com/alanzhangcs/RefineAny3D)**|
+|**2026-08-10**|**Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition**|Unconfirmed|[2608.09100](http://arxiv.org/abs/2608.09100)|null|
+|**2026-08-10**|**Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning**|Unconfirmed|[2608.09011](http://arxiv.org/abs/2608.09011)|null|
+|**2026-08-09**|**Gradient Under Microscope: Benchmarking Resource Utilization of Memory-Efficient Gradient Computation Methods**|Unconfirmed|[2608.08961](http://arxiv.org/abs/2608.08961)|null|
+|**2026-08-09**|**Integrated Multimodal AI System for Retrieval-Augmented Reasoning, Object Sensing, and Damage Analysis**|Unconfirmed|[2608.08935](http://arxiv.org/abs/2608.08935)|null|
+|**2026-08-07**|**SABRE: Scalable and Automated Benchmarking of VLMs under Stress**|Unconfirmed|[2608.07435](http://arxiv.org/abs/2608.07435)|**[link](https://zesearch.github.io/vlm-SABRE/)**|
+|**2026-08-07**|**A Picture is Worth a Thousand Tokens: How Vision Language Models Cut AI Energy Costs While Improving Accuracy**|Unconfirmed|[2608.07427](http://arxiv.org/abs/2608.07427)|null|
+|**2026-08-07**|**Same Attention, Different Truths: Put Logit-Lens over Visual Attention to Detect and Mitigate LVLM Object Hallucination**|Unconfirmed|[2608.07302](http://arxiv.org/abs/2608.07302)|null|
+|**2026-08-07**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Unconfirmed|[2608.07267](http://arxiv.org/abs/2608.07267)|null|
+|**2026-08-07**|**Human-AI Perceptual Alignment by Playing Hues and Cues**|Unconfirmed|[2608.07141](http://arxiv.org/abs/2608.07141)|null|
+|**2026-08-07**|**Beyond Fluency: A Clinical Benchmark and Anomaly-Enhanced Baseline for Spine MRI Report Generation**|Unconfirmed|[2608.07117](http://arxiv.org/abs/2608.07117)|null|
+|**2026-08-07**|**Summarize First, Download Later: Onboard VLMs for Bandwidth-Efficient Earth Observation**|Unconfirmed|[2608.06959](http://arxiv.org/abs/2608.06959)|null|
+|**2026-08-07**|**Degradation-Aware Prompt Learning with Cross-Modal Compensation for Adverse Weather Removal**|Unconfirmed|[2608.06939](http://arxiv.org/abs/2608.06939)|**[link](https://github.com/fanamber831/DCMPC-Net)**|
+|**2026-08-07**|**MuST-VAD: Mutual Structured Learning for Video Anomaly Detection**|Unconfirmed|[2608.06913](http://arxiv.org/abs/2608.06913)|null|
 |**2026-08-07**|**Prune Once: Retraining-Free Task-Agnostic Pruning for Vision-Language Models**|Unconfirmed|[2608.06901](http://arxiv.org/abs/2608.06901)|**[link](https://github.com/cau-hai-lab/PORTA.git)**|
 |**2026-08-07**|**FedVAR: Prototype-Aligned Federated Framework for Video Anomaly Recognition**|Unconfirmed|[2608.06876](http://arxiv.org/abs/2608.06876)|null|
 |**2026-08-07**|**Gated-BEPO: Confidence-Gated Bellman Credit Assignment for Large Language Model Agents**|Unconfirmed|[2608.06861](http://arxiv.org/abs/2608.06861)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-05**|**Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection**|Unconfirmed|[2608.04935](http://arxiv.org/abs/2608.04935)|null|
 |**2026-08-05**|**Evaluating the Diagnostic Robustness of Vision-Language Models Under Visual and Textual Perturbations**|Unconfirmed|[2608.04885](http://arxiv.org/abs/2608.04885)|null|
 |**2026-08-05**|**On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing**|Unconfirmed|[2608.04791](http://arxiv.org/abs/2608.04791)|null|
-|**2026-08-05**|**Explicit Language Memory for Long-Horizon Planning in Vision-Language-Action Models**|Unconfirmed|[2608.04765](http://arxiv.org/abs/2608.04765)|null|
-|**2026-08-05**|**HiSC: Hierarchical Spatial Clustering Token Compression for Efficient 3D Scene Understanding**|Unconfirmed|[2608.04610](http://arxiv.org/abs/2608.04610)|**[link](https://github.com/elecreak/HiSC)**|
-|**2026-08-05**|**COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation**|Unconfirmed|[2608.04604](http://arxiv.org/abs/2608.04604)|null|
-|**2026-08-05**|**PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning**|Unconfirmed|[2608.04575](http://arxiv.org/abs/2608.04575)|**[link](https://physmind.github.io/)**|
-|**2026-08-05**|**Representing Visual Evidence for Item Difficulty Prediction: Visual Textualization and Image-Native Modeling**|Unconfirmed|[2608.04554](http://arxiv.org/abs/2608.04554)|null|
-|**2026-08-05**|**GUARD: Grounding Uncertainty and Ablation-Based Risk Detection for Diffusion-Based VLAs**|Unconfirmed|[2608.04510](http://arxiv.org/abs/2608.04510)|null|
-|**2026-08-05**|**CARGO-VL: Counterfactual Arbitration with Risk-Constrained Group Optimization for Vision-Language Models**|Unconfirmed|[2608.04509](http://arxiv.org/abs/2608.04509)|null|
-|**2026-08-05**|**GeoReward: Mitigating Contextual Variable Overestimation in Vision-Language Models for Cross-Market Preference Prediction**|Unconfirmed|[2608.04504](http://arxiv.org/abs/2608.04504)|null|
-|**2026-08-05**|**DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models**|Unconfirmed|[2608.04496](http://arxiv.org/abs/2608.04496)|**[link](https://github.com/Zhong-Chenchen/DIVE.git)**|
-|**2026-08-05**|**Not All Redundant Tokens Are Alike: Analyzing Visual Token Pruning through Token Roles**|Unconfirmed|[2608.04483](http://arxiv.org/abs/2608.04483)|**[link](https://github.com/jaykim9870/Not_All_Redundant_Tokens_Are_Alike)**|
-|**2026-08-05**|**REZE: Recognition-Based Zero-Shot Extraction for Video Temporal Grounding**|Unconfirmed|[2608.04480](http://arxiv.org/abs/2608.04480)|null|
-|**2026-08-05**|**Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models**|Unconfirmed|[2608.04454](http://arxiv.org/abs/2608.04454)|null|
-|**2026-08-05**|**ReGround: Restoring Visual Grounding in Multi-Step Reasoning through Self-Diagnosis and Visual Re-Examination**|Unconfirmed|[2608.04385](http://arxiv.org/abs/2608.04385)|**[link](https://github.com/sespoir/ReGround)**|
-|**2026-08-04**|**TriCLE: Tri-Modal Vision-Language Reasoning for Edge-Deployed Fine-Grained Clustering**|Unconfirmed|[2608.04175](http://arxiv.org/abs/2608.04175)|null|
-|**2026-08-04**|**RUTA: Principled Visual Token Allocation via Rate-Utility Optimization**|Unconfirmed|[2608.04132](http://arxiv.org/abs/2608.04132)|null|
-|**2026-08-04**|**When and Where to Look: Adaptive Visual Evidence Scheduling for Efficient Long Video Understanding**|Unconfirmed|[2608.03918](http://arxiv.org/abs/2608.03918)|**[link](https://github.com/AK-DREAM/EcoFrame)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 31 / 130 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 31 / 131 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-32.html">32</a>
 <a href="./page-33.html">33</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-32.html" rel="next">下一页</a>
 </nav>
 

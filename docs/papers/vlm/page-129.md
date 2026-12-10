@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 129 / 130 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -25,6 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-128.html">128</a>
 <span aria-current="page">129</span>
 <a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-130.html" rel="next">下一页</a>
 </nav>
 
@@ -32,6 +33,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-16**|**Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR**|Unconfirmed|[2504.11101](http://arxiv.org/abs/2504.11101)|**[link](https://github.com/Aslan-yulong/consensus-entropy)**|
+|**2025-04-15**|**QAVA: Query-Agnostic Visual Attack to Large Vision-Language Models**|Unconfirmed|[2504.11038](http://arxiv.org/abs/2504.11038)|**[link](https://github.com/btzyd/qava)**|
+|**2025-04-15**|**LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation**|Unconfirmed|[2504.10854](http://arxiv.org/abs/2504.10854)|null|
+|**2025-04-15**|**Enhancing Features in Long-tailed Data Using Large Vision Mode**|Unconfirmed|[2504.10852](http://arxiv.org/abs/2504.10852)|null|
+|**2025-04-14**|**AgMMU: A Comprehensive Agricultural Multimodal Understanding and Reasoning Benchmark**|Unconfirmed|[2504.10568](http://arxiv.org/abs/2504.10568)|**[link](https://agmmu.github.io/)**|
+|**2025-04-14**|**Pixel-SAIL: Single Transformer For Pixel-Grounded Understanding**|Unconfirmed|[2504.10465](http://arxiv.org/abs/2504.10465)|**[link](https://github.com/magic-research/Sa2VA)**|
+|**2025-04-15**|**GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents**|Unconfirmed|[2504.10458](http://arxiv.org/abs/2504.10458)|null|
+|**2025-04-14**|**SlowFastVAD: Video Anomaly Detection via Integrating Simple Detector and RAG-Enhanced Vision-Language Model**|Unconfirmed|[2504.10320](http://arxiv.org/abs/2504.10320)|null|
+|**2025-04-15**|**Breaking the Data Barrier -- Building GUI Agents Through Task Generalization**|Unconfirmed|[2504.10127](http://arxiv.org/abs/2504.10127)|**[link](https://github.com/hkust-nlp/GUIMid)**|
+|**2025-04-14**|**AGO: Adaptive Grounding for Open World 3D Occupancy Prediction**|Unconfirmed|[2504.10117](http://arxiv.org/abs/2504.10117)|**[link](https://github.com/EdwardLeeLPZ/AGO)**|
+|**2025-04-14**|**CameraBench: Benchmarking Visual Reasoning in MLLMs via Photography**|Unconfirmed|[2504.10090](http://arxiv.org/abs/2504.10090)|null|
+|**2025-04-14**|**Summarization of Multimodal Presentations with Vision-Language Models: Study of the Effect of Modalities and Structure**|Unconfirmed|[2504.10049](http://arxiv.org/abs/2504.10049)|null|
+|**2025-04-14**|**Aligning Anime Video Generation with Human Feedback**|Unconfirmed|[2504.10044](http://arxiv.org/abs/2504.10044)|**[link](https://github.com/bilibili/Index-anisora)**|
+|**2025-04-14**|**KeyMPs: One-Shot Vision-Language Guided Motion Generation by Sequencing DMPs for Occlusion-Rich Tasks**|Unconfirmed|[2504.10011](http://arxiv.org/abs/2504.10011)|null|
+|**2025-04-14**|**GenTe: Generative Real-world Terrains for General Legged Robot Locomotion Control**|Unconfirmed|[2504.09997](http://arxiv.org/abs/2504.09997)|null|
+|**2025-04-14**|**Resampling Benchmark for Efficient Comprehensive Evaluation of Large Vision-Language Models**|Unconfirmed|[2504.09979](http://arxiv.org/abs/2504.09979)|null|
 |**2025-04-14**|**Can VLMs Assess Similarity Between Graph Visualizations?**|Unconfirmed|[2504.09859](http://arxiv.org/abs/2504.09859)|null|
 |**2025-04-14**|**VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents**|Unconfirmed|[2504.09795](http://arxiv.org/abs/2504.09795)|**[link](https://vdocrag.github.io)**|
 |**2025-04-13**|**A Survey on Efficient Vision-Language Models**|Unconfirmed|[2504.09724](http://arxiv.org/abs/2504.09724)|**[link](https://github.com/MPSCUMBC/Efficient-Vision-Language-Models-A-Survey)**|
@@ -66,26 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-08**|**A Lightweight Large Vision-language Model for Multimodal Medical Images**|Unconfirmed|[2504.05575](http://arxiv.org/abs/2504.05575)|null|
 |**2025-04-10**|**ChartQAPro: A More Diverse and Challenging Benchmark for Chart Question Answering**|Unconfirmed|[2504.05506](http://arxiv.org/abs/2504.05506)|**[link](https://github.com/vis-nlp/ChartQAPro)**|
 |**2025-04-07**|**Trust Through Transparency: Explainable Social Navigation for Autonomous Mobile Robots via Vision-Language Models**|Unconfirmed|[2504.05477](http://arxiv.org/abs/2504.05477)|null|
-|**2025-04-07**|**Taxonomy-Aware Evaluation of Vision-Language Models**|Unconfirmed|[2504.05457](http://arxiv.org/abs/2504.05457)|null|
-|**2025-04-07**|**Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly**|Unconfirmed|[2504.05445](http://arxiv.org/abs/2504.05445)|null|
-|**2025-04-07**|**InteractVLM: 3D Interaction Reasoning from 2D Foundational Models**|Unconfirmed|[2504.05303](http://arxiv.org/abs/2504.05303)|null|
-|**2025-04-07**|**SmolVLM: Redefining small and efficient multimodal models**|Unconfirmed|[2504.05299](http://arxiv.org/abs/2504.05299)|null|
-|**2025-04-07**|**A Reality Check of Vision-Language Pre-training in Radiology: Have We Progressed Using Text?**|Unconfirmed|[2504.05227](http://arxiv.org/abs/2504.05227)|**[link](https://github.com/jusiro/DLILP)**|
-|**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|Unconfirmed|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/PPjmchen/VLMPC)**|
-|**2025-04-08**|**A Taxonomy of Self-Handover**|Unconfirmed|[2504.04939](http://arxiv.org/abs/2504.04939)|null|
-|**2025-04-07**|**SCAM: A Real-World Typographic Robustness Evaluation for Multimodal Foundation Models**|Unconfirmed|[2504.04893](http://arxiv.org/abs/2504.04893)|null|
-|**2025-04-07**|**Don't Lag, RAG: Training-Free Adversarial Detection Using RAG**|Unconfirmed|[2504.04858](http://arxiv.org/abs/2504.04858)|null|
-|**2025-04-07**|**OCC-MLLM-CoT-Alpha: Towards Multi-stage Occlusion Recognition Based on Large Language Models via 3D-Aware Supervision and Chain-of-Thoughts Guidance**|Unconfirmed|[2504.04781](http://arxiv.org/abs/2504.04781)|null|
-|**2025-04-07**|**Feedback-Enhanced Hallucination-Resistant Vision-Language Model for Real-Time Scene Understanding**|Unconfirmed|[2504.04772](http://arxiv.org/abs/2504.04772)|null|
-|**2025-04-07**|**Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions**|Unconfirmed|[2504.04744](http://arxiv.org/abs/2504.04744)|null|
-|**2025-04-07**|**Enhancing Compositional Reasoning in Vision-Language Models with Synthetic Preference Data**|Unconfirmed|[2504.04740](http://arxiv.org/abs/2504.04740)|**[link](https://github.com/samarth4149/SCRAMBLe)**|
-|**2025-04-06**|**M2IV: Towards Efficient and Fine-grained Multimodal In-Context Learning in Large Vision-Language Models**|Unconfirmed|[2504.04633](http://arxiv.org/abs/2504.04633)|null|
-|**2025-04-06**|**Foundation Models for Software Engineering of Cyber-Physical Systems: the Road Ahead**|Unconfirmed|[2504.04630](http://arxiv.org/abs/2504.04630)|null|
-|**2025-04-06**|**Enhance Then Search: An Augmentation-Search Strategy with Foundation Models for Cross-Domain Few-Shot Object Detection**|Unconfirmed|[2504.04517](http://arxiv.org/abs/2504.04517)|**[link](https://github.com/jaychempan/ETS)**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 129 / 130 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -95,6 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-128.html">128</a>
 <span aria-current="page">129</span>
 <a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-130.html" rel="next">下一页</a>
 </nav>
 

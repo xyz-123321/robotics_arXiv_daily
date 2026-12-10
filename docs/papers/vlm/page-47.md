@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 47 / 130 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-48.html">48</a>
 <a href="./page-49.html">49</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-48.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-14**|**Your CLIP has 164 dimensions of noise: Exploring the embeddings covariance eigenspectrum of contrastively pretrained vision-language transformers**|Unconfirmed|[2605.14893](http://arxiv.org/abs/2605.14893)|null|
+|**2026-05-14**|**Exploring Vision-Language Models for Online Signature Verification: A Zero-Shot Capability Study**|Unconfirmed|[2605.14845](http://arxiv.org/abs/2605.14845)|null|
+|**2026-05-14**|**Exploring Bottlenecks in VLM-LLM Navigation: How 3D Scene Understanding Capability Impacts Zero-Shot VLN**|Unconfirmed|[2605.14801](http://arxiv.org/abs/2605.14801)|null|
+|**2026-05-14**|**Can Visual Mamba Improve AI-Generated Image Detection? An In-Depth Investigation**|Unconfirmed|[2605.14799](http://arxiv.org/abs/2605.14799)|null|
+|**2026-05-14**|**EVA: Editing for Versatile Alignment against Jailbreaks**|Unconfirmed|[2605.14750](http://arxiv.org/abs/2605.14750)|null|
+|**2026-05-14**|**SceneFunRI: Reasoning the Invisible for Task-Driven Functional Object Localization**|Unconfirmed|[2605.14704](http://arxiv.org/abs/2605.14704)|null|
+|**2026-05-14**|**Do We Really Need External Tools to Mitigate Hallucinations? SIRA: Shared-Prefix Internal Reconstruction of Attribution**|Unconfirmed|[2605.14621](http://arxiv.org/abs/2605.14621)|null|
+|**2026-05-14**|**Mitigating Mask Prior Drift and Positional Attention Collapse in Large Diffusion Vision-Language Models**|Unconfirmed|[2605.14530](http://arxiv.org/abs/2605.14530)|null|
+|**2026-05-14**|**GeoVista: Visually Grounded Active Perception for Ultra-High-Resolution Remote Sensing Understanding**|Unconfirmed|[2605.14475](http://arxiv.org/abs/2605.14475)|**[link](https://github.com/ryan6073/GeoVista)**|
+|**2026-05-14**|**CoRDS: Coreset-based Representative and Diverse Selection for Streaming Video Understanding**|Unconfirmed|[2605.14310](http://arxiv.org/abs/2605.14310)|null|
+|**2026-05-14**|**ICED: Concept-level Machine Unlearning via Interpretable Concept Decomposition**|Unconfirmed|[2605.14309](http://arxiv.org/abs/2605.14309)|null|
+|**2026-05-14**|**To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model**|Unconfirmed|[2605.14291](http://arxiv.org/abs/2605.14291)|null|
+|**2026-05-13**|**CurveBench: A Benchmark for Exact Topological Reasoning over Nested Jordan Curves**|Unconfirmed|[2605.14068](http://arxiv.org/abs/2605.14068)|null|
+|**2026-05-13**|**Unlocking Patch-Level Features for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2605.13835](http://arxiv.org/abs/2605.13835)|null|
+|**2026-05-13**|**Training Long-Context Vision-Language Models Effectively with Generalization Beyond 128K Context**|Unconfirmed|[2605.13831](http://arxiv.org/abs/2605.13831)|**[link](https://github.com/zhaowei-wang-nlp/MMProLong)**|
+|**2026-05-13**|**RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data**|Unconfirmed|[2605.13775](http://arxiv.org/abs/2605.13775)|null|
 |**2026-05-13**|**SceneGraphVLM: Dynamic Scene Graph Generation from Video with Vision-Language Models**|Unconfirmed|[2605.13667](http://arxiv.org/abs/2605.13667)|**[link](https://github.com/markus0440/SceneGraphVLM.git)**|
 |**2026-05-13**|**ProjGuard: Safety Monitoring for Computer-Use Agents via Low-Dimensional Projections**|Unconfirmed|[2605.13631](http://arxiv.org/abs/2605.13631)|**[link](https://github.com/kebincontreras/ProjGuard)**|
 |**2026-05-13**|**GRIP-VLM: Group-Relative Importance Pruning for Efficient Vision-Language Models**|Unconfirmed|[2605.13375](http://arxiv.org/abs/2605.13375)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-12**|**Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning**|Unconfirmed|[2605.11659](http://arxiv.org/abs/2605.11659)|null|
 |**2026-05-12**|**Unlocking UML Class Diagram Understanding in Vision Language Models**|Unconfirmed|[2605.11634](http://arxiv.org/abs/2605.11634)|null|
 |**2026-05-12**|**SpatialForge: Bootstrapping 3D-Aware Spatial Reasoning from Open-World 2D Images**|Unconfirmed|[2605.11462](http://arxiv.org/abs/2605.11462)|null|
-|**2026-05-12**|**20/20 Vision Language Models: A Prescription for Better VLMs through Data Curation Alone**|Unconfirmed|[2605.11405](http://arxiv.org/abs/2605.11405)|**[link](https://www.datologyai.com/)**|
-|**2026-05-11**|**Vision2Code: A Multi-Domain Benchmark for Evaluating Image-to-Code Generation**|Unconfirmed|[2605.11307](http://arxiv.org/abs/2605.11307)|**[link](https://image2code.github.io/vision2code/)**|
-|**2026-05-11**|**RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark**|Unconfirmed|[2605.10921](http://arxiv.org/abs/2605.10921)|**[link](https://robomemarena.github.io)**|
-|**2026-05-11**|**WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation**|Unconfirmed|[2605.10912](http://arxiv.org/abs/2605.10912)|**[link](https://github.com/internlm/WildClawBench)**|
-|**2026-05-11**|**Grounded or Guessing? LVLM Confidence Estimation via Blind-Image Contrastive Ranking**|Unconfirmed|[2605.10893](http://arxiv.org/abs/2605.10893)|null|
-|**2026-05-11**|**Count Anything at Any Granularity**|Unconfirmed|[2605.10887](http://arxiv.org/abs/2605.10887)|**[link](https://verg-avesta.github.io/KubriCount/)**|
-|**2026-05-11**|**Learning More from Less: Exploiting Counterfactuals for Data-Efficient Chart Understanding**|Unconfirmed|[2605.10855](http://arxiv.org/abs/2605.10855)|null|
-|**2026-05-11**|**Verification Mirage: Mapping the Reliability Boundary of Self-Verification in Medical VQA**|Unconfirmed|[2605.10850](http://arxiv.org/abs/2605.10850)|null|
-|**2026-05-11**|**Probing Cross-modal Information Hubs in Audio-Visual LLMs**|Unconfirmed|[2605.10815](http://arxiv.org/abs/2605.10815)|**[link](https://github.com/kaistmm/crossmodal-hub)**|
-|**2026-05-11**|**Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization**|Unconfirmed|[2605.10764](http://arxiv.org/abs/2605.10764)|null|
-|**2026-05-11**|**TINS: Test-time ID-prototype-separated Negative Semantics Learning for OOD Detection**|Unconfirmed|[2605.10756](http://arxiv.org/abs/2605.10756)|**[link](https://github.com/zxk1212/tins)**|
-|**2026-05-11**|**LLaVA-CKD: Bottom-Up Cascaded Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2605.10641](http://arxiv.org/abs/2605.10641)|**[link](https://github.com/IDT-ITI/LLaVA-CKD)**|
-|**2026-05-11**|**Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination**|Unconfirmed|[2605.10622](http://arxiv.org/abs/2605.10622)|**[link](https://github.com/lab-klc/HAVAE)**|
-|**2026-05-11**|**SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models**|Unconfirmed|[2605.10576](http://arxiv.org/abs/2605.10576)|**[link](https://github.com/Zhong-Chenchen/SenseBench}{)**|
-|**2026-05-11**|**Progressive Photorealistic Simplification**|Unconfirmed|[2605.10409](http://arxiv.org/abs/2605.10409)|null|
-|**2026-05-11**|**VISOR: A Vision-Language Model-based Test Oracle for Testing Robot**|Unconfirmed|[2605.10408](http://arxiv.org/abs/2605.10408)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 47 / 130 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 47 / 131 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-48.html">48</a>
 <a href="./page-49.html">49</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-48.html" rel="next">下一页</a>
 </nav>
 

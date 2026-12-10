@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-04**|**Dexterous Robotic Piano Playing at Scale**|Unconfirmed|[2511.02504](http://arxiv.org/abs/2511.02504)|null|
+|**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|Unconfirmed|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
+|**2025-10-31**|**A Step Toward World Models: A Survey on Robotic Manipulation**|Unconfirmed|[2511.02097](http://arxiv.org/abs/2511.02097)|null|
+|**2025-11-03**|**TRACE: Textual Reasoning for Affordance Coordinate Extraction**|Unconfirmed|[2511.01999](http://arxiv.org/abs/2511.01999)|**[link](https://github.com/jink-ucla/TRACE)**|
+|**2025-11-01**|**iFlyBot-VLA Technical Report**|Unconfirmed|[2511.01914](http://arxiv.org/abs/2511.01914)|null|
+|**2025-11-03**|**SE(3)-PoseFlow: Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation**|Unconfirmed|[2511.01501](http://arxiv.org/abs/2511.01501)|null|
+|**2025-11-03**|**RobustVLA: Robustness-Aware Reinforcement Post-Training for Vision-Language-Action Models**|Unconfirmed|[2511.01331](http://arxiv.org/abs/2511.01331)|null|
+|**2025-11-03**|**Improving Needle Penetration via Precise Rotational Insertion Using Iterative Learning Control**|Unconfirmed|[2511.01256](http://arxiv.org/abs/2511.01256)|null|
+|**2025-11-03**|**Embodiment Transfer Learning for Vision-Language-Action Models**|Unconfirmed|[2511.01224](http://arxiv.org/abs/2511.01224)|null|
+|**2025-11-02**|**Deployable Vision-driven UAV River Navigation via Human-in-the-loop Preference Alignment**|Unconfirmed|[2511.01083](http://arxiv.org/abs/2511.01083)|null|
+|**2025-11-02**|**GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies**|Unconfirmed|[2511.00998](http://arxiv.org/abs/2511.00998)|**[link](https://ziyeeee.github.io/gaudp.io/)**|
+|**2025-11-01**|**Improving Robustness to Out-of-Distribution States in Imitation Learning via Deep Koopman-Boosted Diffusion Policy**|Unconfirmed|[2511.00555](http://arxiv.org/abs/2511.00555)|**[link](https://github.com/dianyeHuang/D3P)**|
+|**2025-10-31**|**EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations**|Unconfirmed|[2511.00153](http://arxiv.org/abs/2511.00153)|null|
+|**2025-10-31**|**Whole-Body Proprioceptive Morphing: A Modular Soft Gripper for Robust Cross-Scale Grasping**|Unconfirmed|[2510.27666](http://arxiv.org/abs/2510.27666)|null|
+|**2025-10-31**|**Toward Accurate Long-Horizon Robotic Manipulation: Language-to-Action with Foundation Models via Scene Graphs**|Unconfirmed|[2510.27558](http://arxiv.org/abs/2510.27558)|null|
+|**2025-10-31**|**When AI Trading Agents Compete: Adverse Selection of Meta-Orders by Reinforcement Learning-Based Market Making**|Unconfirmed|[2510.27334](http://arxiv.org/abs/2510.27334)|null|
+|**2025-10-31**|**Learning Generalizable Visuomotor Policy through Dynamics-Alignment**|Unconfirmed|[2510.27114](http://arxiv.org/abs/2510.27114)|**[link](https://dynamics-aligned-policy.github.io)**|
+|**2025-10-30**|**Hybrid Consistency Policy: Decoupling Multi-Modal Diversity and Real-Time Efficiency in Robotic Manipulation**|Unconfirmed|[2510.26670](http://arxiv.org/abs/2510.26670)|null|
 |**2025-10-31**|**An Impulse Control Approach to Market Making in a Hawkes LOB Market**|Unconfirmed|[2510.26438](http://arxiv.org/abs/2510.26438)|null|
 |**2025-10-30**|**Human-in-the-loop Online Rejection Sampling for Robotic Manipulation**|Unconfirmed|[2510.26406](http://arxiv.org/abs/2510.26406)|null|
 |**2025-10-30**|**Learning to Manage Investment Portfolios beyond Simple Utility Functions**|Unconfirmed|[2510.26165](http://arxiv.org/abs/2510.26165)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-25**|**ACG: Action Coherence Guidance for Flow-based VLA models**|Unconfirmed|[2510.22201](http://arxiv.org/abs/2510.22201)|**[link](https://github.com/DAVIAN-Robotics/ACG)**|
 |**2025-10-25**|**RaycastGrasp: Eye-Gaze Interaction with Wearable Devices for Robotic Manipulation**|Unconfirmed|[2510.22113](http://arxiv.org/abs/2510.22113)|null|
 |**2025-10-24**|**Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising**|Unconfirmed|[2510.21991](http://arxiv.org/abs/2510.21991)|null|
-|**2025-10-27**|**On Uncertainty Calibration for Equivariant Functions**|Unconfirmed|[2510.21691](http://arxiv.org/abs/2510.21691)|**[link](https://github.com/EdwardBerman/EquiUQ)**|
-|**2025-10-24**|**Enhancing Tactile-based Reinforcement Learning for Robotic Control**|Unconfirmed|[2510.21609](http://arxiv.org/abs/2510.21609)|null|
-|**2025-10-24**|**Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos**|Unconfirmed|[2510.21571](http://arxiv.org/abs/2510.21571)|**[link](https://microsoft.github.io/VITRA/)**|
-|**2025-10-24**|**Learning Neural Control Barrier Functions from Expert Demonstrations using Inverse Constraint Learning**|Unconfirmed|[2510.21560](http://arxiv.org/abs/2510.21560)|null|
-|**2025-10-24**|**Generalizable Hierarchical Skill Learning via Object-Centric Representation**|Unconfirmed|[2510.21121](http://arxiv.org/abs/2510.21121)|null|
-|**2025-10-23**|**BioDet: Boosting Industrial Object Detection with Image Preprocessing Strategies**|Unconfirmed|[2510.21000](http://arxiv.org/abs/2510.21000)|null|
-|**2025-10-23**|**SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing**|Unconfirmed|[2510.20965](http://arxiv.org/abs/2510.20965)|null|
-|**2025-10-23**|**GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation**|Unconfirmed|[2510.20813](http://arxiv.org/abs/2510.20813)|null|
-|**2025-10-23**|**FieldGen: From Teleoperated Pre-Manipulation Trajectories to Field-Guided Data Generation**|Unconfirmed|[2510.20774](http://arxiv.org/abs/2510.20774)|**[link](https://fieldgen.github.io/)**|
-|**2025-10-23**|**A Parameter-Linear Formulation of the Optimal Path Following Problem for Robotic Manipulator**|Unconfirmed|[2510.20496](http://arxiv.org/abs/2510.20496)|null|
-|**2025-10-23**|**Dual Control Reference Generation for Optimal Pick-and-Place Execution under Payload Uncertainty**|Unconfirmed|[2510.20483](http://arxiv.org/abs/2510.20483)|null|
-|**2025-10-23**|**PointMapPolicy: Structured Point Cloud Processing for Multi-Modal Imitation Learning**|Unconfirmed|[2510.20406](http://arxiv.org/abs/2510.20406)|null|
-|**2025-10-23**|**NeuralTouch: Neural Descriptors for Precise Sim-to-Real Tactile Robot Control**|Unconfirmed|[2510.20390](http://arxiv.org/abs/2510.20390)|null|
-|**2025-10-23**|**MemER: Scaling Up Memory for Robot Control via Experience Retrieval**|Unconfirmed|[2510.20328](http://arxiv.org/abs/2510.20328)|**[link](https://jen-pan.github.io/memer/)**|
-|**2025-10-22**|**Approximate Model Predictive Control for Microgrid Energy Management via Imitation Learning**|Unconfirmed|[2510.20040](http://arxiv.org/abs/2510.20040)|null|
-|**2025-10-22**|**Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets**|Unconfirmed|[2510.19944](http://arxiv.org/abs/2510.19944)|**[link](https://seed.bytedance.com/seed3d)**|
-|**2025-10-25**|**Using Non-Expert Data to Robustify Imitation Learning via Offline Reinforcement Learning**|Unconfirmed|[2510.19495](http://arxiv.org/abs/2510.19495)|null|
-|**2025-10-22**|**Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes**|Unconfirmed|[2510.19400](http://arxiv.org/abs/2510.19400)|**[link](https://github.com/microsoft/MV-RoboBench)**|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

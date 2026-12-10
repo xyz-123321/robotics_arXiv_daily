@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-110.html">110</a>
 <a href="./page-111.html">111</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-110.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-14**|**SemPT: Semantic Prompt Tuning for Vision-Language Models**|Unconfirmed|[2508.10645](http://arxiv.org/abs/2508.10645)|null|
+|**2025-08-14**|**ChatENV: An Interactive Vision-Language Model for Sensor-Guided Environmental Monitoring and Scenario Simulation**|Unconfirmed|[2508.10635](http://arxiv.org/abs/2508.10635)|null|
+|**2025-08-14**|**Retrieval-Augmented Prompt for OOD Detection**|Unconfirmed|[2508.10556](http://arxiv.org/abs/2508.10556)|null|
+|**2025-08-14**|**DiFaR: Enhancing Multimodal Misinformation Detection with Diverse, Factual, and Relevant Rationales**|Unconfirmed|[2508.10444](http://arxiv.org/abs/2508.10444)|null|
+|**2025-08-14**|**MM-Food-100K: A 100,000-Sample Multimodal Food Intelligence Dataset with Verifiable Provenance**|Unconfirmed|[2508.10429](http://arxiv.org/abs/2508.10429)|**[link](https://huggingface.co/datasets/Codatta/MM-Food-100K)**|
+|**2025-08-14**|**PQ-DAF: Pose-driven Quality-controlled Data Augmentation for Data-scarce Driver Distraction Detection**|Unconfirmed|[2508.10397](http://arxiv.org/abs/2508.10397)|null|
+|**2025-08-14**|**Contrast Sensitivity Function of Multimodal Vision-Language Models**|Unconfirmed|[2508.10367](http://arxiv.org/abs/2508.10367)|null|
+|**2025-08-14**|**JRDB-Reasoning: A Difficulty-Graded Benchmark for Visual Reasoning in Robotics**|Unconfirmed|[2508.10287](http://arxiv.org/abs/2508.10287)|null|
+|**2025-08-14**|**MRFD: Multi-Region Fusion Decoding with Self-Consistency for Mitigating Hallucinations in LVLMs**|Unconfirmed|[2508.10264](http://arxiv.org/abs/2508.10264)|null|
+|**2025-08-13**|**Efficient Forward-Only Data Valuation for Pretrained LLMs and VLMs**|Unconfirmed|[2508.10180](http://arxiv.org/abs/2508.10180)|null|
+|**2025-08-13**|**SynSpill: Improved Industrial Spill Detection With Synthetic Data**|Unconfirmed|[2508.10171](http://arxiv.org/abs/2508.10171)|null|
+|**2025-08-13**|**Interpretable Oracle Bone Script Decipherment through Radical and Pictographic Analysis with LVLMs**|Unconfirmed|[2508.10113](http://arxiv.org/abs/2508.10113)|**[link](https://github.com/PKXX1943/PD-OBS)**|
+|**2025-08-13**|**LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit**|Unconfirmed|[2508.09981](http://arxiv.org/abs/2508.09981)|**[link](https://github.com/ModelTC/LightCompress)**|
+|**2025-08-13**|**January Food Benchmark (JFB): A Public Benchmark Dataset and Evaluation Suite for Multimodal Food Analysis**|Unconfirmed|[2508.09966](http://arxiv.org/abs/2508.09966)|null|
+|**2025-08-14**|**Prototype-Guided Diffusion: Visual Conditioning without External Memory**|Unconfirmed|[2508.09922](http://arxiv.org/abs/2508.09922)|null|
+|**2025-08-12**|**OpenCUA: Open Foundations for Computer-Use Agents**|Unconfirmed|[2508.09123](http://arxiv.org/abs/2508.09123)|null|
 |**2025-08-12**|**Bridging Formal Language with Chain-of-Thought Reasoning to Geometry Problem Solving**|Unconfirmed|[2508.09099](http://arxiv.org/abs/2508.09099)|null|
 |**2025-08-12**|**Addressing Bias in VLMs for Glaucoma Detection Without Protected Attribute Supervision**|Unconfirmed|[2508.09087](http://arxiv.org/abs/2508.09087)|null|
 |**2025-08-13**|**GeoVLA: Empowering 3D Representations in Vision-Language-Action Models**|Unconfirmed|[2508.09071](http://arxiv.org/abs/2508.09071)|**[link](https://linsun449.github.io/GeoVLA/)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-11**|**Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2508.07570](http://arxiv.org/abs/2508.07570)|null|
 |**2025-08-10**|**FormCoach: Lift Smarter, Not Harder**|Unconfirmed|[2508.07501](http://arxiv.org/abs/2508.07501)|null|
 |**2025-08-10**|**Freeze and Reveal: Exposing Modality Bias in Vision-Language Models**|Unconfirmed|[2508.07432](http://arxiv.org/abs/2508.07432)|null|
-|**2025-08-10**|**AgriVLN: Vision-and-Language Navigation for Agricultural Robots**|Unconfirmed|[2508.07406](http://arxiv.org/abs/2508.07406)|**[link](https://github.com/AlexTraveling/AgriVLN)**|
-|**2025-08-10**|**Small-Large Collaboration: Training-efficient Concept Personalization for Large VLM using a Meta Personalized Small VLM**|Unconfirmed|[2508.07260](http://arxiv.org/abs/2508.07260)|**[link](https://github.com/Hhankyangg/SLC)**|
-|**2025-08-08**|**Uncertainty-quantified Rollout Policy Adaptation for Unlabelled Cross-domain Temporal Grounding**|Unconfirmed|[2508.06317](http://arxiv.org/abs/2508.06317)|null|
-|**2025-08-08**|**Real-Time 3D Vision-Language Embedding Mapping**|Unconfirmed|[2508.06291](http://arxiv.org/abs/2508.06291)|null|
-|**2025-08-08**|**InfoCausalQA:Can Models Perform Non-explicit Causal Reasoning Based on Infographic?**|Unconfirmed|[2508.06220](http://arxiv.org/abs/2508.06220)|null|
-|**2025-08-08**|**VISTAR:A User-Centric and Role-Driven Benchmark for Text-to-Image Evaluation**|Unconfirmed|[2508.06152](http://arxiv.org/abs/2508.06152)|null|
-|**2025-08-08**|**Q-CLIP: Unleashing the Power of Vision-Language Models for Video Quality Assessment through Unified Cross-Modal Adaptation**|Unconfirmed|[2508.06092](http://arxiv.org/abs/2508.06092)|null|
-|**2025-08-08**|**AdaptInfer: Adaptive Token Pruning for Vision-Language Model Inference with Dynamical Text Guidance**|Unconfirmed|[2508.06084](http://arxiv.org/abs/2508.06084)|**[link](https://github.com/weiczh02/AdaptInfer-base)**|
-|**2025-08-08**|**Fourier-VLM: Compressing Vision Tokens in the Frequency Domain for Large Vision-Language Models**|Unconfirmed|[2508.06038](http://arxiv.org/abs/2508.06038)|null|
-|**2025-08-08**|**More Is Better: A MoE-Based Emotion Recognition Framework with Human Preference Alignment**|Unconfirmed|[2508.06036](http://arxiv.org/abs/2508.06036)|**[link](https://github.com/zhuyjan/MER2025-MRAC25)**|
-|**2025-08-08**|**Mediator-Guided Multi-Agent Collaboration among Open-Source Models for Medical Decision-Making**|Unconfirmed|[2508.05996](http://arxiv.org/abs/2508.05996)|null|
-|**2025-08-08**|**PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation**|Unconfirmed|[2508.05976](http://arxiv.org/abs/2508.05976)|null|
-|**2025-08-07**|**HOLODECK 2.0: Vision-Language-Guided 3D World Generation with Editing**|Unconfirmed|[2508.05899](http://arxiv.org/abs/2508.05899)|**[link](https://github.com/bzx20/Holodeck2.0)**|
-|**2025-08-07**|**ETTA: Efficient Test-Time Adaptation for Vision-Language Models through Dynamic Embedding Updates**|Unconfirmed|[2508.05898](http://arxiv.org/abs/2508.05898)|**[link](https://github.com/hamidreza-dastmalchi/ETTA)**|
-|**2025-08-07**|**Follow-Your-Instruction: A Comprehensive MLLM Agent for World Data Synthesis**|Unconfirmed|[2508.05580](http://arxiv.org/abs/2508.05580)|null|
-|**2025-08-07**|**Adapting Vision-Language Models Without Labels: A Comprehensive Survey**|Unconfirmed|[2508.05547](http://arxiv.org/abs/2508.05547)|**[link](https://github.com/tim-learn/Awesome-LabelFree-VLMs})**|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 109 / 130 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 109 / 131 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-110.html">110</a>
 <a href="./page-111.html">111</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-110.html" rel="next">下一页</a>
 </nav>
 

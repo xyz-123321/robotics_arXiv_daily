@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 39 / 87 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 39 / 87 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-13**|**What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models**|Unconfirmed|[2605.13105](http://arxiv.org/abs/2605.13105)|null|
+|**2026-05-12**|**Aligning Flow Map Policies with Optimal Q-Guidance**|Unconfirmed|[2605.12416](http://arxiv.org/abs/2605.12416)|null|
+|**2026-05-12**|**SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation**|Unconfirmed|[2605.12386](http://arxiv.org/abs/2605.12386)|null|
+|**2026-05-12**|**GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization**|Unconfirmed|[2605.12369](http://arxiv.org/abs/2605.12369)|**[link](https://guidedvla.github.io/project_page/)**|
+|**2026-05-12**|**Autoregressive Learning in Joint KL: Sharp Oracle Bounds and Lower Bounds**|Unconfirmed|[2605.12316](http://arxiv.org/abs/2605.12316)|null|
+|**2026-05-12**|**Morphologically Equivariant Flow Matching for Bimanual Mobile Manipulation**|Unconfirmed|[2605.12228](http://arxiv.org/abs/2605.12228)|null|
+|**2026-05-12**|**From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation**|Unconfirmed|[2605.12167](http://arxiv.org/abs/2605.12167)|null|
+|**2026-05-12**|**X-Imitator: Spatial-Aware Imitation Learning via Bidirectional Action-Pose Interaction**|Unconfirmed|[2605.12162](http://arxiv.org/abs/2605.12162)|null|
+|**2026-05-12**|**Split the Differences, Pool the Rest: Provably Efficient Multi-Objective Imitation**|Unconfirmed|[2605.12000](http://arxiv.org/abs/2605.12000)|null|
+|**2026-05-12**|**From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation**|Unconfirmed|[2605.11951](http://arxiv.org/abs/2605.11951)|null|
+|**2026-05-12**|**Learning Action Manifold with Multi-view Latent Priors for Robotic Manipulation**|Unconfirmed|[2605.11832](http://arxiv.org/abs/2605.11832)|null|
+|**2026-05-12**|**See What Matters: Differentiable Grid Sample Pruning for Generalizable Vision-Language-Action Model**|Unconfirmed|[2605.11817](http://arxiv.org/abs/2605.11817)|**[link](https://github.com/Fediory/Grid-Sampler)**|
+|**2026-05-12**|**Beyond World-Frame Action Heads: Motion-Centric Action Frames for Vision-Language-Action Models**|Unconfirmed|[2605.11809](http://arxiv.org/abs/2605.11809)|null|
+|**2026-05-12**|**NavOL: Navigation Policy with Online Imitation Learning**|Unconfirmed|[2605.11762](http://arxiv.org/abs/2605.11762)|**[link](https://logosroboticsgroup.github.io/NavOL/)**|
+|**2026-05-12**|**Introducing Environmental Constraints to Grasping Strategies for Paper-Like Flexible Materials Using a Soft Gripper**|Unconfirmed|[2605.11714](http://arxiv.org/abs/2605.11714)|null|
+|**2026-05-12**|**Nautilus: From One Prompt to Plug-and-Play Robot Learning**|Unconfirmed|[2605.11665](http://arxiv.org/abs/2605.11665)|null|
+|**2026-05-12**|**Sampling-Based Follow-the-Leader Motion Planning for Manipulator-Mounted Continuum Robots**|Unconfirmed|[2605.11618](http://arxiv.org/abs/2605.11618)|null|
+|**2026-05-12**|**RIO: Flexible Real-Time Robot I/O for Cross-Embodiment Robot Learning**|Unconfirmed|[2605.11564](http://arxiv.org/abs/2605.11564)|null|
 |**2026-05-12**|**Coordinated Diffusion: Generating Multi-Agent Behavior Without Multi-Agent Demonstrations**|Unconfirmed|[2605.11485](http://arxiv.org/abs/2605.11485)|null|
 |**2026-05-12**|**Behavioral Mode Discovery for Fine-tuning Multimodal Generative Policies**|Unconfirmed|[2605.11387](http://arxiv.org/abs/2605.11387)|null|
 |**2026-05-12**|**gym-invmgmt: An Open Benchmarking Framework for Inventory Management Methods**|Unconfirmed|[2605.11355](http://arxiv.org/abs/2605.11355)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-07**|**ReActor: Reinforcement Learning for Physics-Aware Motion Retargeting**|Unconfirmed|[2605.06593](http://arxiv.org/abs/2605.06593)|null|
 |**2026-05-07**|**OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation**|Unconfirmed|[2605.06481](http://arxiv.org/abs/2605.06481)|null|
 |**2026-05-07**|**Toward Visually Realistic Simulation: A Benchmark for Evaluating Robot Manipulation in Simulation**|Unconfirmed|[2605.06311](http://arxiv.org/abs/2605.06311)|null|
-|**2026-05-07**|**When to Trust Imagination: Adaptive Action Execution for World Action Models**|Unconfirmed|[2605.06222](http://arxiv.org/abs/2605.06222)|null|
-|**2026-05-06**|**When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning**|Unconfirmed|[2605.05172](http://arxiv.org/abs/2605.05172)|null|
-|**2026-05-06**|**ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation**|Unconfirmed|[2605.05126](http://arxiv.org/abs/2605.05126)|**[link](https://github.com/iLearn-Lab/CVPR26-ConsisVLA-4D)**|
-|**2026-05-06**|**Provable imitation learning for control of instability in partially-observed Vlasov--Poisson equations**|Unconfirmed|[2605.05081](http://arxiv.org/abs/2605.05081)|null|
-|**2026-05-06**|**Modular Reinforcement Learning For Cooperative Swarms**|Unconfirmed|[2605.04939](http://arxiv.org/abs/2605.04939)|null|
-|**2026-05-06**|**From Reach to Insert: Tactile-Augmented Precision Assembly under Sub-Millimeter Tolerances**|Unconfirmed|[2605.04649](http://arxiv.org/abs/2605.04649)|null|
-|**2026-05-05**|**Stage Light is Sequence $^2$ : Multi-Light Control via Imitation Learning**|Unconfirmed|[2605.03660](http://arxiv.org/abs/2605.03660)|**[link](https://github.com/RS2002/SeqLight)**|
-|**2026-05-05**|**Bridging the Embodiment Gap: Disentangled Cross-Embodiment Video Editing**|Unconfirmed|[2605.03637](http://arxiv.org/abs/2605.03637)|null|
-|**2026-05-05**|**Real-Time Evaluation of Autonomous Systems under Adversarial Attacks**|Unconfirmed|[2605.03491](http://arxiv.org/abs/2605.03491)|null|
-|**2026-05-05**|**Population-Aware Imitation Learning in Mean-field Games with Common Noise**|Unconfirmed|[2605.03357](http://arxiv.org/abs/2605.03357)|null|
-|**2026-05-05**|**Neural Control: Adjoint Learning Through Equilibrium Constraints**|Unconfirmed|[2605.03288](http://arxiv.org/abs/2605.03288)|null|
-|**2026-05-04**|**OGPO: Sample Efficient Full-Finetuning of Generative Control Policies**|Unconfirmed|[2605.03065](http://arxiv.org/abs/2605.03065)|**[link](https://github.com/simchowitzlabpublic/OGPO_public)**|
-|**2026-05-04**|**Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference**|Unconfirmed|[2605.02739](http://arxiv.org/abs/2605.02739)|null|
-|**2026-05-04**|**Learning Equivariant Neural-Augmented Object Dynamics From Few Interactions**|Unconfirmed|[2605.02699](http://arxiv.org/abs/2605.02699)|null|
-|**2026-05-04**|**AnchorD: Metric Grounding of Monocular Depth Using Factor Graphs**|Unconfirmed|[2605.02667](http://arxiv.org/abs/2605.02667)|null|
-|**2026-05-04**|**CoRAL: Contact-Rich Adaptive LLM-based Control for Robotic Manipulation**|Unconfirmed|[2605.02600](http://arxiv.org/abs/2605.02600)|null|
-|**2026-05-04**|**ShapeGrasp: Simultaneous Visuo-Haptic Shape Completion and Grasping for Improved Robot Manipulation**|Unconfirmed|[2605.02347](http://arxiv.org/abs/2605.02347)|null|
-|**2026-05-03**|**VILAS: A VLA-Integrated Low-cost Architecture with Soft Grasping for Robotic Manipulation**|Unconfirmed|[2605.02037](http://arxiv.org/abs/2605.02037)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 39 / 87 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 39 / 87 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

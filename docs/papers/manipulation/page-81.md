@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4306 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -35,6 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
+|**2025-05-28**|**Learning Compositional Behaviors from Demonstration and Language**|Unconfirmed|[2505.21981](http://arxiv.org/abs/2505.21981)|**[link](https://blade-bot.github.io/)**|
+|**2025-05-29**|**ChatVLA-2: Vision-Language-Action Model with Open-World Embodied Reasoning from Pretrained Knowledge**|Unconfirmed|[2505.21906](http://arxiv.org/abs/2505.21906)|**[link](https://chatvla-2.github.io/)**|
+|**2025-05-28**|**Streaming Flow Policy: Simplifying diffusion $/$ flow-matching policies by treating action trajectories as flow trajectories**|Unconfirmed|[2505.21851](http://arxiv.org/abs/2505.21851)|null|
+|**2025-05-27**|**PartInstruct: Part-level Instruction Following for Fine-grained Robot Manipulation**|Unconfirmed|[2505.21652](http://arxiv.org/abs/2505.21652)|null|
+|**2025-05-30**|**Right Side Up? Disentangling Orientation Understanding in MLLMs with Fine-grained Multi-axis Perception Tasks**|Unconfirmed|[2505.21649](http://arxiv.org/abs/2505.21649)|null|
+|**2025-05-27**|**CLAMP: Crowdsourcing a LArge-scale in-the-wild haptic dataset with an open-source device for Multimodal robot Perception**|Unconfirmed|[2505.21495](http://arxiv.org/abs/2505.21495)|null|
+|**2025-05-27**|**EquAct: An SE(3)-Equivariant Multi-Task Transformer for Open-Loop Robotic Manipulation**|Unconfirmed|[2505.21351](http://arxiv.org/abs/2505.21351)|null|
+|**2025-05-27**|**EgoWalk: A Multimodal Dataset for Robot Navigation in the Wild**|Unconfirmed|[2505.21282](http://arxiv.org/abs/2505.21282)|null|
+|**2025-05-27**|**Learning What to Do and What Not To Do: Offline Imitation from Expert and Undesirable Demonstrations**|Unconfirmed|[2505.21182](http://arxiv.org/abs/2505.21182)|null|
+|**2025-05-27**|**Object-Centric Action-Enhanced Representations for Robot Visuo-Motor Policy Learning**|Unconfirmed|[2505.20962](http://arxiv.org/abs/2505.20962)|null|
+|**2025-05-27**|**Learning Unified Force and Position Control for Legged Loco-Manipulation**|Unconfirmed|[2505.20829](http://arxiv.org/abs/2505.20829)|**[link](https://unified-force.github.io/)**|
+|**2025-05-27**|**Spatial RoboGrasp: Generalized Robotic Grasping Control Policy**|Unconfirmed|[2505.20814](http://arxiv.org/abs/2505.20814)|null|
+|**2025-05-27**|**Learning Generalizable Robot Policy with Human Demonstration Video as a Prompt**|Unconfirmed|[2505.20795](http://arxiv.org/abs/2505.20795)|null|
+|**2025-05-28**|**ControlTac: Force- and Position-Controlled Tactile Data Augmentation with a Single Reference Image**|Unconfirmed|[2505.20498](http://arxiv.org/abs/2505.20498)|null|
+|**2025-05-26**|**OSVI-WM: One-Shot Visual Imitation for Unseen Tasks using World-Model-Guided Trajectory Generation**|Unconfirmed|[2505.20425](http://arxiv.org/abs/2505.20425)|**[link](https://github.com/raktimgg/osvi-wm)**|
+|**2025-05-26**|**Co-Design of Soft Gripper with Neural Physics**|Unconfirmed|[2505.20404](http://arxiv.org/abs/2505.20404)|null|
+|**2025-05-26**|**EgoZero: Robot Learning from Smart Glasses**|Unconfirmed|[2505.20290](http://arxiv.org/abs/2505.20290)|null|
 |**2025-05-26**|**URPlanner: A Universal Paradigm For Collision-Free Robotic Motion Planning Based on Deep Reinforcement Learning**|Unconfirmed|[2505.20175](http://arxiv.org/abs/2505.20175)|null|
 |**2025-05-27**|**MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents**|Unconfirmed|[2505.20148](http://arxiv.org/abs/2505.20148)|**[link](https://github.com/mineanybuild/mineanybuild)**|
 |**2025-05-26**|**Inverse Q-Learning Done Right: Offline Imitation Learning in $Q^π$ -Realizable MDPs**|Unconfirmed|[2505.19946](http://arxiv.org/abs/2505.19946)|null|
@@ -67,28 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-22**|**SEM: Enhancing Spatial Understanding for Robust Robot Manipulation**|Unconfirmed|[2505.16196](http://arxiv.org/abs/2505.16196)|null|
 |**2025-05-22**|**Tactile-based Reinforcement Learning for Adaptive Grasping under Observation Uncertainties**|Unconfirmed|[2505.16167](http://arxiv.org/abs/2505.16167)|null|
 |**2025-05-21**|**WaveTouch: Active Tactile Sensing Using Vibro-Feedback for Classification of Variable Stiffness and Infill Density Objects**|Unconfirmed|[2505.16062](http://arxiv.org/abs/2505.16062)|null|
-|**2025-05-25**|**Proactive Hierarchical Control Barrier Function-Based Safety Prioritization in Close Human-Robot Interaction Scenarios**|Unconfirmed|[2505.16055](http://arxiv.org/abs/2505.16055)|null|
-|**2025-05-21**|**UAV-Flow Colosseo: A Real-World Benchmark for Flying-on-a-Word UAV Imitation Learning**|Unconfirmed|[2505.15725](http://arxiv.org/abs/2505.15725)|null|
-|**2025-05-21**|**Exploring the Limits of Vision-Language-Action Manipulations in Cross-task Generalization**|Unconfirmed|[2505.15660](http://arxiv.org/abs/2505.15660)|**[link](https://jiaming-zhou.github.io/AGNOSTOS)**|
-|**2025-05-21**|**FLARE: Robot Learning with Implicit World Modeling**|Unconfirmed|[2505.15659](http://arxiv.org/abs/2505.15659)|**[link](https://research.nvidia.com/labs/gear/flare)**|
-|**2025-05-21**|**Robo2VLM: Visual Question Answering from Large-Scale In-the-Wild Robot Manipulation Datasets**|Unconfirmed|[2505.15517](http://arxiv.org/abs/2505.15517)|null|
-|**2025-05-21**|**Guided Policy Optimization under Partial Observability**|Unconfirmed|[2505.15418](http://arxiv.org/abs/2505.15418)|**[link](https://github.com/liyheng/GPO)**|
-|**2025-05-21**|**Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control**|Unconfirmed|[2505.15304](http://arxiv.org/abs/2505.15304)|null|
-|**2025-05-21**|**Learning-based Autonomous Oversteer Control and Collision Avoidance**|Unconfirmed|[2505.15275](http://arxiv.org/abs/2505.15275)|null|
-|**2025-05-21**|**Filtering Learning Histories Enhances In-Context Reinforcement Learning**|Unconfirmed|[2505.15143](http://arxiv.org/abs/2505.15143)|null|
-|**2025-05-21**|**Object-Focus Actor for Data-efficient Robot Generalization Dexterous Manipulation**|Unconfirmed|[2505.15098](http://arxiv.org/abs/2505.15098)|null|
-|**2025-05-20**|**RoboCulture: A Robotics Platform for Automated Biological Experimentation**|Unconfirmed|[2505.14941](http://arxiv.org/abs/2505.14941)|null|
-|**2025-05-20**|**Imitation Learning via Focused Satisficing**|Unconfirmed|[2505.14820](http://arxiv.org/abs/2505.14820)|null|
-|**2025-05-20**|**DORA: Object Affordance-Guided Reinforcement Learning for Dexterous Robotic Manipulation**|Unconfirmed|[2505.14819](http://arxiv.org/abs/2505.14819)|null|
-|**2025-05-20**|**Vid2World: Crafting Video Diffusion Models to Interactive World Models**|Unconfirmed|[2505.14357](http://arxiv.org/abs/2505.14357)|**[link](http://knightnemo.github.io/vid2world/)**|
-|**2025-05-20**|**AutoBio: A Simulation and Benchmark for Robotic Automation in Digital Biology Laboratory**|Unconfirmed|[2505.14030](http://arxiv.org/abs/2505.14030)|null|
-|**2025-05-20**|**RLVR-World: Training World Models with Reinforcement Learning**|Unconfirmed|[2505.13934](http://arxiv.org/abs/2505.13934)|**[link](https://github.com/thuml/RLVR-World)**|
-|**2025-05-20**|**Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning**|Unconfirmed|[2505.13925](http://arxiv.org/abs/2505.13925)|null|
-|**2025-05-20**|**Learning to Insert for Constructive Neural Vehicle Routing Solver**|Unconfirmed|[2505.13904](http://arxiv.org/abs/2505.13904)|null|
 
 </div>
 
-<p class="page-summary">共 4306 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4324 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>

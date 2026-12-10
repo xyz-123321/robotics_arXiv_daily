@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|Unconfirmed|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
+|**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|Unconfirmed|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
+|**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|Unconfirmed|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
+|**2026-08-26**|**Not All Attention Heads Contribute to Critical Visual Token Selection: Head-Aware Pruning Matters More**|Unconfirmed|[2608.25332](http://arxiv.org/abs/2608.25332)|null|
+|**2026-08-26**|**PointRL: Learning Point-Level Vision-Language Grounding from Verifiable Annotation Evidence**|Unconfirmed|[2608.25299](http://arxiv.org/abs/2608.25299)|null|
+|**2026-08-25**|**X-MULTI: VLM-based Imaging Factor Disentanglement for Factor-Aware Image Synthesis**|Unconfirmed|[2608.24563](http://arxiv.org/abs/2608.24563)|null|
+|**2026-08-25**|**DoublesEval: Diagnosing Multi-Agent Tactical Reasoning in Vision-Language Models via Professional Doubles Badminton**|Unconfirmed|[2608.24439](http://arxiv.org/abs/2608.24439)|**[link](https://github.com/Chengjt1999/DoublesEval}{)**|
+|**2026-08-25**|**Vision Language Model Fusion for Explainable Face Recognition**|Unconfirmed|[2608.24430](http://arxiv.org/abs/2608.24430)|null|
+|**2026-08-25**|**VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models**|Unconfirmed|[2608.24302](http://arxiv.org/abs/2608.24302)|null|
+|**2026-08-25**|**Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing**|Unconfirmed|[2608.24263](http://arxiv.org/abs/2608.24263)|null|
+|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|Unconfirmed|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
+|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|Unconfirmed|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
+|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|Unconfirmed|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
+|**2026-08-25**|**PlaceSeek: Human-Centered Geospatial Retrieval of Urban Outdoor Places via Semantic Grounding and Affective Alignment**|Unconfirmed|[2608.24133](http://arxiv.org/abs/2608.24133)|null|
+|**2026-08-25**|**MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models**|Unconfirmed|[2608.24118](http://arxiv.org/abs/2608.24118)|null|
+|**2026-08-25**|**SIREN-Bench: Behavior-Driven Generation and Evaluation of Emergency-Vehicle Interactions**|Unconfirmed|[2608.24094](http://arxiv.org/abs/2608.24094)|null|
 |**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|Unconfirmed|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
 |**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|Unconfirmed|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
 |**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|Unconfirmed|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-21**|**Re $^3$ Cap: Retrieval-Guided Refinement for Image Captioning Enhancement via Reinforcement Learning**|Unconfirmed|[2608.21305](http://arxiv.org/abs/2608.21305)|null|
 |**2026-08-21**|**Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models**|Unconfirmed|[2608.21247](http://arxiv.org/abs/2608.21247)|null|
 |**2026-08-21**|**A VLM Answer Is Not an Anomaly Score: Rank Compression in Training-Free Video Anomaly Detection**|Unconfirmed|[2608.21244](http://arxiv.org/abs/2608.21244)|null|
-|**2026-08-21**|**Toward Vision Language Model-based Assessment of Clinical Quality and Usability of LGE-MR Images for Cardiac Ablation Planning**|Unconfirmed|[2608.21180](http://arxiv.org/abs/2608.21180)|null|
-|**2026-08-21**|**Is Visual Prompting All You Need? Studying VLM Spatial Reasoning under Progressive Visual Scaffolds**|Unconfirmed|[2608.21170](http://arxiv.org/abs/2608.21170)|null|
-|**2026-08-21**|**A Modular Agent for Reliable and Auditable Spatial Relation Verification in CT Scans**|Unconfirmed|[2608.21140](http://arxiv.org/abs/2608.21140)|null|
-|**2026-08-21**|**Llama-Mobile: Efficient 2.7-Bit Quantization of VLMs**|Unconfirmed|[2608.21134](http://arxiv.org/abs/2608.21134)|null|
-|**2026-08-21**|**Belief Without Behavior: Measuring the Translation of Theory of Mind into Coordinated Social Action in Vision-Language Models**|Unconfirmed|[2608.20975](http://arxiv.org/abs/2608.20975)|null|
-|**2026-08-21**|**Identify, Locate, Link: End-to-End Key-Value Extraction from Document Images**|Unconfirmed|[2608.20868](http://arxiv.org/abs/2608.20868)|null|
-|**2026-08-21**|**CARD: Diagnosing Belief to Action Routing Failures in Vision Language Models**|Unconfirmed|[2608.20763](http://arxiv.org/abs/2608.20763)|null|
-|**2026-08-21**|**AffordAny: Open-World 3D Affordance Grounding from Monocular RGB Images via Vision-Language-Guided Geometric Reasoning**|Unconfirmed|[2608.20720](http://arxiv.org/abs/2608.20720)|**[link](https://github.com/lzlfwow/AffordAny.)**|
-|**2026-08-21**|**ArtiMo: Agent-Driven Articulated Mesh Animation**|Unconfirmed|[2608.20699](http://arxiv.org/abs/2608.20699)|null|
-|**2026-08-20**|**DARS: Dual-Level Credit Assignment RL with Structured Reasoning for Instruction-Based Image Editing**|Unconfirmed|[2608.20161](http://arxiv.org/abs/2608.20161)|null|
-|**2026-08-20**|**DPC-Net: Dual-Prior Collaborative Network for All-in-One Image Restoration**|Unconfirmed|[2608.20141](http://arxiv.org/abs/2608.20141)|null|
-|**2026-08-20**|**BeyondMasks: Evaluating Causal and Physical Consistency in Video Object Removal**|Unconfirmed|[2608.20107](http://arxiv.org/abs/2608.20107)|**[link](https://yigitekin.github.io/BeyondMasks/)**|
-|**2026-08-20**|**Evidence-Gated Task and Motion Planning with Vision-Language Models**|Unconfirmed|[2608.20084](http://arxiv.org/abs/2608.20084)|null|
-|**2026-08-20**|**From Street View Imagery to Street Quality Indicators: Vision Language Inference for the Suburban 15-minute City**|Unconfirmed|[2608.20026](http://arxiv.org/abs/2608.20026)|null|
-|**2026-08-20**|**EXIMO: VLM Guided Exploration of VLA Policies**|Unconfirmed|[2608.19891](http://arxiv.org/abs/2608.19891)|null|
-|**2026-08-20**|**DIFFCZSL: Compositional Zero-Shot Learning Regularized by Diffusion Representations**|Unconfirmed|[2608.19871](http://arxiv.org/abs/2608.19871)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 27 / 130 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 

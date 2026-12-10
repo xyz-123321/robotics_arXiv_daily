@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-09 19:13（北京时间）。
+最近成功抓取：2026-12-10 22:25（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6495 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 103 / 131 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-104.html">104</a>
 <a href="./page-105.html">105</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-104.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-19**|**Robust Vision-Language Models via Tensor Decomposition: A Defense Against Adversarial Attacks**|Unconfirmed|[2509.16163](http://arxiv.org/abs/2509.16163)|null|
+|**2025-09-19**|**Randomized Smoothing Meets Vision-Language Models**|Unconfirmed|[2509.16088](http://arxiv.org/abs/2509.16088)|null|
+|**2025-09-19**|**I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models**|Unconfirmed|[2509.16072](http://arxiv.org/abs/2509.16072)|null|
+|**2025-09-19**|**Compose by Focus: Scene Graph-based Atomic Skills**|Unconfirmed|[2509.16053](http://arxiv.org/abs/2509.16053)|**[link](https://computationalrobotics.seas.harvard.edu/SkillComposition/)**|
+|**2025-09-19**|**CIDER: A Causal Cure for Brand-Obsessed Text-to-Image Models**|Unconfirmed|[2509.15803](http://arxiv.org/abs/2509.15803)|null|
+|**2025-09-19**|**Vision-Language Models as Differentiable Semantic and Spatial Rewards for Text-to-3D Generation**|Unconfirmed|[2509.15772](http://arxiv.org/abs/2509.15772)|null|
+|**2025-09-19**|**GUI-ReWalk: Massive Data Generation for GUI Agent via Stochastic Exploration and Intent-Aware Reasoning**|Unconfirmed|[2509.15738](http://arxiv.org/abs/2509.15738)|null|
+|**2025-09-19**|**Training-Free Pyramid Token Pruning for Efficient Large Vision-Language Models via Region, Token, and Instruction-Guided Importance**|Unconfirmed|[2509.15704](http://arxiv.org/abs/2509.15704)|null|
+|**2025-09-19**|**ORIC: Benchmarking Object Recognition in Incongruous Context for Large Vision-Language Models**|Unconfirmed|[2509.15695](http://arxiv.org/abs/2509.15695)|**[link](https://github.com/ZhaoyangLi-1/ORIC)**|
+|**2025-09-19**|**SightSound-R1: Cross-Modal Reasoning Distillation from Vision to Audio Language Models**|Unconfirmed|[2509.15661](http://arxiv.org/abs/2509.15661)|null|
+|**2025-09-19**|**PRIMT: Preference-based Reinforcement Learning with Multimodal Feedback and Trajectory Synthesis from Foundation Models**|Unconfirmed|[2509.15607](http://arxiv.org/abs/2509.15607)|null|
+|**2025-09-18**|**SmolRGPT: Efficient Spatial Reasoning for Warehouse Environments with 600M Parameters**|Unconfirmed|[2509.15490](http://arxiv.org/abs/2509.15490)|**[link](https://github.com/abtraore/SmolRGPT)**|
+|**2025-09-18**|**Comparing Computational Pathology Foundation Models using Representational Similarity Analysis**|Unconfirmed|[2509.15482](http://arxiv.org/abs/2509.15482)|null|
+|**2025-09-18**|**ORCA: Agentic Reasoning For Hallucination and Adversarial Robustness in Vision-Language Models**|Unconfirmed|[2509.15435](http://arxiv.org/abs/2509.15435)|null|
+|**2025-09-18**|**SERVAL: Surprisingly Effective Zero-Shot Visual Document Retrieval Powered by Large Vision and Language Models**|Unconfirmed|[2509.15432](http://arxiv.org/abs/2509.15432)|null|
+|**2025-09-18**|**CoDoL: Conditional Domain Prompt Learning for Out-of-Distribution Generalization**|Unconfirmed|[2509.15330](http://arxiv.org/abs/2509.15330)|null|
 |**2025-09-18**|**Calibration-Aware Prompt Learning for Medical Vision-Language Models**|Unconfirmed|[2509.15226](http://arxiv.org/abs/2509.15226)|**[link](https://github.com/iabh1shekbasu/CalibPrompt)**|
 |**2025-09-19**|**ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data**|Unconfirmed|[2509.15221](http://arxiv.org/abs/2509.15221)|**[link](https://github.com/OpenGVLab/ScaleCUA)**|
 |**2025-09-18**|**What's the Best Way to Retrieve Slides? A Comparative Study of Multimodal, Caption-Based, and Hybrid Retrieval Techniques**|Unconfirmed|[2509.15211](http://arxiv.org/abs/2509.15211)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-16**|**RadGame: An AI-Powered Platform for Radiology Education**|Unconfirmed|[2509.13270](http://arxiv.org/abs/2509.13270)|null|
 |**2025-09-16**|**HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models**|Unconfirmed|[2509.13067](http://arxiv.org/abs/2509.13067)|null|
 |**2025-09-16**|**Perception Before Reasoning: Two-Stage Reinforcement Learning for Visual Reasoning in Vision-Language Models**|Unconfirmed|[2509.13031](http://arxiv.org/abs/2509.13031)|null|
-|**2025-09-16**|**Cross-Layer Vision Smoothing: Enhancing Visual Understanding via Sustained Focus on Key Objects in Large Vision-Language Models**|Unconfirmed|[2509.12897](http://arxiv.org/abs/2509.12897)|null|
-|**2025-09-16**|**Benchmarking and Improving LVLMs on Event Extraction from Multimedia Documents**|Unconfirmed|[2509.12876](http://arxiv.org/abs/2509.12876)|null|
-|**2025-09-16**|**Defense-to-Attack: Bypassing Weak Defenses Enables Stronger Jailbreaks in Vision-Language Models**|Unconfirmed|[2509.12724](http://arxiv.org/abs/2509.12724)|null|
-|**2025-09-16**|**AsyMoE: Leveraging Modal Asymmetry for Enhanced Expert Specialization in Large Vision-Language Models**|Unconfirmed|[2509.12715](http://arxiv.org/abs/2509.12715)|null|
-|**2025-09-15**|**Evaluating Robustness of Vision-Language Models Under Noisy Conditions**|Unconfirmed|[2509.12492](http://arxiv.org/abs/2509.12492)|null|
-|**2025-09-15**|**An integrated process for design and control of lunar robotics using AI and simulation**|Unconfirmed|[2509.12367](http://arxiv.org/abs/2509.12367)|null|
-|**2025-09-15**|**Open-ended Hierarchical Streaming Video Understanding with Vision Language Models**|Unconfirmed|[2509.12145](http://arxiv.org/abs/2509.12145)|null|
-|**2025-09-15**|**Look Again, Think Slowly: Enhancing Visual Reflection in Vision-Language Models**|Unconfirmed|[2509.12132](http://arxiv.org/abs/2509.12132)|null|
-|**2025-09-16**|**Embodied Navigation Foundation Model**|Unconfirmed|[2509.12129](http://arxiv.org/abs/2509.12129)|**[link](https://pku-epic.github.io/NavFoM-Web/)**|
-|**2025-09-15**|**Lost in Embeddings: Information Loss in Vision-Language Models**|Unconfirmed|[2509.11986](http://arxiv.org/abs/2509.11986)|null|
-|**2025-09-15**|**Spec-LLaVA: Accelerating Vision-Language Models with Dynamic Tree-Based Speculative Decoding**|Unconfirmed|[2509.11961](http://arxiv.org/abs/2509.11961)|null|
-|**2025-09-15**|**Bridging Vision Language Models and Symbolic Grounding for Video Question Answering**|Unconfirmed|[2509.11862](http://arxiv.org/abs/2509.11862)|null|
-|**2025-09-15**|**Synthetic Captions for Open-Vocabulary Zero-Shot Segmentation**|Unconfirmed|[2509.11840](http://arxiv.org/abs/2509.11840)|null|
-|**2025-09-15**|**SpecVLM: Fast Speculative Decoding in Vision-Language Models**|Unconfirmed|[2509.11815](http://arxiv.org/abs/2509.11815)|**[link](https://github.com/haiduo/SpecVLM)**|
-|**2025-09-15**|**Igniting VLMs toward the Embodied Space**|Unconfirmed|[2509.11766](http://arxiv.org/abs/2509.11766)|null|
-|**2025-09-15**|**EMeRALDS: Electronic Medical Record Driven Automated Lung Nodule Detection and Classification in Thoracic CT Images**|Unconfirmed|[2509.11714](http://arxiv.org/abs/2509.11714)|null|
 
 </div>
 
-<p class="page-summary">共 6495 篇 · 第 103 / 130 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6511 篇 · 第 103 / 131 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-104.html">104</a>
 <a href="./page-105.html">105</a>
 <span class="page-gap">…</span>
-<a href="./page-130.html">130</a>
+<a href="./page-131.html">131</a>
 <a href="./page-104.html" rel="next">下一页</a>
 </nav>
 
