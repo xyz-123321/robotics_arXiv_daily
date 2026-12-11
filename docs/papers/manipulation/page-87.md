@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 87 / 87 页 · 显示 4301–4324 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 87 / 87 页 · 显示 4301–4340 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>
@@ -30,6 +30,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-04**|**GraphSeg: Segmented 3D Representations via Graph Edge Addition and Contraction**|Unconfirmed|[2504.03129](http://arxiv.org/abs/2504.03129)|**[link](https://github.com/tomtang502/graphseg.git)**|
+|**2025-04-03**|**Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets**|Unconfirmed|[2504.02792](http://arxiv.org/abs/2504.02792)|null|
+|**2025-04-03**|**Multimodal Fusion and Vision-Language Models: A Survey for Robot Vision**|Unconfirmed|[2504.02477](http://arxiv.org/abs/2504.02477)|**[link](https://github.com/Xiaofeng-Han-Res/MF-RV)**|
+|**2025-04-02**|**RoboAct-CLIP: Video-Driven Pre-training of Atomic Action Understanding for Robotics**|Unconfirmed|[2504.02069](http://arxiv.org/abs/2504.02069)|null|
+|**2025-04-02**|**Slot-Level Robotic Placement via Visual Imitation from Single Human Video**|Unconfirmed|[2504.01959](http://arxiv.org/abs/2504.01959)|null|
+|**2025-04-02**|**Learning with Imperfect Models: When Multi-step Prediction Mitigates Compounding Error**|Unconfirmed|[2504.01766](http://arxiv.org/abs/2504.01766)|null|
+|**2025-04-02**|**TransforMerger: Transformer-based Voice-Gesture Fusion for Robust Human-Robot Communication**|Unconfirmed|[2504.01708](http://arxiv.org/abs/2504.01708)|null|
+|**2025-04-02**|**8-DoFs Cable Driven Parallel Robots for Bimanual Teleportation**|Unconfirmed|[2504.01554](http://arxiv.org/abs/2504.01554)|null|
+|**2025-04-02**|**Bi-LAT: Bilateral Control-Based Imitation Learning via Natural Language and Action Chunking with Transformers**|Unconfirmed|[2504.01301](http://arxiv.org/abs/2504.01301)|null|
+|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
+|**2025-04-01**|**Energy Weighted Learning Progress Guided Interleaved Multi-Task Learning**|Unconfirmed|[2504.00707](http://arxiv.org/abs/2504.00707)|null|
+|**2025-04-01**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
+|**2025-04-01**|**Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation**|Unconfirmed|[2504.00420](http://arxiv.org/abs/2504.00420)|null|
+|**2025-03-31**|**CBIL: Collective Behavior Imitation Learning for Fish from Real Videos**|Unconfirmed|[2504.00234](http://arxiv.org/abs/2504.00234)|null|
+|**2025-04-02**|**Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation**|Unconfirmed|[2503.24361](http://arxiv.org/abs/2503.24361)|**[link](https://co-training.github.io/)**|
+|**2025-04-02**|**AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World**|Unconfirmed|[2503.24278](http://arxiv.org/abs/2503.24278)|**[link](https://github.com/zhouzypaul/auto_eval)**|
 |**2025-03-31**|**HACTS: a Human-As-Copilot Teleoperation System for Robot Learning**|Unconfirmed|[2503.24070](http://arxiv.org/abs/2503.24070)|null|
 |**2025-03-31**|**Learning 3D-Gaussian Simulators from RGB Videos**|Unconfirmed|[2503.24009](http://arxiv.org/abs/2503.24009)|null|
 |**2025-03-31**|**ZeroMimic: Distilling Robotic Manipulation Skills from Web Videos**|Unconfirmed|[2503.23877](http://arxiv.org/abs/2503.23877)|**[link](https://github.com/everloom-129/rekep)**|
@@ -57,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 87 / 87 页 · 显示 4301–4324 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 87 / 87 页 · 显示 4301–4340 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>

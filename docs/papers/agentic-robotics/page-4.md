@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 341 篇 · 第 4 / 7 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 4 / 7 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -33,6 +33,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-29**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Unconfirmed|[2611.39809](https://arxiv.org/abs/2611.39809)|**[link](http://roboprobe.org/blog/self-improving-embodied-agents/)**|
+|**2026-11-29**|**EmbodiedBrain: 3D Visual Harness for Embodied Agents**|Zhejiang University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.39655)</small>|[2611.39655](https://arxiv.org/abs/2611.39655)|**[link](https://aim-uofa.github.io/EmbodiedBrain/)**|
+|**2026-11-29**|**Grounded Recursive Self-Improvement of Robot Agents**|Shenzhen University<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.39595)</small>|[2611.39595](https://arxiv.org/abs/2611.39595)|**[link](https://github.com/Fibonaccirabbit/GroundedRSI)**|
+|**2026-11-29**|**Agentic Robotics: A Functional Perspective**|Unconfirmed|[2611.39572](https://arxiv.org/abs/2611.39572)|null|
+|**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Unconfirmed|[2611.39553](https://arxiv.org/abs/2611.39553)|null|
+|**2026-11-29**|**KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks**|University of Oxford<br>C. Hori and D. Romeres are research scientists at MERL. Email: <small>[Source](https://arxiv.org/html/2611.39507)</small>|[2611.39507](https://arxiv.org/abs/2611.39507)|null|
+|**2026-11-29**|**Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation**|Unconfirmed|[2611.39453](https://arxiv.org/abs/2611.39453)|**[link](https://orangerangeangenge.github.io/Demo2Skill/)**|
+|**2026-11-29**|**RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving**|Unconfirmed|[2611.39431](https://arxiv.org/abs/2611.39431)|null|
+|**2026-11-29**|**STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World**|Unconfirmed|[2611.39251](https://arxiv.org/abs/2611.39251)|null|
 |**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Unconfirmed|[2611.39194](https://arxiv.org/abs/2611.39194)|**[link](https://atlas-humanoid.github.io)**|
 |**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Unconfirmed|[2611.38765](https://arxiv.org/abs/2611.38765)|null|
 |**2026-11-28**|**S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning**|Peking University<br>BeingBeyond <small>[Source](https://arxiv.org/html/2611.38666)</small>|[2611.38666](https://arxiv.org/abs/2611.38666)|**[link](https://research.beingbeyond.com/s3al)**|
@@ -74,19 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**PoseVLN: Learning Geometric State Evolution for Vision-Language Navigation**|Unconfirmed|[2611.32218](https://arxiv.org/abs/2611.32218)|**[link](https://houpengyu123.github.io/PoseVLN/)**|
 |**2026-11-24**|**OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation**|AIR<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.32185)</small>|[2611.32185](https://arxiv.org/abs/2611.32185)|null|
 |**2026-11-24**|**RoboProbe: Benchmarking Physical Plausibility of Robot World Models**|Unconfirmed|[2611.32152](https://arxiv.org/abs/2611.32152)|null|
-|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Chunhua ShenZhejiang University <small>[Source](https://arxiv.org/html/2611.32016)</small>|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
-|**2026-11-23**|**CATWAY: Cost-sensitive agentic three-way robot decisions with calibrated language-model confidence**|Unconfirmed|[2611.31694](https://arxiv.org/abs/2611.31694)|null|
-|**2026-11-23**|**Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2611.31201)</small>|[2611.31201](https://arxiv.org/abs/2611.31201)|**[link](https://dravenalg.github.io/projects/Embo-Harness/)**|
-|**2026-11-23**|**EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation**|Unconfirmed|[2611.31173](https://arxiv.org/abs/2611.31173)|null|
-|**2026-11-23**|**Self-Upgrading Embodied Agents**|Unconfirmed|[2611.31117](https://arxiv.org/abs/2611.31117)|null|
-|**2026-11-23**|**RUIBench: What Makes a Good Robot-Use Interface?**|Unconfirmed|[2611.31115](https://arxiv.org/abs/2611.31115)|**[link](https://showlab.github.io/RUIBench)**|
-|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|University of Illinois Urbana-Champaign<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.31098)</small>|[2611.31098](https://arxiv.org/abs/2611.31098)|null|
-|**2026-11-23**|**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**|Zhejiang University<br>Stanford University <small>[Source](https://arxiv.org/abs/2611.31053)</small>|[2611.31053](https://arxiv.org/abs/2611.31053)|**[link](https://github.com/xuyicheng-zju/ReWeave)**|
-|**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Shanghai Jiao Tong University<br>Beijing University of Technology <small>[Source](https://arxiv.org/html/2611.31022)</small>|[2611.31022](https://arxiv.org/abs/2611.31022)|null|
 
 </div>
 
-<p class="page-summary">共 341 篇 · 第 4 / 7 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 4 / 7 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

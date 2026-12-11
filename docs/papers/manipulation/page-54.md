@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 54 / 87 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 54 / 87 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-27**|**ALRM: Agentic LLM for Robotic Manipulation**|Unconfirmed|[2601.19510](http://arxiv.org/abs/2601.19510)|null|
+|**2026-01-27**|**Task-Centric Policy Optimization from Misaligned Motion Priors**|Unconfirmed|[2601.19411](http://arxiv.org/abs/2601.19411)|null|
+|**2026-01-27**|**Sim-and-Human Co-training for Data-Efficient and Generalizable Robotic Manipulation**|Unconfirmed|[2601.19406](http://arxiv.org/abs/2601.19406)|null|
+|**2026-01-26**|**DeFM: Learning Foundation Representations from Depth for Robotics**|Unconfirmed|[2601.18923](http://arxiv.org/abs/2601.18923)|null|
+|**2026-01-26**|**Advances and Innovations in the Multi-Agent Robotic System (MARS) Challenge**|Unconfirmed|[2601.18733](http://arxiv.org/abs/2601.18733)|**[link](https://mars-eai.github.io/MARS-Challenge-Webpage/)**|
+|**2026-01-26**|**Trustworthy Evaluation of Robotic Manipulation: A New Benchmark and AutoEval Methods**|Unconfirmed|[2601.18723](http://arxiv.org/abs/2601.18723)|**[link](https://github.com/LogSSim/TERM-Bench.git)**|
+|**2026-01-26**|**A Pragmatic VLA Foundation Model**|Unconfirmed|[2601.18692](http://arxiv.org/abs/2601.18692)|**[link](https://technology.robbyant.com/lingbot-vla/)**|
+|**2026-01-26**|**ExoGS: A 4D Real-to-Sim-to-Real Framework for Scalable Manipulation Data Collection**|Unconfirmed|[2601.18629](http://arxiv.org/abs/2601.18629)|**[link](https://github.com/zaixiabalala/ExoGS)**|
+|**2026-01-25**|**Masked Depth Modeling for Spatial Perception**|Unconfirmed|[2601.17895](http://arxiv.org/abs/2601.17895)|null|
+|**2026-01-25**|**Less Is More: Scalable Visual Navigation from Limited Data**|Unconfirmed|[2601.17815](http://arxiv.org/abs/2601.17815)|null|
+|**2026-01-24**|**Towards Generalisable Imitation Learning Through Conditioned Transition Estimation and Online Behaviour Alignment**|Unconfirmed|[2601.17563](http://arxiv.org/abs/2601.17563)|null|
+|**2026-01-24**|**MetaWorld: Skill Transfer and Composition in a Hierarchical World Model for Grounding High-Level Instructions**|Unconfirmed|[2601.17507](http://arxiv.org/abs/2601.17507)|null|
+|**2026-01-24**|**EquiForm: Noise-Robust SE(3)-Equivariant Policy Learning from 3D Point Clouds**|Unconfirmed|[2601.17486](http://arxiv.org/abs/2601.17486)|**[link](https://ZhangZhiyuanZhang.github.io/equiform-website/)**|
+|**2026-01-24**|**Scaling Rough Terrain Locomotion with Automatic Curriculum Reinforcement Learning**|Unconfirmed|[2601.17428](http://arxiv.org/abs/2601.17428)|null|
+|**2026-01-24**|**EMPM: Embodied MPM for Modeling and Simulation of Deformable Objects**|Unconfirmed|[2601.17251](http://arxiv.org/abs/2601.17251)|null|
+|**2026-01-23**|**Advancing Improvisation in Human-Robot Construction Collaboration: Taxonomy and Research Roadmap**|Unconfirmed|[2601.17219](http://arxiv.org/abs/2601.17219)|null|
 |**2026-01-23**|**ConceptACT: Episode-Level Concepts for Sample-Efficient Robotic Imitation Learning**|Unconfirmed|[2601.17135](http://arxiv.org/abs/2601.17135)|null|
 |**2026-01-23**|**Boosting Deep Reinforcement Learning with Semantic Knowledge for Robotic Manipulators**|Unconfirmed|[2601.16866](http://arxiv.org/abs/2601.16866)|null|
 |**2026-01-23**|**Sim-to-Real Transfer via a Style-Identified Cycle Consistent Generative Adversarial Network: Zero-Shot Deployment on Robotic Manipulators through Visual Domain Adaptation**|Unconfirmed|[2601.16677](http://arxiv.org/abs/2601.16677)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-14**|**A Canonical Internal Model for Disturbance Rejection for a Class of Nonlinear Systems Subject to Trigonometric-Polynomial Disturbances**|Unconfirmed|[2601.09471](http://arxiv.org/abs/2601.09471)|null|
 |**2026-01-14**|**Data Scaling for Navigation in Unknown Environments**|Unconfirmed|[2601.09444](http://arxiv.org/abs/2601.09444)|null|
 |**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|Unconfirmed|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
-|**2026-01-13**|**Learning from Demonstrations via Capability-Aware Goal Sampling**|Unconfirmed|[2601.08731](http://arxiv.org/abs/2601.08731)|null|
-|**2026-01-13**|**VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory**|Unconfirmed|[2601.08665](http://arxiv.org/abs/2601.08665)|**[link](https://wsakobe.github.io/VLingNav-web/)**|
-|**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|Unconfirmed|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
-|**2026-01-12**|**Video Generation Models in Robotics -- Applications, Research Challenges, Future Directions**|Unconfirmed|[2601.07823](http://arxiv.org/abs/2601.07823)|**[link](https://github.com/irom-princeton/awesome-robotics-video-world-model-papers)**|
-|**2026-01-12**|**LOONG: Online Time-Optimal Autonomous Flight for MAVs in Cluttered Environments**|Unconfirmed|[2601.07434](http://arxiv.org/abs/2601.07434)|null|
-|**2026-01-12**|**LRAS: Advanced Legal Reasoning with Agentic Search**|Unconfirmed|[2601.07296](http://arxiv.org/abs/2601.07296)|null|
-|**2026-01-11**|**PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation**|Unconfirmed|[2601.07060](http://arxiv.org/abs/2601.07060)|null|
-|**2026-01-13**|**On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning**|Unconfirmed|[2601.06748](http://arxiv.org/abs/2601.06748)|null|
-|**2026-01-13**|**Robotic Tele-Operation for Upper Aerodigestive Tract Microsurgery: System Design and Validation**|Unconfirmed|[2601.06617](http://arxiv.org/abs/2601.06617)|null|
-|**2026-01-10**|**CulinaryCut-VLAP: A Vision-Language-Action-Physics Framework for Food Cutting via a Force-Aware Material Point Method**|Unconfirmed|[2601.06451](http://arxiv.org/abs/2601.06451)|null|
-|**2026-01-09**|**Intelligent Singularity Avoidance in UR10 Robotic Arm Path Planning Using Hybrid Fuzzy Logic and Reinforcement Learning**|Unconfirmed|[2601.05836](http://arxiv.org/abs/2601.05836)|null|
-|**2026-01-09**|**SceneFoundry: Generating Interactive Infinite 3D Worlds**|Unconfirmed|[2601.05810](http://arxiv.org/abs/2601.05810)|null|
-|**2026-01-09**|**EvoQRE: Modeling Bounded Rationality in Safety-Critical Traffic Simulation via Evolutionary Quantal Response Equilibrium**|Unconfirmed|[2601.05653](http://arxiv.org/abs/2601.05653)|null|
-|**2026-01-09**|**TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds**|Unconfirmed|[2601.05499](http://arxiv.org/abs/2601.05499)|null|
-|**2026-01-09**|**Assembling Solar Panels by Dual Robot Arms Towards Full Autonomous Lunar Base Construction**|Unconfirmed|[2601.05491](http://arxiv.org/abs/2601.05491)|null|
-|**2026-01-08**|**Imitation Learning for Combinatorial Optimisation under Uncertainty**|Unconfirmed|[2601.05383](http://arxiv.org/abs/2601.05383)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 54 / 87 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 54 / 87 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 23 / 87 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 23 / 87 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-12**|**DreamSat-Bench: Development and Initial Testing of a Testbed for AI-Based Pose Estimation from 3D Reconstruction**|Unconfirmed|[2609.14183](http://arxiv.org/abs/2609.14183)|null|
+|**2026-09-12**|**Visible Touch: Rendering Contact for Visuomotor Policies**|Unconfirmed|[2609.14156](http://arxiv.org/abs/2609.14156)|**[link](https://visibletouch.github.io/)**|
+|**2026-09-12**|**Vision-Force Admittance Learning for Peg Insertion into a Movable Hole**|Unconfirmed|[2609.14133](http://arxiv.org/abs/2609.14133)|**[link](https://ai4ce.github.io/VFAL/)**|
+|**2026-09-12**|**Rethinking the Implications of Human Feedback for Preference Learning in Human-Robot Collaboration**|Unconfirmed|[2609.13982](http://arxiv.org/abs/2609.13982)|null|
+|**2026-09-12**|**ReWeight: Leveraging Human Data for VLA Post-Training via Demonstration Retrieval and Sample Weighting**|Unconfirmed|[2609.13851](http://arxiv.org/abs/2609.13851)|null|
+|**2026-09-12**|**JumpStart Your Policy Learning with Lessons from 160,000 Training Runs**|Unconfirmed|[2609.13730](http://arxiv.org/abs/2609.13730)|null|
+|**2026-09-12**|**How to Better Train VLAs: Lessons Learned From the REAL-I Challenge at ICRA 2026**|Unconfirmed|[2609.13679](http://arxiv.org/abs/2609.13679)|null|
+|**2026-09-11**|**Runtime-Incremental Transformer for Reinforcement-Learning-Based Adaptive Control**|Unconfirmed|[2609.13545](http://arxiv.org/abs/2609.13545)|null|
+|**2026-09-11**|**UniPart: Towards Zero-shot Language-Grounded 3D Part Segmentation for Embodied Interaction**|Unconfirmed|[2609.12898](http://arxiv.org/abs/2609.12898)|null|
+|**2026-09-11**|**Before the Tipping Point: Force-Guided Active Perception for Shape-Agnostic Estimation of 3D Centers of Mass**|Unconfirmed|[2609.12894](http://arxiv.org/abs/2609.12894)|**[link](https://stevenmhyland.com/assets/videos/IROS2026.mp4)**|
+|**2026-09-11**|**SCQ: Stabilizing Conservative Q-Learning with Sigmoid-Bounded Entropy**|Unconfirmed|[2609.12749](http://arxiv.org/abs/2609.12749)|null|
+|**2026-09-11**|**Improving Imitation Learning Efficiency for Manipulation through Geometric Prior Pretraining**|Unconfirmed|[2609.12721](http://arxiv.org/abs/2609.12721)|null|
+|**2026-09-11**|**Online Material Estimation for Conditioned Diffusion Policy in Shaping Deformable Linear Objects**|Unconfirmed|[2609.12634](http://arxiv.org/abs/2609.12634)|null|
+|**2026-09-14**|**Agent as Policy for Robotic Manipulation**|Unconfirmed|[2609.12541](http://arxiv.org/abs/2609.12541)|null|
+|**2026-09-10**|**DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization**|Unconfirmed|[2609.12245](http://arxiv.org/abs/2609.12245)|null|
+|**2026-09-10**|**GLARE: Generative Learning via Adversarial Reward Estimation For Social Dynamics Forecasting**|Unconfirmed|[2609.12165](http://arxiv.org/abs/2609.12165)|null|
 |**2026-09-10**|**Efficient Vision-Language-Action Management and Serving for Robot Factories**|Unconfirmed|[2609.12075](http://arxiv.org/abs/2609.12075)|null|
 |**2026-09-10**|**UniMPA: A Unified Memory-Prediction-Action Model via Action-Grounded Transition Modeling**|Unconfirmed|[2609.11875](http://arxiv.org/abs/2609.11875)|**[link](https://JiuTian-VL.github.io/UniMPA-page/)**|
 |**2026-09-10**|**Predefined-Time Resilient Integral Reinforcement Learning for Input-Constrained Unknown Nonlinear Systems Under FDI Attacks and Disturbances: A Fully Data-Driven Approach**|Unconfirmed|[2609.11815](http://arxiv.org/abs/2609.11815)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-09**|**Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction**|Unconfirmed|[2609.07747](http://arxiv.org/abs/2609.07747)|**[link](https://dexx-code.github.io/dexx-code/)**|
 |**2026-09-07**|**CosmoH2G: A Hand-to-Gripper Transfer Dataset and Baseline Method for Object Manipulation with Complex Spatial Movements**|Unconfirmed|[2609.07498](http://arxiv.org/abs/2609.07498)|**[link](https://cosmoh2g.github.io)**|
 |**2026-09-07**|**Observer-Based Robust Control for an Aerial Manipulator System under Unknown External Disturbances**|Unconfirmed|[2609.07114](http://arxiv.org/abs/2609.07114)|null|
-|**2026-09-07**|**Large Discrete Policy: Advancing Explicit Behavior Modeling with Stochastic Iterative Scoring**|Unconfirmed|[2609.07049](http://arxiv.org/abs/2609.07049)|null|
-|**2026-09-07**|**MEMOBench: A Process Level Memory Benchmark for Robotic Manipulation**|Unconfirmed|[2609.07047](http://arxiv.org/abs/2609.07047)|**[link](https://github.com/Collab-Gen/MEMOBench)**|
-|**2026-09-07**|**Mind the Phase: Effective Rank and Representation Health in Legged Locomotion**|Unconfirmed|[2609.06958](http://arxiv.org/abs/2609.06958)|null|
-|**2026-09-06**|**ContextFlow: In-Context Flow Matching for Robot Manipulation**|Unconfirmed|[2609.06852](http://arxiv.org/abs/2609.06852)|null|
-|**2026-09-06**|**Unsound Search with Policy and Value Networks in Legends of Code and Magic**|Unconfirmed|[2609.06816](http://arxiv.org/abs/2609.06816)|null|
-|**2026-09-06**|**VLA-Corrector: Stage-Aware Observable State Understanding for Prompt-Based Closed-Loop Recovery of Vision-Language-Action Policies**|Unconfirmed|[2609.06508](http://arxiv.org/abs/2609.06508)|null|
-|**2026-09-05**|**IM-ENGINE: Image Editing for Embodied Data Generation**|Unconfirmed|[2609.06279](http://arxiv.org/abs/2609.06279)|null|
-|**2026-09-05**|**GloVLA: Let Geometry Move and Local VLA Interact for Robust Object-Centric Manipulation in Unstructured Environments**|Unconfirmed|[2609.06256](http://arxiv.org/abs/2609.06256)|null|
-|**2026-09-05**|**RefGuard: Identity-Aware Language-Guided Robot Manipulation via Joint Target-Anchor-Frame Grounding**|Unconfirmed|[2609.06221](http://arxiv.org/abs/2609.06221)|null|
-|**2026-09-05**|**Where Success Breaks: Failure-Boundary Learning for Robust Vision-Language-Action Models**|Unconfirmed|[2609.06114](http://arxiv.org/abs/2609.06114)|null|
-|**2026-09-05**|**FALCON-S: Fixed-wing ground-effect Aerodynamics Simulator and Flight Control Learning Suite**|Unconfirmed|[2609.06046](http://arxiv.org/abs/2609.06046)|null|
-|**2026-09-05**|**GIF: Agentic Generation of Interactive and Functional Object Compositions for Robot Learning**|Unconfirmed|[2609.05927](http://arxiv.org/abs/2609.05927)|null|
-|**2026-09-05**|**CR-VLA-Force: Learning Control-aware Compliance VLA Model for Robust Contact-rich Robotic Manipulation**|Unconfirmed|[2609.05832](http://arxiv.org/abs/2609.05832)|null|
-|**2026-09-04**|**GE-Act 2.0: Pretraining and Scaling a World-Action Model for Robotic Manipulation**|Unconfirmed|[2609.05588](http://arxiv.org/abs/2609.05588)|**[link](https://ge-act-v2.github.io/)**|
-|**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|Unconfirmed|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
-|**2026-09-04**|**RoboSPA: Can VLA Models Go Beyond Simple Scenes and Short-Horizon Tasks?**|Unconfirmed|[2609.05324](http://arxiv.org/abs/2609.05324)|**[link](https://github.com/fanzhenxuan/RoboSPA)**|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 23 / 87 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 23 / 87 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

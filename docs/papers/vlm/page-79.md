@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-15**|**V-Zero: Self-Improving Multimodal Reasoning with Zero Annotation**|Unconfirmed|[2601.10094](http://arxiv.org/abs/2601.10094)|**[link](https://github.com/SatonoDia/V-Zero)**|
+|**2026-01-15**|**The Spatial Blindspot of Vision-Language Models**|Unconfirmed|[2601.09954](http://arxiv.org/abs/2601.09954)|null|
+|**2026-01-14**|**MedVL-SAM2: A unified 3D medical vision-language model for multimodal reasoning and prompt-driven segmentation**|Unconfirmed|[2601.09879](http://arxiv.org/abs/2601.09879)|null|
+|**2026-01-14**|**Bears, all bears, and some bears. Language Constraints on Language Models' Inductive Inferences**|Unconfirmed|[2601.09852](http://arxiv.org/abs/2601.09852)|null|
+|**2026-01-14**|**ViSIL: Unified Evaluation of Information Loss in Multimodal Video Captioning**|Unconfirmed|[2601.09851](http://arxiv.org/abs/2601.09851)|null|
+|**2026-01-14**|**GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents**|Unconfirmed|[2601.09770](http://arxiv.org/abs/2601.09770)|null|
+|**2026-01-14**|**Self-Supervised Animal Identification for Long Videos**|Unconfirmed|[2601.09663](http://arxiv.org/abs/2601.09663)|null|
+|**2026-01-14**|**LiteEmbed: Adapting CLIP to Rare Classes**|Unconfirmed|[2601.09661](http://arxiv.org/abs/2601.09661)|null|
+|**2026-01-14**|**Image2Garment: Simulation-ready Garment Generation from a Single Image**|Unconfirmed|[2601.09658](http://arxiv.org/abs/2601.09658)|**[link](https://image2garment.github.io/)**|
+|**2026-01-14**|**OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding**|Unconfirmed|[2601.09575](http://arxiv.org/abs/2601.09575)|**[link](https://peterjohnsonhuang.github.io/openvoxel-pages/)**|
+|**2026-01-14**|**PrivLEX: Detecting legal concepts in images through Vision-Language Models**|Unconfirmed|[2601.09449](http://arxiv.org/abs/2601.09449)|null|
+|**2026-01-14**|**SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection**|Unconfirmed|[2601.09147](http://arxiv.org/abs/2601.09147)|null|
+|**2026-01-14**|**SkinFlow: Efficient Information Transmission for Open Dermatological Diagnosis via Dynamic Visual Encoding and Staged RL**|Unconfirmed|[2601.09136](http://arxiv.org/abs/2601.09136)|null|
+|**2026-01-14**|**LP-LLM: End-to-End Real-World Degraded License Plate Text Recognition via Large Multimodal Models**|Unconfirmed|[2601.09116](http://arxiv.org/abs/2601.09116)|null|
 |**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|Unconfirmed|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
 |**2026-01-13**|**SoC: Semantic Orthogonal Calibration for Test-Time Prompt Tuning**|Unconfirmed|[2601.08617](http://arxiv.org/abs/2601.08617)|null|
 |**2026-01-13**|**VideoHEDGE: Entropy-Based Hallucination Detection for Video-VLMs via Semantic Clustering and Spatiotemporal Perturbations**|Unconfirmed|[2601.08557](http://arxiv.org/abs/2601.08557)|**[link](https://github.com/Simula/HEDGE#videohedge)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-11**|**CLIMP: Contrastive Language-Image Mamba Pretraining**|Unconfirmed|[2601.06891](http://arxiv.org/abs/2601.06891)|**[link](https://github.com/NimrodShabtay/CLIMP)**|
 |**2026-01-11**|**MedGround: Bridging the Evidence Gap in Medical Vision-Language Models with Verified Grounding Data**|Unconfirmed|[2601.06847](http://arxiv.org/abs/2601.06847)|null|
 |**2026-01-11**|**Forest Before Trees: Latent Superposition for Efficient Visual Reasoning**|Unconfirmed|[2601.06803](http://arxiv.org/abs/2601.06803)|null|
-|**2026-01-10**|**ArrowGEV: Grounding Events in Video via Learning the Arrow of Time**|Unconfirmed|[2601.06559](http://arxiv.org/abs/2601.06559)|null|
-|**2026-01-10**|**VVTRec: Radio Interferometric Reconstruction through Visual and Textual Modality Enrichment**|Unconfirmed|[2601.06475](http://arxiv.org/abs/2601.06475)|null|
-|**2026-01-10**|**SparseOccVLA: Bridging Occupancy and Vision-Language Models via Sparse Queries for Unified 4D Scene Understanding and Planning**|Unconfirmed|[2601.06474](http://arxiv.org/abs/2601.06474)|null|
-|**2026-01-10**|**On the Adversarial Robustness of 3D Large Vision-Language Models**|Unconfirmed|[2601.06464](http://arxiv.org/abs/2601.06464)|null|
-|**2026-01-09**|**Open-Vocabulary 3D Instruction Ambiguity Detection**|Unconfirmed|[2601.05991](http://arxiv.org/abs/2601.05991)|null|
-|**2026-01-09**|**Context-Aware Decoding for Faithful Vision-Language Generation**|Unconfirmed|[2601.05939](http://arxiv.org/abs/2601.05939)|null|
-|**2026-01-09**|**Router-Suggest: Dynamic Routing for Multimodal Auto-Completion in Visually-Grounded Dialogs**|Unconfirmed|[2601.05851](http://arxiv.org/abs/2601.05851)|null|
-|**2026-01-09**|**From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation**|Unconfirmed|[2601.05787](http://arxiv.org/abs/2601.05787)|**[link](https://github.com/LEON-gittech/Verl_GUI.git)**|
-|**2026-01-09**|**PII-VisBench: Evaluating Personally Identifiable Information Safety in Vision Language Models Along a Continuum of Visibility**|Unconfirmed|[2601.05739](http://arxiv.org/abs/2601.05739)|null|
-|**2026-01-09**|**VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck**|Unconfirmed|[2601.05547](http://arxiv.org/abs/2601.05547)|null|
-|**2026-01-09**|**Safety Not Found (404): Hidden Risks of LLM-Based Robotics Decision Making**|Unconfirmed|[2601.05529](http://arxiv.org/abs/2601.05529)|null|
-|**2026-01-08**|**Thinking with Map: Reinforced Parallel Map-Augmented Agent for Geolocalization**|Unconfirmed|[2601.05432](http://arxiv.org/abs/2601.05432)|null|
-|**2026-01-08**|**Coding the Visual World: From Image to Simulation Using Vision Language Models**|Unconfirmed|[2601.05344](http://arxiv.org/abs/2601.05344)|null|
-|**2026-01-08**|**Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models**|Unconfirmed|[2601.05336](http://arxiv.org/abs/2601.05336)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 79 / 131 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

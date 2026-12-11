@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 20 / 87 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 20 / 87 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-24**|**Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning**|Unconfirmed|[2609.29822](http://arxiv.org/abs/2609.29822)|**[link](https://tomohiromotoda.github.io/nia.propra/)**|
+|**2026-09-24**|**PolyUMI: Accessible Visual-Tactile-Audio Data Collection for Object Inference and Manipulation**|Unconfirmed|[2609.29760](http://arxiv.org/abs/2609.29760)|null|
+|**2026-09-24**|**From Target Selection to Digging: A Learning-Based Framework for Continuous Autonomous Excavation**|Unconfirmed|[2609.29750](http://arxiv.org/abs/2609.29750)|null|
+|**2026-09-24**|**RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning**|Unconfirmed|[2609.29394](http://arxiv.org/abs/2609.29394)|null|
+|**2026-09-24**|**Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation**|Unconfirmed|[2609.29389](http://arxiv.org/abs/2609.29389)|null|
+|**2026-09-24**|**EgoSpeedUp: Transferring Human Manipulation Tempo to Robot Policies**|Unconfirmed|[2609.29310](http://arxiv.org/abs/2609.29310)|null|
+|**2026-09-24**|**IronViT: Toward Efficient Generalist Visual Representation Learning**|Unconfirmed|[2609.29252](http://arxiv.org/abs/2609.29252)|null|
+|**2026-09-24**|**Representation World Model: Learning States, Transition and Executable Plans in Representation**|Unconfirmed|[2609.29171](http://arxiv.org/abs/2609.29171)|**[link](https://tsinghua-mars-lab.github.io/RepresentationWorldModel)**|
+|**2026-09-24**|**CAMP: Cooperative Arm-Hand Motion Planning in Constrained Spaces**|Unconfirmed|[2609.29021](http://arxiv.org/abs/2609.29021)|null|
+|**2026-09-24**|**Outcome-Sensitive Motion Search for Impact-Aware Dexterous Catching**|Unconfirmed|[2609.29020](http://arxiv.org/abs/2609.29020)|null|
+|**2026-09-24**|**CALM: Current Aligned Link Manipulation for Single Arm Oversized Object Lifting**|Unconfirmed|[2609.29017](http://arxiv.org/abs/2609.29017)|null|
+|**2026-09-24**|**Learning from Mixed-Quality Deployment Experience for Robot Manipulation**|Unconfirmed|[2609.29000](http://arxiv.org/abs/2609.29000)|null|
+|**2026-09-24**|**ActGaze: Learning Action-Grounded Gaze through Counterfactual Visual Interventions for High-Precision Manipulation**|Unconfirmed|[2609.28955](http://arxiv.org/abs/2609.28955)|null|
+|**2026-09-24**|**Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation**|Unconfirmed|[2609.28927](http://arxiv.org/abs/2609.28927)|null|
+|**2026-09-23**|**KeyGen: Unsupervised Keypoint based Object-Centric Representations for Category-Level Policy Generalization**|Unconfirmed|[2609.28818](http://arxiv.org/abs/2609.28818)|null|
+|**2026-09-23**|**Watch, Recall, Act: Always-On Robots in Concurrent Embodied Streams**|Unconfirmed|[2609.28429](http://arxiv.org/abs/2609.28429)|null|
 |**2026-09-23**|**PointCast: One World Model for Rigid, Articulated, and Deformable Object Manipulation**|Unconfirmed|[2609.28393](http://arxiv.org/abs/2609.28393)|**[link](https://pointcast-wm.github.io.)**|
 |**2026-09-23**|**BrickCraft-Duo: Efficient Dual-Arm Skill Learning and Refinement for Compositional Long-Horizon Assembly**|Unconfirmed|[2609.28281](http://arxiv.org/abs/2609.28281)|null|
 |**2026-09-23**|**VLMs Can Describe, But Not Measure: Object-Centric Scene Understanding for Robotic Manipulation**|Unconfirmed|[2609.28184](http://arxiv.org/abs/2609.28184)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**Feasibility Distance Fields for Heterogeneous Constraints in Robot Configuration Space**|Unconfirmed|[2609.24632](http://arxiv.org/abs/2609.24632)|null|
 |**2026-09-21**|**Learning tactile perception from high-bandwidth single-point sensing**|Unconfirmed|[2609.24621](http://arxiv.org/abs/2609.24621)|**[link](https://spectrobot-project.github.io/)**|
 |**2026-09-21**|**Bridge3D: Enabling Vision-Language-Action Models to See and Act in 3D**|Unconfirmed|[2609.24525](http://arxiv.org/abs/2609.24525)|null|
-|**2026-09-21**|**Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation**|Unconfirmed|[2609.24411](http://arxiv.org/abs/2609.24411)|null|
-|**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|Unconfirmed|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
-|**2026-09-21**|**Zero-Knowledge Remote Adversarial Attack against Wi-Fi-based Human Activity Recognition for Privacy Protection**|Unconfirmed|[2609.24173](http://arxiv.org/abs/2609.24173)|null|
-|**2026-09-21**|**An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond**|Unconfirmed|[2609.24170](http://arxiv.org/abs/2609.24170)|null|
-|**2026-09-21**|**Object-Centric Conditioning for Visuomotor Flow Matching**|Unconfirmed|[2609.24155](http://arxiv.org/abs/2609.24155)|null|
-|**2026-09-21**|**ActiveArena: Benchmarking and Understanding Active Perception in Robotic Manipulation**|Unconfirmed|[2609.24124](http://arxiv.org/abs/2609.24124)|**[link](https://leeibo.github.io/ActiveArena)**|
-|**2026-09-21**|**CARE: Experience-Guided Atomic Corrective Execution for Vision-Language-Action Policies**|Unconfirmed|[2609.24118](http://arxiv.org/abs/2609.24118)|**[link](https://github.com/xiaojunlan/care)**|
-|**2026-09-21**|**Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning**|Unconfirmed|[2609.24093](http://arxiv.org/abs/2609.24093)|**[link](https://github.com/DexGEM-Lab/real2sim2real)**|
-|**2026-09-20**|**FinsSim: A Reality-Aligned Integrated Simulation Platform for Underwater Robot Learning**|Unconfirmed|[2609.23943](http://arxiv.org/abs/2609.23943)|null|
-|**2026-09-20**|**BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control**|Unconfirmed|[2609.23896](http://arxiv.org/abs/2609.23896)|null|
-|**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|Unconfirmed|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
-|**2026-09-20**|**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**|Unconfirmed|[2609.23614](http://arxiv.org/abs/2609.23614)|null|
-|**2026-09-20**|**AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation**|Unconfirmed|[2609.23578](http://arxiv.org/abs/2609.23578)|null|
-|**2026-09-20**|**G6D: Geometric Learning-Free RGB-D 6D Pose Solver for Robotic Manipulation**|Unconfirmed|[2609.23566](http://arxiv.org/abs/2609.23566)|**[link](https://ai4control.github.io/G6D-Project-Page)**|
-|**2026-09-20**|**Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations**|Unconfirmed|[2609.23486](http://arxiv.org/abs/2609.23486)|null|
-|**2026-09-20**|**BiRoAD: Learning Shared and Role-Adaptive Representations for Bimanual Manipulation**|Unconfirmed|[2609.23445](http://arxiv.org/abs/2609.23445)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 20 / 87 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 20 / 87 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

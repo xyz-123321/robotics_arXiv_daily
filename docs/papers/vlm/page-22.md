@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 22 / 131 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 22 / 131 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-16**|**GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation**|Unconfirmed|[2609.18581](http://arxiv.org/abs/2609.18581)|**[link](https://github.com/Teacher-Tom/GroundingVLN](https://github.com/Teacher-Tom/GroundingVLN)**|
+|**2026-09-16**|**Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot**|Unconfirmed|[2609.18518](http://arxiv.org/abs/2609.18518)|null|
+|**2026-09-16**|**The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models**|Unconfirmed|[2609.18453](http://arxiv.org/abs/2609.18453)|null|
+|**2026-09-16**|**VLM-MPPI: Grounding Natural Language in Behaviorally Diverse Trajectories for Aerial Navigation**|Unconfirmed|[2609.18451](http://arxiv.org/abs/2609.18451)|null|
+|**2026-09-16**|**From Pixels to Semantics: Edge AI for UAV-Based Critical Infrastructure Inspection**|Unconfirmed|[2609.18448](http://arxiv.org/abs/2609.18448)|null|
+|**2026-09-16**|**Vocabulary-Guided Gait Recognition**|Unconfirmed|[2609.18413](http://arxiv.org/abs/2609.18413)|null|
+|**2026-09-16**|**Decoupling Vision, Language, and Action for Efficient Multi-Task Robot Policies**|Unconfirmed|[2609.18374](http://arxiv.org/abs/2609.18374)|null|
+|**2026-09-16**|**Visual Input and Its Framing Affect Attribute-based Descriptions Produced by Large Vision-Language Models**|Unconfirmed|[2609.18345](http://arxiv.org/abs/2609.18345)|null|
+|**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|Unconfirmed|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
+|**2026-09-16**|**Understanding Dynamic Scenes at Gigapixel Scale: Wide-Area Spatio-Temporal Perception from UAVs**|Unconfirmed|[2609.18210](http://arxiv.org/abs/2609.18210)|null|
+|**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|Unconfirmed|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
+|**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|Unconfirmed|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
+|**2026-09-15**|**Tables Decoded: DELTA for Structure, TARQA for Understanding**|Unconfirmed|[2609.17458](http://arxiv.org/abs/2609.17458)|**[link](https://github.com/Tihiitborg/Tables-Decoded)**|
+|**2026-09-15**|**BrainFocus: EEG-Guided ROI Selection for Efficient Vision-Language Models**|Unconfirmed|[2609.17443](http://arxiv.org/abs/2609.17443)|null|
 |**2026-09-15**|**Vroom-Vroom at SHROOM-Visions: A Multi-Judge Committee for Detecting Hallucinated Spans in Vision-Language Outputs**|Unconfirmed|[2609.17327](http://arxiv.org/abs/2609.17327)|null|
 |**2026-09-15**|**Probe-VAD: Ordinal Likelihood Probing for Training-Free Video Anomaly Detection**|Unconfirmed|[2609.17211](http://arxiv.org/abs/2609.17211)|**[link](https://github.com/yvestine/COVAS-VAD)**|
 |**2026-09-15**|**ResLRP: The Role of Residual Cancellation in Attribution Instability in Vision Transformers**|Unconfirmed|[2609.17152](http://arxiv.org/abs/2609.17152)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Unconfirmed|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
 |**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|Unconfirmed|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
 |**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|Unconfirmed|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
-|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|Unconfirmed|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
-|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|Unconfirmed|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
-|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|Unconfirmed|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
-|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|Unconfirmed|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
-|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|Unconfirmed|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
-|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|Unconfirmed|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
-|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|Unconfirmed|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
-|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Unconfirmed|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
-|**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|Unconfirmed|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
-|**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|Unconfirmed|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
-|**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|Unconfirmed|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
-|**2026-09-10**|**Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2609.11310](http://arxiv.org/abs/2609.11310)|null|
-|**2026-09-10**|**Beyond Benchmarks: Using VLMs to Reveal Systematic Classification Failures Under Real World Conditions**|Unconfirmed|[2609.11126](http://arxiv.org/abs/2609.11126)|null|
-|**2026-09-10**|**New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models**|Unconfirmed|[2609.11022](http://arxiv.org/abs/2609.11022)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 22 / 131 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 22 / 131 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

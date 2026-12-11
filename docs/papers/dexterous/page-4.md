@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-07**|**Which Taxels, Not How Many: Tactile Sensor Placement for Dexterous Policies**|Unconfirmed|[2611.10647](http://arxiv.org/abs/2611.10647)|null|
+|**2026-11-07**|**Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation**|Unconfirmed|[2611.10490](http://arxiv.org/abs/2611.10490)|null|
+|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Unconfirmed|[2611.10410](http://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
+|**2026-11-07**|**GUARD: Anomaly-Informed Q-Steering for Generative Robot Policies in Dexterous Manipulation**|Unconfirmed|[2611.10343](http://arxiv.org/abs/2611.10343)|null|
+|**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|Unconfirmed|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
 |**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|Unconfirmed|[2611.08458](http://arxiv.org/abs/2611.08458)|null|
 |**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Unconfirmed|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
 |**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|Unconfirmed|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
@@ -79,15 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Unconfirmed|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
 |**2026-10-20**|**Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data**|Unconfirmed|[2610.27995](http://arxiv.org/abs/2610.27995)|null|
 |**2026-10-20**|**Frontier LLMs Enter the World of Robotics: A Cross-Model Evaluation on RoboColiseum**|Unconfirmed|[2610.27865](http://arxiv.org/abs/2610.27865)|null|
-|**2026-10-20**|**RoboJudge: Multimodal Language Models as Judges for Embodied Video Generation**|Unconfirmed|[2610.27782](http://arxiv.org/abs/2610.27782)|**[link](https://spherelab.ai/RoboJudge)**|
-|**2026-10-19**|**EmbodyHOI: Embodiment-Aware Generation of Hand-Object Interactions for Humanoid Dexterous Manipulation**|Unconfirmed|[2610.27242](http://arxiv.org/abs/2610.27242)|null|
-|**2026-10-21**|**Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation**|Unconfirmed|[2610.26854](http://arxiv.org/abs/2610.26854)|null|
-|**2026-10-19**|**HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation**|Unconfirmed|[2610.26765](http://arxiv.org/abs/2610.26765)|null|
-|**2026-10-21**|**PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models**|Unconfirmed|[2610.25961](http://arxiv.org/abs/2610.25961)|**[link](https://pacevla.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

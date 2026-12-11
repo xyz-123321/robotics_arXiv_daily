@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-03**|**PatternDex: Learning Interaction Patterns to Guide Reinforcement Learning of Bimanual Dexterous Manipulation of Articulated Objects**|Unconfirmed|[2610.04765](http://arxiv.org/abs/2610.04765)|**[link](https://patterndex.github.io/PatternDex/)**|
+|**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Unconfirmed|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
+|**2026-10-03**|**TacOT: Learning Contact-Rich Dexterous Manipulation from Human Demonstrations via Tactile-Guided Optimal Transport**|Unconfirmed|[2610.04363](http://arxiv.org/abs/2610.04363)|null|
+|**2026-10-02**|**GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive**|Unconfirmed|[2610.03861](http://arxiv.org/abs/2610.03861)|**[link](https://dex-gott.github.io/)**|
+|**2026-10-02**|**DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation**|Unconfirmed|[2610.03278](http://arxiv.org/abs/2610.03278)|**[link](https://darenrenjian.github.io/DexJoCo-X-website/)**|
 |**2026-10-02**|**PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation**|Unconfirmed|[2610.02840](http://arxiv.org/abs/2610.02840)|**[link](https://chrockey.github.io/PointWAM)**|
 |**2026-10-01**|**SoTa: Soft Tactile Skins for Dexterous Manipulation**|Unconfirmed|[2610.02338](http://arxiv.org/abs/2610.02338)|**[link](https://sota-skin.github.io)**|
 |**2026-10-04**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|Unconfirmed|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
@@ -80,15 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-18**|**DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation**|Unconfirmed|[2609.20649](http://arxiv.org/abs/2609.20649)|null|
 |**2026-09-17**|**AnyViewDex: View-Invariant Dexterous Manipulation from RGB Observations**|Unconfirmed|[2609.20107](http://arxiv.org/abs/2609.20107)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Unconfirmed|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
-|**2026-09-16**|**Grasping by interconnection: robust closing motions from coarse object templates**|Unconfirmed|[2609.19228](http://arxiv.org/abs/2609.19228)|null|
-|**2026-09-16**|**Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation**|Unconfirmed|[2609.18763](http://arxiv.org/abs/2609.18763)|null|
-|**2026-09-15**|**Residual Fault Adaptation for Dexterous In-Hand Manipulation Under Runtime Joint Faults**|Unconfirmed|[2609.17404](http://arxiv.org/abs/2609.17404)|null|
-|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|Unconfirmed|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
-|**2026-09-15**|**ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation**|Unconfirmed|[2609.16586](http://arxiv.org/abs/2609.16586)|**[link](https://proxidex.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 6 / 16 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

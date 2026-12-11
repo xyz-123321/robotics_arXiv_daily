@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-02**|**Evaluating Vision-Language Models as a Zero-Shot Learning Alternative to You Only Look Once and Optical Character Recognition for Nigerian License Plate Recognition**|Unconfirmed|[2607.02025](http://arxiv.org/abs/2607.02025)|null|
+|**2026-07-02**|**MolSight: A Graph-Aware Vision-Language Model for Unified Chemical Image Understanding**|Unconfirmed|[2607.01982](http://arxiv.org/abs/2607.01982)|null|
+|**2026-07-02**|**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**|Unconfirmed|[2607.01973](http://arxiv.org/abs/2607.01973)|null|
+|**2026-07-02**|**Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports**|Unconfirmed|[2607.01908](http://arxiv.org/abs/2607.01908)|**[link](https://medai-t.github.io/LUMI/)**|
+|**2026-07-02**|**Rank-Then-Act: Reward-Free Control from Frame-Order Progress**|Unconfirmed|[2607.01897](http://arxiv.org/abs/2607.01897)|null|
+|**2026-07-02**|**SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models**|Unconfirmed|[2607.01876](http://arxiv.org/abs/2607.01876)|**[link](https://github.com/LyuQi127/SAB_LVLM)**|
+|**2026-07-02**|**MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models**|Unconfirmed|[2607.01813](http://arxiv.org/abs/2607.01813)|**[link](https://github.com/PRIS-CV/MMBench-Live)**|
+|**2026-07-02**|**SpaceEra++: A Unified Framework Towards 3D Spatial Reasoning in Video**|Unconfirmed|[2607.01784](http://arxiv.org/abs/2607.01784)|null|
+|**2026-07-02**|**MedStreamBench: A Time-Aware Benchmark for Streaming and Proactive Medical Video Understanding**|Unconfirmed|[2607.01751](http://arxiv.org/abs/2607.01751)|null|
+|**2026-07-02**|**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**|Unconfirmed|[2607.01748](http://arxiv.org/abs/2607.01748)|null|
+|**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Unconfirmed|[2607.01721](http://arxiv.org/abs/2607.01721)|null|
+|**2026-07-01**|**Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning**|Unconfirmed|[2607.01191](http://arxiv.org/abs/2607.01191)|**[link](https://github.com/ZJU-REAL/Perceive-to-Reason)**|
+|**2026-07-01**|**Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach**|Unconfirmed|[2607.01115](http://arxiv.org/abs/2607.01115)|null|
+|**2026-07-01**|**LongVQUBench: Benchmarking Long-Term Video Quality Understanding of Vision-Language Models**|Unconfirmed|[2607.01086](http://arxiv.org/abs/2607.01086)|null|
 |**2026-07-01**|**Where Am I? Semantic Map Grounding via Vision-Language Models for Multi-Modal Localization**|Unconfirmed|[2607.01079](http://arxiv.org/abs/2607.01079)|null|
 |**2026-07-01**|**RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation**|Unconfirmed|[2607.01060](http://arxiv.org/abs/2607.01060)|**[link](https://byeongguks.github.io/RoboWorld/)**|
 |**2026-07-01**|**GenAU: Language-Grounded Industrial Anomaly Understanding with Vision-Language Models**|Unconfirmed|[2607.01049](http://arxiv.org/abs/2607.01049)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-30**|**3D HAMSTER: Bridging Planning and Control in Hierarchical Vision Language Action Models through 3D Trajectory Guidance**|Unconfirmed|[2606.31329](http://arxiv.org/abs/2606.31329)|**[link](https://github.com/DAVIAN-Robotics/3D_HAMSTER.)**|
 |**2026-06-30**|**Decodable Is Not Grounded: A Vision-Ablation Arbiter for VLM Spatial Reasoning**|Unconfirmed|[2606.31257](http://arxiv.org/abs/2606.31257)|null|
 |**2026-06-30**|**AC3S: Adaptive Conditioning for 3D-Aware Synthetic Data Generation**|Unconfirmed|[2606.31204](http://arxiv.org/abs/2606.31204)|**[link](https://ac3s.cvmlgroup.web.illinois.edu/)**|
-|**2026-06-30**|**Agentic RAG-VLM: Affordance-Aware Retrieval-Augmented Generation with Self-Reflective Planning for Robotic Grasping**|Unconfirmed|[2606.31200](http://arxiv.org/abs/2606.31200)|null|
-|**2026-06-29**|**GROW $^2$ : Grounding Which and Where for Robot Tool Use**|Unconfirmed|[2606.30632](http://arxiv.org/abs/2606.30632)|null|
-|**2026-06-29**|**DOPD: Dual On-policy Distillation**|Unconfirmed|[2606.30626](http://arxiv.org/abs/2606.30626)|null|
-|**2026-06-29**|**Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision**|Unconfirmed|[2606.30552](http://arxiv.org/abs/2606.30552)|**[link](https://github.com/RUCKBReasoning/ZR-0)**|
-|**2026-06-29**|**On the Faithfulness of Post-Hoc Concept Bottleneck Models**|Unconfirmed|[2606.30498](http://arxiv.org/abs/2606.30498)|null|
-|**2026-06-29**|**SADL: What to Ignore? A Benchmark for Subject-Aware Distractor Localization**|Unconfirmed|[2606.30393](http://arxiv.org/abs/2606.30393)|null|
-|**2026-06-29**|**FutureNav: Unified World-Action Modeling for Vision-and-Language Navigation**|Unconfirmed|[2606.30367](http://arxiv.org/abs/2606.30367)|null|
-|**2026-06-29**|**ManimAgent: Self-Evolving Multimodal Agents for Visual Education**|Unconfirmed|[2606.30296](http://arxiv.org/abs/2606.30296)|**[link](https://manimagent.github.io/.)**|
-|**2026-06-29**|**VisReflect: Latent Visual Reflection for Fine-Grained Perception in Long Visual Context**|Unconfirmed|[2606.30288](http://arxiv.org/abs/2606.30288)|**[link](https://xiaoqian-shen.github.io/VisReflect)**|
-|**2026-06-29**|**From Accuracy to Visual Dependence: Auditing and Filtering Modality Collapse in Traffic VideoQA**|Unconfirmed|[2606.30220](http://arxiv.org/abs/2606.30220)|null|
-|**2026-06-29**|**SHOVIR: A Benchmark for Evaluating Vision Shortcut Learning in Radiology Report Generation**|Unconfirmed|[2606.30201](http://arxiv.org/abs/2606.30201)|null|
-|**2026-06-29**|**Dynamo: Dynamic Skill-Tool Evolution for Vision-Language Agents**|Unconfirmed|[2606.30185](http://arxiv.org/abs/2606.30185)|null|
-|**2026-06-29**|**Be Faithful When Response: Returning Fluent and Grounded Answers for Vision-Language Models Reinforcement Learning**|Unconfirmed|[2606.29984](http://arxiv.org/abs/2606.29984)|null|
-|**2026-06-29**|**RiverONE: Generating Knowledge-Intensive VLM by Simulated Quantum Machines**|Unconfirmed|[2606.29966](http://arxiv.org/abs/2606.29966)|**[link](https://github.com/THeWakeSystems/RiverOne)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>

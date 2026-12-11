@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-20**|**Reassessing Global Gradient-Norm Imbalance in BLIP Fine-Tuning Across Physical Domains**|Unconfirmed|[2609.23655](http://arxiv.org/abs/2609.23655)|null|
+|**2026-09-20**|**PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding**|Unconfirmed|[2609.23601](http://arxiv.org/abs/2609.23601)|null|
+|**2026-09-20**|**PETR: Prompt Ensembling with Training-free Routing for Vision-Language Models**|Unconfirmed|[2609.23600](http://arxiv.org/abs/2609.23600)|null|
+|**2026-09-20**|**Elevator-VIGS: Separating Elevator Motion from Robot Motion in Visual-Inertial Gaussian Splatting SLAM**|Unconfirmed|[2609.23491](http://arxiv.org/abs/2609.23491)|null|
+|**2026-09-18**|**MintAct: A Unified Visual Agent for Digital Environments**|Unconfirmed|[2609.22083](http://arxiv.org/abs/2609.22083)|null|
+|**2026-09-18**|**DiaVLo: Diagnosing Behaviours of Vision-Language Models**|Unconfirmed|[2609.22008](http://arxiv.org/abs/2609.22008)|null|
+|**2026-09-18**|**When Should a Failing Robot Ask? Initiating Corrective Human-Robot Dialogue from Audited Sensor Evidence**|Unconfirmed|[2609.21942](http://arxiv.org/abs/2609.21942)|null|
+|**2026-09-18**|**Benchmarking the Explanatory Quality of Open-Weight Vision-Language Models in Face Recognition**|Unconfirmed|[2609.21879](http://arxiv.org/abs/2609.21879)|null|
+|**2026-09-18**|**Touvigation: Embodied Adaptive Object Acquisition for Blind and Low-Vision Users in Unfamiliar Indoor Environments**|Unconfirmed|[2609.21828](http://arxiv.org/abs/2609.21828)|null|
+|**2026-09-18**|**Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation**|Unconfirmed|[2609.21767](http://arxiv.org/abs/2609.21767)|**[link](https://github.com/rapid-vlm/rapid-vlm-rl)**|
+|**2026-09-18**|**Beyond Benchmark Scores: Auditing Medical Vision-Language Models for Chest X-Ray Tuberculosis Screening**|Unconfirmed|[2609.21763](http://arxiv.org/abs/2609.21763)|null|
+|**2026-09-18**|**ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction**|Unconfirmed|[2609.21755](http://arxiv.org/abs/2609.21755)|null|
+|**2026-09-18**|**Configurable Multi-Stage Vision Pipeline for Crop Disease and Pest Diagnosis**|Unconfirmed|[2609.21651](http://arxiv.org/abs/2609.21651)|null|
+|**2026-09-18**|**From Retrieval to Recognition:How Vision--Language Models Become OCR Specialists**|Unconfirmed|[2609.21543](http://arxiv.org/abs/2609.21543)|null|
 |**2026-09-18**|**FORTE: Task-Adaptive Force Capability Optimization for Mobile Manipulators**|Unconfirmed|[2609.21497](http://arxiv.org/abs/2609.21497)|**[link](https://github.com/yeying256/FORTE)**|
 |**2026-09-18**|**A Scene Language Model for Open-Vocabulary Scene Mapping**|Unconfirmed|[2609.21400](http://arxiv.org/abs/2609.21400)|null|
 |**2026-09-18**|**ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation**|Unconfirmed|[2609.21369](http://arxiv.org/abs/2609.21369)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**Decodable but Misrouted: Sparse Features Uncover a Readout Gap in Vision-Language Models for Harmful Meme Detection**|Unconfirmed|[2609.18860](http://arxiv.org/abs/2609.18860)|null|
 |**2026-09-16**|**Calibrated Probabilistic Obstruction Reasoning with Vision-Language Models for Grasping in Clutter**|Unconfirmed|[2609.18718](http://arxiv.org/abs/2609.18718)|null|
 |**2026-09-16**|**RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection**|Unconfirmed|[2609.18690](http://arxiv.org/abs/2609.18690)|null|
-|**2026-09-16**|**GroundingVLN: Reasoning and Acting with Grounding for Vision-Language Navigation**|Unconfirmed|[2609.18581](http://arxiv.org/abs/2609.18581)|**[link](https://github.com/Teacher-Tom/GroundingVLN](https://github.com/Teacher-Tom/GroundingVLN)**|
-|**2026-09-16**|**Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot**|Unconfirmed|[2609.18518](http://arxiv.org/abs/2609.18518)|null|
-|**2026-09-16**|**The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models**|Unconfirmed|[2609.18453](http://arxiv.org/abs/2609.18453)|null|
-|**2026-09-16**|**VLM-MPPI: Grounding Natural Language in Behaviorally Diverse Trajectories for Aerial Navigation**|Unconfirmed|[2609.18451](http://arxiv.org/abs/2609.18451)|null|
-|**2026-09-16**|**From Pixels to Semantics: Edge AI for UAV-Based Critical Infrastructure Inspection**|Unconfirmed|[2609.18448](http://arxiv.org/abs/2609.18448)|null|
-|**2026-09-16**|**Vocabulary-Guided Gait Recognition**|Unconfirmed|[2609.18413](http://arxiv.org/abs/2609.18413)|null|
-|**2026-09-16**|**Decoupling Vision, Language, and Action for Efficient Multi-Task Robot Policies**|Unconfirmed|[2609.18374](http://arxiv.org/abs/2609.18374)|null|
-|**2026-09-16**|**Visual Input and Its Framing Affect Attribute-based Descriptions Produced by Large Vision-Language Models**|Unconfirmed|[2609.18345](http://arxiv.org/abs/2609.18345)|null|
-|**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|Unconfirmed|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
-|**2026-09-16**|**Understanding Dynamic Scenes at Gigapixel Scale: Wide-Area Spatio-Temporal Perception from UAVs**|Unconfirmed|[2609.18210](http://arxiv.org/abs/2609.18210)|null|
-|**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|Unconfirmed|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
-|**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|Unconfirmed|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
-|**2026-09-15**|**Tables Decoded: DELTA for Structure, TARQA for Understanding**|Unconfirmed|[2609.17458](http://arxiv.org/abs/2609.17458)|**[link](https://github.com/Tihiitborg/Tables-Decoded)**|
-|**2026-09-15**|**BrainFocus: EEG-Guided ROI Selection for Efficient Vision-Language Models**|Unconfirmed|[2609.17443](http://arxiv.org/abs/2609.17443)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 21 / 131 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

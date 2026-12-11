@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 341 篇 · 第 5 / 7 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 5 / 7 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -33,6 +33,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Chunhua ShenZhejiang University <small>[Source](https://arxiv.org/html/2611.32016)</small>|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
+|**2026-11-23**|**CATWAY: Cost-sensitive agentic three-way robot decisions with calibrated language-model confidence**|Unconfirmed|[2611.31694](https://arxiv.org/abs/2611.31694)|null|
+|**2026-11-23**|**Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2611.31201)</small>|[2611.31201](https://arxiv.org/abs/2611.31201)|**[link](https://dravenalg.github.io/projects/Embo-Harness/)**|
+|**2026-11-23**|**EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation**|Unconfirmed|[2611.31173](https://arxiv.org/abs/2611.31173)|null|
+|**2026-11-23**|**Self-Upgrading Embodied Agents**|Unconfirmed|[2611.31117](https://arxiv.org/abs/2611.31117)|null|
+|**2026-11-23**|**RUIBench: What Makes a Good Robot-Use Interface?**|Unconfirmed|[2611.31115](https://arxiv.org/abs/2611.31115)|**[link](https://showlab.github.io/RUIBench)**|
+|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|University of Illinois Urbana-Champaign<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.31098)</small>|[2611.31098](https://arxiv.org/abs/2611.31098)|null|
+|**2026-11-23**|**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**|Zhejiang University<br>Stanford University <small>[Source](https://arxiv.org/abs/2611.31053)</small>|[2611.31053](https://arxiv.org/abs/2611.31053)|**[link](https://github.com/xuyicheng-zju/ReWeave)**|
+|**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Shanghai Jiao Tong University<br>Beijing University of Technology <small>[Source](https://arxiv.org/html/2611.31022)</small>|[2611.31022](https://arxiv.org/abs/2611.31022)|null|
 |**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Unconfirmed|[2611.31002](https://arxiv.org/abs/2611.31002)|**[link](https://lab.einsia.ai/robo-universe/)**|
 |**2026-11-23**|**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**|University of Central Florida<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.30997)</small>|[2611.30997](https://arxiv.org/abs/2611.30997)|null|
 |**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.30989)</small>|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
@@ -74,19 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**Nemotron 3.5 Bolt E4B 4GB: An Open and Efficient Small Language Model for Fast Conversational Agents**|NVIDIA <small>[Source](https://arxiv.org/html/2611.20771)</small>|[2611.20771](https://arxiv.org/abs/2611.20771)|**[link](https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/)**|
 |**2026-11-16**|**Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation**|AgiBot<br>Peking University <small>[Source](https://arxiv.org/html/2611.20676)</small>|[2611.20676](https://arxiv.org/abs/2611.20676)|null|
 |**2026-11-15**|**CRAFT: A Robot-Agent Harness with Scope-Aware Adaptation**|Australian National University <small>[Source](https://arxiv.org/html/2611.19952)</small>|[2611.19952](https://arxiv.org/abs/2611.19952)|null|
-|**2026-11-15**|**AgenticJevNav: Agentic Object Search and Navigation via Event-Driven Verification**|Unconfirmed|[2611.19912](https://arxiv.org/abs/2611.19912)|**[link](http://106.55.248.254/)**|
-|**2026-11-14**|**NI-ACT: A Neural Intent Interface for Brain-Embodied Manipulation**|Unconfirmed|[2611.19332](https://arxiv.org/abs/2611.19332)|null|
-|**2026-11-14**|**HospitalBench: Diagnosing Where and Why Embodied Agents Fail on Long Hospital Task Chains**|UC Berkeley School of Information<br>Ex-Amazon Web Services <small>[Source](https://arxiv.org/html/2611.19274)</small>|[2611.19274](https://arxiv.org/abs/2611.19274)|null|
-|**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|University of Notre Dame <small>[Source](https://arxiv.org/html/2611.19196)</small>|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
-|**2026-11-14**|**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**|University of Toronto<br>Huawei Noah&#x27;s Ark Lab <small>[Source](https://arxiv.org/html/2611.19081)</small>|[2611.19081](https://arxiv.org/abs/2611.19081)|null|
-|**2026-11-13**|**Training Reasoning Models in Simulation to Natively Use Real Robots**|MIT<br>AI <small>[Source](https://arxiv.org/html/2611.18562)</small>|[2611.18562](https://arxiv.org/abs/2611.18562)|null|
-|**2026-11-13**|**From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration**|Unconfirmed|[2611.18484](https://arxiv.org/abs/2611.18484)|null|
-|**2026-11-13**|**Envisioning Agentic Robotics: A New Era of Robotic Systems**|Grid Robotics <small>[Source](https://arxiv.org/html/2611.18359)</small>|[2611.18359](https://arxiv.org/abs/2611.18359)|**[link](https://grid-robotics-official.github.io/agentic-robotics-roadmap)**|
-|**2026-11-13**|**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**|Unconfirmed|[2611.18176](https://arxiv.org/abs/2611.18176)|**[link](https://github.com/ZERITH-ZLab/ESI)**|
 
 </div>
 
-<p class="page-summary">共 341 篇 · 第 5 / 7 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 5 / 7 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

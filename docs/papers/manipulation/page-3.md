@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 3 / 87 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 3 / 87 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-04**|**STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning**|Unconfirmed|[2612.07222](https://arxiv.org/abs/2612.07222)|null|
+|**2026-12-04**|**Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation**|X-Era AI Lab<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2612.07122)</small>|[2612.07122](https://arxiv.org/abs/2612.07122)|null|
+|**2026-12-04**|**BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies**|Unconfirmed|[2612.07080](https://arxiv.org/abs/2612.07080)|null|
+|**2026-12-04**|**SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning**|Unconfirmed|[2612.06973](https://arxiv.org/abs/2612.06973)|null|
+|**2026-12-04**|**TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection**|Unconfirmed|[2612.06941](https://arxiv.org/abs/2612.06941)|null|
+|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Ocean University of China<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.06836)</small>|[2612.06836](https://arxiv.org/abs/2612.06836)|null|
+|**2026-12-04**|**DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation**|The Hong Kong University of Science and Technology<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.06747)</small>|[2612.06747](https://arxiv.org/abs/2612.06747)|null|
+|**2026-12-03**|**FAR-1: a robotics-native omni-model**|Unconfirmed|[2612.06623](https://arxiv.org/abs/2612.06623)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Imperial College London <small>[Source](https://arxiv.org/html/2612.06306)</small>|[2612.06306](https://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning**|Maven Robotics<br>University of Southern California <small>[Source](https://arxiv.org/html/2612.06289)</small>|[2612.06289](https://arxiv.org/abs/2612.06289)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|UC Berkeley<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.06252)</small>|[2612.06252](https://arxiv.org/abs/2612.06252)|null|
+|**2026-12-03**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|Unconfirmed|[2612.06223](https://arxiv.org/abs/2612.06223)|null|
+|**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.06185)</small>|[2612.06185](https://arxiv.org/abs/2612.06185)|null|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Unconfirmed|[2612.06133](https://arxiv.org/abs/2612.06133)|**[link](https://jiahangbai.github.io/S2Mem/)**|
+|**2026-12-03**|**PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation**|National University of Singapore<br>IN <small>[Source](https://arxiv.org/html/2612.06124)</small>|[2612.06124](https://arxiv.org/abs/2612.06124)|null|
+|**2026-12-03**|**StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion**|Unconfirmed|[2612.06111](https://arxiv.org/abs/2612.06111)|null|
 |**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Unconfirmed|[2612.06021](https://arxiv.org/abs/2612.06021)|null|
 |**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|The Chinese University of Hong Kong<br>Fudan University <small>[Source](https://arxiv.org/html/2612.05971)</small>|[2612.05971](https://arxiv.org/abs/2612.05971)|null|
 |**2026-12-03**|**Cosmos as a Few-Shot Robot Learner**|HKU<br>Shanghai AI Lab <small>[Source](https://arxiv.org/html/2612.05803)</small>|[2612.05803](https://arxiv.org/abs/2612.05803)|**[link](https://github.com/janChen0310/cosmos_few_shot)**|
@@ -67,26 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-02**|**Noise-Space Safety Corrector for Vision-Language-Action Models**|KAIST<br>MongooseAI <small>[Source](https://arxiv.org/html/2612.03665)</small>|[2612.03665](https://arxiv.org/abs/2612.03665)|null|
 |**2026-12-02**|**Safe Recovery from Uncertainty for Learned Robot Policies using Jacobian Descent**|Unconfirmed|[2612.03427](https://arxiv.org/abs/2612.03427)|null|
 |**2026-12-02**|**MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2612.03426)</small>|[2612.03426](https://arxiv.org/abs/2612.03426)|**[link](https://thu-wangmx.github.io/MemE-WAM/)**|
-|**2026-12-02**|**USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation**|NVIDIA<br>NTU <small>[Source](https://arxiv.org/html/2612.03411)</small>|[2612.03411](https://arxiv.org/abs/2612.03411)|**[link](https://nvlabs.github.io/USDCraft/v2/)**|
-|**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Fudan University<br>Hefei University of Technology <small>[Source](https://arxiv.org/html/2612.03374)</small>|[2612.03374](https://arxiv.org/abs/2612.03374)|null|
-|**2026-12-02**|**RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models**|Unconfirmed|[2612.03293](https://arxiv.org/abs/2612.03293)|null|
-|**2026-12-02**|**MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation**|Tsinghua University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.03290)</small>|[2612.03290](https://arxiv.org/abs/2612.03290)|null|
-|**2026-12-02**|**Situated Learning: Grounding Actions in Task Context**|Zhejiang University<br>Jiayi Junao (Shanghai) Technology Co <small>[Source](https://arxiv.org/html/2612.03264)</small>|[2612.03264](https://arxiv.org/abs/2612.03264)|**[link](https://guochen-xv.github.io/walle-demo/)**|
-|**2026-12-02**|**Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition**|Peking University<br>AI <small>[Source](https://arxiv.org/html/2612.03235)</small>|[2612.03235](https://arxiv.org/abs/2612.03235)|null|
-|**2026-12-02**|**Not Where You Think: Which Steps Matter to Robot Policies**|Tsinghua University<br>Chongqing University <small>[Source](https://arxiv.org/html/2612.03212)</small>|[2612.03212](https://arxiv.org/abs/2612.03212)|**[link](https://github.com/FlowerNeverFade/Not-Where-You-Think)**|
-|**2026-12-02**|**AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models**|Sehee KweonSeoul National University<br>Wooyul JungSeoul National University <small>[Source](https://arxiv.org/html/2612.03209)</small>|[2612.03209](https://arxiv.org/abs/2612.03209)|null|
-|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
-|**2026-12-01**|**Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.02685)</small>|[2612.02685](https://arxiv.org/abs/2612.02685)|null|
-|**2026-12-01**|**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**|Unconfirmed|[2612.02557](https://arxiv.org/abs/2612.02557)|null|
-|**2026-12-01**|**Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.02433)</small>|[2612.02433](https://arxiv.org/abs/2612.02433)|**[link](https://relate2act.github.io/)**|
-|**2026-12-01**|**Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations**|Arizona State University <small>[Source](https://arxiv.org/html/2612.02385)</small>|[2612.02385](https://arxiv.org/abs/2612.02385)|null|
-|**2026-12-01**|**PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation**|The Chinese University of Hong Kong<br>Khalifa University <small>[Source](https://arxiv.org/html/2612.02329)</small>|[2612.02329](https://arxiv.org/abs/2612.02329)|null|
-|**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|Unconfirmed|[2612.02229](https://arxiv.org/abs/2612.02229)|null|
-|**2026-12-01**|**LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation**|Peking University <small>[Source](https://arxiv.org/html/2612.02179)</small>|[2612.02179](https://arxiv.org/abs/2612.02179)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 3 / 87 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 3 / 87 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

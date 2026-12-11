@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-10**|**ArrowGEV: Grounding Events in Video via Learning the Arrow of Time**|Unconfirmed|[2601.06559](http://arxiv.org/abs/2601.06559)|null|
+|**2026-01-10**|**VVTRec: Radio Interferometric Reconstruction through Visual and Textual Modality Enrichment**|Unconfirmed|[2601.06475](http://arxiv.org/abs/2601.06475)|null|
+|**2026-01-10**|**SparseOccVLA: Bridging Occupancy and Vision-Language Models via Sparse Queries for Unified 4D Scene Understanding and Planning**|Unconfirmed|[2601.06474](http://arxiv.org/abs/2601.06474)|null|
+|**2026-01-10**|**On the Adversarial Robustness of 3D Large Vision-Language Models**|Unconfirmed|[2601.06464](http://arxiv.org/abs/2601.06464)|null|
+|**2026-01-09**|**Open-Vocabulary 3D Instruction Ambiguity Detection**|Unconfirmed|[2601.05991](http://arxiv.org/abs/2601.05991)|null|
+|**2026-01-09**|**Context-Aware Decoding for Faithful Vision-Language Generation**|Unconfirmed|[2601.05939](http://arxiv.org/abs/2601.05939)|null|
+|**2026-01-09**|**Router-Suggest: Dynamic Routing for Multimodal Auto-Completion in Visually-Grounded Dialogs**|Unconfirmed|[2601.05851](http://arxiv.org/abs/2601.05851)|null|
+|**2026-01-09**|**From Off-Policy to On-Policy: Enhancing GUI Agents via Bi-level Expert-to-Policy Assimilation**|Unconfirmed|[2601.05787](http://arxiv.org/abs/2601.05787)|**[link](https://github.com/LEON-gittech/Verl_GUI.git)**|
+|**2026-01-09**|**PII-VisBench: Evaluating Personally Identifiable Information Safety in Vision Language Models Along a Continuum of Visibility**|Unconfirmed|[2601.05739](http://arxiv.org/abs/2601.05739)|null|
+|**2026-01-09**|**VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck**|Unconfirmed|[2601.05547](http://arxiv.org/abs/2601.05547)|null|
+|**2026-01-09**|**Safety Not Found (404): Hidden Risks of LLM-Based Robotics Decision Making**|Unconfirmed|[2601.05529](http://arxiv.org/abs/2601.05529)|null|
+|**2026-01-08**|**Thinking with Map: Reinforced Parallel Map-Augmented Agent for Geolocalization**|Unconfirmed|[2601.05432](http://arxiv.org/abs/2601.05432)|null|
+|**2026-01-08**|**Coding the Visual World: From Image to Simulation Using Vision Language Models**|Unconfirmed|[2601.05344](http://arxiv.org/abs/2601.05344)|null|
+|**2026-01-08**|**Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models**|Unconfirmed|[2601.05336](http://arxiv.org/abs/2601.05336)|null|
 |**2026-01-08**|**Mechanisms of Prompt-Induced Hallucination in Vision-Language Models**|Unconfirmed|[2601.05201](http://arxiv.org/abs/2601.05201)|null|
 |**2026-01-09**|**CoV: Chain-of-View Prompting for Spatial Reasoning**|Unconfirmed|[2601.05172](http://arxiv.org/abs/2601.05172)|**[link](https://github.com/ziplab/CoV)**|
 |**2026-01-08**|**VERSE: Visual Embedding Reduction and Space Exploration. Clustering-Guided Insights for Training Data Enhancement in Visually-Rich Document Understanding**|Unconfirmed|[2601.05125](http://arxiv.org/abs/2601.05125)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-06**|**RPIQ: Residual-Projected Multi-Collaboration Closed-Loop and Single Instance Quantization for Visually Impaired Assistance**|Unconfirmed|[2601.02888](http://arxiv.org/abs/2601.02888)|null|
 |**2026-01-05**|**WebGym: Scaling Training Environments for Visual Web Agents with Realistic Tasks**|Unconfirmed|[2601.02439](http://arxiv.org/abs/2601.02439)|null|
 |**2026-01-05**|**VINO: A Unified Visual Generator with Interleaved OmniModal Context**|Unconfirmed|[2601.02358](http://arxiv.org/abs/2601.02358)|**[link](https://sotamak1r.github.io/VINO-web/)**|
-|**2026-01-05**|**DatBench: Discriminative, Faithful, and Efficient VLM Evaluations**|Unconfirmed|[2601.02316](http://arxiv.org/abs/2601.02316)|null|
-|**2026-01-05**|**BiPrompt: Bilateral Prompt Optimization for Visual and Textual Debiasing in Vision-Language Models**|Unconfirmed|[2601.02147](http://arxiv.org/abs/2601.02147)|null|
-|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
-|**2026-01-05**|**Agentic Retoucher for Text-To-Image Generation**|Unconfirmed|[2601.02046](http://arxiv.org/abs/2601.02046)|null|
-|**2026-01-05**|**Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation**|Unconfirmed|[2601.01984](http://arxiv.org/abs/2601.01984)|null|
-|**2026-01-05**|**AFTER: Mitigating the Object Hallucination of LVLM via Adaptive Factual-Guided Activation Editing**|Unconfirmed|[2601.01957](http://arxiv.org/abs/2601.01957)|null|
-|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|Unconfirmed|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
-|**2026-01-05**|**MMP-A*: Multimodal Perception Enhanced Incremental Heuristic Search on Path Planning**|Unconfirmed|[2601.01910](http://arxiv.org/abs/2601.01910)|null|
-|**2026-01-05**|**A Hybrid Architecture for Multi-Stage Claim Document Understanding: Combining Vision-Language Models and Machine Learning for Real-Time Processing**|Unconfirmed|[2601.01897](http://arxiv.org/abs/2601.01897)|null|
-|**2026-01-05**|**Toward Auditable Neuro-Symbolic Reasoning in Pathology: SQL as an Explicit Trace of Evidence**|Unconfirmed|[2601.01875](http://arxiv.org/abs/2601.01875)|null|
-|**2026-01-05**|**Entity-Guided Multi-Task Learning for Infrared and Visible Image Fusion**|Unconfirmed|[2601.01870](http://arxiv.org/abs/2601.01870)|**[link](https://github.com/wyshao-01/EGMT)**|
-|**2026-01-05**|**VerLM: Explaining Face Verification Using Natural Language**|Unconfirmed|[2601.01798](http://arxiv.org/abs/2601.01798)|null|
-|**2026-01-05**|**Crafting Adversarial Inputs for Large Vision-Language Models Using Black-Box Optimization**|Unconfirmed|[2601.01747](http://arxiv.org/abs/2601.01747)|null|
-|**2026-01-04**|**FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation**|Unconfirmed|[2601.01513](http://arxiv.org/abs/2601.01513)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>

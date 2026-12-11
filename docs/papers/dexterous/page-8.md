@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-05**|**RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2608.03387](http://arxiv.org/abs/2608.03387)|null|
+|**2026-08-03**|**Semantic Haptic Feedback Enhances Dexterous Robotic Teleoperation**|Unconfirmed|[2608.02780](http://arxiv.org/abs/2608.02780)|null|
+|**2026-08-03**|**Teleopit: A Full-Embodiment Humanoid Teleoperation System**|Unconfirmed|[2608.01834](http://arxiv.org/abs/2608.01834)|**[link](https://botrunner64.github.io/teleopit-page)**|
+|**2026-08-18**|**ReTouch: Empowering Contact-Rich Dexterous Manipulation with Online-Refined Tactile Prediction**|Unconfirmed|[2608.01824](http://arxiv.org/abs/2608.01824)|null|
+|**2026-07-30**|**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**|Unconfirmed|[2607.28625](http://arxiv.org/abs/2607.28625)|**[link](https://ace-data-engine.github.io/ACE-Data-0/)**|
 |**2026-07-30**|**FasTac: A Curved Multispectral Vision-Based Tactile Sensor for High-Speed High-Precision 3D Shape and Force Perception**|Unconfirmed|[2607.28416](http://arxiv.org/abs/2607.28416)|null|
 |**2026-07-30**|**UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis**|Unconfirmed|[2607.28198](http://arxiv.org/abs/2607.28198)|**[link](https://zdchan.github.io/UniCross/)**|
 |**2026-07-30**|**DexDirect: Direct Kinesthetic Arm Guidance for Efficient Dexterous Demonstration Collection**|Unconfirmed|[2607.27784](http://arxiv.org/abs/2607.27784)|null|
@@ -80,15 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-22**|**DexTeleop-0: Force-Aware Bimanual Dexterous Teleoperation with Ego-Centric Perception towards Shared Autonomy**|Unconfirmed|[2606.23431](http://arxiv.org/abs/2606.23431)|null|
 |**2026-06-29**|**Scalable Multi-Task Data Generation via Reinforcement Learning for Language-Conditioned Bimanual Dexterous Manipulation**|Unconfirmed|[2606.22471](http://arxiv.org/abs/2606.22471)|null|
 |**2026-06-21**|**Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks**|Unconfirmed|[2606.22332](http://arxiv.org/abs/2606.22332)|null|
-|**2026-06-23**|**Wh0: Generative World Models as Scalable Sources of Egocentric Human Hand Manipulation Data**|Unconfirmed|[2606.22136](http://arxiv.org/abs/2606.22136)|null|
-|**2026-06-20**|**KITE: Decoupling Kinematics and Interaction for Zero-Shot Cross-Embodiment Manipulation**|Unconfirmed|[2606.22113](http://arxiv.org/abs/2606.22113)|**[link](https://kite-manip.github.io/)**|
-|**2026-06-18**|**Belt-Finger: An Affordable Soft Belt-Driven Gripper for Dexterous In-Hand Manipulation**|Unconfirmed|[2606.20193](http://arxiv.org/abs/2606.20193)|null|
-|**2026-06-18**|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|Unconfirmed|[2606.19980](http://arxiv.org/abs/2606.19980)|null|
-|**2026-06-19**|**ZeroDex: Zero-Shot Long-Horizon Dexterous Manipulation via Multi-View 3D-Grounded VLM Reasoning**|Unconfirmed|[2606.19340](http://arxiv.org/abs/2606.19340)|null|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 8 / 16 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 2 / 16 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 2 / 16 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
+|**2026-12-01**|**EXOperation: Teaching a Dexterous Robot Hand from Within**|Unconfirmed|[2612.02910](https://arxiv.org/abs/2612.02910)|null|
+|**2026-12-01**|**SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation**|Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2612.02556)</small>|[2612.02556](https://arxiv.org/abs/2612.02556)|null|
+|**2026-12-01**|**ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting**|Zhejiang University <small>[Source](https://arxiv.org/html/2612.02194)</small>|[2612.02194](https://arxiv.org/abs/2612.02194)|null|
+|**2026-12-01**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Shanghai Jiao Tong University<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2612.01678)</small>|[2612.01678](https://arxiv.org/abs/2612.01678)|null|
 |**2026-12-01**|**Re-enact, Don&#x27;t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data**|Unconfirmed|[2612.01632](https://arxiv.org/abs/2612.01632)|null|
 |**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Institute of Computing Technology, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
 |**2026-12-01**|**DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification**|University of Florida <small>[Source](https://arxiv.org/html/2612.01407)</small>|[2612.01407](https://arxiv.org/abs/2612.01407)|null|
@@ -77,15 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**|Unconfirmed|[2611.33144](https://arxiv.org/abs/2611.33144)|**[link](https://vme0522.github.io/PyRUA-Dex/)**|
 |**2026-11-24**|**DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation**|University of California, San Diego<br>EPFL <small>[Source](https://arxiv.org/html/2611.32654)</small>|[2611.32654](https://arxiv.org/abs/2611.32654)|null|
 |**2026-11-24**|**Design, Control, and Teleoperation of a Dexterous Robotic Hand with Soft-Rigid Hybrid Fingers**|Unconfirmed|[2611.32582](https://arxiv.org/abs/2611.32582)|null|
-|**2026-11-24**|**DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation**|Huazhong University of Science and Technology<br>Guangdong Polytechnic of Science and Technology <small>[Source](https://arxiv.org/html/2611.32513)</small>|[2611.32513](https://arxiv.org/abs/2611.32513)|null|
-|**2026-11-24**|**ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation**|The University of Hong Kong<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.32476)</small>|[2611.32476](https://arxiv.org/abs/2611.32476)|null|
-|**2026-11-24**|**Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.32101)</small>|[2611.32101](https://arxiv.org/abs/2611.32101)|null|
-|**2026-11-24**|**Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation**|Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.31782)</small>|[2611.31782](https://arxiv.org/abs/2611.31782)|null|
-|**2026-11-23**|**Hi3R-VLA: Grounding Semantics and Actions in 3D**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2611.31535)</small>|[2611.31535](https://arxiv.org/abs/2611.31535)|null|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 2 / 16 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 2 / 16 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

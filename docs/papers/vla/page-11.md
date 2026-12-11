@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2656 篇 · 第 11 / 54 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2675 篇 · 第 11 / 54 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control**|Z Robotics<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24062)</small>|[2611.24062](https://arxiv.org/abs/2611.24062)|null|
+|**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|Dalian University of Technology<br>Jilin University <small>[Source](https://arxiv.org/html/2611.23963)</small>|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
+|**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.23961)</small>|[2611.23961](https://arxiv.org/abs/2611.23961)|null|
+|**2026-11-18**|**GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.23926)</small>|[2611.23926](https://arxiv.org/abs/2611.23926)|null|
+|**2026-11-18**|**RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2611.23843)</small>|[2611.23843](https://arxiv.org/abs/2611.23843)|null|
+|**2026-11-18**|**ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models**|Wuhan University<br>Northwestern Polytechnical UniversityJoint first authors <small>[Source](https://arxiv.org/html/2611.23714)</small>|[2611.23714](https://arxiv.org/abs/2611.23714)|null|
+|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Mila — Quebec AI Institute<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.23676)</small>|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
+|**2026-11-17**|**SPICE: Stochastic Policy for Interaction in Cluttered Environments**|Unconfirmed|[2611.23585](https://arxiv.org/abs/2611.23585)|null|
+|**2026-11-17**|**RageVLA: Augmentation-Trained Perception and Action for State-of-the-Art Robustness on LIBERO**|Unconfirmed|[2611.23517](https://arxiv.org/abs/2611.23517)|null|
+|**2026-11-17**|**BiCAT: Bimanual Coordination Action Tokenization**|Unconfirmed|[2611.23499](https://arxiv.org/abs/2611.23499)|null|
+|**2026-11-17**|**PAIR: Bringing Household Robots into the Smart Home**|Seoul National University <small>[Source](https://arxiv.org/html/2611.23070)</small>|[2611.23070](https://arxiv.org/abs/2611.23070)|null|
+|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.22713)</small>|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
+|**2026-11-17**|**VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**|KAIST<br>VGG <small>[Source](https://arxiv.org/html/2611.22666)</small>|[2611.22666](https://arxiv.org/abs/2611.22666)|null|
+|**2026-11-17**|**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**|MOE<br>Renmin University of China <small>[Source](https://arxiv.org/html/2611.22584)</small>|[2611.22584](https://arxiv.org/abs/2611.22584)|null|
+|**2026-11-17**|**VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models**|Mondragon University<br>Simula Research Laboratory <small>[Source](https://arxiv.org/html/2611.22453)</small>|[2611.22453](https://arxiv.org/abs/2611.22453)|null|
+|**2026-11-17**|**CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation**|University of California San Diego<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.22395)</small>|[2611.22395](https://arxiv.org/abs/2611.22395)|null|
+|**2026-11-17**|**SR-VLA: Stall-Reduced VLA Execution via Predicted-Input Lookahead and Selective KV Cache Repair**|Peking University<br>Peking University Beijing Advanced Innovation Center for Integrated Circuits <small>[Source](https://arxiv.org/html/2611.22356)</small>|[2611.22356](https://arxiv.org/abs/2611.22356)|null|
+|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.21908)</small>|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
+|**2026-11-16**|**ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters**|Unconfirmed|[2611.21607](https://arxiv.org/abs/2611.21607)|null|
 |**2026-11-16**|**MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space**|National University of Defense Technology<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.21060)</small>|[2611.21060](http://arxiv.org/abs/2611.21060)|null|
 |**2026-11-16**|**WiTac: Wrist-Informed Tactile Representations for Contact-Rich Manipulation**|Unconfirmed|[2611.21057](https://arxiv.org/abs/2611.21057)|null|
 |**2026-11-16**|**POKE: Probe Offline, Keep Efficiently for Vision-Language-Action Models**|Korea University <small>[Source](https://arxiv.org/html/2611.21033)</small>|[2611.21033](http://arxiv.org/abs/2611.21033)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History**|ETH Zurich<br>Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.16419)</small>|[2611.16419](https://arxiv.org/abs/2611.16419)|**[link](https://see-want.github.io/)**|
 |**2026-11-12**|**What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.16246)</small>|[2611.16246](https://arxiv.org/abs/2611.16246)|null|
 |**2026-11-11**|**MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes**|Huawei Noah&#x27;s Ark Lab<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.15937)</small>|[2611.15937](https://arxiv.org/abs/2611.15937)|null|
-|**2026-11-11**|**Recover, Don&#x27;t Just Continue: Learning from Feedback for Physical Failure Understanding and Correction**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.15651)</small>|[2611.15651](https://arxiv.org/abs/2611.15651)|null|
-|**2026-11-11**|**What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation**|Karlsruhe Institute of Technology (KIT)<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.15491)</small>|[2611.15491](https://arxiv.org/abs/2611.15491)|null|
-|**2026-11-11**|**ActionCodec2: A Streaming Action Tokenizer**|Unconfirmed|[2611.15490](https://arxiv.org/abs/2611.15490)|null|
-|**2026-11-11**|**Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning**|Hon Hai Research Institute (HHRI)<br>University of Hamburg <small>[Source](https://arxiv.org/html/2611.15381)</small>|[2611.15381](https://arxiv.org/abs/2611.15381)|null|
-|**2026-11-11**|**PolyMorphWBC: Whole-Body Control from End-Effector Trajectories for Quadrupedal Mobile Manipulation across Arm Morphologies with Extended Reach**|Unconfirmed|[2611.15117](https://arxiv.org/abs/2611.15117)|null|
-|**2026-11-11**|**Scaling VLA Serving Under Robotic Execution Constraints**|Unconfirmed|[2611.14969](https://arxiv.org/abs/2611.14969)|**[link](https://github.com/X-Square-Robot/xinfer)**|
-|**2026-11-10**|**Learning Low-Latency Action Verification for Frozen Vision-Language-Action Models**|University of California, Berkeley<br>National Tsing Hua University <small>[Source](https://arxiv.org/html/2611.14834)</small>|[2611.14834](http://arxiv.org/abs/2611.14834)|null|
-|**2026-11-10**|**Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies**|Unconfirmed|[2611.14488](http://arxiv.org/abs/2611.14488)|null|
-|**2026-11-10**|**One Policy for 100 Household Tasks: Our Solution for the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.14432](http://arxiv.org/abs/2611.14432)|**[link](https://github.com/Robot-Learning-Collective/behavior-1k-solution-2026)**|
-|**2026-11-10**|**DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning**|Unconfirmed|[2611.14092](http://arxiv.org/abs/2611.14092)|**[link](https://robbyant-research.github.io/DexSeed/)**|
-|**2026-11-09**|**How Much of Your VLA Is kNN**|Unconfirmed|[2611.13160](http://arxiv.org/abs/2611.13160)|**[link](https://github.com/sereact/lerobot_knn)**|
-|**2026-11-09**|**Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks**|Unconfirmed|[2611.13039](http://arxiv.org/abs/2611.13039)|null|
-|**2026-11-09**|**APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models**|Unconfirmed|[2611.13030](http://arxiv.org/abs/2611.13030)|null|
-|**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|Unconfirmed|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
-|**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|Unconfirmed|[2611.12676](http://arxiv.org/abs/2611.12676)|null|
-|**2026-11-09**|**Be My Eye: Learning to See Beyond a Robot's Own Perspective**|Unconfirmed|[2611.12295](http://arxiv.org/abs/2611.12295)|null|
-|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](http://arxiv.org/abs/2611.12286)|null|
-|**2026-11-09**|**Motion Belief Action: From a Visual Scene Map to Physical Decisions**|Unconfirmed|[2611.12113](http://arxiv.org/abs/2611.12113)|null|
-|**2026-11-09**|**Thermo-VLA: A Thermal-Aware Vision-Language-Action Model with Gated Residual Modulation for Robotic Manipulation**|Unconfirmed|[2611.11981](http://arxiv.org/abs/2611.11981)|null|
 
 </div>
 
-<p class="page-summary">共 2656 篇 · 第 11 / 54 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2675 篇 · 第 11 / 54 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

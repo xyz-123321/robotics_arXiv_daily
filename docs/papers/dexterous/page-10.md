@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-23**|**DexSIM: Real-time Dexterous Simulation with Unified Causal Video Diffusion**|Unconfirmed|[2605.24630](http://arxiv.org/abs/2605.24630)|null|
+|**2026-05-23**|**IsaacIPC: Coupling High-Fidelity Simulation and Realistic Rendering for Contact-Rich Robotic Systems**|Unconfirmed|[2605.24339](http://arxiv.org/abs/2605.24339)|null|
+|**2026-05-20**|**Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation**|Unconfirmed|[2605.21811](http://arxiv.org/abs/2605.21811)|**[link](https://tml.stanford.edu/safe-pbds)**|
+|**2026-05-20**|**Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer**|Unconfirmed|[2605.21330](http://arxiv.org/abs/2605.21330)|null|
+|**2026-05-18**|**Neural Operators for Design-Space Surrogate Modeling of Tendon-Actuated Continuum Robots**|Unconfirmed|[2605.19104](http://arxiv.org/abs/2605.19104)|null|
 |**2026-05-18**|**DexHoldem: Playing Texas Hold'em with Dexterous Embodied System**|Unconfirmed|[2605.18727](http://arxiv.org/abs/2605.18727)|null|
 |**2026-05-18**|**Dexora: Open-source VLA for High-DoF Bimanual Dexterity**|Unconfirmed|[2605.18722](http://arxiv.org/abs/2605.18722)|null|
 |**2026-05-18**|**A Dexterous and Compliant Gripper With Soft Hydraulic Actuation for Microgravity Manipulation**|Unconfirmed|[2605.17851](http://arxiv.org/abs/2605.17851)|null|
@@ -80,15 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-30**|**Tele-Catch: Adaptive Teleoperation for Dexterous Dynamic 3D Object Catching**|Unconfirmed|[2603.28427](http://arxiv.org/abs/2603.28427)|null|
 |**2026-03-29**|**Which Reconstruction Model Should a Robot Use? Routing Image-to-3D Models for Cost-Aware Robotic Manipulation**|Unconfirmed|[2603.27797](http://arxiv.org/abs/2603.27797)|**[link](https://scout-model-routing.github.io)**|
 |**2026-03-29**|**Robotic Dexterous Manipulation via Anisotropic Friction Modulation using Passive Rollers**|Unconfirmed|[2603.27452](http://arxiv.org/abs/2603.27452)|null|
-|**2026-03-30**|**Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning**|Unconfirmed|[2603.26660](http://arxiv.org/abs/2603.26660)|null|
-|**2026-03-24**|**Grounding Sim-to-Real Generalization in Dexterous Manipulation: An Empirical Study with Vision-Language-Action Models**|Unconfirmed|[2603.22876](http://arxiv.org/abs/2603.22876)|null|
-|**2026-03-30**|**Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration**|Unconfirmed|[2603.22273](http://arxiv.org/abs/2603.22273)|null|
-|**2026-03-23**|**UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos**|Unconfirmed|[2603.22264](http://arxiv.org/abs/2603.22264)|null|
-|**2026-03-23**|**DexDrummer: In-Hand, Contact-Rich, and Long-Horizon Dexterous Robot Drumming**|Unconfirmed|[2603.22263](http://arxiv.org/abs/2603.22263)|**[link](https://dexdrummer.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 10 / 16 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

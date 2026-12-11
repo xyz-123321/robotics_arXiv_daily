@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 795 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation**|Huazhong University of Science and Technology<br>Guangdong Polytechnic of Science and Technology <small>[Source](https://arxiv.org/html/2611.32513)</small>|[2611.32513](https://arxiv.org/abs/2611.32513)|null|
+|**2026-11-24**|**ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation**|The University of Hong Kong<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.32476)</small>|[2611.32476](https://arxiv.org/abs/2611.32476)|null|
+|**2026-11-24**|**Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.32101)</small>|[2611.32101](https://arxiv.org/abs/2611.32101)|null|
+|**2026-11-24**|**Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation**|Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.31782)</small>|[2611.31782](https://arxiv.org/abs/2611.31782)|null|
+|**2026-11-23**|**Hi3R-VLA: Grounding Semantics and Actions in 3D**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2611.31535)</small>|[2611.31535](https://arxiv.org/abs/2611.31535)|null|
 |**2026-11-23**|**DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation**|Embodied Dexterity Lab (DexLab)<br>Imperial College London <small>[Source](https://arxiv.org/html/2611.30907)</small>|[2611.30907](https://arxiv.org/abs/2611.30907)|null|
 |**2026-11-23**|**DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.30495)</small>|[2611.30495](https://arxiv.org/abs/2611.30495)|null|
 |**2026-11-23**|**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**|Tsinghua University<br>Shanghai Qi Zhi Institute <small>[Source](https://arxiv.org/html/2611.30490)</small>|[2611.30490](https://arxiv.org/abs/2611.30490)|**[link](https://puzhenyuan.github.io/EgoStudy-website)**|
@@ -71,22 +76,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-11**|**BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation**|Unconfirmed|[2611.15317](https://arxiv.org/abs/2611.15317)|**[link](https://github.com/Kchu/BiPOP)**|
 |**2026-11-10**|**LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning**|Unconfirmed|[2611.14048](http://arxiv.org/abs/2611.14048)|null|
 |**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|Unconfirmed|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
-|**2026-11-09**|**PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation**|Unconfirmed|[2611.12383](http://arxiv.org/abs/2611.12383)|null|
-|**2026-11-09**|**Embodied First Exam**|Unconfirmed|[2611.12177](http://arxiv.org/abs/2611.12177)|null|
-|**2026-11-09**|**GAP: Generalized Adaptation Prior for Dexterous Piano Playing**|Unconfirmed|[2611.12111](http://arxiv.org/abs/2611.12111)|**[link](https://www.bilibili.com/video/BV1hbWx6QE9u)**|
-|**2026-11-10**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Unconfirmed|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
-|**2026-11-12**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|Unconfirmed|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-09**|**PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation**|ShanghaiTech University<br>Beijing Institute for General Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.12383)</small>|[2611.12383](http://arxiv.org/abs/2611.12383)|null|
+|**2026-11-09**|**Embodied First Exam**|Northwestern University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.12177)</small>|[2611.12177](http://arxiv.org/abs/2611.12177)|null|
+|**2026-11-09**|**GAP: Generalized Adaptation Prior for Dexterous Piano Playing**|Zhejiang University<br>Mirrorme Technology Co <small>[Source](https://arxiv.org/html/2611.12111)</small>|[2611.12111](http://arxiv.org/abs/2611.12111)|**[link](https://www.bilibili.com/video/BV1hbWx6QE9u)**|
+|**2026-11-10**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Frankfurt Institute for Advanced Studies <small>[Source](https://arxiv.org/html/2611.11868)</small>|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
+|**2026-11-12**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG Robotics<br>University of Washington <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
 |**2026-11-10**|**DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight**|Unconfirmed|[2611.11166](http://arxiv.org/abs/2611.11166)|null|
 |**2026-11-07**|**BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands**|Unconfirmed|[2611.10967](http://arxiv.org/abs/2611.10967)|null|
-|**2026-11-07**|**Which Taxels, Not How Many: Tactile Sensor Placement for Dexterous Policies**|Unconfirmed|[2611.10647](http://arxiv.org/abs/2611.10647)|null|
-|**2026-11-07**|**Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation**|Unconfirmed|[2611.10490](http://arxiv.org/abs/2611.10490)|null|
-|**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Unconfirmed|[2611.10410](http://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
-|**2026-11-07**|**GUARD: Anomaly-Informed Q-Steering for Generative Robot Policies in Dexterous Manipulation**|Unconfirmed|[2611.10343](http://arxiv.org/abs/2611.10343)|null|
-|**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|Unconfirmed|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
 
 </div>
 
-<p class="page-summary">共 795 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 800 篇 · 第 3 / 16 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

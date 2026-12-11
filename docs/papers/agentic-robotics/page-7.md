@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 341 篇 · 第 7 / 7 页 · 显示 301–341 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 7 / 7 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -30,6 +30,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-04**|**EviSeek: An Evidence-Centric Agentic Framework for Embodied Active Information Seeking**|Unconfirmed|[2611.06434](https://arxiv.org/abs/2611.06434)|null|
+|**2026-11-03**|**Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action**|Unconfirmed|[2611.05058](https://arxiv.org/abs/2611.05058)|**[link](https://geometric-abstraction.github.io)**|
+|**2026-11-03**|**LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation**|Unconfirmed|[2611.04974](https://arxiv.org/abs/2611.04974)|null|
+|**2026-11-03**|**HTCE: Homeomorphism-inspired Topological Cross-Scene Experience Canonicalization and Reuse for Object Navigation**|Unconfirmed|[2611.04836](https://arxiv.org/abs/2611.04836)|**[link](https://github.com/startracker0/htce.git)**|
+|**2026-11-03**|**LLM-Assisted Planning with Distributed Onboard Behaviour Tree Execution for Multi-AUV Missions**|Unconfirmed|[2611.04518](https://arxiv.org/abs/2611.04518)|null|
+|**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|Unconfirmed|[2611.04255](https://arxiv.org/abs/2611.04255)|null|
+|**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Unconfirmed|[2611.04226](https://arxiv.org/abs/2611.04226)|null|
+|**2026-11-02**|**Physical Experience Builds Continual Spatial World Models**|Unconfirmed|[2611.04016](https://arxiv.org/abs/2611.04016)|null|
+|**2026-11-02**|**VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions**|Unconfirmed|[2611.03765](https://arxiv.org/abs/2611.03765)|null|
 |**2026-11-02**|**TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation**|Unconfirmed|[2611.03584](https://arxiv.org/abs/2611.03584)|**[link](https://umishra.me/TAMPAgent/)**|
 |**2026-11-02**|**Closing the Dynamics Gap through Self-Directed Robotic Interaction**|Unconfirmed|[2611.02691](https://arxiv.org/abs/2611.02691)|**[link](https://cue-dynamics.github.io/)**|
 |**2026-11-02**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Unconfirmed|[2611.02629](https://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
@@ -74,7 +83,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 341 篇 · 第 7 / 7 页 · 显示 301–341 篇 · 每页 50 篇</p>
+<p class="page-summary">共 350 篇 · 第 7 / 7 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

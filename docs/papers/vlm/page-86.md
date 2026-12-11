@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-09**|**Prompt-Based Continual Compositional Zero-Shot Learning**|Unconfirmed|[2512.09172](http://arxiv.org/abs/2512.09172)|null|
+|**2025-12-09**|**ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors**|Unconfirmed|[2512.09056](http://arxiv.org/abs/2512.09056)|null|
+|**2025-12-09**|**Unified Diffusion Transformer for High-fidelity Text-Aware Image Restoration**|Unconfirmed|[2512.08922](http://arxiv.org/abs/2512.08922)|null|
+|**2025-12-09**|**SATGround: A Spatially-Aware Approach for Visual Grounding in Remote Sensing**|Unconfirmed|[2512.08881](http://arxiv.org/abs/2512.08881)|null|
+|**2025-12-09**|**Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference**|Unconfirmed|[2512.08860](http://arxiv.org/abs/2512.08860)|**[link](https://github.com/Amiton7/Tri-Bench.)**|
+|**2025-12-09**|**InfiniteVL: Synergizing Linear and Sparse Attention for Highly-Efficient, Unlimited-Input Vision-Language Models**|Unconfirmed|[2512.08829](http://arxiv.org/abs/2512.08829)|**[link](https://github.com/hustvl/InfiniteVL)**|
+|**2025-12-09**|**Training-Free Dual Hyperbolic Adapters for Better Cross-Modal Reasoning**|Unconfirmed|[2512.08820](http://arxiv.org/abs/2512.08820)|null|
+|**2025-12-09**|**Trajectory Densification and Depth from Perspective-based Blur**|Unconfirmed|[2512.08627](http://arxiv.org/abs/2512.08627)|null|
+|**2025-12-10**|**Mind to Hand: Purposeful Robotic Control via Embodied Reasoning**|Unconfirmed|[2512.08580](http://arxiv.org/abs/2512.08580)|null|
+|**2025-12-09**|**Beyond Real Weights: Hypercomplex Representations for Stable Quantization**|Unconfirmed|[2512.08524](http://arxiv.org/abs/2512.08524)|null|
+|**2025-12-10**|**OpenSubject: Leveraging Video-Derived Identity and Diversity Priors for Subject-driven Image Generation and Manipulation**|Unconfirmed|[2512.08294](http://arxiv.org/abs/2512.08294)|null|
+|**2025-12-09**|**PAVAS: Physics-Aware Video-to-Audio Synthesis**|Unconfirmed|[2512.08282](http://arxiv.org/abs/2512.08282)|null|
+|**2025-12-09**|**HybridToken-VLM: Hybrid Token Compression for Vision-Language Models**|Unconfirmed|[2512.08240](http://arxiv.org/abs/2512.08240)|**[link](https://github.com/jushengzhang/HybridToken-VLM)**|
+|**2025-12-09**|**Semantic-Metric Bayesian Risk Fields: Learning Robot Safety from Human Videos with a VLM Prior**|Unconfirmed|[2512.08233](http://arxiv.org/abs/2512.08233)|null|
 |**2025-12-09**|**MM-CoT:A Benchmark for Probing Visual Chain-of-Thought Reasoning in Multimodal Models**|Unconfirmed|[2512.08228](http://arxiv.org/abs/2512.08228)|null|
 |**2025-12-09**|**Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-and-Language Navigation**|Unconfirmed|[2512.08186](http://arxiv.org/abs/2512.08186)|null|
 |**2025-12-08**|**FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models**|Unconfirmed|[2512.08016](http://arxiv.org/abs/2512.08016)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-05**|**Interleaved Latent Visual Reasoning with Selective Perceptual Modeling**|Unconfirmed|[2512.05665](http://arxiv.org/abs/2512.05665)|**[link](https://github.com/XD111ds/ILVR)**|
 |**2025-12-05**|**Fast SceneScript: Accurate and Efficient Structured Language Model via Multi-Token Prediction**|Unconfirmed|[2512.05597](http://arxiv.org/abs/2512.05597)|null|
 |**2025-12-05**|**ProPhy: Progressive Physical Alignment for Dynamic World Simulation**|Unconfirmed|[2512.05564](http://arxiv.org/abs/2512.05564)|null|
-|**2025-12-05**|**Conscious Gaze: Adaptive Attention Mechanisms for Hallucination Mitigation in Vision-Language Models**|Unconfirmed|[2512.05546](http://arxiv.org/abs/2512.05546)|null|
-|**2025-12-05**|**Poodle: Seamlessly Scaling Down Large Language Models with Just-in-Time Model Replacement**|Unconfirmed|[2512.05525](http://arxiv.org/abs/2512.05525)|null|
-|**2025-12-05**|**VOST-SGG: VLM-Aided One-Stage Spatio-Temporal Scene Graph Generation**|Unconfirmed|[2512.05524](http://arxiv.org/abs/2512.05524)|**[link](https://github.com/LUNAProject22/VOST)**|
-|**2025-12-05**|**Concept-based Explainable Data Mining with VLM for 3D Detection**|Unconfirmed|[2512.05482](http://arxiv.org/abs/2512.05482)|**[link](https://github.com/mm1129/concept_based_rare_detector_2025)**|
-|**2025-12-05**|**ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction**|Unconfirmed|[2512.05422](http://arxiv.org/abs/2512.05422)|**[link](https://github.com/JosephTiTan/ParaUni)**|
-|**2025-12-05**|**The Dynamic Prior: Understanding 3D Structures for Casual Dynamic Videos**|Unconfirmed|[2512.05398](http://arxiv.org/abs/2512.05398)|**[link](https://github.com/wuzy2115/DYNAPO)**|
-|**2025-12-05**|**LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models**|Unconfirmed|[2512.05391](http://arxiv.org/abs/2512.05391)|**[link](https://github.com/WinstonHuTiger/loc_path)**|
-|**2025-12-04**|**Semore: VLM-guided Enhanced Semantic Motion Representations for Visual Reinforcement Learning**|Unconfirmed|[2512.05172](http://arxiv.org/abs/2512.05172)|null|
-|**2025-12-04**|**DraCo: Draft as CoT for Text-to-Image Preview and Rare Concept Generation**|Unconfirmed|[2512.05112](http://arxiv.org/abs/2512.05112)|**[link](https://github.com/CaraJ7/DraCo)**|
-|**2025-12-04**|**ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning**|Unconfirmed|[2512.05111](http://arxiv.org/abs/2512.05111)|null|
-|**2025-12-04**|**STARE-VLA: Progressive Stage-Aware Reinforcement for Fine-Tuning Vision-Language-Action Models**|Unconfirmed|[2512.05107](http://arxiv.org/abs/2512.05107)|null|
-|**2025-12-04**|**TV2TV: A Unified Framework for Interleaved Language and Video Generation**|Unconfirmed|[2512.05103](http://arxiv.org/abs/2512.05103)|null|
-|**2025-12-04**|**Visual Reasoning Tracer: Object-Level Grounded Reasoning Benchmark**|Unconfirmed|[2512.05091](http://arxiv.org/abs/2512.05091)|**[link](https://harboryuan.github.io/visual-reasoning-tracer)**|
-|**2025-12-04**|**Aligned but Stereotypical? The Hidden Influence of System Prompts on Social Bias in LVLM-Based Text-to-Image Models**|Unconfirmed|[2512.04981](http://arxiv.org/abs/2512.04981)|**[link](https://fairpro-t2i.github.io)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>

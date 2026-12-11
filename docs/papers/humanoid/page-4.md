@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 992 篇 · 第 4 / 20 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 4 / 21 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -26,7 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +34,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-26**|**Can Robot Narrative Complexity Influence Human Production and Engagement in Collaborative Storytelling?**|Unconfirmed|[2611.36299](https://arxiv.org/abs/2611.36299)|null|
+|**2026-11-26**|**HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA**|Shanghai Jiao Tong University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.36260)</small>|[2611.36260](https://arxiv.org/abs/2611.36260)|null|
+|**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|ShanghaiTech University<br>BIGAI <small>[Source](https://arxiv.org/html/2611.35954)</small>|[2611.35954](https://arxiv.org/abs/2611.35954)|null|
+|**2026-11-26**|**Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot**|Unconfirmed|[2611.35826](https://arxiv.org/abs/2611.35826)|null|
+|**2026-11-26**|**COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking**|Beihang University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.35808)</small>|[2611.35808](https://arxiv.org/abs/2611.35808)|null|
+|**2026-11-26**|**Perceptive SONIC: Terrain-Aware Residual Adaptation of a Frozen Behavior Foundation Model**|Southern University of Science and Technology<br>OPPO Research Institute <small>[Source](https://arxiv.org/html/2611.35752)</small>|[2611.35752](https://arxiv.org/abs/2611.35752)|**[link](https://perceptive-sonic.github.io/)**|
+|**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Carnegie Mellon University<br>University of Glasgow <small>[Source](https://arxiv.org/html/2611.35328)</small>|[2611.35328](https://arxiv.org/abs/2611.35328)|null|
+|**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|University of California, Berkeley<br>Harvard University <small>[Source](https://arxiv.org/html/2611.34884)</small>|[2611.34884](https://arxiv.org/abs/2611.34884)|**[link](https://finedex.github.io/)**|
+|**2026-11-25**|**Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain**|Tsinghua University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.34569)</small>|[2611.34569](https://arxiv.org/abs/2611.34569)|null|
+|**2026-11-25**|**AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing**|University of the Chinese Academy of Sciences<br>Institute of Computing Technology, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.34519)</small>|[2611.34519](https://arxiv.org/abs/2611.34519)|**[link](https://syuan8889.github.io/AGLR-project/)**|
+|**2026-11-25**|**HoloBrain-0.5 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.34449)</small>|[2611.34449](https://arxiv.org/abs/2611.34449)|**[link](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)**|
 |**2026-11-25**|**Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid**|Unconfirmed|[2611.33828](https://arxiv.org/abs/2611.33828)|**[link](https://uni963.github.io/pivot-walking/)**|
 |**2026-11-25**|**A general-purpose safe manipulator planning framework for diverse environments without retraining**|Nanyang Technological University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.33721)</small>|[2611.33721](https://arxiv.org/abs/2611.33721)|null|
 |**2026-11-24**|**An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining**|Loyola University Chicago <small>[Source](https://arxiv.org/html/2611.33407)</small>|[2611.33407](https://arxiv.org/abs/2611.33407)|null|
@@ -73,21 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots**|Unconfirmed|[2611.24279](https://arxiv.org/abs/2611.24279)|**[link](https://github.com/haraduka/qddmm)**|
 |**2026-11-18**|**SemPhys: Semantic-Physical Co-Learning for Humanoid Motion Generation via Differentiable World Models**|Zhejiang University<br>Westlake University <small>[Source](https://arxiv.org/html/2611.24074)</small>|[2611.24074](https://arxiv.org/abs/2611.24074)|null|
 |**2026-11-18**|**ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors**|Unconfirmed|[2611.23916](https://arxiv.org/abs/2611.23916)|null|
-|**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.22713)</small>|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
-|**2026-11-17**|**Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment**|GMO Internet Group<br>GMO Various Robotics Inc <small>[Source](https://arxiv.org/html/2611.22445)</small>|[2611.22445](https://arxiv.org/abs/2611.22445)|null|
-|**2026-11-17**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|University of Southern California<br>VinMotion <small>[Source](https://arxiv.org/html/2611.22275)</small>|[2611.22275](https://arxiv.org/abs/2611.22275)|**[link](https://heaveho-humanoid.github.io/)**|
-|**2026-11-17**|**ALERT: Extending Humanoid Motion Trackers with a General and Lightweight Human Avoidance Pipeline**|Institute of Automation, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.22258)</small>|[2611.22258](https://arxiv.org/abs/2611.22258)|null|
-|**2026-11-16**|**ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression**|University of Bristol<br>China University of Mining and Technology <small>[Source](https://arxiv.org/html/2611.20950)</small>|[2611.20950](https://arxiv.org/abs/2611.20950)|null|
-|**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|LS Wiiri Innovation Center <small>[Source](https://arxiv.org/html/2611.20888)</small>|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
-|**2026-11-16**|**QTOP: Scaling Humanoid Motion Tracking with Quantile Critics**|Qualcomm AI Research <small>[Source](https://arxiv.org/html/2611.20791)</small>|[2611.20791](https://arxiv.org/abs/2611.20791)|null|
-|**2026-11-16**|**SG-ODOM: Event-Driven Proprioceptive State Estimation with Stability-Gated Contact Updates for Legged Robots**|Università di Pisa<br>Seoul National University <small>[Source](https://arxiv.org/html/2611.20710)</small>|[2611.20710](https://arxiv.org/abs/2611.20710)|**[link](https://github.com/ori-drs/SG-ODOM)**|
-|**2026-11-16**|**XMimic and XSoma: Learning Humanoid Motion Tracking and Locomotion in Under a Minute**|Technical University of Darmstadt<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.20452)</small>|[2611.20452](https://arxiv.org/abs/2611.20452)|null|
-|**2026-11-15**|**MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams**|The University of Hong Kong<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.19998)</small>|[2611.19998](https://arxiv.org/abs/2611.19998)|null|
-|**2026-11-14**|**Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots**|Unconfirmed|[2611.19616](https://arxiv.org/abs/2611.19616)|null|
 
 </div>
 
-<p class="page-summary">共 992 篇 · 第 4 / 20 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 4 / 21 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -98,7 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 

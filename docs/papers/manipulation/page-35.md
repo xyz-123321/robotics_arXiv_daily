@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 35 / 87 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 35 / 87 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-20**|**RoboLineage: Agent-Native Data Lifecycle Governance Across Robot Policy Iterations**|Unconfirmed|[2606.22142](http://arxiv.org/abs/2606.22142)|null|
+|**2026-06-20**|**DeformX: A Versatile Co-Simulation Framework for Deformable Linear Objects**|Unconfirmed|[2606.22116](http://arxiv.org/abs/2606.22116)|**[link](https://deformx.github.io/)**|
+|**2026-06-20**|**How Should a Simulation-to-Reality Transfer Budget Be Spent?**|Unconfirmed|[2606.22062](http://arxiv.org/abs/2606.22062)|**[link](https://github.com/YTomar79/sim2real_budget)**|
+|**2026-06-20**|**Provably Efficient Policy-Reward Co-Pretraining for Adversarial Imitation Learning**|Unconfirmed|[2606.22056](http://arxiv.org/abs/2606.22056)|null|
+|**2026-06-20**|**RARM: Confidence-Gated Progress Reward Modeling for RL in Manipulation**|Unconfirmed|[2606.22027](http://arxiv.org/abs/2606.22027)|null|
+|**2026-06-20**|**CoRDE: Concept-Prior Routed Diffusion Experts for Structural Generalization in Robot Manipulation**|Unconfirmed|[2606.21935](http://arxiv.org/abs/2606.21935)|null|
+|**2026-06-19**|**Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models**|Unconfirmed|[2606.21672](http://arxiv.org/abs/2606.21672)|**[link](https://viccccciv.github.io/glam/)**|
+|**2026-06-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Unconfirmed|[2606.21600](http://arxiv.org/abs/2606.21600)|**[link](https://vqactflow.github.io/vqactflow/)**|
+|**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
+|**2026-06-19**|**UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling**|Unconfirmed|[2606.21501](http://arxiv.org/abs/2606.21501)|null|
+|**2026-06-19**|**Robot Self-Improvement via Human-Video Dynamics Models**|Unconfirmed|[2606.21406](http://arxiv.org/abs/2606.21406)|**[link](https://ethz-mrl.github.io/robot-self-improvement-website/)**|
+|**2026-06-19**|**VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models**|Unconfirmed|[2606.21386](http://arxiv.org/abs/2606.21386)|null|
+|**2026-06-19**|**Factor-Aware Mixture-of-Experts with Pretrained Encoder for Combinatorial Generalization**|Unconfirmed|[2606.21100](http://arxiv.org/abs/2606.21100)|null|
+|**2026-06-19**|**MV-WAM: Manifold-Aware World Action Model with Value Augmentation**|Unconfirmed|[2606.21088](http://arxiv.org/abs/2606.21088)|null|
+|**2026-06-18**|**MemoryWAM: Efficient World Action Modeling with Persistent Memory**|Unconfirmed|[2606.20562](http://arxiv.org/abs/2606.20562)|null|
+|**2026-06-18**|**Generating Robot Hands from Human Demonstrations**|Unconfirmed|[2606.20549](http://arxiv.org/abs/2606.20549)|null|
 |**2026-06-18**|**TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation**|Unconfirmed|[2606.20426](http://arxiv.org/abs/2606.20426)|null|
 |**2026-06-18**|**CoLI: A Reproducible Platform for Continuum Robot Learning via Monolithic 3D Printing and Isomorphic Teleoperation**|Unconfirmed|[2606.20389](http://arxiv.org/abs/2606.20389)|null|
 |**2026-06-18**|**Co-VLA: Coordination-Aware Structured Action Modeling for Dual-Arm Vision-Language-Action Systems**|Unconfirmed|[2606.20285](http://arxiv.org/abs/2606.20285)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-16**|**When Robots Sleep: Offline Skill Consolidation for Shared-Policy Robot Learning**|Unconfirmed|[2606.17493](http://arxiv.org/abs/2606.17493)|null|
 |**2026-06-16**|**WeaveLA: Event Driven Cross-Subtask Latent Memory Weaving for Repetitive Robot Manipulation**|Unconfirmed|[2606.17463](http://arxiv.org/abs/2606.17463)|null|
 |**2026-06-16**|**AnnotateAnything: Automatic Annotation of 3D Assets for Robot Manipulation**|Unconfirmed|[2606.17446](http://arxiv.org/abs/2606.17446)|null|
-|**2026-06-16**|**DexLink Hand: A Compact, Affordable, 16-DOF Linkage-Driven Hand with Human-Like Dexterity**|Unconfirmed|[2606.17418](http://arxiv.org/abs/2606.17418)|null|
-|**2026-06-16**|**EgoInfinity: A Web-Scale 4D Hand-Object Interaction Data Engine for Any-View Robot Retargeting and Video-to-Action Robot Learning**|Unconfirmed|[2606.17385](http://arxiv.org/abs/2606.17385)|**[link](https://huggingface.co/spaces/Rice-RobotPI-Lab/EgoInfinity)**|
-|**2026-06-15**|**Contrastive Action-Image Pre-training for Visuomotor Control**|Unconfirmed|[2606.17256](http://arxiv.org/abs/2606.17256)|null|
-|**2026-06-15**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|Unconfirmed|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
-|**2026-06-15**|**Geometric Action Model for Robot Policy Learning**|Unconfirmed|[2606.17046](http://arxiv.org/abs/2606.17046)|**[link](https://cvlab-kaist.github.io/Geometric-Action-Model/)**|
-|**2026-06-15**|**R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies**|Unconfirmed|[2606.17040](http://arxiv.org/abs/2606.17040)|**[link](https://r2rdreamer.github.io/)**|
-|**2026-06-16**|**Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation**|Unconfirmed|[2606.17030](http://arxiv.org/abs/2606.17030)|null|
-|**2026-06-16**|**Unified Motion-Action Modeling for Heterogeneous Robot Learning**|Unconfirmed|[2606.16917](http://arxiv.org/abs/2606.16917)|**[link](https://uma-manipulation.github.io/)**|
-|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|Unconfirmed|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
-|**2026-06-15**|**PATCH: Action-Chunk-Conditioned Latent Patch Innovation Monitoring for Robot Manipulation**|Unconfirmed|[2606.16690](http://arxiv.org/abs/2606.16690)|null|
-|**2026-06-15**|**APEX: Adaptive Policy Execution for Precise Manipulation**|Unconfirmed|[2606.16504](http://arxiv.org/abs/2606.16504)|null|
-|**2026-06-15**|**Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies**|Unconfirmed|[2606.16490](http://arxiv.org/abs/2606.16490)|null|
-|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|Unconfirmed|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
-|**2026-06-15**|**Training and Evaluating Diffusion Policies with Long Context Lengths**|Unconfirmed|[2606.16447](http://arxiv.org/abs/2606.16447)|null|
-|**2026-06-15**|**ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture**|Unconfirmed|[2606.16370](http://arxiv.org/abs/2606.16370)|null|
-|**2026-06-15**|**FlowMPC: Improving Flow Matching policies with World Models**|Unconfirmed|[2606.16286](http://arxiv.org/abs/2606.16286)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 35 / 87 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 35 / 87 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

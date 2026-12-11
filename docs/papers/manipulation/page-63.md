@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 63 / 87 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 63 / 87 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-14**|**Viper-F1: Fast and Fine-Grained Multimodal Understanding with Cross-Modal State-Space Modulation**|Unconfirmed|[2511.11177](http://arxiv.org/abs/2511.11177)|null|
+|**2025-11-14**|**Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids**|Unconfirmed|[2511.11077](http://arxiv.org/abs/2511.11077)|**[link](https://github.com/dualtransparency/Phys-Liquid-AAAI)**|
+|**2025-11-14**|**AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation**|Unconfirmed|[2511.11052](http://arxiv.org/abs/2511.11052)|null|
+|**2025-11-14**|**Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment**|Unconfirmed|[2511.10987](http://arxiv.org/abs/2511.10987)|null|
+|**2025-11-14**|**Collaborative Multi-Robot Non-Prehensile Manipulation via Flow-Matching Co-Generation**|Unconfirmed|[2511.10874](http://arxiv.org/abs/2511.10874)|null|
+|**2025-11-14**|**WetExplorer: Automating Wetland Greenhouse-Gas Surveys with an Autonomous Mobile Robot**|Unconfirmed|[2511.10864](http://arxiv.org/abs/2511.10864)|null|
+|**2025-11-13**|**SURFACEBENCH: Can Self-Evolving LLMs Find the Equations of 3D Scientific Surfaces?**|Unconfirmed|[2511.10833](http://arxiv.org/abs/2511.10833)|null|
+|**2025-11-13**|**Expert Consensus-based Video-Based Assessment Tool for Workflow Analysis in Minimally Invasive Colorectal Surgery: Development and Validation of ColoWorkflow**|Unconfirmed|[2511.10766](http://arxiv.org/abs/2511.10766)|null|
+|**2025-11-13**|**Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about Robustness and Attend to Task-Relevant Visual Cues**|Unconfirmed|[2511.10762](http://arxiv.org/abs/2511.10762)|null|
+|**2025-11-13**|**Robot Crash Course: Learning Soft and Stylized Falling**|Unconfirmed|[2511.10635](http://arxiv.org/abs/2511.10635)|null|
+|**2025-11-13**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded**|Unconfirmed|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-offcial/)**|
+|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
+|**2025-11-13**|**RoboBenchMart: Benchmarking Robots in Retail Environment**|Unconfirmed|[2511.10276](http://arxiv.org/abs/2511.10276)|null|
+|**2025-11-13**|**Learning a Thousand Tasks in a Day**|Unconfirmed|[2511.10110](http://arxiv.org/abs/2511.10110)|**[link](https://www.science.org/doi/10.1126/scirobotics.adv7594.)**|
+|**2025-11-13**|**Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning**|Unconfirmed|[2511.10087](http://arxiv.org/abs/2511.10087)|null|
+|**2025-11-13**|**Physics-informed Machine Learning for Static Friction Modeling in Robotic Manipulators Based on Kolmogorov-Arnold Networks**|Unconfirmed|[2511.10079](http://arxiv.org/abs/2511.10079)|null|
 |**2025-11-13**|**Efficient Verification and Falsification of ReLU Neural Barrier Certificates**|Unconfirmed|[2511.10015](http://arxiv.org/abs/2511.10015)|null|
 |**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
 |**2025-11-13**|**A Study on Enhancing the Generalization Ability of Visuomotor Policies via Data Augmentation**|Unconfirmed|[2511.09932](http://arxiv.org/abs/2511.09932)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-07**|**TAPOM: Task-Space Topology-Guided Motion Planning for Manipulating Elongated Object in Cluttered Environments**|Unconfirmed|[2511.05052](http://arxiv.org/abs/2511.05052)|null|
 |**2025-11-07**|**MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery**|Unconfirmed|[2511.05007](http://arxiv.org/abs/2511.05007)|null|
 |**2025-11-06**|**Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning**|Unconfirmed|[2511.04831](http://arxiv.org/abs/2511.04831)|**[link](https://github.com/isaac-sim/IsaacLab)**|
-|**2025-11-06**|**Unified Multimodal Diffusion Forcing for Forceful Manipulation**|Unconfirmed|[2511.04812](http://arxiv.org/abs/2511.04812)|**[link](https://unified-df.github.io)**|
-|**2025-11-06**|**ReGen: Generative Robot Simulation via Inverse Design**|Unconfirmed|[2511.04769](http://arxiv.org/abs/2511.04769)|null|
-|**2025-11-06**|**X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations**|Unconfirmed|[2511.04671](http://arxiv.org/abs/2511.04671)|null|
-|**2025-11-06**|**Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions**|Unconfirmed|[2511.04665](http://arxiv.org/abs/2511.04665)|**[link](https://real2sim-eval.github.io/)**|
-|**2025-11-06**|**ForeRobo: Unlocking Infinite Simulation Data for 3D Goal-driven Robotic Manipulation**|Unconfirmed|[2511.04381](http://arxiv.org/abs/2511.04381)|null|
-|**2025-11-06**|**GraSP-VLA: Graph-based Symbolic Action Representation for Long-Horizon Planning with VLA Policies**|Unconfirmed|[2511.04357](http://arxiv.org/abs/2511.04357)|null|
-|**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
-|**2025-11-05**|**Investigating Robot Control Policy Learning for Autonomous X-ray-guided Spine Procedures**|Unconfirmed|[2511.03882](http://arxiv.org/abs/2511.03882)|null|
-|**2025-11-05**|**Going Beyond Expert Performance via Deep Implicit Imitation Reinforcement Learning**|Unconfirmed|[2511.03616](http://arxiv.org/abs/2511.03616)|null|
-|**2025-11-05**|**Imitation Learning in the Deep Learning Era: A Novel Taxonomy and Recent Advances**|Unconfirmed|[2511.03565](http://arxiv.org/abs/2511.03565)|null|
-|**2025-11-05**|**Development of the Bioinspired Tendon-Driven DexHand 021 with Proprioceptive Compliance Control**|Unconfirmed|[2511.03481](http://arxiv.org/abs/2511.03481)|null|
-|**2025-11-05**|**Learning-based Cooperative Robotic Paper Wrapping: A Unified Control Policy with Residual Force Control**|Unconfirmed|[2511.03181](http://arxiv.org/abs/2511.03181)|null|
-|**2025-11-05**|**Learning Natural and Robust Hexapod Locomotion over Complex Terrains via Motion Priors based on Deep Reinforcement Learning**|Unconfirmed|[2511.03167](http://arxiv.org/abs/2511.03167)|null|
-|**2025-11-05**|**ISC-Perception: A Hybrid Computer Vision Dataset for Object Detection in Novel Steel Assembly**|Unconfirmed|[2511.03098](http://arxiv.org/abs/2511.03098)|null|
-|**2025-11-04**|**3D Cal: An Open-Source Software Library for Calibrating Tactile Sensors**|Unconfirmed|[2511.03078](http://arxiv.org/abs/2511.03078)|**[link](https://rohankotanu.github.io/3DCal/)**|
-|**2025-11-04**|**Audience Amplified: Virtual Audiences in Asynchronously Performed AR Theater**|Unconfirmed|[2511.02807](http://arxiv.org/abs/2511.02807)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 63 / 87 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 63 / 87 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>

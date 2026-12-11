@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**Thinking in Streams: Proactive Spatial Reasoning with Vision-Language Models**|Yonsei University <small>[Source](https://arxiv.org/html/2611.25865)</small>|[2611.25865](http://arxiv.org/abs/2611.25865)|null|
+|**2026-11-19**|**EgoWitness: Benchmarking Instance-Level Spatial Memory and Reasoning in Egocentric Video Streams**|Unconfirmed|[2611.25849](http://arxiv.org/abs/2611.25849)|**[link](https://github.com/egowitness/EgoWitness)**|
+|**2026-11-19**|**Rank2Replace: VLM-Ranked Slot Replacement for Out-of-Distribution Generalization**|National Taiwan University<br>National Tsing Hua University <small>[Source](https://arxiv.org/html/2611.25834)</small>|[2611.25834](http://arxiv.org/abs/2611.25834)|null|
+|**2026-11-19**|**DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding**|Shanghai Jiao Tong University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.25722)</small>|[2611.25722](https://arxiv.org/abs/2611.25722)|**[link](https://github.com/liujia99/DACA)**|
+|**2026-11-19**|**A $^2$ -VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery**|Unconfirmed|[2611.25656](https://arxiv.org/abs/2611.25656)|null|
+|**2026-11-19**|**Cognitive-Horizon Action Chunking: Memory-Guided Adaptive Reasoning for Embodied Navigation**|Unconfirmed|[2611.25587](https://arxiv.org/abs/2611.25587)|**[link](https://github.com/phare111/chac)**|
+|**2026-11-19**|**Efficient Multimodal Agents for Auditing 3D Worlds**|UC Santa Barbara<br>MIT <small>[Source](https://arxiv.org/html/2611.25543)</small>|[2611.25543](https://arxiv.org/abs/2611.25543)|null|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|University of the Chinese Academy of Sciences<br>Institute of Information Engineering <small>[Source](https://arxiv.org/html/2611.25469)</small>|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
+|**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Beihang University <small>[Source](https://arxiv.org/html/2611.25461)</small>|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
+|**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|Unconfirmed|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
+|**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
+|**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Beijing Institute of Technology<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.25436)</small>|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
+|**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
 |**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|George Mason University <small>[Source](https://arxiv.org/html/2611.25389)</small>|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
 |**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Beijing Normal University<br>Beijing Jiaotong University <small>[Source](https://arxiv.org/html/2611.25369)</small>|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
 |**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|University of Technology Sydney<br>Adelaide University <small>[Source](https://arxiv.org/html/2611.25297)</small>|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**AnachroBench: Evaluating Historical Consistency in Large Vision-Language Models**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.21292)</small>|[2611.21292](http://arxiv.org/abs/2611.21292)|null|
 |**2026-11-16**|**ThinkWAM: Rethinking Latent Futures for Action Refinement**|Xi&#x27;an Jiaotong University<br>Nankai University <small>[Source](https://arxiv.org/html/2611.21258)</small>|[2611.21258](https://arxiv.org/abs/2611.21258)|**[link](https://thinkwam-project.github.io/)**|
 |**2026-11-16**|**How to Explain your Unexplainable Video Anomaly Detector**|Eindhoven University of Technology <small>[Source](https://arxiv.org/html/2611.21131)</small>|[2611.21131](http://arxiv.org/abs/2611.21131)|null|
-|**2026-11-16**|**CivilBench: Benchmarking Vision-Language Models for Multimodal Information Integration in Civil Engineering**|Unconfirmed|[2611.21105](http://arxiv.org/abs/2611.21105)|null|
-|**2026-11-16**|**Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization**|LIGHTSPEED<br>HKUST(GZ) <small>[Source](https://arxiv.org/html/2611.21094)</small>|[2611.21094](http://arxiv.org/abs/2611.21094)|null|
-|**2026-11-16**|**MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding**|Pheng-Ann Heng The Chinese University of Hong Kong<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.20992)</small>|[2611.20992](http://arxiv.org/abs/2611.20992)|null|
-|**2026-11-16**|**VASR: Vector-Aware Assembly Planning with Equivalent Structures and Repair-Cost Feedback**|Unconfirmed|[2611.20984](http://arxiv.org/abs/2611.20984)|null|
-|**2026-11-16**|**From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.20956)</small>|[2611.20956](https://arxiv.org/abs/2611.20956)|null|
-|**2026-11-16**|**ReAccess: Look Once, Stay Focused with Efficient Test Time Memory**|KAIST<br>Tianjin University <small>[Source](https://arxiv.org/html/2611.20936)</small>|[2611.20936](http://arxiv.org/abs/2611.20936)|**[link](https://ryu1ion.github.io/reaccess/)**|
-|**2026-11-16**|**SciWorldBench: Do Video World Models Really Understand Scientific Experiments?**|Peking University <small>[Source](https://arxiv.org/html/2611.20899)</small>|[2611.20899](http://arxiv.org/abs/2611.20899)|null|
-|**2026-11-16**|**Vision-Language Model-Based Phase-OTDR Event Classification**|Isparta University of Applied Sciences<br>Izmir Institute of Technology <small>[Source](https://arxiv.org/html/2611.20841)</small>|[2611.20841](http://arxiv.org/abs/2611.20841)|**[link](https://github.com/miralab-ai/vlm-phase-otdr)**|
-|**2026-11-16**|**ForeSay: Tell the Future in Words, Branch the Details in Noise for Precipitation Nowcasting**|Yibin University<br>Chengdu Textile College <small>[Source](https://arxiv.org/html/2611.20815)</small>|[2611.20815](http://arxiv.org/abs/2611.20815)|null|
-|**2026-11-16**|**PhaseCLIP: Phase-Aware Frequency-Domain Adaptation of Vision-Language Models for Few-Shot Remote-Sensing Classification**|Izmir Institute of Technology<br>Isparta University of Applied Sciences <small>[Source](https://arxiv.org/html/2611.20787)</small>|[2611.20787](http://arxiv.org/abs/2611.20787)|**[link](https://github.com/miralab-ai/PhaseCLIP)**|
-|**2026-11-16**|**EEGProbe: Do Vision-Language Models Really Understand EEG? A Benchmark for Signal-Grounded EEG Signals Evaluation**|Kyushu University<br>Sichuan University of Science and Engineering <small>[Source](https://arxiv.org/html/2611.20779)</small>|[2611.20779](http://arxiv.org/abs/2611.20779)|null|
-|**2026-11-16**|**UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization**|Unconfirmed|[2611.20767](https://arxiv.org/abs/2611.20767)|null|
-|**2026-11-16**|**ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers**|Unconfirmed|[2611.20719](https://arxiv.org/abs/2611.20719)|null|
-|**2026-11-16**|**VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling**|Unconfirmed|[2611.20507](https://arxiv.org/abs/2611.20507)|**[link](https://github.com/MengfeiD/VoxSAOR)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 7 / 131 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

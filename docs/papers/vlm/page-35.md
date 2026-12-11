@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-28**|**Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering**|Unconfirmed|[2607.25479](http://arxiv.org/abs/2607.25479)|null|
+|**2026-07-28**|**Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based on Multimodal Expert-Guided Assessment**|Unconfirmed|[2607.25393](http://arxiv.org/abs/2607.25393)|**[link](https://github.com/SikangSHU/DMCoStain)**|
+|**2026-07-27**|**IMPRINT: Image-Conditioned Query Enrichment for Long-Tail Object Goal Navigation**|Unconfirmed|[2607.25106](http://arxiv.org/abs/2607.25106)|**[link](https://github.com/JelinR/IMPRINT)**|
+|**2026-07-27**|**Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model**|Unconfirmed|[2607.24904](http://arxiv.org/abs/2607.24904)|**[link](https://microsoft.github.io/Mage)**|
+|**2026-07-27**|**Harm is not Universal: Community-Specific Toxicity Detection is Urgently Needed**|Unconfirmed|[2607.24898](http://arxiv.org/abs/2607.24898)|null|
+|**2026-07-27**|**KANEx: Translating Kolmogorov-Arnold Networks' Interpretability to Medical Explainability**|Unconfirmed|[2607.24730](http://arxiv.org/abs/2607.24730)|null|
+|**2026-07-27**|**ERUnderstand: Evaluating Vision-Language Models on Structured ER Diagrams**|Unconfirmed|[2607.24707](http://arxiv.org/abs/2607.24707)|**[link](https://github.com/salinaria/ERUnderstand)**|
+|**2026-07-27**|**Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels**|Unconfirmed|[2607.24651](http://arxiv.org/abs/2607.24651)|**[link](https://github.com/Ryenhails/quote-and-retrieve)**|
+|**2026-07-27**|**Test-Time Adaptation via Dual Distillation for Videos Under Severe Distribution Shifts**|Unconfirmed|[2607.24611](http://arxiv.org/abs/2607.24611)|null|
+|**2026-07-27**|**CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding**|Unconfirmed|[2607.24582](http://arxiv.org/abs/2607.24582)|null|
+|**2026-07-27**|**DeCoRAG: Cognitive Decoupling and Semantic-Aware Cropping for Complex Document Understanding**|Unconfirmed|[2607.24554](http://arxiv.org/abs/2607.24554)|null|
+|**2026-07-27**|**DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes**|Unconfirmed|[2607.24516](http://arxiv.org/abs/2607.24516)|null|
+|**2026-07-27**|**Bigger or Cheaper? Scale and Quantization Effects on Uncertainty Signals in Vision-Language Models Under Image Degradation**|Unconfirmed|[2607.24440](http://arxiv.org/abs/2607.24440)|**[link](https://github.com/Asif-Ferdous/vlm-scale-quant)**|
+|**2026-07-27**|**MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning**|Unconfirmed|[2607.24424](http://arxiv.org/abs/2607.24424)|null|
 |**2026-07-27**|**Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization**|Unconfirmed|[2607.24354](http://arxiv.org/abs/2607.24354)|null|
 |**2026-07-27**|**Reasoning to Regulate: Chain-of-Thought for Traffic Rule Understanding**|Unconfirmed|[2607.24199](http://arxiv.org/abs/2607.24199)|null|
 |**2026-07-27**|**When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents**|Unconfirmed|[2607.24077](http://arxiv.org/abs/2607.24077)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-22**|**Learning to Detect UI Principle Violations via Reinforcement Learning**|Unconfirmed|[2607.20690](http://arxiv.org/abs/2607.20690)|null|
 |**2026-07-22**|**Test-Time Training for Modality Order Consistency in Vision-Language Models**|Unconfirmed|[2607.20351](http://arxiv.org/abs/2607.20351)|null|
 |**2026-07-22**|**SeededGrasp: Language-Guided Grasping in Complex Scenes with Multiple Embodiments**|Unconfirmed|[2607.20207](http://arxiv.org/abs/2607.20207)|null|
-|**2026-07-22**|**ENTRAP-VL: A Taxonomic Probe for Dual Contextual Entrainment in Vision-Language Models**|Unconfirmed|[2607.20092](http://arxiv.org/abs/2607.20092)|null|
-|**2026-07-22**|**LAVIFT: Latent-Action-Guided Vision Fine-Tuning for Surgical Interaction Recognition**|Unconfirmed|[2607.19889](http://arxiv.org/abs/2607.19889)|null|
-|**2026-07-22**|**SOPD-SocialNav: Selective On-Policy Distillation for Vision-Language Social Navigation**|Unconfirmed|[2607.19850](http://arxiv.org/abs/2607.19850)|null|
-|**2026-07-22**|**Using Hierarchical Controlled Vocabularies to Understand CLIP Retrieval Failures in Historical Photo Collections**|Unconfirmed|[2607.19836](http://arxiv.org/abs/2607.19836)|null|
-|**2026-07-22**|**Trace: A Taxonomy-Guided Environment for Multidomain Visual Reasoning**|Unconfirmed|[2607.19790](http://arxiv.org/abs/2607.19790)|null|
-|**2026-07-22**|**GhostPrompt: Cross-Image Adversarial Prompt for Vision-Language Models**|Unconfirmed|[2607.19683](http://arxiv.org/abs/2607.19683)|**[link](https://github.com/Ye-ze-yu/GhostPrompt)**|
-|**2026-07-21**|**ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning**|Unconfirmed|[2607.19547](http://arxiv.org/abs/2607.19547)|null|
-|**2026-07-21**|**BLUE: Semantics-Preserving Video Compression for Efficient Vision-Language Surveillance Analytics**|Unconfirmed|[2607.19515](http://arxiv.org/abs/2607.19515)|null|
-|**2026-07-21**|**Detect Early, Escalate Rarely: Anytime Detection of AI-Generated Video from the Compressed Bitstream**|Unconfirmed|[2607.19476](http://arxiv.org/abs/2607.19476)|**[link](https://github.com/KurbanIntelligenceLab/streamdet)**|
-|**2026-07-21**|**No Training, Better Flights: Test-Time Scaled VLMs for UAV Navigation**|Unconfirmed|[2607.19288](http://arxiv.org/abs/2607.19288)|null|
-|**2026-07-21**|**PathAgentBench: Benchmarking Evidence-Seeking Vision-Language Models on Whole-Slide Pathology Image**|Unconfirmed|[2607.19261](http://arxiv.org/abs/2607.19261)|null|
-|**2026-07-21**|**One Model, Many Graphs: Learning over Attributed Graphs across Heterogeneous Modalities with Vision-Language Models**|Unconfirmed|[2607.19128](http://arxiv.org/abs/2607.19128)|**[link](https://github.com/Jo-eyang/OMG-VLM)**|
-|**2026-07-21**|**Context-structured Video Anomaly Detection with Large Vision-Language Models**|Unconfirmed|[2607.19077](http://arxiv.org/abs/2607.19077)|null|
-|**2026-07-21**|**Mitigating Modality and Language-Style Gaps for Zero-Shot Video Moment Retrieval**|Unconfirmed|[2607.19027](http://arxiv.org/abs/2607.19027)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 35 / 131 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 538 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 8 / 12 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -26,7 +26,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">8</span>
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
-<a href="./page-11.html">11</a>
+<span class="page-gap">…</span>
+<a href="./page-12.html">12</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +35,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-17**|**Autonomous Track Racing with a Commercially Available Humanoid: System Design and Real-World Deployment**|GMO Internet Group<br>GMO Various Robotics Inc <small>[Source](https://arxiv.org/html/2611.22445)</small>|[2611.22445](https://arxiv.org/abs/2611.22445)|null|
+|**2026-11-17**|**Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration**|University of Southern California<br>VinMotion <small>[Source](https://arxiv.org/html/2611.22275)</small>|[2611.22275](https://arxiv.org/abs/2611.22275)|**[link](https://heaveho-humanoid.github.io/)**|
+|**2026-11-17**|**From Temperature-Limited to Battery-Limited Legged Locomotion**|Unconfirmed|[2611.22231](https://arxiv.org/abs/2611.22231)|null|
+|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.21908)</small>|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
+|**2026-11-16**|**Language Models Can Rewrite Their Own Weights**|Unconfirmed|[2611.21885](https://arxiv.org/abs/2611.21885)|null|
+|**2026-11-16**|**Federated TD Learning in Heterogeneous Environments with Average Rewards: A Two-timescale Approach with Polyak-Ruppert Averaging**|Unconfirmed|[2611.21370](https://arxiv.org/abs/2611.21370)|null|
+|**2026-11-16**|**WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning**|and Peng Yin City University of Hong Kong<br>CyberOrigin <small>[Source](https://arxiv.org/html/2611.21143)</small>|[2611.21143](https://arxiv.org/abs/2611.21143)|null|
+|**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|LS Wiiri Innovation Center <small>[Source](https://arxiv.org/html/2611.20888)</small>|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
+|**2026-11-16**|**QTOP: Scaling Humanoid Motion Tracking with Quantile Critics**|Qualcomm AI Research <small>[Source](https://arxiv.org/html/2611.20791)</small>|[2611.20791](https://arxiv.org/abs/2611.20791)|null|
+|**2026-11-16**|**Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models**|Imperial College London <small>[Source](https://arxiv.org/html/2611.20460)</small>|[2611.20460](https://arxiv.org/abs/2611.20460)|null|
+|**2026-11-16**|**Fuzzy Explainable Continual Hierarchical Reinforcement Learning for Robotic Navigation**|Unconfirmed|[2611.20427](https://arxiv.org/abs/2611.20427)|null|
+|**2026-11-15**|**DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping**|HKUST(GZ)<br>BrainCo <small>[Source](https://arxiv.org/html/2611.20273)</small>|[2611.20273](https://arxiv.org/abs/2611.20273)|null|
+|**2026-11-15**|**Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics**|University of Freiburg <small>[Source](https://arxiv.org/html/2611.20137)</small>|[2611.20137](https://arxiv.org/abs/2611.20137)|null|
+|**2026-11-15**|**Prompt Re-Specification and Target-Mask Availability in Mask-Conditioned Visual Reinforcement Learning for Moving-Platform Landing**|Unconfirmed|[2611.20075](https://arxiv.org/abs/2611.20075)|null|
+|**2026-11-15**|**Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning**|Shenzhen Technology University<br>Shenzhen University <small>[Source](https://arxiv.org/html/2611.19825)</small>|[2611.19825](https://arxiv.org/abs/2611.19825)|**[link](https://github.com/FibonacciRabbit/FP2)**|
+|**2026-11-14**|**Toward Planning Representations That Separate Task Structure from Visual Content**|University of Washington <small>[Source](https://arxiv.org/html/2611.19621)</small>|[2611.19621](https://arxiv.org/abs/2611.19621)|null|
+|**2026-11-14**|**Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots**|Unconfirmed|[2611.19616](https://arxiv.org/abs/2611.19616)|null|
 |**2026-11-14**|**MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation**|Chongqing University <small>[Source](https://arxiv.org/html/2611.19324)</small>|[2611.19324](https://arxiv.org/abs/2611.19324)|null|
 |**2026-11-14**|**Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer**|Unconfirmed|[2611.19318](https://arxiv.org/abs/2611.19318)|null|
 |**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|University of Notre Dame <small>[Source](https://arxiv.org/html/2611.19196)</small>|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
@@ -63,31 +81,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-11**|**FOE-Dreamer: Deployment-Efficient Learning of Cyber Defense Policies in Operational Networks**|Unconfirmed|[2611.14880](https://arxiv.org/abs/2611.14880)|null|
 |**2026-11-10**|**A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents**|Unconfirmed|[2611.14256](https://arxiv.org/abs/2611.14256)|null|
 |**2026-11-10**|**Koopman Model-Based Reinforcement Learning**|Unconfirmed|[2611.14186](https://arxiv.org/abs/2611.14186)|null|
-|**2026-11-10**|**Model-Free Runtime Measurement of Task-Relevant Information**|Unconfirmed|[2611.14111](https://arxiv.org/abs/2611.14111)|null|
+|**2026-11-10**|**Model-Free Runtime Measurement of Task-Relevant Information**|Cranfield University <small>[Source](https://arxiv.org/html/2611.14111)</small>|[2611.14111](https://arxiv.org/abs/2611.14111)|null|
 |**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
-|**2026-11-10**|**DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments**|Unconfirmed|[2611.13499](https://arxiv.org/abs/2611.13499)|null|
-|**2026-11-10**|**ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control**|Unconfirmed|[2611.13482](https://arxiv.org/abs/2611.13482)|null|
-|**2026-11-09**|**Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation**|Unconfirmed|[2611.13382](https://arxiv.org/abs/2611.13382)|null|
-|**2026-11-09**|**Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics**|Unconfirmed|[2611.13161](https://arxiv.org/abs/2611.13161)|null|
-|**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
-|**2026-11-09**|**DreamLander: A 6-DOF World Model based Reinforcement Learning Planetary Lander**|Unconfirmed|[2611.12824](https://arxiv.org/abs/2611.12824)|null|
-|**2026-11-09**|**Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation**|Unconfirmed|[2611.12818](https://arxiv.org/abs/2611.12818)|null|
-|**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|Unconfirmed|[2611.12676](https://arxiv.org/abs/2611.12676)|null|
-|**2026-11-09**|**Simulation-aided Reinforcement Learning with Control Variates**|Unconfirmed|[2611.12643](https://arxiv.org/abs/2611.12643)|**[link](https://github.com/OmerHemo/Simulation-Aided-Reinforcement-Learning-with-Control-Variates)**|
-|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
-|**2026-11-09**|**RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies**|Unconfirmed|[2611.12251](https://arxiv.org/abs/2611.12251)|null|
-|**2026-11-09**|**Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs**|Unconfirmed|[2611.12205](https://arxiv.org/abs/2611.12205)|null|
-|**2026-11-09**|**SPARK: Simple Post-training for Adapting pRetrained Knowledge to Robot Control**|Unconfirmed|[2611.12102](https://arxiv.org/abs/2611.12102)|null|
-|**2026-11-09**|**OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation**|Unconfirmed|[2611.11996](https://arxiv.org/abs/2611.11996)|null|
-|**2026-11-09**|**An Evaluation of Tabular Foundation Models as Training-Free World Models**|Unconfirmed|[2611.11921](https://arxiv.org/abs/2611.11921)|null|
-|**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Unconfirmed|[2611.11868](https://arxiv.org/abs/2611.11868)|null|
-|**2026-11-09**|**Accelerated Reinforcement Learning for Soft Robotics: Hours Instead of Years**|Unconfirmed|[2611.11718](https://arxiv.org/abs/2611.11718)|null|
-|**2026-11-09**|**Data-Driven Precision Control of Soft Helicoid Robots**|Unconfirmed|[2611.11709](https://arxiv.org/abs/2611.11709)|null|
-|**2026-11-08**|**Qubit-to-Motion: Traceable Action Provenance in Hybrid QRL for Robotic Bin-Packing Sequencing**|Unconfirmed|[2611.11580](https://arxiv.org/abs/2611.11580)|null|
+|**2026-11-10**|**DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments**|Carnegie Mellon University<br>PA <small>[Source](https://arxiv.org/html/2611.13499)</small>|[2611.13499](https://arxiv.org/abs/2611.13499)|null|
+|**2026-11-10**|**ExRL: Sample-Efficient Online Adaptation of Long-Chunk Policies via Execution Length Control**|UESTC<br>Tongji University <small>[Source](https://arxiv.org/html/2611.13482)</small>|[2611.13482](https://arxiv.org/abs/2611.13482)|null|
 
 </div>
 
-<p class="page-summary">共 538 篇 · 第 8 / 11 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 8 / 12 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -98,7 +99,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">8</span>
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
-<a href="./page-11.html">11</a>
+<span class="page-gap">…</span>
+<a href="./page-12.html">12</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 55 / 87 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 55 / 87 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-13**|**Learning from Demonstrations via Capability-Aware Goal Sampling**|Unconfirmed|[2601.08731](http://arxiv.org/abs/2601.08731)|null|
+|**2026-01-13**|**VLingNav: Embodied Navigation with Adaptive Reasoning and Visual-Assisted Linguistic Memory**|Unconfirmed|[2601.08665](http://arxiv.org/abs/2601.08665)|**[link](https://wsakobe.github.io/VLingNav-web/)**|
+|**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|Unconfirmed|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
+|**2026-01-12**|**Video Generation Models in Robotics -- Applications, Research Challenges, Future Directions**|Unconfirmed|[2601.07823](http://arxiv.org/abs/2601.07823)|**[link](https://github.com/irom-princeton/awesome-robotics-video-world-model-papers)**|
+|**2026-01-12**|**LOONG: Online Time-Optimal Autonomous Flight for MAVs in Cluttered Environments**|Unconfirmed|[2601.07434](http://arxiv.org/abs/2601.07434)|null|
+|**2026-01-12**|**LRAS: Advanced Legal Reasoning with Agentic Search**|Unconfirmed|[2601.07296](http://arxiv.org/abs/2601.07296)|null|
+|**2026-01-11**|**PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation**|Unconfirmed|[2601.07060](http://arxiv.org/abs/2601.07060)|null|
+|**2026-01-13**|**On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning**|Unconfirmed|[2601.06748](http://arxiv.org/abs/2601.06748)|null|
+|**2026-01-13**|**Robotic Tele-Operation for Upper Aerodigestive Tract Microsurgery: System Design and Validation**|Unconfirmed|[2601.06617](http://arxiv.org/abs/2601.06617)|null|
+|**2026-01-10**|**CulinaryCut-VLAP: A Vision-Language-Action-Physics Framework for Food Cutting via a Force-Aware Material Point Method**|Unconfirmed|[2601.06451](http://arxiv.org/abs/2601.06451)|null|
+|**2026-01-09**|**Intelligent Singularity Avoidance in UR10 Robotic Arm Path Planning Using Hybrid Fuzzy Logic and Reinforcement Learning**|Unconfirmed|[2601.05836](http://arxiv.org/abs/2601.05836)|null|
+|**2026-01-09**|**SceneFoundry: Generating Interactive Infinite 3D Worlds**|Unconfirmed|[2601.05810](http://arxiv.org/abs/2601.05810)|null|
+|**2026-01-09**|**EvoQRE: Modeling Bounded Rationality in Safety-Critical Traffic Simulation via Evolutionary Quantal Response Equilibrium**|Unconfirmed|[2601.05653](http://arxiv.org/abs/2601.05653)|null|
+|**2026-01-09**|**TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds**|Unconfirmed|[2601.05499](http://arxiv.org/abs/2601.05499)|null|
+|**2026-01-09**|**Assembling Solar Panels by Dual Robot Arms Towards Full Autonomous Lunar Base Construction**|Unconfirmed|[2601.05491](http://arxiv.org/abs/2601.05491)|null|
+|**2026-01-08**|**Imitation Learning for Combinatorial Optimisation under Uncertainty**|Unconfirmed|[2601.05383](http://arxiv.org/abs/2601.05383)|null|
 |**2026-01-08**|**Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models**|Unconfirmed|[2601.05336](http://arxiv.org/abs/2601.05336)|null|
 |**2026-01-08**|**LaST $_{0}$ : Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model**|Unconfirmed|[2601.05248](http://arxiv.org/abs/2601.05248)|**[link](https://vla-last0.github.io/)**|
 |**2026-01-08**|**RoboVIP: Multi-View Video Generation with Visual Identity Prompting Augments Robot Manipulation**|Unconfirmed|[2601.05241](http://arxiv.org/abs/2601.05241)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-01**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|Unconfirmed|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
 |**2025-12-29**|**Robo-Dopamine: General Process Reward Modeling for High-Precision Robotic Manipulation**|Unconfirmed|[2512.23703](http://arxiv.org/abs/2512.23703)|null|
 |**2025-12-29**|**Interactive Robot Programming for Surface Finishing via Task-Centric Mixed Reality Interfaces**|Unconfirmed|[2512.23616](http://arxiv.org/abs/2512.23616)|null|
-|**2025-12-29**|**Act2Goal: From World Model To General Goal-conditioned Policy**|Unconfirmed|[2512.23541](http://arxiv.org/abs/2512.23541)|null|
-|**2025-12-29**|**Robust Deep Learning Control with Guaranteed Performance for Safe and Reliable Robotization in Heavy-Duty Machinery**|Unconfirmed|[2512.23505](http://arxiv.org/abs/2512.23505)|null|
-|**2025-12-29**|**Explainable Neural Inverse Kinematics for Obstacle-Aware Robotic Manipulation: A Comparative Analysis of IKNet Variants**|Unconfirmed|[2512.23312](http://arxiv.org/abs/2512.23312)|null|
-|**2025-12-30**|**SurgWorld: Learning Surgical Robot Policies from Videos via World Modeling**|Unconfirmed|[2512.23162](http://arxiv.org/abs/2512.23162)|null|
-|**2025-12-28**|**A Note on Hybrid Online Reinforcement and Imitation Learning for LLMs: Formulations and Algorithms**|Unconfirmed|[2512.23097](http://arxiv.org/abs/2512.23097)|null|
-|**2025-12-28**|**Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives**|Unconfirmed|[2512.22983](http://arxiv.org/abs/2512.22983)|null|
-|**2025-12-28**|**ByteLoom: Weaving Geometry-Consistent Human-Object Interactions through Progressive Curriculum Learning**|Unconfirmed|[2512.22854](http://arxiv.org/abs/2512.22854)|null|
-|**2025-12-28**|**TEACH: Temporal Variance-Driven Curriculum for Reinforcement Learning**|Unconfirmed|[2512.22824](http://arxiv.org/abs/2512.22824)|null|
-|**2025-12-27**|**ParaMaP: Parallel Mapping and Collision-free Motion Planning for Reactive Robot Manipulation**|Unconfirmed|[2512.22575](http://arxiv.org/abs/2512.22575)|null|
-|**2025-12-27**|**Clutter-Resistant Vision-Language-Action Models through Object-Centric and Geometry Grounding**|Unconfirmed|[2512.22519](http://arxiv.org/abs/2512.22519)|**[link](https://uark-aicv.github.io/OBEYED_VLA)**|
-|**2025-12-26**|**StereoVLA: Enhancing Vision-Language-Action Models with Stereo Vision**|Unconfirmed|[2512.21970](http://arxiv.org/abs/2512.21970)|null|
-|**2025-12-26**|**Flexible Multitask Learning with Factorized Diffusion Policy**|Unconfirmed|[2512.21898](http://arxiv.org/abs/2512.21898)|null|
-|**2025-12-26**|**Optimal Trajectory Planning for Orbital Robot Rendezvous and Docking**|Unconfirmed|[2512.21882](http://arxiv.org/abs/2512.21882)|null|
-|**2025-12-25**|**Videos are Sample-Efficient Supervisions: Behavior Cloning from Videos via Latent Representations**|Unconfirmed|[2512.21586](http://arxiv.org/abs/2512.21586)|null|
-|**2025-12-26**|**RoboCade: Gamifying Robot Data Collection**|Unconfirmed|[2512.21235](http://arxiv.org/abs/2512.21235)|null|
-|**2025-12-24**|**Language-Guided Grasp Detection with Coarse-to-Fine Learning for Robotic Manipulation**|Unconfirmed|[2512.21065](http://arxiv.org/abs/2512.21065)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 55 / 87 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 55 / 87 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

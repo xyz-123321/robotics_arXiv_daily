@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 38 / 131 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 38 / 131 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-13**|**DeepBias: Adaptive In-depth Probing of Social Biases in LVLMs**|Unconfirmed|[2607.11228](http://arxiv.org/abs/2607.11228)|null|
+|**2026-07-13**|**DynEval: Holistic Evaluations of T2I Generative Models in the Wild**|Unconfirmed|[2607.11199](http://arxiv.org/abs/2607.11199)|**[link](https://vcl-iisc.github.io/dyneval/)**|
+|**2026-07-13**|**The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy**|Unconfirmed|[2607.11175](http://arxiv.org/abs/2607.11175)|**[link](https://github.com/zhcz328/Awesome-Medical-Agents)**|
+|**2026-07-13**|**When Depth Is Better Told Than Shown: Depth-Ordinal Prompting for Vision-Language Spatial Reasoning**|Unconfirmed|[2607.11173](http://arxiv.org/abs/2607.11173)|null|
+|**2026-07-13**|**RetroHolmes: When Semantic Plausibility Fails Retrospective Physical Process Reasoning**|Unconfirmed|[2607.11044](http://arxiv.org/abs/2607.11044)|null|
+|**2026-07-13**|**Think When It Matters: Conditional VLM Reasoning for Social Navigation with RL Policies**|Unconfirmed|[2607.10991](http://arxiv.org/abs/2607.10991)|null|
+|**2026-07-13**|**TreeSoc: Tree-Structured Dynamic Reasoning and Tool Synergy for Soccer Video Understanding**|Unconfirmed|[2607.10990](http://arxiv.org/abs/2607.10990)|**[link](https://github.com/thanhnhan29/TreeSoc)**|
+|**2026-07-13**|**MED-DSLC: Multi-Expert-Domain Classification via Domain Supervision and Logit Calibration**|Unconfirmed|[2607.10985](http://arxiv.org/abs/2607.10985)|**[link](https://github.com/Leonard-Zeng/MED-DSLC)**|
+|**2026-07-12**|**3D-DefectBench: A Controlled Factorial Study of Vision-Language Model Evaluation Pipelines for Fine-Grained 3D Generation Defects**|Unconfirmed|[2607.10826](http://arxiv.org/abs/2607.10826)|null|
+|**2026-07-12**|**Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos**|Unconfirmed|[2607.10797](http://arxiv.org/abs/2607.10797)|null|
+|**2026-07-12**|**Mixture of Cognitive Experts in Large Vision-Language Models**|Unconfirmed|[2607.10796](http://arxiv.org/abs/2607.10796)|null|
+|**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
+|**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
+|**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
 |**2026-07-12**|**Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models**|Unconfirmed|[2607.10640](http://arxiv.org/abs/2607.10640)|**[link](https://github.com/Lzy-dot/SpecFlow)**|
 |**2026-07-10**|**Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models**|Unconfirmed|[2607.09654](http://arxiv.org/abs/2607.09654)|null|
 |**2026-07-10**|**TCLA: Training-Free Class-wise Logit Adaptation for Medical Vision-Language Models**|Unconfirmed|[2607.09562](http://arxiv.org/abs/2607.09562)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-08**|**Evaluation of Multilingual Ability to Use Spatial Deictic Expressions in Vision-Language Models**|Unconfirmed|[2607.07251](http://arxiv.org/abs/2607.07251)|null|
 |**2026-07-08**|**Does AI Understand Imaging? A Systematic Benchmark of Agentic AI for Computational Imaging Tasks**|Unconfirmed|[2607.07189](http://arxiv.org/abs/2607.07189)|**[link](https://cirp-lab.github.io/imagingbench)**|
 |**2026-07-08**|**Comparative Study of Domain-adapted VLMs for General Document Visual Question Answering**|Unconfirmed|[2607.07179](http://arxiv.org/abs/2607.07179)|null|
-|**2026-07-08**|**AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning**|Unconfirmed|[2607.07033](http://arxiv.org/abs/2607.07033)|**[link](https://github.com/MULTI-cau/AnchorPrune)**|
-|**2026-07-07**|**Bridging Physical Reasoning and Task Generalization via Visual Action Outcome Reasoning Alignment**|Unconfirmed|[2607.06522](http://arxiv.org/abs/2607.06522)|null|
-|**2026-07-07**|**AirflowAttack: Thermal-Airflow Adversarial Perturbations against Infrared Remote-Sensing Vision-Language Models**|Unconfirmed|[2607.06485](http://arxiv.org/abs/2607.06485)|null|
-|**2026-07-07**|**A VLM-Enhanced Framework for Comprehensive Traffic Sign Condition Assessment Integrating Daytime Visual Performance and Nighttime Retroreflectivity Evaluation**|Unconfirmed|[2607.06478](http://arxiv.org/abs/2607.06478)|null|
-|**2026-07-07**|**Analysis-by-Proxy: Localization Signals in VLMs Operating as Condition Encoders**|Unconfirmed|[2607.06445](http://arxiv.org/abs/2607.06445)|null|
-|**2026-07-07**|**What Images Cannot Say: Language-Guided Olfactory Representation Learning**|Unconfirmed|[2607.06402](http://arxiv.org/abs/2607.06402)|**[link](https://www.lix.polytechnique.fr/vista/projects/2026_scent_tsonis/)**|
-|**2026-07-07**|**VaseMuseum: Digital Intelligent Museum for Ancient Greek Pottery**|Unconfirmed|[2607.06374](http://arxiv.org/abs/2607.06374)|**[link](https://github.com/AIGeeksGroup/VaseMuseum.)**|
-|**2026-07-07**|**TMF-RSE: Tri-Modal Fusion with Regional Semantics and Evidential Uncertainty for Lung Severity Scoring**|Unconfirmed|[2607.06356](http://arxiv.org/abs/2607.06356)|null|
-|**2026-07-07**|**UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation**|Unconfirmed|[2607.06306](http://arxiv.org/abs/2607.06306)|null|
-|**2026-07-07**|**Exploring Image-Text Alignment for Radio Galaxy Morphologies**|Unconfirmed|[2607.06305](http://arxiv.org/abs/2607.06305)|null|
-|**2026-07-07**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Unconfirmed|[2607.06256](http://arxiv.org/abs/2607.06256)|null|
-|**2026-07-07**|**VendorBench-100: A Unified Cross-Paradigm Benchmark for Deepfake Image Detection**|Unconfirmed|[2607.06254](http://arxiv.org/abs/2607.06254)|**[link](https://github.com/sharayu-20/vendorbench-100)**|
-|**2026-07-07**|**Pluralis v0.1: Towards a Multicultural, Multimodal, Multilingual Benchmark for AI Risk and Reliability**|Unconfirmed|[2607.06196](http://arxiv.org/abs/2607.06196)|null|
-|**2026-07-07**|**Calf-Integrated Arms for Bimanual Quadruped Loco-Manipulation**|Unconfirmed|[2607.06186](http://arxiv.org/abs/2607.06186)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 38 / 131 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 38 / 131 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

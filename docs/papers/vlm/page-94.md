@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-04**|**Dynamic Routing Between Experts: A Data-Efficient Approach to Continual Learning in Vision-Language Models**|Unconfirmed|[2511.01831](http://arxiv.org/abs/2511.01831)|null|
+|**2025-11-03**|**SciTextures: Collecting and Connecting Visual Patterns, Models, and Code Across Science and Art**|Unconfirmed|[2511.01817](http://arxiv.org/abs/2511.01817)|null|
+|**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|Unconfirmed|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
+|**2025-11-03**|**3EED: Ground Everything Everywhere in 3D**|Unconfirmed|[2511.01755](http://arxiv.org/abs/2511.01755)|**[link](https://project-3eed.github.io/)**|
+|**2025-11-03**|**UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback**|Unconfirmed|[2511.01678](http://arxiv.org/abs/2511.01678)|**[link](https://github.com/alibaba-damo-academy/Lumos-Custom)**|
+|**2025-11-03**|**Vote-in-Context: Turning VLMs into Zero-Shot Rank Fusers**|Unconfirmed|[2511.01617](http://arxiv.org/abs/2511.01617)|**[link](https://github.com/mohammad2012191/ViC)**|
+|**2025-11-03**|**Analyzing Sustainability Messaging in Large-Scale Corporate Social Media**|Unconfirmed|[2511.01550](http://arxiv.org/abs/2511.01550)|null|
+|**2025-11-03**|**AERMANI-VLM: Structured Prompting and Reasoning for Aerial Manipulation with Vision Language Models**|Unconfirmed|[2511.01472](http://arxiv.org/abs/2511.01472)|null|
+|**2025-11-03**|**HMVLM: Human Motion-Vision-Lanuage Model via MoE LoRA**|Unconfirmed|[2511.01463](http://arxiv.org/abs/2511.01463)|null|
+|**2025-11-03**|**When to Trust the Answer: Question-Aligned Semantic Nearest Neighbor Entropy for Safer Surgical VQA**|Unconfirmed|[2511.01458](http://arxiv.org/abs/2511.01458)|null|
+|**2025-10-31**|**PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting**|Unconfirmed|[2510.27680](http://arxiv.org/abs/2510.27680)|null|
+|**2025-10-31**|**Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning**|Unconfirmed|[2510.27606](http://arxiv.org/abs/2510.27606)|null|
+|**2025-10-31**|**From Pixels to Paths: A Multi-Agent Framework for Editable Scientific Illustration**|Unconfirmed|[2510.27452](http://arxiv.org/abs/2510.27452)|null|
+|**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|Unconfirmed|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
 |**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|Unconfirmed|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
 |**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|Unconfirmed|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
 |**2025-10-31**|**ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models**|Unconfirmed|[2510.27256](http://arxiv.org/abs/2510.27256)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-29**|**DRIP: Dynamic patch Reduction via Interpretable Pooling**|Unconfirmed|[2510.25067](http://arxiv.org/abs/2510.25067)|null|
 |**2025-10-28**|**Efficient License Plate Recognition via Pseudo-Labeled Supervision with Grounding DINO and YOLOv8**|Unconfirmed|[2510.25032](http://arxiv.org/abs/2510.25032)|null|
 |**2025-10-28**|**Finding Culture-Sensitive Neurons in Vision-Language Models**|Unconfirmed|[2510.24942](http://arxiv.org/abs/2510.24942)|null|
-|**2025-10-28**|**Advancing site-specific disease and pest management in precision agriculture: From reasoning-driven foundation models to adaptive, feedback-based learning**|Unconfirmed|[2510.24650](http://arxiv.org/abs/2510.24650)|**[link](https://github.com/nitin-dominic/AgriPathogenDatabase)**|
-|**2025-10-28**|**OS-Sentinel: Towards Safety-Enhanced Mobile GUI Agents via Hybrid Validation in Realistic Workflows**|Unconfirmed|[2510.24411](http://arxiv.org/abs/2510.24411)|null|
-|**2025-10-28**|**What do vision-language models see in the context? Investigating multimodal in-context learning**|Unconfirmed|[2510.24331](http://arxiv.org/abs/2510.24331)|null|
-|**2025-10-28**|**Few-Shot Remote Sensing Image Scene Classification with CLIP and Prompt Learning**|Unconfirmed|[2510.24321](http://arxiv.org/abs/2510.24321)|null|
-|**2025-10-28**|**ViPER: Empowering the Self-Evolution of Visual Perception Abilities in Vision-Language Model**|Unconfirmed|[2510.24285](http://arxiv.org/abs/2510.24285)|null|
-|**2025-10-28**|**Enabling Near-realtime Remote Sensing via Satellite-Ground Collaboration of Large Vision-Language Models**|Unconfirmed|[2510.24242](http://arxiv.org/abs/2510.24242)|null|
-|**2025-10-28**|**V-SAT: Video Subtitle Annotation Tool**|Unconfirmed|[2510.24180](http://arxiv.org/abs/2510.24180)|null|
-|**2025-10-28**|**Compositional Image Synthesis with Inference-Time Scaling**|Unconfirmed|[2510.24133](http://arxiv.org/abs/2510.24133)|**[link](https://github.com/gcl-inha/ReFocus)**|
-|**2025-10-28**|**HistoLens: An Interactive XAI Toolkit for Verifying and Mitigating Flaws in Vision-Language Models for Histopathology**|Unconfirmed|[2510.24115](http://arxiv.org/abs/2510.24115)|null|
-|**2025-10-28**|**PFEA: An LLM-based High-Level Natural Language Planning and Feedback Embodied Agent for Human-Centered AI**|Unconfirmed|[2510.24109](http://arxiv.org/abs/2510.24109)|null|
-|**2025-10-28**|**Enhancing CLIP Robustness via Cross-Modality Alignment**|Unconfirmed|[2510.24038](http://arxiv.org/abs/2510.24038)|null|
-|**2025-10-28**|**Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks**|Unconfirmed|[2510.24010](http://arxiv.org/abs/2510.24010)|null|
-|**2025-10-28**|**Reasoning Visual Language Model for Chest X-Ray Analysis**|Unconfirmed|[2510.23968](http://arxiv.org/abs/2510.23968)|null|
-|**2025-10-27**|**Latent Chain-of-Thought for Visual Reasoning**|Unconfirmed|[2510.23925](http://arxiv.org/abs/2510.23925)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 78 / 131 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 78 / 131 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-21**|**DeepMoLM: Leveraging Visual and Geometric Structural Information for Molecule-Text Modeling**|Unconfirmed|[2601.14732](http://arxiv.org/abs/2601.14732)|**[link](https://github.com/1anj/DeepMoLM)**|
+|**2026-01-21**|**Typhoon OCR: Open Vision-Language Model For Thai Document Extraction**|Unconfirmed|[2601.14722](http://arxiv.org/abs/2601.14722)|null|
+|**2026-01-21**|**Unified Multimodal and Multilingual Retrieval via Multi-Task Learning with NLU Integration**|Unconfirmed|[2601.14714](http://arxiv.org/abs/2601.14714)|null|
+|**2026-01-21**|**Forest-Chat: Adapting Vision-Language Agents for Interactive Forest Change Analysis**|Unconfirmed|[2601.14637](http://arxiv.org/abs/2601.14637)|null|
+|**2026-01-21**|**Probing Prompt Design for Socially Compliant Robot Navigation with Vision Language Models**|Unconfirmed|[2601.14622](http://arxiv.org/abs/2601.14622)|null|
+|**2026-01-21**|**Learning Consistent Taxonomic Classification through Hierarchical Reasoning**|Unconfirmed|[2601.14610](http://arxiv.org/abs/2601.14610)|null|
+|**2026-01-21**|**3D Space as a Scratchpad for Editable Text-to-Image Generation**|Unconfirmed|[2601.14602](http://arxiv.org/abs/2601.14602)|null|
+|**2026-01-21**|**Explainable OOHRI: Communicating Robot Capabilities and Limitations as Augmented Reality Affordances**|Unconfirmed|[2601.14587](http://arxiv.org/abs/2601.14587)|null|
+|**2026-01-20**|**GutenOCR: A Grounded Vision-Language Front-End for Documents**|Unconfirmed|[2601.14490](http://arxiv.org/abs/2601.14490)|null|
+|**2026-01-20**|**LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR**|Unconfirmed|[2601.14251](http://arxiv.org/abs/2601.14251)|null|
+|**2026-01-20**|**Transformer Architectures for Respiratory Sound Analysis and Multimodal Diagnosis**|Unconfirmed|[2601.14227](http://arxiv.org/abs/2601.14227)|null|
+|**2026-01-20**|**IIR-VLM: In-Context Instance-level Recognition for Large Vision-Language Models**|Unconfirmed|[2601.14188](http://arxiv.org/abs/2601.14188)|null|
+|**2026-01-20**|**TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers**|Unconfirmed|[2601.14133](http://arxiv.org/abs/2601.14133)|**[link](https://github.com/ZGC-EmbodyAI/TwinBrainVLA)**|
+|**2026-01-20**|**Zero-shot adaptable task planning for autonomous construction robots: a comparative study of lightweight single and multi-AI agent systems**|Unconfirmed|[2601.14091](http://arxiv.org/abs/2601.14091)|null|
 |**2026-01-20**|**DermaBench: A Clinician-Annotated Benchmark Dataset for Dermatology Visual Question Answering and Reasoning**|Unconfirmed|[2601.14084](http://arxiv.org/abs/2601.14084)|null|
 |**2026-01-20**|**Feature-Aware Test Generation for Deep Learning Models**|Unconfirmed|[2601.14081](http://arxiv.org/abs/2601.14081)|null|
 |**2026-01-20**|**Weather-R1: Logically Consistent Reinforcement Fine-Tuning for Multimodal Reasoning in Meteorology**|Unconfirmed|[2601.14044](http://arxiv.org/abs/2601.14044)|**[link](https://github.com/Marcowky/Weather-R1)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-15**|**SurgGoal: Rethinking Surgical Planning Evaluation via Goal-Satisfiability**|Unconfirmed|[2601.10455](http://arxiv.org/abs/2601.10455)|null|
 |**2026-01-15**|**Global Context Compression with Interleaved Vision-Text Transformation**|Unconfirmed|[2601.10378](http://arxiv.org/abs/2601.10378)|null|
 |**2026-01-15**|**Hierarchical Refinement of Universal Multimodal Attacks on Vision-Language Models**|Unconfirmed|[2601.10313](http://arxiv.org/abs/2601.10313)|null|
-|**2026-01-15**|**V-Zero: Self-Improving Multimodal Reasoning with Zero Annotation**|Unconfirmed|[2601.10094](http://arxiv.org/abs/2601.10094)|**[link](https://github.com/SatonoDia/V-Zero)**|
-|**2026-01-15**|**The Spatial Blindspot of Vision-Language Models**|Unconfirmed|[2601.09954](http://arxiv.org/abs/2601.09954)|null|
-|**2026-01-14**|**MedVL-SAM2: A unified 3D medical vision-language model for multimodal reasoning and prompt-driven segmentation**|Unconfirmed|[2601.09879](http://arxiv.org/abs/2601.09879)|null|
-|**2026-01-14**|**Bears, all bears, and some bears. Language Constraints on Language Models' Inductive Inferences**|Unconfirmed|[2601.09852](http://arxiv.org/abs/2601.09852)|null|
-|**2026-01-14**|**ViSIL: Unified Evaluation of Information Loss in Multimodal Video Captioning**|Unconfirmed|[2601.09851](http://arxiv.org/abs/2601.09851)|null|
-|**2026-01-14**|**GUI-Eyes: Tool-Augmented Perception for Visual Grounding in GUI Agents**|Unconfirmed|[2601.09770](http://arxiv.org/abs/2601.09770)|null|
-|**2026-01-14**|**Self-Supervised Animal Identification for Long Videos**|Unconfirmed|[2601.09663](http://arxiv.org/abs/2601.09663)|null|
-|**2026-01-14**|**LiteEmbed: Adapting CLIP to Rare Classes**|Unconfirmed|[2601.09661](http://arxiv.org/abs/2601.09661)|null|
-|**2026-01-14**|**Image2Garment: Simulation-ready Garment Generation from a Single Image**|Unconfirmed|[2601.09658](http://arxiv.org/abs/2601.09658)|**[link](https://image2garment.github.io/)**|
-|**2026-01-14**|**OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding**|Unconfirmed|[2601.09575](http://arxiv.org/abs/2601.09575)|**[link](https://peterjohnsonhuang.github.io/openvoxel-pages/)**|
-|**2026-01-14**|**PrivLEX: Detecting legal concepts in images through Vision-Language Models**|Unconfirmed|[2601.09449](http://arxiv.org/abs/2601.09449)|null|
-|**2026-01-14**|**SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection**|Unconfirmed|[2601.09147](http://arxiv.org/abs/2601.09147)|null|
-|**2026-01-14**|**SkinFlow: Efficient Information Transmission for Open Dermatological Diagnosis via Dynamic Visual Encoding and Staged RL**|Unconfirmed|[2601.09136](http://arxiv.org/abs/2601.09136)|null|
-|**2026-01-14**|**LP-LLM: End-to-End Real-World Degraded License Plate Text Recognition via Large Multimodal Models**|Unconfirmed|[2601.09116](http://arxiv.org/abs/2601.09116)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 78 / 131 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 78 / 131 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>

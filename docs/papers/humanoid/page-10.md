@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 992 篇 · 第 10 / 20 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 10 / 21 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-12**|**Learning Roller-Skating Motions of Humanoid Robots Based on Adversarial Motion Priors**|Unconfirmed|[2607.10815](http://arxiv.org/abs/2607.10815)|null|
+|**2026-07-10**|**Effects of Robotic Touch on Older Users During Walking Guidance by a Humanoid Robot**|Unconfirmed|[2607.09323](http://arxiv.org/abs/2607.09323)|null|
+|**2026-07-09**|**ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation**|Unconfirmed|[2607.08741](http://arxiv.org/abs/2607.08741)|null|
+|**2026-07-08**|**In vivo feasibility study of humanoid robots in surgery**|Unconfirmed|[2607.07972](http://arxiv.org/abs/2607.07972)|null|
+|**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|Unconfirmed|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
+|**2026-07-07**|**ThorArena: Benchmarking Humanoid Physical Interaction with Human Motion-Force Demonstrations**|Unconfirmed|[2607.06052](http://arxiv.org/abs/2607.06052)|null|
+|**2026-07-07**|**Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning**|Unconfirmed|[2607.02205](http://arxiv.org/abs/2607.02205)|null|
+|**2026-06-30**|**RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Humanoid Manipulation**|Unconfirmed|[2606.31836](http://arxiv.org/abs/2606.31836)|null|
+|**2026-06-30**|**Reinforcement Learning-Based Control for an Inline Skating Humanoid Robot**|Unconfirmed|[2606.31807](http://arxiv.org/abs/2606.31807)|null|
+|**2026-07-01**|**Labimus: A Simulation and Benchmark for Humanoid Dexterous Manipulation in Chemical Laboratory**|Unconfirmed|[2606.31037](http://arxiv.org/abs/2606.31037)|**[link](https://labimus.github.io/)**|
+|**2026-06-29**|**X-Morph: Human Motion Priors for Scalable Robot Learning Across Morphologies**|Unconfirmed|[2606.30290](http://arxiv.org/abs/2606.30290)|null|
 |**2026-06-26**|**FADA: Few-Shot Domain Adaptation via Dynamics Alignment for Humanoid Control**|Unconfirmed|[2606.28476](http://arxiv.org/abs/2606.28476)|**[link](https://lecar-lab.github.io/FADA-humanoid/)**|
 |**2026-07-08**|**When May I Help You? On The Effect of Proactivity on Group Human-Robot Collaboration**|Unconfirmed|[2606.28469](http://arxiv.org/abs/2606.28469)|null|
 |**2026-06-26**|**Booster Lab: A Data-Centric Pipeline for Learning Deployable Humanoid Locomotion Policies**|Unconfirmed|[2606.27813](http://arxiv.org/abs/2606.27813)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-09**|**OMG: Omni-Modal Motion Generation for Generalist Humanoid Control**|Unconfirmed|[2606.10340](http://arxiv.org/abs/2606.10340)|**[link](https://tsinghua-mars-lab.github.io/OMG/)**|
 |**2026-06-09**|**MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds**|Unconfirmed|[2606.10288](http://arxiv.org/abs/2606.10288)|null|
 |**2026-06-08**|**VAIC: Vision-Guided Humanoid Agile Object Interaction Control via Decoupled Commands**|Unconfirmed|[2606.09286](http://arxiv.org/abs/2606.09286)|**[link](https://vaic-humanoid.github.io/)**|
-|**2026-06-08**|**PTDL:Multi-Terrain Fall Recovery via Phase-Terrain Decoupled Learning**|Unconfirmed|[2606.08922](http://arxiv.org/abs/2606.08922)|null|
-|**2026-06-07**|**OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation**|Unconfirmed|[2606.08548](http://arxiv.org/abs/2606.08548)|**[link](https://oasis-humanoid.github.io/)**|
-|**2026-06-07**|**EgoPriMo: Egocentric Motion Generation for Interactive Humanoid Control**|Unconfirmed|[2606.08495](http://arxiv.org/abs/2606.08495)|null|
-|**2026-06-06**|**SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation**|Unconfirmed|[2606.08278](http://arxiv.org/abs/2606.08278)|null|
-|**2026-06-06**|**Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking**|Unconfirmed|[2606.08253](http://arxiv.org/abs/2606.08253)|null|
-|**2026-06-06**|**Vision-Guided Dual-Arm Humanoid Robotic Disassembly of End-of-Life 18650 Lithium-ion Battery Packs**|Unconfirmed|[2606.08152](http://arxiv.org/abs/2606.08152)|null|
-|**2026-06-06**|**Cooperative Long Rope Skipping via Multi-Agent Reinforcement Learning**|Unconfirmed|[2606.08064](http://arxiv.org/abs/2606.08064)|null|
-|**2026-06-06**|**IntentNav: Learning Spatial-Visual Object Navigation from Human Demonstrations**|Unconfirmed|[2606.08029](http://arxiv.org/abs/2606.08029)|null|
-|**2026-06-09**|**HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers**|Unconfirmed|[2606.06493](http://arxiv.org/abs/2606.06493)|**[link](https://lzyang2000.github.io/HANDOFF/)**|
-|**2026-06-04**|**MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation**|Unconfirmed|[2606.06139](http://arxiv.org/abs/2606.06139)|null|
-|**2026-06-04**|**LadderMan: Learning Humanoid Perceptive Ladder Climbing**|Unconfirmed|[2606.05873](http://arxiv.org/abs/2606.05873)|null|
 
 </div>
 
-<p class="page-summary">共 992 篇 · 第 10 / 20 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 10 / 21 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 

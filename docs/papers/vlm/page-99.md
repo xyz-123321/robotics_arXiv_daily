@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-09**|**To Sink or Not to Sink: Visual Information Pathways in Large Vision-Language Models**|Unconfirmed|[2510.08510](http://arxiv.org/abs/2510.08510)|**[link](https://davidhalladay.github.io/diysink_demo)**|
+|**2025-10-09**|**MoA-VR: A Mixture-of-Agents System Towards All-in-One Video Restoration**|Unconfirmed|[2510.08508](http://arxiv.org/abs/2510.08508)|null|
+|**2025-10-09**|**The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form-Meaning Mapping**|Unconfirmed|[2510.08482](http://arxiv.org/abs/2510.08482)|null|
+|**2025-10-09**|**Looking to Learn: Token-wise Dynamic Gating for Low-Resource Vision-Language Modelling**|Unconfirmed|[2510.08470](http://arxiv.org/abs/2510.08470)|null|
+|**2025-10-09**|**VideoVerse: How Far is Your T2V Generator from a World Model?**|Unconfirmed|[2510.08398](http://arxiv.org/abs/2510.08398)|null|
+|**2025-10-09**|**Evaluating Small Vision-Language Models on Distance-Dependent Traffic Perception**|Unconfirmed|[2510.08352](http://arxiv.org/abs/2510.08352)|**[link](https://ieeexplore.ieee.org/document/11230063)**|
+|**2025-10-09**|**Chain-of-Trigger: An Agentic Backdoor that Paradoxically Enhances Agentic Robustness**|Unconfirmed|[2510.08238](http://arxiv.org/abs/2510.08238)|null|
+|**2025-10-09**|**Approximate Domain Unlearning for Vision-Language Models**|Unconfirmed|[2510.08132](http://arxiv.org/abs/2510.08132)|null|
+|**2025-10-09**|**CIR-CoT: Towards Interpretable Composed Image Retrieval via End-to-End Chain-of-Thought Reasoning**|Unconfirmed|[2510.08003](http://arxiv.org/abs/2510.08003)|null|
+|**2025-10-09**|**Executable Analytic Concepts as the Missing Link Between VLM Insight and Precise Manipulation**|Unconfirmed|[2510.07975](http://arxiv.org/abs/2510.07975)|null|
+|**2025-10-09**|**Effective and Stealthy One-Shot Jailbreaks on Deployed Mobile Vision-Language Agents**|Unconfirmed|[2510.07809](http://arxiv.org/abs/2510.07809)|null|
+|**2025-10-09**|**GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models**|Unconfirmed|[2510.07791](http://arxiv.org/abs/2510.07791)|**[link](https://github.com/X-Luffy/GTR-Bench)**|
+|**2025-10-09**|**IntentionVLA: Generalizable and Efficient Embodied Intention Reasoning for Human-Robot Interaction**|Unconfirmed|[2510.07778](http://arxiv.org/abs/2510.07778)|null|
+|**2025-10-09**|**Multimodal Safety Evaluation in Generative Agent Social Simulations**|Unconfirmed|[2510.07709](http://arxiv.org/abs/2510.07709)|null|
 |**2025-10-09**|**Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models**|Unconfirmed|[2510.07632](http://arxiv.org/abs/2510.07632)|null|
 |**2025-10-08**|**Cross-Modal Attention Guided Unlearning in Vision-Language Models**|Unconfirmed|[2510.07567](http://arxiv.org/abs/2510.07567)|null|
 |**2025-10-08**|**Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices**|Unconfirmed|[2510.07545](http://arxiv.org/abs/2510.07545)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-04**|**Bridge Thinking and Acting: Unleashing Physical Potential of VLM with Generalizable Action Expert**|Unconfirmed|[2510.03896](http://arxiv.org/abs/2510.03896)|null|
 |**2025-10-04**|**Mirage: Unveiling Hidden Artifacts in Synthetic Images with Large Vision-Language Models**|Unconfirmed|[2510.03840](http://arxiv.org/abs/2510.03840)|null|
 |**2025-10-04**|**Person-Centric Annotations of LAION-400M: Auditing Bias and Its Transfer to Models**|Unconfirmed|[2510.03721](http://arxiv.org/abs/2510.03721)|**[link](https://github.com/ExplainableML/LAION-400M-Person-Centric-Annotations)**|
-|**2025-10-04**|**MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations**|Unconfirmed|[2510.03666](http://arxiv.org/abs/2510.03666)|null|
-|**2025-10-03**|**Simulation to Rules: A Dual-VLM Framework for Formal Visual Planning**|Unconfirmed|[2510.03182](http://arxiv.org/abs/2510.03182)|null|
-|**2025-10-03**|**SpineBench: A Clinically Salient, Level-Aware Benchmark Powered by the SpineMed-450k Corpus**|Unconfirmed|[2510.03160](http://arxiv.org/abs/2510.03160)|null|
-|**2025-10-03**|**Multimodal Carotid Risk Stratification with Large Vision-Language Models: Benchmarking, Fine-Tuning, and Clinical Insights**|Unconfirmed|[2510.02922](http://arxiv.org/abs/2510.02922)|null|
-|**2025-10-03**|**Zero-Shot Robustness of Vision Language Models Via Confidence-Aware Weighting**|Unconfirmed|[2510.02913](http://arxiv.org/abs/2510.02913)|null|
-|**2025-10-03**|**Med-K2N: Flexible K-to-N Modality Translation for Medical Image Synthesis**|Unconfirmed|[2510.02815](http://arxiv.org/abs/2510.02815)|null|
-|**2025-10-03**|**MaskCD: Mitigating LVLM Hallucinations by Image Head Masked Contrastive Decoding**|Unconfirmed|[2510.02790](http://arxiv.org/abs/2510.02790)|**[link](https://github.com/Deng-Jingyuan/MaskCD)**|
-|**2025-10-03**|**OTR: Synthesizing Overlay Text Dataset for Text Removal**|Unconfirmed|[2510.02787](http://arxiv.org/abs/2510.02787)|**[link](https://doi.org/10.1145/3746027.3758297)**|
-|**2025-10-03**|**Reasoning Riddles: How Explainability Reveals Cognitive Limits in Vision-Language Models**|Unconfirmed|[2510.02780](http://arxiv.org/abs/2510.02780)|null|
-|**2025-10-03**|**AdaRD-key: Adaptive Relevance-Diversity Keyframe Sampling for Long-form Video understanding**|Unconfirmed|[2510.02778](http://arxiv.org/abs/2510.02778)|**[link](https://github.com/Xian867/AdaRD-Key)**|
-|**2025-10-03**|**Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models**|Unconfirmed|[2510.02750](http://arxiv.org/abs/2510.02750)|null|
-|**2025-10-03**|**Team Xiaomi EV-AD VLA: Caption-Guided Retrieval System for Cross-Modal Drone Navigation -- Technical Report for IROS 2025 RoboSense Challenge Track 4**|Unconfirmed|[2510.02728](http://arxiv.org/abs/2510.02728)|null|
-|**2025-10-03**|**ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks**|Unconfirmed|[2510.02677](http://arxiv.org/abs/2510.02677)|**[link](https://arms-redteaming-agent.github.io)**|
-|**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|Unconfirmed|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 99 / 131 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>

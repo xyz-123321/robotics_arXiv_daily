@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-05**|**VideoNet: A Large-Scale Dataset for Domain-Specific Action Recognition**|Unconfirmed|[2605.02834](http://arxiv.org/abs/2605.02834)|**[link](https://tanu.sh/videonet)**|
+|**2026-05-04**|**Perceptual Flow Network for Visually Grounded Reasoning**|Unconfirmed|[2605.02730](http://arxiv.org/abs/2605.02730)|null|
+|**2026-05-04**|**PubMed-Ophtha: An open resource for training ophthalmology vision-language models on scientific literature**|Unconfirmed|[2605.02720](http://arxiv.org/abs/2605.02720)|**[link](https://huggingface.co/datasets/pubmed-ophtha/PubMed-Ophtha.)**|
+|**2026-05-04**|**AutoFocus: Uncertainty-Aware Active Visual Search for GUI Grounding**|Unconfirmed|[2605.02630](http://arxiv.org/abs/2605.02630)|null|
+|**2026-05-04**|**Rethinking the Need for Source Models: Source-Free Domain Adaptation from Scratch Guided by a Vision-Language Model**|Unconfirmed|[2605.02604](http://arxiv.org/abs/2605.02604)|null|
+|**2026-05-04**|**CoRAL: Contact-Rich Adaptive LLM-based Control for Robotic Manipulation**|Unconfirmed|[2605.02600](http://arxiv.org/abs/2605.02600)|null|
+|**2026-05-04**|**A Semantic Autonomy Framework for VLM-Integrated Indoor Mobile Robots: Hybrid Deterministic Reasoning and Cross-Robot Adaptive Memory**|Unconfirmed|[2605.02525](http://arxiv.org/abs/2605.02525)|null|
+|**2026-05-04**|**Enhancing Multimodal In-Context Learning via Inductive-Deductive Reasoning**|Unconfirmed|[2605.02378](http://arxiv.org/abs/2605.02378)|null|
+|**2026-05-04**|**CoVSpec: Efficient Device-Edge Co-Inference for Vision-Language Models via Speculative Decoding**|Unconfirmed|[2605.02218](http://arxiv.org/abs/2605.02218)|null|
+|**2026-05-04**|**Metric Unreliability in Multimodal Machine Unlearning: A Systematic Analysis and Principled Unified Score**|Unconfirmed|[2605.02206](http://arxiv.org/abs/2605.02206)|**[link](https://github.com/neurips26/UnifiedUnl)**|
+|**2026-05-04**|**CBV: Clean-label Backdoor Attacks on Vision Language Models via Diffusion Models**|Unconfirmed|[2605.02202](http://arxiv.org/abs/2605.02202)|null|
+|**2026-05-04**|**Statistical Consistency and Generalization of Contrastive Representation Learning**|Unconfirmed|[2605.02116](http://arxiv.org/abs/2605.02116)|null|
+|**2026-05-03**|**A Multimodal Dataset for Visually Grounded Ambiguity in Machine Translation**|Unconfirmed|[2605.02035](http://arxiv.org/abs/2605.02035)|null|
+|**2026-05-03**|**CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models**|Unconfirmed|[2605.01925](http://arxiv.org/abs/2605.01925)|null|
 |**2026-05-03**|**SurgCheck: Do Vision-Language Models Really Look at Images in Surgical VQA?**|Unconfirmed|[2605.01911](http://arxiv.org/abs/2605.01911)|null|
 |**2026-05-03**|**Do Large Language Models Plan Answer Positions? Position Bias in Multiple-Choice Question Generation**|Unconfirmed|[2605.01846](http://arxiv.org/abs/2605.01846)|null|
 |**2026-05-03**|**MedScribe: Clinically Grounded CT Reporting through Agentic Workflows**|Unconfirmed|[2605.01779](http://arxiv.org/abs/2605.01779)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-30**|**VeraRetouch: A Lightweight Fully Differentiable Framework for Multi-Task Reasoning Photo Retouching**|Unconfirmed|[2604.27375](http://arxiv.org/abs/2604.27375)|**[link](https://github.com/OpenVeraTeam/VeraRetouch)**|
 |**2026-04-30**|**CasLayout: Cascaded 3D Layout Diffusion for Indoor Scene Synthesis with Implicit Relation Modeling**|Unconfirmed|[2604.27361](http://arxiv.org/abs/2604.27361)|**[link](https://github.com/YingruiWoo/CasLayout)**|
 |**2026-04-29**|**InterPartAbility: Text-Guided Part Matching for Interpretable Person Re-Identification**|Unconfirmed|[2604.27122](http://arxiv.org/abs/2604.27122)|null|
-|**2026-04-29**|**World2VLM: Distilling World Model Imagination into VLMs for Dynamic Spatial Reasoning**|Unconfirmed|[2604.26934](http://arxiv.org/abs/2604.26934)|**[link](https://github.com/WanyueZhang-ai/World2VLM.)**|
-|**2026-04-29**|**Walk With Me: Long-Horizon Social Navigation for Human-Centric Outdoor Assistance**|Unconfirmed|[2604.26839](http://arxiv.org/abs/2604.26839)|null|
-|**2026-04-29**|**SynSur: An end-to-end generative pipeline for synthetic industrial surface defect generation and detection**|Unconfirmed|[2604.26633](http://arxiv.org/abs/2604.26633)|null|
-|**2026-04-29**|**Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models**|Unconfirmed|[2604.26508](http://arxiv.org/abs/2604.26508)|**[link](https://github.com/open-ep/ProSemComVLM)**|
-|**2026-04-29**|**A Multistage Extraction Pipeline for Long Scanned Financial Documents: An Empirical Study in Industrial KYC Workflows**|Unconfirmed|[2604.26462](http://arxiv.org/abs/2604.26462)|null|
-|**2026-04-29**|**Delineating Knowledge Boundaries for Honest Large Vision-Language Models**|Unconfirmed|[2604.26419](http://arxiv.org/abs/2604.26419)|null|
-|**2026-04-29**|**Topology-Aware Representation Alignment for Semi-Supervised Vision-Language Learning**|Unconfirmed|[2604.26370](http://arxiv.org/abs/2604.26370)|null|
-|**2026-04-29**|**UIGaze: How Closely Can VLMs Approximate Human Visual Attention on User Interfaces?**|Unconfirmed|[2604.26352](http://arxiv.org/abs/2604.26352)|null|
-|**2026-04-29**|**Efficient, VRAM-Constrained xLM Inference on Clients**|Unconfirmed|[2604.26334](http://arxiv.org/abs/2604.26334)|**[link](https://github.com/deepshnv/pipeshard-mlsys26-ae)**|
-|**2026-04-29**|**CheXthought: A global multimodal dataset of clinical chain-of-thought reasoning and visual attention for chest X-ray interpretation**|Unconfirmed|[2604.26288](http://arxiv.org/abs/2604.26288)|null|
-|**2026-04-29**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|Unconfirmed|[2604.26261](http://arxiv.org/abs/2604.26261)|null|
-|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
-|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
-|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 50 / 131 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

@@ -11,18 +11,18 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 538 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 1 / 12 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 
@@ -30,6 +30,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-10**|**Model-Based Reinforcement Learning Through Hybrid Transitions**|Texas Tech University<br>University of Hertfordshire <small>[Source](https://arxiv.org/html/2612.17195)</small>|[2612.17195](https://arxiv.org/abs/2612.17195)|null|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Unconfirmed|[2612.17172](https://arxiv.org/abs/2612.17172)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/coder/)**|
+|**2026-12-10**|**TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events**|Unconfirmed|[2612.17163](https://arxiv.org/abs/2612.17163)|**[link](https://zijian-wu.github.io/TouchMeter/)**|
+|**2026-12-10**|**L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning**|Unconfirmed|[2612.17077](https://arxiv.org/abs/2612.17077)|null|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Unconfirmed|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**|The University of Sydney Project and code website: <small>[Source](https://arxiv.org/html/2612.16912)</small>|[2612.16912](https://arxiv.org/abs/2612.16912)|**[link](https://123qwedsa123.github.io/CodeScaff/)**|
+|**2026-12-10**|**Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance**|Bioengineering Laboratory<br>Scientific Institute IRCCS “E. Medea” <small>[Source](https://arxiv.org/html/2612.16841)</small>|[2612.16841](https://arxiv.org/abs/2612.16841)|null|
+|**2026-12-10**|**LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints**|Tianjin University<br>LoopMaster <small>[Source](https://arxiv.org/html/2612.16642)</small>|[2612.16642](https://arxiv.org/abs/2612.16642)|**[link](https://loopmaster.ai/loopros/?lang=en)**|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16579)</small>|[2612.16579](https://arxiv.org/abs/2612.16579)|null|
+|**2026-12-10**|**Flow Model Post-Training as Representation Distribution Matching**|EPFL<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.16508)</small>|[2612.16508](https://arxiv.org/abs/2612.16508)|**[link](https://alan-lanfeng.github.io/FlowRDM-website/)**|
+|**2026-12-10**|**STARFlow Policy: Learning Robot Actions with Normalizing Flows**|University of Pennsylvania<br>Australian National University <small>[Source](https://arxiv.org/html/2612.16334)</small>|[2612.16334](https://arxiv.org/abs/2612.16334)|null|
+|**2026-12-10**|**Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video**|Unconfirmed|[2612.16265](https://arxiv.org/abs/2612.16265)|null|
+|**2026-12-10**|**Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation**|Zhejiang University <small>[Source](https://arxiv.org/html/2612.16207)</small>|[2612.16207](https://arxiv.org/abs/2612.16207)|**[link](https://nangongyeee.github.io/Emelia/)**|
+|**2026-12-10**|**Live Imitation: Robot Learning in Minutes**|Stanford University <small>[Source](https://arxiv.org/html/2612.16126)</small>|[2612.16126](https://arxiv.org/abs/2612.16126)|**[link](https://aneeshers.github.io/live-imitation/)**|
+|**2026-12-09**|**Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato**|Unconfirmed|[2612.15903](https://arxiv.org/abs/2612.15903)|null|
+|**2026-12-09**|**Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models**|University of British Columbia Okanagan<br>BC <small>[Source](https://arxiv.org/html/2612.15873)</small>|[2612.15873](https://arxiv.org/abs/2612.15873)|**[link](https://anonymous.4open.science/r/vla-gia-artifact-E4CF/)**|
 |**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
 |**2026-12-09**|**Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work**|Alibaba Token Foundry<br>Tencent <small>[Source](https://arxiv.org/html/2612.15352)</small>|[2612.15352](https://arxiv.org/abs/2612.15352)|null|
 |**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|University of Michigan<br>Ann Arbor Samsung Research America <small>[Source](https://arxiv.org/html/2612.15351)</small>|[2612.15351](https://arxiv.org/abs/2612.15351)|null|
@@ -43,6 +59,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer**|Hong Kong Embodied AI Lab<br>QYRO <small>[Source](https://arxiv.org/html/2612.14348)</small>|[2612.14348](https://arxiv.org/abs/2612.14348)|null|
 |**2026-12-09**|**From a Rider&#x27;s Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel**|Unconfirmed|[2612.14151](https://arxiv.org/abs/2612.14151)|**[link](https://aliarb.github.io/humanoid-ride/)**|
 |**2026-12-08**|**Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies**|University of Waterloo<br>Optimization and Biomechanics for Human-Centred Robotics <small>[Source](https://arxiv.org/html/2612.13867)</small>|[2612.13867](https://arxiv.org/abs/2612.13867)|null|
+|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 |**2026-12-08**|**Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2612.13296)</small>|[2612.13296](https://arxiv.org/abs/2612.13296)|null|
 |**2026-12-08**|**Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop**|of Technology<br>EPFL <small>[Source](https://arxiv.org/html/2612.13247)</small>|[2612.13247](https://arxiv.org/abs/2612.13247)|null|
@@ -63,34 +80,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**SPARE: Learning Safety-Aware Shared Control of Quadrotors**|Unconfirmed|[2612.11025](https://arxiv.org/abs/2612.11025)|null|
 |**2026-12-07**|**R $^2$ SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents**|Tsinghua University<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2612.11024)</small>|[2612.11024](https://arxiv.org/abs/2612.11024)|null|
 |**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Jeonbuk National University <small>[Source](https://arxiv.org/html/2612.10992)</small>|[2612.10992](https://arxiv.org/abs/2612.10992)|null|
-|**2026-12-07**|**DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic Palletizing**|Unconfirmed|[2612.10919](https://arxiv.org/abs/2612.10919)|null|
-|**2026-12-07**|**RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science**|Peking University Shenzhen Graduate School<br>Yuankong Intelligent Technology Co <small>[Source](https://arxiv.org/html/2612.10785)</small>|[2612.10785](https://arxiv.org/abs/2612.10785)|**[link](https://github.com/PKU-YuanGroup/RSI4S)**|
-|**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Unconfirmed|[2612.10615](https://arxiv.org/abs/2612.10615)|null|
-|**2026-12-07**|**Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic**|AI <small>[Source](https://arxiv.org/html/2612.10445)</small>|[2612.10445](https://arxiv.org/abs/2612.10445)|null|
-|**2026-12-07**|**Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning**|Unconfirmed|[2612.10422](https://arxiv.org/abs/2612.10422)|null|
-|**2026-12-07**|**NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop**|Unconfirmed|[2612.10197](https://arxiv.org/abs/2612.10197)|null|
-|**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.10186)</small>|[2612.10186](https://arxiv.org/abs/2612.10186)|null|
-|**2026-12-06**|**Kalman-Based Policy Optimization Algorithms: Theory, Convergence, and Empirical Comparisons**|Unconfirmed|[2612.10100](https://arxiv.org/abs/2612.10100)|null|
-|**2026-12-06**|**RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.10013)</small>|[2612.10013](https://arxiv.org/abs/2612.10013)|null|
-|**2026-12-06**|**Between Policy and Controller: Post-Training Position Correction for a Frozen VLA**|Unconfirmed|[2612.09961](https://arxiv.org/abs/2612.09961)|null|
-|**2026-12-06**|**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**|\[0.2em\] Tsinghua University <small>[Source](https://arxiv.org/html/2612.09718)</small>|[2612.09718](https://arxiv.org/abs/2612.09718)|**[link](https://zhaorw02.github.io/DexWAM)**|
-|**2026-12-06**|**Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models**|Artificial Intelligence Institute<br>University of Technology Sydney (UTS) <small>[Source](https://arxiv.org/html/2612.09598)</small>|[2612.09598](https://arxiv.org/abs/2612.09598)|null|
-|**2026-12-06**|**Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning**|Unconfirmed|[2612.09383](https://arxiv.org/abs/2612.09383)|**[link](https://github.com/Xuerui-Wang-oss/ARCPO)**|
-|**2026-12-05**|**RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models**|Michigan State University<br>Foci Labs University of Central Florida <small>[Source](https://arxiv.org/html/2612.09185)</small>|[2612.09185](https://arxiv.org/abs/2612.09185)|null|
-|**2026-12-05**|**Vision-based reinforcement learning framework for real-time control of extrusion-based bioprinting**|College of Science and Engineering<br>University of Galway <small>[Source](https://arxiv.org/html/2612.09139)</small>|[2612.09139](https://arxiv.org/abs/2612.09139)|null|
-|**2026-12-05**|**FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments**|Washington University in St. Louis<br>University of Salento <small>[Source](https://arxiv.org/html/2612.09080)</small>|[2612.09080](https://arxiv.org/abs/2612.09080)|**[link](https://github.com/Wwxinyu/SeekFlow)**|
-|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Unconfirmed|[2612.09076](https://arxiv.org/abs/2612.09076)|null|
 
 </div>
 
-<p class="page-summary">共 538 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 1 / 12 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 

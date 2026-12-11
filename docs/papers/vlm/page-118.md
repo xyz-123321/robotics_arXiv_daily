@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 118 / 131 页 · 显示 5851–5900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 118 / 131 页 · 显示 5851–5900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-117.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-16**|**Rethinking Test-Time Scaling for Medical AI: Model and Task-Aware Strategies for LLMs and VLMs**|Unconfirmed|[2506.13102](http://arxiv.org/abs/2506.13102)|null|
+|**2025-06-16**|**PRISM2: Unlocking Multi-Modal General Pathology AI with Clinical Dialogue**|Unconfirmed|[2506.13063](http://arxiv.org/abs/2506.13063)|null|
+|**2025-06-17**|**HKD4VLM: A Progressive Hybrid Knowledge Distillation Framework for Robust Multimodal Hallucination and Factuality Detection in VLMs**|Unconfirmed|[2506.13038](http://arxiv.org/abs/2506.13038)|null|
+|**2025-06-15**|**CAPO: Reinforcing Consistent Reasoning in Medical Decision-Making**|Unconfirmed|[2506.12849](http://arxiv.org/abs/2506.12849)|null|
+|**2025-06-15**|**Enhancing Rating-Based Reinforcement Learning to Effectively Leverage Feedback from Large Vision-Language Models**|Unconfirmed|[2506.12822](http://arxiv.org/abs/2506.12822)|null|
+|**2025-06-15**|**Native Visual Understanding: Resolving Resolution Dilemmas in Vision-Language Models**|Unconfirmed|[2506.12776](http://arxiv.org/abs/2506.12776)|**[link](https://github.com/Niujunbo2002/NativeRes-LLaVA)**|
+|**2025-06-15**|**NAP-Tuning: Neural Augmented Prompt Tuning for Adversarially Robust Vision-Language Models**|Unconfirmed|[2506.12706](http://arxiv.org/abs/2506.12706)|null|
+|**2025-06-15**|**Evaluating Cell Type Inference in Vision Language Models Under Varying Visual Context**|Unconfirmed|[2506.12683](http://arxiv.org/abs/2506.12683)|**[link](https://www.github.com/a12dongithub/VLMCCE)**|
+|**2025-06-14**|**Not All Tokens and Heads Are Equally Important: Dual-Level Attention Intervention for Hallucination Mitigation**|Unconfirmed|[2506.12609](http://arxiv.org/abs/2506.12609)|null|
+|**2025-06-13**|**Affogato: Learning Open-Vocabulary Affordance Grounding with Automated Data Generation at Scale**|Unconfirmed|[2506.12009](http://arxiv.org/abs/2506.12009)|**[link](https://junha-l.github.io/affogato/)**|
+|**2025-06-13**|**How Visual Representations Map to Language Feature Space in Multimodal LLMs**|Unconfirmed|[2506.11976](http://arxiv.org/abs/2506.11976)|null|
+|**2025-06-13**|**Rethinking Multilingual Vision-Language Translation: Dataset, Evaluation, and Adaptation**|Unconfirmed|[2506.11820](http://arxiv.org/abs/2506.11820)|null|
+|**2025-06-13**|**MTabVQA: Evaluating Multi-Tabular Reasoning of Language Models in Visual Space**|Unconfirmed|[2506.11684](http://arxiv.org/abs/2506.11684)|null|
+|**2025-06-13**|**VLM@school -- Evaluation of AI image understanding on German middle school knowledge**|Unconfirmed|[2506.11604](http://arxiv.org/abs/2506.11604)|null|
 |**2025-06-16**|**EasyARC: Evaluating Vision Language Models on True Visual Reasoning**|Unconfirmed|[2506.11595](http://arxiv.org/abs/2506.11595)|null|
 |**2025-06-13**|**Manager: Aggregating Insights from Unimodal Experts in Two-Tower VLMs and MLLMs**|Unconfirmed|[2506.11515](http://arxiv.org/abs/2506.11515)|**[link](https://github.com/LooperXX/ManagerTower)**|
 |**2025-06-13**|**Taming Stable Diffusion for Computed Tomography Blind Super-Resolution**|Unconfirmed|[2506.11496](http://arxiv.org/abs/2506.11496)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-10**|**Efficient Medical Vision-Language Alignment Through Adapting Masked Vision Models**|Unconfirmed|[2506.08990](http://arxiv.org/abs/2506.08990)|**[link](https://github.com/DopamineLcy/ALTA)**|
 |**2025-06-10**|**Socratic-MCTS: Test-Time Visual Reasoning by Asking the Right Questions**|Unconfirmed|[2506.08927](http://arxiv.org/abs/2506.08927)|null|
 |**2025-06-12**|**Video-CoT: A Comprehensive Dataset for Spatiotemporal Understanding of Videos Based on Chain-of-Thought**|Unconfirmed|[2506.08817](http://arxiv.org/abs/2506.08817)|null|
-|**2025-06-10**|**Multimodal Representation Alignment for Cross-modal Information Retrieval**|Unconfirmed|[2506.08774](http://arxiv.org/abs/2506.08774)|null|
-|**2025-06-10**|**PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly**|Unconfirmed|[2506.08708](http://arxiv.org/abs/2506.08708)|null|
-|**2025-06-10**|**VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism**|Unconfirmed|[2506.08691](http://arxiv.org/abs/2506.08691)|null|
-|**2025-06-10**|**ATAS: Any-to-Any Self-Distillation for Enhanced Open-Vocabulary Dense Prediction**|Unconfirmed|[2506.08678](http://arxiv.org/abs/2506.08678)|null|
-|**2025-06-10**|**Convergence of Spectral Principal Paths: How Deep Networks Distill Linear Representations from Noisy Inputs**|Unconfirmed|[2506.08543](http://arxiv.org/abs/2506.08543)|null|
-|**2025-06-10**|**Better Reasoning with Less Data: Enhancing VLMs Through Unified Modality Scoring**|Unconfirmed|[2506.08429](http://arxiv.org/abs/2506.08429)|null|
-|**2025-06-11**|**SafeCoT: Improving VLM Safety with Minimal Reasoning**|Unconfirmed|[2506.08399](http://arxiv.org/abs/2506.08399)|null|
-|**2025-06-10**|**SECOND: Mitigating Perceptual Hallucination in Vision-Language Models via Selective and Contrastive Decoding**|Unconfirmed|[2506.08391](http://arxiv.org/abs/2506.08391)|null|
-|**2025-06-09**|**A Good CREPE needs more than just Sugar: Investigating Biases in Compositional Vision-Language Benchmarks**|Unconfirmed|[2506.08227](http://arxiv.org/abs/2506.08227)|null|
-|**2025-06-11**|**GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra**|Unconfirmed|[2506.08194](http://arxiv.org/abs/2506.08194)|null|
-|**2025-06-09**|**Open World Scene Graph Generation using Vision Language Models**|Unconfirmed|[2506.08189](http://arxiv.org/abs/2506.08189)|null|
-|**2025-06-09**|**CuRe: Cultural Gaps in the Long Tail of Text-to-Image Systems**|Unconfirmed|[2506.08071](http://arxiv.org/abs/2506.08071)|null|
-|**2025-06-10**|**Vision Transformers Don't Need Trained Registers**|Unconfirmed|[2506.08010](http://arxiv.org/abs/2506.08010)|**[link](https://avdravid.github.io/test-time-registers)**|
-|**2025-06-09**|**Hidden in plain sight: VLMs overlook their visual representations**|Unconfirmed|[2506.08008](http://arxiv.org/abs/2506.08008)|**[link](https://hidden-plain-sight.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 118 / 131 页 · 显示 5851–5900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 118 / 131 页 · 显示 5851–5900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-117.html" rel="prev">上一页</a>

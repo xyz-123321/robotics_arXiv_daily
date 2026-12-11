@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-125.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-08**|**Fine-Tuning Video-Text Contrastive Model for Primate Behavior Retrieval from Unlabeled Raw Videos**|Unconfirmed|[2505.05681](http://arxiv.org/abs/2505.05681)|null|
+|**2025-05-08**|**X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP**|Unconfirmed|[2505.05528](http://arxiv.org/abs/2505.05528)|**[link](https://github.com/HanxunH/XTransferBench)**|
+|**2025-05-08**|**Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging**|Unconfirmed|[2505.05464](http://arxiv.org/abs/2505.05464)|**[link](https://github.com/shiqichen17/vlm_merging)**|
+|**2025-05-08**|**SITE: towards Spatial Intelligence Thorough Evaluation**|Unconfirmed|[2505.05456](http://arxiv.org/abs/2505.05456)|null|
+|**2025-05-08**|**Hearing and Seeing Through CLIP: A Framework for Self-Supervised Sound Source Localization**|Unconfirmed|[2505.05343](http://arxiv.org/abs/2505.05343)|**[link](https://github.com/swimmiing/ACL-SSL)**|
+|**2025-05-08**|**Mapping User Trust in Vision Language Models: Research Landscape, Challenges, and Prospects**|Unconfirmed|[2505.05318](http://arxiv.org/abs/2505.05318)|null|
+|**2025-05-08**|**Biomed-DPT: Dual Modality Prompt Tuning for Biomedical Vision-Language Models**|Unconfirmed|[2505.05189](http://arxiv.org/abs/2505.05189)|**[link](https://github.com/Kanyooo/Biomed-DPT)**|
+|**2025-05-08**|**OpenworldAUC: Towards Unified Evaluation and Optimization for Open-world Prompt Tuning**|Unconfirmed|[2505.05180](http://arxiv.org/abs/2505.05180)|**[link](https://github.com/huacong/openworldauc)**|
+|**2025-05-08**|**Probabilistic Embeddings for Frozen Vision-Language Models: Uncertainty Quantification with Gaussian Process Latent Variable Models**|Unconfirmed|[2505.05163](http://arxiv.org/abs/2505.05163)|null|
+|**2025-05-08**|**CacheFL: Efficient Federated Cache Model Fine-Tuning for Vision-Language Models**|Unconfirmed|[2505.05130](http://arxiv.org/abs/2505.05130)|null|
+|**2025-05-08**|**Image-Text Relation Prediction for Multilingual Tweets**|Unconfirmed|[2505.05040](http://arxiv.org/abs/2505.05040)|null|
+|**2025-05-09**|**G-FOCUS: Towards a Robust Method for Assessing UI Design Persuasiveness**|Unconfirmed|[2505.05026](http://arxiv.org/abs/2505.05026)|**[link](https://github.com/jeochris/wiserui-bench)**|
+|**2025-05-08**|**Split Matching for Inductive Zero-shot Semantic Segmentation**|Unconfirmed|[2505.05023](http://arxiv.org/abs/2505.05023)|null|
+|**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
 |**2025-05-07**|**"I Can See Forever!": Evaluating Real-time VideoLLMs for Assisting Individuals with Visual Impairments**|Unconfirmed|[2505.04488](http://arxiv.org/abs/2505.04488)|null|
 |**2025-05-07**|**DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception**|Unconfirmed|[2505.04410](http://arxiv.org/abs/2505.04410)|**[link](https://github.com/xiaomoguhz/declip)**|
 |**2025-05-07**|**CM1 -- A Dataset for Evaluating Few-Shot Information Extraction with Large Vision Language Models**|Unconfirmed|[2505.04214](http://arxiv.org/abs/2505.04214)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-02**|**TEMPURA: Temporal Event Masked Prediction and Understanding for Reasoning in Action**|Unconfirmed|[2505.01583](http://arxiv.org/abs/2505.01583)|null|
 |**2025-05-02**|**Grounding Task Assistance with Multimodal Cues from a Single Demonstration**|Unconfirmed|[2505.01578](http://arxiv.org/abs/2505.01578)|null|
 |**2025-05-02**|**Dynamic Robot Tool Use with Vision Language Models**|Unconfirmed|[2505.01399](http://arxiv.org/abs/2505.01399)|null|
-|**2025-05-02**|**Evaluating Vision Language Model Adaptations for Radiology Report Generation in Low-Resource Languages**|Unconfirmed|[2505.01096](http://arxiv.org/abs/2505.01096)|null|
-|**2025-05-02**|**Any-to-Any Vision-Language Model for Multimodal X-ray Imaging and Radiological Report Generation**|Unconfirmed|[2505.01091](http://arxiv.org/abs/2505.01091)|null|
-|**2025-05-02**|**Transferable Adversarial Attacks on Black-Box Vision-Language Models**|Unconfirmed|[2505.01050](http://arxiv.org/abs/2505.01050)|null|
-|**2025-04-30**|**Entropy Heat-Mapping: Localizing GPT-Based OCR Errors with Sliding-Window Shannon Analysis**|Unconfirmed|[2505.00746](http://arxiv.org/abs/2505.00746)|null|
-|**2025-05-01**|**Robotic Visual Instruction**|Unconfirmed|[2505.00693](http://arxiv.org/abs/2505.00693)|**[link](https://robotic-visual-instruction.github.io/)**|
-|**2025-05-01**|**Visual Test-time Scaling for GUI Agent Grounding**|Unconfirmed|[2505.00684](http://arxiv.org/abs/2505.00684)|**[link](https://github.com/tiangeluo/RegionFocus)**|
-|**2025-05-01**|**DeCo: Task Decomposition and Skill Composition for Zero-Shot Generalization in Long-Horizon 3D Manipulation**|Unconfirmed|[2505.00527](http://arxiv.org/abs/2505.00527)|null|
-|**2025-05-01**|**AdCare-VLM: Leveraging Large Vision Language Model (LVLM) to Monitor Long-Term Medication Adherence and Care**|Unconfirmed|[2505.00275](http://arxiv.org/abs/2505.00275)|null|
-|**2025-04-30**|**Detecting and Mitigating Hateful Content in Multimodal Memes with Vision-Language Models**|Unconfirmed|[2505.00150](http://arxiv.org/abs/2505.00150)|null|
-|**2025-04-30**|**Investigating Zero-Shot Diagnostic Pathology in Vision-Language Models with Efficient Prompt Design**|Unconfirmed|[2505.00134](http://arxiv.org/abs/2505.00134)|null|
-|**2025-04-30**|**Early Exit and Multi Stage Knowledge Distillation in VLMs for Video Summarization**|Unconfirmed|[2504.21831](http://arxiv.org/abs/2504.21831)|null|
-|**2025-04-30**|**Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models**|Unconfirmed|[2504.21559](http://arxiv.org/abs/2504.21559)|null|
-|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|Unconfirmed|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
-|**2025-04-30**|**Vision-Language Model-Based Semantic-Guided Imaging Biomarker for Early Lung Cancer Detection**|Unconfirmed|[2504.21344](http://arxiv.org/abs/2504.21344)|**[link](https://github.com/luotingzhuang/CLIP_nodule)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 126 / 131 页 · 显示 6251–6300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-125.html" rel="prev">上一页</a>

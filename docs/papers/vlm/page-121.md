@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 121 / 131 页 · 显示 6001–6050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 121 / 131 页 · 显示 6001–6050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-120.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-30**|**BIMA: Bijective Maximum Likelihood Learning Approach to Hallucination Prediction and Mitigation in Large Vision-Language Models**|Unconfirmed|[2505.24649](http://arxiv.org/abs/2505.24649)|null|
+|**2025-05-30**|**SARD: A Large-Scale Synthetic Arabic OCR Dataset for Book-Style Text Recognition**|Unconfirmed|[2505.24600](http://arxiv.org/abs/2505.24600)|null|
+|**2025-05-30**|**AMIA: Automatic Masking and Joint Intention Analysis Makes LVLMs Robust Jailbreak Defenders**|Unconfirmed|[2505.24519](http://arxiv.org/abs/2505.24519)|null|
+|**2025-05-30**|**CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation**|Unconfirmed|[2505.24456](http://arxiv.org/abs/2505.24456)|null|
+|**2025-05-30**|**Advancing Compositional Awareness in CLIP with Efficient Fine-Tuning**|Unconfirmed|[2505.24424](http://arxiv.org/abs/2505.24424)|null|
+|**2025-05-30**|**MMAFFBen: A Multilingual and Multimodal Affective Analysis Benchmark for Evaluating LLMs and VLMs**|Unconfirmed|[2505.24423](http://arxiv.org/abs/2505.24423)|**[link](https://github.com/lzw108/MMAFFBen)**|
+|**2025-05-30**|**Grid-LOGAT: Grid Based Local and Global Area Transcription for Video Question Answering**|Unconfirmed|[2505.24371](http://arxiv.org/abs/2505.24371)|null|
+|**2025-05-30**|**KEVER^2: Knowledge-Enhanced Visual Emotion Reasoning and Retrieval**|Unconfirmed|[2505.24342](http://arxiv.org/abs/2505.24342)|null|
+|**2025-05-30**|**Benchmarking Foundation Models for Zero-Shot Biometric Tasks**|Unconfirmed|[2505.24214](http://arxiv.org/abs/2505.24214)|null|
+|**2025-05-30**|**Bootstrapping LLM Robustness for VLM Safety via Reducing the Pretraining Modality Gap**|Unconfirmed|[2505.24208](http://arxiv.org/abs/2505.24208)|null|
+|**2025-05-30**|**DrVD-Bench: Do Vision-Language Models Reason Like Human Doctors in Medical Image Diagnosis?**|Unconfirmed|[2505.24173](http://arxiv.org/abs/2505.24173)|null|
+|**2025-05-30**|**CSVQA: A Chinese Multimodal Benchmark for Evaluating STEM Reasoning Capabilities of VLMs**|Unconfirmed|[2505.24120](http://arxiv.org/abs/2505.24120)|null|
+|**2025-05-29**|**mRAG: Elucidating the Design Space of Multi-modal Retrieval-Augmented Generation**|Unconfirmed|[2505.24073](http://arxiv.org/abs/2505.24073)|null|
+|**2025-05-29**|**Multi-RAG: A Multimodal Retrieval-Augmented Generation System for Adaptive Video Understanding**|Unconfirmed|[2505.23990](http://arxiv.org/abs/2505.23990)|null|
 |**2025-05-29**|**ZeroGUI: Automating Online GUI Learning at Zero Human Cost**|Unconfirmed|[2505.23762](http://arxiv.org/abs/2505.23762)|**[link](https://github.com/opengvlab/zerogui)**|
 |**2025-05-29**|**Puzzled by Puzzles: When Vision-Language Models Can't Take a Hint**|Unconfirmed|[2505.23759](http://arxiv.org/abs/2505.23759)|**[link](https://github.com/kyunnilee/visual_puzzles)**|
 |**2025-05-29**|**To Trust Or Not To Trust Your Vision-Language Model's Prediction**|Unconfirmed|[2505.23745](http://arxiv.org/abs/2505.23745)|**[link](https://github.com/epfl-imos/trustvlm)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-29**|**DORAEMON: Decentralized Ontology-aware Reliable Agent with Enhanced Memory Oriented Navigation**|Unconfirmed|[2505.21969](http://arxiv.org/abs/2505.21969)|null|
 |**2025-05-28**|**Seeing the Threat: Vulnerabilities in Vision-Language Models to Adversarial Attack**|Unconfirmed|[2505.21967](http://arxiv.org/abs/2505.21967)|null|
 |**2025-05-28**|**Towards Comprehensive Scene Understanding: Integrating First and Third-Person Views for LVLMs**|Unconfirmed|[2505.21955](http://arxiv.org/abs/2505.21955)|**[link](https://github.com/Leeinsu1/Towards-Comprehensive-Scene-Understanding)**|
-|**2025-05-28**|**Vision-Language-Action Model with Open-World Embodied Reasoning from Pretrained Knowledge**|Unconfirmed|[2505.21906](http://arxiv.org/abs/2505.21906)|**[link](https://chatvla-2.github.io/)**|
-|**2025-05-28**|**Test-Time Adaptation of Vision-Language Models for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2505.21844](http://arxiv.org/abs/2505.21844)|**[link](https://github.com/dosowiechi/MLMP)**|
-|**2025-05-27**|**MMTBENCH: A Unified Benchmark for Complex Multimodal Table Reasoning**|Unconfirmed|[2505.21771](http://arxiv.org/abs/2505.21771)|null|
-|**2025-05-27**|**MedBridge: Bridging Foundation Vision-Language Models to Medical Image Diagnosis**|Unconfirmed|[2505.21698](http://arxiv.org/abs/2505.21698)|null|
-|**2025-05-27**|**ViewSpatial-Bench: Evaluating Multi-perspective Spatial Localization in Vision-Language Models**|Unconfirmed|[2505.21500](http://arxiv.org/abs/2505.21500)|**[link](https://zju-real.github.io/ViewSpatial-Page/)**|
-|**2025-05-27**|**AdInject: Real-World Black-Box Attacks on Web Agents via Advertising Delivery**|Unconfirmed|[2505.21499](http://arxiv.org/abs/2505.21499)|**[link](https://github.com/NicerWang/AdInject)**|
-|**2025-05-27**|**Mitigating Hallucination in Large Vision-Language Models via Adaptive Attention Calibration**|Unconfirmed|[2505.21472](http://arxiv.org/abs/2505.21472)|null|
-|**2025-05-27**|**ID-Align: RoPE-Conscious Position Remapping for Dynamic High-Resolution Adaptation in Vision-Language Models**|Unconfirmed|[2505.21465](http://arxiv.org/abs/2505.21465)|**[link](https://github.com/zooblastlbz/ID-Align)**|
-|**2025-05-27**|**LazyVLM: Neuro-Symbolic Approach to Video Analytics**|Unconfirmed|[2505.21459](http://arxiv.org/abs/2505.21459)|null|
-|**2025-05-27**|**DeCAF: Decentralized Consensus-And-Factorization for Low-Rank Adaptation of Foundation Models**|Unconfirmed|[2505.21382](http://arxiv.org/abs/2505.21382)|null|
-|**2025-05-27**|**XBOUND: Exploring the Capability Boundaries of Device-Control Agents through Trajectory Tree Exploration**|Unconfirmed|[2505.21279](http://arxiv.org/abs/2505.21279)|null|
-|**2025-05-27**|**Interpreting Social Bias in LVLMs via Information Flow Analysis and Multi-Round Dialogue Evaluation**|Unconfirmed|[2505.21106](http://arxiv.org/abs/2505.21106)|null|
-|**2025-05-27**|**DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response**|Unconfirmed|[2505.21089](http://arxiv.org/abs/2505.21089)|**[link](https://github.com/Junjue-Wang/DisasterM3)**|
-|**2025-05-27**|**LPOI: Listwise Preference Optimization for Vision Language Models**|Unconfirmed|[2505.21061](http://arxiv.org/abs/2505.21061)|**[link](https://github.com/fatemehpesaran310/lpoi)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 121 / 131 页 · 显示 6001–6050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 121 / 131 页 · 显示 6001–6050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-120.html" rel="prev">上一页</a>

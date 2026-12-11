@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-08**|**AnchorPrune: Relevance-Anchored Contextual Expansion for Visual Token Pruning**|Unconfirmed|[2607.07033](http://arxiv.org/abs/2607.07033)|**[link](https://github.com/MULTI-cau/AnchorPrune)**|
+|**2026-07-07**|**Bridging Physical Reasoning and Task Generalization via Visual Action Outcome Reasoning Alignment**|Unconfirmed|[2607.06522](http://arxiv.org/abs/2607.06522)|null|
+|**2026-07-07**|**AirflowAttack: Thermal-Airflow Adversarial Perturbations against Infrared Remote-Sensing Vision-Language Models**|Unconfirmed|[2607.06485](http://arxiv.org/abs/2607.06485)|null|
+|**2026-07-07**|**A VLM-Enhanced Framework for Comprehensive Traffic Sign Condition Assessment Integrating Daytime Visual Performance and Nighttime Retroreflectivity Evaluation**|Unconfirmed|[2607.06478](http://arxiv.org/abs/2607.06478)|null|
+|**2026-07-07**|**Analysis-by-Proxy: Localization Signals in VLMs Operating as Condition Encoders**|Unconfirmed|[2607.06445](http://arxiv.org/abs/2607.06445)|null|
+|**2026-07-07**|**What Images Cannot Say: Language-Guided Olfactory Representation Learning**|Unconfirmed|[2607.06402](http://arxiv.org/abs/2607.06402)|**[link](https://www.lix.polytechnique.fr/vista/projects/2026_scent_tsonis/)**|
+|**2026-07-07**|**VaseMuseum: Digital Intelligent Museum for Ancient Greek Pottery**|Unconfirmed|[2607.06374](http://arxiv.org/abs/2607.06374)|**[link](https://github.com/AIGeeksGroup/VaseMuseum.)**|
+|**2026-07-07**|**TMF-RSE: Tri-Modal Fusion with Regional Semantics and Evidential Uncertainty for Lung Severity Scoring**|Unconfirmed|[2607.06356](http://arxiv.org/abs/2607.06356)|null|
+|**2026-07-07**|**UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation**|Unconfirmed|[2607.06306](http://arxiv.org/abs/2607.06306)|null|
+|**2026-07-07**|**Exploring Image-Text Alignment for Radio Galaxy Morphologies**|Unconfirmed|[2607.06305](http://arxiv.org/abs/2607.06305)|null|
+|**2026-07-07**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Unconfirmed|[2607.06256](http://arxiv.org/abs/2607.06256)|null|
+|**2026-07-07**|**VendorBench-100: A Unified Cross-Paradigm Benchmark for Deepfake Image Detection**|Unconfirmed|[2607.06254](http://arxiv.org/abs/2607.06254)|**[link](https://github.com/sharayu-20/vendorbench-100)**|
+|**2026-07-07**|**Pluralis v0.1: Towards a Multicultural, Multimodal, Multilingual Benchmark for AI Risk and Reliability**|Unconfirmed|[2607.06196](http://arxiv.org/abs/2607.06196)|null|
+|**2026-07-07**|**Calf-Integrated Arms for Bimanual Quadruped Loco-Manipulation**|Unconfirmed|[2607.06186](http://arxiv.org/abs/2607.06186)|null|
 |**2026-07-07**|**Structured-Condensed Prompt Tuning in Vision-Language Models for Fine-grained Image Recognition**|Unconfirmed|[2607.06185](http://arxiv.org/abs/2607.06185)|null|
 |**2026-07-07**|**EAGOR: Embodied Reasoning in Omni-direction**|Unconfirmed|[2607.06165](http://arxiv.org/abs/2607.06165)|null|
 |**2026-07-07**|**DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control**|Unconfirmed|[2607.05883](http://arxiv.org/abs/2607.05883)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-02**|**Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs**|Unconfirmed|[2607.02158](http://arxiv.org/abs/2607.02158)|null|
 |**2026-07-02**|**LongEgoRefer: A Benchmark for Long-Form Egocentric Video Referring Expression Comprehension**|Unconfirmed|[2607.02096](http://arxiv.org/abs/2607.02096)|**[link](https://github.com/shunya-kato/LongEgoRefer)**|
 |**2026-07-02**|**DeepGaze3.5-VL: Modeling Scanpaths via Autoregressive Token Prediction**|Unconfirmed|[2607.02083](http://arxiv.org/abs/2607.02083)|null|
-|**2026-07-02**|**Evaluating Vision-Language Models as a Zero-Shot Learning Alternative to You Only Look Once and Optical Character Recognition for Nigerian License Plate Recognition**|Unconfirmed|[2607.02025](http://arxiv.org/abs/2607.02025)|null|
-|**2026-07-02**|**MolSight: A Graph-Aware Vision-Language Model for Unified Chemical Image Understanding**|Unconfirmed|[2607.01982](http://arxiv.org/abs/2607.01982)|null|
-|**2026-07-02**|**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**|Unconfirmed|[2607.01973](http://arxiv.org/abs/2607.01973)|null|
-|**2026-07-02**|**Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports**|Unconfirmed|[2607.01908](http://arxiv.org/abs/2607.01908)|**[link](https://medai-t.github.io/LUMI/)**|
-|**2026-07-02**|**Rank-Then-Act: Reward-Free Control from Frame-Order Progress**|Unconfirmed|[2607.01897](http://arxiv.org/abs/2607.01897)|null|
-|**2026-07-02**|**SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models**|Unconfirmed|[2607.01876](http://arxiv.org/abs/2607.01876)|**[link](https://github.com/LyuQi127/SAB_LVLM)**|
-|**2026-07-02**|**MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models**|Unconfirmed|[2607.01813](http://arxiv.org/abs/2607.01813)|**[link](https://github.com/PRIS-CV/MMBench-Live)**|
-|**2026-07-02**|**SpaceEra++: A Unified Framework Towards 3D Spatial Reasoning in Video**|Unconfirmed|[2607.01784](http://arxiv.org/abs/2607.01784)|null|
-|**2026-07-02**|**MedStreamBench: A Time-Aware Benchmark for Streaming and Proactive Medical Video Understanding**|Unconfirmed|[2607.01751](http://arxiv.org/abs/2607.01751)|null|
-|**2026-07-02**|**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**|Unconfirmed|[2607.01748](http://arxiv.org/abs/2607.01748)|null|
-|**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Unconfirmed|[2607.01721](http://arxiv.org/abs/2607.01721)|null|
-|**2026-07-01**|**Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning**|Unconfirmed|[2607.01191](http://arxiv.org/abs/2607.01191)|**[link](https://github.com/ZJU-REAL/Perceive-to-Reason)**|
-|**2026-07-01**|**Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach**|Unconfirmed|[2607.01115](http://arxiv.org/abs/2607.01115)|null|
-|**2026-07-01**|**LongVQUBench: Benchmarking Long-Term Video Quality Understanding of Vision-Language Models**|Unconfirmed|[2607.01086](http://arxiv.org/abs/2607.01086)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 39 / 131 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

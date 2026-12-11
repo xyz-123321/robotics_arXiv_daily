@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-30**|**DeepSketcher: Internalizing Visual Manipulation for Multimodal Reasoning**|Unconfirmed|[2509.25866](http://arxiv.org/abs/2509.25866)|null|
+|**2025-09-30**|**MAPLE: Multi-scale Attribute-enhanced Prompt Learning for Few-shot Whole Slide Image Classification**|Unconfirmed|[2509.25863](http://arxiv.org/abs/2509.25863)|null|
+|**2025-09-30**|**Reinforced Embodied Planning with Verifiable Reward for Real-World Robotic Manipulation**|Unconfirmed|[2509.25852](http://arxiv.org/abs/2509.25852)|null|
+|**2025-09-29**|**TemMed-Bench: Evaluating Temporal Medical Image Reasoning in Vision-Language Models**|Unconfirmed|[2509.25143](http://arxiv.org/abs/2509.25143)|null|
+|**2025-09-29**|**Visual serial processing deficits explain divergences in human and VLM reasoning**|Unconfirmed|[2509.25142](http://arxiv.org/abs/2509.25142)|null|
+|**2025-09-29**|**GeoVLM-R1: Reinforcement Fine-Tuning for Improved Remote Sensing Reasoning**|Unconfirmed|[2509.25026](http://arxiv.org/abs/2509.25026)|**[link](https://mustansarfiaz.github.io/GeoVLM-R1/)**|
+|**2025-09-29**|**World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training**|Unconfirmed|[2509.24948](http://arxiv.org/abs/2509.24948)|**[link](https://github.com/amap-cvlab/world-env)**|
+|**2025-09-29**|**From Code to Action: Hierarchical Learning of Diffusion-VLM Policies**|Unconfirmed|[2509.24917](http://arxiv.org/abs/2509.24917)|null|
+|**2025-09-29**|**Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models**|Unconfirmed|[2509.24837](http://arxiv.org/abs/2509.24837)|null|
+|**2025-09-29**|**IA-VLA: Input Augmentation for Vision-Language-Action models in settings with semantically complex tasks**|Unconfirmed|[2509.24768](http://arxiv.org/abs/2509.24768)|null|
+|**2025-09-29**|**IWR-Bench: Can LVLMs reconstruct interactive webpage from a user interaction video?**|Unconfirmed|[2509.24709](http://arxiv.org/abs/2509.24709)|**[link](https://github.com/SIGMME/IWR-Bench)**|
+|**2025-09-29**|**Can you SPLICE it together? A Human Curated Benchmark for Probing Visual Reasoning in VLMs**|Unconfirmed|[2509.24640](http://arxiv.org/abs/2509.24640)|null|
+|**2025-09-30**|**Inducing Dyslexia in Vision Language Models**|Unconfirmed|[2509.24597](http://arxiv.org/abs/2509.24597)|null|
+|**2025-09-29**|**TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models**|Unconfirmed|[2509.24566](http://arxiv.org/abs/2509.24566)|null|
 |**2025-09-29**|**CORE-3D: Context-aware Open-vocabulary Retrieval by Embeddings in 3D**|Unconfirmed|[2509.24528](http://arxiv.org/abs/2509.24528)|null|
 |**2025-09-29**|**PhysiAgent: An Embodied Agent Framework in Physical World**|Unconfirmed|[2509.24524](http://arxiv.org/abs/2509.24524)|null|
 |**2025-09-29**|**GRPO-MA: Multi-Answer Generation in GRPO for Stable and Efficient Chain-of-Thought Training**|Unconfirmed|[2509.24494](http://arxiv.org/abs/2509.24494)|**[link](https://github.com/whcpumpkin/GRPO-MA)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-25**|**Learning to Look: Cognitive Attention Alignment with Vision-Language Models**|Unconfirmed|[2509.21247](http://arxiv.org/abs/2509.21247)|null|
 |**2025-09-25**|**TABLET: A Large-Scale Dataset for Robust Visual Table Understanding**|Unconfirmed|[2509.21205](http://arxiv.org/abs/2509.21205)|null|
 |**2025-09-25**|**Human-like Navigation in a World Built for Humans**|Unconfirmed|[2509.21189](http://arxiv.org/abs/2509.21189)|**[link](https://reasonnav.github.io/)**|
-|**2025-09-25**|**Can Less Precise Be More Reliable? A Systematic Evaluation of Quantization's Impact on CLIP Beyond Accuracy**|Unconfirmed|[2509.21173](http://arxiv.org/abs/2509.21173)|null|
-|**2025-09-25**|**Teaching RL Agents to Act Better: VLM as Action Advisor for Online Reinforcement Learning**|Unconfirmed|[2509.21126](http://arxiv.org/abs/2509.21126)|null|
-|**2025-09-25**|**Cross-Modal Instructions for Robot Motion Generation**|Unconfirmed|[2509.21107](http://arxiv.org/abs/2509.21107)|null|
-|**2025-09-25**|**Mammo-CLIP Dissect: A Framework for Analysing Mammography Concepts in Vision-Language Models**|Unconfirmed|[2509.21102](http://arxiv.org/abs/2509.21102)|**[link](https://github.com/Suaiba/Mammo-CLIP-Dissect)**|
-|**2025-09-25**|**SoM-1K: A Thousand-Problem Benchmark Dataset for Strength of Materials**|Unconfirmed|[2509.21079](http://arxiv.org/abs/2509.21079)|null|
-|**2025-09-25**|**Unlocking Financial Insights: An advanced Multimodal Summarization with Multimodal Output Framework for Financial Advisory Videos**|Unconfirmed|[2509.20961](http://arxiv.org/abs/2509.20961)|**[link](https://github.com/sarmistha-D/FASTER)**|
-|**2025-09-25**|**Decoding the Surgical Scene: A Scoping Review of Scene Graphs in Surgery**|Unconfirmed|[2509.20941](http://arxiv.org/abs/2509.20941)|null|
-|**2025-09-25**|**DAC-LoRA: Dynamic Adversarial Curriculum for Efficient and Robust Few-Shot Adaptation**|Unconfirmed|[2509.20792](http://arxiv.org/abs/2509.20792)|null|
-|**2025-09-25**|**Provenance Analysis of Archaeological Artifacts via Multimodal RAG Systems**|Unconfirmed|[2509.20769](http://arxiv.org/abs/2509.20769)|null|
-|**2025-09-25**|**Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models**|Unconfirmed|[2509.20751](http://arxiv.org/abs/2509.20751)|null|
-|**2025-09-25**|**Recov-Vision: Linking Street View Imagery and Vision-Language Models for Post-Disaster Recovery**|Unconfirmed|[2509.20628](http://arxiv.org/abs/2509.20628)|null|
-|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|Unconfirmed|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
-|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|Unconfirmed|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
-|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|Unconfirmed|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 101 / 131 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>

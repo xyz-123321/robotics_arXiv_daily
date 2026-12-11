@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-08**|**DB-3DME: From Dataset to Benchmark for Human-aligned Automatic 3D Mesh Evaluation**|Unconfirmed|[2606.10142](http://arxiv.org/abs/2606.10142)|null|
+|**2026-06-08**|**A Controlled Audit of Pretraining Contamination in Public Medical Vision-Language Benchmarks**|Unconfirmed|[2606.10066](http://arxiv.org/abs/2606.10066)|null|
+|**2026-06-08**|**OmniGameArena: A Unified UE5 Benchmark for VLM Game Agents with Improvement Dynamics**|Unconfirmed|[2606.09826](http://arxiv.org/abs/2606.09826)|null|
+|**2026-06-08**|**Your Model Already Knows: Attention-Guided Safety Filter for Vision-Language-Action Models**|Unconfirmed|[2606.09749](http://arxiv.org/abs/2606.09749)|null|
+|**2026-06-08**|**ReCoVLA: VLM-Guided Reward Compilation for Failure Recovery in Vision-Language-Action Policies**|Unconfirmed|[2606.09630](http://arxiv.org/abs/2606.09630)|null|
+|**2026-06-08**|**Popcorn: A Configurable Benchmark for Visual Evidence in Multimodal Movie Recommendation**|Unconfirmed|[2606.09595](http://arxiv.org/abs/2606.09595)|**[link](https://github.com/RecSys-lab/Popcorn)**|
+|**2026-06-08**|**TABVERSE: Benchmarking Cross-Format Table Understanding in LLMs and VLMs**|Unconfirmed|[2606.09578](http://arxiv.org/abs/2606.09578)|null|
+|**2026-06-08**|**LangRetrieval: Language-Guided Self-Evolving Satellite-to-Radar Retrieval via CSI-Driven Reward**|Unconfirmed|[2606.09486](http://arxiv.org/abs/2606.09486)|null|
+|**2026-06-08**|**MUDIDI: A Two-Stage Framework for Multilingual Dictionary Digitization with Language Models**|Unconfirmed|[2606.09435](http://arxiv.org/abs/2606.09435)|**[link](https://github.com/naarm-nlp/mudidi)**|
+|**2026-06-08**|**Guide Me Out: A Framework to Benchmark VLM Operators Communication in Crisis Scenarios**|Unconfirmed|[2606.09428](http://arxiv.org/abs/2606.09428)|null|
+|**2026-06-08**|**CapRL++: Unified Reinforcement Learning with Verifiable Rewards for Dense Image and Video Captioning**|Unconfirmed|[2606.09393](http://arxiv.org/abs/2606.09393)|**[link](https://github.com/InternLM/CapRL.)**|
+|**2026-06-08**|**ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification**|Unconfirmed|[2606.09360](http://arxiv.org/abs/2606.09360)|null|
+|**2026-06-08**|**MAGIS: Evidence-Based Multi-Agent Reasoning for Interpretable Strabismus Clinical Decision-Making**|Unconfirmed|[2606.09249](http://arxiv.org/abs/2606.09249)|null|
+|**2026-06-08**|**Explicit Representation Alignment for Multimodal Sentiment Analysis**|Unconfirmed|[2606.09148](http://arxiv.org/abs/2606.09148)|null|
 |**2026-06-08**|**Decoding Pedestrian Crossing Intention from Egocentric Vision via Vision Language Models**|Unconfirmed|[2606.09142](http://arxiv.org/abs/2606.09142)|null|
 |**2026-06-08**|**Vision Language Model Helps Private Information De-Identification in Vision Data**|Unconfirmed|[2606.09132](http://arxiv.org/abs/2606.09132)|null|
 |**2026-06-08**|**Stage-1 Controls the Entropy Regime, Not the Outcome**|Unconfirmed|[2606.09059](http://arxiv.org/abs/2606.09059)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-04**|**T-FunS3D: Task-Driven Hierarchical Open-Vocabulary 3D Functionality Segmentation**|Unconfirmed|[2606.05975](http://arxiv.org/abs/2606.05975)|null|
 |**2026-06-04**|**Causal Scaffolding for Physical Reasoning: A Benchmark for Causally-Informed Physical World Understanding in VLMs**|Unconfirmed|[2606.05966](http://arxiv.org/abs/2606.05966)|null|
 |**2026-06-04**|**MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering**|Unconfirmed|[2606.05917](http://arxiv.org/abs/2606.05917)|**[link](https://github.com/NEUIR/MemoryCard)**|
-|**2026-06-04**|**Unveiling the Unknown: Open Vocabulary Object Detection with Scene Graphs**|Unconfirmed|[2606.05916](http://arxiv.org/abs/2606.05916)|null|
-|**2026-06-04**|**DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models**|Unconfirmed|[2606.05758](http://arxiv.org/abs/2606.05758)|null|
-|**2026-06-04**|**Cosine Misleads: Auxiliary Losses Reshape Vision Language Models, Not Their Latents**|Unconfirmed|[2606.05753](http://arxiv.org/abs/2606.05753)|null|
-|**2026-06-04**|**UNIVID: Unified Vision-Language Model for Video Moderation**|Unconfirmed|[2606.05748](http://arxiv.org/abs/2606.05748)|null|
-|**2026-06-04**|**PlanBench-V: A Spatial Planning Map Benchmark for Vision-Language Models**|Unconfirmed|[2606.05744](http://arxiv.org/abs/2606.05744)|null|
-|**2026-06-04**|**Seeing Time: Benchmarking Chronological Reasoning and Shortcut Biases in Vision-Language Models**|Unconfirmed|[2606.05702](http://arxiv.org/abs/2606.05702)|**[link](https://github.com/LuoRenqiang/ChronoVision)**|
-|**2026-06-04**|**UltraVR: A Diagnostic Ultra-Resolution Image-VQA Benchmark for Evidence-Grounded Reasoning**|Unconfirmed|[2606.05576](http://arxiv.org/abs/2606.05576)|null|
-|**2026-05-14**|**Does Synthetic Layered Design Data Benefit Layered Design Decomposition?**|Unconfirmed|[2605.15167](http://arxiv.org/abs/2605.15167)|**[link](https://github.com/YangHaolin0526/SynLayers)**|
-|**2026-05-14**|**On the Cultural Anachronism and Temporal Reasoning in Vision Language Models**|Unconfirmed|[2605.15071](http://arxiv.org/abs/2605.15071)|**[link](https://khushboo0012.github.io/tab-vlm-webpage/)**|
-|**2026-05-14**|**LATERN: Test-Time Context-Aware Explainable Video Anomaly Detection**|Unconfirmed|[2605.15054](http://arxiv.org/abs/2605.15054)|null|
-|**2026-05-14**|**MHSA: A Lightweight Framework for Mitigating Hallucinations via Steered Attention in LVLMs**|Unconfirmed|[2605.14966](http://arxiv.org/abs/2605.14966)|null|
-|**2026-05-14**|**Chain-of-Procedure: Hierarchical Visual-Language Reasoning for Procedural QA**|Unconfirmed|[2605.14928](http://arxiv.org/abs/2605.14928)|null|
-|**2026-05-14**|**SteerSeg: Attention Steering for Reasoning Video Segmentation**|Unconfirmed|[2605.14908](http://arxiv.org/abs/2605.14908)|**[link](https://steerseg.github.io)**|
-|**2026-05-14**|**MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models**|Unconfirmed|[2605.14906](http://arxiv.org/abs/2605.14906)|**[link](https://github.com/xrenaf/MEMLENS)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 46 / 131 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

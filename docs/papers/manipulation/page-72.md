@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 72 / 87 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 72 / 87 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-08**|**Group Effect Enhanced Generative Adversarial Imitation Learning for Individual Travel Behavior Modeling under Incentives**|Unconfirmed|[2509.06656](http://arxiv.org/abs/2509.06656)|null|
+|**2025-09-08**|**Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster**|Unconfirmed|[2509.06426](http://arxiv.org/abs/2509.06426)|null|
+|**2025-09-07**|**O $^3$ Afford: One-Shot 3D Object-to-Object Affordance Grounding for Generalizable Robotic Manipulation**|Unconfirmed|[2509.06233](http://arxiv.org/abs/2509.06233)|**[link](https://o3afford.github.io/)**|
+|**2025-09-07**|**Robotic Manipulation Framework Based on Semantic Keypoints for Packing Shoes of Different Sizes, Shapes, and Softness**|Unconfirmed|[2509.06048](http://arxiv.org/abs/2509.06048)|**[link](https://authors.elsevier.com/c/1lgjX3HdG3supQ)**|
+|**2025-09-06**|**TeleopLab: Accessible and Intuitive Teleoperation of a Robotic Manipulator for Remote Labs**|Unconfirmed|[2509.05547](http://arxiv.org/abs/2509.05547)|null|
+|**2025-09-05**|**OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation**|Unconfirmed|[2509.05513](http://arxiv.org/abs/2509.05513)|null|
+|**2025-09-04**|**Long-Horizon Visual Imitation Learning via Plan and Code Reflection**|Unconfirmed|[2509.05368](http://arxiv.org/abs/2509.05368)|null|
+|**2025-09-08**|**Sticker-TTS: Learn to Utilize Historical Experience with a Sticker-driven Test-Time Scaling Framework**|Unconfirmed|[2509.05007](http://arxiv.org/abs/2509.05007)|**[link](https://github.com/RUCAIBox/Sticker-TTS)**|
+|**2025-09-05**|**Imitation Learning Based on Disentangled Representation Learning of Behavioral Characteristics**|Unconfirmed|[2509.04737](http://arxiv.org/abs/2509.04737)|null|
+|**2025-09-04**|**Surformer v2: A Multimodal Classifier for Surface Understanding from Touch and Vision**|Unconfirmed|[2509.04658](http://arxiv.org/abs/2509.04658)|null|
+|**2025-09-04**|**Planning from Point Clouds over Continuous Actions for Multi-object Rearrangement**|Unconfirmed|[2509.04645](http://arxiv.org/abs/2509.04645)|**[link](https://planning-from-point-clouds.github.io/))**|
+|**2025-09-04**|**Action Chunking with Transformers for Image-Based Spacecraft Guidance and Control**|Unconfirmed|[2509.04628](http://arxiv.org/abs/2509.04628)|null|
+|**2025-09-04**|**In-Context Policy Adaptation via Cross-Domain Skill Diffusion**|Unconfirmed|[2509.04535](http://arxiv.org/abs/2509.04535)|null|
+|**2025-09-04**|**EMMA: Scaling Mobile Manipulation via Egocentric Human Data**|Unconfirmed|[2509.04443](http://arxiv.org/abs/2509.04443)|null|
+|**2025-09-04**|**Balancing Signal and Variance: Adaptive Offline RL Post-Training for VLA Flow Models**|Unconfirmed|[2509.04063](http://arxiv.org/abs/2509.04063)|null|
+|**2025-09-04**|**FPC-VLA: A Vision-Language-Action Framework with a Supervisor for Failure Prediction and Correction**|Unconfirmed|[2509.04018](http://arxiv.org/abs/2509.04018)|null|
 |**2025-09-04**|**Weakly-Supervised Learning of Dense Functional Correspondences**|Unconfirmed|[2509.03893](http://arxiv.org/abs/2509.03893)|**[link](https://dense-functional-correspondence.github.io/)**|
 |**2025-09-05**|**Learning Multi-Stage Pick-and-Place with a Legged Mobile Manipulator**|Unconfirmed|[2509.03859](http://arxiv.org/abs/2509.03859)|null|
 |**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-28**|**Rapid Mismatch Estimation via Neural Network Informed Variational Inference**|Unconfirmed|[2508.21007](http://arxiv.org/abs/2508.21007)|**[link](https://mateusz-jaszczuk.github.io/rme/)**|
 |**2025-08-29**|**UltraTac: Integrated Ultrasound-Augmented Visuotactile Sensor for Enhanced Robotic Perception**|Unconfirmed|[2508.20982](http://arxiv.org/abs/2508.20982)|null|
 |**2025-08-28**|**Deep Fuzzy Optimization for Batch-Size and Nearest Neighbors in Optimal Robot Motion Planning**|Unconfirmed|[2508.20884](http://arxiv.org/abs/2508.20884)|null|
-|**2025-08-28**|**Learning Primitive Embodied World Models: Towards Scalable Robotic Learning**|Unconfirmed|[2508.20840](http://arxiv.org/abs/2508.20840)|null|
-|**2025-08-28**|**Non-expert to Expert Motion Translation Using Generative Adversarial Networks**|Unconfirmed|[2508.20740](http://arxiv.org/abs/2508.20740)|null|
-|**2025-08-28**|**SimShear: Sim-to-Real Shear-based Tactile Servoing**|Unconfirmed|[2508.20561](http://arxiv.org/abs/2508.20561)|null|
-|**2025-08-31**|**HERMES: Human-to-Robot Embodied Learning from Multi-Source Motion Data for Mobile Dexterous Manipulation**|Unconfirmed|[2508.20085](http://arxiv.org/abs/2508.20085)|null|
-|**2025-08-28**|**Long-VLA: Unleashing Long-Horizon Capability of Vision Language Action Model for Robot Manipulation**|Unconfirmed|[2508.19958](http://arxiv.org/abs/2508.19958)|**[link](https://long-vla.github.io)**|
-|**2025-08-28**|**Ego-centric Predictive Model Conditioned on Hand Trajectories**|Unconfirmed|[2508.19852](http://arxiv.org/abs/2508.19852)|null|
-|**2025-08-27**|**APT*: Asymptotically Optimal Motion Planning via Adaptively Prolated Elliptical R-Nearest Neighbors**|Unconfirmed|[2508.19790](http://arxiv.org/abs/2508.19790)|null|
-|**2025-08-27**|**Impedance Primitive-augmented Hierarchical Reinforcement Learning for Sequential Tasks**|Unconfirmed|[2508.19607](http://arxiv.org/abs/2508.19607)|null|
-|**2025-08-26**|**Gentle Object Retraction in Dense Clutter Using Multimodal Force Sensing and Imitation Learning**|Unconfirmed|[2508.19476](http://arxiv.org/abs/2508.19476)|null|
-|**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|Unconfirmed|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
-|**2025-08-26**|**Inference of Human-derived Specifications of Object Placement via Demonstration**|Unconfirmed|[2508.19367](http://arxiv.org/abs/2508.19367)|null|
-|**2025-08-26**|**MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2508.19236](http://arxiv.org/abs/2508.19236)|**[link](https://shihao1895.github.io/MemoryVLA)**|
-|**2025-08-27**|**AutoRing: Imitation Learning--based Autonomous Intraocular Foreign Body Removal Manipulation with Eye Surgical Robot**|Unconfirmed|[2508.19191](http://arxiv.org/abs/2508.19191)|null|
-|**2025-08-28**|**From Tabula Rasa to Emergent Abilities: Discovering Robot Skills via Real-World Unsupervised Quality-Diversity**|Unconfirmed|[2508.19172](http://arxiv.org/abs/2508.19172)|null|
-|**2025-08-26**|**Playstyle and Artificial Intelligence: An Initial Blueprint Through the Lens of Video Games**|Unconfirmed|[2508.19152](http://arxiv.org/abs/2508.19152)|null|
-|**2025-08-26**|**AS2FM: Enabling Statistical Model Checking of ROS 2 Systems for Robust Autonomy**|Unconfirmed|[2508.18820](http://arxiv.org/abs/2508.18820)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 72 / 87 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 72 / 87 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 992 篇 · 第 2 / 20 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 2 / 21 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -24,7 +24,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-3.html">3</a>
 <a href="./page-4.html">4</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-3.html" rel="next">下一页</a>
 </nav>
 
@@ -32,6 +32,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Sichuan University <small>[Source](https://arxiv.org/html/2612.09664)</small>|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://chongyang-99.github.io/SparseToBody/)**|
+|**2026-12-06**|**Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot**|Unconfirmed|[2612.09601](https://arxiv.org/abs/2612.09601)|null|
+|**2026-12-06**|**SpikeWAM: Spike-Based World Action Model**|Unconfirmed|[2612.09558](https://arxiv.org/abs/2612.09558)|null|
+|**2026-12-06**|**Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models**|AI<br>of Technology <small>[Source](https://arxiv.org/html/2612.09378)</small>|[2612.09378](https://arxiv.org/abs/2612.09378)|**[link](https://robo3dsg.github.io/)**|
+|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Unconfirmed|[2612.09076](https://arxiv.org/abs/2612.09076)|null|
+|**2026-12-05**|**Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics**|Fudan University<br>University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.09071)</small>|[2612.09071](https://arxiv.org/abs/2612.09071)|null|
+|**2026-12-05**|**PhysBridge: Learning Humanoid Skill Transitions to Target Motion States**|Korea Institute of Machinery &amp; Materials (KIMM) <small>[Source](https://arxiv.org/html/2612.09024)</small>|[2612.09024](https://arxiv.org/abs/2612.09024)|**[link](https://us03316-1.github.io/physbridge/)**|
+|**2026-12-05**|**LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation**|Nanjing University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.08956)</small>|[2612.08956](https://arxiv.org/abs/2612.08956)|null|
+|**2026-12-05**|**Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports**|The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.08939)</small>|[2612.08939](https://arxiv.org/abs/2612.08939)|null|
+|**2026-12-05**|**Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense**|Massachusetts Institute of Technology <small>[Source](https://arxiv.org/html/2612.08611)</small>|[2612.08611](https://arxiv.org/abs/2612.08611)|null|
+|**2026-12-05**|**Who Moved the Robot? Humanoid Datasets Remember Their Operators**|University of California, Irvine <small>[Source](https://arxiv.org/html/2612.08583)</small>|[2612.08583](https://arxiv.org/abs/2612.08583)|**[link](https://unveil-humanoid-operators.github.io/)**|
 |**2026-12-04**|**BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects**|Peking University<br>BIGAI <small>[Source](https://arxiv.org/html/2612.08389)</small>|[2612.08389](https://arxiv.org/abs/2612.08389)|**[link](https://daydreamer-f.github.io/BeyondContact/)**|
 |**2026-12-04**|**Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder**|Unconfirmed|[2612.08327](https://arxiv.org/abs/2612.08327)|null|
 |**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Unconfirmed|[2612.07450](https://arxiv.org/abs/2612.07450)|null|
@@ -71,21 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**Artificial Personality for robots and agents: Behaviora**|Unconfirmed|[2612.01743](https://arxiv.org/abs/2612.01743)|null|
 |**2026-12-01**|**PoolBot: A Humanoid Robot for Playing Complete Racks of Pool**|Peking University <small>[Source](https://arxiv.org/html/2612.01696)</small>|[2612.01696](https://arxiv.org/abs/2612.01696)|**[link](https://github.com/Alice-in-oven/PoolBot)**|
 |**2026-12-01**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Shanghai Jiao Tong University<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2612.01678)</small>|[2612.01678](https://arxiv.org/abs/2612.01678)|null|
-|**2026-12-01**|**Re-enact, Don&#x27;t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data**|Unconfirmed|[2612.01632](https://arxiv.org/abs/2612.01632)|null|
-|**2026-12-01**|**PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution**|University of Southern California<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.01475)</small>|[2612.01475](https://arxiv.org/abs/2612.01475)|**[link](https://matraix-ai.github.io/PersonaRobotBench-website/)**|
-|**2026-12-01**|**DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation**|Beihang University<br>Phybot Technology Co <small>[Source](https://arxiv.org/html/2612.01427)</small>|[2612.01427](https://arxiv.org/abs/2612.01427)|null|
-|**2026-12-01**|**SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion**|Unconfirmed|[2612.01397](https://arxiv.org/abs/2612.01397)|**[link](https://genrobo.github.io/SOLE/)**|
-|**2026-12-01**|**DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models**|Tsinghua University<br>Peking University <small>[Source](https://arxiv.org/html/2612.01123)</small>|[2612.01123](https://arxiv.org/abs/2612.01123)|**[link](https://ldt29.github.io/DexIC/)**|
-|**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Harbin Institute of Technology (hit.edu.cn)<br>The Hong Kong University of Science and Technology (ust.hk) <small>[Source](https://arxiv.org/html/2612.00997)</small>|[2612.00997](https://arxiv.org/abs/2612.00997)|null|
-|**2026-12-01**|**FLINT: Finite-Time Heat-Flow Integration for Nonconvex Trajectory Optimization**|Unconfirmed|[2612.00757](https://arxiv.org/abs/2612.00757)|null|
-|**2026-12-01**|**Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments**|Unconfirmed|[2612.00657](https://arxiv.org/abs/2612.00657)|null|
-|**2026-12-01**|**Perceptive whole-body loco-manipulation in the wild**|Unconfirmed|[2612.00607](https://arxiv.org/abs/2612.00607)|null|
-|**2026-11-30**|**Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot**|Unconfirmed|[2612.00551](https://arxiv.org/abs/2612.00551)|null|
-|**2026-11-30**|**AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation**|Arizona State University<br>AZ <small>[Source](https://arxiv.org/html/2612.00517)</small>|[2612.00517](https://arxiv.org/abs/2612.00517)|null|
 
 </div>
 
-<p class="page-summary">共 992 篇 · 第 2 / 20 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1003 篇 · 第 2 / 21 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -94,7 +94,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-3.html">3</a>
 <a href="./page-4.html">4</a>
 <span class="page-gap">…</span>
-<a href="./page-20.html">20</a>
+<a href="./page-21.html">21</a>
 <a href="./page-3.html" rel="next">下一页</a>
 </nav>
 

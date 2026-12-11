@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-06**|**In-Context VLA: Endowing Vision-Language-Action Models with Language via In-Context Post-Training and Agentic Tool Use**|Unconfirmed|[2608.05738](http://arxiv.org/abs/2608.05738)|null|
+|**2026-08-06**|**Hijacking Robots with a Piece of Paper: A Systematic Study of Physical Prompt Injection in VLM-Controlled Robots**|Unconfirmed|[2608.05715](http://arxiv.org/abs/2608.05715)|null|
+|**2026-08-06**|**TAU-Bench: From Anomaly Instance Tracking to Fine-Grained Video Anomaly Understanding**|Unconfirmed|[2608.05699](http://arxiv.org/abs/2608.05699)|null|
+|**2026-08-06**|**Consistency Has a Computable Blind Spot: A Commutation Theory of Label-Free Reliability for Vision-Language Figure Reading**|Unconfirmed|[2608.05675](http://arxiv.org/abs/2608.05675)|null|
+|**2026-08-06**|**TruthLens: Object Hallucination Detection via Self-Evaluating Truthfulness Scores in LVLMs**|Unconfirmed|[2608.05616](http://arxiv.org/abs/2608.05616)|**[link](https://github.com/wyqstan/TruthLens)**|
+|**2026-08-06**|**OmniMech: All-in-one Multimodal Mechanical Benchmark for 3D Reconstruction**|Unconfirmed|[2608.05539](http://arxiv.org/abs/2608.05539)|null|
+|**2026-08-06**|**DynaPix: Can Vision-Language Models Identify the Exact Future?**|Unconfirmed|[2608.05505](http://arxiv.org/abs/2608.05505)|null|
+|**2026-08-05**|**GenGA: Editable and Data-Grounded Graphical Abstract Generation for Academic Papers**|Unconfirmed|[2608.05478](http://arxiv.org/abs/2608.05478)|null|
+|**2026-08-05**|**World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.05369](http://arxiv.org/abs/2608.05369)|null|
+|**2026-08-05**|**OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing**|Unconfirmed|[2608.05049](http://arxiv.org/abs/2608.05049)|null|
+|**2026-08-05**|**BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation**|Unconfirmed|[2608.05042](http://arxiv.org/abs/2608.05042)|null|
+|**2026-08-05**|**Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection**|Unconfirmed|[2608.04935](http://arxiv.org/abs/2608.04935)|null|
+|**2026-08-05**|**Evaluating the Diagnostic Robustness of Vision-Language Models Under Visual and Textual Perturbations**|Unconfirmed|[2608.04885](http://arxiv.org/abs/2608.04885)|null|
+|**2026-08-05**|**On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing**|Unconfirmed|[2608.04791](http://arxiv.org/abs/2608.04791)|null|
 |**2026-08-05**|**Explicit Language Memory for Long-Horizon Planning in Vision-Language-Action Models**|Unconfirmed|[2608.04765](http://arxiv.org/abs/2608.04765)|null|
 |**2026-08-05**|**HiSC: Hierarchical Spatial Clustering Token Compression for Efficient 3D Scene Understanding**|Unconfirmed|[2608.04610](http://arxiv.org/abs/2608.04610)|**[link](https://github.com/elecreak/HiSC)**|
 |**2026-08-05**|**COSMO: Consensus-Driven Shift Modulation for Source-Free Domain Adaptation**|Unconfirmed|[2608.04604](http://arxiv.org/abs/2608.04604)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-04**|**Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning**|Unconfirmed|[2608.03161](http://arxiv.org/abs/2608.03161)|null|
 |**2026-08-04**|**Adaptive Two-Stage Visual Token Pruning for Efficient Inference in Video-Language Models**|Unconfirmed|[2608.03112](http://arxiv.org/abs/2608.03112)|null|
 |**2026-08-04**|**Global Graph-Validated Optimization for VLM-based 3D Indoor Scene Generation**|Unconfirmed|[2608.03064](http://arxiv.org/abs/2608.03064)|null|
-|**2026-08-04**|**Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding**|Unconfirmed|[2608.02980](http://arxiv.org/abs/2608.02980)|**[link](https://qwen-3d.github.io/)**|
-|**2026-08-03**|**SABRE: A Multi-Agent Approach for Selecting Out-of-Distribution Detectors Under a Budget**|Unconfirmed|[2608.02959](http://arxiv.org/abs/2608.02959)|null|
-|**2026-08-03**|**In-Context Collapse in Vision-Language Models and How to Mitigate it?**|Unconfirmed|[2608.02830](http://arxiv.org/abs/2608.02830)|null|
-|**2026-08-03**|**SAGE: Semantic Explainability of Attention-Based Survival Models in Computational Pathology**|Unconfirmed|[2608.02803](http://arxiv.org/abs/2608.02803)|null|
-|**2026-08-03**|**Confident but Unreliable: A Behavioral Safety Audit of Vision-Language Models on Brain MRI**|Unconfirmed|[2608.02790](http://arxiv.org/abs/2608.02790)|null|
-|**2026-08-03**|**Grounding Agentic VLMs with Dedicated Segmentation for Fine-Grained Vehicle Damage Assessment**|Unconfirmed|[2608.02470](http://arxiv.org/abs/2608.02470)|null|
-|**2026-08-03**|**Advancing Relevance Measurement with Vision-Language Models for Web-Scale Search**|Unconfirmed|[2608.02446](http://arxiv.org/abs/2608.02446)|null|
-|**2026-08-03**|**HarMoE: Multi-Source Chest Radiograph Pretraining with Dataset-Disentangled Experts**|Unconfirmed|[2608.02252](http://arxiv.org/abs/2608.02252)|**[link](https://github.com/Roypic/harmoe)**|
-|**2026-08-03**|**PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs**|Unconfirmed|[2608.02218](http://arxiv.org/abs/2608.02218)|**[link](https://github.com/Shannon4Science/PosterMELD)**|
-|**2026-08-03**|**Local Margin Restoration for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.02216](http://arxiv.org/abs/2608.02216)|**[link](https://github.com/DennisHuangYan/LMR)**|
-|**2026-08-03**|**Two Sides of the Same Coin: Co-Evolving Search for Cross-Task Attacks on Vision-Language Models**|Unconfirmed|[2608.02137](http://arxiv.org/abs/2608.02137)|null|
-|**2026-08-03**|**Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression**|Unconfirmed|[2608.02134](http://arxiv.org/abs/2608.02134)|null|
-|**2026-08-03**|**HAFI-VLM: A Frequency Perspective for Diagnosing and Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2608.02124](http://arxiv.org/abs/2608.02124)|null|
-|**2026-08-03**|**CAVE: Competence-Aware Visual Boundary Evidence Alignment for Video Temporal Grounding**|Unconfirmed|[2608.02078](http://arxiv.org/abs/2608.02078)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 32 / 131 页 · 显示 1551–1600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-31.html" rel="prev">上一页</a>

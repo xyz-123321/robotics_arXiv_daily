@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-05**|**Hierarchical Language Models for Semantic Navigation and Manipulation in an Aerial-Ground Robotic System**|Unconfirmed|[2506.05020](http://arxiv.org/abs/2506.05020)|null|
+|**2025-06-05**|**ConECT Dataset: Overcoming Data Scarcity in Context-Aware E-Commerce MT**|Unconfirmed|[2506.04929](http://arxiv.org/abs/2506.04929)|null|
+|**2025-06-05**|**SRD: Reinforcement-Learned Semantic Perturbation for Backdoor Defense in VLMs**|Unconfirmed|[2506.04743](http://arxiv.org/abs/2506.04743)|**[link](https://github.com/Ciconey/SRD.git)**|
+|**2025-06-05**|**Robust Few-Shot Vision-Language Model Adaptation**|Unconfirmed|[2506.04713](http://arxiv.org/abs/2506.04713)|**[link](https://hannawang09.github.io/projects/vest/)**|
+|**2025-06-05**|**HoliSafe: Holistic Safety Benchmarking and Modeling with Safety Meta Token for Vision-Language Model**|Unconfirmed|[2506.04704](http://arxiv.org/abs/2506.04704)|**[link](https://youngwanlee.github.io/holisafe)**|
+|**2025-06-05**|**SmartAvatar: Text- and Image-Guided Human Avatar Generation with VLM AI Agents**|Unconfirmed|[2506.04606](http://arxiv.org/abs/2506.04606)|null|
+|**2025-06-05**|**MuSciClaims: Multimodal Scientific Claim Verification**|Unconfirmed|[2506.04585](http://arxiv.org/abs/2506.04585)|null|
+|**2025-06-05**|**Handle-based Mesh Deformation Guided By Vision Language Model**|Unconfirmed|[2506.04562](http://arxiv.org/abs/2506.04562)|null|
+|**2025-06-04**|**RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2506.04308](http://arxiv.org/abs/2506.04308)|**[link](https://zhoues.github.io/RoboRefer/)**|
+|**2025-06-04**|**Image Editing As Programs with Diffusion Models**|Unconfirmed|[2506.04158](http://arxiv.org/abs/2506.04158)|**[link](https://github.com/YujiaHu1109/IEAP)**|
+|**2025-06-04**|**Recent Advances in Medical Image Classification**|Unconfirmed|[2506.04129](http://arxiv.org/abs/2506.04129)|null|
+|**2025-06-04**|**LaF-GRPO: In-Situ Navigation Instruction Generation for the Visually Impaired via GRPO with LLM-as-Follower Reward**|Unconfirmed|[2506.04070](http://arxiv.org/abs/2506.04070)|null|
+|**2025-06-04**|**Mitigating Hallucinations in Large Vision-Language Models via Entity-Centric Multimodal Preference Optimization**|Unconfirmed|[2506.04039](http://arxiv.org/abs/2506.04039)|null|
+|**2025-06-04**|**Vocabulary-free few-shot learning for Vision-Language Models**|Unconfirmed|[2506.04005](http://arxiv.org/abs/2506.04005)|**[link](https://github.com/MaxZanella/vocabulary-free-FSL)**|
 |**2025-06-04**|**DiffCAP: Diffusion-based Cumulative Adversarial Purification for Vision Language Models**|Unconfirmed|[2506.03933](http://arxiv.org/abs/2506.03933)|**[link](https://github.com/JasonFu1998/DiffCAP)**|
 |**2025-06-04**|**Zero-Shot Temporal Interaction Localization for Egocentric Videos**|Unconfirmed|[2506.03662](http://arxiv.org/abs/2506.03662)|**[link](https://github.com/IRMVLab/EgoLoc)**|
 |**2025-06-04**|**Spatial Understanding from Videos: Structured Prompts Meet Simulation Data**|Unconfirmed|[2506.03642](http://arxiv.org/abs/2506.03642)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-30**|**GenSpace: Benchmarking Spatially-Aware Image Generation**|Unconfirmed|[2505.24870](http://arxiv.org/abs/2505.24870)|null|
 |**2025-05-30**|**Time Blindness: Why Video-Language Models Can't See What Humans Can?**|Unconfirmed|[2505.24867](http://arxiv.org/abs/2505.24867)|**[link](https://timeblindness.github.io)**|
 |**2025-05-30**|**Conformal Prediction for Zero-Shot Models**|Unconfirmed|[2505.24693](http://arxiv.org/abs/2505.24693)|**[link](https://github.com/jusiro/CLIP-Conformal)**|
-|**2025-05-30**|**BIMA: Bijective Maximum Likelihood Learning Approach to Hallucination Prediction and Mitigation in Large Vision-Language Models**|Unconfirmed|[2505.24649](http://arxiv.org/abs/2505.24649)|null|
-|**2025-05-30**|**SARD: A Large-Scale Synthetic Arabic OCR Dataset for Book-Style Text Recognition**|Unconfirmed|[2505.24600](http://arxiv.org/abs/2505.24600)|null|
-|**2025-05-30**|**AMIA: Automatic Masking and Joint Intention Analysis Makes LVLMs Robust Jailbreak Defenders**|Unconfirmed|[2505.24519](http://arxiv.org/abs/2505.24519)|null|
-|**2025-05-30**|**CaMMT: Benchmarking Culturally Aware Multimodal Machine Translation**|Unconfirmed|[2505.24456](http://arxiv.org/abs/2505.24456)|null|
-|**2025-05-30**|**Advancing Compositional Awareness in CLIP with Efficient Fine-Tuning**|Unconfirmed|[2505.24424](http://arxiv.org/abs/2505.24424)|null|
-|**2025-05-30**|**MMAFFBen: A Multilingual and Multimodal Affective Analysis Benchmark for Evaluating LLMs and VLMs**|Unconfirmed|[2505.24423](http://arxiv.org/abs/2505.24423)|**[link](https://github.com/lzw108/MMAFFBen)**|
-|**2025-05-30**|**Grid-LOGAT: Grid Based Local and Global Area Transcription for Video Question Answering**|Unconfirmed|[2505.24371](http://arxiv.org/abs/2505.24371)|null|
-|**2025-05-30**|**KEVER^2: Knowledge-Enhanced Visual Emotion Reasoning and Retrieval**|Unconfirmed|[2505.24342](http://arxiv.org/abs/2505.24342)|null|
-|**2025-05-30**|**Benchmarking Foundation Models for Zero-Shot Biometric Tasks**|Unconfirmed|[2505.24214](http://arxiv.org/abs/2505.24214)|null|
-|**2025-05-30**|**Bootstrapping LLM Robustness for VLM Safety via Reducing the Pretraining Modality Gap**|Unconfirmed|[2505.24208](http://arxiv.org/abs/2505.24208)|null|
-|**2025-05-30**|**DrVD-Bench: Do Vision-Language Models Reason Like Human Doctors in Medical Image Diagnosis?**|Unconfirmed|[2505.24173](http://arxiv.org/abs/2505.24173)|null|
-|**2025-05-30**|**CSVQA: A Chinese Multimodal Benchmark for Evaluating STEM Reasoning Capabilities of VLMs**|Unconfirmed|[2505.24120](http://arxiv.org/abs/2505.24120)|null|
-|**2025-05-29**|**mRAG: Elucidating the Design Space of Multi-modal Retrieval-Augmented Generation**|Unconfirmed|[2505.24073](http://arxiv.org/abs/2505.24073)|null|
-|**2025-05-29**|**Multi-RAG: A Multimodal Retrieval-Augmented Generation System for Adaptive Video Understanding**|Unconfirmed|[2505.23990](http://arxiv.org/abs/2505.23990)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>

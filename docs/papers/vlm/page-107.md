@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-27**|**A Novel Framework for Automated Explain Vision Model Using Vision-Language Models**|Unconfirmed|[2508.20227](http://arxiv.org/abs/2508.20227)|null|
+|**2025-08-27**|**Segmentation Assisted Incremental Test Time Adaptation in an Open World**|Unconfirmed|[2508.20029](http://arxiv.org/abs/2508.20029)|null|
+|**2025-08-27**|**SWIRL: A Staged Workflow for Interleaved Reinforcement Learning in Mobile GUI Control**|Unconfirmed|[2508.20018](http://arxiv.org/abs/2508.20018)|null|
+|**2025-08-27**|**GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity**|Unconfirmed|[2508.19972](http://arxiv.org/abs/2508.19972)|null|
+|**2025-08-27**|**Assessing the Geolocation Capabilities, Limitations and Societal Risks of Generative Vision-Language Models**|Unconfirmed|[2508.19967](http://arxiv.org/abs/2508.19967)|null|
+|**2025-08-27**|**KRETA: A Benchmark for Korean Reading and Reasoning in Text-Rich VQA Attuned to Diverse Visual Contexts**|Unconfirmed|[2508.19944](http://arxiv.org/abs/2508.19944)|**[link](https://github.com/tabtoyou/KRETA)**|
+|**2025-08-28**|**NLKI: A lightweight Natural Language Knowledge Integration Framework for Improving Small VLMs in Commonsense VQA Tasks**|Unconfirmed|[2508.19724](http://arxiv.org/abs/2508.19724)|null|
+|**2025-08-27**|**InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning**|Unconfirmed|[2508.19679](http://arxiv.org/abs/2508.19679)|null|
+|**2025-08-27**|**Self-Rewarding Vision-Language Model via Reasoning Decomposition**|Unconfirmed|[2508.19652](http://arxiv.org/abs/2508.19652)|null|
+|**2025-08-27**|**FakeSV-VLM: Taming VLM for Detecting Fake Short-Video News via Progressive Mixture-Of-Experts Adapter**|Unconfirmed|[2508.19639](http://arxiv.org/abs/2508.19639)|null|
+|**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|Unconfirmed|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
+|**2025-08-26**|**Fine-Tuning Vision-Language Models for Neutrino Event Analysis in High-Energy Physics Experiments**|Unconfirmed|[2508.19376](http://arxiv.org/abs/2508.19376)|null|
+|**2025-08-26**|**AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays**|Unconfirmed|[2508.19322](http://arxiv.org/abs/2508.19322)|**[link](https://github.com/XLIAaron/uncertainty-aware-cxr-agent)**|
+|**2025-10-01**|**Object Detection with Multimodal Large Vision-Language Models: An In-depth Review**|Unconfirmed|[2508.19294](http://arxiv.org/abs/2508.19294)|null|
 |**2025-08-26**|**Do LVLMs Know What They Know? A Systematic Study of Knowledge Boundary Perception in LVLMs**|Unconfirmed|[2508.19111](http://arxiv.org/abs/2508.19111)|null|
 |**2025-08-26**|**ProPy: Building Interactive Prompt Pyramids upon CLIP for Partially Relevant Video Retrieval**|Unconfirmed|[2508.19024](http://arxiv.org/abs/2508.19024)|**[link](https://github.com/BUAAPY/ProPy)**|
 |**2025-08-26**|**Ask Me Again Differently: GRAS for Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone**|Unconfirmed|[2508.18989](http://arxiv.org/abs/2508.18989)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-22**|**RAGSR: Regional Attention Guided Diffusion for Image Super-Resolution**|Unconfirmed|[2508.16158](http://arxiv.org/abs/2508.16158)|null|
 |**2025-08-22**|**Beyond Human-prompting: Adaptive Prompt Tuning with Semantic Alignment for Anomaly Detection**|Unconfirmed|[2508.16157](http://arxiv.org/abs/2508.16157)|null|
 |**2025-08-22**|**Prompting with Sign Parameters for Low-resource Sign Language Instruction Generation**|Unconfirmed|[2508.16076](http://arxiv.org/abs/2508.16076)|**[link](https://openreview.net/pdf?id=KkVMBkjbra)**|
-|**2025-08-22**|**Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants**|Unconfirmed|[2508.16070](http://arxiv.org/abs/2508.16070)|null|
-|**2025-08-21**|**Glo-VLMs: Leveraging Vision-Language Models for Fine-Grained Diseased Glomerulus Classification**|Unconfirmed|[2508.15960](http://arxiv.org/abs/2508.15960)|null|
-|**2025-08-21**|**Semantic-Aware Ship Detection with Vision-Language Integration**|Unconfirmed|[2508.15930](http://arxiv.org/abs/2508.15930)|null|
-|**2025-08-21**|**VT-LVLM-AR: A Video-Temporal Large Vision-Language Model Adapter for Fine-Grained Action Recognition in Long-Term Videos**|Unconfirmed|[2508.15903](http://arxiv.org/abs/2508.15903)|null|
-|**2025-08-21**|**LLM-empowered Dynamic Prompt Routing for Vision-Language Models Tuning under Long-Tailed Distributions**|Unconfirmed|[2508.15688](http://arxiv.org/abs/2508.15688)|null|
-|**2025-08-21**|**Mind and Motion Aligned: A Joint Evaluation IsaacSim Benchmark for Task Planning and Low-Level Policies in Mobile Manipulation**|Unconfirmed|[2508.15663](http://arxiv.org/abs/2508.15663)|null|
-|**2025-08-21**|**DesignCLIP: Multimodal Learning with CLIP for Design Patent Understanding**|Unconfirmed|[2508.15297](http://arxiv.org/abs/2508.15297)|null|
-|**2025-08-21**|**Normal and Abnormal Pathology Knowledge-Augmented Vision-Language Model for Anomaly Detection in Pathology Images**|Unconfirmed|[2508.15256](http://arxiv.org/abs/2508.15256)|**[link](https://github.com/QuIIL/ICCV2025_Ano-NAViLa)**|
-|**2025-08-21**|**Pathology-Informed Latent Diffusion Model for Anomaly Detection in Lymph Node Metastasis**|Unconfirmed|[2508.15236](http://arxiv.org/abs/2508.15236)|**[link](https://github.com/QuIIL/AnoPILaD)**|
-|**2025-08-21**|**See it. Say it. Sorted: Agentic System for Compositional Diagram Generation**|Unconfirmed|[2508.15222](http://arxiv.org/abs/2508.15222)|**[link](https://github.com/hantaoZhangrichard/see_it_say_it_sorted.git)**|
-|**2025-08-21**|**ContextualLVLM-Agent: A Holistic Framework for Multi-Turn Visually-Grounded Dialogue and Complex Instruction Following**|Unconfirmed|[2508.15164](http://arxiv.org/abs/2508.15164)|null|
-|**2025-08-20**|**MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs**|Unconfirmed|[2508.15036](http://arxiv.org/abs/2508.15036)|null|
-|**2025-08-20**|**WISE-FUSE: Efficient Whole Slide Image Encoding via Coarse-to-Fine Patch Selection with VLM and LLM Knowledge Fusion**|Unconfirmed|[2508.14537](http://arxiv.org/abs/2508.14537)|null|
-|**2025-08-19**|**Multi-Rationale Explainable Object Recognition via Contrastive Conditional Inference**|Unconfirmed|[2508.14280](http://arxiv.org/abs/2508.14280)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>

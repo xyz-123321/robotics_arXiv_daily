@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-30**|**SEA: Evaluating Sketch Abstraction Efficiency via Element-level Commonsense Visual Question Answering**|Unconfirmed|[2603.28363](http://arxiv.org/abs/2603.28363)|null|
+|**2026-03-30**|**Explaining CLIP Zero-shot Predictions Through Concepts**|Unconfirmed|[2603.28211](http://arxiv.org/abs/2603.28211)|**[link](https://github.com/oonat/ezpc)**|
+|**2026-03-30**|**$AutoDrive\text{-}P^3$ : Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning**|Unconfirmed|[2603.28116](http://arxiv.org/abs/2603.28116)|**[link](https://github.com/haha-yuki-haha/AutoDrive-P3)**|
+|**2026-03-30**|**Transcription and Recognition of Italian Parliamentary Speeches Using Vision-Language Models**|Unconfirmed|[2603.28103](http://arxiv.org/abs/2603.28103)|null|
+|**2026-03-30**|**MolmoPoint: Better Pointing for VLMs with Grounding Tokens**|Unconfirmed|[2603.28069](http://arxiv.org/abs/2603.28069)|null|
+|**2026-03-30**|**CLIP-AUTT: Test-Time Personalization with Action Unit Prompting for Fine-Grained Video Emotion Recognition**|Unconfirmed|[2603.27999](http://arxiv.org/abs/2603.27999)|null|
+|**2026-03-30**|**CDH-Bench: A Commonsense-Driven Hallucination Benchmark for Evaluating Visual Fidelity in Vision-Language Models**|Unconfirmed|[2603.27982](http://arxiv.org/abs/2603.27982)|null|
+|**2026-03-30**|**Learning Multi-View Spatial Reasoning from Cross-View Relations**|Unconfirmed|[2603.27967](http://arxiv.org/abs/2603.27967)|null|
+|**2026-03-30**|**Efficient Inference of Large Vision Language Models**|Unconfirmed|[2603.27960](http://arxiv.org/abs/2603.27960)|null|
+|**2026-03-30**|**JaWildText: A Benchmark for Vision-Language Models on Japanese Scene Text Understanding**|Unconfirmed|[2603.27942](http://arxiv.org/abs/2603.27942)|null|
+|**2026-03-29**|**OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery**|Unconfirmed|[2603.27645](http://arxiv.org/abs/2603.27645)|**[link](https://github.com/guoqi2002/OpenDPR)**|
+|**2026-03-29**|**RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition**|Unconfirmed|[2603.27571](http://arxiv.org/abs/2603.27571)|null|
+|**2026-03-29**|**Hidden Ads: Behavior Triggered Semantic Backdoors for Advertisement Injection in Vision Language Models**|Unconfirmed|[2603.27522](http://arxiv.org/abs/2603.27522)|null|
+|**2026-03-29**|**Streamlined Open-Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2603.27500](http://arxiv.org/abs/2603.27500)|**[link](https://github.com/MPI-Lab/SL-HOI)**|
 |**2026-03-29**|**Difference Feedback: Generating Multimodal Process-Level Supervision for VLM Reinforcement Learning**|Unconfirmed|[2603.27482](http://arxiv.org/abs/2603.27482)|null|
 |**2026-03-29**|**On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models**|Unconfirmed|[2603.27481](http://arxiv.org/abs/2603.27481)|null|
 |**2026-03-28**|**SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning**|Unconfirmed|[2603.27437](http://arxiv.org/abs/2603.27437)|**[link](https://spatial-stack.github.io/)**|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-25**|**MedOpenClaw: Auditable Medical Imaging Agents Reasoning over Uncurated Full Studies**|Unconfirmed|[2603.24649](http://arxiv.org/abs/2603.24649)|null|
 |**2026-03-25**|**Vision-Language Models vs Human: Perceptual Image Quality Assessment**|Unconfirmed|[2603.24578](http://arxiv.org/abs/2603.24578)|null|
 |**2026-03-25**|**VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models**|Unconfirmed|[2603.24575](http://arxiv.org/abs/2603.24575)|null|
-|**2026-03-25**|**LensWalk: Agentic Video Understanding by Planning How You See in Videos**|Unconfirmed|[2603.24558](http://arxiv.org/abs/2603.24558)|null|
-|**2026-03-25**|**Cross-Modal Prototype Alignment and Mixing for Training-Free Few-Shot Classification**|Unconfirmed|[2603.24528](http://arxiv.org/abs/2603.24528)|null|
-|**2026-03-25**|**Unleashing Vision-Language Semantics for Deepfake Video Detection**|Unconfirmed|[2603.24454](http://arxiv.org/abs/2603.24454)|**[link](https://github.com/mala-lab/VLAForge)**|
-|**2026-03-25**|**ViHOI: Human-Object Interaction Synthesis with Visual Priors**|Unconfirmed|[2603.24383](http://arxiv.org/abs/2603.24383)|null|
-|**2026-03-25**|**GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization**|Unconfirmed|[2603.24376](http://arxiv.org/abs/2603.24376)|null|
-|**2026-03-25**|**PP-OCRv5: A Specialized 5M-Parameter Model Rivaling Billion-Parameter Vision-Language Models on OCR Tasks**|Unconfirmed|[2603.24373](http://arxiv.org/abs/2603.24373)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
-|**2026-03-25**|**Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing**|Unconfirmed|[2603.24326](http://arxiv.org/abs/2603.24326)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
-|**2026-03-25**|**Language-Assisted Image Clustering Guided by Discriminative Relational Signals and Adaptive Semantic Centers**|Unconfirmed|[2603.24275](http://arxiv.org/abs/2603.24275)|null|
-|**2026-03-25**|**Memory-Augmented Vision-Language Agents for Persistent and Semantically Consistent Object Captioning**|Unconfirmed|[2603.24257](http://arxiv.org/abs/2603.24257)|null|
-|**2026-03-25**|**RVLM: Recursive Vision-Language Models with Adaptive Depth**|Unconfirmed|[2603.24224](http://arxiv.org/abs/2603.24224)|**[link](https://github.com/nican2018/rvlm)**|
-|**2026-03-25**|**Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection**|Unconfirmed|[2603.24181](http://arxiv.org/abs/2603.24181)|null|
-|**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|Unconfirmed|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
-|**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|Unconfirmed|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
-|**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|Unconfirmed|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 60 / 131 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>

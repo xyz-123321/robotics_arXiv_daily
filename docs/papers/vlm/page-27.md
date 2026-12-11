@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|Unconfirmed|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
+|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|Unconfirmed|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
+|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|Unconfirmed|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
+|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|Unconfirmed|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
+|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|Unconfirmed|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
+|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
+|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|Unconfirmed|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
+|**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|Unconfirmed|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
+|**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|Unconfirmed|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
+|**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|Unconfirmed|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
+|**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|Unconfirmed|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
+|**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|Unconfirmed|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
+|**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|Unconfirmed|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
+|**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|Unconfirmed|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
 |**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|Unconfirmed|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
 |**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|Unconfirmed|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
 |**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|Unconfirmed|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-24**|**Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines**|Unconfirmed|[2608.23176](http://arxiv.org/abs/2608.23176)|null|
 |**2026-08-24**|**CaRGo-T: Causal Reasoning Graph-of-Thought improves Multimodal Humor Comprehension**|Unconfirmed|[2608.23172](http://arxiv.org/abs/2608.23172)|**[link](https://github.com/abhi1nandy2/CaRGo-T)**|
 |**2026-08-24**|**An end-to-end-trained vision-language model for native-language prostate pathology report generation**|Unconfirmed|[2608.23143](http://arxiv.org/abs/2608.23143)|null|
-|**2026-08-24**|**Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?**|Unconfirmed|[2608.23074](http://arxiv.org/abs/2608.23074)|null|
-|**2026-08-24**|**Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia**|Unconfirmed|[2608.23065](http://arxiv.org/abs/2608.23065)|**[link](https://culturalmoment-benchmark.github.io/)**|
-|**2026-08-24**|**ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language Understanding**|Unconfirmed|[2608.22996](http://arxiv.org/abs/2608.22996)|**[link](https://github.com/baokou-fw2/ENCORE)**|
-|**2026-08-24**|**WADE: A Reasoning-Annotated Benchmark for Multi-Instance Floating-Waste Grounding with Compact Vision-Language Models**|Unconfirmed|[2608.22950](http://arxiv.org/abs/2608.22950)|null|
-|**2026-08-24**|**Knowing Isn't Always Saying: When Do Spatial Encodings Reach Answers in Vision-Language Models?**|Unconfirmed|[2608.22916](http://arxiv.org/abs/2608.22916)|null|
-|**2026-08-24**|**SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation**|Unconfirmed|[2608.22896](http://arxiv.org/abs/2608.22896)|null|
-|**2026-08-24**|**FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding**|Unconfirmed|[2608.22883](http://arxiv.org/abs/2608.22883)|null|
-|**2026-08-24**|**UniMem: Unifying Multimodal Memory and Control for Vision-Language-Action Models**|Unconfirmed|[2608.22869](http://arxiv.org/abs/2608.22869)|null|
-|**2026-08-24**|**SAVER: Selective Auditing of Verbal Evidence for Error Recovery in VLM Change Reasoning**|Unconfirmed|[2608.22857](http://arxiv.org/abs/2608.22857)|null|
-|**2026-08-21**|**VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences**|Unconfirmed|[2608.21357](http://arxiv.org/abs/2608.21357)|null|
-|**2026-08-21**|**ViTacPhys: Physical Property-Aware Grasping from Human Visual-Tactile Demonstrations**|Unconfirmed|[2608.21355](http://arxiv.org/abs/2608.21355)|**[link](https://vitacphys.github.io/ViTacPhys/)**|
-|**2026-08-21**|**Re $^3$ Cap: Retrieval-Guided Refinement for Image Captioning Enhancement via Reinforcement Learning**|Unconfirmed|[2608.21305](http://arxiv.org/abs/2608.21305)|null|
-|**2026-08-21**|**Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models**|Unconfirmed|[2608.21247](http://arxiv.org/abs/2608.21247)|null|
-|**2026-08-21**|**A VLM Answer Is Not an Anomaly Score: Rank Compression in Training-Free Video Anomaly Detection**|Unconfirmed|[2608.21244](http://arxiv.org/abs/2608.21244)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 27 / 131 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>

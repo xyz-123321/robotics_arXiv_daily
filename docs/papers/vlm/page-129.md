@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -33,6 +33,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-16**|**FLIP Reasoning Challenge**|Unconfirmed|[2504.12256](http://arxiv.org/abs/2504.12256)|**[link](https://github.com/aplesner/FLIP-Reasoning-Challenge)**|
+|**2025-04-16**|**Efficient Contrastive Decoding with Probabilistic Hallucination Detection - Mitigating Hallucinations in Large Vision Language Models -**|Unconfirmed|[2504.12137](http://arxiv.org/abs/2504.12137)|null|
+|**2025-04-17**|**Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions**|Unconfirmed|[2504.11967](http://arxiv.org/abs/2504.11967)|null|
+|**2025-04-16**|**Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning**|Unconfirmed|[2504.11930](http://arxiv.org/abs/2504.11930)|null|
+|**2025-04-16**|**A Visual RAG Pipeline for Few-Shot Fine-Grained Product Classification**|Unconfirmed|[2504.11838](http://arxiv.org/abs/2504.11838)|null|
+|**2025-04-17**|**DVLTA-VQA: Decoupled Vision-Language Modeling with Text-Guided Adaptation for Blind Video Quality Assessment**|Unconfirmed|[2504.11733](http://arxiv.org/abs/2504.11733)|null|
+|**2025-04-16**|**Interpreting the Linear Structure of Vision-language Model Embedding Spaces**|Unconfirmed|[2504.11695](http://arxiv.org/abs/2504.11695)|null|
+|**2025-04-16**|**VLM-Fuzz: Vision Language Model Assisted Recursive Depth-first Search Exploration for Effective UI Testing of Android Apps**|Unconfirmed|[2504.11675](http://arxiv.org/abs/2504.11675)|null|
+|**2025-04-15**|**Co-STAR: Collaborative Curriculum Self-Training with Adaptive Regularization for Source-Free Video Domain Adaptation**|Unconfirmed|[2504.11669](http://arxiv.org/abs/2504.11669)|**[link](https://github.com/Plrbear/Co-Star)**|
+|**2025-04-17**|**PATFinger: Prompt-Adapted Transferable Fingerprinting against Unauthorized Multimodal Dataset Usage**|Unconfirmed|[2504.11509](http://arxiv.org/abs/2504.11509)|null|
+|**2025-04-15**|**From Gaze to Insight: Bridging Human Visual Attention and Vision Language Model Explanation for Weakly-Supervised Medical Image Segmentation**|Unconfirmed|[2504.11368](http://arxiv.org/abs/2504.11368)|**[link](https://github.com/jingkunchen/FGI)**|
+|**2025-04-17**|**UI-E2I-Synth: Advancing GUI Grounding with Large-Scale Instruction Synthesis**|Unconfirmed|[2504.11257](http://arxiv.org/abs/2504.11257)|null|
+|**2025-04-15**|**R-TPT: Improving Adversarial Robustness of Vision-Language Models through Test-Time Prompt Tuning**|Unconfirmed|[2504.11195](http://arxiv.org/abs/2504.11195)|**[link](https://github.com/TomSheng21/R-TPT)**|
+|**2025-06-30**|**Benchmarking Vision Language Models on German Factual Data**|Unconfirmed|[2504.11108](http://arxiv.org/abs/2504.11108)|null|
 |**2025-04-16**|**Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR**|Unconfirmed|[2504.11101](http://arxiv.org/abs/2504.11101)|**[link](https://github.com/Aslan-yulong/consensus-entropy)**|
 |**2025-04-15**|**QAVA: Query-Agnostic Visual Attack to Large Vision-Language Models**|Unconfirmed|[2504.11038](http://arxiv.org/abs/2504.11038)|**[link](https://github.com/btzyd/qava)**|
 |**2025-04-15**|**LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation**|Unconfirmed|[2504.10854](http://arxiv.org/abs/2504.10854)|null|
@@ -69,24 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-10**|**TokenFocus-VQA: Enhancing Text-to-Image Alignment with Position-Aware Focus and Multi-Perspective Aggregations on LVLMs**|Unconfirmed|[2504.07556](http://arxiv.org/abs/2504.07556)|null|
 |**2025-04-10**|**Why We Feel: Breaking Boundaries in Emotional Reasoning with Multimodal Large Language Models**|Unconfirmed|[2504.07521](http://arxiv.org/abs/2504.07521)|**[link](https://github.com/lum1104/eibench)**|
 |**2025-04-10**|**Kimi-VL Technical Report**|Unconfirmed|[2504.07491](http://arxiv.org/abs/2504.07491)|**[link](https://github.com/moonshotai/kimi-vl)**|
-|**2025-04-09**|**Perception in Reflection**|Unconfirmed|[2504.07165](http://arxiv.org/abs/2504.07165)|null|
-|**2025-04-09**|**Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation**|Unconfirmed|[2504.07072](http://arxiv.org/abs/2504.07072)|null|
-|**2025-04-09**|**Are Vision-Language Models Ready for Dietary Assessment? Exploring the Next Frontier in AI-Powered Food Image Recognition**|Unconfirmed|[2504.06925](http://arxiv.org/abs/2504.06925)|**[link](https://github.com/AI4Food/FoodNExtDB)**|
-|**2025-04-09**|**MovSAM: A Single-image Moving Object Segmentation Framework Based on Deep Thinking**|Unconfirmed|[2504.06863](http://arxiv.org/abs/2504.06863)|**[link](https://github.com/IRMVLab/MovSAM)**|
-|**2025-04-09**|**ZIP: An Efficient Zeroth-order Prompt Tuning for Black-box Vision-Language Models**|Unconfirmed|[2504.06838](http://arxiv.org/abs/2504.06838)|null|
-|**2025-04-09**|**LVC: A Lightweight Compression Framework for Enhancing VLMs in Long Video Understanding**|Unconfirmed|[2504.06835](http://arxiv.org/abs/2504.06835)|null|
-|**2025-04-08**|**PromptHMR: Promptable Human Mesh Recovery**|Unconfirmed|[2504.06397](http://arxiv.org/abs/2504.06397)|**[link](https://yufu-wang.github.io/phmr-page)**|
-|**2025-04-08**|**SemiDAViL: Semi-supervised Domain Adaptation with Vision-Language Guidance for Semantic Segmentation**|Unconfirmed|[2504.06389](http://arxiv.org/abs/2504.06389)|**[link](https://github.com/hritam-98/SemiDAViL}{GitHub)**|
-|**2025-04-08**|**OmniSVG: A Unified Scalable Vector Graphics Generation Model**|Unconfirmed|[2504.06263](http://arxiv.org/abs/2504.06263)|**[link](https://omnisvg.github.io/)**|
-|**2025-04-08**|**Latent Multimodal Reconstruction for Misinformation Detection**|Unconfirmed|[2504.06010](http://arxiv.org/abs/2504.06010)|**[link](https://github.com/stevejpapad/miscaptioned-image-reconstruction)**|
-|**2025-04-08**|**Measuring Déjà vu Memorization Efficiently**|Unconfirmed|[2504.05651](http://arxiv.org/abs/2504.05651)|null|
-|**2025-04-08**|**A Lightweight Large Vision-language Model for Multimodal Medical Images**|Unconfirmed|[2504.05575](http://arxiv.org/abs/2504.05575)|null|
-|**2025-04-10**|**ChartQAPro: A More Diverse and Challenging Benchmark for Chart Question Answering**|Unconfirmed|[2504.05506](http://arxiv.org/abs/2504.05506)|**[link](https://github.com/vis-nlp/ChartQAPro)**|
-|**2025-04-07**|**Trust Through Transparency: Explainable Social Navigation for Autonomous Mobile Robots via Vision-Language Models**|Unconfirmed|[2504.05477](http://arxiv.org/abs/2504.05477)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 129 / 131 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>

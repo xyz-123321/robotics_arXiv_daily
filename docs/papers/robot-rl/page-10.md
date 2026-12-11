@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 538 篇 · 第 10 / 11 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 10 / 12 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -25,6 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <span aria-current="page">10</span>
 <a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 
@@ -32,6 +33,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Unconfirmed|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
+|**2026-11-04**|**Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement**|Unconfirmed|[2611.06905](https://arxiv.org/abs/2611.06905)|null|
+|**2026-11-04**|**Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models**|Unconfirmed|[2611.06817](https://arxiv.org/abs/2611.06817)|**[link](https://github.com/DAGroup-PKU/HumanNet/tree/Open-HumanWAM)**|
+|**2026-11-04**|**PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World**|Unconfirmed|[2611.06768](https://arxiv.org/abs/2611.06768)|null|
+|**2026-11-04**|**Compounding Physical RSI: Turning Execution Failure into Inherited Capability**|Unconfirmed|[2611.06654](https://arxiv.org/abs/2611.06654)|null|
+|**2026-11-04**|**Dynamic Shape Control of Soft Trunk Robots**|Unconfirmed|[2611.06625](https://arxiv.org/abs/2611.06625)|null|
+|**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|Unconfirmed|[2611.06564](https://arxiv.org/abs/2611.06564)|null|
+|**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Unconfirmed|[2611.06523](https://arxiv.org/abs/2611.06523)|null|
+|**2026-11-04**|**TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics**|Unconfirmed|[2611.06442](https://arxiv.org/abs/2611.06442)|null|
+|**2026-11-04**|**Beyond Terminal Constraints: Reliable Robot Control with Learned Safe Sets**|Unconfirmed|[2611.06196](https://arxiv.org/abs/2611.06196)|null|
+|**2026-11-04**|**Online Adaptation to Latent Physical Properties for Learning from Demonstration**|Unconfirmed|[2611.06118](https://arxiv.org/abs/2611.06118)|null|
+|**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](https://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
+|**2026-11-04**|**Diversity-Aware Experience Replay via Statistical Leverage Scores**|Unconfirmed|[2611.05929](https://arxiv.org/abs/2611.05929)|null|
+|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|Unconfirmed|[2611.05738](https://arxiv.org/abs/2611.05738)|null|
+|**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Unconfirmed|[2611.05667](https://arxiv.org/abs/2611.05667)|null|
+|**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|Unconfirmed|[2611.05372](https://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
+|**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|Unconfirmed|[2611.05295](https://arxiv.org/abs/2611.05295)|null|
 |**2026-11-03**|**WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation**|Unconfirmed|[2611.05129](https://arxiv.org/abs/2611.05129)|null|
 |**2026-11-03**|**LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models**|Unconfirmed|[2611.05093](https://arxiv.org/abs/2611.05093)|null|
 |**2026-11-03**|**CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2611.05080](https://arxiv.org/abs/2611.05080)|null|
@@ -65,27 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-01**|**Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining**|Unconfirmed|[2611.01565](https://arxiv.org/abs/2611.01565)|null|
 |**2026-10-31**|**Hi-CoLA: High Confidence Lower Bound Approximation Based Reinforcement Learning for Flex-Route Transit Operation Control**|Unconfirmed|[2611.01071](https://arxiv.org/abs/2611.01071)|null|
 |**2026-10-31**|**Behavioral Steering of Vision-Language-Action Models in the Low-Parameter Regime**|Unconfirmed|[2611.00522](https://arxiv.org/abs/2611.00522)|null|
-|**2026-10-31**|**WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation**|Unconfirmed|[2611.00513](https://arxiv.org/abs/2611.00513)|null|
-|**2026-10-30**|**OmniPiano: Diverse Dexterous Piano-Playing Challenges for Standard, Robust, Safe, and Multi-Agent RL**|Unconfirmed|[2611.00243](https://arxiv.org/abs/2611.00243)|null|
-|**2026-10-30**|**Hierarchical World Models with Implicit Dynamics**|Unconfirmed|[2610.42146](https://arxiv.org/abs/2610.42146)|null|
-|**2026-10-30**|**ROOF: Learning Humanoid Fall Recovery under Overhead Constraints**|Unconfirmed|[2610.42097](https://arxiv.org/abs/2610.42097)|null|
-|**2026-10-30**|**Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective**|Unconfirmed|[2610.41903](https://arxiv.org/abs/2610.41903)|null|
-|**2026-10-30**|**Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation**|Unconfirmed|[2610.41892](https://arxiv.org/abs/2610.41892)|**[link](https://youtu.be/H-u8buk86C0)**|
-|**2026-10-30**|**ResMerge: Residual Policy Learning and Merging for Continual Adaptation of Pre-trained Robot Policies**|Unconfirmed|[2610.41663](https://arxiv.org/abs/2610.41663)|**[link](https://github.com/ResMerge/resmerge-official)**|
-|**2026-10-30**|**SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models**|Unconfirmed|[2610.41408](https://arxiv.org/abs/2610.41408)|null|
-|**2026-10-30**|**Joint-Health-Aware Reinforcement Learning for Robust Robot Control Under Actuator Degradation**|Unconfirmed|[2610.41348](https://arxiv.org/abs/2610.41348)|null|
-|**2026-10-30**|**HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos**|Unconfirmed|[2610.41336](https://arxiv.org/abs/2610.41336)|null|
-|**2026-10-30**|**TRACE: Target-State Risk-Aligned Conditional Execution for Embodied Tracking**|Unconfirmed|[2610.41275](https://arxiv.org/abs/2610.41275)|null|
-|**2026-10-30**|**TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents**|Unconfirmed|[2610.41216](https://arxiv.org/abs/2610.41216)|**[link](https://garfield-kh.github.io/TinyAstral/)**|
-|**2026-10-29**|**FlapSim: A Composable MuJoCo Simulation Platform and Reduced-Order Aerodynamic Model Hierarchy for Flapping-Wing Robotics**|Unconfirmed|[2610.40902](https://arxiv.org/abs/2610.40902)|null|
-|**2026-10-29**|**CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents**|Unconfirmed|[2610.40799](https://arxiv.org/abs/2610.40799)|null|
-|**2026-10-29**|**JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning**|Unconfirmed|[2610.40356](https://arxiv.org/abs/2610.40356)|null|
-|**2026-10-29**|**LLM-guided Planar Loco-Manipulation for Quadruped Robots**|Unconfirmed|[2610.40248](https://arxiv.org/abs/2610.40248)|null|
-|**2026-10-29**|**Reinforcement Learning Under Runtime Confounding: Policy Learning and Off-Policy Evaluation**|Unconfirmed|[2610.40056](https://arxiv.org/abs/2610.40056)|null|
 
 </div>
 
-<p class="page-summary">共 538 篇 · 第 10 / 11 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 555 篇 · 第 10 / 12 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -95,6 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <span aria-current="page">10</span>
 <a href="./page-11.html">11</a>
+<a href="./page-12.html">12</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 

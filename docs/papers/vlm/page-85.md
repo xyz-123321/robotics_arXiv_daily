@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-15**|**Spatial-Aware VLA Pretraining through Visual-Physical Alignment from Human Videos**|Unconfirmed|[2512.13080](http://arxiv.org/abs/2512.13080)|null|
+|**2025-12-15**|**Forging a Dynamic Memory: Retrieval-Guided Continual Learning for Generalist Medical Foundation Models**|Unconfirmed|[2512.13072](http://arxiv.org/abs/2512.13072)|null|
+|**2025-12-15**|**GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training**|Unconfirmed|[2512.13043](http://arxiv.org/abs/2512.13043)|null|
+|**2025-12-15**|**TWLR: Text-Guided Weakly-Supervised Lesion Localization and Severity Regression for Explainable Diabetic Retinopathy Grading**|Unconfirmed|[2512.13008](http://arxiv.org/abs/2512.13008)|null|
+|**2025-12-14**|**SignRAG: A Retrieval-Augmented System for Scalable Zero-Shot Road Sign Recognition**|Unconfirmed|[2512.12885](http://arxiv.org/abs/2512.12885)|null|
+|**2025-12-14**|**VLG-Loc: Vision-Language Global Localization from Labeled Footprint Maps**|Unconfirmed|[2512.12793](http://arxiv.org/abs/2512.12793)|null|
+|**2025-12-14**|**Efficient Vision-Language Reasoning via Adaptive Token Pruning**|Unconfirmed|[2512.12701](http://arxiv.org/abs/2512.12701)|null|
+|**2025-12-14**|**Reassessing the Role of Supervised Fine-Tuning: An Empirical Study in VLM Reasoning**|Unconfirmed|[2512.12690](http://arxiv.org/abs/2512.12690)|null|
+|**2025-12-14**|**Content-Aware Ad Banner Layout Generation with Two-Stage Chain-of-Thought in Vision Language Models**|Unconfirmed|[2512.12596](http://arxiv.org/abs/2512.12596)|null|
+|**2025-12-14**|**From Tokens to Photons: Test-Time Physical Prompting for Vison-Language Models**|Unconfirmed|[2512.12571](http://arxiv.org/abs/2512.12571)|null|
+|**2025-12-13**|**Adaptive Detector-Verifier Framework for Zero-Shot Polyp Detection in Open-World Settings**|Unconfirmed|[2512.12492](http://arxiv.org/abs/2512.12492)|null|
+|**2025-12-13**|**More Than the Final Answer: Improving Visual Extraction and Logical Consistency in Vision-Language Models**|Unconfirmed|[2512.12487](http://arxiv.org/abs/2512.12487)|null|
+|**2025-12-12**|**Extending a Parliamentary Corpus with MPs' Tweets: Automatic Annotation and Evaluation Using MultiParTweet**|Unconfirmed|[2512.11567](http://arxiv.org/abs/2512.11567)|null|
+|**2025-12-12**|**VLM2GeoVec: Toward Universal Multimodal Embeddings for Remote Sensing**|Unconfirmed|[2512.11490](http://arxiv.org/abs/2512.11490)|**[link](https://github.com/emasa/VLM2GeoVec)**|
 |**2025-12-12**|**Minimal Clips, Maximum Salience: Long Video Summarization via Key Moment Extraction**|Unconfirmed|[2512.11399](http://arxiv.org/abs/2512.11399)|null|
 |**2025-12-12**|**The N-Body Problem: Parallel Execution from Single-Person Egocentric Video**|Unconfirmed|[2512.11393](http://arxiv.org/abs/2512.11393)|**[link](https://zhifanzhu.github.io/ego-nbody)**|
 |**2025-12-12**|**Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture**|Unconfirmed|[2512.11350](http://arxiv.org/abs/2512.11350)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-10**|**Defect-aware Hybrid Prompt Optimization via Progressive Tuning for Zero-Shot Multi-type Anomaly Detection and Segmentation**|Unconfirmed|[2512.09446](http://arxiv.org/abs/2512.09446)|null|
 |**2025-12-10**|**Representation Calibration and Uncertainty Guidance for Class-Incremental Learning based on Vision Language Model**|Unconfirmed|[2512.09441](http://arxiv.org/abs/2512.09441)|null|
 |**2025-12-10**|**View-on-Graph: Zero-shot 3D Visual Grounding via Vision-Language Reasoning on Scene Graphs**|Unconfirmed|[2512.09215](http://arxiv.org/abs/2512.09215)|null|
-|**2025-12-09**|**Prompt-Based Continual Compositional Zero-Shot Learning**|Unconfirmed|[2512.09172](http://arxiv.org/abs/2512.09172)|null|
-|**2025-12-09**|**ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors**|Unconfirmed|[2512.09056](http://arxiv.org/abs/2512.09056)|null|
-|**2025-12-09**|**Unified Diffusion Transformer for High-fidelity Text-Aware Image Restoration**|Unconfirmed|[2512.08922](http://arxiv.org/abs/2512.08922)|null|
-|**2025-12-09**|**SATGround: A Spatially-Aware Approach for Visual Grounding in Remote Sensing**|Unconfirmed|[2512.08881](http://arxiv.org/abs/2512.08881)|null|
-|**2025-12-09**|**Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference**|Unconfirmed|[2512.08860](http://arxiv.org/abs/2512.08860)|**[link](https://github.com/Amiton7/Tri-Bench.)**|
-|**2025-12-09**|**InfiniteVL: Synergizing Linear and Sparse Attention for Highly-Efficient, Unlimited-Input Vision-Language Models**|Unconfirmed|[2512.08829](http://arxiv.org/abs/2512.08829)|**[link](https://github.com/hustvl/InfiniteVL)**|
-|**2025-12-09**|**Training-Free Dual Hyperbolic Adapters for Better Cross-Modal Reasoning**|Unconfirmed|[2512.08820](http://arxiv.org/abs/2512.08820)|null|
-|**2025-12-09**|**Trajectory Densification and Depth from Perspective-based Blur**|Unconfirmed|[2512.08627](http://arxiv.org/abs/2512.08627)|null|
-|**2025-12-10**|**Mind to Hand: Purposeful Robotic Control via Embodied Reasoning**|Unconfirmed|[2512.08580](http://arxiv.org/abs/2512.08580)|null|
-|**2025-12-09**|**Beyond Real Weights: Hypercomplex Representations for Stable Quantization**|Unconfirmed|[2512.08524](http://arxiv.org/abs/2512.08524)|null|
-|**2025-12-10**|**OpenSubject: Leveraging Video-Derived Identity and Diversity Priors for Subject-driven Image Generation and Manipulation**|Unconfirmed|[2512.08294](http://arxiv.org/abs/2512.08294)|null|
-|**2025-12-09**|**PAVAS: Physics-Aware Video-to-Audio Synthesis**|Unconfirmed|[2512.08282](http://arxiv.org/abs/2512.08282)|null|
-|**2025-12-09**|**HybridToken-VLM: Hybrid Token Compression for Vision-Language Models**|Unconfirmed|[2512.08240](http://arxiv.org/abs/2512.08240)|**[link](https://github.com/jushengzhang/HybridToken-VLM)**|
-|**2025-12-09**|**Semantic-Metric Bayesian Risk Fields: Learning Robot Safety from Human Videos with a VLM Prior**|Unconfirmed|[2512.08233](http://arxiv.org/abs/2512.08233)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 85 / 131 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

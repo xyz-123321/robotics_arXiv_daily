@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-30**|**Bi-Manual Joint Camera Calibration and Scene Representation**|Unconfirmed|[2505.24819](http://arxiv.org/abs/2505.24819)|null|
+|**2025-05-30**|**MagicGripper: A Multimodal Sensor-Integrated Gripper for Contact-Rich Robotic Manipulation**|Unconfirmed|[2505.24382](http://arxiv.org/abs/2505.24382)|null|
+|**2025-05-30**|**Imitation Learning-Based Path Generation for the Complex Assembly of Deformable Objects**|Unconfirmed|[2505.24339](http://arxiv.org/abs/2505.24339)|null|
+|**2025-05-30**|**SR3D: Unleashing Single-view 3D Reconstruction for Transparent and Specular Object Grasping**|Unconfirmed|[2505.24305](http://arxiv.org/abs/2505.24305)|null|
+|**2025-05-30**|**Safety-Aware Robust Model Predictive Control for Robotic Arms in Dynamic Environments**|Unconfirmed|[2505.24209](http://arxiv.org/abs/2505.24209)|null|
+|**2025-05-30**|**Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control**|Unconfirmed|[2505.24198](http://arxiv.org/abs/2505.24198)|null|
+|**2025-05-29**|**Mobi- $π$ : Mobilizing Your Robot Learning Policy**|Unconfirmed|[2505.23692](http://arxiv.org/abs/2505.23692)|**[link](https://mobipi.github.io/)**|
+|**2025-05-30**|**Normalizing Flows are Capable Models for RL**|Unconfirmed|[2505.23527](http://arxiv.org/abs/2505.23527)|**[link](https://rajghugare19.github.io/nf4rl/)**|
+|**2025-05-29**|**Optimization-based Posture Generation for Whole-body Contact Motion by Contact Point Search on the Body Surface**|Unconfirmed|[2505.23501](http://arxiv.org/abs/2505.23501)|null|
+|**2025-05-29**|**Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents**|Unconfirmed|[2505.23450](http://arxiv.org/abs/2505.23450)|null|
+|**2025-05-29**|**Enhanced DACER Algorithm with High Diffusion Efficiency**|Unconfirmed|[2505.23426](http://arxiv.org/abs/2505.23426)|null|
+|**2025-05-29**|**RoboTransfer: Geometry-Consistent Video Diffusion for Robotic Visual Policy Transfer**|Unconfirmed|[2505.23171](http://arxiv.org/abs/2505.23171)|null|
+|**2025-05-28**|**SCIZOR: A Self-Supervised Approach to Data Curation for Large-Scale Imitation Learning**|Unconfirmed|[2505.22626](http://arxiv.org/abs/2505.22626)|null|
+|**2025-05-28**|**Hybrid Learning for Cold-Start-Aware Microservice Scheduling in Dynamic Edge Environments**|Unconfirmed|[2505.22424](http://arxiv.org/abs/2505.22424)|**[link](https://github.com/Blacktower27/CSDCRMDE)**|
+|**2025-05-28**|**Efficient Precision-Scalable Hardware for Microscaling (MX) Processing in Robotics Learning**|Unconfirmed|[2505.22404](http://arxiv.org/abs/2505.22404)|null|
+|**2025-05-28**|**State and Input Constrained Adaptive Tracking Control of Uncertain Euler-Lagrange Systems with Robustness and Feasibility Analysis**|Unconfirmed|[2505.22352](http://arxiv.org/abs/2505.22352)|null|
 |**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
 |**2025-05-28**|**Learning Compositional Behaviors from Demonstration and Language**|Unconfirmed|[2505.21981](http://arxiv.org/abs/2505.21981)|**[link](https://blade-bot.github.io/)**|
 |**2025-05-29**|**ChatVLA-2: Vision-Language-Action Model with Open-World Embodied Reasoning from Pretrained Knowledge**|Unconfirmed|[2505.21906](http://arxiv.org/abs/2505.21906)|**[link](https://chatvla-2.github.io/)**|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-24**|**Canonical Policy: Learning Canonical 3D Representation for Equivariant Policy**|Unconfirmed|[2505.18474](http://arxiv.org/abs/2505.18474)|null|
 |**2025-05-24**|**ManiFeel: Benchmarking and Understanding Visuotactile Manipulation Policy Learning**|Unconfirmed|[2505.18472](http://arxiv.org/abs/2505.18472)|null|
 |**2025-05-23**|**ProgRM: Build Better GUI Agents with Progress Rewards**|Unconfirmed|[2505.18121](http://arxiv.org/abs/2505.18121)|null|
-|**2025-05-23**|**Classification of assembly tasks combining multiple primitive actions using Transformers and xLSTMs**|Unconfirmed|[2505.18012](http://arxiv.org/abs/2505.18012)|null|
-|**2025-05-23**|**Is Single-View Mesh Reconstruction Ready for Robotics?**|Unconfirmed|[2505.17966](http://arxiv.org/abs/2505.17966)|null|
-|**2025-05-23**|**SynRES: Towards Referring Expression Segmentation in the Wild via Synthetic Data**|Unconfirmed|[2505.17695](http://arxiv.org/abs/2505.17695)|**[link](https://github.com/UTLLab/SynRES)**|
-|**2025-05-23**|**Learning Equilibria from Data: Provably Efficient Multi-Agent Imitation Learning**|Unconfirmed|[2505.17610](http://arxiv.org/abs/2505.17610)|null|
-|**2025-05-23**|**Dynamic Manipulation of Deformable Objects in 3D: Simulation, Benchmark and Learning Strategy**|Unconfirmed|[2505.17434](http://arxiv.org/abs/2505.17434)|null|
-|**2025-05-23**|**Bootstrapping Imitation Learning for Long-horizon Manipulation via Hierarchical Data Collection Space**|Unconfirmed|[2505.17389](http://arxiv.org/abs/2505.17389)|null|
-|**2025-05-22**|**ScanBot: Towards Intelligent Surface Scanning in Embodied Robotic Systems**|Unconfirmed|[2505.17295](http://arxiv.org/abs/2505.17295)|null|
-|**2025-05-22**|**CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning**|Unconfirmed|[2505.17006](http://arxiv.org/abs/2505.17006)|null|
-|**2025-05-22**|**3D Equivariant Visuomotor Policy Learning via Spherical Projection**|Unconfirmed|[2505.16969](http://arxiv.org/abs/2505.16969)|null|
-|**2025-05-22**|**Efficient Online RL Fine Tuning with Offline Pre-trained Policy Only**|Unconfirmed|[2505.16856](http://arxiv.org/abs/2505.16856)|null|
-|**2025-05-22**|**Find the Fruit: Designing a Zero-Shot Sim2Real Deep RL Planner for Occlusion Aware Plant Manipulation**|Unconfirmed|[2505.16547](http://arxiv.org/abs/2505.16547)|null|
-|**2025-05-24**|**ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models**|Unconfirmed|[2505.16517](http://arxiv.org/abs/2505.16517)|null|
-|**2025-05-22**|**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**|Unconfirmed|[2505.16289](http://arxiv.org/abs/2505.16289)|null|
-|**2025-05-22**|**SEM: Enhancing Spatial Understanding for Robust Robot Manipulation**|Unconfirmed|[2505.16196](http://arxiv.org/abs/2505.16196)|null|
-|**2025-05-22**|**Tactile-based Reinforcement Learning for Adaptive Grasping under Observation Uncertainties**|Unconfirmed|[2505.16167](http://arxiv.org/abs/2505.16167)|null|
-|**2025-05-21**|**WaveTouch: Active Tactile Sensing Using Vibro-Feedback for Classification of Variable Stiffness and Infill Density Objects**|Unconfirmed|[2505.16062](http://arxiv.org/abs/2505.16062)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 81 / 87 页 · 显示 4001–4050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-80.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-11**|**TAG: A Simple Yet Effective Temporal-Aware Approach for Zero-Shot Video Temporal Grounding**|Unconfirmed|[2508.07925](http://arxiv.org/abs/2508.07925)|**[link](https://github.com/Nuetee/TAG)**|
+|**2025-08-11**|**RSVLM-QA: A Benchmark Dataset for Remote Sensing Vision Language Model-based Question Answering**|Unconfirmed|[2508.07918](http://arxiv.org/abs/2508.07918)|null|
+|**2025-08-11**|**CATP: Contextually Adaptive Token Pruning for Efficient and Enhanced Multimodal In-Context Learning**|Unconfirmed|[2508.07871](http://arxiv.org/abs/2508.07871)|null|
+|**2025-08-11**|**Effortless Vision-Language Model Specialization in Histopathology without Annotation**|Unconfirmed|[2508.07835](http://arxiv.org/abs/2508.07835)|**[link](https://github.com/DeepMicroscopy/Annotation-free-VLM-specialization)**|
+|**2025-08-11**|**MIMIC: Multimodal Inversion for Model Interpretation and Conceptualization**|Unconfirmed|[2508.07833](http://arxiv.org/abs/2508.07833)|**[link](https://anaekin.github.io/MIMIC)**|
+|**2025-08-11**|**Architectural Co-Design for Zero-Shot Anomaly Detection: Decoupling Representation and Dynamically Fusing Features in CLIP**|Unconfirmed|[2508.07819](http://arxiv.org/abs/2508.07819)|**[link](https://github.com/cockmake/ACD-CLIP)**|
+|**2025-08-11**|**SwarmVLM: VLM-Guided Impedance Control for Autonomous Navigation of Heterogeneous Robots in Dynamic Warehousing**|Unconfirmed|[2508.07814](http://arxiv.org/abs/2508.07814)|null|
+|**2025-08-11**|**Grasp-HGN: Grasping the Unexpected**|Unconfirmed|[2508.07648](http://arxiv.org/abs/2508.07648)|null|
+|**2025-08-11**|**Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents**|Unconfirmed|[2508.07642](http://arxiv.org/abs/2508.07642)|null|
+|**2025-08-11**|**InterChart: Benchmarking Visual Reasoning Across Decomposed and Distributed Chart Information**|Unconfirmed|[2508.07630](http://arxiv.org/abs/2508.07630)|null|
+|**2025-08-11**|**AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning**|Unconfirmed|[2508.07626](http://arxiv.org/abs/2508.07626)|null|
+|**2025-08-11**|**Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2508.07570](http://arxiv.org/abs/2508.07570)|null|
+|**2025-08-10**|**FormCoach: Lift Smarter, Not Harder**|Unconfirmed|[2508.07501](http://arxiv.org/abs/2508.07501)|null|
+|**2025-08-10**|**Freeze and Reveal: Exposing Modality Bias in Vision-Language Models**|Unconfirmed|[2508.07432](http://arxiv.org/abs/2508.07432)|null|
 |**2025-08-10**|**AgriVLN: Vision-and-Language Navigation for Agricultural Robots**|Unconfirmed|[2508.07406](http://arxiv.org/abs/2508.07406)|**[link](https://github.com/AlexTraveling/AgriVLN)**|
 |**2025-08-10**|**Small-Large Collaboration: Training-efficient Concept Personalization for Large VLM using a Meta Personalized Small VLM**|Unconfirmed|[2508.07260](http://arxiv.org/abs/2508.07260)|**[link](https://github.com/Hhankyangg/SLC)**|
 |**2025-08-08**|**Uncertainty-quantified Rollout Policy Adaptation for Unlabelled Cross-domain Temporal Grounding**|Unconfirmed|[2508.06317](http://arxiv.org/abs/2508.06317)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-06**|**Dual-Stream Attention with Multi-Modal Queries for Object Detection in Transportation Applications**|Unconfirmed|[2508.04868](http://arxiv.org/abs/2508.04868)|**[link](https://github.com/DET-LIP/DAMM}{GitHub)**|
 |**2025-08-01**|**MMRAG-DocQA: A Multi-Modal Retrieval-Augmented Generation Method for Document Question-Answering with Hierarchical Index and Multi-Granularity Retrieval**|Unconfirmed|[2508.00579](http://arxiv.org/abs/2508.00579)|null|
 |**2025-08-01**|**Training-Free Class Purification for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2508.00557](http://arxiv.org/abs/2508.00557)|null|
-|**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|Unconfirmed|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
-|**2025-08-01**|**Your other Left! Vision-Language Models Fail to Identify Relative Positions in Medical Images**|Unconfirmed|[2508.00549](http://arxiv.org/abs/2508.00549)|null|
-|**2025-08-01**|**EFlat-LoRA: Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond**|Unconfirmed|[2508.00522](http://arxiv.org/abs/2508.00522)|null|
-|**2025-08-01**|**When Vision-Language Model (VLM) Meets Beam Prediction: A Multimodal Contrastive Learning Framework**|Unconfirmed|[2508.00456](http://arxiv.org/abs/2508.00456)|null|
-|**2025-08-01**|**CLIPTime: Time-Aware Multimodal Representation Learning from Images and Text**|Unconfirmed|[2508.00447](http://arxiv.org/abs/2508.00447)|null|
-|**2025-08-01**|**AutoDebias: Automated Framework for Debiasing Text-to-Image Models**|Unconfirmed|[2508.00445](http://arxiv.org/abs/2508.00445)|null|
-|**2025-08-01**|**Sari Sandbox: A Virtual Retail Store Environment for Embodied AI Agents**|Unconfirmed|[2508.00400](http://arxiv.org/abs/2508.00400)|**[link](https://github.com/upeee/sari-sandbox-env)**|
-|**2025-08-01**|**iSafetyBench: A video-language benchmark for safety in industrial environment**|Unconfirmed|[2508.00399](http://arxiv.org/abs/2508.00399)|**[link](https://github.com/iSafetyBench/data)**|
-|**2025-08-01**|**Decouple before Align: Visual Disentanglement Enhances Prompt Tuning**|Unconfirmed|[2508.00395](http://arxiv.org/abs/2508.00395)|**[link](https://github.com/Ferenas/DAPT)**|
-|**2025-08-01**|**SA-GCS: Semantic-Aware Gaussian Curriculum Scheduling for UAV Vision-Language Navigation**|Unconfirmed|[2508.00390](http://arxiv.org/abs/2508.00390)|null|
-|**2025-08-01**|**CoRGI: Verified Chain-of-Thought Reasoning with Visual Grounding**|Unconfirmed|[2508.00378](http://arxiv.org/abs/2508.00378)|null|
-|**2025-08-01**|**Analyze-Prompt-Reason: A Collaborative Agent-Based Framework for Multi-Image Vision-Language Reasoning**|Unconfirmed|[2508.00356](http://arxiv.org/abs/2508.00356)|null|
-|**2025-08-01**|**Evaluating the Efficacy of Large Language Models for Generating Fine-Grained Visual Privacy Policies in Homes**|Unconfirmed|[2508.00321](http://arxiv.org/abs/2508.00321)|null|
-|**2025-08-01**|**DocTron-Formula: Generalized Formula Recognition in Complex and Structured Scenarios**|Unconfirmed|[2508.00311](http://arxiv.org/abs/2508.00311)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 110 / 131 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>

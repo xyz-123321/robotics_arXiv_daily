@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-31**|**SciFigPlag-Bench: A Benchmark for Provenance-Aware Scientific Figure Plagiarism Detection**|Unconfirmed|[2607.29124](http://arxiv.org/abs/2607.29124)|null|
+|**2026-07-31**|**A Formalism-Aware Reward Loop for Handwritten UML-to-PlantUML Generation**|Unconfirmed|[2607.28987](http://arxiv.org/abs/2607.28987)|null|
+|**2026-07-31**|**Visual Distribution Anchoring for Efficient Prompt Tuning**|Unconfirmed|[2607.28967](http://arxiv.org/abs/2607.28967)|null|
+|**2026-07-30**|**ReToken: One Token to Improve Vision-Language Models for Visual Retrieval**|Unconfirmed|[2607.28627](http://arxiv.org/abs/2607.28627)|**[link](https://github.com/avaxiao/ReToken)**|
+|**2026-07-30**|**OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models**|Unconfirmed|[2607.28609](http://arxiv.org/abs/2607.28609)|null|
+|**2026-07-30**|**ScaFE: Data-Efficient Scar Classification with LLM-Generated Clinical Feature Programs**|Unconfirmed|[2607.28538](http://arxiv.org/abs/2607.28538)|null|
+|**2026-07-30**|**MarkushGlyph and OCSRGlyph: Improved Chemical Structure Recognition**|Unconfirmed|[2607.28532](http://arxiv.org/abs/2607.28532)|null|
+|**2026-07-30**|**A report-grounded vision-language foundation model for colonoscopy from 280000 routine reports**|Unconfirmed|[2607.28466](http://arxiv.org/abs/2607.28466)|null|
+|**2026-07-30**|**Can Vision-Language Models Reason about AI Edits in Images?**|Unconfirmed|[2607.28464](http://arxiv.org/abs/2607.28464)|null|
+|**2026-07-30**|**VisualRouter: Query-Grounded Visual Sampling for Long Video Understanding**|Unconfirmed|[2607.28463](http://arxiv.org/abs/2607.28463)|null|
+|**2026-07-30**|**ViewMind3D: Modular View-Aware Inference for Training-Free 3D-QA**|Unconfirmed|[2607.28442](http://arxiv.org/abs/2607.28442)|null|
+|**2026-07-30**|**Beyond Visual Ambiguity: Guiding Robust Monocular Depth Estimation in Challenging Scenarios via Detailed Long Captions**|Unconfirmed|[2607.28285](http://arxiv.org/abs/2607.28285)|null|
+|**2026-07-30**|**Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation**|Unconfirmed|[2607.28269](http://arxiv.org/abs/2607.28269)|null|
+|**2026-07-30**|**FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification**|Unconfirmed|[2607.28225](http://arxiv.org/abs/2607.28225)|**[link](https://github.com/Mosi-AI/FaithEyes)**|
 |**2026-07-30**|**Scaling Vision-Language Models Is Not Enough to Mitigate Bias**|Unconfirmed|[2607.28211](http://arxiv.org/abs/2607.28211)|null|
 |**2026-07-30**|**One Anchor for All: Unified Multilingual and Multimodal Safety Alignment for LVLMs**|Unconfirmed|[2607.27917](http://arxiv.org/abs/2607.27917)|null|
 |**2026-07-30**|**A Cross-Architecture Audit of Direction-Based Inference-Time Defences in Vision-Language Models**|Unconfirmed|[2607.27910](http://arxiv.org/abs/2607.27910)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-28**|**Instruction-based Image Editing: A Survey on Data, Models, Evaluation, and Applications**|Unconfirmed|[2607.25642](http://arxiv.org/abs/2607.25642)|null|
 |**2026-07-28**|**Forensic Reproducibility Audit of a Radiology Vision-Language Model Benchmark: From Intended Protocol to Released Artifact**|Unconfirmed|[2607.25589](http://arxiv.org/abs/2607.25589)|**[link](https://doi.org/10.5281/zenodo.21629849)**|
 |**2026-07-28**|**Argus-Unified: Towards A Compact and Economical Unified Model for Image Understanding and Generation**|Unconfirmed|[2607.25527](http://arxiv.org/abs/2607.25527)|null|
-|**2026-07-28**|**Architectural Backdoors in Vision-Language Model Supply Chains via Representation Steering**|Unconfirmed|[2607.25479](http://arxiv.org/abs/2607.25479)|null|
-|**2026-07-28**|**Towards Reliable Stain Transfer: An Iterative Data-Model Co-Optimization Framework Based on Multimodal Expert-Guided Assessment**|Unconfirmed|[2607.25393](http://arxiv.org/abs/2607.25393)|**[link](https://github.com/SikangSHU/DMCoStain)**|
-|**2026-07-27**|**IMPRINT: Image-Conditioned Query Enrichment for Long-Tail Object Goal Navigation**|Unconfirmed|[2607.25106](http://arxiv.org/abs/2607.25106)|**[link](https://github.com/JelinR/IMPRINT)**|
-|**2026-07-27**|**Mage-VL: An Efficient Codec-Native Streaming Multimodal Foundation Model**|Unconfirmed|[2607.24904](http://arxiv.org/abs/2607.24904)|**[link](https://microsoft.github.io/Mage)**|
-|**2026-07-27**|**Harm is not Universal: Community-Specific Toxicity Detection is Urgently Needed**|Unconfirmed|[2607.24898](http://arxiv.org/abs/2607.24898)|null|
-|**2026-07-27**|**KANEx: Translating Kolmogorov-Arnold Networks' Interpretability to Medical Explainability**|Unconfirmed|[2607.24730](http://arxiv.org/abs/2607.24730)|null|
-|**2026-07-27**|**ERUnderstand: Evaluating Vision-Language Models on Structured ER Diagrams**|Unconfirmed|[2607.24707](http://arxiv.org/abs/2607.24707)|**[link](https://github.com/salinaria/ERUnderstand)**|
-|**2026-07-27**|**Evidence Attribution in Visual Document Understanding without Coordinates or Region Labels**|Unconfirmed|[2607.24651](http://arxiv.org/abs/2607.24651)|**[link](https://github.com/Ryenhails/quote-and-retrieve)**|
-|**2026-07-27**|**Test-Time Adaptation via Dual Distillation for Videos Under Severe Distribution Shifts**|Unconfirmed|[2607.24611](http://arxiv.org/abs/2607.24611)|null|
-|**2026-07-27**|**CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding**|Unconfirmed|[2607.24582](http://arxiv.org/abs/2607.24582)|null|
-|**2026-07-27**|**DeCoRAG: Cognitive Decoupling and Semantic-Aware Cropping for Complex Document Understanding**|Unconfirmed|[2607.24554](http://arxiv.org/abs/2607.24554)|null|
-|**2026-07-27**|**DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes**|Unconfirmed|[2607.24516](http://arxiv.org/abs/2607.24516)|null|
-|**2026-07-27**|**Bigger or Cheaper? Scale and Quantization Effects on Uncertainty Signals in Vision-Language Models Under Image Degradation**|Unconfirmed|[2607.24440](http://arxiv.org/abs/2607.24440)|**[link](https://github.com/Asif-Ferdous/vlm-scale-quant)**|
-|**2026-07-27**|**MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning**|Unconfirmed|[2607.24424](http://arxiv.org/abs/2607.24424)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 34 / 131 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

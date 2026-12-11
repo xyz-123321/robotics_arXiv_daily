@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 18 / 131 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 18 / 131 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|Unconfirmed|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
+|**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|Unconfirmed|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
+|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|Unconfirmed|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
+|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|Unconfirmed|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
+|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|Unconfirmed|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
+|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|Unconfirmed|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
+|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|Unconfirmed|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
+|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|Unconfirmed|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
+|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
+|**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
+|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
+|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
+|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
+|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
 |**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|Unconfirmed|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
 |**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
 |**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|Unconfirmed|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
 |**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|Unconfirmed|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
 |**2026-09-28**|**SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization**|Unconfirmed|[2609.34884](http://arxiv.org/abs/2609.34884)|null|
-|**2026-09-28**|**P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration**|Unconfirmed|[2609.34867](http://arxiv.org/abs/2609.34867)|null|
-|**2026-09-28**|**When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model**|Unconfirmed|[2609.34861](http://arxiv.org/abs/2609.34861)|**[link](https://github.com/kmc3661/DeFT)**|
-|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|Unconfirmed|[2609.34826](http://arxiv.org/abs/2609.34826)|**[link](https://github.com/yuh-zha/WM-VLM)**|
-|**2026-09-28**|**From Perception to Integration: Revisiting the Internal Dynamics of Reasoning in Vision-Language Models**|Unconfirmed|[2609.34809](http://arxiv.org/abs/2609.34809)|**[link](https://github.com/allenxu09/from-perception-to-integration)**|
-|**2026-09-28**|**ControlTrace: Recovering Control Fields for Hidden-Content Recognition**|Unconfirmed|[2609.34807](http://arxiv.org/abs/2609.34807)|null|
-|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|Unconfirmed|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
-|**2026-09-28**|**When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**|Unconfirmed|[2609.34781](http://arxiv.org/abs/2609.34781)|null|
-|**2026-09-28**|**Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models**|Unconfirmed|[2609.34765](http://arxiv.org/abs/2609.34765)|**[link](https://github.com/kmc3661/BFQ)**|
-|**2026-09-28**|**PanoVLN: Towards Effective Panoramic Vision-and-Language Navigation**|Unconfirmed|[2609.34759](http://arxiv.org/abs/2609.34759)|**[link](https://wangzhen-w.github.io/PanoVLN/)**|
-|**2026-09-28**|**Do Emotion Concepts Generalize Across Sources, Modalities, and Architectures in Vision-Language Models?**|Unconfirmed|[2609.34742](http://arxiv.org/abs/2609.34742)|null|
-|**2026-09-28**|**Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective**|Unconfirmed|[2609.34652](http://arxiv.org/abs/2609.34652)|**[link](https://github.com/Levi-Ackman/ViRe)**|
-|**2026-09-28**|**Backdoor as Probe: Test-Time Adversarial Defense for CLIP**|Unconfirmed|[2609.34641](http://arxiv.org/abs/2609.34641)|null|
-|**2026-09-25**|**Structured Reasoning Agentic Framework for Interpretable Critical View of Safety Assessment**|Unconfirmed|[2609.31524](http://arxiv.org/abs/2609.31524)|null|
-|**2026-09-25**|**SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery**|Unconfirmed|[2609.31507](http://arxiv.org/abs/2609.31507)|**[link](https://eku127.github.io/SatNav/)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 18 / 131 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 18 / 131 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

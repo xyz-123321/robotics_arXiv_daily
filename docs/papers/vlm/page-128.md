@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-127.html" rel="prev">上一页</a>
@@ -34,6 +34,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-24**|**Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation**|Unconfirmed|[2504.17207](http://arxiv.org/abs/2504.17207)|**[link](https://apc-vlm.github.io/)**|
+|**2025-04-23**|**Distilling semantically aware orders for autoregressive image generation**|Unconfirmed|[2504.17069](http://arxiv.org/abs/2504.17069)|null|
+|**2025-04-23**|**DyMU: Dynamic Merging and Virtual Unmerging for Efficient VLMs**|Unconfirmed|[2504.17040](http://arxiv.org/abs/2504.17040)|null|
+|**2025-04-24**|**V $^2$ R-Bench: Holistically Evaluating LVLM Robustness to Fundamental Visual Variations**|Unconfirmed|[2504.16727](http://arxiv.org/abs/2504.16727)|null|
+|**2025-04-23**|**Streetscape Analysis with Generative AI (SAGAI): Vision-Language Assessment and Mapping of Urban Scenes**|Unconfirmed|[2504.16538](http://arxiv.org/abs/2504.16538)|null|
+|**2025-04-23**|**TraveLLaMA: Facilitating Multi-modal Large Language Models to Understand Urban Scenes and Provide Travel Assistance**|Unconfirmed|[2504.16505](http://arxiv.org/abs/2504.16505)|null|
+|**2025-04-23**|**FrogDogNet: Fourier frequency Retained visual prompt Output Guidance for Domain Generalization of CLIP in Remote Sensing**|Unconfirmed|[2504.16433](http://arxiv.org/abs/2504.16433)|**[link](https://github.com/HariseetharamG/FrogDogNet)**|
+|**2025-04-22**|**CLIP-IT: CLIP-based Pairing for Histology Images Classification**|Unconfirmed|[2504.16181](http://arxiv.org/abs/2504.16181)|null|
+|**2025-04-22**|**MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention**|Unconfirmed|[2504.16083](http://arxiv.org/abs/2504.16083)|null|
+|**2025-04-22**|**MR. Video: "MapReduce" is the Principle for Long Video Understanding**|Unconfirmed|[2504.16082](http://arxiv.org/abs/2504.16082)|**[link](https://github.com/ziqipang/MR-Video)**|
+|**2025-04-22**|**Describe Anything: Detailed Localized Image and Video Captioning**|Unconfirmed|[2504.16072](http://arxiv.org/abs/2504.16072)|**[link](https://describe-anything.github.io/)**|
+|**2025-04-22**|**Vision language models are unreliable at trivial spatial cognition**|Unconfirmed|[2504.16061](http://arxiv.org/abs/2504.16061)|null|
+|**2025-04-22**|**Vision-Language Models Are Not Pragmatically Competent in Referring Expression Generation**|Unconfirmed|[2504.16060](http://arxiv.org/abs/2504.16060)|**[link](https://vlm-reg.github.io/)**|
+|**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|Unconfirmed|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
 |**2025-04-22**|**LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale**|Unconfirmed|[2504.16030](http://arxiv.org/abs/2504.16030)|null|
 |**2025-04-24**|**Meta-Entity Driven Triplet Mining for Aligning Medical Vision-Language Models**|Unconfirmed|[2504.15929](http://arxiv.org/abs/2504.15929)|null|
 |**2025-04-21**|**CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting**|Unconfirmed|[2504.15485](http://arxiv.org/abs/2504.15485)|**[link](https://github.com/atinpothiraj/CAPTURe)**|
@@ -70,24 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-17**|**Embodied-R: Collaborative Framework for Activating Embodied Spatial Reasoning in Foundation Models via Reinforcement Learning**|Unconfirmed|[2504.12680](http://arxiv.org/abs/2504.12680)|**[link](https://github.com/embodiedcity/embodied-r.code)**|
 |**2025-04-17**|**VLMGuard-R1: Proactive Safety Alignment for VLMs via Reasoning-Driven Prompt Optimization**|Unconfirmed|[2504.12661](http://arxiv.org/abs/2504.12661)|null|
 |**2025-04-16**|**Sparsity Outperforms Low-Rank Projections in Few-Shot Adaptation**|Unconfirmed|[2504.12436](http://arxiv.org/abs/2504.12436)|**[link](https://github.com/nairouz/SO)**|
-|**2025-04-16**|**FLIP Reasoning Challenge**|Unconfirmed|[2504.12256](http://arxiv.org/abs/2504.12256)|**[link](https://github.com/aplesner/FLIP-Reasoning-Challenge)**|
-|**2025-04-16**|**Efficient Contrastive Decoding with Probabilistic Hallucination Detection - Mitigating Hallucinations in Large Vision Language Models -**|Unconfirmed|[2504.12137](http://arxiv.org/abs/2504.12137)|null|
-|**2025-04-17**|**Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions**|Unconfirmed|[2504.11967](http://arxiv.org/abs/2504.11967)|null|
-|**2025-04-16**|**Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning**|Unconfirmed|[2504.11930](http://arxiv.org/abs/2504.11930)|null|
-|**2025-04-16**|**A Visual RAG Pipeline for Few-Shot Fine-Grained Product Classification**|Unconfirmed|[2504.11838](http://arxiv.org/abs/2504.11838)|null|
-|**2025-04-17**|**DVLTA-VQA: Decoupled Vision-Language Modeling with Text-Guided Adaptation for Blind Video Quality Assessment**|Unconfirmed|[2504.11733](http://arxiv.org/abs/2504.11733)|null|
-|**2025-04-16**|**Interpreting the Linear Structure of Vision-language Model Embedding Spaces**|Unconfirmed|[2504.11695](http://arxiv.org/abs/2504.11695)|null|
-|**2025-04-16**|**VLM-Fuzz: Vision Language Model Assisted Recursive Depth-first Search Exploration for Effective UI Testing of Android Apps**|Unconfirmed|[2504.11675](http://arxiv.org/abs/2504.11675)|null|
-|**2025-04-15**|**Co-STAR: Collaborative Curriculum Self-Training with Adaptive Regularization for Source-Free Video Domain Adaptation**|Unconfirmed|[2504.11669](http://arxiv.org/abs/2504.11669)|**[link](https://github.com/Plrbear/Co-Star)**|
-|**2025-04-17**|**PATFinger: Prompt-Adapted Transferable Fingerprinting against Unauthorized Multimodal Dataset Usage**|Unconfirmed|[2504.11509](http://arxiv.org/abs/2504.11509)|null|
-|**2025-04-15**|**From Gaze to Insight: Bridging Human Visual Attention and Vision Language Model Explanation for Weakly-Supervised Medical Image Segmentation**|Unconfirmed|[2504.11368](http://arxiv.org/abs/2504.11368)|**[link](https://github.com/jingkunchen/FGI)**|
-|**2025-04-17**|**UI-E2I-Synth: Advancing GUI Grounding with Large-Scale Instruction Synthesis**|Unconfirmed|[2504.11257](http://arxiv.org/abs/2504.11257)|null|
-|**2025-04-15**|**R-TPT: Improving Adversarial Robustness of Vision-Language Models through Test-Time Prompt Tuning**|Unconfirmed|[2504.11195](http://arxiv.org/abs/2504.11195)|**[link](https://github.com/TomSheng21/R-TPT)**|
-|**2025-06-30**|**Benchmarking Vision Language Models on German Factual Data**|Unconfirmed|[2504.11108](http://arxiv.org/abs/2504.11108)|null|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-127.html" rel="prev">上一页</a>

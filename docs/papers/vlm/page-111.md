@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 111 / 131 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 111 / 131 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-110.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-01**|**HiPrune: Training-Free Visual Token Pruning via Hierarchical Attention in Vision-Language Models**|Unconfirmed|[2508.00553](http://arxiv.org/abs/2508.00553)|**[link](https://github.com/Danielement321/HiPrune)**|
+|**2025-08-01**|**Your other Left! Vision-Language Models Fail to Identify Relative Positions in Medical Images**|Unconfirmed|[2508.00549](http://arxiv.org/abs/2508.00549)|null|
+|**2025-08-01**|**EFlat-LoRA: Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond**|Unconfirmed|[2508.00522](http://arxiv.org/abs/2508.00522)|null|
+|**2025-08-01**|**When Vision-Language Model (VLM) Meets Beam Prediction: A Multimodal Contrastive Learning Framework**|Unconfirmed|[2508.00456](http://arxiv.org/abs/2508.00456)|null|
+|**2025-08-01**|**CLIPTime: Time-Aware Multimodal Representation Learning from Images and Text**|Unconfirmed|[2508.00447](http://arxiv.org/abs/2508.00447)|null|
+|**2025-08-01**|**AutoDebias: Automated Framework for Debiasing Text-to-Image Models**|Unconfirmed|[2508.00445](http://arxiv.org/abs/2508.00445)|null|
+|**2025-08-01**|**Sari Sandbox: A Virtual Retail Store Environment for Embodied AI Agents**|Unconfirmed|[2508.00400](http://arxiv.org/abs/2508.00400)|**[link](https://github.com/upeee/sari-sandbox-env)**|
+|**2025-08-01**|**iSafetyBench: A video-language benchmark for safety in industrial environment**|Unconfirmed|[2508.00399](http://arxiv.org/abs/2508.00399)|**[link](https://github.com/iSafetyBench/data)**|
+|**2025-08-01**|**Decouple before Align: Visual Disentanglement Enhances Prompt Tuning**|Unconfirmed|[2508.00395](http://arxiv.org/abs/2508.00395)|**[link](https://github.com/Ferenas/DAPT)**|
+|**2025-08-01**|**SA-GCS: Semantic-Aware Gaussian Curriculum Scheduling for UAV Vision-Language Navigation**|Unconfirmed|[2508.00390](http://arxiv.org/abs/2508.00390)|null|
+|**2025-08-01**|**CoRGI: Verified Chain-of-Thought Reasoning with Visual Grounding**|Unconfirmed|[2508.00378](http://arxiv.org/abs/2508.00378)|null|
+|**2025-08-01**|**Analyze-Prompt-Reason: A Collaborative Agent-Based Framework for Multi-Image Vision-Language Reasoning**|Unconfirmed|[2508.00356](http://arxiv.org/abs/2508.00356)|null|
+|**2025-08-01**|**Evaluating the Efficacy of Large Language Models for Generating Fine-Grained Visual Privacy Policies in Homes**|Unconfirmed|[2508.00321](http://arxiv.org/abs/2508.00321)|null|
+|**2025-08-01**|**DocTron-Formula: Generalized Formula Recognition in Complex and Structured Scenarios**|Unconfirmed|[2508.00311](http://arxiv.org/abs/2508.00311)|null|
 |**2025-08-01**|**Instruction-Grounded Visual Projectors for Continual Learning of Generative Vision-Language Models**|Unconfirmed|[2508.00260](http://arxiv.org/abs/2508.00260)|null|
 |**2025-08-01**|**Towards Higher Effective Rank in Parameter-efficient Fine-tuning using Khatri--Rao Product**|Unconfirmed|[2508.00230](http://arxiv.org/abs/2508.00230)|null|
 |**2025-07-31**|**On the Risk of Misleading Reports: Diagnosing Textual Biases in Multimodal Clinical AI**|Unconfirmed|[2508.00171](http://arxiv.org/abs/2508.00171)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-19**|**IRGPT: Understanding Real-world Infrared Image with Bi-cross-modal Curriculum on Large-scale Benchmark**|Unconfirmed|[2507.14449](http://arxiv.org/abs/2507.14449)|null|
 |**2025-07-18**|**CLIPTTA: Robust Contrastive Vision-Language Test-Time Adaptation**|Unconfirmed|[2507.14312](http://arxiv.org/abs/2507.14312)|null|
 |**2025-07-18**|**In-Depth and In-Breadth: Pre-training Multimodal Language Models Customized for Comprehensive Chart Understanding**|Unconfirmed|[2507.14298](http://arxiv.org/abs/2507.14298)|null|
-|**2025-07-18**|**VLA-Mark: A cross modal watermark for large vision-language alignment model**|Unconfirmed|[2507.14067](http://arxiv.org/abs/2507.14067)|null|
-|**2025-07-18**|**EdgeVLA: Efficient Vision-Language-Action Models**|Unconfirmed|[2507.14049](http://arxiv.org/abs/2507.14049)|**[link](https://github.com/kscalelabs/evla)**|
-|**2025-07-18**|**Moodifier: MLLM-Enhanced Emotion-Driven Image Editing**|Unconfirmed|[2507.14024](http://arxiv.org/abs/2507.14024)|null|
-|**2025-07-18**|**When Seeing Overrides Knowing: Disentangling Knowledge Conflicts in Vision-Language Models**|Unconfirmed|[2507.13868](http://arxiv.org/abs/2507.13868)|null|
-|**2025-07-18**|**Teaching Vision-Language Models to Ask: Resolving Ambiguity in Visual Questions**|Unconfirmed|[2507.13773](http://arxiv.org/abs/2507.13773)|null|
-|**2025-07-17**|**LoRA-Loop: Closing the Synthetic Replay Cycle for Continual VLM Learning**|Unconfirmed|[2507.13568](http://arxiv.org/abs/2507.13568)|null|
-|**2025-07-17**|**COREVQA: A Crowd Observation and Reasoning Entailment Visual Question Answering Benchmark**|Unconfirmed|[2507.13405](http://arxiv.org/abs/2507.13405)|null|
-|**2025-07-17**|**VisionThink: Smart and Efficient Vision Language Model via Reinforcement Learning**|Unconfirmed|[2507.13348](http://arxiv.org/abs/2507.13348)|**[link](https://github.com/dvlab-research/VisionThink)**|
-|**2025-07-17**|**Leveraging Language Prior for Infrared Small Target Detection**|Unconfirmed|[2507.13113](http://arxiv.org/abs/2507.13113)|null|
-|**2025-07-17**|**GLAD: Generalizable Tuning for Vision-Language Models**|Unconfirmed|[2507.13089](http://arxiv.org/abs/2507.13089)|null|
-|**2025-07-17**|**Advancing Complex Wide-Area Scene Understanding with Hierarchical Coresets Selection**|Unconfirmed|[2507.13061](http://arxiv.org/abs/2507.13061)|null|
-|**2025-07-21**|**LaViPlan : Language-Guided Visual Path Planning with RLVR**|Unconfirmed|[2507.12911](http://arxiv.org/abs/2507.12911)|null|
-|**2025-07-17**|**City-VLM: Towards Multidomain Perception Scene Understanding via Multimodal Incomplete Learning**|Unconfirmed|[2507.12795](http://arxiv.org/abs/2507.12795)|null|
-|**2025-07-16**|**VLMgineer: Vision Language Models as Robotic Toolsmiths**|Unconfirmed|[2507.12644](http://arxiv.org/abs/2507.12644)|**[link](https://vlmgineer.github.io/release)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 111 / 131 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 111 / 131 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-110.html" rel="prev">上一页</a>

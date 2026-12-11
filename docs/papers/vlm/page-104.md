@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6511 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-17**|**EDITS: Enhancing Dataset Distillation with Implicit Textual Semantics**|Unconfirmed|[2509.13858](http://arxiv.org/abs/2509.13858)|**[link](https://github.com/einsteinxia/EDITS)**|
+|**2025-09-17**|**Diving into Mitigating Hallucinations from a Vision Perspective for Large Vision-Language Models**|Unconfirmed|[2509.13836](http://arxiv.org/abs/2509.13836)|null|
+|**2025-09-17**|**Iterative Prompt Refinement for Safer Text-to-Image Generation**|Unconfirmed|[2509.13760](http://arxiv.org/abs/2509.13760)|**[link](https://github.com/ku-dmlab/IPR)**|
+|**2025-09-17**|**Reinforcement Learning for Robotic Insertion of Flexible Cables in Industrial Settings**|Unconfirmed|[2509.13731](http://arxiv.org/abs/2509.13731)|null|
+|**2025-09-17**|**DREAM: Domain-aware Reasoning for Efficient Autonomous Underwater Monitoring**|Unconfirmed|[2509.13666](http://arxiv.org/abs/2509.13666)|null|
+|**2025-09-16**|**Intelligent Healthcare Imaging Platform An VLM-Based Framework for Automated Medical Image Analysis and Clinical Report Generation**|Unconfirmed|[2509.13590](http://arxiv.org/abs/2509.13590)|null|
+|**2025-09-16**|**Using Visual Language Models to Control Bionic Hands: Assessment of Object Perception and Grasp Inference**|Unconfirmed|[2509.13572](http://arxiv.org/abs/2509.13572)|null|
+|**2025-09-16**|**EdiVal-Agent: An Object-Centric Framework for Automated, Scalable, Fine-Grained Evaluation of Multi-Turn Editing**|Unconfirmed|[2509.13399](http://arxiv.org/abs/2509.13399)|null|
+|**2025-09-16**|**3D Aware Region Prompted Vision Language Model**|Unconfirmed|[2509.13317](http://arxiv.org/abs/2509.13317)|**[link](https://www.anjiecheng.me/sr3d)**|
+|**2025-09-16**|**Image Realness Assessment and Localization with Multimodal Features**|Unconfirmed|[2509.13289](http://arxiv.org/abs/2509.13289)|null|
+|**2025-09-16**|**ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement**|Unconfirmed|[2509.13282](http://arxiv.org/abs/2509.13282)|null|
+|**2025-09-16**|**RadGame: An AI-Powered Platform for Radiology Education**|Unconfirmed|[2509.13270](http://arxiv.org/abs/2509.13270)|null|
+|**2025-09-16**|**HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models**|Unconfirmed|[2509.13067](http://arxiv.org/abs/2509.13067)|null|
+|**2025-09-16**|**Perception Before Reasoning: Two-Stage Reinforcement Learning for Visual Reasoning in Vision-Language Models**|Unconfirmed|[2509.13031](http://arxiv.org/abs/2509.13031)|null|
 |**2025-09-16**|**Cross-Layer Vision Smoothing: Enhancing Visual Understanding via Sustained Focus on Key Objects in Large Vision-Language Models**|Unconfirmed|[2509.12897](http://arxiv.org/abs/2509.12897)|null|
 |**2025-09-16**|**Benchmarking and Improving LVLMs on Event Extraction from Multimedia Documents**|Unconfirmed|[2509.12876](http://arxiv.org/abs/2509.12876)|null|
 |**2025-09-16**|**Defense-to-Attack: Bypassing Weak Defenses Enables Stronger Jailbreaks in Vision-Language Models**|Unconfirmed|[2509.12724](http://arxiv.org/abs/2509.12724)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-11**|**FLUX-Reason-6M & PRISM-Bench: A Million-Scale Text-to-Image Reasoning Dataset and Comprehensive Benchmark**|Unconfirmed|[2509.09680](http://arxiv.org/abs/2509.09680)|**[link](https://flux-reason-6m.github.io/)**|
 |**2025-09-11**|**Compositional Concept Generalization with Variational Quantum Circuits**|Unconfirmed|[2509.09541](http://arxiv.org/abs/2509.09541)|null|
 |**2025-09-11**|**Decoupling Clinical and Class-Agnostic Features for Reliable Few-Shot Adaptation under Shift**|Unconfirmed|[2509.09397](http://arxiv.org/abs/2509.09397)|**[link](https://github.com/rumaima/DRiFt)**|
-|**2025-09-11**|**VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model**|Unconfirmed|[2509.09372](http://arxiv.org/abs/2509.09372)|**[link](https://github.com/OpenHelix-Team/VLA-Adapter)**|
-|**2025-09-11**|**Curriculum-Based Multi-Tier Semantic Exploration via Deep Reinforcement Learning**|Unconfirmed|[2509.09356](http://arxiv.org/abs/2509.09356)|null|
-|**2025-09-11**|**Image Recognition with Vision and Language Embeddings of VLMs**|Unconfirmed|[2509.09311](http://arxiv.org/abs/2509.09311)|**[link](https://github.com/gonikisgo/bmvc2025-vlm-image-recognition)**|
-|**2025-09-11**|**Visual Programmability: A Guide for Code-as-Thought in Chart Understanding**|Unconfirmed|[2509.09286](http://arxiv.org/abs/2509.09286)|null|
-|**2025-09-11**|**Towards Better Dental AI: A Multimodal Benchmark and Instruction Dataset for Panoramic X-ray Analysis**|Unconfirmed|[2509.09254](http://arxiv.org/abs/2509.09254)|**[link](https://github.com/isbrycee/OralGPT)**|
-|**2025-09-11**|**Bridging the Gap Between Ideal and Real-world Evaluation: Benchmarking AI-Generated Image Detection in Challenging Scenarios**|Unconfirmed|[2509.09172](http://arxiv.org/abs/2509.09172)|null|
-|**2025-09-11**|**Zero-shot Hierarchical Plant Segmentation via Foundation Segmentation Models and Text-to-image Attention**|Unconfirmed|[2509.09116](http://arxiv.org/abs/2509.09116)|**[link](https://github.com/JunhaoXing/ZeroPlantSeg)**|
-|**2025-09-10**|**COCO-Urdu: A Large-Scale Urdu Image-Caption Dataset with Multimodal Quality Estimation**|Unconfirmed|[2509.09014](http://arxiv.org/abs/2509.09014)|**[link](https://huggingface.co/datasets/umairhassan02/urdu-translated-coco-captions-subset.)**|
-|**2025-09-10**|**Can Vision-Language Models Solve Visual Math Equations?**|Unconfirmed|[2509.09013](http://arxiv.org/abs/2509.09013)|null|
-|**2025-09-10**|**Generalized User-Oriented Image Semantic Coding Empowered by Large Vision-Language Model**|Unconfirmed|[2509.08913](http://arxiv.org/abs/2509.08913)|null|
-|**2025-09-10**|**Recurrence Meets Transformers for Universal Multimodal Retrieval**|Unconfirmed|[2509.08897](http://arxiv.org/abs/2509.08897)|**[link](https://github.com/aimagelab/ReT-2)**|
-|**2025-09-10**|**RewardDance: Reward Scaling in Visual Generation**|Unconfirmed|[2509.08826](http://arxiv.org/abs/2509.08826)|null|
-|**2025-09-10**|**RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation**|Unconfirmed|[2509.08820](http://arxiv.org/abs/2509.08820)|**[link](https://zzongzheng0918.github.io/RoboChemist.github.io/)**|
-|**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
 
 </div>
 
-<p class="page-summary">共 6511 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6525 篇 · 第 104 / 131 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>

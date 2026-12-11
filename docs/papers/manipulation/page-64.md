@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-10 22:25（北京时间）。
+最近成功抓取：2026-12-11 22:58（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4324 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-06**|**Unified Multimodal Diffusion Forcing for Forceful Manipulation**|Unconfirmed|[2511.04812](http://arxiv.org/abs/2511.04812)|**[link](https://unified-df.github.io)**|
+|**2025-11-06**|**ReGen: Generative Robot Simulation via Inverse Design**|Unconfirmed|[2511.04769](http://arxiv.org/abs/2511.04769)|null|
+|**2025-11-06**|**X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations**|Unconfirmed|[2511.04671](http://arxiv.org/abs/2511.04671)|null|
+|**2025-11-06**|**Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions**|Unconfirmed|[2511.04665](http://arxiv.org/abs/2511.04665)|**[link](https://real2sim-eval.github.io/)**|
+|**2025-11-06**|**ForeRobo: Unlocking Infinite Simulation Data for 3D Goal-driven Robotic Manipulation**|Unconfirmed|[2511.04381](http://arxiv.org/abs/2511.04381)|null|
+|**2025-11-06**|**GraSP-VLA: Graph-based Symbolic Action Representation for Long-Horizon Planning with VLA Policies**|Unconfirmed|[2511.04357](http://arxiv.org/abs/2511.04357)|null|
+|**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
+|**2025-11-05**|**Investigating Robot Control Policy Learning for Autonomous X-ray-guided Spine Procedures**|Unconfirmed|[2511.03882](http://arxiv.org/abs/2511.03882)|null|
+|**2025-11-05**|**Going Beyond Expert Performance via Deep Implicit Imitation Reinforcement Learning**|Unconfirmed|[2511.03616](http://arxiv.org/abs/2511.03616)|null|
+|**2025-11-05**|**Imitation Learning in the Deep Learning Era: A Novel Taxonomy and Recent Advances**|Unconfirmed|[2511.03565](http://arxiv.org/abs/2511.03565)|null|
+|**2025-11-05**|**Development of the Bioinspired Tendon-Driven DexHand 021 with Proprioceptive Compliance Control**|Unconfirmed|[2511.03481](http://arxiv.org/abs/2511.03481)|null|
+|**2025-11-05**|**Learning-based Cooperative Robotic Paper Wrapping: A Unified Control Policy with Residual Force Control**|Unconfirmed|[2511.03181](http://arxiv.org/abs/2511.03181)|null|
+|**2025-11-05**|**Learning Natural and Robust Hexapod Locomotion over Complex Terrains via Motion Priors based on Deep Reinforcement Learning**|Unconfirmed|[2511.03167](http://arxiv.org/abs/2511.03167)|null|
+|**2025-11-05**|**ISC-Perception: A Hybrid Computer Vision Dataset for Object Detection in Novel Steel Assembly**|Unconfirmed|[2511.03098](http://arxiv.org/abs/2511.03098)|null|
+|**2025-11-04**|**3D Cal: An Open-Source Software Library for Calibrating Tactile Sensors**|Unconfirmed|[2511.03078](http://arxiv.org/abs/2511.03078)|**[link](https://rohankotanu.github.io/3DCal/)**|
+|**2025-11-04**|**Audience Amplified: Virtual Audiences in Asynchronously Performed AR Theater**|Unconfirmed|[2511.02807](http://arxiv.org/abs/2511.02807)|null|
 |**2025-11-04**|**Dexterous Robotic Piano Playing at Scale**|Unconfirmed|[2511.02504](http://arxiv.org/abs/2511.02504)|null|
 |**2025-11-04**|**LACY: A Vision-Language Model-based Language-Action Cycle for Self-Improving Robotic Manipulation**|Unconfirmed|[2511.02239](http://arxiv.org/abs/2511.02239)|**[link](https://vla2026.github.io/LACY/)**|
 |**2025-10-31**|**A Step Toward World Models: A Survey on Robotic Manipulation**|Unconfirmed|[2511.02097](http://arxiv.org/abs/2511.02097)|null|
@@ -69,26 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-28**|**Manipulate as Human: Learning Task-oriented Manipulation Skills by Adversarial Motion Priors**|Unconfirmed|[2510.24257](http://arxiv.org/abs/2510.24257)|null|
 |**2025-10-28**|**Blindfolded Experts Generalize Better: Insights from Robotic Manipulation and Videogames**|Unconfirmed|[2510.24194](http://arxiv.org/abs/2510.24194)|null|
 |**2025-10-28**|**PFEA: An LLM-based High-Level Natural Language Planning and Feedback Embodied Agent for Human-Centered AI**|Unconfirmed|[2510.24109](http://arxiv.org/abs/2510.24109)|null|
-|**2025-10-28**|**Learning Parameterized Skills from Demonstrations**|Unconfirmed|[2510.24095](http://arxiv.org/abs/2510.24095)|null|
-|**2025-10-28**|**Language-Conditioned Representations and Mixture-of-Experts Policy for Robust Multi-Task Robotic Manipulation**|Unconfirmed|[2510.24055](http://arxiv.org/abs/2510.24055)|null|
-|**2025-10-27**|**Adaptive Keyframe Selection for Scalable 3D Scene Reconstruction in Dynamic Environments**|Unconfirmed|[2510.23928](http://arxiv.org/abs/2510.23928)|null|
-|**2025-10-29**|**RoboOmni: Proactive Robot Manipulation in Omni-modal Context**|Unconfirmed|[2510.23763](http://arxiv.org/abs/2510.23763)|null|
-|**2025-10-27**|**RobotArena $\infty$ : Scalable Robot Benchmarking via Real-to-Sim Translation**|Unconfirmed|[2510.23571](http://arxiv.org/abs/2510.23571)|**[link](https://robotarenainf.github.io)**|
-|**2025-10-27**|**Optimal Dimensioning of Elastic-Link Manipulators regarding Lifetime Estimation**|Unconfirmed|[2510.23234](http://arxiv.org/abs/2510.23234)|null|
-|**2025-10-27**|**Workspace Registration and Collision Detection for Industrial Robotics Applications**|Unconfirmed|[2510.23227](http://arxiv.org/abs/2510.23227)|null|
-|**2025-10-27**|**Finding 3D Scene Analogies with Multimodal Foundation Models**|Unconfirmed|[2510.23184](http://arxiv.org/abs/2510.23184)|null|
-|**2025-10-27**|**ManiDP: Manipulability-Aware Diffusion Policy for Posture-Dependent Bimanual Manipulation**|Unconfirmed|[2510.23016](http://arxiv.org/abs/2510.23016)|null|
-|**2025-10-26**|**Learning Neural Observer-Predictor Models for Limb-level Sampling-based Locomotion Planning**|Unconfirmed|[2510.22789](http://arxiv.org/abs/2510.22789)|null|
-|**2025-10-26**|**Edge Collaborative Gaussian Splatting with Integrated Rendering and Communication**|Unconfirmed|[2510.22718](http://arxiv.org/abs/2510.22718)|null|
-|**2025-10-26**|**FastVLM: Self-Speculative Decoding for Fast Vision-Language Model Inference**|Unconfirmed|[2510.22641](http://arxiv.org/abs/2510.22641)|null|
-|**2025-10-25**|**A Novel Multi-Timescale Stability-Preserving Hierarchical Reinforcement Learning Controller Framework for Adaptive Control in High-Dimensional Dynamical Systems**|Unconfirmed|[2510.22420](http://arxiv.org/abs/2510.22420)|null|
-|**2025-10-25**|**ACG: Action Coherence Guidance for Flow-based VLA models**|Unconfirmed|[2510.22201](http://arxiv.org/abs/2510.22201)|**[link](https://github.com/DAVIAN-Robotics/ACG)**|
-|**2025-10-25**|**RaycastGrasp: Eye-Gaze Interaction with Wearable Devices for Robotic Manipulation**|Unconfirmed|[2510.22113](http://arxiv.org/abs/2510.22113)|null|
-|**2025-10-24**|**Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising**|Unconfirmed|[2510.21991](http://arxiv.org/abs/2510.21991)|null|
 
 </div>
 
-<p class="page-summary">共 4324 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4340 篇 · 第 64 / 87 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
