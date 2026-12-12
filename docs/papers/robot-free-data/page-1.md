@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -43,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|University of Washington <small>[Source](https://arxiv.org/html/2612.06297)</small>|[2612.06297](https://arxiv.org/abs/2612.06297)|**[link](https://research.nvidia.com/labs/amri/projects/RoboLINE)**|
 |**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.06185)</small>|[2612.06185](https://arxiv.org/abs/2612.06185)|null|
 |**2026-12-01**|**EXOperation: Teaching a Dexterous Robot Hand from Within**|Unconfirmed|[2612.02910](https://arxiv.org/abs/2612.02910)|null|
-|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Institute of Computing Technology, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
+|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
 |**2026-11-30**|**SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors**|University of Washington <small>[Source](https://arxiv.org/html/2612.00125)</small>|[2612.00125](https://arxiv.org/abs/2612.00125)|null|
 |**2026-11-30**|**GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos**|GigaAI<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40739)</small>|[2611.40739](https://arxiv.org/abs/2611.40739)|null|
 |**2026-11-30**|**EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation**|Harbin Institute of Technology<br>Beijing University of Posts and Telecommunications <small>[Source](https://arxiv.org/html/2611.40708)</small>|[2611.40708](https://arxiv.org/abs/2611.40708)|null|
@@ -75,8 +75,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-11**|**RUMI: A Robotiq-Matched Universal Manipulation Interface for Robot Learning with Augmented Reality and Haptic Feedback**|Unconfirmed|[2611.15802](https://arxiv.org/abs/2611.15802)|null|
 |**2026-11-10**|**Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos**|Unconfirmed|[2611.13685](https://arxiv.org/abs/2611.13685)|**[link](https://llong-cs.github.io/EgoGuidance)**|
 |**2026-11-10**|**From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence**|The Hong Kong Polytechnic University<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.13610)</small>|[2611.13610](https://arxiv.org/abs/2611.13610)|**[link](https://mikewu597.github.io/Ego2Robot_Learning/)**|
-|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|Unconfirmed|[2611.10994](https://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
-|**2026-11-06**|**ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use**|Unconfirmed|[2611.09036](https://arxiv.org/abs/2611.09036)|null|
+|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|National University of Singapore<br>BitRobot <small>[Source](https://arxiv.org/html/2611.10994)</small>|[2611.10994](https://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
+|**2026-11-06**|**ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use**|Stanford University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.09036)</small>|[2611.09036](https://arxiv.org/abs/2611.09036)|null|
 
 </div>
 

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -57,7 +57,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation**|National University of Singapore<br>University of Maryland <small>[Source](https://arxiv.org/html/2612.10240)</small>|[2612.10240](https://arxiv.org/abs/2612.10240)|**[link](https://zhaooo1166.github.io/Sisyphus/)**|
 |**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Southeast University <small>[Source](https://arxiv.org/html/2612.10228)</small>|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
 |**2026-12-07**|**NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop**|Unconfirmed|[2612.10197](https://arxiv.org/abs/2612.10197)|null|
-|**2026-12-06**|**Control-centric Representation Learning using Action-free Datasets with Distinct Policies**|Unconfirmed|[2612.09957](https://arxiv.org/abs/2612.09957)|null|
+|**2026-12-06**|**Control-centric Representation Learning using Action-free Datasets with Distinct Policies**|University of Texas at Austin <small>[Source](https://arxiv.org/html/2612.09957)</small>|[2612.09957](https://arxiv.org/abs/2612.09957)|null|
 |**2026-12-06**|**Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation**|Peking University<br>Shenzhen University <small>[Source](https://arxiv.org/html/2612.09895)</small>|[2612.09895](https://arxiv.org/abs/2612.09895)|**[link](https://github.com/LogSSim/Ego2Multi)**|
 |**2026-12-06**|**BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models**|Tsinghua University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.09814)</small>|[2612.09814](https://arxiv.org/abs/2612.09814)|null|
 |**2026-12-06**|**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**|\[0.2em\] Tsinghua University <small>[Source](https://arxiv.org/html/2612.09718)</small>|[2612.09718](https://arxiv.org/abs/2612.09718)|**[link](https://zhaorw02.github.io/DexWAM)**|

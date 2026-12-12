@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -37,18 +37,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |:---|:---|:---|:---|:---|
 |**2026-11-05**|**Learning the Task or Learning the Verifier? Rethinking Criteria Exposure in Embodied Self-Improvement**|Unconfirmed|[2611.08318](http://arxiv.org/abs/2611.08318)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/RSIJudge)**|
 |**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](http://arxiv.org/abs/2611.08308)|null|
-|**2026-11-05**|**Transformer-Based Trajectory Prescription for sEMG-Optimizing Robot-Mediated Rehabilitation**|Unconfirmed|[2611.08295](http://arxiv.org/abs/2611.08295)|null|
-|**2026-11-05**|**Aligning Policy Encoders with a Shape Teacher**|Unconfirmed|[2611.08275](http://arxiv.org/abs/2611.08275)|null|
+|**2026-11-05**|**Transformer-Based Trajectory Prescription for sEMG-Optimizing Robot-Mediated Rehabilitation**|University of Utah <small>[Source](https://arxiv.org/html/2611.08295)</small>|[2611.08295](http://arxiv.org/abs/2611.08295)|null|
+|**2026-11-05**|**Aligning Policy Encoders with a Shape Teacher**|University of Amsterdam<br>AI <small>[Source](https://arxiv.org/html/2611.08275)</small>|[2611.08275](http://arxiv.org/abs/2611.08275)|null|
 |**2026-11-05**|**Wireless Link Scheduling with Graph Signal Diffusion**|Unconfirmed|[2611.08274](http://arxiv.org/abs/2611.08274)|null|
-|**2026-11-05**|**Structure from Collision via Hypothesis-Space Reasoning**|Unconfirmed|[2611.07900](http://arxiv.org/abs/2611.07900)|**[link](https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc-hypothesis/)**|
+|**2026-11-05**|**Structure from Collision via Hypothesis-Space Reasoning**|NTT <small>[Source](https://arxiv.org/html/2611.07900)</small>|[2611.07900](http://arxiv.org/abs/2611.07900)|**[link](https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc-hypothesis/)**|
 |**2026-11-05**|**TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation**|Unconfirmed|[2611.07881](http://arxiv.org/abs/2611.07881)|null|
 |**2026-11-05**|**Closed-Loop Physics-Based Manipulation Evaluation at a Commodity Price: What 4.4 L4 GPU hours at $3.50 Buys You**|Unconfirmed|[2611.07441](http://arxiv.org/abs/2611.07441)|null|
 |**2026-11-05**|**VREgo: Consumer VR Headsets for Learning Robot Manipulation from Egocentric Demonstrations**|Unconfirmed|[2611.07272](http://arxiv.org/abs/2611.07272)|null|
-|**2026-11-04**|**Rethinking Self-Repair in Code-as-Policy Agents: What Drives Retry Success?**|Unconfirmed|[2611.06863](http://arxiv.org/abs/2611.06863)|null|
+|**2026-11-04**|**Rethinking Self-Repair in Code-as-Policy Agents: What Drives Retry Success?**|Stanford University<br>AI <small>[Source](https://arxiv.org/html/2611.06863)</small>|[2611.06863](http://arxiv.org/abs/2611.06863)|null|
 |**2026-11-05**|**Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models**|Unconfirmed|[2611.06817](http://arxiv.org/abs/2611.06817)|**[link](https://github.com/DAGroup-PKU/HumanNet/tree/Open-HumanWAM)**|
 |**2026-11-04**|**Which Physical Tactile Cues Matter for Contact-Rich Imitation Learning? A Controlled Real-Robot Study**|Unconfirmed|[2611.06673](http://arxiv.org/abs/2611.06673)|null|
 |**2026-11-04**|**Enhanced Imitation Learning of Model Predictive Control through Importance Weighting**|Unconfirmed|[2611.06622](http://arxiv.org/abs/2611.06622)|null|
-|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|Unconfirmed|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
+|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
 |**2026-11-04**|**Beyond Terminal Constraints: Reliable Robot Control with Learned Safe Sets**|Unconfirmed|[2611.06196](http://arxiv.org/abs/2611.06196)|null|
 |**2026-11-04**|**Can Astra Solve RoboMME without Breaking the Bank?**|Unconfirmed|[2611.06184](http://arxiv.org/abs/2611.06184)|**[link](https://bingaochen.github.io/Astra-on-RoboMME/)**|
 |**2026-11-04**|**LumiTac: Compact, High-Rate Six-Axis Optical Tactile Sensing for Human-Robot Interaction**|Unconfirmed|[2611.05936](http://arxiv.org/abs/2611.05936)|null|

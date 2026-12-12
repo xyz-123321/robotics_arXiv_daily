@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -48,7 +48,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies**|Korea Advanced Institute of Science and Technology<br>KAIST <small>[Source](https://arxiv.org/html/2611.30534)</small>|[2611.30534](https://arxiv.org/abs/2611.30534)|**[link](https://github.com/present091/DelayOPSD)**|
 |**2026-11-23**|**JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation**|Unconfirmed|[2611.30516](https://arxiv.org/abs/2611.30516)|null|
 |**2026-11-23**|**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**|Tsinghua University<br>Shanghai Qi Zhi Institute <small>[Source](https://arxiv.org/html/2611.30490)</small>|[2611.30490](https://arxiv.org/abs/2611.30490)|**[link](https://puzhenyuan.github.io/EgoStudy-website)**|
-|**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|Institute of Computing TechnologyChinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.30477)</small>|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
+|**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|Institute of Computing Technology<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.30477)</small>|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
 |**2026-11-23**|**SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation**|Unconfirmed|[2611.30363](https://arxiv.org/abs/2611.30363)|null|
 |**2026-11-23**|**ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models**|Xidian University<br>Beihang University <small>[Source](https://arxiv.org/html/2611.30308)</small>|[2611.30308](https://arxiv.org/abs/2611.30308)|null|
 |**2026-11-23**|**Beyond Which: Where, How, and When in Vision-Language-Action Models**|Xidian University <small>[Source](https://arxiv.org/html/2611.30291)</small>|[2611.30291](https://arxiv.org/abs/2611.30291)|null|

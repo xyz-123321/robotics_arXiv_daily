@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -33,14 +33,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Unconfirmed|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
-|**2026-11-04**|**Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement**|Unconfirmed|[2611.06905](https://arxiv.org/abs/2611.06905)|null|
+|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Human-Robot Interfaces and Interaction (HRII) Laboratory<br>DRIM <small>[Source](https://arxiv.org/html/2611.07261)</small>|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
+|**2026-11-04**|**Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement**|ETH Zurich<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.06905)</small>|[2611.06905](https://arxiv.org/abs/2611.06905)|null|
 |**2026-11-04**|**Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models**|Unconfirmed|[2611.06817](https://arxiv.org/abs/2611.06817)|**[link](https://github.com/DAGroup-PKU/HumanNet/tree/Open-HumanWAM)**|
 |**2026-11-04**|**PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World**|Unconfirmed|[2611.06768](https://arxiv.org/abs/2611.06768)|null|
 |**2026-11-04**|**Compounding Physical RSI: Turning Execution Failure into Inherited Capability**|Unconfirmed|[2611.06654](https://arxiv.org/abs/2611.06654)|null|
-|**2026-11-04**|**Dynamic Shape Control of Soft Trunk Robots**|Unconfirmed|[2611.06625](https://arxiv.org/abs/2611.06625)|null|
-|**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|Unconfirmed|[2611.06564](https://arxiv.org/abs/2611.06564)|null|
-|**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Unconfirmed|[2611.06523](https://arxiv.org/abs/2611.06523)|null|
+|**2026-11-04**|**Dynamic Shape Control of Soft Trunk Robots**|ETH Zurich <small>[Source](https://arxiv.org/html/2611.06625)</small>|[2611.06625](https://arxiv.org/abs/2611.06625)|null|
+|**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|University of Science and Technology of China<br>BIGAI <small>[Source](https://arxiv.org/html/2611.06564)</small>|[2611.06564](https://arxiv.org/abs/2611.06564)|null|
+|**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Hubei University<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.06523)</small>|[2611.06523](https://arxiv.org/abs/2611.06523)|null|
 |**2026-11-04**|**TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics**|Unconfirmed|[2611.06442](https://arxiv.org/abs/2611.06442)|null|
 |**2026-11-04**|**Beyond Terminal Constraints: Reliable Robot Control with Learned Safe Sets**|Unconfirmed|[2611.06196](https://arxiv.org/abs/2611.06196)|null|
 |**2026-11-04**|**Online Adaptation to Latent Physical Properties for Learning from Demonstration**|Unconfirmed|[2611.06118](https://arxiv.org/abs/2611.06118)|null|

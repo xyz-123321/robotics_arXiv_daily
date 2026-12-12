@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -52,7 +52,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception**|DFKI<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.11084)</small>|[2612.11084](https://arxiv.org/abs/2612.11084)|**[link](https://aditya.bhatts.org/TheBlindSkateboarder)**|
 |**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Technical University of Munich <small>[Source](https://arxiv.org/html/2612.10702)</small>|[2612.10702](https://arxiv.org/abs/2612.10702)|null|
 |**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Unconfirmed|[2612.10615](https://arxiv.org/abs/2612.10615)|null|
-|**2026-12-07**|**AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases**|National University of Singapore RoboScience GRASP Laboratory<br>University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.10606)</small>|[2612.10606](https://arxiv.org/abs/2612.10606)|null|
+|**2026-12-07**|**AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases**|National University of Singapore<br>RoboScience <small>[Source](https://arxiv.org/html/2612.10606)</small>|[2612.10606](https://arxiv.org/abs/2612.10606)|null|
 |**2026-12-07**|**Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove**|Unconfirmed|[2612.10550](https://arxiv.org/abs/2612.10550)|**[link](https://research.nvidia.com/labs/gear/dex-dagger/)**|
 |**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Southeast University <small>[Source](https://arxiv.org/html/2612.10228)</small>|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
 |**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.10186)</small>|[2612.10186](https://arxiv.org/abs/2612.10186)|null|

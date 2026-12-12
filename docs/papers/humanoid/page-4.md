@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -43,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Carnegie Mellon University<br>University of Glasgow <small>[Source](https://arxiv.org/html/2611.35328)</small>|[2611.35328](https://arxiv.org/abs/2611.35328)|null|
 |**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|University of California, Berkeley<br>Harvard University <small>[Source](https://arxiv.org/html/2611.34884)</small>|[2611.34884](https://arxiv.org/abs/2611.34884)|**[link](https://finedex.github.io/)**|
 |**2026-11-25**|**Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain**|Tsinghua University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.34569)</small>|[2611.34569](https://arxiv.org/abs/2611.34569)|null|
-|**2026-11-25**|**AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing**|University of the Chinese Academy of Sciences<br>Institute of Computing Technology, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.34519)</small>|[2611.34519](https://arxiv.org/abs/2611.34519)|**[link](https://syuan8889.github.io/AGLR-project/)**|
+|**2026-11-25**|**AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing**|University of the Chinese Academy of Sciences<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.34519)</small>|[2611.34519](https://arxiv.org/abs/2611.34519)|**[link](https://syuan8889.github.io/AGLR-project/)**|
 |**2026-11-25**|**HoloBrain-0.5 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.34449)</small>|[2611.34449](https://arxiv.org/abs/2611.34449)|**[link](https://horizonrobotics.github.io/robot_lab/holobrain_0_5/)**|
 |**2026-11-25**|**Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid**|Unconfirmed|[2611.33828](https://arxiv.org/abs/2611.33828)|**[link](https://uni963.github.io/pivot-walking/)**|
 |**2026-11-25**|**A general-purpose safe manipulator planning framework for diverse environments without retraining**|Nanyang Technological University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.33721)</small>|[2611.33721](https://arxiv.org/abs/2611.33721)|null|

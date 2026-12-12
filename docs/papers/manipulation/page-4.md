@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-11 22:58（北京时间）。
+最近成功抓取：2026-12-12 22:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -50,14 +50,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation**|The Chinese University of Hong Kong<br>Khalifa University <small>[Source](https://arxiv.org/html/2612.02329)</small>|[2612.02329](https://arxiv.org/abs/2612.02329)|null|
 |**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|Unconfirmed|[2612.02229](https://arxiv.org/abs/2612.02229)|null|
 |**2026-12-01**|**LiRA-Bench: Fine-Grained Evaluation of Lighting Robustness and Augmentation for Robotic Manipulation**|Peking University <small>[Source](https://arxiv.org/html/2612.02179)</small>|[2612.02179](https://arxiv.org/abs/2612.02179)|null|
-|**2026-12-01**|**SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation**|Institute of Computing Technology, Chinese Academy of Sciences<br>GigaAI <small>[Source](https://arxiv.org/html/2612.02078)</small>|[2612.02078](https://arxiv.org/abs/2612.02078)|**[link](https://speedwam.github.io/)**|
+|**2026-12-01**|**SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation**|Chinese Academy of Sciences<br>GigaAI <small>[Source](https://arxiv.org/html/2612.02078)</small>|[2612.02078](https://arxiv.org/abs/2612.02078)|**[link](https://speedwam.github.io/)**|
 |**2026-12-01**|**LeanWAM: Lean Imagination for Efficient World Action Model Training**|National University of Singapore<br>Peking University <small>[Source](https://arxiv.org/html/2612.02077)</small>|[2612.02077](https://arxiv.org/abs/2612.02077)|**[link](https://github.com/Lexie-YU/LeanWAM)**|
 |**2026-12-01**|**World Action Models Are Strong Semi-Supervised Imitation Learners**|The Ohio State University <small>[Source](https://arxiv.org/html/2612.02020)</small>|[2612.02020](https://arxiv.org/abs/2612.02020)|null|
 |**2026-12-01**|**Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation**|Unconfirmed|[2612.01845](https://arxiv.org/abs/2612.01845)|null|
 |**2026-12-01**|**Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning**|Rutgers University<br>Peking University <small>[Source](https://arxiv.org/html/2612.01738)</small>|[2612.01738](https://arxiv.org/abs/2612.01738)|null|
 |**2026-12-01**|**DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation**|Unconfirmed|[2612.01719](https://arxiv.org/abs/2612.01719)|null|
 |**2026-12-01**|**DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models**|Unconfirmed|[2612.01440](https://arxiv.org/abs/2612.01440)|null|
-|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Institute of Computing Technology, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
+|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
 |**2026-12-01**|**GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation**|Harbin Institute of Technology, Shenzhen<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.01342)</small>|[2612.01342](https://arxiv.org/abs/2612.01342)|**[link](https://xyz1206.github.io/GSWAM/)**|
 |**2026-12-01**|**Application-Oriented Evaluation of Embodied Manipulation: A Capability-Centered Review and Design Guide**|Guangzhou University <small>[Source](https://arxiv.org/html/2612.01333)</small>|[2612.01333](https://arxiv.org/abs/2612.01333)|null|
 |**2026-12-01**|**SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation**|Unconfirmed|[2612.01225](https://arxiv.org/abs/2612.01225)|null|
