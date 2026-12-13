@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -41,11 +41,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|HKUST(GZ)<br>BrainCo <small>[Source](https://arxiv.org/html/2611.08939)</small>|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
 |**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|University of California, Berkeley<br>Amazon <small>[Source](https://arxiv.org/html/2611.08458)</small>|[2611.08458](http://arxiv.org/abs/2611.08458)|null|
 |**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2611.07712)</small>|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
-|**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|Unconfirmed|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
+|**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|AIST <small>[Source](https://arxiv.org/html/2611.06359)</small>|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
 |**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](http://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
 |**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|Unconfirmed|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
-|**2026-11-06**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|Unconfirmed|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
-|**2026-11-03**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Unconfirmed|[2611.02629](http://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
+|**2026-11-06**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|PKU<br>BIGAI <small>[Source](https://arxiv.org/html/2611.05119)</small>|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
+|**2026-11-03**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Shanghai Jiao Tong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.02629)</small>|[2611.02629](http://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
 |**2026-11-01**|**$TF^2$ -Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering**|Unconfirmed|[2611.01483](http://arxiv.org/abs/2611.01483)|**[link](https://yiming-cc.github.io/tf2-steering/)**|
 |**2026-10-30**|**HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos**|Unconfirmed|[2610.41336](http://arxiv.org/abs/2610.41336)|null|
 |**2026-10-29**|**Contact Imitation Interface: Transferring Dexterous Skills by Showing How Contact Unfolds**|Unconfirmed|[2610.41028](http://arxiv.org/abs/2610.41028)|**[link](https://nus-lins-lab.github.io/CIMIWeb/)**|

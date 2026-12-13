@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -81,7 +81,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-28**|**Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigation?**|Unconfirmed|[2611.38808](https://arxiv.org/abs/2611.38808)|null|
 |**2026-11-28**|**ProgressFlip: Learning Frame-Level Relative Progress for Long-Horizon Tasks from Human Interventions**|Unconfirmed|[2611.38804](https://arxiv.org/abs/2611.38804)|null|
 |**2026-11-28**|**Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning**|Nanyang Technological University<br>Shandong University <small>[Source](https://arxiv.org/html/2611.38725)</small>|[2611.38725](https://arxiv.org/abs/2611.38725)|null|
-|**2026-11-28**|**Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation**|AIST<br>Waseda University <small>[Source](https://arxiv.org/html/2611.38676)</small>|[2611.38676](https://arxiv.org/abs/2611.38676)|**[link](https://github.com/KohsukeIde/success-rates-are-not-model-properties)**|
+|**2026-11-28**|**Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation**|AIST<br>University of Tsukuba <small>[Source](https://arxiv.org/html/2611.38676)</small>|[2611.38676](https://arxiv.org/abs/2611.38676)|**[link](https://github.com/KohsukeIde/success-rates-are-not-model-properties)**|
 |**2026-11-28**|**ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies**|University of Southern California<br>Emory University <small>[Source](https://arxiv.org/html/2611.38435)</small>|[2611.38435](https://arxiv.org/abs/2611.38435)|null|
 |**2026-11-27**|**RT $^2$ C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation**|Shanghai Jiao Tong University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.38170)</small>|[2611.38170](https://arxiv.org/abs/2611.38170)|**[link](https://jxyjxyw.github.io/RT2C)**|
 |**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Microsoft Research Asia<br>Peking University <small>[Source](https://arxiv.org/html/2611.37948)</small>|[2611.37948](https://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|

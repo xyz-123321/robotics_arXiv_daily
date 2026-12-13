@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-27**|**Seeing or Guessing? An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals**|Tsinghua University<br>Sun Yat-Sen University <small>[Source](https://arxiv.org/html/2611.38120)</small>|[2611.38120](https://arxiv.org/abs/2611.38120)|null|
 |**2026-11-24**|**Watch, Don&#x27;t Glance: A Procedurally Generated Video Benchmark for Temporal Geometric and Physical Reasoning**|Western University<br>University of Delaware <small>[Source](https://arxiv.org/html/2611.38033)</small>|[2611.38033](https://arxiv.org/abs/2611.38033)|null|
 |**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Microsoft Research Asia<br>Peking University <small>[Source](https://arxiv.org/html/2611.37948)</small>|[2611.37948](https://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
-|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Shanghai Jiao Tong University<br>Xiaomi Robotics <small>[Source](https://arxiv.org/html/2611.37941)</small>|[2611.37941](https://arxiv.org/abs/2611.37941)|null|
+|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Shanghai Jiao Tong University<br>Xiaomi <small>[Source](https://arxiv.org/html/2611.37941)</small>|[2611.37941](https://arxiv.org/abs/2611.37941)|null|
 |**2026-11-27**|**Metric-VLA: Closing the Loop Between 3D Object Pose and Action**|Technical University of Munich<br>MCML <small>[Source](https://arxiv.org/html/2611.37830)</small>|[2611.37830](https://arxiv.org/abs/2611.37830)|**[link](https://colin-de.github.io/Metric-VLA/)**|
 |**2026-11-27**|**RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation**|Unconfirmed|[2611.37700](https://arxiv.org/abs/2611.37700)|null|
 |**2026-11-27**|**PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos**|INSAIT<br>Google <small>[Source](https://arxiv.org/html/2611.37686)</small>|[2611.37686](https://arxiv.org/abs/2611.37686)|**[link](http://prep.insait.ai)**|

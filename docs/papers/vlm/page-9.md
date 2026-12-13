@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,7 +60,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models**|Technical University of Munich<br>BC <small>[Source](https://arxiv.org/html/2611.12085)</small>|[2611.12085](http://arxiv.org/abs/2611.12085)|null|
 |**2026-11-09**|**ExCritique: An Interactive Visual Interface to Evaluate AI-Generated Explanations at Scale**|University of Iowa <small>[Source](https://arxiv.org/html/2611.11932)</small>|[2611.11932](http://arxiv.org/abs/2611.11932)|null|
 |**2026-11-09**|**Where Does Proposal Selection Fail? Diagnosing Frozen Vision-Language Queries over Detector Proposals**|Auckland University of Technology<br>Guilin University of Electronic Technology <small>[Source](https://arxiv.org/html/2611.11873)</small>|[2611.11873](http://arxiv.org/abs/2611.11873)|null|
-|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG Robotics<br>University of Washington <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
 |**2026-11-09**|**Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI**|Georgia Institute of Technology<br>Georgia State University <small>[Source](https://arxiv.org/html/2611.11833)</small>|[2611.11833](http://arxiv.org/abs/2611.11833)|**[link](https://github.com/amir-sbg/VLM-Answer-or-Defer)**|
 |**2026-11-09**|**When to Trust Adaptation: Contextual Fusion for Transferable Vision-Language Prompting**|College of Computer Science<br>Nankai University <small>[Source](https://arxiv.org/html/2611.11824)</small>|[2611.11824](http://arxiv.org/abs/2611.11824)|**[link](https://github.com/zhenyuanchenai/CAF)**|
 |**2026-11-08**|**LocateAnyMesh: Grounding 3D Mesh Queries in 2D Images with Vision-Language Models**|NVIDIA Research <small>[Source](https://arxiv.org/html/2611.11692)</small>|[2611.11692](http://arxiv.org/abs/2611.11692)|null|

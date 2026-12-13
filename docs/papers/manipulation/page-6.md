@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -40,7 +40,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-26**|**ChangeWAM: Bidirectional Change Guidance for World-Action Models**|Shanghai AI Laboratory<br>Tongji University <small>[Source](https://arxiv.org/html/2611.36356)</small>|[2611.36356](https://arxiv.org/abs/2611.36356)|null|
 |**2026-11-26**|**Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.36219)</small>|[2611.36219](https://arxiv.org/abs/2611.36219)|null|
 |**2026-11-26**|**Training Humans to Teach Robots: Upskilling, Transfer and Retention of Visuomotor Demonstration Skills**|King&#x27;s College London <small>[Source](https://arxiv.org/html/2611.36212)</small>|[2611.36212](https://arxiv.org/abs/2611.36212)|null|
-|**2026-11-26**|**RoboField: Unstructured Scene Generation and Task-Adaptive Simulation**|Peking University<br>Chang&#x27;an University <small>[Source](https://arxiv.org/html/2611.36161)</small>|[2611.36161](https://arxiv.org/abs/2611.36161)|**[link](http://www.liukepku.com/robofield/index.html)**|
+|**2026-11-26**|**RoboField: Unstructured Scene Generation and Task-Adaptive Simulation**|Robotics<br>Peking University <small>[Source](https://arxiv.org/html/2611.36161)</small>|[2611.36161](https://arxiv.org/abs/2611.36161)|**[link](http://www.liukepku.com/robofield/index.html)**|
 |**2026-11-26**|**TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics**|City University of Hong Kong<br>Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.36064)</small>|[2611.36064](https://arxiv.org/abs/2611.36064)|**[link](https://github.com/DanileHaibo/Trailblazer-R)**|
 |**2026-11-26**|**Speculative Action Generation for World Action Models**|Tsinghua University<br>Shenzhen University of Advanced Technology <small>[Source](https://arxiv.org/html/2611.36009)</small>|[2611.36009](https://arxiv.org/abs/2611.36009)|**[link](https://sag-wam.github.io/)**|
 |**2026-11-26**|**EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.35934)</small>|[2611.35934](https://arxiv.org/abs/2611.35934)|null|

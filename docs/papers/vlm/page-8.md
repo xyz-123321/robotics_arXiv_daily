@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -66,13 +66,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**Can an LVLM Perceive Event Boundaries Like a Human?**|Qualcomm AI Research <small>[Source](https://arxiv.org/html/2611.16452)</small>|[2611.16452](http://arxiv.org/abs/2611.16452)|null|
 |**2026-11-12**|**I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History**|ETH Zurich<br>Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.16419)</small>|[2611.16419](https://arxiv.org/abs/2611.16419)|**[link](https://see-want.github.io/)**|
 |**2026-11-12**|**RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing**|East China Normal University <small>[Source](https://arxiv.org/html/2611.16413)</small>|[2611.16413](http://arxiv.org/abs/2611.16413)|**[link](https://github.com/Xldln/RICapBench)**|
-|**2026-11-12**|**Gravity and Flight: Learning to Navigate Fine-Grained Remote Sensing Scenes**|IRAIS<br>Nankai University <small>[Source](https://arxiv.org/html/2611.16408)</small>|[2611.16408](http://arxiv.org/abs/2611.16408)|**[link](https://github.com/Z0ngL1ng/Gravity-and-Flight)**|
+|**2026-11-12**|**Gravity and Flight: Learning to Navigate Fine-Grained Remote Sensing Scenes**|Robotics<br>Nankai University <small>[Source](https://arxiv.org/html/2611.16408)</small>|[2611.16408](http://arxiv.org/abs/2611.16408)|**[link](https://github.com/Z0ngL1ng/Gravity-and-Flight)**|
 |**2026-11-12**|**TransXplainRRG: A Radiologist-Evaluated LVLM for Chest Radiograph Report Generation**|Unconfirmed|[2611.16393](http://arxiv.org/abs/2611.16393)|null|
 |**2026-11-12**|**Description-Guided CLIP Adaptation with Local Evidence Calibration for Few-Shot Plant Disease Recognition**|Unconfirmed|[2611.16373](http://arxiv.org/abs/2611.16373)|null|
 |**2026-11-12**|**DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models**|National Taiwan University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.16345)</small>|[2611.16345](http://arxiv.org/abs/2611.16345)|null|
 |**2026-11-11**|**Pothole Risk Assessment with Geometrically Grounded Vision Language Models**|Unconfirmed|[2611.16061](http://arxiv.org/abs/2611.16061)|**[link](https://github.com/malekaburaddaha/Pothole_Assessment_Pipeline)**|
 |**2026-11-11**|**Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery**|Planet Labs<br>Cornell University <small>[Source](https://arxiv.org/html/2611.16000)</small>|[2611.16000](http://arxiv.org/abs/2611.16000)|**[link](https://github.com/ShreelekhaR/predicting-the-needle)**|
-|**2026-11-11**|**COMBS: Concealed Object Multi-modal Bayesian Search**|Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.15964)</small>|[2611.15964](https://arxiv.org/abs/2611.15964)|null|
+|**2026-11-11**|**COMBS: Concealed Object Multi-modal Bayesian Search**|Robotics<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.15964)</small>|[2611.15964](https://arxiv.org/abs/2611.15964)|null|
 |**2026-11-11**|**Prior-as-Skill: Remember Outside and Read Inside with On-Policy Self-Distillation for Self-Evolving VLM Agents**|Newcastle University<br>University of Manchester <small>[Source](https://arxiv.org/html/2611.15766)</small>|[2611.15766](http://arxiv.org/abs/2611.15766)|null|
 |**2026-11-11**|**How Far Can Frozen Vision-Language Models Go on Event Data? A Training-Free Study on EventBench**|Shahjalal University of Science and Technology<br>North South University <small>[Source](https://arxiv.org/html/2611.15756)</small>|[2611.15756](http://arxiv.org/abs/2611.15756)|null|
 |**2026-11-11**|**SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol**|University of Oxford <small>[Source](https://arxiv.org/html/2611.15680)</small>|[2611.15680](http://arxiv.org/abs/2611.15680)|null|

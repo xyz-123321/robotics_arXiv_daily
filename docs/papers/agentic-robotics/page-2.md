@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -71,7 +71,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-03**|**EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining**|Unconfirmed|[2612.05581](https://arxiv.org/abs/2612.05581)|null|
 |**2026-12-03**|**Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning**|NTU<br>SJTU <small>[Source](https://arxiv.org/html/2612.05579)</small>|[2612.05579](https://arxiv.org/abs/2612.05579)|null|
 |**2026-12-03**|**World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds**|Tsinghua University<br>BIMSA <small>[Source](https://arxiv.org/html/2612.05553)</small>|[2612.05553](https://arxiv.org/abs/2612.05553)|null|
-|**2026-12-03**|**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**|The Hong Kong Polytechnic University<br>XPENG Robotics <small>[Source](https://arxiv.org/html/2612.05163)</small>|[2612.05163](https://arxiv.org/abs/2612.05163)|null|
+|**2026-12-03**|**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**|The Hong Kong Polytechnic University<br>XPENG <small>[Source](https://arxiv.org/html/2612.05163)</small>|[2612.05163](https://arxiv.org/abs/2612.05163)|null|
 |**2026-12-03**|**CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning**|EreJin<br>AI <small>[Source](https://arxiv.org/html/2612.05148)</small>|[2612.05148](https://arxiv.org/abs/2612.05148)|null|
 |**2026-12-03**|**HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation**|Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.05107)</small>|[2612.05107](https://arxiv.org/abs/2612.05107)|null|
 |**2026-12-03**|**EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos**|ETH Zurich<br>Meta <small>[Source](https://arxiv.org/html/2612.05088)</small>|[2612.05088](https://arxiv.org/abs/2612.05088)|**[link](https://egoweargen.github.io/)**|

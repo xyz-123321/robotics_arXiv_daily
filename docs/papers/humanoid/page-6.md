@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,12 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Robots in the City: Persona-Based Perceptions of Urban Robots**|Unconfirmed|[2611.05954](http://arxiv.org/abs/2611.05954)|null|
 |**2026-11-03**|**Contact-Implicit Whole-Body Trajectory Optimization for Dynamic Humanoid Locomotion on Parameterizable Uneven Terrain**|Unconfirmed|[2611.05585](http://arxiv.org/abs/2611.05585)|null|
 |**2026-11-03**|**PACT: Pose-Robust Actuation Co-Design for Tendon-Driven Robotic Hands**|Unconfirmed|[2611.05302](http://arxiv.org/abs/2611.05302)|null|
-|**2026-11-03**|**ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control**|Unconfirmed|[2611.04424](http://arxiv.org/abs/2611.04424)|null|
-|**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|Unconfirmed|[2611.04255](http://arxiv.org/abs/2611.04255)|null|
-|**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|Unconfirmed|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
+|**2026-11-03**|**ReflexArc: Bottom-Up Integration of Instantaneous Tactile Reflexes into Whole-Body Humanoid Control**|Tsinghua University<br>Peking University <small>[Source](https://arxiv.org/html/2611.04424)</small>|[2611.04424](http://arxiv.org/abs/2611.04424)|null|
+|**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|Johns Hopkins University<br>MD <small>[Source](https://arxiv.org/html/2611.04255)</small>|[2611.04255](http://arxiv.org/abs/2611.04255)|null|
+|**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|AI<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.04096)</small>|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
 |**2026-11-02**|**When will androids outnumber humans?**|Unconfirmed|[2611.03242](http://arxiv.org/abs/2611.03242)|null|
 |**2026-11-02**|**ReContact: Reconstruct and Retarget Human Contacts from Video for Contact-Rich Humanoid Manipulation**|Unconfirmed|[2611.02968](http://arxiv.org/abs/2611.02968)|null|
-|**2026-11-02**|**MAPO: Mixture of Experts with Alternating Policy Optimization for Universal Humanoid Motion Tracking**|Unconfirmed|[2611.02613](http://arxiv.org/abs/2611.02613)|null|
+|**2026-11-02**|**MAPO: Mixture of Experts with Alternating Policy Optimization for Universal Humanoid Motion Tracking**|KAIST<br>Robotics Program <small>[Source](https://arxiv.org/html/2611.02613)</small>|[2611.02613](http://arxiv.org/abs/2611.02613)|null|
 |**2026-11-01**|**ODE Policy: Robot Learning via Action Dynamics, Not Actions**|Unconfirmed|[2611.01729](http://arxiv.org/abs/2611.01729)|null|
 |**2026-10-31**|**Learning Agile Humanoid Dodgeball with Onboard Monocular Vision**|Unconfirmed|[2611.01197](http://arxiv.org/abs/2611.01197)|null|
 |**2026-10-29**|**DyCraft: An Agentic System for Long-Horizon 4D Scene Generation**|Unconfirmed|[2610.40754](http://arxiv.org/abs/2610.40754)|**[link](https://dy-craft.github.io/)**|

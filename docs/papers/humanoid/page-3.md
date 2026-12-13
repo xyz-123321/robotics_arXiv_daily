@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -59,7 +59,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation**|Unconfirmed|[2611.40646](https://arxiv.org/abs/2611.40646)|null|
 |**2026-11-30**|**X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots**|Shanghai Jiao Tong University<br>Guohao School of Tongji University <small>[Source](https://arxiv.org/html/2611.40488)</small>|[2611.40488](https://arxiv.org/abs/2611.40488)|null|
 |**2026-11-30**|**Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model**|New Jersey Institute of Technology <small>[Source](https://arxiv.org/html/2611.40448)</small>|[2611.40448](https://arxiv.org/abs/2611.40448)|**[link](https://fitz-yuan.github.io/Myodyssey/)**|
-|**2026-11-30**|**TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots**|Johns Hopkins University<br>MD <small>[Source](https://arxiv.org/html/2611.40277)</small>|[2611.40277](https://arxiv.org/abs/2611.40277)|null|
+|**2026-11-30**|**TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots**|Robotics<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.40277)</small>|[2611.40277](https://arxiv.org/abs/2611.40277)|null|
 |**2026-11-30**|**Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking**|Amazon FAR<br>AI <small>[Source](https://arxiv.org/html/2611.40248)</small>|[2611.40248](https://arxiv.org/abs/2611.40248)|null|
 |**2026-11-30**|**QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation**|Unconfirmed|[2611.40244](https://arxiv.org/abs/2611.40244)|null|
 |**2026-11-29**|**HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.39976)</small>|[2611.39976](https://arxiv.org/abs/2611.39976)|null|
@@ -77,7 +77,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Unconfirmed|[2611.37854](https://arxiv.org/abs/2611.37854)|null|
 |**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|University of Science and Technology of China<br>Beihang University <small>[Source](https://arxiv.org/html/2611.37799)</small>|[2611.37799](https://arxiv.org/abs/2611.37799)|null|
 |**2026-11-27**|**Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation**|Unconfirmed|[2611.37099](https://arxiv.org/abs/2611.37099)|null|
-|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.37025)</small>|[2611.37025](https://arxiv.org/abs/2611.37025)|**[link](https://impel-humanoid.github.io/)**|
+|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Robotics<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.37025)</small>|[2611.37025](https://arxiv.org/abs/2611.37025)|**[link](https://impel-humanoid.github.io/)**|
 |**2026-11-27**|**Who and Where Am I? Embodied Cognition-Aware Humanoid Agents**|Tongji University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.37012)</small>|[2611.37012](https://arxiv.org/abs/2611.37012)|null|
 |**2026-11-27**|**PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces**|Unconfirmed|[2611.36906](https://arxiv.org/abs/2611.36906)|null|
 |**2026-11-27**|**InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding**|University of Glasgow<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.36812)</small>|[2611.36812](https://arxiv.org/abs/2611.36812)|null|

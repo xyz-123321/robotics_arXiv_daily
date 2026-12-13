@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -40,36 +40,36 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**From Pixels to Actions - Towards Native Vision-Language-Action Policies**|Unconfirmed|[2611.06918](http://arxiv.org/abs/2611.06918)|**[link](https://github.com/EvolvingLMMs-Lab/NEO/tree/main/VLAKit)**|
 |**2026-11-04**|**Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs**|Unconfirmed|[2611.06710](http://arxiv.org/abs/2611.06710)|null|
 |**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
-|**2026-11-04**|**Can Astra Solve RoboMME without Breaking the Bank?**|Unconfirmed|[2611.06184](http://arxiv.org/abs/2611.06184)|**[link](https://bingaochen.github.io/Astra-on-RoboMME/)**|
-|**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Unconfirmed|[2611.05667](http://arxiv.org/abs/2611.05667)|null|
-|**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|Unconfirmed|[2611.05372](http://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
-|**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Unconfirmed|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
-|**2026-11-03**|**Asynchronous Robot Policies**|Unconfirmed|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
-|**2026-11-03**|**LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models**|Unconfirmed|[2611.05093](http://arxiv.org/abs/2611.05093)|null|
-|**2026-11-03**|**CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2611.05080](http://arxiv.org/abs/2611.05080)|null|
-|**2026-11-03**|**Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture**|Unconfirmed|[2611.04972](http://arxiv.org/abs/2611.04972)|null|
-|**2026-11-03**|**Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training**|Unconfirmed|[2611.04873](http://arxiv.org/abs/2611.04873)|null|
-|**2026-11-03**|**Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots**|Unconfirmed|[2611.04522](http://arxiv.org/abs/2611.04522)|null|
-|**2026-11-03**|**Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware**|Unconfirmed|[2611.04392](http://arxiv.org/abs/2611.04392)|**[link](https://github.com/ylee-sling/Aero-VPA)**|
-|**2026-11-03**|**Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs**|Unconfirmed|[2611.04391](http://arxiv.org/abs/2611.04391)|**[link](https://junhyeong-park.me/h2rb/)**|
+|**2026-11-04**|**Can Astra Solve RoboMME without Breaking the Bank?**|Stanford University <small>[Source](https://arxiv.org/html/2611.06184)</small>|[2611.06184](http://arxiv.org/abs/2611.06184)|**[link](https://bingaochen.github.io/Astra-on-RoboMME/)**|
+|**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Karlsruhe Institute of Technology (KIT)<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.05667)</small>|[2611.05667](http://arxiv.org/abs/2611.05667)|null|
+|**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|New York University Abu Dhabi<br>New York University <small>[Source](https://arxiv.org/html/2611.05372)</small>|[2611.05372](http://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
+|**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Marco Pavone NVIDIA<br>Princeton University <small>[Source](https://arxiv.org/html/2611.05249)</small>|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
+|**2026-11-03**|**Asynchronous Robot Policies**|IN<br>Sofia University St. Kliment Ohridski <small>[Source](https://arxiv.org/html/2611.05155)</small>|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
+|**2026-11-03**|**LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models**|Chalmers University of Technology and<br>University of Gothenburg <small>[Source](https://arxiv.org/html/2611.05093)</small>|[2611.05093](http://arxiv.org/abs/2611.05093)|null|
+|**2026-11-03**|**CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation**|National Taiwan University <small>[Source](https://arxiv.org/html/2611.05080)</small>|[2611.05080](http://arxiv.org/abs/2611.05080)|null|
+|**2026-11-03**|**Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture**|University of Delaware<br>Toyota Motor Corporation <small>[Source](https://arxiv.org/html/2611.04972)</small>|[2611.04972](http://arxiv.org/abs/2611.04972)|null|
+|**2026-11-03**|**Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training**|Beijing University of Posts and Telecommunications<br>ShiFang Technology Inc <small>[Source](https://arxiv.org/html/2611.04873)</small>|[2611.04873](http://arxiv.org/abs/2611.04873)|null|
+|**2026-11-03**|**Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots**|Southeast University<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.04522)</small>|[2611.04522](http://arxiv.org/abs/2611.04522)|null|
+|**2026-11-03**|**Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware**|AI <small>[Source](https://arxiv.org/html/2611.04392)</small>|[2611.04392](http://arxiv.org/abs/2611.04392)|**[link](https://github.com/ylee-sling/Aero-VPA)**|
+|**2026-11-03**|**Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs**|KAIST<br>RLWRLD <small>[Source](https://arxiv.org/html/2611.04391)</small>|[2611.04391](http://arxiv.org/abs/2611.04391)|**[link](https://junhyeong-park.me/h2rb/)**|
 |**2026-11-03**|**RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training**|Unconfirmed|[2611.04368](http://arxiv.org/abs/2611.04368)|null|
-|**2026-11-03**|**AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds**|Unconfirmed|[2611.04241](http://arxiv.org/abs/2611.04241)|null|
-|**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Unconfirmed|[2611.04226](http://arxiv.org/abs/2611.04226)|null|
-|**2026-11-03**|**Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs**|Unconfirmed|[2611.04166](http://arxiv.org/abs/2611.04166)|null|
-|**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|Unconfirmed|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
-|**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|Unconfirmed|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
+|**2026-11-03**|**AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds**|Tencent<br>Jilin University <small>[Source](https://arxiv.org/html/2611.04241)</small>|[2611.04241](http://arxiv.org/abs/2611.04241)|null|
+|**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Beijing Institute of Technology<br>China Shenzhen MSU-BIT University <small>[Source](https://arxiv.org/html/2611.04226)</small>|[2611.04226](http://arxiv.org/abs/2611.04226)|null|
+|**2026-11-03**|**Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs**|University of Southern California<br>University of Arizona <small>[Source](https://arxiv.org/html/2611.04166)</small>|[2611.04166](http://arxiv.org/abs/2611.04166)|null|
+|**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|AI<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.04096)</small>|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
+|**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2611.04006)</small>|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
 |**2026-11-02**|**AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data**|Unconfirmed|[2611.03815](http://arxiv.org/abs/2611.03815)|**[link](https://a-0.airoa.io)**|
-|**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|Unconfirmed|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
+|**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|Imperial College London <small>[Source](https://arxiv.org/html/2611.03168)</small>|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
 |**2026-11-02**|**VLALagBench: Understanding When and Why VLA Inference Latency Matters**|Unconfirmed|[2611.03103](http://arxiv.org/abs/2611.03103)|**[link](https://github.com/codestrongestx/VLALagBench)**|
-|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|Unconfirmed|[2611.02777](http://arxiv.org/abs/2611.02777)|null|
-|**2026-11-02**|**HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation**|Unconfirmed|[2611.02660](http://arxiv.org/abs/2611.02660)|**[link](https://kimspacehuni.github.io/HeLM/)**|
+|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|University of Chinese Academy of Sciences<br>AI <small>[Source](https://arxiv.org/html/2611.02777)</small>|[2611.02777](http://arxiv.org/abs/2611.02777)|null|
+|**2026-11-02**|**HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation**|Seoul National University <small>[Source](https://arxiv.org/html/2611.02660)</small>|[2611.02660](http://arxiv.org/abs/2611.02660)|**[link](https://kimspacehuni.github.io/HeLM/)**|
 |**2026-11-02**|**RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild**|Unconfirmed|[2611.02497](http://arxiv.org/abs/2611.02497)|**[link](https://robocolosseum.ai/)**|
-|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Unconfirmed|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
-|**2026-11-01**|**When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem**|Unconfirmed|[2611.02101](http://arxiv.org/abs/2611.02101)|null|
+|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Université Paris-Saclay<br>IBISC <small>[Source](https://arxiv.org/html/2611.02284)</small>|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
+|**2026-11-01**|**When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem**|Texas Tech University <small>[Source](https://arxiv.org/html/2611.02101)</small>|[2611.02101](http://arxiv.org/abs/2611.02101)|null|
 |**2026-11-01**|**ODE Policy: Robot Learning via Action Dynamics, Not Actions**|Unconfirmed|[2611.01729](http://arxiv.org/abs/2611.01729)|null|
-|**2026-11-01**|**Route-Guided CBF-QP Repair for Safe Vision-Language-Action Models**|Unconfirmed|[2611.01713](http://arxiv.org/abs/2611.01713)|null|
-|**2026-11-01**|**GatedVLA with Camera-Based Emergency Braking: AlpaSim E2E Closed Loop Challenge Technical Report**|Unconfirmed|[2611.01663](http://arxiv.org/abs/2611.01663)|null|
-|**2026-11-01**|**SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts**|Unconfirmed|[2611.01600](http://arxiv.org/abs/2611.01600)|null|
+|**2026-11-01**|**Route-Guided CBF-QP Repair for Safe Vision-Language-Action Models**|Sungkyunkwan University<br>KAIST <small>[Source](https://arxiv.org/html/2611.01713)</small>|[2611.01713](http://arxiv.org/abs/2611.01713)|null|
+|**2026-11-01**|**GatedVLA with Camera-Based Emergency Braking: AlpaSim E2E Closed Loop Challenge Technical Report**|Kaneyoshi Hiratsuka Naoki Takada Makoto Kawano Kyoto University<br>Tokyo University of Agriculture and Technology The <small>[Source](https://arxiv.org/html/2611.01663)</small>|[2611.01663](http://arxiv.org/abs/2611.01663)|null|
+|**2026-11-01**|**SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts**|George Mason University <small>[Source](https://arxiv.org/html/2611.01600)</small>|[2611.01600](http://arxiv.org/abs/2611.01600)|null|
 |**2026-11-01**|**Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control**|Unconfirmed|[2611.01404](http://arxiv.org/abs/2611.01404)|null|
 |**2026-11-01**|**Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency**|Unconfirmed|[2611.01390](http://arxiv.org/abs/2611.01390)|null|
 |**2026-10-31**|**Vision-Language Models Are Joint Denoisers in Robotic Action Generation**|Unconfirmed|[2611.01215](http://arxiv.org/abs/2611.01215)|null|

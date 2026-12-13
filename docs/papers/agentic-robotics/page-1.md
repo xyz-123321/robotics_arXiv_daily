@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,7 +60,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 |**2026-12-08**|**Height-Aware World Modeling for Continuous Vision-and-Language Navigation**|Unconfirmed|[2612.13264](https://arxiv.org/abs/2612.13264)|null|
 |**2026-12-08**|**Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents**|NVIDIA <small>[Source](https://arxiv.org/html/2612.13193)</small>|[2612.13193](https://arxiv.org/abs/2612.13193)|**[link](https://robota-ai.github.io/robota-rsi/)**|
-|**2026-12-08**|**Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation**|ZIONEER Robotics CO <small>[Source](https://arxiv.org/html/2612.12633)</small>|[2612.12633](https://arxiv.org/abs/2612.12633)|null|
+|**2026-12-08**|**Observation-Guided Coordination of Geometry and Local VLA Policies for Long-Horizon Manipulation**|Robotics <small>[Source](https://arxiv.org/html/2612.12633)</small>|[2612.12633](https://arxiv.org/abs/2612.12633)|null|
 |**2026-12-08**|**Kinex: One Self-Improving Agent for Every Robot**|Georgia Institute of Technology<br>Harvard University <small>[Source](https://arxiv.org/html/2612.12448)</small>|[2612.12448](https://arxiv.org/abs/2612.12448)|null|
 |**2026-12-08**|**From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools**|Unconfirmed|[2612.12444](https://arxiv.org/abs/2612.12444)|null|
 |**2026-12-08**|**UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation**|Independent University<br>Therap (BD) Ltd <small>[Source](https://arxiv.org/html/2612.12298)</small>|[2612.12298](https://arxiv.org/abs/2612.12298)|**[link](https://mubtasimahasan.github.io/UpBeat/)**|

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -34,7 +34,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
 |**2026-12-03**|**Robots Should Not Start Over**|Nanjing University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.05284)</small>|[2612.05284](https://arxiv.org/abs/2612.05284)|null|
-|**2026-12-03**|**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**|The Hong Kong Polytechnic University<br>XPENG Robotics <small>[Source](https://arxiv.org/html/2612.05163)</small>|[2612.05163](https://arxiv.org/abs/2612.05163)|null|
+|**2026-12-03**|**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**|The Hong Kong Polytechnic University<br>XPENG <small>[Source](https://arxiv.org/html/2612.05163)</small>|[2612.05163](https://arxiv.org/abs/2612.05163)|null|
 |**2026-12-03**|**Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception**|Seoul National University <small>[Source](https://arxiv.org/html/2612.04919)</small>|[2612.04919](https://arxiv.org/abs/2612.04919)|**[link](https://github.com/HFTshoon/post-grasp-retrieval.git)**|
 |**2026-12-03**|**MXI-SimWolrd: Simulation World as Policy**|AI <small>[Source](https://arxiv.org/html/2612.04911)</small>|[2612.04911](https://arxiv.org/abs/2612.04911)|null|
 |**2026-12-03**|**PAT: A Local Physical Agent That Teaches Its Own VLA**|Northeastern University<br>University of Georgia <small>[Source](https://arxiv.org/html/2612.04896)</small>|[2612.04896](https://arxiv.org/abs/2612.04896)|null|
@@ -69,7 +69,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement**|AGIBOT Innovation (Shanghai) Technology Co<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.01887)</small>|[2612.01887](https://arxiv.org/abs/2612.01887)|null|
 |**2026-12-01**|**Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation**|Unconfirmed|[2612.01845](https://arxiv.org/abs/2612.01845)|null|
 |**2026-12-01**|**From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction**|TU Wien<br>German Aerospace Center (DLR) <small>[Source](https://arxiv.org/html/2612.01741)</small>|[2612.01741](https://arxiv.org/abs/2612.01741)|null|
-|**2026-12-01**|**Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence**|Xiaomi Robotics <small>[Source](https://arxiv.org/html/2612.01730)</small>|[2612.01730](https://arxiv.org/abs/2612.01730)|null|
+|**2026-12-01**|**Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence**|Xiaomi<br>Robotics <small>[Source](https://arxiv.org/html/2612.01730)</small>|[2612.01730](https://arxiv.org/abs/2612.01730)|null|
 |**2026-12-01**|**ArbiterVLN: Bounded Test-Time Arbitration for Vision-and-Language Navigation**|Loughborough University <small>[Source](https://arxiv.org/html/2612.01567)</small>|[2612.01567](https://arxiv.org/abs/2612.01567)|**[link](https://github.com/HYW1083/ArbiterVLN)**|
 |**2026-12-01**|**SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion**|Unconfirmed|[2612.01397](https://arxiv.org/abs/2612.01397)|**[link](https://genrobo.github.io/SOLE/)**|
 |**2026-12-01**|**OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding**|Unconfirmed|[2612.01380](https://arxiv.org/abs/2612.01380)|**[link](https://cau-vilab.github.io/OnQue/)**|
@@ -80,7 +80,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Unconfirmed|[2612.00916](https://arxiv.org/abs/2612.00916)|null|
 |**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.00636)</small>|[2612.00636](https://arxiv.org/abs/2612.00636)|null|
 |**2026-11-30**|**LFM3 Technical Report**|Unconfirmed|[2612.00514](https://arxiv.org/abs/2612.00514)|**[link](https://huggingface.co/collections/LiquidAI/lfm3)**|
-|**2026-11-30**|**Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene**|Southern University of Science and Technology<br>Samsung Robotics eXperience <small>[Source](https://arxiv.org/html/2612.00289)</small>|[2612.00289](https://arxiv.org/abs/2612.00289)|null|
+|**2026-11-30**|**Proxy2Policy: From a Single Image to Robot Policies via a Proxy Scene**|Southern University of Science and Technology<br>Samsung <small>[Source](https://arxiv.org/html/2612.00289)</small>|[2612.00289](https://arxiv.org/abs/2612.00289)|null|
 |**2026-11-30**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Unconfirmed|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
 |**2026-11-30**|**RoMA: VLM as Universal Robot Policy via Environment Scaling**|Unconfirmed|[2611.41797](https://arxiv.org/abs/2611.41797)|**[link](https://vlm-as-policy.github.io/RoMA)**|
 

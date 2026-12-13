@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -55,7 +55,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Motion Belief Action: From a Visual Scene Map to Physical Decisions**|Unconfirmed|[2611.12113](http://arxiv.org/abs/2611.12113)|null|
 |**2026-11-09**|**Thermo-VLA: A Thermal-Aware Vision-Language-Action Model with Gated Residual Modulation for Robotic Manipulation**|Unconfirmed|[2611.11981](http://arxiv.org/abs/2611.11981)|null|
 |**2026-11-09**|**Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading**|Northeastern University <small>[Source](https://arxiv.org/html/2611.11894)</small>|[2611.11894](http://arxiv.org/abs/2611.11894)|**[link](https://github.com/adeeb10abbas/weightsmith)**|
-|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG Robotics<br>University of Washington <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
 |**2026-11-09**|**PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation**|University of Virginia<br>Virginia Tech <small>[Source](https://arxiv.org/html/2611.11798)</small>|[2611.11798](http://arxiv.org/abs/2611.11798)|null|
 |**2026-11-08**|**SurgTAP-3D: A Large-Scale Cross-Surgery Video Dataset with Contact-Aware 3D Motion Tracking**|Unconfirmed|[2611.11697](http://arxiv.org/abs/2611.11697)|null|
 |**2026-11-08**|**Streaming Failure Forecasting: VLA Failure Monitors That Keep Learning After Deployment**|Purdue University Fort Wayne<br>sff-research.org <small>[Source](https://arxiv.org/html/2611.11688)</small>|[2611.11688](http://arxiv.org/abs/2611.11688)|**[link](https://sff-research.org)**|
@@ -72,7 +72,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-06**|**ODEAction: From Predicting Chunks to Evolving Actions**|Unconfirmed|[2611.09672](http://arxiv.org/abs/2611.09672)|null|
 |**2026-11-06**|**HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes**|Unconfirmed|[2611.09355](http://arxiv.org/abs/2611.09355)|null|
 |**2026-11-06**|**Toward the Era of Agentic Embodied Intelligence**|Unconfirmed|[2611.09124](http://arxiv.org/abs/2611.09124)|null|
-|**2026-11-06**|**DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking**|Foshan University<br>Tsinghua University Dobot Robotics <small>[Source](https://arxiv.org/html/2611.09041)</small>|[2611.09041](http://arxiv.org/abs/2611.09041)|**[link](https://github.com/Dobot-Team/dobot_track)**|
+|**2026-11-06**|**DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking**|Foshan University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.09041)</small>|[2611.09041](http://arxiv.org/abs/2611.09041)|**[link](https://github.com/Dobot-Team/dobot_track)**|
 |**2026-11-06**|**VLA Handover: Failure-Prediction-Based Switching from On-Robot to Server VLA Models**|Unconfirmed|[2611.08987](http://arxiv.org/abs/2611.08987)|null|
 |**2026-11-06**|**PRISM: Primitive Routing via In-context Skill Mixing for Retentive VLA Adaptation**|University of Illinois Chicago <small>[Source](https://arxiv.org/html/2611.08917)</small>|[2611.08917](http://arxiv.org/abs/2611.08917)|null|
 |**2026-11-06**|**Localizing and Editing the Goal Representation of a Vision-Language-Action Model**|University of Louisville <small>[Source](https://arxiv.org/html/2611.08895)</small>|[2611.08895](http://arxiv.org/abs/2611.08895)|null|

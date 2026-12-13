@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-12 22:44（北京时间）。
+最近成功抓取：2026-12-13 21:21（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -35,27 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|Unconfirmed|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
+|**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2611.04006)</small>|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
 |**2026-11-02**|**Behavioral Affinity Transduction for Zero-Shot Vision-Language Classification**|Unconfirmed|[2611.03132](http://arxiv.org/abs/2611.03132)|null|
-|**2026-11-02**|**SurgPace: Complexity-Aware Progressive Distillation for Surgical Multimodal Large Language Models**|Unconfirmed|[2611.03125](http://arxiv.org/abs/2611.03125)|**[link](https://github.com/hezhicheng2002/SurgPace)**|
-|**2026-11-02**|**DR Pixel: Page-Native Deep Research with Vision-Language Models**|Unconfirmed|[2611.03097](http://arxiv.org/abs/2611.03097)|null|
-|**2026-11-02**|**VL-Dedup: Graded Multimodal Entity Resolution for Image-Text Data Deduplication**|Unconfirmed|[2611.03080](http://arxiv.org/abs/2611.03080)|null|
-|**2026-11-02**|**VLM-as-a-Judge for Person Re-Identification**|Unconfirmed|[2611.03027](http://arxiv.org/abs/2611.03027)|**[link](https://github.com/bdager/JudgeReID)**|
-|**2026-11-02**|**VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision**|Unconfirmed|[2611.03023](http://arxiv.org/abs/2611.03023)|null|
-|**2026-11-02**|**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**|Unconfirmed|[2611.02896](http://arxiv.org/abs/2611.02896)|null|
-|**2026-11-02**|**Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences**|Unconfirmed|[2611.02759](http://arxiv.org/abs/2611.02759)|**[link](https://cvlab-kaist.github.io/Trace4D)**|
+|**2026-11-02**|**SurgPace: Complexity-Aware Progressive Distillation for Surgical Multimodal Large Language Models**|The Chinese University of Hong Kong<br>Stanford University <small>[Source](https://arxiv.org/html/2611.03125)</small>|[2611.03125](http://arxiv.org/abs/2611.03125)|**[link](https://github.com/hezhicheng2002/SurgPace)**|
+|**2026-11-02**|**DR Pixel: Page-Native Deep Research with Vision-Language Models**|NYU<br>Toyota <small>[Source](https://arxiv.org/html/2611.03097)</small>|[2611.03097](http://arxiv.org/abs/2611.03097)|null|
+|**2026-11-02**|**VL-Dedup: Graded Multimodal Entity Resolution for Image-Text Data Deduplication**|Zhejiang University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.03080)</small>|[2611.03080](http://arxiv.org/abs/2611.03080)|null|
+|**2026-11-02**|**VLM-as-a-Judge for Person Re-Identification**|University of Alicante<br>LIGM <small>[Source](https://arxiv.org/html/2611.03027)</small>|[2611.03027](http://arxiv.org/abs/2611.03027)|**[link](https://github.com/bdager/JudgeReID)**|
+|**2026-11-02**|**VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision**|East China Normal University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.03023)</small>|[2611.03023](http://arxiv.org/abs/2611.03023)|null|
+|**2026-11-02**|**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**|NUS<br>Peking University <small>[Source](https://arxiv.org/html/2611.02896)</small>|[2611.02896](http://arxiv.org/abs/2611.02896)|null|
+|**2026-11-02**|**Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2611.02759)</small>|[2611.02759](http://arxiv.org/abs/2611.02759)|**[link](https://cvlab-kaist.github.io/Trace4D)**|
 |**2026-11-02**|**GeoGuesser Bench: Benchmarking Vision-Language Agents on Interactive Geolocation**|Unconfirmed|[2611.02698](http://arxiv.org/abs/2611.02698)|null|
 |**2026-11-02**|**PriCBMs: Multi-granular Concept Bottleneck Vision-Language Models for Visual Privacy Recognition**|Unconfirmed|[2611.02661](http://arxiv.org/abs/2611.02661)|**[link](https://github.com/sun2293674491-dotcom/PriCBMs)**|
-|**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|Unconfirmed|[2611.02581](http://arxiv.org/abs/2611.02581)|**[link](https://github.com/CMME-Lab/SMILE}{here)**|
-|**2026-11-02**|**Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence**|Unconfirmed|[2611.02433](http://arxiv.org/abs/2611.02433)|null|
-|**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|Unconfirmed|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
-|**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|Unconfirmed|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
-|**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|Unconfirmed|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
-|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Unconfirmed|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
-|**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|Unconfirmed|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
-|**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|Unconfirmed|[2611.02056](http://arxiv.org/abs/2611.02056)|null|
-|**2026-11-01**|**Learning to Look: A Foundation for Visual Understanding**|Unconfirmed|[2611.02053](http://arxiv.org/abs/2611.02053)|null|
-|**2026-11-01**|**Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models**|Unconfirmed|[2611.02026](http://arxiv.org/abs/2611.02026)|null|
+|**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|Yonsei University<br>The Catholic University of Korea <small>[Source](https://arxiv.org/html/2611.02581)</small>|[2611.02581](http://arxiv.org/abs/2611.02581)|**[link](https://github.com/CMME-Lab/SMILE}{here)**|
+|**2026-11-02**|**Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence**|Instituto Tecnológico de Costa Rica<br>University of Würzburg <small>[Source](https://arxiv.org/html/2611.02433)</small>|[2611.02433](http://arxiv.org/abs/2611.02433)|null|
+|**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|University of Science<br>Vietnam National University <small>[Source](https://arxiv.org/html/2611.02363)</small>|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
+|**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|University of North Texas <small>[Source](https://arxiv.org/html/2611.02356)</small>|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
+|**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|Westlake University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.02306)</small>|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
+|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Université Paris-Saclay<br>IBISC <small>[Source](https://arxiv.org/html/2611.02284)</small>|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
+|**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|University of Naples Federico II <small>[Source](https://arxiv.org/html/2611.02096)</small>|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
+|**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|AI<br>AI Institute <small>[Source](https://arxiv.org/html/2611.02056)</small>|[2611.02056](http://arxiv.org/abs/2611.02056)|null|
+|**2026-11-01**|**Learning to Look: A Foundation for Visual Understanding**|Aalto University<br>ELLIS Institute Finland <small>[Source](https://arxiv.org/html/2611.02053)</small>|[2611.02053](http://arxiv.org/abs/2611.02053)|null|
+|**2026-11-01**|**Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models**|NLPR<br>MAIS <small>[Source](https://arxiv.org/html/2611.02026)</small>|[2611.02026](http://arxiv.org/abs/2611.02026)|null|
 |**2026-10-30**|**SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion**|Unconfirmed|[2610.41844](http://arxiv.org/abs/2610.41844)|null|
 |**2026-10-30**|**Latent-Lens: Visual Perception in Small Language Models Through Latent Communication**|Unconfirmed|[2610.41751](http://arxiv.org/abs/2610.41751)|null|
 |**2026-10-30**|**When Depth Lies: Benchmarking Vision-Language Models on Mirror-Induced RGB-D Ambiguity**|Unconfirmed|[2610.41651](http://arxiv.org/abs/2610.41651)|**[link](https://github.com/EvaYin-cloud/MIRA-Bench)**|
