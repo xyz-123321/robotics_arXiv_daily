@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1003 篇 · 第 15 / 21 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 15 / 21 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-13**|**Generalizable Geometric Prior and Recurrent Spiking Feature Learning for Humanoid Robot Manipulation**|Unconfirmed|[2601.09031](http://arxiv.org/abs/2601.09031)|**[link](https://github.com/xtli12/RGMP-S.git)**|
+|**2026-01-12**|**WaveMan: mmWave-Based Room-Scale Human Interaction Perception for Humanoid Robots**|Unconfirmed|[2601.07454](http://arxiv.org/abs/2601.07454)|null|
+|**2026-01-12**|**AdaMorph: Unified Motion Retargeting via Embodiment-Aware Adaptive Transformers**|Unconfirmed|[2601.07284](http://arxiv.org/abs/2601.07284)|null|
+|**2026-01-11**|**RSLCPP -- Deterministic Simulations Using ROS 2**|Unconfirmed|[2601.07052](http://arxiv.org/abs/2601.07052)|**[link](https://github.com/TUMFTM/rslcpp)**|
+|**2026-01-09**|**Walk the PLANC: Physics-Guided RL for Agile Humanoid Locomotion on Constrained Footholds**|Unconfirmed|[2601.06286](http://arxiv.org/abs/2601.06286)|null|
+|**2026-01-08**|**SKATER: Synthesized Kinematics for Advanced Traversing Efficiency on a Humanoid Robot via Roller Skate Swizzles**|Unconfirmed|[2601.04948](http://arxiv.org/abs/2601.04948)|null|
+|**2026-01-07**|**Locomotion Beyond Feet**|Unconfirmed|[2601.03607](http://arxiv.org/abs/2601.03607)|**[link](https://locomotion-beyond-feet.github.io/)**|
+|**2026-01-06**|**Soft Responsive Materials Enhance Humanoid Safety**|Unconfirmed|[2601.02857](http://arxiv.org/abs/2601.02857)|null|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|Unconfirmed|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
+|**2025-12-31**|**Antagonistic Bowden-Cable Actuation of a Lightweight Robotic Hand: Toward Dexterous Manipulation for Payload Constrained Humanoids**|Unconfirmed|[2512.24657](http://arxiv.org/abs/2512.24657)|null|
+|**2025-12-30**|**UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots**|Unconfirmed|[2512.24321](http://arxiv.org/abs/2512.24321)|**[link](https://jnnan.github.io/uniact/)**|
+|**2026-01-04**|**Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control**|Unconfirmed|[2512.23650](http://arxiv.org/abs/2512.23650)|null|
+|**2025-12-25**|**World-Coordinate Human Motion Retargeting via SAM 3D Body**|Unconfirmed|[2512.21573](http://arxiv.org/abs/2512.21573)|null|
+|**2025-12-24**|**Wireless Center of Pressure Feedback System for Humanoid Robot Balance Control using ESP32-C3**|Unconfirmed|[2512.21219](http://arxiv.org/abs/2512.21219)|null|
+|**2025-12-19**|**Semantic Co-Speech Gesture Synthesis and Real-Time Control for Humanoid Robots**|Unconfirmed|[2512.17183](http://arxiv.org/abs/2512.17183)|null|
+|**2025-12-18**|**PhysBrain: Human Egocentric Data as a Bridge from Vision Language Models to Physical Intelligence**|Unconfirmed|[2512.16793](http://arxiv.org/abs/2512.16793)|null|
+|**2025-12-16**|**CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation**|Unconfirmed|[2512.14689](http://arxiv.org/abs/2512.14689)|**[link](https://nvlabs.github.io/CHIP/)**|
+|**2025-12-15**|**Humanoid Robot Running Through Random Stepping Stones and Jumping Over Obstacles: Step Adaptation Using Spring-Mass Trajectories**|Unconfirmed|[2512.13304](http://arxiv.org/abs/2512.13304)|**[link](https://youtu.be/HlAg2nbNct4)**|
+|**2025-12-15**|**PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations**|Unconfirmed|[2512.13093](http://arxiv.org/abs/2512.13093)|null|
+|**2025-12-13**|**Sim2Real Reinforcement Learning for Soccer skills**|Unconfirmed|[2512.12437](http://arxiv.org/abs/2512.12437)|null|
+|**2025-12-13**|**Learning to Get Up Across Morphologies: Zero-Shot Recovery with a Unified Humanoid Policy**|Unconfirmed|[2512.12230](http://arxiv.org/abs/2512.12230)|**[link](https://github.com/utra-robosoccer/unified-humanoid-getup)**|
+|**2025-12-13**|**A Hybrid Deep Learning Framework for Emotion Recognition in Children with Autism During NAO Robot-Mediated Interaction**|Unconfirmed|[2512.12208](http://arxiv.org/abs/2512.12208)|null|
 |**2025-12-15**|**WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control**|Unconfirmed|[2512.11047](http://arxiv.org/abs/2512.11047)|null|
 |**2026-01-01**|**Symphony: A Heuristic Normalized Calibrated Advantage Actor and Critic Algorithm in application for Humanoid Robots**|Unconfirmed|[2512.10477](http://arxiv.org/abs/2512.10477)|**[link](https://github.com/SuspensionRailway/symphony)**|
 |**2025-12-10**|**A Hierarchical, Model-Based System for High-Performance Humanoid Soccer**|Unconfirmed|[2512.09431](http://arxiv.org/abs/2512.09431)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-04**|**HAFO: A Force-Adaptive Control Framework for Humanoid Robots in Intense Interaction Environments**|Unconfirmed|[2511.20275](http://arxiv.org/abs/2511.20275)|null|
 |**2025-11-24**|**SENTINEL: A Fully End-to-End Language-Action Model for Humanoid Whole Body Control**|Unconfirmed|[2511.19236](http://arxiv.org/abs/2511.19236)|null|
 |**2025-11-24**|**Reference-Free Sampling-Based Model Predictive Control**|Unconfirmed|[2511.19204](http://arxiv.org/abs/2511.19204)|null|
-|**2025-11-24**|**AutoOdom: Learning Auto-regressive Proprioceptive Odometry for Legged Locomotion**|Unconfirmed|[2511.18857](http://arxiv.org/abs/2511.18857)|null|
-|**2025-11-23**|**SafeFall: Learning Protective Control for Humanoid Robots**|Unconfirmed|[2511.18509](http://arxiv.org/abs/2511.18509)|null|
-|**2025-11-22**|**Switch-JustDance: Benchmarking Whole Body Motion Tracking Policies Using a Commercial Console Game**|Unconfirmed|[2511.17925](http://arxiv.org/abs/2511.17925)|null|
-|**2025-11-18**|**Translating Cultural Choreography from Humanoid Forms to Robotic Arm**|Unconfirmed|[2511.17603](http://arxiv.org/abs/2511.17603)|null|
-|**2025-11-24**|**Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data**|Unconfirmed|[2511.17373](http://arxiv.org/abs/2511.17373)|null|
-|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
-|**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
-|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|Unconfirmed|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
-|**2025-11-15**|**Learning Adaptive Neural Teleoperation for Humanoid Robots: From Inverse Kinematics to End-to-End Control**|Unconfirmed|[2511.12390](http://arxiv.org/abs/2511.12390)|null|
-|**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|Unconfirmed|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
-|**2025-11-13**|**DecARt Leg: Design and Evaluation of a Novel Humanoid Robot Leg with Decoupled Actuation for Agile Locomotion**|Unconfirmed|[2511.10021](http://arxiv.org/abs/2511.10021)|null|
-|**2025-11-12**|**SPIDER: Scalable Physics-Informed Dexterous Retargeting**|Unconfirmed|[2511.09484](http://arxiv.org/abs/2511.09484)|**[link](https://jc-bao.github.io/spider-project/)**|
-|**2025-11-12**|**Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots**|Unconfirmed|[2511.09241](http://arxiv.org/abs/2511.09241)|null|
-|**2025-11-12**|**RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation**|Unconfirmed|[2511.09141](http://arxiv.org/abs/2511.09141)|null|
-|**2025-11-10**|**Unified Humanoid Fall-Safety Policy from a Few Demonstrations**|Unconfirmed|[2511.07407](http://arxiv.org/abs/2511.07407)|null|
-|**2025-11-10**|**Human-Level Actuation for Humanoids**|Unconfirmed|[2511.06796](http://arxiv.org/abs/2511.06796)|null|
-|**2025-11-11**|**Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning**|Unconfirmed|[2511.06371](http://arxiv.org/abs/2511.06371)|null|
-|**2025-11-08**|**Towards Human-AI-Robot Collaboration and AI-Agent based Digital Twins for Parkinson's Disease Management: Review and Outlook**|Unconfirmed|[2511.06036](http://arxiv.org/abs/2511.06036)|null|
-|**2025-11-06**|**ScheduleStream: Temporal Planning with Samplers for GPU-Accelerated Multi-Arm Task and Motion Planning & Scheduling**|Unconfirmed|[2511.04758](http://arxiv.org/abs/2511.04758)|**[link](https://schedulestream.github.io)**|
-|**2025-11-06**|**GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction**|Unconfirmed|[2511.04679](http://arxiv.org/abs/2511.04679)|**[link](https://gentle-humanoid.axell.top)**|
-|**2025-11-06**|**BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning**|Unconfirmed|[2511.04131](http://arxiv.org/abs/2511.04131)|null|
-|**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
-|**2025-11-05**|**OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera**|Unconfirmed|[2511.03571](http://arxiv.org/abs/2511.03571)|**[link](https://github.com/MasterHow/OneOcc)**|
 
 </div>
 
-<p class="page-summary">共 1003 篇 · 第 15 / 21 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 15 / 21 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

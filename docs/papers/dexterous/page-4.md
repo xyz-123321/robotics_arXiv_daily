@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 800 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 817 篇 · 第 4 / 17 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -26,7 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-16.html">16</a>
+<a href="./page-17.html">17</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +34,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-15**|**JEPA4R: Embodied JEPA World Models with 4D Point Planning**|Brown University<br>University of Oulu <small>[Source](https://arxiv.org/html/2611.19771)</small>|[2611.19771](https://arxiv.org/abs/2611.19771)|**[link](https://github.com/AIGeeksGroup/JEPA4R)**|
+|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Amazon<br>Rice University <small>[Source](https://arxiv.org/html/2611.18976)</small>|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
+|**2026-11-13**|**VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image**|Zhejiang University<br>of Technology <small>[Source](https://arxiv.org/html/2611.17755)</small>|[2611.17755](http://arxiv.org/abs/2611.17755)|null|
+|**2026-11-13**|**TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real**|Unconfirmed|[2611.17619](https://arxiv.org/abs/2611.17619)|null|
+|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Shanghai Jiao Tong University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.16423)</small>|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
+|**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|National University of Singapore<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.16374)</small>|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
+|**2026-11-11**|**Video-Action Models for Data-Efficient Industrial Manipulation**|Mimic Robotics<br>BMW Group <small>[Source](https://arxiv.org/html/2611.15974)</small>|[2611.15974](https://arxiv.org/abs/2611.15974)|**[link](https://www.mimicrobotics.com/blog/video-action-models-for-data-efficient-industrial-manipulation)**|
+|**2026-11-11**|**BiPOP: Partial-Order Planning for Long-Horizon Bimanual Robotic Manipulation**|Unconfirmed|[2611.15317](https://arxiv.org/abs/2611.15317)|**[link](https://github.com/Kchu/BiPOP)**|
+|**2026-11-10**|**LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning**|Unconfirmed|[2611.14048](http://arxiv.org/abs/2611.14048)|null|
+|**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|Unconfirmed|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
+|**2026-11-09**|**PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation**|ShanghaiTech University<br>Beijing Institute for General Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.12383)</small>|[2611.12383](http://arxiv.org/abs/2611.12383)|null|
+|**2026-11-09**|**Embodied First Exam**|Northwestern University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.12177)</small>|[2611.12177](http://arxiv.org/abs/2611.12177)|null|
+|**2026-11-09**|**GAP: Generalized Adaptation Prior for Dexterous Piano Playing**|Zhejiang University<br>Mirrorme Technology Co <small>[Source](https://arxiv.org/html/2611.12111)</small>|[2611.12111](http://arxiv.org/abs/2611.12111)|**[link](https://www.bilibili.com/video/BV1hbWx6QE9u)**|
+|**2026-11-10**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Frankfurt Institute for Advanced Studies <small>[Source](https://arxiv.org/html/2611.11868)</small>|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
+|**2026-11-12**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
+|**2026-11-10**|**DexForesight: Grounding Dexterous Policies with Implicit Spatial Foresight**|Unconfirmed|[2611.11166](http://arxiv.org/abs/2611.11166)|null|
+|**2026-11-07**|**BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands**|Fudan University<br>Southeast University <small>[Source](https://arxiv.org/html/2611.10967)</small>|[2611.10967](http://arxiv.org/abs/2611.10967)|null|
 |**2026-11-07**|**Which Taxels, Not How Many: Tactile Sensor Placement for Dexterous Policies**|Unconfirmed|[2611.10647](http://arxiv.org/abs/2611.10647)|null|
 |**2026-11-07**|**Tactile Sensors Are an Effective Substitute for Wrist Cameras in Contact-Rich or Occluded Manipulation**|Toyota <small>[Source](https://arxiv.org/html/2611.10490)</small>|[2611.10490](http://arxiv.org/abs/2611.10490)|null|
 |**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Amazon FAR<br>UCSD <small>[Source](https://arxiv.org/html/2611.10410)</small>|[2611.10410](http://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
@@ -67,27 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-25**|**Scaling Dexterous Manipulation via Action Representation Pretraining**|Unconfirmed|[2610.34453](http://arxiv.org/abs/2610.34453)|**[link](https://arpg-project.github.io/)**|
 |**2026-10-25**|**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**|Unconfirmed|[2610.34356](http://arxiv.org/abs/2610.34356)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-Latent)**|
 |**2026-10-24**|**AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking**|Unconfirmed|[2610.33852](http://arxiv.org/abs/2610.33852)|**[link](https://janebek.github.io/AdaDexTrack/)**|
-|**2026-10-24**|**EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models**|Unconfirmed|[2610.33685](http://arxiv.org/abs/2610.33685)|null|
-|**2026-10-24**|**RBGA: Residual-Budget Guide Arbitration for Offline-to-Online Safe Reinforcement Learning in Dexterous Manipulation**|Unconfirmed|[2610.33494](http://arxiv.org/abs/2610.33494)|null|
-|**2026-10-24**|**Learning Dexterous Manipulation: Hands, Simulators, Training, and Evaluation**|Unconfirmed|[2610.33486](http://arxiv.org/abs/2610.33486)|null|
-|**2026-10-24**|**MDPO: Multi-constraint Dexterous Policy Optimization with Reinforcement Learning**|Unconfirmed|[2610.33480](http://arxiv.org/abs/2610.33480)|null|
-|**2026-10-24**|**MOTIO: Agentic Skill Engineering for Reality-Grounded Humanoid Loco-Manipulation**|Unconfirmed|[2610.33446](http://arxiv.org/abs/2610.33446)|null|
-|**2026-10-23**|**ORBIT: A Modular Multi-finger Robotic Hand Platform with Rotational Finger Reconfiguration**|Unconfirmed|[2610.33241](http://arxiv.org/abs/2610.33241)|null|
-|**2026-10-23**|**DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection**|Unconfirmed|[2610.32969](http://arxiv.org/abs/2610.32969)|**[link](https://amberxie88.github.io/dexport/)**|
-|**2026-10-22**|**EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions**|Unconfirmed|[2610.31845](http://arxiv.org/abs/2610.31845)|**[link](https://lin-shan.com/EgoForesight)**|
-|**2026-10-22**|**PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning**|Unconfirmed|[2610.31299](http://arxiv.org/abs/2610.31299)|**[link](https://virtualhumans.mpi-inf.mpg.de/PiHand/)**|
-|**2026-10-22**|**DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models**|Unconfirmed|[2610.30781](http://arxiv.org/abs/2610.30781)|**[link](https://dexplicit.github.io)**|
-|**2026-10-21**|**Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives**|Unconfirmed|[2610.30438](http://arxiv.org/abs/2610.30438)|**[link](https://www.annualreviews.org)**|
-|**2026-10-21**|**PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits**|Unconfirmed|[2610.29030](http://arxiv.org/abs/2610.29030)|**[link](https://lnkd.in/p/er-NRfMn)**|
-|**2026-10-20**|**COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation**|Unconfirmed|[2610.28948](http://arxiv.org/abs/2610.28948)|**[link](https://cowboy-manip.com)**|
-|**2026-10-20**|**T-WLA: Bridging Slow Vision and Fast Touch**|Unconfirmed|[2610.28814](http://arxiv.org/abs/2610.28814)|null|
-|**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Unconfirmed|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
-|**2026-10-20**|**Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data**|Unconfirmed|[2610.27995](http://arxiv.org/abs/2610.27995)|null|
-|**2026-10-20**|**Frontier LLMs Enter the World of Robotics: A Cross-Model Evaluation on RoboColiseum**|Unconfirmed|[2610.27865](http://arxiv.org/abs/2610.27865)|null|
 
 </div>
 
-<p class="page-summary">共 800 篇 · 第 4 / 16 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 817 篇 · 第 4 / 17 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -98,7 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html">5</a>
 <a href="./page-6.html">6</a>
 <span class="page-gap">…</span>
-<a href="./page-16.html">16</a>
+<a href="./page-17.html">17</a>
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 

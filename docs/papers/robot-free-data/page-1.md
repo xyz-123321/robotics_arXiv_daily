@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 88 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 94 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -27,6 +27,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-13**|**EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video**|Tsinghua University<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.20864)</small>|[2612.20864](https://arxiv.org/abs/2612.20864)|null|
+|**2026-12-12**|**Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.19892)</small>|[2612.19892](https://arxiv.org/abs/2612.19892)|**[link](https://renming-huang.github.io/EgoMINT/)**|
+|**2026-12-11**|**CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views**|Karlsruhe Institute of Technology<br>ETH Zurich <small>[Source](https://arxiv.org/html/2612.19403)</small>|[2612.19403](https://arxiv.org/abs/2612.19403)|null|
+|**2026-12-11**|**MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces**|George Mason University <small>[Source](https://arxiv.org/html/2612.19352)</small>|[2612.19352](https://arxiv.org/abs/2612.19352)|null|
+|**2026-12-11**|**$Σ$ -0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**|Shanghai Jiao Tong University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.18396)</small>|[2612.18396](https://arxiv.org/abs/2612.18396)|**[link](https://shengyin1224.github.io/sigma0-humanoid/)**|
+|**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|The University of Texas at Dallas<br>University of California, Riverside <small>[Source](https://arxiv.org/html/2612.17667)</small>|[2612.17667](https://arxiv.org/abs/2612.17667)|**[link](https://irvlutd.github.io/EgoREACH/)**|
 |**2026-12-09**|**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**|The University of Hong Kong<br>INFIFORCE <small>[Source](https://arxiv.org/html/2612.15177)</small>|[2612.15177](https://arxiv.org/abs/2612.15177)|null|
 |**2026-12-09**|**Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models**|Shanghai Artificial Intelligence Laboratory<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15069)</small>|[2612.15069](https://arxiv.org/abs/2612.15069)|**[link](https://kevin2000a.github.io/lend_me_your_hands/)**|
 |**2026-12-09**|**Investigating the Impact of Robot Degree of Redundancy on Learning from Demonstration**|The University of Melbourne <small>[Source](https://arxiv.org/html/2612.14345)</small>|[2612.14345](https://arxiv.org/abs/2612.14345)|null|
@@ -71,16 +77,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|LS Wiiri Innovation Center <small>[Source](https://arxiv.org/html/2611.20888)</small>|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
 |**2026-11-15**|**EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations**|University of Science <small>[Source](https://arxiv.org/html/2611.20100)</small>|[2611.20100](https://arxiv.org/abs/2611.20100)|**[link](https://xitong-c.github.io/EgoSwarm_Page/)**|
 |**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|University of Notre Dame <small>[Source](https://arxiv.org/html/2611.19196)</small>|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
-|**2026-11-12**|**SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models**|Unconfirmed|[2611.17110](https://arxiv.org/abs/2611.17110)|null|
-|**2026-11-11**|**RUMI: A Robotiq-Matched Universal Manipulation Interface for Robot Learning with Augmented Reality and Haptic Feedback**|Unconfirmed|[2611.15802](https://arxiv.org/abs/2611.15802)|null|
-|**2026-11-10**|**Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos**|Unconfirmed|[2611.13685](https://arxiv.org/abs/2611.13685)|**[link](https://llong-cs.github.io/EgoGuidance)**|
-|**2026-11-10**|**From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence**|The Hong Kong Polytechnic University<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.13610)</small>|[2611.13610](https://arxiv.org/abs/2611.13610)|**[link](https://mikewu597.github.io/Ego2Robot_Learning/)**|
-|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|National University of Singapore<br>BitRobot <small>[Source](https://arxiv.org/html/2611.10994)</small>|[2611.10994](https://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
-|**2026-11-06**|**ToolDex: An Ego-Exo Human Demonstration Dataset for Creative Physical Tool Use**|Stanford University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.09036)</small>|[2611.09036](https://arxiv.org/abs/2611.09036)|null|
 
 </div>
 
-<p class="page-summary">共 88 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 94 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

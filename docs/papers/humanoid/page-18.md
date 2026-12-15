@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1003 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -34,6 +34,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-09**|**Interactive Shaping of Granular Media Using Reinforcement Learning**|Unconfirmed|[2509.06469](http://arxiv.org/abs/2509.06469)|null|
+|**2025-09-06**|**Learning to Walk in Costume: Adversarial Motion Priors for Aesthetically Constrained Humanoids**|Unconfirmed|[2509.05581](http://arxiv.org/abs/2509.05581)|null|
+|**2025-09-08**|**Hierarchical Reduced-Order Model Predictive Control for Robust Locomotion on Humanoid Robots**|Unconfirmed|[2509.04722](http://arxiv.org/abs/2509.04722)|null|
+|**2025-09-03**|**The Role of Embodiment in Intuitive Whole-Body Teleoperation for Mobile Manipulation**|Unconfirmed|[2509.03222](http://arxiv.org/abs/2509.03222)|null|
+|**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
+|**2025-09-04**|**HITTER: A HumanoId Table TEnnis Robot via Hierarchical Planning and Learning**|Unconfirmed|[2508.21043](http://arxiv.org/abs/2508.21043)|null|
+|**2025-09-16**|**Traversing the Narrow Path: A Two-Stage Reinforcement Learning Framework for Humanoid Beam Walking**|Unconfirmed|[2508.20661](http://arxiv.org/abs/2508.20661)|**[link](https://huangtc233.github.io/Traversing-the-Narrow-Path/)**|
+|**2025-08-26**|**HuBE: Cross-Embodiment Human-like Behavior Execution for Humanoid Robots**|Unconfirmed|[2508.19002](http://arxiv.org/abs/2508.19002)|null|
+|**2025-08-21**|**PriorFormer: A Transformer for Real-time Monocular 3D Human Pose Estimation with Versatile Geometric Priors**|Unconfirmed|[2508.18238](http://arxiv.org/abs/2508.18238)|null|
+|**2025-09-01**|**SoK: Cybersecurity Assessment of Humanoid Ecosystem**|Unconfirmed|[2508.17481](http://arxiv.org/abs/2508.17481)|null|
+|**2025-08-20**|**LookOut: Real-World Humanoid Egocentric Navigation**|Unconfirmed|[2508.14466](http://arxiv.org/abs/2508.14466)|null|
+|**2025-08-18**|**Scaling Whole-body Multi-contact Manipulation with Contact Optimization**|Unconfirmed|[2508.12980](http://arxiv.org/abs/2508.12980)|null|
+|**2025-08-18**|**Foundation Model for Skeleton-Based Human Action Understanding**|Unconfirmed|[2508.12586](http://arxiv.org/abs/2508.12586)|**[link](https://github.com/wengwanjiang/FoundSkelModel)**|
+|**2025-08-27**|**Robot Trains Robot: Automatic Real-World Policy Adaptation and Learning for Humanoids**|Unconfirmed|[2508.12252](http://arxiv.org/abs/2508.12252)|null|
+|**2025-08-17**|**Humanoid Motion Scripting with Postural Synergies**|Unconfirmed|[2508.12184](http://arxiv.org/abs/2508.12184)|null|
+|**2025-08-16**|**Contact-Rich and Deformable Foot Modeling for Locomotion Control of the Human Musculoskeletal System**|Unconfirmed|[2508.11885](http://arxiv.org/abs/2508.11885)|null|
+|**2025-08-16**|**From Screen to Stage: Kid Cosmo, A Life-Like, Torque-Controlled Humanoid for Entertainment Robotics**|Unconfirmed|[2508.11884](http://arxiv.org/abs/2508.11884)|null|
+|**2025-08-15**|**Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots**|Unconfirmed|[2508.11802](http://arxiv.org/abs/2508.11802)|null|
+|**2025-08-15**|**A Comparative Study of Floating-Base Space Parameterizations for Agile Whole-Body Motion Planning**|Unconfirmed|[2508.11520](http://arxiv.org/abs/2508.11520)|null|
+|**2025-08-15**|**Learning Differentiable Reachability Maps for Optimization-based Humanoid Motion Generation**|Unconfirmed|[2508.11275](http://arxiv.org/abs/2508.11275)|null|
+|**2025-08-15**|**Geometry-Aware Predictive Safety Filters on Humanoids: From Poisson Safety Functions to CBF Constrained MPC**|Unconfirmed|[2508.11129](http://arxiv.org/abs/2508.11129)|null|
+|**2025-08-14**|**MASH: Cooperative-Heterogeneous Multi-Agent Reinforcement Learning for Single Humanoid Robot Locomotion**|Unconfirmed|[2508.10423](http://arxiv.org/abs/2508.10423)|null|
+|**2025-08-13**|**GBC: Generalized Behavior-Cloning Framework for Whole-Body Humanoid Imitation**|Unconfirmed|[2508.09960](http://arxiv.org/abs/2508.09960)|null|
 |**2025-08-11**|**PCHands: PCA-based Hand Pose Synergy Representation on Manipulators with N-DoF**|Unconfirmed|[2508.07945](http://arxiv.org/abs/2508.07945)|null|
 |**2025-08-11**|**End-to-End Humanoid Robot Safe and Comfortable Locomotion Policy**|Unconfirmed|[2508.07611](http://arxiv.org/abs/2508.07611)|null|
 |**2025-08-09**|**Learning a Vision-Based Footstep Planner for Hierarchical Walking Control**|Unconfirmed|[2508.06779](http://arxiv.org/abs/2508.06779)|null|
@@ -61,33 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-15**|**From Production Logistics to Smart Manufacturing: The Vision for a New RoboCup Industrial League**|Unconfirmed|[2507.11402](http://arxiv.org/abs/2507.11402)|null|
 |**2025-07-14**|**Physics-Informed Neural Networks with Unscented Kalman Filter for Sensorless Joint Torque Estimation in Humanoid Robots**|Unconfirmed|[2507.10105](http://arxiv.org/abs/2507.10105)|null|
 |**2025-07-11**|**Learning Robust Motion Skills via Critical Adversarial Attacks for Humanoid Robots**|Unconfirmed|[2507.08303](http://arxiv.org/abs/2507.08303)|null|
-|**2025-07-10**|**UniTracker: Learning Universal Whole-Body Motion Tracker for Humanoid Robots**|Unconfirmed|[2507.07356](http://arxiv.org/abs/2507.07356)|null|
-|**2025-07-09**|**ULC: A Unified and Fine-Grained Controller for Humanoid Loco-Manipulation**|Unconfirmed|[2507.06905](http://arxiv.org/abs/2507.06905)|null|
-|**2025-07-08**|**Learning to Evaluate Autonomous Behaviour in Human-Robot Interaction**|Unconfirmed|[2507.06404](http://arxiv.org/abs/2507.06404)|null|
-|**2025-07-05**|**Learning Humanoid Arm Motion via Centroidal Momentum Regularized Multi-Agent Reinforcement Learning**|Unconfirmed|[2507.04140](http://arxiv.org/abs/2507.04140)|null|
-|**2025-07-01**|**HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning**|Unconfirmed|[2507.00833](http://arxiv.org/abs/2507.00833)|**[link](https://openhumanoidgen.github.io)**|
-|**2025-06-30**|**Mechanical Intelligence-Aware Curriculum Reinforcement Learning for Humanoids with Parallel Actuation**|Unconfirmed|[2507.00273](http://arxiv.org/abs/2507.00273)|**[link](https://github.com/alvister88/og_bruce)**|
-|**2025-07-02**|**DexH2R: A Benchmark for Dynamic Dexterous Grasping in Human-to-Robot Handover**|Unconfirmed|[2506.23152](http://arxiv.org/abs/2506.23152)|**[link](https://dexh2r.github.io/)**|
-|**2025-06-29**|**Learning Motion Skills with Adaptive Assistive Curriculum Force in Humanoid Robots**|Unconfirmed|[2506.23125](http://arxiv.org/abs/2506.23125)|null|
-|**2025-07-10**|**Hierarchical Vision-Language Planning for Multi-Step Humanoid Manipulation**|Unconfirmed|[2506.22827](http://arxiv.org/abs/2506.22827)|null|
-|**2025-06-20**|**Unsupervised Discovery of Behavioral Primitives from Sensorimotor Dynamic Functional Connectivity**|Unconfirmed|[2506.22473](http://arxiv.org/abs/2506.22473)|null|
-|**2025-07-14**|**Ark: An Open-source Python-based Framework for Robot Learning**|Unconfirmed|[2506.21628](http://arxiv.org/abs/2506.21628)|null|
-|**2025-07-18**|**A Survey of Behavior Foundation Model: Next-Generation Whole-Body Control System of Humanoid Robots**|Unconfirmed|[2506.20487](http://arxiv.org/abs/2506.20487)|**[link](https://github.com/yuanmingqi/awesome-bfm-papers)**|
-|**2025-06-19**|**DualTHOR: A Dual-Arm Humanoid Simulation Platform for Contingency-Aware Planning**|Unconfirmed|[2506.16012](http://arxiv.org/abs/2506.16012)|**[link](https://github.com/ds199895/dualthor)**|
-|**2025-06-18**|**TACT: Humanoid Whole-body Contact Manipulation through Deep Imitation Learning with Tactile Modality**|Unconfirmed|[2506.15146](http://arxiv.org/abs/2506.15146)|null|
-|**2025-06-18**|**Booster Gym: An End-to-End Reinforcement Learning Framework for Humanoid Robot Locomotion**|Unconfirmed|[2506.15132](http://arxiv.org/abs/2506.15132)|**[link](https://github.com/BoosterRobotics/booster_gym)**|
-|**2025-06-17**|**GMT: General Motion Tracking for Humanoid Whole-Body Control**|Unconfirmed|[2506.14770](http://arxiv.org/abs/2506.14770)|null|
-|**2025-06-17**|**Whole-Body Control Framework for Humanoid Robots with Heavy Limbs: A Model-Based Approach**|Unconfirmed|[2506.14278](http://arxiv.org/abs/2506.14278)|null|
-|**2025-06-15**|**KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills**|Unconfirmed|[2506.12851](http://arxiv.org/abs/2506.12851)|**[link](https://kungfubot.github.io/)**|
-|**2025-06-19**|**From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots**|Unconfirmed|[2506.12779](http://arxiv.org/abs/2506.12779)|null|
-|**2025-06-15**|**RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control**|Unconfirmed|[2506.12769](http://arxiv.org/abs/2506.12769)|null|
-|**2025-06-14**|**Explosive Output to Enhance Jumping Ability: A Variable Reduction Ratio Design Paradigm for Humanoid Robots Knee Joint**|Unconfirmed|[2506.12314](http://arxiv.org/abs/2506.12314)|null|
-|**2025-06-13**|**mimic-one: a Scalable Model Recipe for General Purpose Robot Dexterity**|Unconfirmed|[2506.11916](http://arxiv.org/abs/2506.11916)|null|
-|**2025-06-11**|**Exploring EEG Responses during Observation of Actions Performed by Human Actor and Humanoid Robot**|Unconfirmed|[2506.10170](http://arxiv.org/abs/2506.10170)|null|
 
 </div>
 
-<p class="page-summary">共 1003 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

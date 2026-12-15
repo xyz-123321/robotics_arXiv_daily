@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 800 篇 · 第 13 / 16 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 817 篇 · 第 13 / 17 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -26,7 +26,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">13</span>
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
-<a href="./page-16.html">16</a>
+<span class="page-gap">…</span>
+<a href="./page-17.html">17</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +35,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-31**|**ShowUI- $π$ : Flow-based Generative Models as GUI Dexterous Hands**|Unconfirmed|[2512.24965](http://arxiv.org/abs/2512.24965)|**[link](https://github.com/showlab/showui-pi)**|
+|**2025-12-31**|**Antagonistic Bowden-Cable Actuation of a Lightweight Robotic Hand: Toward Dexterous Manipulation for Payload Constrained Humanoids**|Unconfirmed|[2512.24657](http://arxiv.org/abs/2512.24657)|null|
+|**2026-01-01**|**World In Your Hands: A Large-Scale and Open-source Ecosystem for Learning Human-centric Manipulation in the Wild**|Unconfirmed|[2512.24310](http://arxiv.org/abs/2512.24310)|**[link](https://github.com/tars-robotics/World-In-Your-Hands)**|
+|**2026-01-09**|**GR-Dexter Technical Report**|Unconfirmed|[2512.24210](http://arxiv.org/abs/2512.24210)|null|
+|**2025-12-29**|**UniTacHand: Unified Spatio-Tactile Representation for Human to Robotic Hand Skill Transfer**|Unconfirmed|[2512.21233](http://arxiv.org/abs/2512.21233)|null|
+|**2025-12-22**|**Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations**|Unconfirmed|[2512.19583](http://arxiv.org/abs/2512.19583)|null|
+|**2025-12-19**|**SurgiPose: Estimating Surgical Tool Kinematics from Monocular Video for Surgical Robot Learning**|Unconfirmed|[2512.18068](http://arxiv.org/abs/2512.18068)|null|
+|**2025-12-17**|**ISS Policy : Scalable Diffusion Policy with Implicit Scene Supervision**|Unconfirmed|[2512.15020](http://arxiv.org/abs/2512.15020)|null|
+|**2025-12-15**|**World Models Can Leverage Human Videos for Dexterous Manipulation**|Unconfirmed|[2512.13644](http://arxiv.org/abs/2512.13644)|null|
+|**2025-12-15**|**WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control**|Unconfirmed|[2512.11047](http://arxiv.org/abs/2512.11047)|null|
+|**2025-12-11**|**Design and Validation of an Under-actuated Robotic Finger with Synchronous Tendon Routing**|Unconfirmed|[2512.10349](http://arxiv.org/abs/2512.10349)|null|
+|**2025-12-06**|**Vision-Guided Grasp Planning for Prosthetic Hands in Unstructured Environments**|Unconfirmed|[2512.06517](http://arxiv.org/abs/2512.06517)|null|
+|**2025-12-04**|**Vision-Language-Action Models for Selective Robotic Disassembly: A Case Study on Critical Component Extraction from Desktops**|Unconfirmed|[2512.04446](http://arxiv.org/abs/2512.04446)|null|
+|**2025-12-04**|**Development of a 15-Degree-of-Freedom Bionic Hand with Cable-Driven Transmission and Distributed Actuation**|Unconfirmed|[2512.04399](http://arxiv.org/abs/2512.04399)|null|
+|**2025-12-03**|**ResponsibleRobotBench: Benchmarking Responsible Robot Manipulation using Multi-modal Large Language Models**|Unconfirmed|[2512.04308](http://arxiv.org/abs/2512.04308)|**[link](https://sites.google.com/view/responsible-robotbench)**|
+|**2025-12-30**|**Cross-embodied Co-design for Dexterous Hands**|Unconfirmed|[2512.03743](http://arxiv.org/abs/2512.03743)|**[link](https://an-axolotl.github.io/HouseofDextra/)**|
+|**2025-12-02**|**Experimental Characterization of Fingertip Trajectory following for a 3-DoF Series-Parallel Hybrid Robotic Finger**|Unconfirmed|[2512.02951](http://arxiv.org/abs/2512.02951)|null|
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
 |**2025-12-01**|**Learning Dexterous Manipulation Skills from Imperfect Simulations**|Unconfirmed|[2512.02011](http://arxiv.org/abs/2512.02011)|null|
 |**2025-12-23**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|Unconfirmed|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
@@ -67,27 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-10**|**3D Cal: An Open-Source Software Library for Calibrating Tactile Sensors**|Unconfirmed|[2511.03078](http://arxiv.org/abs/2511.03078)|**[link](https://rohankotanu.github.io/3DCal/)**|
 |**2025-11-04**|**TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System**|Unconfirmed|[2511.02832](http://arxiv.org/abs/2511.02832)|**[link](https://yanjieze.com/TWIST2)**|
 |**2025-11-04**|**Dexterous Robotic Piano Playing at Scale**|Unconfirmed|[2511.02504](http://arxiv.org/abs/2511.02504)|null|
-|**2025-11-10**|**Whole-body motion planning and safety-critical control for aerial manipulation**|Unconfirmed|[2511.02342](http://arxiv.org/abs/2511.02342)|null|
-|**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|Unconfirmed|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
-|**2025-11-09**|**Scaling Cross-Embodiment World Models for Dexterous Manipulation**|Unconfirmed|[2511.01177](http://arxiv.org/abs/2511.01177)|**[link](https://alan-heoooh.github.io/dexwm.html)**|
-|**2025-10-31**|**End-to-End Dexterous Arm-Hand VLA Policies via Shared Autonomy: VR Teleoperation Augmented by Autonomous Hand VLA Policy for Efficient Data Collection**|Unconfirmed|[2511.00139](http://arxiv.org/abs/2511.00139)|null|
-|**2025-10-31**|**Whole-Body Proprioceptive Morphing: A Modular Soft Gripper for Robust Cross-Scale Grasping**|Unconfirmed|[2510.27666](http://arxiv.org/abs/2510.27666)|null|
-|**2025-10-30**|**SpikeATac: A Multimodal Tactile Finger with Taxelized Dynamic Sensing for Dexterous Manipulation**|Unconfirmed|[2510.27048](http://arxiv.org/abs/2510.27048)|null|
-|**2025-10-28**|**A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation**|Unconfirmed|[2510.25725](http://arxiv.org/abs/2510.25725)|null|
-|**2025-10-27**|**OmniDexGrasp: Generalizable Dexterous Grasping via Foundation Model and Force Feedback**|Unconfirmed|[2510.23119](http://arxiv.org/abs/2510.23119)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
-|**2025-10-24**|**Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos**|Unconfirmed|[2510.21571](http://arxiv.org/abs/2510.21571)|**[link](https://microsoft.github.io/VITRA/)**|
-|**2025-10-23**|**SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing**|Unconfirmed|[2510.20965](http://arxiv.org/abs/2510.20965)|null|
-|**2025-10-21**|**RAPID Hand Prototype: Design of an Affordable, Fully-Actuated Biomimetic Hand for Dexterous Teleoperation**|Unconfirmed|[2510.16931](http://arxiv.org/abs/2510.16931)|null|
-|**2025-10-23**|**DexCanvas: Bridging Human Demonstrations and Robot Learning for Dexterous Manipulation**|Unconfirmed|[2510.15786](http://arxiv.org/abs/2510.15786)|**[link](https://huggingface.co/datasets/Dex-GEM/DexCanvas)**|
-|**2025-10-16**|**Open TeleDex: A Hardware-Agnostic Teleoperation System for Imitation Learning based Dexterous Manipulation**|Unconfirmed|[2510.14771](http://arxiv.org/abs/2510.14771)|null|
-|**2025-10-16**|**Leveraging Neural Descriptor Fields for Learning Contact-Aware Dynamic Recovery**|Unconfirmed|[2510.14768](http://arxiv.org/abs/2510.14768)|null|
-|**2025-10-16**|**Spatially anchored Tactile Awareness for Robust Dexterous Manipulation**|Unconfirmed|[2510.14647](http://arxiv.org/abs/2510.14647)|null|
-|**2025-10-16**|**Restoring Noisy Demonstration for Imitation Learning With Diffusion Models**|Unconfirmed|[2510.14467](http://arxiv.org/abs/2510.14467)|null|
-|**2025-10-14**|**Learning to Grasp Anything by Playing with Random Toys**|Unconfirmed|[2510.12866](http://arxiv.org/abs/2510.12866)|null|
 
 </div>
 
-<p class="page-summary">共 800 篇 · 第 13 / 16 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 817 篇 · 第 13 / 17 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -98,7 +99,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">13</span>
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
-<a href="./page-16.html">16</a>
+<span class="page-gap">…</span>
+<a href="./page-17.html">17</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 

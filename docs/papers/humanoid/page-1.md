@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1003 篇 · 第 1 / 21 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 1 / 21 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-14**|**SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection**|Centre for Artificial Intelligence (CAI)<br>ZHAW <small>[Source](https://arxiv.org/html/2612.21978)</small>|[2612.21978](https://arxiv.org/abs/2612.21978)|null|
+|**2026-12-14**|**PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs**|are the Robotics Program<br>KAIST <small>[Source](https://arxiv.org/html/2612.21807)</small>|[2612.21807](https://arxiv.org/abs/2612.21807)|null|
+|**2026-12-14**|**SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.21790)</small>|[2612.21790](https://arxiv.org/abs/2612.21790)|null|
+|**2026-12-14**|**STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds**|Beijing Institute of Technology<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2612.21739)</small>|[2612.21739](https://arxiv.org/abs/2612.21739)|**[link](https://tianyuzhang503.github.io/STREAM-Nav/)**|
+|**2026-12-14**|**WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them**|University of California, Berkeley<br>ShanghaiTech University <small>[Source](https://arxiv.org/abs/2612.21440)</small>|[2612.21440](https://arxiv.org/abs/2612.21440)|null|
+|**2026-12-14**|**Contact-Aware Neural Reduced Dynamics for Robot Policy Learning**|Unconfirmed|[2612.21354](https://arxiv.org/abs/2612.21354)|null|
+|**2026-12-13**|**AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control**|National University of Singapore <small>[Source](https://arxiv.org/html/2612.20951)</small>|[2612.20951](https://arxiv.org/abs/2612.20951)|null|
+|**2026-12-13**|**Learning Contact-Guided Blind Navigation for Humanoid Robots**|Unconfirmed|[2612.20769](https://arxiv.org/abs/2612.20769)|null|
+|**2026-12-13**|**SeeBFM: Behavior Foundation Model That Sees**|IAS<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.20633)</small>|[2612.20633](https://arxiv.org/abs/2612.20633)|null|
+|**2026-12-12**|**Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands**|Current Robotics Research Team: <small>[Source](https://arxiv.org/html/2612.19531)</small>|[2612.19531](https://arxiv.org/abs/2612.19531)|**[link](https://current-robotics.com/currentdojo)**|
+|**2026-12-11**|**Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers**|Unconfirmed|[2612.19425](https://arxiv.org/abs/2612.19425)|null|
+|**2026-12-11**|**VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization**|University of Delaware<br>The George Washington University <small>[Source](https://arxiv.org/html/2612.19402)</small>|[2612.19402](https://arxiv.org/abs/2612.19402)|null|
+|**2026-12-11**|**MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces**|George Mason University <small>[Source](https://arxiv.org/html/2612.19352)</small>|[2612.19352](https://arxiv.org/abs/2612.19352)|null|
+|**2026-12-11**|**3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion**|George Mason University <small>[Source](https://arxiv.org/html/2612.19342)</small>|[2612.19342](https://arxiv.org/abs/2612.19342)|null|
+|**2026-12-11**|**PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints**|Unconfirmed|[2612.18951](https://arxiv.org/abs/2612.18951)|null|
+|**2026-12-11**|**DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids**|ETH Zürich<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.18819)</small>|[2612.18819](https://arxiv.org/abs/2612.18819)|**[link](https://leggedrobotics.github.io/dexanchor/)**|
+|**2026-12-11**|**Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting**|University of Notre Dame<br>IN <small>[Source](https://arxiv.org/html/2612.18778)</small>|[2612.18778](https://arxiv.org/abs/2612.18778)|null|
+|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|null|
+|**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|Hong Kong Embodied AI Lab<br>Wuhan University <small>[Source](https://arxiv.org/html/2612.18505)</small>|[2612.18505](https://arxiv.org/abs/2612.18505)|null|
+|**2026-12-11**|**$Σ$ -0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**|Shanghai Jiao Tong University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.18396)</small>|[2612.18396](https://arxiv.org/abs/2612.18396)|**[link](https://shengyin1224.github.io/sigma0-humanoid/)**|
+|**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Unconfirmed|[2612.18229](https://arxiv.org/abs/2612.18229)|null|
+|**2026-12-11**|**Kin- $π$ : Physics-Normalized Policies for Zero-Shot Humanoid Control**|Unconfirmed|[2612.18220](https://arxiv.org/abs/2612.18220)|null|
+|**2026-12-11**|**HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids**|Unconfirmed|[2612.17873](https://arxiv.org/abs/2612.17873)|null|
 |**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.17317)</small>|[2612.17317](https://arxiv.org/abs/2612.17317)|**[link](https://canonmimic.github.io)**|
 |**2026-12-10**|**Model-Based Reinforcement Learning Through Hybrid Transitions**|Texas Tech University<br>University of Hertfordshire <small>[Source](https://arxiv.org/html/2612.17195)</small>|[2612.17195](https://arxiv.org/abs/2612.17195)|null|
 |**2026-12-10**|**BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion**|College of Control Science and Engineering<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.16671)</small>|[2612.16671](https://arxiv.org/abs/2612.16671)|null|
@@ -38,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-10**|**STARFlow Policy: Learning Robot Actions with Normalizing Flows**|University of Pennsylvania<br>Australian National University <small>[Source](https://arxiv.org/html/2612.16334)</small>|[2612.16334](https://arxiv.org/abs/2612.16334)|null|
 |**2026-12-10**|**Reflexshield: force-estimated action blending for compliant humanoid control**|Unconfirmed|[2612.16264](https://arxiv.org/abs/2612.16264)|null|
 |**2026-12-10**|**Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation**|Zhejiang University <small>[Source](https://arxiv.org/html/2612.16207)</small>|[2612.16207](https://arxiv.org/abs/2612.16207)|**[link](https://nangongyeee.github.io/Emelia/)**|
-|**2026-12-10**|**OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation**|Yue GaoZhejiang University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.16075)</small>|[2612.16075](https://arxiv.org/abs/2612.16075)|null|
+|**2026-12-10**|**OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation**|Yue GaoZhejiang University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.16075)</small>|[2612.16075](https://arxiv.org/abs/2612.16075)|**[link](https://sii-k7.github.io/OnCue/)**|
 |**2026-12-10**|**BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy**|The Chinese University of Hong Kong, Shenzhen<br>DexForce Technology Co <small>[Source](https://arxiv.org/html/2612.16041)</small>|[2612.16041](https://arxiv.org/abs/2612.16041)|null|
 |**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Unconfirmed|[2612.15683](https://arxiv.org/abs/2612.15683)|null|
 |**2026-12-09**|**LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze**|Unconfirmed|[2612.15247](https://arxiv.org/abs/2612.15247)|null|
@@ -57,33 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies**|University of Waterloo<br>Optimization and Biomechanics for Human-Centred Robotics <small>[Source](https://arxiv.org/html/2612.13867)</small>|[2612.13867](https://arxiv.org/abs/2612.13867)|null|
 |**2026-12-08**|**Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience**|Unconfirmed|[2612.13513](https://arxiv.org/abs/2612.13513)|null|
 |**2026-12-08**|**A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games**|Unconfirmed|[2612.13376](https://arxiv.org/abs/2612.13376)|null|
-|**2026-12-08**|**Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search**|University of California, Davis <small>[Source](https://arxiv.org/html/2612.12968)</small>|[2612.12968](https://arxiv.org/abs/2612.12968)|null|
-|**2026-12-08**|**Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning**|Technical University of Darmstadt <small>[Source](https://arxiv.org/html/2612.12774)</small>|[2612.12774](https://arxiv.org/abs/2612.12774)|null|
-|**2026-12-08**|**Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control**|Unconfirmed|[2612.12764](https://arxiv.org/abs/2612.12764)|null|
-|**2026-12-08**|**MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model**|Xiangru Huang Zhejiang University<br>Westlake University <small>[Source](https://arxiv.org/html/2612.12622)</small>|[2612.12622](https://arxiv.org/abs/2612.12622)|null|
-|**2026-12-08**|**HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning**|Unconfirmed|[2612.12609](https://arxiv.org/abs/2612.12609)|null|
-|**2026-12-08**|**RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real**|Unconfirmed|[2612.12589](https://arxiv.org/abs/2612.12589)|null|
-|**2026-12-08**|**Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction**|Singapore Management University<br>Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2612.12429)</small>|[2612.12429](https://arxiv.org/abs/2612.12429)|null|
-|**2026-12-08**|**ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies**|University of Georgia<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.12375)</small>|[2612.12375](https://arxiv.org/abs/2612.12375)|null|
-|**2026-12-08**|**AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing**|University of Southern California <small>[Source](https://arxiv.org/html/2612.12289)</small>|[2612.12289](https://arxiv.org/abs/2612.12289)|null|
-|**2026-12-07**|**Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids**|Unconfirmed|[2612.12202](https://arxiv.org/abs/2612.12202)|**[link](https://listen-speak-move.github.io)**|
-|**2026-12-07**|**Scalable Simulation of Humanoid Walking on Sand with Learned Contact**|NVIDIA<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.12146)</small>|[2612.12146](https://arxiv.org/abs/2612.12146)|null|
-|**2026-12-07**|**Kinodynamic Motion Diffusion via Temporal-Difference Learning**|Meta<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.12040)</small>|[2612.12040](https://arxiv.org/abs/2612.12040)|null|
-|**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Unconfirmed|[2612.11989](https://arxiv.org/abs/2612.11989)|null|
-|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Nanyang Technological University<br>University of Trento <small>[Source](https://arxiv.org/html/2612.11498)</small>|[2612.11498](https://arxiv.org/abs/2612.11498)|**[link](https://humanoidworld.github.io/)**|
-|**2026-12-07**|**Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal**|Institute for Systems and Robotics (ISR-Lisboa)<br>Instituto Superior Técnico <small>[Source](https://arxiv.org/html/2612.11355)</small>|[2612.11355](https://arxiv.org/abs/2612.11355)|null|
-|**2026-12-07**|**A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots**|Unconfirmed|[2612.11214](https://arxiv.org/abs/2612.11214)|null|
-|**2026-12-07**|**The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception**|DFKI<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.11084)</small>|[2612.11084](https://arxiv.org/abs/2612.11084)|**[link](https://aditya.bhatts.org/TheBlindSkateboarder)**|
-|**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2612.10940)</small>|[2612.10940](https://arxiv.org/abs/2612.10940)|null|
-|**2026-12-07**|**WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention**|AI<br>University of Southern California <small>[Source](https://arxiv.org/html/2612.10741)</small>|[2612.10741](https://arxiv.org/abs/2612.10741)|**[link](https://github.com/YueWangWE/WE-Dream)**|
-|**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Technical University of Munich <small>[Source](https://arxiv.org/html/2612.10702)</small>|[2612.10702](https://arxiv.org/abs/2612.10702)|null|
-|**2026-12-07**|**RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks**|Westlake University<br>Alibaba Token Hub <small>[Source](https://arxiv.org/html/2612.10561)</small>|[2612.10561](https://arxiv.org/abs/2612.10561)|null|
-|**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|FieldAI<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.10181)</small>|[2612.10181](https://arxiv.org/abs/2612.10181)|null|
-|**2026-12-06**|**What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records**|University of Alabama<br>HPE Labs <small>[Source](https://arxiv.org/html/2612.10029)</small>|[2612.10029](https://arxiv.org/abs/2612.10029)|**[link](https://github.com/chirix33/traceforge)**|
 
 </div>
 
-<p class="page-summary">共 1003 篇 · 第 1 / 21 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 1 / 21 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

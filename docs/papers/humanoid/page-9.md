@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-13 21:21（北京时间）。
+最近成功抓取：2026-12-15 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1003 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|Unconfirmed|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
+|**2026-09-14**|**Collision-Aware Humanoid Whole-Body Control under Imperfect Tracking Targets**|Unconfirmed|[2609.16405](http://arxiv.org/abs/2609.16405)|null|
+|**2026-09-14**|**ResSafe: Learning Safety Filtering with Residual Reinforcement Learning for Humanoids**|Unconfirmed|[2609.15988](http://arxiv.org/abs/2609.15988)|null|
+|**2026-09-16**|**HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness**|Unconfirmed|[2609.15195](http://arxiv.org/abs/2609.15195)|null|
+|**2026-09-13**|**Skill Composition for Legged Robot Reinforcement Learning**|Unconfirmed|[2609.14647](http://arxiv.org/abs/2609.14647)|null|
+|**2026-09-02**|**Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement**|Unconfirmed|[2609.13236](http://arxiv.org/abs/2609.13236)|null|
+|**2026-09-11**|**DWMP: Leveraging Dual World Models for Humanoid Obstacle Traversal**|Unconfirmed|[2609.12347](http://arxiv.org/abs/2609.12347)|null|
+|**2026-09-10**|**PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving**|Unconfirmed|[2609.10372](http://arxiv.org/abs/2609.10372)|null|
+|**2026-09-13**|**SwingBot: Learning Whole-Body Brachiation for Humanoid Robots**|Unconfirmed|[2609.10283](http://arxiv.org/abs/2609.10283)|null|
+|**2026-09-08**|**TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model**|Unconfirmed|[2609.09158](http://arxiv.org/abs/2609.09158)|null|
+|**2026-09-09**|**PGMT: Perceptive General Motion Tracking for Humanoid Robots**|Unconfirmed|[2609.08511](http://arxiv.org/abs/2609.08511)|null|
+|**2026-09-07**|**SPOT: Spatial Perception-Oriented Long-Horizon Humanoid Teleoperation**|Unconfirmed|[2609.07933](http://arxiv.org/abs/2609.07933)|null|
+|**2026-09-07**|**Anti-Gravity Walking by a Flying Humanoid Robot via Thrust-Rate Input Whole-Body Model Predictive Control**|Unconfirmed|[2609.07544](http://arxiv.org/abs/2609.07544)|null|
+|**2026-09-04**|**Development of a Humanoid Robot Prototype for Multimodal Human-Robot Interaction**|Unconfirmed|[2609.05361](http://arxiv.org/abs/2609.05361)|null|
+|**2026-09-03**|**BRIDGE: An Open-Source Humanoid Platform via Morphology-Control Co-Design for Physical AI**|Unconfirmed|[2609.03497](http://arxiv.org/abs/2609.03497)|null|
+|**2026-09-03**|**Establishing a Dynamic Multimodal HRI Dataset for Engagement Analysis with a Humanoid Robot**|Unconfirmed|[2609.03255](http://arxiv.org/abs/2609.03255)|null|
+|**2026-09-02**|**Humanoid Safe Stop via Learned Stoppability Value**|Unconfirmed|[2609.02358](http://arxiv.org/abs/2609.02358)|null|
+|**2026-09-02**|**Contact-Constrained Lower-Limb Joint-Offset Calibration for Humanoid Robots**|Unconfirmed|[2609.02306](http://arxiv.org/abs/2609.02306)|null|
+|**2026-09-07**|**Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence**|Unconfirmed|[2609.02134](http://arxiv.org/abs/2609.02134)|null|
+|**2026-09-01**|**A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots**|Unconfirmed|[2609.01518](http://arxiv.org/abs/2609.01518)|**[link](https://www.youtube.com/playlist?list=PLJK5CTyotYqsfgfnXb-09YNFeBose6uEY)**|
+|**2026-08-30**|**Learning Agile Perceptive Traversal of Sparse 3D Structures for Humanoids**|Unconfirmed|[2608.29769](http://arxiv.org/abs/2608.29769)|null|
+|**2026-09-01**|**AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization**|Unconfirmed|[2608.29242](http://arxiv.org/abs/2608.29242)|**[link](https://xpeng-robotics.github.io/anyworld/)**|
+|**2026-08-27**|**RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction**|Unconfirmed|[2608.28693](http://arxiv.org/abs/2608.28693)|**[link](https://RoboGesture.github.io)**|
 |**2026-08-28**|**PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots**|Unconfirmed|[2608.28213](http://arxiv.org/abs/2608.28213)|null|
 |**2026-08-28**|**Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters**|Unconfirmed|[2608.28090](http://arxiv.org/abs/2608.28090)|**[link](https://kan5r.github.io/stay-seated/)**|
 |**2026-08-26**|**EgoNav: Bridging Learned Waypoints and Geometry-Aware Local Control for Robust Indoor Navigation**|Unconfirmed|[2608.25642](http://arxiv.org/abs/2608.25642)|null|
@@ -62,33 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-31**|**Balancing of Humanoid with Object Mass: Trade-off Analyses and Lifting Control**|Unconfirmed|[2607.29625](http://arxiv.org/abs/2607.29625)|null|
 |**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|Unconfirmed|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
 |**2026-07-27**|**Not Forgotten: Implementation and Evaluation of a Personalized Episodic Memory for the Humanoid Robot Head Kim**|Unconfirmed|[2607.24190](http://arxiv.org/abs/2607.24190)|null|
-|**2026-07-27**|**A Case Study on the Acceptance of a Humanoid Robotic Head Employed in Three Public Spaces**|Unconfirmed|[2607.24113](http://arxiv.org/abs/2607.24113)|null|
-|**2026-07-22**|**Learning Diverse Humanoid Tasks via Synthetic Video Scenarios without Real World Data**|Unconfirmed|[2607.21648](http://arxiv.org/abs/2607.21648)|null|
-|**2026-07-22**|**Towards Miniature Humanoid Tele-Loco-Manipulation Using Virtual Reality and Reinforcement Learning**|Unconfirmed|[2607.20399](http://arxiv.org/abs/2607.20399)|null|
-|**2026-07-22**|**Closing the Lab-to-Store Gap: A Data-Efficient Post-Training and Experience-Driven Learning VLA Framework for Retail Humanoids**|Unconfirmed|[2607.20345](http://arxiv.org/abs/2607.20345)|null|
-|**2026-07-22**|**ReferTrack: Referring Then Tracking for Embodied Visual Tracking**|Unconfirmed|[2607.20061](http://arxiv.org/abs/2607.20061)|**[link](https://github.com/MedlarTea/referTrack)**|
-|**2026-07-21**|**Motion Primitive Discovery in a Humanoid Robot via Self-Organising Maps for Phase Recognition**|Unconfirmed|[2607.18737](http://arxiv.org/abs/2607.18737)|null|
-|**2026-07-20**|**Optimization of sim-to-real transfer in the humanoid robot NICO**|Unconfirmed|[2607.18210](http://arxiv.org/abs/2607.18210)|null|
-|**2026-07-20**|**Imitation of Arm Gestures by the Semi-Humanoid Robot NICO**|Unconfirmed|[2607.18197](http://arxiv.org/abs/2607.18197)|null|
-|**2026-07-20**|**From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation**|Unconfirmed|[2607.17769](http://arxiv.org/abs/2607.17769)|null|
-|**2026-07-19**|**Articulated Humanoid Head for a Robot Receptionist Capable of Natural Human Interaction**|Unconfirmed|[2607.17042](http://arxiv.org/abs/2607.17042)|null|
-|**2026-07-13**|**Algorithmic Accuracy as a Motivational Driver in Robot-Mediated Learning: A Comparative Study of Cross-Correlation and CNN-Based Sound Detection in an Interactive Quiz Game**|Unconfirmed|[2607.16299](http://arxiv.org/abs/2607.16299)|null|
-|**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|Unconfirmed|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
-|**2026-07-21**|**PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction**|Unconfirmed|[2607.15579](http://arxiv.org/abs/2607.15579)|null|
-|**2026-07-16**|**Scaling Behavior Foundation Model for Humanoid Robots**|Unconfirmed|[2607.15163](http://arxiv.org/abs/2607.15163)|null|
-|**2026-07-16**|**An LLM-Based Automatic Sportscast Solution for Robot Soccer Matches**|Unconfirmed|[2607.14809](http://arxiv.org/abs/2607.14809)|null|
-|**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|Unconfirmed|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
-|**2026-07-15**|**EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal**|Unconfirmed|[2607.13472](http://arxiv.org/abs/2607.13472)|**[link](https://egohtr.github.io)**|
-|**2026-07-07**|**A Bayesian framework for the uncanny valley in humanoid robot design**|Unconfirmed|[2607.13060](http://arxiv.org/abs/2607.13060)|null|
-|**2026-07-14**|**Vision-Based Dribbling for Humanoid Soccer via Privileged Representation Learning**|Unconfirmed|[2607.12702](http://arxiv.org/abs/2607.12702)|null|
-|**2026-07-13**|**Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human-Robot Interaction**|Unconfirmed|[2607.11690](http://arxiv.org/abs/2607.11690)|null|
-|**2026-07-14**|**DA-Nav: Direction-Aware City-Scale Vision-Language Navigation**|Unconfirmed|[2607.11638](http://arxiv.org/abs/2607.11638)|null|
-|**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|Unconfirmed|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
-|**2026-07-13**|**WarpMPC: Large-Batch MPC on GPU via ADMM with Unrolled $LDL^\top$ Factorization**|Unconfirmed|[2607.11603](http://arxiv.org/abs/2607.11603)|null|
 
 </div>
 
-<p class="page-summary">共 1003 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1026 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
