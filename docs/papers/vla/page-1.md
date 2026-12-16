@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 1 / 55 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 1 / 55 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-15**|**A Few Minutes of Robot Motion Make Location Words Usable for a VLA**|Unconfirmed|[2612.23524](https://arxiv.org/abs/2612.23524)|null|
+|**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|University of Arkansas<br>University of Liverpool <small>[Source](https://arxiv.org/html/2612.23479)</small>|[2612.23479](https://arxiv.org/abs/2612.23479)|null|
+|**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Unconfirmed|[2612.22959](https://arxiv.org/abs/2612.22959)|null|
+|**2026-12-14**|**Don&#x27;t Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Unconfirmed|[2612.22954](https://arxiv.org/abs/2612.22954)|null|
+|**2026-12-14**|**PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.22936)</small>|[2612.22936](https://arxiv.org/abs/2612.22936)|null|
+|**2026-12-14**|**WindowWorld0: The Interface Between Video Prediction and Robot Control**|Unconfirmed|[2612.22650](https://arxiv.org/abs/2612.22650)|null|
+|**2026-12-14**|**Collective Robot Learning through Shared Motor Experience**|University College London<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.22644)</small>|[2612.22644](https://arxiv.org/abs/2612.22644)|null|
+|**2026-12-14**|**CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models**|Unconfirmed|[2612.22363](https://arxiv.org/abs/2612.22363)|null|
+|**2026-12-14**|**Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation**|Xi&#x27;an Jiaotong University<br>Eindhoven University of Technology <small>[Source](https://arxiv.org/html/2612.22290)</small>|[2612.22290](https://arxiv.org/abs/2612.22290)|null|
 |**2026-12-14**|**KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer**|Automotive New Technology Research Institute <small>[Source](https://arxiv.org/html/2612.22208)</small>|[2612.22208](https://arxiv.org/abs/2612.22208)|null|
 |**2026-12-14**|**Emerge-ICL: A Unified Interaction Context for Robot Use Agent System**|Tsinghua University<br>Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2612.22199)</small>|[2612.22199](https://arxiv.org/abs/2612.22199)|null|
 |**2026-12-14**|**Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System**|Tsinghua University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.22178)</small>|[2612.22178](https://arxiv.org/abs/2612.22178)|null|
@@ -65,25 +74,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-10**|**Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models**|University of South Florida <small>[Source](https://arxiv.org/html/2612.19197)</small>|[2612.19197](https://arxiv.org/abs/2612.19197)|null|
 |**2026-12-11**|**PLAMI: Efficient Robot Agents for Long-Horizon Manipulation**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.19034)</small>|[2612.19034](https://arxiv.org/abs/2612.19034)|**[link](https://www.di.ens.fr/willow/research/plami/)**|
 |**2026-12-11**|**Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation**|ByteDance Seed<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.19032)</small>|[2612.19032](https://arxiv.org/abs/2612.19032)|**[link](https://visual-thought-action-model.github.io/)**|
-|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|null|
+|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|**[link](https://thinkercosmos.ubtrobot.com/thinker-rsi/)**|
 |**2026-12-11**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Unconfirmed|[2612.18627](https://arxiv.org/abs/2612.18627)|null|
 |**2026-12-11**|**Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations**|Zhejiang University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.18383)</small>|[2612.18383](https://arxiv.org/abs/2612.18383)|null|
 |**2026-12-11**|**Beyond Task Success in Language-Conditioned Robotics**|LAAS<br>CNRS <small>[Source](https://arxiv.org/html/2612.18169)</small>|[2612.18169](https://arxiv.org/abs/2612.18169)|null|
 |**2026-12-11**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Seoul National University<br>Physical Intelligence Lab <small>[Source](https://arxiv.org/html/2612.18079)</small>|[2612.18079](https://arxiv.org/abs/2612.18079)|null|
 |**2026-12-11**|**Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference**|Unconfirmed|[2612.17963](https://arxiv.org/abs/2612.17963)|null|
-|**2026-12-11**|**Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies**|China Mobile (Hangzhou) Information Technology Co <small>[Source](https://arxiv.org/html/2612.17870)</small>|[2612.17870](https://arxiv.org/abs/2612.17870)|null|
-|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.17766)</small>|[2612.17766](https://arxiv.org/abs/2612.17766)|**[link](https://zeeshank95.github.io/pacegrpo/)**|
-|**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|University of Nebraska-Lincoln <small>[Source](https://arxiv.org/html/2612.17748)</small>|[2612.17748](https://arxiv.org/abs/2612.17748)|null|
-|**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Northwestern Polytechnical University<br>Huawei Technologies Ltd <small>[Source](https://arxiv.org/html/2612.17206)</small>|[2612.17206](https://arxiv.org/abs/2612.17206)|null|
-|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Unconfirmed|[2612.17172](https://arxiv.org/abs/2612.17172)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/coder/)**|
-|**2026-12-10**|**Real-Time VLAs with World Model Foresight**|Unconfirmed|[2612.17132](https://arxiv.org/abs/2612.17132)|null|
-|**2026-12-10**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Unconfirmed|[2612.17072](https://arxiv.org/abs/2612.17072)|**[link](https://robot-opensauce.github.io/)**|
-|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Unconfirmed|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
-|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Unconfirmed|[2612.16918](https://arxiv.org/abs/2612.16918)|**[link](https://weiyu0726.github.io/midivla/)**|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 1 / 55 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 1 / 55 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

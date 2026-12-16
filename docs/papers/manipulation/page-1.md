@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4381 篇 · 第 1 / 88 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4393 篇 · 第 1 / 88 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-14**|**SceneFields: Fast Scene Representation for Robotic Manipulation**|Unconfirmed|[2612.23382](https://arxiv.org/abs/2612.23382)|null|
+|**2026-12-14**|**RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation**|Technical University of Munich<br>MCML <small>[Source](https://arxiv.org/html/2612.23210)</small>|[2612.23210](https://arxiv.org/abs/2612.23210)|**[link](https://cnlintum.github.io/RoboWorld4D/)**|
+|**2026-12-14**|**AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots**|Unconfirmed|[2612.22959](https://arxiv.org/abs/2612.22959)|null|
+|**2026-12-14**|**PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.22936)</small>|[2612.22936](https://arxiv.org/abs/2612.22936)|null|
+|**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Carnegie Mellon University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.22931)</small>|[2612.22931](https://arxiv.org/abs/2612.22931)|null|
+|**2026-12-14**|**Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation**|Unconfirmed|[2612.22905](https://arxiv.org/abs/2612.22905)|**[link](https://gtk-lab-sw.github.io/SpotlightWAM/)**|
+|**2026-12-14**|**ScaleMore: Scaling Object Motion Representations for Robotic Manipulation**|The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.22658)</small>|[2612.22658](https://arxiv.org/abs/2612.22658)|**[link](https://vlar-group.github.io/ScaleMore.html)**|
+|**2026-12-14**|**Collective Robot Learning through Shared Motor Experience**|University College London<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.22644)</small>|[2612.22644](https://arxiv.org/abs/2612.22644)|null|
+|**2026-12-14**|**EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos**|The University of Tokyo<br>National Institute of Informatics <small>[Source](https://arxiv.org/html/2612.22525)</small>|[2612.22525](https://arxiv.org/abs/2612.22525)|**[link](https://narusuzuki.github.io/projects/egowrist/)**|
+|**2026-12-14**|**Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction**|Unconfirmed|[2612.22443](https://arxiv.org/abs/2612.22443)|**[link](https://github.com/yanglei18/COG4D)**|
+|**2026-12-14**|**CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models**|Unconfirmed|[2612.22363](https://arxiv.org/abs/2612.22363)|null|
+|**2026-12-14**|**SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning**|Institute of Automation, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.22349)</small>|[2612.22349](https://arxiv.org/abs/2612.22349)|null|
 |**2026-12-14**|**Auto-Insert: A Code-as-Policies Framework for Contact-Rich Manipulation**|Unconfirmed|[2612.22108](https://arxiv.org/abs/2612.22108)|**[link](https://github.com/dexmal/Auto-Insert)**|
 |**2026-12-14**|**InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation**|Unconfirmed|[2612.21930](https://arxiv.org/abs/2612.21930)|null|
 |**2026-12-14**|**Antaedon - React Like a Human, Act One Step at a Time - From Next-Token Prediction to Closed-Loop Robot Manipulation**|Unconfirmed|[2612.21894](https://arxiv.org/abs/2612.21894)|null|
@@ -68,22 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-11**|**ReCaP: Resumable Code as Policy with On-Demand LLM Recovery**|University of California San Diego <small>[Source](https://arxiv.org/html/2612.17848)</small>|[2612.17848](https://arxiv.org/abs/2612.17848)|null|
 |**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.17766)</small>|[2612.17766](https://arxiv.org/abs/2612.17766)|**[link](https://zeeshank95.github.io/pacegrpo/)**|
 |**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|University of Nebraska-Lincoln <small>[Source](https://arxiv.org/html/2612.17748)</small>|[2612.17748](https://arxiv.org/abs/2612.17748)|null|
-|**2026-12-10**|**LAXE: Learning a Unified Latent Action Space across Embodiments**|University of California, Irvine<br>Meta <small>[Source](https://arxiv.org/html/2612.17745)</small>|[2612.17745](https://arxiv.org/abs/2612.17745)|null|
-|**2026-12-10**|**HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views**|The University of Texas at Austin<br>Unity Technologies <small>[Source](https://arxiv.org/html/2612.17691)</small>|[2612.17691](https://arxiv.org/abs/2612.17691)|null|
-|**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|The University of Texas at Dallas<br>University of California, Riverside <small>[Source](https://arxiv.org/html/2612.17667)</small>|[2612.17667](https://arxiv.org/abs/2612.17667)|**[link](https://irvlutd.github.io/EgoREACH/)**|
-|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Unconfirmed|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
-|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Unconfirmed|[2612.16918](https://arxiv.org/abs/2612.16918)|**[link](https://weiyu0726.github.io/midivla/)**|
-|**2026-12-10**|**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**|The University of Sydney Project and code website: <small>[Source](https://arxiv.org/html/2612.16912)</small>|[2612.16912](https://arxiv.org/abs/2612.16912)|**[link](https://aus.bot/research/CodeScaff/)**|
-|**2026-12-10**|**What to Follow in In-Context Imitation Learning**|KAIST<br>ETH Zurich <small>[Source](https://arxiv.org/html/2612.16879)</small>|[2612.16879](https://arxiv.org/abs/2612.16879)|**[link](https://xianjiedai.github.io/what-to-follow-page)**|
-|**2026-12-10**|**Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware**|Tsinghua University<br>Huawei Technologies Co <small>[Source](https://arxiv.org/html/2612.16584)</small>|[2612.16584](https://arxiv.org/abs/2612.16584)|null|
-|**2026-12-10**|**AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.16464)</small>|[2612.16464](https://arxiv.org/abs/2612.16464)|null|
-|**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Nanjing University<br>AGIBOT <small>[Source](https://arxiv.org/html/2612.16444)</small>|[2612.16444](https://arxiv.org/abs/2612.16444)|null|
-|**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Unconfirmed|[2612.16438](https://arxiv.org/abs/2612.16438)|null|
-|**2026-12-10**|**SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery**|University of Science and Technology Beijing <small>[Source](https://arxiv.org/html/2612.16278)</small>|[2612.16278](https://arxiv.org/abs/2612.16278)|null|
 
 </div>
 
-<p class="page-summary">共 4381 篇 · 第 1 / 88 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4393 篇 · 第 1 / 88 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

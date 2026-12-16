@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 68 / 132 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-69.html">69</a>
 <a href="./page-70.html">70</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-69.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-07**|**TrajPred: Trajectory-Conditioned Joint Embedding Prediction for Surgical Instrument-Tissue Interaction Recognition in Vision-Language Models**|Unconfirmed|[2603.06999](http://arxiv.org/abs/2603.06999)|null|
+|**2026-03-07**|**Perception-Aware Multimodal Spatial Reasoning from Monocular Images**|Unconfirmed|[2603.06985](http://arxiv.org/abs/2603.06985)|null|
+|**2026-03-07**|**Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards**|Unconfirmed|[2603.06958](http://arxiv.org/abs/2603.06958)|null|
+|**2026-03-06**|**T2Nav Algebraic Topology Aware Temporal Graph Memory and Loop Detection for ZeroShot Visual Navigation**|Unconfirmed|[2603.06918](http://arxiv.org/abs/2603.06918)|null|
+|**2026-03-06**|**SysNav: Multi-Level Systematic Cooperation Enables Real-World, Cross-Embodiment Object Navigation**|Unconfirmed|[2603.06914](http://arxiv.org/abs/2603.06914)|null|
+|**2026-03-06**|**Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models**|Unconfirmed|[2603.06828](http://arxiv.org/abs/2603.06828)|null|
+|**2026-03-06**|**Multimodal Large Language Models as Image Classifiers**|Unconfirmed|[2603.06578](http://arxiv.org/abs/2603.06578)|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Unconfirmed|[2603.06570](http://arxiv.org/abs/2603.06570)|null|
+|**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Unconfirmed|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|
 |**2026-03-06**|**Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement**|Unconfirmed|[2603.06459](http://arxiv.org/abs/2603.06459)|null|
 |**2026-03-06**|**OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis**|Unconfirmed|[2603.06366](http://arxiv.org/abs/2603.06366)|null|
 |**2026-03-06**|**K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging**|Unconfirmed|[2603.06340](http://arxiv.org/abs/2603.06340)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|Unconfirmed|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
 |**2026-03-03**|**TagaVLM: Topology-Aware Global Action Reasoning for Vision-Language Navigation**|Unconfirmed|[2603.02972](http://arxiv.org/abs/2603.02972)|null|
 |**2026-03-03**|**Semi-Supervised Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2603.02959](http://arxiv.org/abs/2603.02959)|**[link](https://github.com/jusiro/SS-Text-U)**|
-|**2026-03-03**|**Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models**|Unconfirmed|[2603.02872](http://arxiv.org/abs/2603.02872)|**[link](https://github.com/EIT-NLP/StreamingLLM/tree/main/TaYS)**|
-|**2026-03-03**|**Nodes Are Early, Edges Are Late: Probing Diagram Representations in Large Vision-Language Models**|Unconfirmed|[2603.02865](http://arxiv.org/abs/2603.02865)|null|
-|**2026-03-03**|**CoFL: Continuous Flow Fields for Language-Conditioned Navigation**|Unconfirmed|[2603.02854](http://arxiv.org/abs/2603.02854)|null|
-|**2026-03-03**|**iGVLM: Dynamic Instruction-Guided Vision Encoding for Question-Aware Multimodal Understanding**|Unconfirmed|[2603.02748](http://arxiv.org/abs/2603.02748)|null|
-|**2026-03-03**|**Behavior-Aware Anthropometric Scene Generation for Human-Usable 3D Layouts**|Unconfirmed|[2603.02662](http://arxiv.org/abs/2603.02662)|null|
-|**2026-03-03**|**OmniFashion: Towards Generalist Fashion Intelligence via Multi-Task Vision-Language Learning**|Unconfirmed|[2603.02658](http://arxiv.org/abs/2603.02658)|null|
-|**2026-03-03**|**SaFeR-ToolKit: Structured Reasoning via Virtual Tool Calling for Multimodal Safety**|Unconfirmed|[2603.02635](http://arxiv.org/abs/2603.02635)|**[link](https://github.com/Duebassx/SaFeR_ToolKit)**|
-|**2026-03-03**|**Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs**|Unconfirmed|[2603.02618](http://arxiv.org/abs/2603.02618)|null|
-|**2026-03-03**|**VLMFusionOcc3D: VLM Assisted Multi-Modal 3D Semantic Occupancy Prediction**|Unconfirmed|[2603.02609](http://arxiv.org/abs/2603.02609)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 68 / 131 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 68 / 132 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-69.html">69</a>
 <a href="./page-70.html">70</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-69.html" rel="next">下一页</a>
 </nav>
 

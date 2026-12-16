@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1026 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -32,6 +32,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-29**|**Centroidal Trajectory Generation and Stabilization based on Preview Control for Humanoid Multi-contact Motion**|Unconfirmed|[2505.23499](http://arxiv.org/abs/2505.23499)|**[link](https://github.com/isri-aist/MultiContactController)**|
+|**2025-06-01**|**FastTD3: Simple, Fast, and Capable Reinforcement Learning for Humanoid Control**|Unconfirmed|[2505.22642](http://arxiv.org/abs/2505.22642)|**[link](https://younggyo.me/fast_td3)**|
+|**2025-05-27**|**Learning Unified Force and Position Control for Legged Loco-Manipulation**|Unconfirmed|[2505.20829](http://arxiv.org/abs/2505.20829)|**[link](https://unified-force.github.io/)**|
+|**2025-05-27**|**Gait-Conditioned Reinforcement Learning with Multi-Phase Curriculum for Humanoid Locomotion**|Unconfirmed|[2505.20619](http://arxiv.org/abs/2505.20619)|null|
+|**2025-05-26**|**Integrating emotional intelligence, memory architecture, and gestures to achieve empathetic humanoid robot interaction in an educational setting**|Unconfirmed|[2505.19803](http://arxiv.org/abs/2505.19803)|null|
+|**2025-05-26**|**Extremum Flow Matching for Offline Goal Conditioned Reinforcement Learning**|Unconfirmed|[2505.19717](http://arxiv.org/abs/2505.19717)|null|
+|**2025-05-26**|**Whole-body Multi-contact Motion Control for Humanoid Robots Based on Distributed Tactile Sensors**|Unconfirmed|[2505.19580](http://arxiv.org/abs/2505.19580)|**[link](https://github.com/isri-aist/MultiContactController)**|
 |**2025-05-26**|**Heavy lifting tasks via haptic teleoperation of a wheeled humanoid**|Unconfirmed|[2505.19530](http://arxiv.org/abs/2505.19530)|null|
 |**2025-05-26**|**SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control**|Unconfirmed|[2505.19463](http://arxiv.org/abs/2505.19463)|null|
 |**2025-05-25**|**Towards Humanoid Robot Autonomy: A Dynamic Architecture Integrating Continuous thought Machines (CTM) and Model Context Protocol (MCP)**|Unconfirmed|[2505.19339](http://arxiv.org/abs/2505.19339)|**[link](https://github.com/brucewang123456789/GeniusTrail)**|
@@ -75,17 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-01**|**Extended Hybrid Zero Dynamics for Bipedal Walking of the Knee-less Robot SLIDER**|Unconfirmed|[2504.01165](http://arxiv.org/abs/2504.01165)|null|
 |**2025-04-11**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
 |**2025-03-30**|**Exploring GPT-4 for Robotic Agent Strategy with Real-Time State Feedback and a Reactive Behaviour Framework**|Unconfirmed|[2503.23601](http://arxiv.org/abs/2503.23601)|null|
-|**2025-03-28**|**Control of Humanoid Robots with Parallel Mechanisms using Kinematic Actuation Models**|Unconfirmed|[2503.22459](http://arxiv.org/abs/2503.22459)|null|
-|**2025-03-28**|**FLAM: Foundation Model-Based Body Stabilization for Humanoid Locomotion and Manipulation**|Unconfirmed|[2503.22249](http://arxiv.org/abs/2503.22249)|null|
-|**2025-03-27**|**OminiAdapt: Learning Cross-Task Invariance for Robust and Environment-Aware Robotic Manipulation**|Unconfirmed|[2503.21257](http://arxiv.org/abs/2503.21257)|null|
-|**2025-03-26**|**Anti Robot Speciesism**|Unconfirmed|[2503.20842](http://arxiv.org/abs/2503.20842)|null|
-|**2025-03-25**|**Can Vision-Language Models Answer Face to Face Questions in the Real-World?**|Unconfirmed|[2503.19356](http://arxiv.org/abs/2503.19356)|null|
-|**2025-03-19**|**StyleLoco: Generative Adversarial Distillation for Natural Humanoid Robot Locomotion**|Unconfirmed|[2503.15082](http://arxiv.org/abs/2503.15082)|null|
-|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
 
 </div>
 
-<p class="page-summary">共 1026 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>

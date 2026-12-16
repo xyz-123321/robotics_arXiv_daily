@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1026 篇 · 第 8 / 21 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 8 / 21 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-05**|**BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking**|Unconfirmed|[2610.07052](http://arxiv.org/abs/2610.07052)|null|
+|**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
+|**2026-10-09**|**Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot**|Unconfirmed|[2610.06153](http://arxiv.org/abs/2610.06153)|null|
+|**2026-10-05**|**From Social Reasoning to Embodied Interaction: An Agentic Framework for Social Robots**|Unconfirmed|[2610.05964](http://arxiv.org/abs/2610.05964)|null|
+|**2026-10-05**|**DASH: A da Vinci Adapter for Serial-link and Humanoid Robots as an Accessible Platform for Surgical Robotics Research**|Unconfirmed|[2610.05792](http://arxiv.org/abs/2610.05792)|**[link](https://github.com/sarawickenhiser/DASH_open_source)**|
+|**2026-10-05**|**Virtual model control for compliant reaching under uncertainties**|Unconfirmed|[2610.05695](http://arxiv.org/abs/2610.05695)|null|
+|**2026-10-03**|**Real-Time Conformal-Seeded Hybrid Inverse Kinematics for Offset Redundant Manipulators**|Unconfirmed|[2610.04266](http://arxiv.org/abs/2610.04266)|null|
 |**2026-10-07**|**Humanoid Rickshaw Pulling: Whole-Body Locomotion under Coupled Wheeled Loads**|Unconfirmed|[2610.04238](http://arxiv.org/abs/2610.04238)|null|
 |**2026-10-06**|**KungfuAthleteBot: learning high-dynamic humanoid motion from video with unified robust recovery**|Unconfirmed|[2610.03388](http://arxiv.org/abs/2610.03388)|null|
 |**2026-10-01**|**Filter-Aware Fine-Tuning for Safe Humanoid Whole-Body Tracking**|Unconfirmed|[2610.02341](http://arxiv.org/abs/2610.02341)|null|
@@ -78,17 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-20**|**STRIDER: Stepping-Enabled Multi-Gait Hierarchical 3D Loco-Manipulation Framework for Humanoid Robots**|Unconfirmed|[2609.23483](http://arxiv.org/abs/2609.23483)|**[link](https://youtu.be/gf5RWjCZXtA)**|
 |**2026-09-20**|**EmoPose: Vision-Language Model Guided Emotion-Aware Gesture Generation for Humanoid Robots**|Unconfirmed|[2609.23414](http://arxiv.org/abs/2609.23414)|null|
 |**2026-09-18**|**HIGenNTO: Scalable Humanoid Interaction Generation via Noise-Space Trajectory Optimization**|Unconfirmed|[2609.22611](http://arxiv.org/abs/2609.22611)|null|
-|**2026-09-17**|**SAGE: Safety-Aligned Gradient Enforcement for Human--Robot Collaboration**|Unconfirmed|[2609.21130](http://arxiv.org/abs/2609.21130)|null|
-|**2026-09-17**|**Learning Slope-Adaptive Whole-Body Locomotion for Humanoid Robots in Roofing Construction**|Unconfirmed|[2609.20558](http://arxiv.org/abs/2609.20558)|null|
-|**2026-09-18**|**OmniCalib: Target-Free, Task-Structured Self-Calibration for Humanoid Robots**|Unconfirmed|[2609.19582](http://arxiv.org/abs/2609.19582)|null|
-|**2026-09-16**|**ViLoMan: Learning Visual-Proprioceptive Whole-Body Loco-Manipulation Skills for Humanoid Robots**|Unconfirmed|[2609.19340](http://arxiv.org/abs/2609.19340)|**[link](https://viloman-anonymous.pages.dev/)**|
-|**2026-09-16**|**Learning Safe Humanoid Navigation from Reduced Order Models**|Unconfirmed|[2609.19272](http://arxiv.org/abs/2609.19272)|null|
-|**2026-09-16**|**PASSAGE: Scaling Scene-Aligned Motion Learning for Perceptive Humanoid Traversal in Cluttered Environments**|Unconfirmed|[2609.18732](http://arxiv.org/abs/2609.18732)|null|
-|**2026-09-15**|**XPACE: Joint World and Action Modeling from Heterogeneous Experience**|Unconfirmed|[2609.17372](http://arxiv.org/abs/2609.17372)|null|
 
 </div>
 
-<p class="page-summary">共 1026 篇 · 第 8 / 21 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 8 / 21 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

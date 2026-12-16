@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 98 / 132 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-99.html">99</a>
 <a href="./page-100.html">100</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-99.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-16**|**From Pixels to Words -- Towards Native Vision-Language Primitives at Scale**|Unconfirmed|[2510.14979](http://arxiv.org/abs/2510.14979)|**[link](https://github.com/EvolvingLMMs-Lab/NEO)**|
+|**2025-10-16**|**Learning an Image Editing Model without Image Editing Pairs**|Unconfirmed|[2510.14978](http://arxiv.org/abs/2510.14978)|**[link](https://nupurkmr9.github.io/npedit/)**|
+|**2025-10-16**|**RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks**|Unconfirmed|[2510.14968](http://arxiv.org/abs/2510.14968)|null|
+|**2025-10-16**|**RoboGPT-R1: Enhancing Robot Planning with Reinforcement Learning**|Unconfirmed|[2510.14828](http://arxiv.org/abs/2510.14828)|null|
+|**2025-10-16**|**CoT-PL: Visual Chain-of-Thought Reasoning Meets Pseudo-Labeling for Open-Vocabulary Object Detection**|Unconfirmed|[2510.14792](http://arxiv.org/abs/2510.14792)|**[link](https://github.com/hchoi256/mspl)**|
+|**2025-10-16**|**Free-Grained Hierarchical Recognition**|Unconfirmed|[2510.14737](http://arxiv.org/abs/2510.14737)|null|
+|**2025-10-16**|**Efficient Video Sampling: Pruning Temporally Redundant Tokens for Faster VLM Inference**|Unconfirmed|[2510.14624](http://arxiv.org/abs/2510.14624)|null|
+|**2025-10-16**|**Talking Points: Describing and Localizing Pixels**|Unconfirmed|[2510.14583](http://arxiv.org/abs/2510.14583)|**[link](https://github.com/matanr/Talking_Points)**|
+|**2025-10-16**|**Exploring Cross-Modal Flows for Few-Shot Learning**|Unconfirmed|[2510.14543](http://arxiv.org/abs/2510.14543)|null|
 |**2025-10-17**|**PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model**|Unconfirmed|[2510.14528](http://arxiv.org/abs/2510.14528)|**[link](https://github.com/PaddlePaddle/PaddleOCR)**|
 |**2025-10-16**|**Noise Projection: Closing the Prompt-Agnostic Gap Behind Text-to-Image Misalignment in Diffusion Models**|Unconfirmed|[2510.14526](http://arxiv.org/abs/2510.14526)|null|
 |**2025-10-16**|**Hi-Agent: Hierarchical Vision-Language Agents for Mobile Device Control**|Unconfirmed|[2510.14388](http://arxiv.org/abs/2510.14388)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**EvoCAD: Evolutionary CAD Code Generation with Vision Language Models**|Unconfirmed|[2510.11631](http://arxiv.org/abs/2510.11631)|null|
 |**2025-10-13**|**mmWalk: Towards Multi-modal Multi-view Walking Assistance**|Unconfirmed|[2510.11520](http://arxiv.org/abs/2510.11520)|**[link](https://github.com/KediYing/mmWalk)**|
 |**2025-10-13**|**Coupled Degradation Modeling and Fusion: A VLM-Guided Degradation-Coupled Network for Degradation-Aware Infrared and Visible Image Fusion**|Unconfirmed|[2510.11456](http://arxiv.org/abs/2510.11456)|**[link](https://github.com/Lmmh058/VGDCFusion)**|
-|**2025-10-13**|**Template-Based Text-to-Image Alignment for Language Accessibility: A Study on Visualizing Text Simplifications**|Unconfirmed|[2510.11314](http://arxiv.org/abs/2510.11314)|null|
-|**2025-10-13**|**When Does Supervised Training Pay Off? The Hidden Economics of Object Detection in the Era of Vision-Language Models**|Unconfirmed|[2510.11302](http://arxiv.org/abs/2510.11302)|null|
-|**2025-10-13**|**$Δ\mathrm{Energy}$ : Optimizing Energy Change During Vision-Language Alignment Improves both OOD Detection and OOD Generalization**|Unconfirmed|[2510.11296](http://arxiv.org/abs/2510.11296)|null|
-|**2025-10-13**|**Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering**|Unconfirmed|[2510.11295](http://arxiv.org/abs/2510.11295)|null|
-|**2025-10-13**|**Evaluating Reasoning Faithfulness in Medical Vision-Language Models using Multimodal Perturbations**|Unconfirmed|[2510.11196](http://arxiv.org/abs/2510.11196)|null|
-|**2025-10-13**|**BLEnD-Vis: Benchmarking Multimodal Cultural Understanding in Vision Language Models**|Unconfirmed|[2510.11178](http://arxiv.org/abs/2510.11178)|**[link](https://github.com/Social-AI-Studio/BLEnD-Vis)**|
-|**2025-10-13**|**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**|Unconfirmed|[2510.11027](http://arxiv.org/abs/2510.11027)|null|
-|**2025-10-13**|**GeoVLMath: Enhancing Geometry Reasoning in Vision-Language Models via Cross-Modal Reward for Auxiliary Line Creation**|Unconfirmed|[2510.11020](http://arxiv.org/abs/2510.11020)|null|
-|**2025-10-13**|**COCO-Tree: Compositional Hierarchical Concept Trees for Enhanced Reasoning in Vision Language Models**|Unconfirmed|[2510.11012](http://arxiv.org/abs/2510.11012)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 98 / 131 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 98 / 132 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-99.html">99</a>
 <a href="./page-100.html">100</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-99.html" rel="next">下一页</a>
 </nav>
 

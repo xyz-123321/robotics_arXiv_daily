@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 817 篇 · 第 14 / 17 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 823 篇 · 第 14 / 17 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -34,6 +34,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-06**|**Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning**|Unconfirmed|[2511.04831](http://arxiv.org/abs/2511.04831)|**[link](https://github.com/isaac-sim/IsaacLab)**|
+|**2025-11-05**|**Dexterous Intramyocardial Needle Ablation (d-INA): Design, Fabrication, and In-Vivo Validation**|Unconfirmed|[2511.03763](http://arxiv.org/abs/2511.03763)|null|
+|**2025-11-09**|**Development of the Bioinspired Tendon-Driven DexHand 021 with Proprioceptive Compliance Control**|Unconfirmed|[2511.03481](http://arxiv.org/abs/2511.03481)|null|
+|**2025-11-10**|**3D Cal: An Open-Source Software Library for Calibrating Tactile Sensors**|Unconfirmed|[2511.03078](http://arxiv.org/abs/2511.03078)|**[link](https://rohankotanu.github.io/3DCal/)**|
+|**2025-11-04**|**TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System**|Unconfirmed|[2511.02832](http://arxiv.org/abs/2511.02832)|**[link](https://yanjieze.com/TWIST2)**|
+|**2025-11-04**|**Dexterous Robotic Piano Playing at Scale**|Unconfirmed|[2511.02504](http://arxiv.org/abs/2511.02504)|null|
 |**2025-11-10**|**Whole-body motion planning and safety-critical control for aerial manipulation**|Unconfirmed|[2511.02342](http://arxiv.org/abs/2511.02342)|null|
 |**2025-11-03**|**GenDexHand: Generative Simulation for Dexterous Hands**|Unconfirmed|[2511.01791](http://arxiv.org/abs/2511.01791)|null|
 |**2025-11-09**|**Scaling Cross-Embodiment World Models for Dexterous Manipulation**|Unconfirmed|[2511.01177](http://arxiv.org/abs/2511.01177)|**[link](https://alan-heoooh.github.io/dexwm.html)**|
@@ -78,16 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-09**|**Text2Touch: Tactile In-Hand Manipulation with LLM-Designed Reward Functions**|Unconfirmed|[2509.07445](http://arxiv.org/abs/2509.07445)|null|
 |**2025-09-05**|**OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation**|Unconfirmed|[2509.05513](http://arxiv.org/abs/2509.05513)|null|
 |**2025-09-08**|**DEXOP: A Device for Robotic Transfer of Dexterous Human Manipulation**|Unconfirmed|[2509.04441](http://arxiv.org/abs/2509.04441)|**[link](https://dex-op.github.io)**|
-|**2025-09-09**|**EmbodiedOneVision: Interleaved Vision-Text-Action Pretraining for General Robot Control**|Unconfirmed|[2508.21112](http://arxiv.org/abs/2508.21112)|null|
-|**2025-08-31**|**HERMES: Human-to-Robot Embodied Learning from Multi-Source Motion Data for Mobile Dexterous Manipulation**|Unconfirmed|[2508.20085](http://arxiv.org/abs/2508.20085)|null|
-|**2025-08-24**|**LodeStar: Long-horizon Dexterity via Synthetic Data Augmentation from Human Demonstrations**|Unconfirmed|[2508.17547](http://arxiv.org/abs/2508.17547)|null|
-|**2025-08-21**|**Exploiting Policy Idling for Dexterous Manipulation**|Unconfirmed|[2508.15669](http://arxiv.org/abs/2508.15669)|null|
-|**2025-08-20**|**GraspQP: Differentiable Optimization of Force Closure for Diverse and Robust Dexterous Grasping**|Unconfirmed|[2508.15002](http://arxiv.org/abs/2508.15002)|null|
-|**2025-08-20**|**FBI: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy**|Unconfirmed|[2508.14441](http://arxiv.org/abs/2508.14441)|null|
 
 </div>
 
-<p class="page-summary">共 817 篇 · 第 14 / 17 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 823 篇 · 第 14 / 17 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

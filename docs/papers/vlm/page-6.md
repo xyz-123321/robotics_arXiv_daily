@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 6 / 132 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-25**|**WorldPhy: Benchmarking Fine-Grained Physical Plausibility of World Models in Robotics**|Zhejiang University<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.34130)</small>|[2611.34130](https://arxiv.org/abs/2611.34130)|**[link](https://github.com/chuziyuan139/WorldPhy)**|
+|**2026-11-25**|**A Simple Yet Effective Agent for Open-World Aerial Object Search**|Unconfirmed|[2611.34115](https://arxiv.org/abs/2611.34115)|null|
+|**2026-11-25**|**PROVE: Predict-to-Specify and Observe-to-Verify for Human-Aligned Evaluation of Mobile Manipulation**|Unconfirmed|[2611.33733](https://arxiv.org/abs/2611.33733)|null|
+|**2026-11-24**|**Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild**|University of Virginia<br>Stanford University <small>[Source](https://arxiv.org/html/2611.33145)</small>|[2611.33145](https://arxiv.org/abs/2611.33145)|**[link](https://dyfcalid.github.io/Lost-on-Campus/)**|
+|**2026-11-24**|**ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification**|Unconfirmed|[2611.33143](https://arxiv.org/abs/2611.33143)|**[link](https://rxjfighting.github.io/ROAM-Bench/)**|
+|**2026-11-24**|**CAPER: PartGround and PlanRefine for Reliable Manual-Guided Robotic Assembly Planning**|Yaran ChenXi&#x27;an Jiaotong-Liverpool University <small>[Source](https://arxiv.org/html/2611.32986)</small>|[2611.32986](https://arxiv.org/abs/2611.32986)|**[link](https://xhzzzz123.github.io/CAPER/)**|
+|**2026-11-24**|**Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning**|Purdue University <small>[Source](https://arxiv.org/html/2611.32813)</small>|[2611.32813](https://arxiv.org/abs/2611.32813)|null|
+|**2026-11-24**|**CoFiNav: VLM-Guided Coarse-to-Fine Semantic Navigation for Open-Ended Last-Mile UAV Delivery**|Unconfirmed|[2611.32493](https://arxiv.org/abs/2611.32493)|null|
+|**2026-11-24**|**LookAnything: A Foundation Model for Holistic Gaze Following**|Unconfirmed|[2611.32351](https://arxiv.org/abs/2611.32351)|null|
 |**2026-11-24**|**EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances**|Unconfirmed|[2611.32260](https://arxiv.org/abs/2611.32260)|null|
 |**2026-11-24**|**VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation**|Unconfirmed|[2611.32245](https://arxiv.org/abs/2611.32245)|null|
 |**2026-11-24**|**Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models**|Australian National University<br>CSIRO <small>[Source](https://arxiv.org/html/2611.32206)</small>|[2611.32206](https://arxiv.org/abs/2611.32206)|**[link](https://github.com/QZhang2111/psg)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-22**|**SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence**|Unconfirmed|[2611.29168](https://arxiv.org/abs/2611.29168)|null|
 |**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.29112)</small>|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
 |**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|Purdue University <small>[Source](https://arxiv.org/html/2611.28917)</small>|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
-|**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.28775)</small>|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
-|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Northwestern Polytechnical University<br>Alibaba Cloud Computing <small>[Source](https://arxiv.org/html/2611.28551)</small>|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
-|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|Unconfirmed|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
-|**2026-11-20**|**StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning**|The Hong Kong University of Science and Technology<br>HKUST <small>[Source](https://arxiv.org/html/2611.27915)</small>|[2611.27915](https://arxiv.org/abs/2611.27915)|**[link](https://xpeng-robotics.github.io/stereovlm/)**|
-|**2026-11-20**|**An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory**|Unconfirmed|[2611.27782](https://arxiv.org/abs/2611.27782)|null|
-|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Zhejiang University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.27689)</small>|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
-|**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|Zhiyuan College<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.27639)</small>|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
-|**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
-|**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Tongji University<br>Peking University <small>[Source](https://arxiv.org/html/2611.27187)</small>|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 6 / 131 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 6 / 132 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-7.html">7</a>
 <a href="./page-8.html">8</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-7.html" rel="next">下一页</a>
 </nav>
 

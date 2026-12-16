@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1026 篇 · 第 13 / 21 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 13 / 21 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-31**|**Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey**|Unconfirmed|[2604.00061](http://arxiv.org/abs/2604.00061)|null|
+|**2026-03-31**|**DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA**|Unconfirmed|[2603.29844](http://arxiv.org/abs/2603.29844)|**[link](https://xpeng-robotics.github.io/dial)**|
+|**2026-03-30**|**DRIVE-Nav: Directional Reasoning, Inspection, and Verification for Efficient Open-Vocabulary Navigation**|Unconfirmed|[2603.28691](http://arxiv.org/abs/2603.28691)|**[link](https://coolmaoguo.github.io/drive-nav-page/)**|
+|**2026-03-30**|**Active Stereo-Camera Outperforms Multi-Sensor Setup in ACT Imitation Learning for Humanoid Manipulation**|Unconfirmed|[2603.28422](http://arxiv.org/abs/2603.28422)|null|
+|**2026-03-26**|**Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running**|Unconfirmed|[2603.25902](http://arxiv.org/abs/2603.25902)|null|
+|**2026-03-26**|**A Mentalistic Interface for Probing Folk-Psychological Attribution to Non-Humanoid Robots**|Unconfirmed|[2603.25646](http://arxiv.org/abs/2603.25646)|null|
+|**2026-03-26**|**SafeGuard ASF: SR Agentic Humanoid Robot System for Autonomous Industrial Safety**|Unconfirmed|[2603.25353](http://arxiv.org/abs/2603.25353)|null|
 |**2026-03-25**|**PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning**|Unconfirmed|[2603.24047](http://arxiv.org/abs/2603.24047)|null|
 |**2026-03-25**|**MIRROR: Visual Motion Imitation via Real-time Retargeting and Teleoperation with Parallel Differential Inverse Kinematics**|Unconfirmed|[2603.23995](http://arxiv.org/abs/2603.23995)|null|
 |**2026-03-24**|**A Multimodal Framework for Human-Multi-Agent Interaction**|Unconfirmed|[2603.23271](http://arxiv.org/abs/2603.23271)|null|
@@ -78,17 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-03**|**CMoE: Contrastive Mixture of Experts for Motion Control and Terrain Adaptation of Humanoid Robots**|Unconfirmed|[2603.03067](http://arxiv.org/abs/2603.03067)|null|
 |**2026-03-01**|**Spherical Latent Motion Prior for Physics-Based Simulated Humanoid Control**|Unconfirmed|[2603.01294](http://arxiv.org/abs/2603.01294)|null|
 |**2026-03-01**|**Pro-HOI: Perceptive Root-guided Humanoid-Object Interaction**|Unconfirmed|[2603.01126](http://arxiv.org/abs/2603.01126)|null|
-|**2026-03-01**|**Minimalist Compliance Control**|Unconfirmed|[2603.00913](http://arxiv.org/abs/2603.00913)|**[link](https://minimalist-compliance-control.github.io/)**|
-|**2026-02-27**|**Humanoid Robots as First Assistants in Endoscopic Surgery**|Unconfirmed|[2602.24156](http://arxiv.org/abs/2602.24156)|null|
-|**2026-02-27**|**OmniTrack: General Motion Tracking via Physics-Consistent Reference**|Unconfirmed|[2602.23832](http://arxiv.org/abs/2602.23832)|**[link](https://omnitrack-humanoid.github.io/)**|
-|**2026-02-26**|**EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents**|Unconfirmed|[2602.23205](http://arxiv.org/abs/2602.23205)|null|
-|**2026-02-25**|**Humanizing Robot Gaze Shifts: A Framework for Natural Gaze Shifts in Humanoid Robots**|Unconfirmed|[2602.21983](http://arxiv.org/abs/2602.21983)|null|
-|**2026-02-25**|**LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations**|Unconfirmed|[2602.21723](http://arxiv.org/abs/2602.21723)|null|
-|**2026-02-24**|**Task-oriented grasping for dexterous robots using postural synergies and reinforcement learning**|Unconfirmed|[2602.20915](http://arxiv.org/abs/2602.20915)|null|
 
 </div>
 
-<p class="page-summary">共 1026 篇 · 第 13 / 21 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 13 / 21 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

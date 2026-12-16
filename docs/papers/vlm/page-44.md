@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 44 / 132 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
+|**2026-06-19**|**Decoupling the Declarative from the Procedural in Vision-Language-Action Models**|Unconfirmed|[2606.21496](http://arxiv.org/abs/2606.21496)|null|
+|**2026-06-19**|**ASCII Art Turns LLMs into VLA Controllers**|Unconfirmed|[2606.21470](http://arxiv.org/abs/2606.21470)|null|
+|**2026-06-18**|**TimeProVe: Propose, then Verify for Efficient Long Video Temporal Reasoning in Activities of Daily Living**|Unconfirmed|[2606.20561](http://arxiv.org/abs/2606.20561)|null|
+|**2026-06-18**|**Scalable Training of Spatially Grounded 2D Vision-Language Models for Radiology**|Unconfirmed|[2606.20477](http://arxiv.org/abs/2606.20477)|null|
+|**2026-06-18**|**Spectral Query-Key Product Weight Steering for Training-Free VLM Hallucination Mitigation**|Unconfirmed|[2606.20419](http://arxiv.org/abs/2606.20419)|null|
+|**2026-06-18**|**SPOT-E: Test-Time Entropy Shaping with Visual Spotlights for Frozen VLMs**|Unconfirmed|[2606.20244](http://arxiv.org/abs/2606.20244)|**[link](https://github.com/YinBo0927/SPOT-E)**|
+|**2026-06-18**|**WeGenBench: A Multidimensional Diagnostic Benchmark towards Text-to-Image Model Optimization**|Unconfirmed|[2606.20100](http://arxiv.org/abs/2606.20100)|null|
+|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|Unconfirmed|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
 |**2026-06-18**|**Timage: A Generative Text-in-Image Paradigm for Fine-Tuning Vision-Language Models**|Unconfirmed|[2606.19944](http://arxiv.org/abs/2606.19944)|null|
 |**2026-06-18**|**Occ-VLM: Occupancy Grounded Vision Language Model for Indoor Scene Understanding**|Unconfirmed|[2606.19776](http://arxiv.org/abs/2606.19776)|null|
 |**2026-06-18**|**NEST: Narrative Event Structures in Time for Long Video Understanding**|Unconfirmed|[2606.19706](http://arxiv.org/abs/2606.19706)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-16**|**SPHINX: First Explain, Then Explore**|Unconfirmed|[2606.17482](http://arxiv.org/abs/2606.17482)|null|
 |**2026-06-16**|**MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation**|Unconfirmed|[2606.17449](http://arxiv.org/abs/2606.17449)|null|
 |**2026-06-16**|**LADBench: A Benchmark for Logical Fault Detection in Images**|Unconfirmed|[2606.17433](http://arxiv.org/abs/2606.17433)|null|
-|**2026-06-16**|**Martingale Doppelgänger-Eval: An Identification Framework for Auditing Candlestick Understanding in Vision-Language Models**|Unconfirmed|[2606.17423](http://arxiv.org/abs/2606.17423)|null|
-|**2026-06-16**|**Enhancing Pathological VLMs with Cross-scale Reasoning**|Unconfirmed|[2606.17412](http://arxiv.org/abs/2606.17412)|**[link](https://github.com/iMVR-PL/ScaleReasoner-R1)**|
-|**2026-06-16**|**Attention Alignment Between Humans and Vision-Language Models**|Unconfirmed|[2606.17410](http://arxiv.org/abs/2606.17410)|null|
-|**2026-06-15**|**FusionRS: A Large-Scale RGB-Infrared Remote Sensing Dataset for Dual-Modal Vision-Language Foundation Models**|Unconfirmed|[2606.17020](http://arxiv.org/abs/2606.17020)|null|
-|**2026-06-15**|**Binary Tracking for Spatial QA and Navigation with Open Vision-Language Models**|Unconfirmed|[2606.16902](http://arxiv.org/abs/2606.16902)|**[link](https://ndb796.github.io/BinaryTracking)**|
-|**2026-06-15**|**Semantic Flip: Synthetic OOD Generation for Robust Refusal in Embodied Question Answering and Spatial Localization**|Unconfirmed|[2606.16898](http://arxiv.org/abs/2606.16898)|**[link](https://github.com/ndb796/SemanticFlip)**|
-|**2026-06-15**|**LLM-based Visual Code Completion for Aerospace Geometric Design**|Unconfirmed|[2606.16806](http://arxiv.org/abs/2606.16806)|null|
-|**2026-06-15**|**LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control**|Unconfirmed|[2606.16802](http://arxiv.org/abs/2606.16802)|null|
-|**2026-06-15**|**Decoupling Semantics from Distortions: Multi-Scale Two-Stream Vision-Language Alignment for AI-Generated Image Quality Assessment**|Unconfirmed|[2606.16799](http://arxiv.org/abs/2606.16799)|**[link](https://github.com/YMlinfeng/MST-CLIPIQA)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 44 / 131 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 44 / 132 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 

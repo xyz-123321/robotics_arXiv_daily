@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 43 / 55 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 43 / 55 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-04**|**VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models**|Unconfirmed|[2602.05049](http://arxiv.org/abs/2602.05049)|**[link](https://vista-vla.github.io/)**|
+|**2026-02-04**|**Act, Sense, Act: Learning Non-Markovian Active Perception Strategies from Large-Scale Egocentric Human Data**|Unconfirmed|[2602.04600](http://arxiv.org/abs/2602.04600)|null|
+|**2026-02-04**|**GeneralVLA: Generalizable Vision-Language-Action Models with Knowledge-Guided Trajectory Planning**|Unconfirmed|[2602.04315](http://arxiv.org/abs/2602.04315)|**[link](https://github.com/AIGeeksGroup/GeneralVLA)**|
+|**2026-02-04**|**Reshaping Action Error Distributions for Reliable Vision-Language-Action Models**|Unconfirmed|[2602.04228](http://arxiv.org/abs/2602.04228)|null|
+|**2026-02-04**|**SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models**|Unconfirmed|[2602.04208](http://arxiv.org/abs/2602.04208)|**[link](https://dcahn12.github.io/projects/scale/)**|
+|**2026-02-03**|**Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement**|Unconfirmed|[2602.03983](http://arxiv.org/abs/2602.03983)|null|
+|**2026-02-03**|**QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization**|Unconfirmed|[2602.03782](http://arxiv.org/abs/2602.03782)|null|
+|**2026-02-03**|**MVP-LAM: Learning Action-Centric Latent Action via Cross-Viewpoint Reconstruction**|Unconfirmed|[2602.03668](http://arxiv.org/abs/2602.03668)|null|
+|**2026-02-03**|**CRL-VLA: Continual Vision-Language-Action Learning**|Unconfirmed|[2602.03445](http://arxiv.org/abs/2602.03445)|null|
 |**2026-02-03**|**RDT2: Exploring the Scaling Limit of UMI Data Towards Zero-Shot Cross-Embodiment Generalization**|Unconfirmed|[2602.03310](http://arxiv.org/abs/2602.03310)|null|
 |**2026-02-03**|**When Attention Betrays: Erasing Backdoor Attacks in Robotic Policies by Reconstructing Visual Tokens**|Unconfirmed|[2602.03153](http://arxiv.org/abs/2602.03153)|null|
 |**2026-02-02**|**TIC-VLA: A Think-in-Control Vision-Language-Action Model for Robot Navigation in Dynamic Environments**|Unconfirmed|[2602.02459](http://arxiv.org/abs/2602.02459)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-22**|**Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning**|Unconfirmed|[2601.16163](http://arxiv.org/abs/2601.16163)|null|
 |**2026-01-22**|**DTP: A Simple yet Effective Distracting Token Pruning Framework for Vision-Language Action Models**|Unconfirmed|[2601.16065](http://arxiv.org/abs/2601.16065)|null|
 |**2026-01-21**|**CompliantVLA-adaptor: VLM-Guided Variable Impedance Action for Safe Contact-Rich Manipulation**|Unconfirmed|[2601.15541](http://arxiv.org/abs/2601.15541)|null|
-|**2026-01-27**|**LangForce: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries**|Unconfirmed|[2601.15197](http://arxiv.org/abs/2601.15197)|null|
-|**2026-01-21**|**TIDAL: Temporally Interleaved Diffusion and Action Loop for High-Frequency VLA Control**|Unconfirmed|[2601.14945](http://arxiv.org/abs/2601.14945)|null|
-|**2026-01-21**|**A Brain-inspired Embodied Intelligence for Fluid and Fast Reflexive Robotics Control**|Unconfirmed|[2601.14628](http://arxiv.org/abs/2601.14628)|null|
-|**2026-01-20**|**SilentDrift: Exploiting Action Chunking for Stealthy Backdoor Attacks on Vision-Language-Action Models**|Unconfirmed|[2601.14323](http://arxiv.org/abs/2601.14323)|null|
-|**2026-01-20**|**TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers**|Unconfirmed|[2601.14133](http://arxiv.org/abs/2601.14133)|**[link](https://github.com/ZGC-EmbodyAI/TwinBrainVLA)**|
-|**2026-01-20**|**Pedagogical Alignment for Vision-Language-Action Models: A Comprehensive Framework for Data, Architecture, and Evaluation in Education**|Unconfirmed|[2601.13876](http://arxiv.org/abs/2601.13876)|null|
-|**2026-01-21**|**DroneVLA: VLA based Aerial Manipulation**|Unconfirmed|[2601.13809](http://arxiv.org/abs/2601.13809)|null|
-|**2026-01-19**|**Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization**|Unconfirmed|[2601.12993](http://arxiv.org/abs/2601.12993)|null|
-|**2026-01-16**|**ACoT-VLA: Action Chain-of-Thought for Vision-Language-Action Models**|Unconfirmed|[2601.11404](http://arxiv.org/abs/2601.11404)|**[link](https://github.com/AgibotTech/ACoT-VLA)**|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 43 / 55 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 43 / 55 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

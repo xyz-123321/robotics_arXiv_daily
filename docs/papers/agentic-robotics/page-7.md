@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 385 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -32,6 +32,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-13**|**Envisioning Agentic Robotics: A New Era of Robotic Systems**|Grid Robotics <small>[Source](https://arxiv.org/html/2611.18359)</small>|[2611.18359](https://arxiv.org/abs/2611.18359)|**[link](https://grid-robotics-official.github.io/agentic-robotics-roadmap)**|
+|**2026-11-13**|**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**|Unconfirmed|[2611.18176](https://arxiv.org/abs/2611.18176)|**[link](https://github.com/ZERITH-ZLab/ESI)**|
+|**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|Unconfirmed|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
+|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2611.17394)</small>|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
+|**2026-11-12**|**XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction**|Unconfirmed|[2611.17160](https://arxiv.org/abs/2611.17160)|null|
+|**2026-11-12**|**ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience**|Unconfirmed|[2611.16872](https://arxiv.org/abs/2611.16872)|null|
+|**2026-11-12**|**AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents**|Zhejiang University<br>College of Information Science and Electronic Engineering <small>[Source](https://arxiv.org/html/2611.16590)</small>|[2611.16590](https://arxiv.org/abs/2611.16590)|**[link](https://github.com/flyingView/AstroMemBench-v1)**|
+|**2026-11-12**|**HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse**|Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.16487)</small>|[2611.16487](https://arxiv.org/abs/2611.16487)|null|
 |**2026-11-12**|**ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder**|National University of Singapore<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.16374)</small>|[2611.16374](https://arxiv.org/abs/2611.16374)|null|
 |**2026-11-12**|**BWM-Forge: Agentic World Programming for Embodied Intelligence**|BWM<br>Tongji University &amp; Koala Uran <small>[Source](https://arxiv.org/html/2611.16221)</small>|[2611.16221](https://arxiv.org/abs/2611.16221)|null|
 |**2026-11-11**|**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**|Huazhong University of Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.16009)</small>|[2611.16009](https://arxiv.org/abs/2611.16009)|**[link](https://github.com/ZefanW/JustRUA)**|
@@ -74,18 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**LLM-Assisted Planning with Distributed Onboard Behaviour Tree Execution for Multi-AUV Missions**|University of Pisa <small>[Source](https://arxiv.org/html/2611.04518)</small>|[2611.04518](https://arxiv.org/abs/2611.04518)|null|
 |**2026-11-03**|**ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms**|Johns Hopkins University<br>MD <small>[Source](https://arxiv.org/html/2611.04255)</small>|[2611.04255](https://arxiv.org/abs/2611.04255)|null|
 |**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Beijing Institute of Technology<br>China Shenzhen MSU-BIT University <small>[Source](https://arxiv.org/html/2611.04226)</small>|[2611.04226](https://arxiv.org/abs/2611.04226)|null|
-|**2026-11-02**|**Physical Experience Builds Continual Spatial World Models**|University of Washington <small>[Source](https://arxiv.org/html/2611.04016)</small>|[2611.04016](https://arxiv.org/abs/2611.04016)|null|
-|**2026-11-02**|**VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions**|SKLCCSE<br>Beihang University <small>[Source](https://arxiv.org/html/2611.03765)</small>|[2611.03765](https://arxiv.org/abs/2611.03765)|null|
-|**2026-11-02**|**TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation**|NVIDIA Research<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2611.03584)</small>|[2611.03584](https://arxiv.org/abs/2611.03584)|**[link](https://umishra.me/TAMPAgent/)**|
-|**2026-11-02**|**Closing the Dynamics Gap through Self-Directed Robotic Interaction**|Stanford University<br>ETH Zurich <small>[Source](https://arxiv.org/html/2611.02691)</small>|[2611.02691](https://arxiv.org/abs/2611.02691)|**[link](https://cue-dynamics.github.io/)**|
-|**2026-11-02**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Shanghai Jiao Tong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.02629)</small>|[2611.02629](https://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
-|**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|AI<br>AI Institute <small>[Source](https://arxiv.org/html/2611.02056)</small>|[2611.02056](https://arxiv.org/abs/2611.02056)|null|
-|**2026-11-01**|**TriPhysBench: Evaluating Physical Intelligence for Embodied Agents**|Renmin University of China<br>Zhongnan University of Economics and Law <small>[Source](https://arxiv.org/html/2611.01934)</small>|[2611.01934](https://arxiv.org/abs/2611.01934)|null|
-|**2026-11-01**|**SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts**|George Mason University <small>[Source](https://arxiv.org/html/2611.01600)</small>|[2611.01600](https://arxiv.org/abs/2611.01600)|null|
 
 </div>
 
-<p class="page-summary">共 385 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 7 / 8 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

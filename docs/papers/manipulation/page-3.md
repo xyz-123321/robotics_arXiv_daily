@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4381 篇 · 第 3 / 88 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4393 篇 · 第 3 / 88 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation**|Unconfirmed|[2612.12668](https://arxiv.org/abs/2612.12668)|null|
+|**2026-12-08**|**PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models**|Unconfirmed|[2612.12638](https://arxiv.org/abs/2612.12638)|null|
+|**2026-12-08**|**DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2612.12636)</small>|[2612.12636](https://arxiv.org/abs/2612.12636)|null|
+|**2026-12-08**|**RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real**|Unconfirmed|[2612.12589](https://arxiv.org/abs/2612.12589)|null|
+|**2026-12-08**|**Safety-Aware Diffusion Policies via Denoising-Time CBF Filtering for Robotic Manipulation**|University of Michigan <small>[Source](https://arxiv.org/html/2612.12245)</small>|[2612.12245](https://arxiv.org/abs/2612.12245)|null|
+|**2026-12-07**|**RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies**|University of Washington<br>Allen Institute for AI <small>[Source](https://arxiv.org/html/2612.12064)</small>|[2612.12064](https://arxiv.org/abs/2612.12064)|**[link](https://robo-commons.github.io)**|
+|**2026-12-07**|**PhysQuant: A Study of Quantitative Physical Understanding, Control, and Planning in Vision-Language-Action Models**|University of Arkansas<br>University of Stuttgart <small>[Source](https://arxiv.org/html/2612.11964)</small>|[2612.11964](https://arxiv.org/abs/2612.11964)|null|
+|**2026-12-07**|**Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots**|Nanjing University of Science and Technology <small>[Source](https://arxiv.org/html/2612.11864)</small>|[2612.11864](https://arxiv.org/abs/2612.11864)|null|
+|**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.11628)</small>|[2612.11628](https://arxiv.org/abs/2612.11628)|**[link](https://blinleaf.github.io/spavla)**|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Nanyang Technological University<br>University of Trento <small>[Source](https://arxiv.org/html/2612.11498)</small>|[2612.11498](https://arxiv.org/abs/2612.11498)|**[link](https://humanoidworld.github.io/)**|
+|**2026-12-07**|**ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer**|Unconfirmed|[2612.11007](https://arxiv.org/abs/2612.11007)|null|
+|**2026-12-04**|**ManyUp: Multi-View Any Feature Upsampling**|Unconfirmed|[2612.10935](https://arxiv.org/abs/2612.10935)|**[link](https://cvlab-kaist.github.io/ManyUp)**|
 |**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Harbin Institute of Technology<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.10836)</small>|[2612.10836](https://arxiv.org/abs/2612.10836)|null|
 |**2026-12-07**|**ActionCap: Robot Action Logs as Free Supervision for Motion Captioning**|Rice University<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.10647)</small>|[2612.10647](https://arxiv.org/abs/2612.10647)|**[link](https://github.com/Catherine-R-He/ActionCap)**|
 |**2026-12-07**|**Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.10646)</small>|[2612.10646](https://arxiv.org/abs/2612.10646)|**[link](https://github.com/genius-horse/Ortho2Policy)**|
@@ -71,22 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-04**|**Can an Off-the-Shelf Robot Policy Guide Camera Placement?**|University College London <small>[Source](https://arxiv.org/html/2612.08282)</small>|[2612.08282](https://arxiv.org/abs/2612.08282)|null|
 |**2026-12-04**|**EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities**|Unconfirmed|[2612.08218](https://arxiv.org/abs/2612.08218)|**[link](https://github.com/perceptron-ai-inc/egohome_public_release)**|
 |**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|ETH Zurich<br>Max Planck Institute for Informatics <small>[Source](https://arxiv.org/html/2612.07985)</small>|[2612.07985](https://arxiv.org/abs/2612.07985)|null|
-|**2026-12-04**|**AOPSI: Assisted On-Policy Self-Improvement for World Action Models**|Adobe Research<br>University of Wisconsin–Madison <small>[Source](https://arxiv.org/html/2612.07980)</small>|[2612.07980](https://arxiv.org/abs/2612.07980)|null|
-|**2026-12-04**|**TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.07906)</small>|[2612.07906](https://arxiv.org/abs/2612.07906)|null|
-|**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Unconfirmed|[2612.07450](https://arxiv.org/abs/2612.07450)|null|
-|**2026-12-04**|**STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning**|Unconfirmed|[2612.07222](https://arxiv.org/abs/2612.07222)|null|
-|**2026-12-04**|**Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation**|X-Era AI Lab<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2612.07122)</small>|[2612.07122](https://arxiv.org/abs/2612.07122)|null|
-|**2026-12-04**|**BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies**|Unconfirmed|[2612.07080](https://arxiv.org/abs/2612.07080)|null|
-|**2026-12-04**|**SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning**|Unconfirmed|[2612.06973](https://arxiv.org/abs/2612.06973)|null|
-|**2026-12-04**|**TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection**|Unconfirmed|[2612.06941](https://arxiv.org/abs/2612.06941)|null|
-|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Ocean University of China<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.06836)</small>|[2612.06836](https://arxiv.org/abs/2612.06836)|null|
-|**2026-12-04**|**DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation**|The Hong Kong University of Science and Technology<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.06747)</small>|[2612.06747](https://arxiv.org/abs/2612.06747)|null|
-|**2026-12-03**|**FAR-1: a robotics-native omni-model**|Unconfirmed|[2612.06623](https://arxiv.org/abs/2612.06623)|null|
-|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Imperial College London <small>[Source](https://arxiv.org/html/2612.06306)</small>|[2612.06306](https://arxiv.org/abs/2612.06306)|null|
 
 </div>
 
-<p class="page-summary">共 4381 篇 · 第 3 / 88 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4393 篇 · 第 3 / 88 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

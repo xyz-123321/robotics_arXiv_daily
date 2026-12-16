@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 385 篇 · 第 6 / 8 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 6 / 8 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -33,6 +33,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**|Zhejiang University<br>Stanford University <small>[Source](https://arxiv.org/abs/2611.31053)</small>|[2611.31053](https://arxiv.org/abs/2611.31053)|**[link](https://github.com/xuyicheng-zju/ReWeave)**|
+|**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Shanghai Jiao Tong University<br>Beijing University of Technology <small>[Source](https://arxiv.org/html/2611.31022)</small>|[2611.31022](https://arxiv.org/abs/2611.31022)|null|
+|**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Unconfirmed|[2611.31002](https://arxiv.org/abs/2611.31002)|**[link](https://lab.einsia.ai/robo-universe/)**|
+|**2026-11-23**|**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**|University of Central Florida<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.30997)</small>|[2611.30997](https://arxiv.org/abs/2611.30997)|null|
+|**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.30989)</small>|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
+|**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Imperial College London<br>KAUST <small>[Source](https://arxiv.org/html/2611.30777)</small>|[2611.30777](https://arxiv.org/abs/2611.30777)|**[link](https://miraymen.github.io/avataranyone)**|
+|**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.30179)</small>|[2611.30179](https://arxiv.org/abs/2611.30179)|null|
+|**2026-11-23**|**RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?**|CMU<br>Amazon <small>[Source](https://arxiv.org/html/2611.30047)</small>|[2611.30047](https://arxiv.org/abs/2611.30047)|**[link](https://robolivemem.github.io/)**|
 |**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|The University of Queensland <small>[Source](https://arxiv.org/html/2611.29969)</small>|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
 |**2026-11-23**|**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**|Zhejiang University<br>BYD New Technology Research Institute <small>[Source](https://arxiv.org/html/2611.29912)</small>|[2611.29912](https://arxiv.org/abs/2611.29912)|**[link](https://zju3dv.github.io/SuperNav-1.5/)**|
 |**2026-11-23**|**Active sensing as control over sensory acquisition**|Northwestern University<br>IL <small>[Source](https://arxiv.org/html/2611.29886)</small>|[2611.29886](https://arxiv.org/abs/2611.29886)|null|
@@ -75,18 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-14**|**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**|University of Toronto<br>Huawei Noah&#x27;s Ark Lab <small>[Source](https://arxiv.org/html/2611.19081)</small>|[2611.19081](https://arxiv.org/abs/2611.19081)|null|
 |**2026-11-13**|**Training Reasoning Models in Simulation to Natively Use Real Robots**|MIT<br>AI <small>[Source](https://arxiv.org/html/2611.18562)</small>|[2611.18562](https://arxiv.org/abs/2611.18562)|null|
 |**2026-11-13**|**From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration**|Unconfirmed|[2611.18484](https://arxiv.org/abs/2611.18484)|null|
-|**2026-11-13**|**Envisioning Agentic Robotics: A New Era of Robotic Systems**|Grid Robotics <small>[Source](https://arxiv.org/html/2611.18359)</small>|[2611.18359](https://arxiv.org/abs/2611.18359)|**[link](https://grid-robotics-official.github.io/agentic-robotics-roadmap)**|
-|**2026-11-13**|**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**|Unconfirmed|[2611.18176](https://arxiv.org/abs/2611.18176)|**[link](https://github.com/ZERITH-ZLab/ESI)**|
-|**2026-11-12**|**X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot**|Unconfirmed|[2611.17598](https://arxiv.org/abs/2611.17598)|null|
-|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2611.17394)</small>|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
-|**2026-11-12**|**XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction**|Unconfirmed|[2611.17160](https://arxiv.org/abs/2611.17160)|null|
-|**2026-11-12**|**ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience**|Unconfirmed|[2611.16872](https://arxiv.org/abs/2611.16872)|null|
-|**2026-11-12**|**AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents**|Zhejiang University<br>College of Information Science and Electronic Engineering <small>[Source](https://arxiv.org/html/2611.16590)</small>|[2611.16590](https://arxiv.org/abs/2611.16590)|**[link](https://github.com/flyingView/AstroMemBench-v1)**|
-|**2026-11-12**|**HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse**|Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.16487)</small>|[2611.16487](https://arxiv.org/abs/2611.16487)|null|
 
 </div>
 
-<p class="page-summary">共 385 篇 · 第 6 / 8 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 6 / 8 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 16 / 55 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 16 / 55 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-23**|**When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning**|Unconfirmed|[2610.32431](http://arxiv.org/abs/2610.32431)|null|
+|**2026-10-23**|**MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill Robot Manipulation**|Unconfirmed|[2610.32312](http://arxiv.org/abs/2610.32312)|null|
+|**2026-10-23**|**From Tabletop to Walking Bot: Deploying a VLA Model on a Legged Manipulator Robot**|Unconfirmed|[2610.32271](http://arxiv.org/abs/2610.32271)|null|
+|**2026-10-23**|**Do VLAs Know They Will Fail? Interpretable Success and Failure Patterns in Physical AI Systems**|Unconfirmed|[2610.32208](http://arxiv.org/abs/2610.32208)|null|
+|**2026-10-23**|**Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies**|Unconfirmed|[2610.32102](http://arxiv.org/abs/2610.32102)|null|
+|**2026-10-22**|**Full-Weight VLA Fine-Tuning Without an fp32 Master Copy Silently Erases Most Updates**|Unconfirmed|[2610.31859](http://arxiv.org/abs/2610.31859)|null|
+|**2026-10-22**|**EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions**|Unconfirmed|[2610.31845](http://arxiv.org/abs/2610.31845)|**[link](https://lin-shan.com/EgoForesight)**|
+|**2026-10-23**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Unconfirmed|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
+|**2026-10-22**|**Progress Probes $P^2$ : Lightweight Runtime Monitoring for Vision-Language-Action Models**|Unconfirmed|[2610.31613](http://arxiv.org/abs/2610.31613)|null|
 |**2026-10-22**|**Echo: Coupled Action and Task Status Signal Denoising for Vision Language Action Models**|Unconfirmed|[2610.31569](http://arxiv.org/abs/2610.31569)|**[link](https://lyfeng001.github.io/Echo/)**|
 |**2026-10-22**|**FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies**|Unconfirmed|[2610.31427](http://arxiv.org/abs/2610.31427)|**[link](https://github.com/FastHarness/fast-harness)**|
 |**2026-10-22**|**FocusVLA: Future-Intent Guided Dynamic View Routing for Vision-Language-Action Models**|Unconfirmed|[2610.31423](http://arxiv.org/abs/2610.31423)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-16**|**Beyond Success Rate: Interventional Evaluation of Memory in Vision-Language-Action Systems**|Unconfirmed|[2610.23372](http://arxiv.org/abs/2610.23372)|null|
 |**2026-10-16**|**From Sliding Windows to Self-evolving Lifelong Memory: A Dual-perspective Survey of Memory Paradigms for Long-Horizon Robotics VLA Models**|Unconfirmed|[2610.23319](http://arxiv.org/abs/2610.23319)|null|
 |**2026-10-16**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Unconfirmed|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
-|**2026-10-16**|**NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models**|Unconfirmed|[2610.23271](http://arxiv.org/abs/2610.23271)|**[link](https://github.com/WanyuGroup/NeurIPS2026-NestedVLA)**|
-|**2026-10-16**|**GRASP: Global-Local Representation Alignment and Spatial-Physical Grounding for Bimanual Robotic Manipulation**|Unconfirmed|[2610.23123](http://arxiv.org/abs/2610.23123)|null|
-|**2026-10-16**|**Unifying Embodied Foundation Models via a Model-to-Policy Formulation**|Unconfirmed|[2610.23053](http://arxiv.org/abs/2610.23053)|null|
-|**2026-10-16**|**VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents**|Unconfirmed|[2610.23018](http://arxiv.org/abs/2610.23018)|**[link](https://nebulis-lab.com/VLA-Fabric/)**|
-|**2026-10-16**|**MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2610.22951](http://arxiv.org/abs/2610.22951)|**[link](https://github.com/giakhuyendihoc/MambaAct)**|
-|**2026-10-15**|**When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models**|Unconfirmed|[2610.22556](http://arxiv.org/abs/2610.22556)|null|
-|**2026-10-15**|**REKI: Registering Knowledge in VLAs**|Unconfirmed|[2610.22178](http://arxiv.org/abs/2610.22178)|**[link](https://github.com/kyutai-labs/reki)**|
-|**2026-10-15**|**FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models**|Unconfirmed|[2610.22146](http://arxiv.org/abs/2610.22146)|**[link](https://github.com/jiuyixu25/FastVLA)**|
-|**2026-10-15**|**Memory as Weights: Internalizing Long-Term History for Streaming Videos**|Unconfirmed|[2610.22070](http://arxiv.org/abs/2610.22070)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 16 / 55 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 16 / 55 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

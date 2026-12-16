@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 12 / 55 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 12 / 55 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Beijing University of Posts and Telecommunications<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.24138)</small>|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
+|**2026-11-18**|**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**|SIGS<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24077)</small>|[2611.24077](https://arxiv.org/abs/2611.24077)|**[link](https://github.com/starsholic/AeroRSI)**|
+|**2026-11-18**|**Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?**|Unconfirmed|[2611.24076](https://arxiv.org/abs/2611.24076)|**[link](https://openreview.net/forum?id=b7wZqqQzON)**|
+|**2026-11-18**|**JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control**|Z Robotics<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24062)</small>|[2611.24062](https://arxiv.org/abs/2611.24062)|null|
+|**2026-11-18**|**CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training**|Dalian University of Technology<br>Jilin University <small>[Source](https://arxiv.org/html/2611.23963)</small>|[2611.23963](https://arxiv.org/abs/2611.23963)|**[link](https://cora-vtla.github.io/)**|
+|**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.23961)</small>|[2611.23961](https://arxiv.org/abs/2611.23961)|null|
+|**2026-11-18**|**GTI: Grounding Task Intent Throughout Long-Horizon VLA Manipulation**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.23926)</small>|[2611.23926](https://arxiv.org/abs/2611.23926)|null|
+|**2026-11-18**|**RePlan-VLA: Progress-Aware Replanning for Long-Horizon Vision-Language-Action Models**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2611.23843)</small>|[2611.23843](https://arxiv.org/abs/2611.23843)|null|
+|**2026-11-18**|**ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models**|Wuhan University<br>Northwestern Polytechnical UniversityJoint first authors <small>[Source](https://arxiv.org/html/2611.23714)</small>|[2611.23714](https://arxiv.org/abs/2611.23714)|null|
 |**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Mila — Quebec AI Institute<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.23676)</small>|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
 |**2026-11-17**|**SPICE: Stochastic Policy for Interaction in Cluttered Environments**|Unconfirmed|[2611.23585](https://arxiv.org/abs/2611.23585)|null|
 |**2026-11-17**|**RageVLA: Augmentation-Trained Perception and Action for State-of-the-Art Robustness on LIBERO**|Unconfirmed|[2611.23517](https://arxiv.org/abs/2611.23517)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-12**|**Inner Product Regularization for Imitation Learning**|Unconfirmed|[2611.17159](https://arxiv.org/abs/2611.17159)|null|
 |**2026-11-12**|**FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation**|Shanghai AI Laboratory<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.17142)</small>|[2611.17142](https://arxiv.org/abs/2611.17142)|null|
 |**2026-11-12**|**STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models**|AgiBot <small>[Source](https://arxiv.org/html/2611.16589)</small>|[2611.16589](https://arxiv.org/abs/2611.16589)|null|
-|**2026-11-12**|**I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History**|ETH Zurich<br>Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.16419)</small>|[2611.16419](https://arxiv.org/abs/2611.16419)|**[link](https://see-want.github.io/)**|
-|**2026-11-12**|**What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.16246)</small>|[2611.16246](https://arxiv.org/abs/2611.16246)|null|
-|**2026-11-11**|**MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes**|Huawei Noah&#x27;s Ark Lab<br>University of Toronto <small>[Source](https://arxiv.org/html/2611.15937)</small>|[2611.15937](https://arxiv.org/abs/2611.15937)|null|
-|**2026-11-11**|**Recover, Don&#x27;t Just Continue: Learning from Feedback for Physical Failure Understanding and Correction**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.15651)</small>|[2611.15651](https://arxiv.org/abs/2611.15651)|null|
-|**2026-11-11**|**What Makes a VLA Reactive? A Study of Execution Strategies for Dynamic Manipulation**|Karlsruhe Institute of Technology (KIT)<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.15491)</small>|[2611.15491](https://arxiv.org/abs/2611.15491)|null|
-|**2026-11-11**|**ActionCodec2: A Streaming Action Tokenizer**|Unconfirmed|[2611.15490](https://arxiv.org/abs/2611.15490)|null|
-|**2026-11-11**|**Low-Cost Mobile Bimanual Manipulation for Long-Horizon Toilet Cleaning**|Hon Hai Research Institute (HHRI)<br>University of Hamburg <small>[Source](https://arxiv.org/html/2611.15381)</small>|[2611.15381](https://arxiv.org/abs/2611.15381)|null|
-|**2026-11-11**|**PolyMorphWBC: Whole-Body Control from End-Effector Trajectories for Quadrupedal Mobile Manipulation across Arm Morphologies with Extended Reach**|Unconfirmed|[2611.15117](https://arxiv.org/abs/2611.15117)|null|
-|**2026-11-11**|**Scaling VLA Serving Under Robotic Execution Constraints**|Unconfirmed|[2611.14969](https://arxiv.org/abs/2611.14969)|**[link](https://github.com/X-Square-Robot/xinfer)**|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 12 / 55 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 12 / 55 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

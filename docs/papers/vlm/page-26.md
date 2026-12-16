@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 26 / 131 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 26 / 132 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-01**|**MemeCULT-1K: Benchmarking South Asian Cultural Context and Humor Understanding of Multimodal Models**|Unconfirmed|[2609.01772](http://arxiv.org/abs/2609.01772)|null|
+|**2026-09-01**|**FairLens: Benchmarking Fairness in Vision-Language Models for High-Stakes Decision-Making**|Unconfirmed|[2609.01691](http://arxiv.org/abs/2609.01691)|**[link](https://vectorinstitute.github.io/fairlens)**|
+|**2026-09-02**|**Selective Agent Guidance via Entropy: Learning Autonomous Policies from Imperfect VLM Teachers**|Unconfirmed|[2609.01567](http://arxiv.org/abs/2609.01567)|null|
+|**2026-09-01**|**EdiTikZ: Scientific Figure Editing from Revision Trajectories**|Unconfirmed|[2609.01409](http://arxiv.org/abs/2609.01409)|**[link](https://github.com/NL2G/EdiTikZ)**|
+|**2026-09-01**|**Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models**|Unconfirmed|[2609.01059](http://arxiv.org/abs/2609.01059)|null|
+|**2026-09-01**|**From Terminology to Diagrams: Visual-Instruction Generation for Scientific Diagram Understanding**|Unconfirmed|[2609.00948](http://arxiv.org/abs/2609.00948)|null|
+|**2026-09-01**|**A multicenter benchmark and clinically structured metric for coronary CTA report generation**|Unconfirmed|[2609.00909](http://arxiv.org/abs/2609.00909)|null|
+|**2026-09-01**|**The Visual Insensitivity Gap: Diagnosing When Vision-Language Models Fail to Use Visual Evidence**|Unconfirmed|[2609.00868](http://arxiv.org/abs/2609.00868)|null|
+|**2026-09-01**|**Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation**|Unconfirmed|[2609.00866](http://arxiv.org/abs/2609.00866)|null|
 |**2026-09-01**|**Towards Generalizable Visually Grounded Exploration of Household Devices**|Unconfirmed|[2609.00845](http://arxiv.org/abs/2609.00845)|null|
 |**2026-09-01**|**Visual Attention Faithfulness in Vision-Language Models is Heterogeneous**|Unconfirmed|[2609.00830](http://arxiv.org/abs/2609.00830)|null|
 |**2026-09-01**|**Text Capability Loss in Vision-Language Adaptation: An Attention-Sink Diagnosis**|Unconfirmed|[2609.00746](http://arxiv.org/abs/2609.00746)|**[link](https://github.com/minsik-choi126/sink-strength.)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-30**|**Hallucination Mitigation for Large Vision-Language Models via Implicit Feature Stabilization**|Unconfirmed|[2608.29924](http://arxiv.org/abs/2608.29924)|null|
 |**2026-08-30**|**Towards Continual Test-Time Adaptation of Vision-Language Models in Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2608.29923](http://arxiv.org/abs/2608.29923)|**[link](https://github.com/chandlerbing65nm/DAF.git)**|
 |**2026-08-28**|**GeBDA: Building Damage Assessment as Text-Based Sequence Prediction**|Unconfirmed|[2608.28567](http://arxiv.org/abs/2608.28567)|null|
-|**2026-08-28**|**Synth-JDoc: Synthesizing a Japanese Document Image Dataset for OCR with Diverse Layouts and Embedded Images**|Unconfirmed|[2608.28248](http://arxiv.org/abs/2608.28248)|**[link](https://github.com/llm-jp/synth-jdoc)**|
-|**2026-08-28**|**Training-free Suction Grasp Detection for Deformed Aseptic Cartons Using Vision-Language Models and Geometric Surface Scoring**|Unconfirmed|[2608.28246](http://arxiv.org/abs/2608.28246)|null|
-|**2026-08-28**|**Focus Where It Counts: A Salience-Driven Vision-Language Model for Low Vision Assistance**|Unconfirmed|[2608.28218](http://arxiv.org/abs/2608.28218)|**[link](https://github.com/topo-focus/Topofocus)**|
-|**2026-08-28**|**WALDO: One-Shot Exemplar-Conditioned Object Detection in Cluttered Scenes**|Unconfirmed|[2608.28216](http://arxiv.org/abs/2608.28216)|null|
-|**2026-08-28**|**Dual-Stream Semantic Guidance with Prototype Anchor Calibration for Source-Fully-Free Adaptation of Vision-Language Models**|Unconfirmed|[2608.28145](http://arxiv.org/abs/2608.28145)|**[link](https://github.com/mrmenand/DSSG)**|
-|**2026-08-28**|**Token-Budget Distillation: Transferring Full-Token Semantics to Compressed Video Vision-Language Models**|Unconfirmed|[2608.28138](http://arxiv.org/abs/2608.28138)|**[link](https://github.com/Seele77/TBD)**|
-|**2026-08-28**|**Dynamic Alignment Compensation for Hallucination Mitigation in Large Vision-Language Models**|Unconfirmed|[2608.28058](http://arxiv.org/abs/2608.28058)|null|
-|**2026-08-28**|**Training-Free Temporal Abstraction for General Video Understanding**|Unconfirmed|[2608.27929](http://arxiv.org/abs/2608.27929)|null|
-|**2026-08-28**|**CommerceVibe: Learning to Design E-Commerce Creatives as Executable Visual Code via Dual-Feedback Reinforcement Learning**|Unconfirmed|[2608.27893](http://arxiv.org/abs/2608.27893)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 26 / 131 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 26 / 132 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-27.html">27</a>
 <a href="./page-28.html">28</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-27.html" rel="next">下一页</a>
 </nav>
 

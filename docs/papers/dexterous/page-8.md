@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 817 篇 · 第 8 / 17 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 823 篇 · 第 8 / 17 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-30**|**Blind Dexterity: Whole-Body Humanoid Manipulation via Pure Proprioception**|Unconfirmed|[2608.29487](http://arxiv.org/abs/2608.29487)|**[link](https://aditya.bhatts.org/BlindDexterity/)**|
+|**2026-08-28**|**Aero Hand Open: A Simulation-Ready Tendon-Driven Hand for Dexterous Manipulation Learning**|Unconfirmed|[2608.28578](http://arxiv.org/abs/2608.28578)|**[link](https://tetheria.github.io/aero-hand-open/)**|
+|**2026-08-26**|**A Tendon-Driven Five-Fingered Hand with Distributed Tactile Perception for Dexterous Manipulation**|Unconfirmed|[2608.25547](http://arxiv.org/abs/2608.25547)|null|
+|**2026-08-25**|**Fiber Optic Sensing Glove for High Performance Dexterous Manipulation Capture**|Unconfirmed|[2608.24572](http://arxiv.org/abs/2608.24572)|null|
+|**2026-08-23**|**EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting**|Unconfirmed|[2608.22449](http://arxiv.org/abs/2608.22449)|**[link](https://github.com/wangwen-banban/EMPIRE)**|
+|**2026-08-23**|**LD4WAM: Learning Latent Dynamics from Human Videos for World Action Models**|Unconfirmed|[2608.22403](http://arxiv.org/abs/2608.22403)|null|
 |**2026-08-29**|**GhostTac: Manipulating Tactile Sensors without Physical Contact**|Unconfirmed|[2608.20817](http://arxiv.org/abs/2608.20817)|null|
 |**2026-08-20**|**Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Scaling Dexterous Manipulation Learning**|Unconfirmed|[2608.20546](http://arxiv.org/abs/2608.20546)|**[link](http://koalagripper.rai-inst.com)**|
 |**2026-08-20**|**Inter-X++: A Comprehensive Benchmark for Multimodal Human-Human Interaction Analysis**|Unconfirmed|[2608.20312](http://arxiv.org/abs/2608.20312)|null|
@@ -79,16 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-09**|**TouchWorld: A Predictive and Reactive Tactile Foundation Model for Dexterous Manipulation**|Unconfirmed|[2607.07287](http://arxiv.org/abs/2607.07287)|null|
 |**2026-07-07**|**From Foundation to Application: Improving VLA Models in Practice**|Unconfirmed|[2607.06403](http://arxiv.org/abs/2607.06403)|**[link](https://technology.robbyant.com/lingbot-vla-v2)**|
 |**2026-07-07**|**LAMP: Latent Motion Prior-Guided Real-World Learning for Dexterous Hand Manipulation**|Unconfirmed|[2607.06323](http://arxiv.org/abs/2607.06323)|null|
-|**2026-07-06**|**Closing the Reality Gap: Zero-Shot Sim-to-Real Deployment for Dexterous Force-Based Grasping and Manipulation**|Unconfirmed|[2607.04940](http://arxiv.org/abs/2607.04940)|null|
-|**2026-07-05**|**Mask2Real-WM: Segmentation Masks as a Sim-to-Real Bridge for Controllable Dexterous World Models**|Unconfirmed|[2607.04546](http://arxiv.org/abs/2607.04546)|**[link](https://srl-ethz.github.io/Mask2Real-WM/)**|
-|**2026-07-04**|**ObjRetarget: An Object-Aware Motion Retargeting Framework with Anthropomorphic Arm Constraints and Polyhedral Hand Modeling**|Unconfirmed|[2607.03828](http://arxiv.org/abs/2607.03828)|null|
-|**2026-07-03**|**Cross-Embodiment Robot Manipulation via a Unified Hand Action Space**|Unconfirmed|[2607.03570](http://arxiv.org/abs/2607.03570)|null|
-|**2026-07-03**|**Current as Touch: Proprioceptive Contact Feedback for Compliant Dexterous Manipulation**|Unconfirmed|[2607.03529](http://arxiv.org/abs/2607.03529)|**[link](https://cat.chenyangma.com)**|
-|**2026-07-02**|**Biomechanics-aware Multi-view Markerless Motion Capture of Dexterous Hand Movements**|Unconfirmed|[2607.02796](http://arxiv.org/abs/2607.02796)|null|
 
 </div>
 
-<p class="page-summary">共 817 篇 · 第 8 / 17 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 823 篇 · 第 8 / 17 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

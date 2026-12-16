@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 97 / 132 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-98.html">98</a>
 <a href="./page-99.html">99</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-98.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-22**|**[De&#124;Re]constructing VLMs' Reasoning in Counting**|Unconfirmed|[2510.19555](http://arxiv.org/abs/2510.19555)|
+|**2025-10-22**|**CARES: Context-Aware Resolution Selector for VLMs**|Unconfirmed|[2510.19496](http://arxiv.org/abs/2510.19496)|**[link](https://github.com/mkimhi/CARES)**|
+|**2025-10-22**|**Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes**|Unconfirmed|[2510.19400](http://arxiv.org/abs/2510.19400)|**[link](https://github.com/microsoft/MV-RoboBench)**|
+|**2025-10-22**|**A Training-Free Framework for Open-Vocabulary Image Segmentation and Recognition with EfficientNet and CLIP**|Unconfirmed|[2510.19333](http://arxiv.org/abs/2510.19333)|null|
+|**2025-10-22**|**Unified Reinforcement and Imitation Learning for Vision-Language Models**|Unconfirmed|[2510.19307](http://arxiv.org/abs/2510.19307)|**[link](https://byungkwanlee.github.io/RIL-page)**|
+|**2025-10-22**|**Hierarchical DLO Routing with Reinforcement Learning and In-Context Vision-language Models**|Unconfirmed|[2510.19268](http://arxiv.org/abs/2510.19268)|null|
+|**2025-10-22**|**Preliminary Use of Vision Language Model Driven Extraction of Mouse Behavior Towards Understanding Fear Expression**|Unconfirmed|[2510.19160](http://arxiv.org/abs/2510.19160)|null|
+|**2025-10-21**|**PoSh: Using Scene Graphs To Guide LLMs-as-a-Judge For Detailed Image Descriptions**|Unconfirmed|[2510.19060](http://arxiv.org/abs/2510.19060)|**[link](https://github.com/amith-ananthram/posh)**|
+|**2025-10-21**|**DSI-Bench: A Benchmark for Dynamic Spatial Intelligence**|Unconfirmed|[2510.18873](http://arxiv.org/abs/2510.18873)|null|
 |**2025-10-21**|**FedDEAP: Adaptive Dual-Prompt Tuning for Multi-Domain Federated Learning**|Unconfirmed|[2510.18837](http://arxiv.org/abs/2510.18837)|null|
 |**2025-10-21**|**Seg the HAB: Language-Guided Geospatial Algae Bloom Reasoning and Segmentation**|Unconfirmed|[2510.18751](http://arxiv.org/abs/2510.18751)|null|
 |**2025-10-21**|**Exploring a Unified Vision-Centric Contrastive Alternatives on Multi-Modal Web Documents**|Unconfirmed|[2510.18703](http://arxiv.org/abs/2510.18703)|**[link](https://linyq17.github.io/VC2L/)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-17**|**Learning to Detect Unknown Jailbreak Attacks in Large Vision-Language Models**|Unconfirmed|[2510.15430](http://arxiv.org/abs/2510.15430)|null|
 |**2025-10-17**|**Fine-Tuning MedGemma for Clinical Captioning to Enhance Multimodal RAG over Malaysia CPGs**|Unconfirmed|[2510.15418](http://arxiv.org/abs/2510.15418)|null|
 |**2025-10-17**|**Infinity Parser: Layout Aware Reinforcement Learning for Scanned Document Parsing**|Unconfirmed|[2510.15349](http://arxiv.org/abs/2510.15349)|null|
-|**2025-10-16**|**From Pixels to Words -- Towards Native Vision-Language Primitives at Scale**|Unconfirmed|[2510.14979](http://arxiv.org/abs/2510.14979)|**[link](https://github.com/EvolvingLMMs-Lab/NEO)**|
-|**2025-10-16**|**Learning an Image Editing Model without Image Editing Pairs**|Unconfirmed|[2510.14978](http://arxiv.org/abs/2510.14978)|**[link](https://nupurkmr9.github.io/npedit/)**|
-|**2025-10-16**|**RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks**|Unconfirmed|[2510.14968](http://arxiv.org/abs/2510.14968)|null|
-|**2025-10-16**|**RoboGPT-R1: Enhancing Robot Planning with Reinforcement Learning**|Unconfirmed|[2510.14828](http://arxiv.org/abs/2510.14828)|null|
-|**2025-10-16**|**CoT-PL: Visual Chain-of-Thought Reasoning Meets Pseudo-Labeling for Open-Vocabulary Object Detection**|Unconfirmed|[2510.14792](http://arxiv.org/abs/2510.14792)|**[link](https://github.com/hchoi256/mspl)**|
-|**2025-10-16**|**Free-Grained Hierarchical Recognition**|Unconfirmed|[2510.14737](http://arxiv.org/abs/2510.14737)|null|
-|**2025-10-16**|**Efficient Video Sampling: Pruning Temporally Redundant Tokens for Faster VLM Inference**|Unconfirmed|[2510.14624](http://arxiv.org/abs/2510.14624)|null|
-|**2025-10-16**|**Talking Points: Describing and Localizing Pixels**|Unconfirmed|[2510.14583](http://arxiv.org/abs/2510.14583)|**[link](https://github.com/matanr/Talking_Points)**|
-|**2025-10-16**|**Exploring Cross-Modal Flows for Few-Shot Learning**|Unconfirmed|[2510.14543](http://arxiv.org/abs/2510.14543)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 97 / 131 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 97 / 132 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-98.html">98</a>
 <a href="./page-99.html">99</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-98.html" rel="next">下一页</a>
 </nav>
 

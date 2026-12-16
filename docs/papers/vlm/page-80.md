@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 80 / 132 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-81.html">81</a>
 <a href="./page-82.html">82</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-81.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-13**|**VideoHEDGE: Entropy-Based Hallucination Detection for Video-VLMs via Semantic Clustering and Spatiotemporal Perturbations**|Unconfirmed|[2601.08557](http://arxiv.org/abs/2601.08557)|**[link](https://github.com/Simula/HEDGE#videohedge)**|
+|**2026-01-13**|**Sketch-Based Facade Renovation With Generative AI: A Streamlined Framework for Bypassing As-Built Modelling in Industrial Adaptive Reuse**|Unconfirmed|[2601.08531](http://arxiv.org/abs/2601.08531)|null|
+|**2026-01-13**|**Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models**|Unconfirmed|[2601.08476](http://arxiv.org/abs/2601.08476)|null|
+|**2026-01-13**|**Towards Safer Mobile Agents: Scalable Generation and Evaluation of Diverse Scenarios for VLMs**|Unconfirmed|[2601.08470](http://arxiv.org/abs/2601.08470)|null|
+|**2026-01-13**|**Zero-Shot Distracted Driver Detection via Vision Language Models with Double Decoupling**|Unconfirmed|[2601.08467](http://arxiv.org/abs/2601.08467)|**[link](https://github.com/mtakamichi/ZVL-DDD)**|
+|**2026-01-13**|**CoMa: Contextual Massing Generation with Vision-Language Models**|Unconfirmed|[2601.08464](http://arxiv.org/abs/2601.08464)|null|
+|**2026-01-13**|**Real2Sim based on Active Perception with automatically VLM-generated Behavior Trees**|Unconfirmed|[2601.08454](http://arxiv.org/abs/2601.08454)|null|
+|**2026-01-13**|**MMLGNet: Cross-Modal Alignment of Remote Sensing Data using CLIP**|Unconfirmed|[2601.08420](http://arxiv.org/abs/2601.08420)|**[link](https://github.com/AdityaChaudhary2913/CLIP_HSI)**|
+|**2026-01-13**|**Edge-Optimized Multimodal Learning for UAV Video Understanding via BLIP-2**|Unconfirmed|[2601.08408](http://arxiv.org/abs/2601.08408)|null|
 |**2026-01-13**|**Semantic Misalignment in Vision-Language Models under Perceptual Degradation**|Unconfirmed|[2601.08355](http://arxiv.org/abs/2601.08355)|null|
 |**2026-01-13**|**ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation**|Unconfirmed|[2601.08325](http://arxiv.org/abs/2601.08325)|null|
 |**2026-01-13**|**Route, Retrieve, Reflect, Repair: Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**|Unconfirmed|[2601.08192](http://arxiv.org/abs/2601.08192)|**[link](https://github.com/faiyazabdullah/MultimodalMedAgent)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-08**|**Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models**|Unconfirmed|[2601.05336](http://arxiv.org/abs/2601.05336)|null|
 |**2026-01-08**|**Mechanisms of Prompt-Induced Hallucination in Vision-Language Models**|Unconfirmed|[2601.05201](http://arxiv.org/abs/2601.05201)|null|
 |**2026-01-09**|**CoV: Chain-of-View Prompting for Spatial Reasoning**|Unconfirmed|[2601.05172](http://arxiv.org/abs/2601.05172)|**[link](https://github.com/ziplab/CoV)**|
-|**2026-01-08**|**VERSE: Visual Embedding Reduction and Space Exploration. Clustering-Guided Insights for Training Data Enhancement in Visually-Rich Document Understanding**|Unconfirmed|[2601.05125](http://arxiv.org/abs/2601.05125)|null|
-|**2026-01-08**|**From Understanding to Engagement: Personalized pharmacy Video Clips via Vision Language Models (VLMs)**|Unconfirmed|[2601.05059](http://arxiv.org/abs/2601.05059)|null|
-|**2026-01-08**|**Scaling Vision Language Models for Pharmaceutical Long Form Video Reasoning on Industrial GenAI Platform**|Unconfirmed|[2601.04891](http://arxiv.org/abs/2601.04891)|null|
-|**2026-01-09**|**SOVABench: A Vehicle Surveillance Action Retrieval Benchmark for Multimodal Large Language Models**|Unconfirmed|[2601.04824](http://arxiv.org/abs/2601.04824)|null|
-|**2026-01-08**|**AECV-Bench: Benchmarking Multimodal Models on Architectural and Engineering Drawings Understanding**|Unconfirmed|[2601.04819](http://arxiv.org/abs/2601.04819)|null|
-|**2026-01-08**|**Skeletonization-Based Adversarial Perturbations on Large Vision Language Model's Mathematical Text Recognition**|Unconfirmed|[2601.04752](http://arxiv.org/abs/2601.04752)|null|
-|**2026-01-08**|**Agri-R1: Empowering Generalizable Agricultural Reasoning in Vision-Language Models with Reinforcement Learning**|Unconfirmed|[2601.04672](http://arxiv.org/abs/2601.04672)|**[link](https://github.com/CPJ-Agricultural/Agri-R1)**|
-|**2026-01-08**|**When More Words Say Less: Decoupling Length and Specificity in Image Description Evaluation**|Unconfirmed|[2601.04609](http://arxiv.org/abs/2601.04609)|null|
-|**2026-01-08**|**Vision-Language Agents for Interactive Forest Change Analysis**|Unconfirmed|[2601.04497](http://arxiv.org/abs/2601.04497)|**[link](https://github.com/JamesBrockUoB/ForestChat)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 80 / 131 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 80 / 132 页 · 显示 3951–4000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-79.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-81.html">81</a>
 <a href="./page-82.html">82</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-81.html" rel="next">下一页</a>
 </nav>
 

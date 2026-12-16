@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 123 / 131 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 123 / 132 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-27**|**A Stereotype Content Analysis on Color-related Social Bias in Large Vision Language Models**|Unconfirmed|[2505.20901](http://arxiv.org/abs/2505.20901)|null|
+|**2025-05-27**|**AVCD: Mitigating Hallucinations in Audio-Visual Large Language Models through Contrastive Decoding**|Unconfirmed|[2505.20862](http://arxiv.org/abs/2505.20862)|**[link](https://github.com/kaistmm/AVCD)**|
+|**2025-05-27**|**Rendering-Aware Reinforcement Learning for Vector Graphics Generation**|Unconfirmed|[2505.20793](http://arxiv.org/abs/2505.20793)|null|
+|**2025-05-27**|**FM-Planner: Foundation Model Guided Path Planning for Autonomous Drone Navigation**|Unconfirmed|[2505.20783](http://arxiv.org/abs/2505.20783)|**[link](https://github.com/NTU-ICG/FM-Planner)**|
+|**2025-05-27**|**Jigsaw-Puzzles: From Seeing to Understanding to Reasoning in Vision-Language Models**|Unconfirmed|[2505.20728](http://arxiv.org/abs/2505.20728)|null|
+|**2025-05-27**|**ManiTaskGen: A Comprehensive Task Generator for Benchmarking and Improving Vision-Language Agents on Embodied Decision-Making**|Unconfirmed|[2505.20726](http://arxiv.org/abs/2505.20726)|**[link](https://manitaskgen.github.io/)**|
+|**2025-05-27**|**GIFARC: Synthetic Dataset for Leveraging Human-Intuitive Analogies to Elevate AI Reasoning**|Unconfirmed|[2505.20672](http://arxiv.org/abs/2505.20672)|null|
+|**2025-05-26**|**Seeing is Believing, but How Much? A Comprehensive Analysis of Verbalized Calibration in Vision-Language Models**|Unconfirmed|[2505.20236](http://arxiv.org/abs/2505.20236)|null|
+|**2025-05-26**|**Agentic 3D Scene Generation with Spatially Contextualized VLMs**|Unconfirmed|[2505.20129](http://arxiv.org/abs/2505.20129)|**[link](https://spatctxvlm.github.io/project_page/)**|
 |**2025-05-26**|**MEBench: A Novel Benchmark for Understanding Mutual Exclusivity Bias in Vision-Language Models**|Unconfirmed|[2505.20122](http://arxiv.org/abs/2505.20122)|null|
 |**2025-05-27**|**EmoNet-Face: An Expert-Annotated Benchmark for Synthetic Emotion Recognition**|Unconfirmed|[2505.20033](http://arxiv.org/abs/2505.20033)|null|
 |**2025-05-26**|**ViTaPEs: Visuotactile Position Encodings for Cross-Modal Alignment in Multimodal Transformers**|Unconfirmed|[2505.20032](http://arxiv.org/abs/2505.20032)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-23**|**LaViDa: A Large Diffusion Language Model for Multimodal Understanding**|Unconfirmed|[2505.16839](http://arxiv.org/abs/2505.16839)|**[link](https://github.com/jacklishufan/lavida)**|
 |**2025-05-22**|**From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Pedagogical Visualization**|Unconfirmed|[2505.16832](http://arxiv.org/abs/2505.16832)|**[link](https://github.com/aiming-lab/eduvisbench)**|
 |**2025-05-22**|**Perceptual Quality Assessment for Embodied AI**|Unconfirmed|[2505.16815](http://arxiv.org/abs/2505.16815)|**[link](https://github.com/lcysyzxdxc/embodiediqa)**|
-|**2025-05-22**|**REOBench: Benchmarking Robustness of Earth Observation Foundation Models**|Unconfirmed|[2505.16793](http://arxiv.org/abs/2505.16793)|**[link](https://github.com/lx709/reobench)**|
-|**2025-05-22**|**Single Domain Generalization for Few-Shot Counting via Universal Representation Matching**|Unconfirmed|[2505.16778](http://arxiv.org/abs/2505.16778)|**[link](https://github.com/jbr97/urm)**|
-|**2025-05-22**|**IFEval-Audio: Benchmarking Instruction-Following Capability in Audio-based Large Language Models**|Unconfirmed|[2505.16774](http://arxiv.org/abs/2505.16774)|**[link](https://github.com/audiollms/audiobench)**|
-|**2025-05-22**|**Self-Rewarding Large Vision-Language Models for Optimizing Prompts in Text-to-Image Generation**|Unconfirmed|[2505.16763](http://arxiv.org/abs/2505.16763)|null|
-|**2025-05-22**|**SD-MAD: Sign-Driven Few-shot Multi-Anomaly Detection in Medical Images**|Unconfirmed|[2505.16659](http://arxiv.org/abs/2505.16659)|null|
-|**2025-05-22**|**Point, Detect, Count: Multi-Task Medical Image Understanding with Instruction-Tuned Vision-Language Models**|Unconfirmed|[2505.16647](http://arxiv.org/abs/2505.16647)|**[link](https://github.com/simula/PointDetectCount)**|
-|**2025-05-22**|**MEgoHand: Multimodal Egocentric Hand-Object Interaction Motion Generation**|Unconfirmed|[2505.16602](http://arxiv.org/abs/2505.16602)|null|
-|**2025-05-22**|**ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models**|Unconfirmed|[2505.16517](http://arxiv.org/abs/2505.16517)|null|
-|**2025-05-22**|**Implicit Jailbreak Attacks via Cross-Modal Information Concealment on Vision-Language Models**|Unconfirmed|[2505.16446](http://arxiv.org/abs/2505.16446)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 123 / 131 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 123 / 132 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-124.html">124</a>
 <a href="./page-125.html">125</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-124.html" rel="next">下一页</a>
 </nav>
 

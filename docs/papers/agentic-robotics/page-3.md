@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 385 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-05**|**DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?**|gSogang University<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2612.08887)</small>|[2612.08887](https://arxiv.org/abs/2612.08887)|**[link](https://demoshift.github.io/)**|
+|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Unconfirmed|[2612.08790](https://arxiv.org/abs/2612.08790)|null|
+|**2026-12-05**|**SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies**|The Chinese University of Hong Kong<br>South China University <small>[Source](https://arxiv.org/html/2612.08756)</small>|[2612.08756](https://arxiv.org/abs/2612.08756)|**[link](https://rip4kobe.github.io/SteeringRSI/)**|
+|**2026-12-05**|**Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim**|Unconfirmed|[2612.08678](https://arxiv.org/abs/2612.08678)|null|
+|**2026-12-05**|**Mixed-Initiative Hierarchical Robot Control with Procedural Memory**|University of Michigan<br>Toyota <small>[Source](https://arxiv.org/html/2612.08595)</small>|[2612.08595](https://arxiv.org/abs/2612.08595)|null|
+|**2026-12-04**|**An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation**|Autodesk Research <small>[Source](https://arxiv.org/html/2612.08405)</small>|[2612.08405](https://arxiv.org/abs/2612.08405)|null|
+|**2026-12-04**|**What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents**|The University of Manchester<br>University College London <small>[Source](https://arxiv.org/html/2612.08379)</small>|[2612.08379](https://arxiv.org/abs/2612.08379)|null|
+|**2026-12-04**|**Action-Efficient Planning with Memory-Augmented Latent World Models**|New York University <small>[Source](https://arxiv.org/html/2612.08301)</small>|[2612.08301](https://arxiv.org/abs/2612.08301)|null|
 |**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Unconfirmed|[2612.08233](https://arxiv.org/abs/2612.08233)|null|
 |**2026-12-04**|**EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities**|Unconfirmed|[2612.08218](https://arxiv.org/abs/2612.08218)|**[link](https://github.com/perceptron-ai-inc/egohome_public_release)**|
 |**2026-12-04**|**Cléo: From Robot-Use To Robot-Dev Agents**|Unconfirmed|[2612.07934](https://arxiv.org/abs/2612.07934)|null|
@@ -75,18 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-02**|**Measuring Agentic Physical Reasoning**|UC Berkeley <small>[Source](https://arxiv.org/html/2612.03204)</small>|[2612.03204](https://arxiv.org/abs/2612.03204)|**[link](https://kyunnilee.github.io/blog/2026/apro/)**|
 |**2026-12-02**|**DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation**|ACE Robotics<br>CUHK <small>[Source](https://arxiv.org/html/2612.03165)</small>|[2612.03165](https://arxiv.org/abs/2612.03165)|**[link](https://dexunison.github.io/)**|
 |**2026-12-02**|**InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems**|Unconfirmed|[2612.03110](https://arxiv.org/abs/2612.03110)|null|
-|**2026-12-02**|**Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations**|University of California, Merced<br>Qualcomm Technologies <small>[Source](https://arxiv.org/html/2612.02971)</small>|[2612.02971](https://arxiv.org/abs/2612.02971)|null|
-|**2026-12-02**|**ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems**|CSIRO Technology<br>The University of Adelaide <small>[Source](https://arxiv.org/html/2612.02952)</small>|[2612.02952](https://arxiv.org/abs/2612.02952)|null|
-|**2026-12-02**|**What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment**|Unconfirmed|[2612.02930](https://arxiv.org/abs/2612.02930)|**[link](https://forall-labs.github.io/OpenCaP/)**|
-|**2026-12-01**|**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**|Unconfirmed|[2612.02557](https://arxiv.org/abs/2612.02557)|null|
-|**2026-12-01**|**SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation**|Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2612.02556)</small>|[2612.02556](https://arxiv.org/abs/2612.02556)|null|
-|**2026-12-01**|**GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots**|Cognitive AI Systems Lab<br>MI <small>[Source](https://arxiv.org/html/2612.02290)</small>|[2612.02290](https://arxiv.org/abs/2612.02290)|null|
-|**2026-12-01**|**RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents**|Unconfirmed|[2612.02012](https://arxiv.org/abs/2612.02012)|**[link](https://github.com/FudanCVL/roboescape)**|
-|**2026-12-01**|**ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos**|Cornell University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.01946)</small>|[2612.01946](https://arxiv.org/abs/2612.01946)|**[link](https://perrydoremi.github.io/ARGO/)**|
 
 </div>
 
-<p class="page-summary">共 385 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 393 篇 · 第 3 / 8 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

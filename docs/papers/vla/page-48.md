@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 48 / 55 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 48 / 55 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-14**|**EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment**|Unconfirmed|[2511.11301](http://arxiv.org/abs/2511.11301)|null|
+|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
+|**2025-11-14**|**AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation**|Unconfirmed|[2511.11052](http://arxiv.org/abs/2511.11052)|null|
+|**2025-11-14**|**DEFT-LLM: Disentangled Expert Feature Tuning for Micro-Expression Recognition**|Unconfirmed|[2511.10948](http://arxiv.org/abs/2511.10948)|null|
+|**2025-11-13**|**Towards Blind and Low-Vision Accessibility of Lightweight VLMs and Custom LLM-Evals**|Unconfirmed|[2511.10615](http://arxiv.org/abs/2511.10615)|null|
+|**2025-11-14**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded Transformer**|Unconfirmed|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-official/)**|
+|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
+|**2025-11-13**|**Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis**|Unconfirmed|[2511.10254](http://arxiv.org/abs/2511.10254)|null|
+|**2025-11-13**|**SUGAR: Learning Skeleton Representation with Visual-Motion Knowledge for Action Recognition**|Unconfirmed|[2511.10091](http://arxiv.org/abs/2511.10091)|null|
 |**2025-11-13**|**Phantom Menace: Exploring and Enhancing the Robustness of VLA Models against Physical Sensor Attacks**|Unconfirmed|[2511.10008](http://arxiv.org/abs/2511.10008)|null|
 |**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
 |**2025-11-12**|**MAP-VLA: Memory-Augmented Prompting for Vision-Language-Action Model in Robotic Manipulation**|Unconfirmed|[2511.09516](http://arxiv.org/abs/2511.09516)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-29**|**NanoVLA: Routing Decoupled Vision-Language Understanding for Nano-sized Generalist Robotic Policies**|Unconfirmed|[2510.25122](http://arxiv.org/abs/2510.25122)|null|
 |**2025-10-27**|**A Survey on Efficient Vision-Language-Action Models**|Unconfirmed|[2510.24795](http://arxiv.org/abs/2510.24795)|null|
 |**2025-10-28**|**BLM $_1$ : A Boundless Large Model for Cross-Space, Cross-Task, and Cross-Embodiment Learning**|Unconfirmed|[2510.24161](http://arxiv.org/abs/2510.24161)|null|
-|**2025-11-01**|**RoboOmni: Proactive Robot Manipulation in Omni-modal Context**|Unconfirmed|[2510.23763](http://arxiv.org/abs/2510.23763)|null|
-|**2025-10-27**|**UrbanVLA: A Vision-Language-Action Model for Urban Micromobility**|Unconfirmed|[2510.23576](http://arxiv.org/abs/2510.23576)|null|
-|**2025-10-27**|**Dexbotic: Open-Source Vision-Language-Action Toolbox**|Unconfirmed|[2510.23511](http://arxiv.org/abs/2510.23511)|**[link](https://dexbotic.com/.)**|
-|**2025-10-28**|**Evaluation of Vision-LLMs in Surveillance Video**|Unconfirmed|[2510.23190](http://arxiv.org/abs/2510.23190)|**[link](https://github.com/pascalbenschopTU/VLLM_AnomalyRecognition)**|
-|**2025-10-25**|**ACG: Action Coherence Guidance for Flow-based VLA models**|Unconfirmed|[2510.22201](http://arxiv.org/abs/2510.22201)|**[link](https://github.com/DAVIAN-Robotics/ACG)**|
-|**2025-10-23**|**Butter-Bench: Evaluating LLM Controlled Robots for Practical Intelligence**|Unconfirmed|[2510.21860](http://arxiv.org/abs/2510.21860)|null|
-|**2025-10-21**|**VITA-E: Natural Embodied Interaction with Concurrent Seeing, Hearing, Speaking, and Acting**|Unconfirmed|[2510.21817](http://arxiv.org/abs/2510.21817)|**[link](https://lxysl.github.io/VITA-E/)**|
-|**2025-10-24**|**Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos**|Unconfirmed|[2510.21571](http://arxiv.org/abs/2510.21571)|**[link](https://microsoft.github.io/VITRA/)**|
-|**2025-10-23**|**SutureBot: A Precision Framework & Benchmark For Autonomous End-to-End Suturing**|Unconfirmed|[2510.20965](http://arxiv.org/abs/2510.20965)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 48 / 55 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 48 / 55 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>

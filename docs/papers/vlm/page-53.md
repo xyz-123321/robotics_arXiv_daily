@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 53 / 131 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 53 / 132 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-22**|**Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry**|Unconfirmed|[2604.20983](http://arxiv.org/abs/2604.20983)|null|
+|**2026-04-22**|**PokeVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance**|Unconfirmed|[2604.20834](http://arxiv.org/abs/2604.20834)|null|
+|**2026-04-22**|**OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Model**|Unconfirmed|[2604.20806](http://arxiv.org/abs/2604.20806)|null|
+|**2026-04-22**|**R-CoV: Region-Aware Chain-of-Verification for Alleviating Object Hallucinations in LVLMs**|Unconfirmed|[2604.20696](http://arxiv.org/abs/2604.20696)|**[link](https://github.com/Jiahao000/R-CoV)**|
+|**2026-04-22**|**The Expense of Seeing: Attaining Trustworthy Multimodal Reasoning Within the Monolithic Paradigm**|Unconfirmed|[2604.20665](http://arxiv.org/abs/2604.20665)|null|
+|**2026-04-22**|**Evian: Towards Explainable Visual Instruction-tuning Data Auditing**|Unconfirmed|[2604.20544](http://arxiv.org/abs/2604.20544)|null|
+|**2026-04-22**|**Fast-then-Fine: A Two-Stage Framework with Multi-Granular Representation for Cross-Modal Retrieval in Remote Sensing**|Unconfirmed|[2604.20429](http://arxiv.org/abs/2604.20429)|null|
+|**2026-04-22**|**Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation**|Unconfirmed|[2604.20366](http://arxiv.org/abs/2604.20366)|null|
+|**2026-04-22**|**Object Referring-Guided Scanpath Prediction with Perception-Enhanced Vision-Language Models**|Unconfirmed|[2604.20361](http://arxiv.org/abs/2604.20361)|null|
 |**2026-04-22**|**From Scene to Object: Text-Guided Dual-Gaze Prediction**|Unconfirmed|[2604.20191](http://arxiv.org/abs/2604.20191)|null|
 |**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|Unconfirmed|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
 |**2026-04-21**|**DistortBench: Benchmarking Vision Language Models on Image Distortion Identification**|Unconfirmed|[2604.19966](http://arxiv.org/abs/2604.19966)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-19**|**PBSBench: A Multi-Level Vision-Language Framework and Benchmark for Hematopathology Whole Slide Image Interpretation**|Unconfirmed|[2604.17570](http://arxiv.org/abs/2604.17570)|null|
 |**2026-04-19**|**RS-HyRe-R1: A Hybrid Reward Mechanism to Overcome Perceptual Inertia for Remote Sensing Images Understanding**|Unconfirmed|[2604.17504](http://arxiv.org/abs/2604.17504)|**[link](https://github.com/geox-lab/RS-HyRe-R1)**|
 |**2026-04-19**|**SkillGraph: Self-Evolving Multi-Agent Collaboration with Multimodal Graph Topology**|Unconfirmed|[2604.17503](http://arxiv.org/abs/2604.17503)|**[link](https://github.com/niez233/skillgraph)**|
-|**2026-04-19**|**AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation**|Unconfirmed|[2604.17488](http://arxiv.org/abs/2604.17488)|**[link](https://github.com/rohnson1999/AutoVQA-G)**|
-|**2026-04-19**|**Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories for Grounded Visual Perception**|Unconfirmed|[2604.17475](http://arxiv.org/abs/2604.17475)|null|
-|**2026-04-19**|**Think before Go: Hierarchical Reasoning for Image-goal Navigation**|Unconfirmed|[2604.17407](http://arxiv.org/abs/2604.17407)|null|
-|**2026-04-19**|**When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models**|Unconfirmed|[2604.17375](http://arxiv.org/abs/2604.17375)|null|
-|**2026-04-19**|**GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning**|Unconfirmed|[2604.17241](http://arxiv.org/abs/2604.17241)|null|
-|**2026-04-19**|**Cross-Modal Attention Analysis and Optimization in Vision-Language Models: A Study on Visual Reliability**|Unconfirmed|[2604.17217](http://arxiv.org/abs/2604.17217)|null|
-|**2026-04-19**|**DREAM: Dynamic Retinal Enhancement with Adaptive Multi-modal Fusion for Expert Precision Medical Report Generation**|Unconfirmed|[2604.17209](http://arxiv.org/abs/2604.17209)|null|
-|**2026-04-19**|**RosettaSearch: Multi-Objective Inference-Time Search for Protein Sequence Design**|Unconfirmed|[2604.17175](http://arxiv.org/abs/2604.17175)|null|
-|**2026-04-18**|**Prompt Sensitivity in Vision-Language Grounding: How Small Changes in Wording Affect Object Detection**|Unconfirmed|[2604.17126](http://arxiv.org/abs/2604.17126)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 53 / 131 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 53 / 132 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-54.html">54</a>
 <a href="./page-55.html">55</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-54.html" rel="next">下一页</a>
 </nav>
 

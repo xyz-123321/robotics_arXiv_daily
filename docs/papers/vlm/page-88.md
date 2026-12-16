@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 88 / 132 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-89.html">89</a>
 <a href="./page-90.html">90</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-89.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-04**|**ASTRIDE: A Security Threat Modeling Platform for Agentic-AI Applications**|Unconfirmed|[2512.04785](http://arxiv.org/abs/2512.04785)|null|
+|**2025-12-04**|**MemLoRA: Distilling Expert Adapters for On-Device Memory Systems**|Unconfirmed|[2512.04763](http://arxiv.org/abs/2512.04763)|null|
+|**2025-12-04**|**Measuring the Unspoken: A Disentanglement Model and Benchmark for Psychological Analysis in the Wild**|Unconfirmed|[2512.04728](http://arxiv.org/abs/2512.04728)|null|
+|**2025-12-04**|**Towards Cross-View Point Correspondence in Vision-Language Models**|Unconfirmed|[2512.04686](http://arxiv.org/abs/2512.04686)|**[link](https://github.com/WangYipu2002/CrossPoint)**|
+|**2025-12-04**|**Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation**|Unconfirmed|[2512.04678](http://arxiv.org/abs/2512.04678)|null|
+|**2025-12-04**|**SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding**|Unconfirmed|[2512.04643](http://arxiv.org/abs/2512.04643)|null|
+|**2025-12-04**|**Turbo-Muon: Accelerating Orthogonality-Based Optimization with Pre-Conditioning**|Unconfirmed|[2512.04632](http://arxiv.org/abs/2512.04632)|null|
+|**2025-12-04**|**Neural Decoding of Overt Speech from ECoG Using Vision Transformers and Contrastive Representation Learning**|Unconfirmed|[2512.04618](http://arxiv.org/abs/2512.04618)|null|
+|**2025-12-04**|**Malicious Image Analysis via Vision-Language Segmentation Fusion: Detection, Element, and Location in One-shot**|Unconfirmed|[2512.04599](http://arxiv.org/abs/2512.04599)|null|
 |**2025-12-04**|**When Robots Should Say "I Don't Know": Benchmarking Abstention in Embodied Question Answering**|Unconfirmed|[2512.04597](http://arxiv.org/abs/2512.04597)|null|
 |**2025-12-04**|**SAM3-I: Segment Anything with Instructions**|Unconfirmed|[2512.04585](http://arxiv.org/abs/2512.04585)|**[link](https://github.com/debby-0527/SAM3-I)**|
 |**2025-12-03**|**SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL**|Unconfirmed|[2512.04069](http://arxiv.org/abs/2512.04069)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-02**|**Emergent Bayesian Behaviour and Optimal Cue Combination in LLMs**|Unconfirmed|[2512.02719](http://arxiv.org/abs/2512.02719)|null|
 |**2025-12-02**|**GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding**|Unconfirmed|[2512.02715](http://arxiv.org/abs/2512.02715)|null|
 |**2025-12-02**|**VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm**|Unconfirmed|[2512.02700](http://arxiv.org/abs/2512.02700)|**[link](https://github.com/Casey-bit/VLMPruner)**|
-|**2025-12-02**|**GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization**|Unconfirmed|[2512.02697](http://arxiv.org/abs/2512.02697)|**[link](https://github.com/MiliLab/GeoBridge)**|
-|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|Unconfirmed|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
-|**2025-12-01**|**PAI-Bench: A Comprehensive Benchmark For Physical AI**|Unconfirmed|[2512.01989](http://arxiv.org/abs/2512.01989)|null|
-|**2025-12-01**|**Low-Rank Prehab: Preparing Neural Networks for SVD Compression**|Unconfirmed|[2512.01980](http://arxiv.org/abs/2512.01980)|**[link](https://github.com/niqretnuh/PREHAB-SVD)**|
-|**2025-12-01**|**Chain-of-Ground: Improving GUI Grounding via Iterative Reasoning and Reference Feedback**|Unconfirmed|[2512.01979](http://arxiv.org/abs/2512.01979)|null|
-|**2025-12-01**|**GrndCtrl: Grounding World Models via Self-Supervised Reward Alignment**|Unconfirmed|[2512.01952](http://arxiv.org/abs/2512.01952)|null|
-|**2025-12-01**|**Script: Graph-Structured and Query-Conditioned Semantic Token Pruning for Multimodal Large Language Models**|Unconfirmed|[2512.01949](http://arxiv.org/abs/2512.01949)|**[link](https://01yzzyu.github.io/script.github.io/)**|
-|**2025-12-01**|**Guardian: Detecting Robotic Planning and Execution Errors with Vision-Language Models**|Unconfirmed|[2512.01946](http://arxiv.org/abs/2512.01946)|**[link](https://www.di.ens.fr/willow/research/guardian/)**|
-|**2025-12-01**|**Med-VCD: Mitigating Hallucination for Medical Large Vision Language Models through Visual Contrastive Decoding**|Unconfirmed|[2512.01922](http://arxiv.org/abs/2512.01922)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 88 / 131 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 88 / 132 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-89.html">89</a>
 <a href="./page-90.html">90</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-89.html" rel="next">下一页</a>
 </nav>
 

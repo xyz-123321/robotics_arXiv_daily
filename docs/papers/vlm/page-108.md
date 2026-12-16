@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 108 / 132 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-109.html">109</a>
 <a href="./page-110.html">110</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-109.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-26**|**Ask Me Again Differently: GRAS for Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone**|Unconfirmed|[2508.18989](http://arxiv.org/abs/2508.18989)|null|
+|**2025-08-28**|**Enhancing Document VQA Models via Retrieval-Augmented Generation**|Unconfirmed|[2508.18984](http://arxiv.org/abs/2508.18984)|null|
+|**2025-08-26**|**Toward Robust Medical Fairness: Debiased Dual-Modal Alignment via Text-Guided Attribute-Disentangled Prompt Learning for Vision-Language Models**|Unconfirmed|[2508.18886](http://arxiv.org/abs/2508.18886)|null|
+|**2025-08-26**|**Hidden Tail: Adversarial Image Causing Stealthy Resource Consumption in Vision-Language Models**|Unconfirmed|[2508.18805](http://arxiv.org/abs/2508.18805)|**[link](https://github.com/zhangrui4041/Hidden_Tail)**|
+|**2025-08-26**|**Rethinking Human-Object Interaction Evaluation for both Vision-Language Models and HOI-Specific Methods**|Unconfirmed|[2508.18753](http://arxiv.org/abs/2508.18753)|null|
+|**2025-08-26**|**Knowing or Guessing? Robust Medical Visual Question Answering via Joint Consistency and Contrastive Learning**|Unconfirmed|[2508.18687](http://arxiv.org/abs/2508.18687)|null|
+|**2025-08-26**|**PRISM: Robust VLM Alignment with Principled Reasoning for Integrated Safety in Multimodality**|Unconfirmed|[2508.18649](http://arxiv.org/abs/2508.18649)|**[link](https://github.com/SaFoLab-WISC/PRISM)**|
+|**2025-08-25**|**CLARIFY: A Specialist-Generalist Framework for Accurate and Lightweight Dermatological Visual Question Answering**|Unconfirmed|[2508.18430](http://arxiv.org/abs/2508.18430)|null|
+|**2025-08-25**|**Language-Specific Layer Matters: Efficient Multilingual Enhancement for Large Vision-Language Models**|Unconfirmed|[2508.18381](http://arxiv.org/abs/2508.18381)|null|
 |**2025-08-25**|**SafeBimanual: Diffusion-based Trajectory Optimization for Safe Bimanual Manipulation**|Unconfirmed|[2508.18268](http://arxiv.org/abs/2508.18268)|**[link](https://denghaoyuan123.github.io/SafeBimanip/)**|
 |**2025-08-25**|**MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs**|Unconfirmed|[2508.18264](http://arxiv.org/abs/2508.18264)|**[link](https://project.ironieser.cc/mmtok)**|
 |**2025-08-25**|**SEAM: Semantically Equivalent Across Modalities Benchmark for Vision-Language Models**|Unconfirmed|[2508.18179](http://arxiv.org/abs/2508.18179)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-19**|**Multi-Rationale Explainable Object Recognition via Contrastive Conditional Inference**|Unconfirmed|[2508.14280](http://arxiv.org/abs/2508.14280)|null|
 |**2025-08-19**|**CLIPSym: Delving into Symmetry Detection with CLIP**|Unconfirmed|[2508.14197](http://arxiv.org/abs/2508.14197)|**[link](https://github.com/timyoung2333/CLIPSym)**|
 |**2025-08-19**|**LENS: Learning to Segment Anything with Unified Reinforced Reasoning**|Unconfirmed|[2508.14153](http://arxiv.org/abs/2508.14153)|**[link](https://github.com/hustvl/LENS)**|
-|**2025-08-19**|**Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation**|Unconfirmed|[2508.13998](http://arxiv.org/abs/2508.13998)|null|
-|**2025-08-19**|**Mitigating Cross-Image Information Leakage in LVLMs for Multi-Image Tasks**|Unconfirmed|[2508.13744](http://arxiv.org/abs/2508.13744)|**[link](https://github.com/yejipark-m/FOCUS)**|
-|**2025-08-19**|**Enhancing Targeted Adversarial Attacks on Large Vision-Language Models through Intermediate Projector Guidance**|Unconfirmed|[2508.13739](http://arxiv.org/abs/2508.13739)|null|
-|**2025-08-19**|**Hierarchical Vision-Language Retrieval of Educational Metaverse Content in Agriculture**|Unconfirmed|[2508.13713](http://arxiv.org/abs/2508.13713)|**[link](https://github.com/aliabdari/Agricultural_Metaverse_Retrieval)**|
-|**2025-08-19**|**ViExam: Are Vision Language Models Better than Humans on Vietnamese Multimodal Exam Questions?**|Unconfirmed|[2508.13680](http://arxiv.org/abs/2508.13680)|null|
-|**2025-08-19**|**Breaking the SFT Plateau: Multimodal Structured Reinforcement Learning for Chart-to-Code Generation**|Unconfirmed|[2508.13587](http://arxiv.org/abs/2508.13587)|null|
-|**2025-08-21**|**DictAS: A Framework for Class-Generalizable Few-Shot Anomaly Segmentation via Dictionary Lookup**|Unconfirmed|[2508.13560](http://arxiv.org/abs/2508.13560)|**[link](https://github.com/xiaozhen228/DictAS)**|
-|**2025-08-19**|**Evaluating Open-Source Vision Language Models for Facial Emotion Recognition against Traditional Deep Learning Models**|Unconfirmed|[2508.13524](http://arxiv.org/abs/2508.13524)|null|
-|**2025-08-19**|**STER-VLM: Spatio-Temporal With Enhanced Reference Vision-Language Models**|Unconfirmed|[2508.13470](http://arxiv.org/abs/2508.13470)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 108 / 131 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 108 / 132 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-109.html">109</a>
 <a href="./page-110.html">110</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-109.html" rel="next">下一页</a>
 </nav>
 

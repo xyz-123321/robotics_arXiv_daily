@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 86 / 132 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-87.html">87</a>
 <a href="./page-88.html">88</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-87.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-12**|**Surveillance Video-Based Traffic Accident Detection Using Transformer Architecture**|Unconfirmed|[2512.11350](http://arxiv.org/abs/2512.11350)|null|
+|**2025-12-12**|**Benchmarking the Generality of Vision-Language-Action Models**|Unconfirmed|[2512.11315](http://arxiv.org/abs/2512.11315)|null|
+|**2025-12-12**|**Towards Logic-Aware Manipulation: A Knowledge Primitive for VLM-Based Assistants in Smart Manufacturing**|Unconfirmed|[2512.11275](http://arxiv.org/abs/2512.11275)|null|
+|**2025-12-12**|**Seeing to Act, Prompting to Specify: A Bayesian Factorization of Vision Language Action Policy**|Unconfirmed|[2512.11218](http://arxiv.org/abs/2512.11218)|null|
+|**2025-12-11**|**Image Tiling for High-Resolution Reasoning: Balancing Local Detail with Global Context**|Unconfirmed|[2512.11167](http://arxiv.org/abs/2512.11167)|null|
+|**2025-12-11**|**Limits and Gains of Test-Time Scaling in Vision-Language Reasoning**|Unconfirmed|[2512.11109](http://arxiv.org/abs/2512.11109)|null|
+|**2025-12-11**|**Vision-Language Models for Infrared Industrial Sensing in Additive Manufacturing Scene Description**|Unconfirmed|[2512.11098](http://arxiv.org/abs/2512.11098)|null|
+|**2025-12-11**|**VDAWorld: World Modelling via VLM-Directed Abstraction and Simulation**|Unconfirmed|[2512.11061](http://arxiv.org/abs/2512.11061)|**[link](https://felixomahony.github.io/vdaworld/)**|
+|**2025-12-11**|**Synthetic Vasculature and Pathology Enhance Vision-Language Model Reasoning**|Unconfirmed|[2512.11060](http://arxiv.org/abs/2512.11060)|null|
 |**2025-12-11**|**VL-JEPA: Joint Embedding Predictive Architecture for Vision-language**|Unconfirmed|[2512.10942](http://arxiv.org/abs/2512.10942)|null|
 |**2025-12-11**|**BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models**|Unconfirmed|[2512.10932](http://arxiv.org/abs/2512.10932)|null|
 |**2025-12-11**|**DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance**|Unconfirmed|[2512.10894](http://arxiv.org/abs/2512.10894)|**[link](https://intchous.github.io/DuetSVG-site)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-09**|**Semantic-Metric Bayesian Risk Fields: Learning Robot Safety from Human Videos with a VLM Prior**|Unconfirmed|[2512.08233](http://arxiv.org/abs/2512.08233)|null|
 |**2025-12-09**|**MM-CoT:A Benchmark for Probing Visual Chain-of-Thought Reasoning in Multimodal Models**|Unconfirmed|[2512.08228](http://arxiv.org/abs/2512.08228)|null|
 |**2025-12-09**|**Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-and-Language Navigation**|Unconfirmed|[2512.08186](http://arxiv.org/abs/2512.08186)|null|
-|**2025-12-08**|**FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models**|Unconfirmed|[2512.08016](http://arxiv.org/abs/2512.08016)|null|
-|**2025-12-08**|**Relational Visual Similarity**|Unconfirmed|[2512.07833](http://arxiv.org/abs/2512.07833)|**[link](https://thaoshibe.github.io/relsim)**|
-|**2025-12-08**|**Toward More Reliable Artificial Intelligence: Reducing Hallucinations in Vision-Language Models**|Unconfirmed|[2512.07564](http://arxiv.org/abs/2512.07564)|**[link](https://github.com/kassoumsanogo1/self-correcting-vlm-re-Attention.git)**|
-|**2025-12-08**|**From Show Programmes to Data: Designing a Workflow to Make Performing Arts Ephemera Accessible Through Language Models**|Unconfirmed|[2512.07452](http://arxiv.org/abs/2512.07452)|null|
-|**2025-12-08**|**Structure-Aware Feature Rectification with Region Adjacency Graphs for Training-Free Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2512.07360](http://arxiv.org/abs/2512.07360)|null|
-|**2025-12-08**|**Venus: An Efficient Edge Memory-and-Retrieval System for VLM-based Online Video Understanding**|Unconfirmed|[2512.07344](http://arxiv.org/abs/2512.07344)|null|
-|**2025-12-08**|**Towards Accurate UAV Image Perception: Guiding Vision-Language Models with Stronger Task Prompts**|Unconfirmed|[2512.07302](http://arxiv.org/abs/2512.07302)|**[link](https://github.com/lostwolves/AerialVP)**|
-|**2025-12-08**|**Geo3DVQA: Evaluating Vision-Language Models for 3D Geospatial Reasoning from Aerial Imagery**|Unconfirmed|[2512.07276](http://arxiv.org/abs/2512.07276)|**[link](https://github.com/mm1129/Geo3DVQA)**|
-|**2025-12-08**|**RVLF: A Reinforcing Vision-Language Framework for Gloss-Free Sign Language Translation**|Unconfirmed|[2512.07273](http://arxiv.org/abs/2512.07273)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 86 / 131 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 86 / 132 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-87.html">87</a>
 <a href="./page-88.html">88</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-87.html" rel="next">下一页</a>
 </nav>
 

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 18 / 55 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 18 / 55 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-09**|**Splat2Act: From Captured Scenes to Personalized VLA Manipulation**|Unconfirmed|[2610.13945](http://arxiv.org/abs/2610.13945)|**[link](https://splat2act.github.io)**|
+|**2026-10-09**|**Noise Space Learning for VLA Adaptation**|Unconfirmed|[2610.13943](http://arxiv.org/abs/2610.13943)|null|
+|**2026-10-09**|**JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation**|Unconfirmed|[2610.13628](http://arxiv.org/abs/2610.13628)|**[link](https://faithogunwoye.github.io/JitterVLA/)**|
+|**2026-10-09**|**RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation**|Unconfirmed|[2610.13578](http://arxiv.org/abs/2610.13578)|null|
+|**2026-10-09**|**Dual-Stream Memory for Vision-Language-Action Policies**|Unconfirmed|[2610.13262](http://arxiv.org/abs/2610.13262)|null|
+|**2026-10-09**|**Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models**|Unconfirmed|[2610.13212](http://arxiv.org/abs/2610.13212)|null|
+|**2026-10-09**|**Forward Dynamics Models**|Unconfirmed|[2610.13117](http://arxiv.org/abs/2610.13117)|**[link](https://logosroboticsgroup.github.io/FDM/)**|
+|**2026-10-09**|**Evo-World: A Lightweight Vision-Language-Action Model with Future Motion Prediction via Optical-Flow Supervision**|Unconfirmed|[2610.12936](http://arxiv.org/abs/2610.12936)|null|
+|**2026-10-09**|**OGPO: Offline Goal-conditioned Policy Optimization for Recoverable Vision-Language-Action Models**|Unconfirmed|[2610.12914](http://arxiv.org/abs/2610.12914)|null|
 |**2026-10-09**|**Evidence-Guided Counterfactual Learning for Long-Tailed Robotic Policies**|Unconfirmed|[2610.12861](http://arxiv.org/abs/2610.12861)|**[link](https://krlozhilderman287-creator.github.io/EVIDENCE-GUIDED-COUNTERFACTUAL-LEARNING-FOR-LONG-TAILED-ROBOTIC-POLICIES/)**|
 |**2026-10-09**|**VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding**|Unconfirmed|[2610.12832](http://arxiv.org/abs/2610.12832)|**[link](https://general-robo.github.io/EASG/)**|
 |**2026-10-08**|**Gamma: Grounded Multi-Agent Memory with Mechanical Audit for Memory-Intensive Manipulation**|Unconfirmed|[2610.12793](http://arxiv.org/abs/2610.12793)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-06**|**WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses**|Unconfirmed|[2610.08526](http://arxiv.org/abs/2610.08526)|null|
 |**2026-10-06**|**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**|Unconfirmed|[2610.08444](http://arxiv.org/abs/2610.08444)|null|
 |**2026-10-06**|**MIM-VLA: Learning Physical Interaction Representations from Gripper Motor Feedback**|Unconfirmed|[2610.08425](http://arxiv.org/abs/2610.08425)|null|
-|**2026-10-06**|**VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation**|Unconfirmed|[2610.08220](http://arxiv.org/abs/2610.08220)|null|
-|**2026-10-06**|**ViDAL: A Visual Dynamics-Grounded Action Latent Space for Vision-Language-Action Models**|Unconfirmed|[2610.08150](http://arxiv.org/abs/2610.08150)|null|
-|**2026-10-06**|**VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models**|Unconfirmed|[2610.08133](http://arxiv.org/abs/2610.08133)|**[link](https://github.com/du-owen/VLA-ACL)**|
-|**2026-10-06**|**Adapting Vision-Language-Action Models to Unknown Visual Disruptions During Execution**|Unconfirmed|[2610.07946](http://arxiv.org/abs/2610.07946)|null|
-|**2026-10-06**|**StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models**|Unconfirmed|[2610.07756](http://arxiv.org/abs/2610.07756)|**[link](https://dicomsky.github.io/projects/stairvla)**|
-|**2026-10-06**|**ESP: Energy-Score Policy for One-Step Multimodal Action Generation**|Unconfirmed|[2610.07696](http://arxiv.org/abs/2610.07696)|null|
-|**2026-10-06**|**SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining**|Unconfirmed|[2610.07652](http://arxiv.org/abs/2610.07652)|null|
-|**2026-10-06**|**BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation**|Unconfirmed|[2610.07594](http://arxiv.org/abs/2610.07594)|**[link](https://github.com/swirl-uk/BiGym2)**|
-|**2026-10-06**|**Seeing the Invisible: Physics-Guided Visual Prompting for Temperature- and Radiation-Aware VLA Navigation**|Unconfirmed|[2610.07558](http://arxiv.org/abs/2610.07558)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 18 / 55 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 18 / 55 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

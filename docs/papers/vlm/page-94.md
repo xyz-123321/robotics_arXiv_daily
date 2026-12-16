@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 94 / 132 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-95.html">95</a>
 <a href="./page-96.html">96</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-95.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-09**|**Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation**|Unconfirmed|[2511.06240](http://arxiv.org/abs/2511.06240)|null|
+|**2025-11-09**|**MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition**|Unconfirmed|[2511.06225](http://arxiv.org/abs/2511.06225)|null|
+|**2025-11-09**|**Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models**|Unconfirmed|[2511.06201](http://arxiv.org/abs/2511.06201)|null|
+|**2025-11-07**|**Visual Spatial Tuning**|Unconfirmed|[2511.05491](http://arxiv.org/abs/2511.05491)|null|
+|**2025-11-07**|**Turning Adversaries into Allies: Reversing Typographic Attacks for Multimodal E-Commerce Product Retrieval**|Unconfirmed|[2511.05325](http://arxiv.org/abs/2511.05325)|null|
+|**2025-11-07**|**Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings**|Unconfirmed|[2511.05017](http://arxiv.org/abs/2511.05017)|null|
+|**2025-11-07**|**iFlyBot-VLM Technical Report**|Unconfirmed|[2511.04976](http://arxiv.org/abs/2511.04976)|null|
+|**2025-11-07**|**A benchmark multimodal oro-dental dataset for large vision-language models**|Unconfirmed|[2511.04948](http://arxiv.org/abs/2511.04948)|null|
+|**2025-11-06**|**Conformalized Non-uniform Sampling Strategies for Accelerated Sampling-based Motion Planning**|Unconfirmed|[2511.04835](http://arxiv.org/abs/2511.04835)|null|
 |**2025-11-06**|**IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs**|Unconfirmed|[2511.04727](http://arxiv.org/abs/2511.04727)|null|
 |**2025-11-05**|**SWAP: Towards Copyright Auditing of Soft Prompts via Sequential Watermarking**|Unconfirmed|[2511.04711](http://arxiv.org/abs/2511.04711)|null|
 |**2025-11-06**|**SAFe-Copilot: Unified Shared Autonomy Framework**|Unconfirmed|[2511.04664](http://arxiv.org/abs/2511.04664)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|Unconfirmed|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
 |**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|Unconfirmed|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
 |**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|Unconfirmed|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
-|**2025-10-31**|**ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models**|Unconfirmed|[2510.27256](http://arxiv.org/abs/2510.27256)|null|
-|**2025-11-03**|**Enhancing Spatio-Temporal Zero-shot Action Recognition with Language-driven Description Attributes**|Unconfirmed|[2510.27255](http://arxiv.org/abs/2510.27255)|null|
-|**2025-10-31**|**Generating Accurate and Detailed Captions for High-Resolution Images**|Unconfirmed|[2510.27164](http://arxiv.org/abs/2510.27164)|null|
-|**2025-10-30**|**MoME: Mixture of Visual Language Medical Experts for Medical Imaging Segmentation**|Unconfirmed|[2510.26996](http://arxiv.org/abs/2510.26996)|null|
-|**2025-10-30**|**MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models**|Unconfirmed|[2510.26937](http://arxiv.org/abs/2510.26937)|**[link](https://github.com/MM-OPERA-Bench/MM-OPERA)**|
-|**2025-10-30**|**NaviTrace: Evaluating Embodied Navigation of Vision-Language Models**|Unconfirmed|[2510.26909](http://arxiv.org/abs/2510.26909)|null|
-|**2025-10-30**|**Cognition Envelopes for Bounded AI Reasoning in Autonomous UAS Operations**|Unconfirmed|[2510.26905](http://arxiv.org/abs/2510.26905)|null|
-|**2025-10-30**|**Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench**|Unconfirmed|[2510.26865](http://arxiv.org/abs/2510.26865)|**[link](https://flageval-baai.github.io/MeasureBenchPage/)**|
-|**2025-11-03**|**ChartAB: A Benchmark for Chart Grounding & Dense Alignment**|Unconfirmed|[2510.26781](http://arxiv.org/abs/2510.26781)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 94 / 131 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 94 / 132 页 · 显示 4651–4700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-93.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-95.html">95</a>
 <a href="./page-96.html">96</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-95.html" rel="next">下一页</a>
 </nav>
 

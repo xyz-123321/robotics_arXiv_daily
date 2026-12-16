@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 38 / 55 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 38 / 55 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-02**|**Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior**|Unconfirmed|[2604.01570](http://arxiv.org/abs/2604.01570)|null|
+|**2026-04-01**|**AffordTissue: Dense Affordance Prediction for Tool-Action Specific Tissue Interaction**|Unconfirmed|[2604.01371](http://arxiv.org/abs/2604.01371)|null|
+|**2026-03-31**|**DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA**|Unconfirmed|[2603.29844](http://arxiv.org/abs/2603.29844)|**[link](https://xpeng-robotics.github.io/dial)**|
+|**2026-03-30**|**FocusVLA: Focused Visual Utilization for Vision-Language-Action Models**|Unconfirmed|[2603.28740](http://arxiv.org/abs/2603.28740)|null|
+|**2026-03-30**|**StreamingVLA: Streaming Vision-Language-Action Model with Action Flow Matching and Adaptive Early Observation**|Unconfirmed|[2603.28565](http://arxiv.org/abs/2603.28565)|null|
+|**2026-03-30**|**ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation**|Unconfirmed|[2603.28545](http://arxiv.org/abs/2603.28545)|null|
+|**2026-03-30**|**LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models**|Unconfirmed|[2603.28301](http://arxiv.org/abs/2603.28301)|**[link](https://github.com/cau-hai-lab/LIBERO-Para)**|
+|**2026-03-30**|**CARLA-Air: Fly Drones Inside a CARLA World -- A Unified Infrastructure for Air-Ground Embodied Intelligence**|Unconfirmed|[2603.28032](http://arxiv.org/abs/2603.28032)|**[link](https://github.com/louiszengCN/CarlaAir)**|
+|**2026-03-30**|**Learning Multi-View Spatial Reasoning from Cross-View Relations**|Unconfirmed|[2603.27967](http://arxiv.org/abs/2603.27967)|null|
 |**2026-03-29**|**ProgressVLA: Progress-Guided Diffusion Policy for Vision-Language Robotic Manipulation**|Unconfirmed|[2603.27670](http://arxiv.org/abs/2603.27670)|null|
 |**2026-03-27**|**VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation**|Unconfirmed|[2603.26666](http://arxiv.org/abs/2603.26666)|null|
 |**2026-03-27**|**DiffusionAnything: End-to-End In-context Diffusion Learning for Unified Navigation and Pre-Grasp Motion**|Unconfirmed|[2603.26322](http://arxiv.org/abs/2603.26322)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-19**|**Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models**|Unconfirmed|[2603.19233](http://arxiv.org/abs/2603.19233)|**[link](https://github.com/CWRU-AISM/action-atlas)**|
 |**2026-03-19**|**FASTER: Rethinking Real-Time Flow VLAs**|Unconfirmed|[2603.19199](http://arxiv.org/abs/2603.19199)|**[link](https://innovator-zero.github.io/FASTER)**|
 |**2026-03-19**|**Sparse Autoencoders Reveal Interpretable and Steerable Features in VLA Models**|Unconfirmed|[2603.19183](http://arxiv.org/abs/2603.19183)|null|
-|**2026-03-19**|**From Inference Efficiency to Embodied Efficiency: Revisiting Efficiency Metrics for Vision-Language-Action Models**|Unconfirmed|[2603.19131](http://arxiv.org/abs/2603.19131)|null|
-|**2026-03-19**|**MultihopSpatial: Multi-hop Compositional Spatial Reasoning Benchmark for Vision-Language Model**|Unconfirmed|[2603.18892](http://arxiv.org/abs/2603.18892)|**[link](https://youngwanlee.github.io/multihopspatial)**|
-|**2026-03-19**|**Scaling Sim-to-Real Reinforcement Learning for Robot VLAs with Generative 3D Worlds**|Unconfirmed|[2603.18532](http://arxiv.org/abs/2603.18532)|**[link](https://horizonrobotics.github.io/gail/scale-vla-rl)**|
-|**2026-03-20**|**AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models**|Unconfirmed|[2603.18464](http://arxiv.org/abs/2603.18464)|**[link](https://github.com/distanceLu/AcceRL)**|
-|**2026-03-18**|**Shifting Uncertainty to Critical Moments: Towards Reliable Uncertainty Quantification for VLA Model**|Unconfirmed|[2603.18342](http://arxiv.org/abs/2603.18342)|null|
-|**2026-03-18**|**Action Draft and Verify: A Self-Verifying Framework for Vision-Language-Action Model**|Unconfirmed|[2603.18091](http://arxiv.org/abs/2603.18091)|**[link](https://github.com/RUCKBReasoning/TokenPB)**|
-|**2026-03-18**|**ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2603.17850](http://arxiv.org/abs/2603.17850)|null|
-|**2026-03-18**|**Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control**|Unconfirmed|[2603.17834](http://arxiv.org/abs/2603.17834)|null|
-|**2026-03-18**|**HeiSD: Hybrid Speculative Decoding for Embodied Vision-Language-Action Models with Kinematic Awareness**|Unconfirmed|[2603.17573](http://arxiv.org/abs/2603.17573)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 38 / 55 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 38 / 55 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-09**|**GeoScope: Training-Free Program Execution beyond the Counting Horizon for Ultra-High-Resolution Remote Sensing Question Answering**|Anhui University<br>Xiangtan University <small>[Source](https://arxiv.org/html/2611.12699)</small>|[2611.12699](http://arxiv.org/abs/2611.12699)|**[link](https://avalon-s.github.io/GeoScope/)**|
+|**2026-11-09**|**Evaluating Cross-Signal Coherence in Mammography Vision-Language Models**|Yonsei University<br>Emory University <small>[Source](https://arxiv.org/html/2611.12574)</small>|[2611.12574](http://arxiv.org/abs/2611.12574)|null|
+|**2026-11-09**|**GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery**|Dalhousie University<br>NS <small>[Source](https://arxiv.org/html/2611.12564)</small>|[2611.12564](http://arxiv.org/abs/2611.12564)|null|
+|**2026-11-09**|**EditJudge-Bench: Auditing VLM Image-Edit Judges with Synthetic Ground Truth**|Technical University of Denmark<br>Pioneer Centre for AI <small>[Source](https://arxiv.org/html/2611.12524)</small>|[2611.12524](http://arxiv.org/abs/2611.12524)|**[link](https://jenspars.github.io/EditJudge-Bench/)**|
+|**2026-11-09**|**TMT: Adapting CLIP to Infrared Imagery via Text-Derived Modality Knowledge Transfer**|College of Electronic Science and Technology<br>National University of Defense Technology <small>[Source](https://arxiv.org/html/2611.12345)</small>|[2611.12345](http://arxiv.org/abs/2611.12345)|null|
+|**2026-11-09**|**Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition**|Unconfirmed|[2611.12187](http://arxiv.org/abs/2611.12187)|null|
+|**2026-11-09**|**Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models**|Technical University of Munich<br>BC <small>[Source](https://arxiv.org/html/2611.12085)</small>|[2611.12085](http://arxiv.org/abs/2611.12085)|null|
+|**2026-11-09**|**ExCritique: An Interactive Visual Interface to Evaluate AI-Generated Explanations at Scale**|University of Iowa <small>[Source](https://arxiv.org/html/2611.11932)</small>|[2611.11932](http://arxiv.org/abs/2611.11932)|null|
+|**2026-11-09**|**Where Does Proposal Selection Fail? Diagnosing Frozen Vision-Language Queries over Detector Proposals**|Auckland University of Technology<br>Guilin University of Electronic Technology <small>[Source](https://arxiv.org/html/2611.11873)</small>|[2611.11873](http://arxiv.org/abs/2611.11873)|null|
 |**2026-11-09**|**Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2611.11854)</small>|[2611.11854](http://arxiv.org/abs/2611.11854)|null|
 |**2026-11-09**|**Answer or Defer? Testing VLMs' Stated Confidence on Brain MRI**|Georgia Institute of Technology<br>Georgia State University <small>[Source](https://arxiv.org/html/2611.11833)</small>|[2611.11833](http://arxiv.org/abs/2611.11833)|**[link](https://github.com/amir-sbg/VLM-Answer-or-Defer)**|
 |**2026-11-09**|**When to Trust Adaptation: Contextual Fusion for Transferable Vision-Language Prompting**|College of Computer Science<br>Nankai University <small>[Source](https://arxiv.org/html/2611.11824)</small>|[2611.11824](http://arxiv.org/abs/2611.11824)|**[link](https://github.com/zhenyuanchenai/CAF)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.06993)</small>|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
 |**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.06854)</small>|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
 |**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|The Hong Kong University of Science and Technology<br>Tencent <small>[Source](https://arxiv.org/html/2611.06748)</small>|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
-|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
-|**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|Alibaba Group <small>[Source](https://arxiv.org/html/2611.06433)</small>|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
-|**2026-11-04**|**Beyond Scene Shortcuts: Action-Centric Video-Text Alignment for Fine-Grained Action Understanding**|Unconfirmed|[2611.06302](http://arxiv.org/abs/2611.06302)|null|
-|**2026-11-04**|**MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection**|AITech Lab<br>of Technology <small>[Source](https://arxiv.org/html/2611.06282)</small>|[2611.06282](http://arxiv.org/abs/2611.06282)|null|
-|**2026-11-04**|**A Systematic Benchmark for Evaluating Multimodal Personalized Reasoning of Vision-Language Models**|University of Seoul<br>Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.06259)</small>|[2611.06259](http://arxiv.org/abs/2611.06259)|**[link](https://github.com/kkdh15/MPRBench)**|
-|**2026-11-04**|**UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence**|Juhaokan Technology Co <small>[Source](https://arxiv.org/html/2611.06075)</small>|[2611.06075](http://arxiv.org/abs/2611.06075)|null|
-|**2026-11-04**|**RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.06047)</small>|[2611.06047](http://arxiv.org/abs/2611.06047)|null|
-|**2026-11-04**|**USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling**|Unconfirmed|[2611.06040](http://arxiv.org/abs/2611.06040)|**[link](https://github.com/SKY-Zhu-91/USI-Brain)**|
-|**2026-11-04**|**FedIA: Instance-Aware Cross-Modal Representations for Federated Prompt Learning**|Xi&#x27;an Jiaotong University<br>Air Force Engineering University <small>[Source](https://arxiv.org/html/2611.05994)</small>|[2611.05994](http://arxiv.org/abs/2611.05994)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 10 / 131 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-11.html">11</a>
 <a href="./page-12.html">12</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-11.html" rel="next">下一页</a>
 </nav>
 

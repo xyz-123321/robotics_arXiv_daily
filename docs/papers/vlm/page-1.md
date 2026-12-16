@@ -11,18 +11,18 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 1 / 131 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 
@@ -30,6 +30,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-15**|**Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering**|Boston University<br>Google <small>[Source](https://arxiv.org/html/2612.23627)</small>|[2612.23627](https://arxiv.org/abs/2612.23627)|null|
+|**2026-12-14**|**Semi-Privileged Critics for Real-World RL**|Unconfirmed|[2612.23433](https://arxiv.org/abs/2612.23433)|null|
+|**2026-12-14**|**Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping**|Unconfirmed|[2612.23233](https://arxiv.org/abs/2612.23233)|null|
+|**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2612.22942)</small>|[2612.22942](https://arxiv.org/abs/2612.22942)|**[link](https://cvlab-kaist.github.io/TAM)**|
+|**2026-12-14**|**Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment**|Unconfirmed|[2612.22941](https://arxiv.org/abs/2612.22941)|**[link](https://github.com/manyuan97/spar)**|
+|**2026-12-14**|**Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents**|The Hong Kong University of Science and Technology (Guangzhou)<br>IDEA Research <small>[Source](https://arxiv.org/html/2612.22791)</small>|[2612.22791](https://arxiv.org/abs/2612.22791)|**[link](https://github.com/DataArcTech/Bayesian-RUA)**|
+|**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Unconfirmed|[2612.22655](https://arxiv.org/abs/2612.22655)|null|
+|**2026-12-14**|**Collective Robot Learning through Shared Motor Experience**|University College London<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.22644)</small>|[2612.22644](https://arxiv.org/abs/2612.22644)|null|
+|**2026-12-14**|**SemBridge: Shared Semantic Mapping for Navigation across Heterogeneous Robots**|Unconfirmed|[2612.22314](https://arxiv.org/abs/2612.22314)|null|
 |**2026-12-14**|**FunFrame: Function-Centric Role Frames for Embodied Interaction**|ACCESS – AI Chip Center for Emerging Smart Systems<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.21997)</small>|[2612.21997](https://arxiv.org/abs/2612.21997)|null|
 |**2026-12-14**|**Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents**|Shanghai Jiao Tong University<br>Nanjing University <small>[Source](https://arxiv.org/html/2612.21840)</small>|[2612.21840](https://arxiv.org/abs/2612.21840)|null|
 |**2026-12-14**|**ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models**|University of Technology Sydney <small>[Source](https://arxiv.org/html/2612.21677)</small>|[2612.21677](https://arxiv.org/abs/2612.21677)|null|
@@ -71,26 +80,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
 |**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Unconfirmed|[2612.15277](https://arxiv.org/abs/2612.15277)|null|
 |**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
-|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Technical University of Munich<br>University of Virginia <small>[Source](https://arxiv.org/html/2612.15179)</small>|[2612.15179](https://arxiv.org/abs/2612.15179)|**[link](https://agentreconarena.github.io/)**|
-|**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.15093)</small>|[2612.15093](https://arxiv.org/abs/2612.15093)|**[link](https://robolive-latent2target.github.io)**|
-|**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|FusionBrain Lab<br>NUS <small>[Source](https://arxiv.org/html/2612.14847)</small>|[2612.14847](https://arxiv.org/abs/2612.14847)|**[link](https://github.com/emb-ai/FairACT)**|
-|**2026-12-09**|**FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation**|AstroUp Lab<br>Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2612.14717)</small>|[2612.14717](https://arxiv.org/abs/2612.14717)|null|
-|**2026-12-09**|**RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs**|Seoul National University<br>University of Massachusetts Amherst <small>[Source](https://arxiv.org/html/2612.14646)</small>|[2612.14646](https://arxiv.org/abs/2612.14646)|null|
-|**2026-12-09**|**Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction**|University of Pittsburgh<br>PA <small>[Source](https://arxiv.org/html/2612.14553)</small>|[2612.14553](https://arxiv.org/abs/2612.14553)|null|
-|**2026-12-09**|**EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models**|Unconfirmed|[2612.14455](https://arxiv.org/abs/2612.14455)|null|
-|**2026-12-09**|**When and What to Query in Robot Task Planning under Partial Observability**|Sogang University<br>Vertical Labs <small>[Source](https://arxiv.org/html/2612.14322)</small>|[2612.14322](https://arxiv.org/abs/2612.14322)|null|
-|**2026-12-09**|**FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models**|Carnegie Mellon University<br>Amazon <small>[Source](https://arxiv.org/html/2612.14271)</small>|[2612.14271](https://arxiv.org/abs/2612.14271)|**[link](https://freeground.github.io)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 1 / 131 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 

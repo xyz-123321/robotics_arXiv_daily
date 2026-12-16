@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 54 / 132 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-55.html">55</a>
 <a href="./page-56.html">56</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-55.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-19**|**AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation**|Unconfirmed|[2604.17488](http://arxiv.org/abs/2604.17488)|**[link](https://github.com/rohnson1999/AutoVQA-G)**|
+|**2026-04-19**|**Waking Up Blind: Cold-Start Optimization of Supervision-Free Agentic Trajectories for Grounded Visual Perception**|Unconfirmed|[2604.17475](http://arxiv.org/abs/2604.17475)|null|
+|**2026-04-19**|**Think before Go: Hierarchical Reasoning for Image-goal Navigation**|Unconfirmed|[2604.17407](http://arxiv.org/abs/2604.17407)|null|
+|**2026-04-19**|**When Text Hijacks Vision: Benchmarking and Mitigating Text Overlay-Induced Hallucination in Vision Language Models**|Unconfirmed|[2604.17375](http://arxiv.org/abs/2604.17375)|null|
+|**2026-04-19**|**GaLa: Hypergraph-Guided Visual Language Models for Procedural Planning**|Unconfirmed|[2604.17241](http://arxiv.org/abs/2604.17241)|null|
+|**2026-04-19**|**Cross-Modal Attention Analysis and Optimization in Vision-Language Models: A Study on Visual Reliability**|Unconfirmed|[2604.17217](http://arxiv.org/abs/2604.17217)|null|
+|**2026-04-19**|**DREAM: Dynamic Retinal Enhancement with Adaptive Multi-modal Fusion for Expert Precision Medical Report Generation**|Unconfirmed|[2604.17209](http://arxiv.org/abs/2604.17209)|null|
+|**2026-04-19**|**RosettaSearch: Multi-Objective Inference-Time Search for Protein Sequence Design**|Unconfirmed|[2604.17175](http://arxiv.org/abs/2604.17175)|null|
+|**2026-04-18**|**Prompt Sensitivity in Vision-Language Grounding: How Small Changes in Wording Affect Object Detection**|Unconfirmed|[2604.17126](http://arxiv.org/abs/2604.17126)|null|
 |**2026-04-18**|**SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models**|Unconfirmed|[2604.17041](http://arxiv.org/abs/2604.17041)|**[link](https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint)**|
 |**2026-04-18**|**DOSE: Data Selection for Multi-Modal LLMs via Off-the-Shelf Models**|Unconfirmed|[2604.16979](http://arxiv.org/abs/2604.16979)|null|
 |**2026-04-18**|**Freshness-Aware Prioritized Experience Replay for LLM/VLM Reinforcement Learning**|Unconfirmed|[2604.16918](http://arxiv.org/abs/2604.16918)|**[link](https://github.com/Vision-CAIR/Freshness-Aware-PER)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-16**|**Rethinking Patient Education as Multi-turn Multi-modal Interaction**|Unconfirmed|[2604.14656](http://arxiv.org/abs/2604.14656)|null|
 |**2026-04-16**|**Targeted Exploration via Unified Entropy Control for Reinforcement Learning**|Unconfirmed|[2604.14646](http://arxiv.org/abs/2604.14646)|**[link](https://github.com/597358816/UEC-RL)**|
 |**2026-04-16**|**Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2604.14629](http://arxiv.org/abs/2604.14629)|null|
-|**2026-04-16**|**H2VLR: Heterogeneous Hypergraph Vision-Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2604.14507](http://arxiv.org/abs/2604.14507)|null|
-|**2026-04-15**|**Scouting By Reward: VLM-TO-IRL-Driven Player Selection For Esports**|Unconfirmed|[2604.14474](http://arxiv.org/abs/2604.14474)|null|
-|**2026-04-15**|**SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing**|Unconfirmed|[2604.14399](http://arxiv.org/abs/2604.14399)|**[link](https://github.com/wuaodi/SpaceMind)**|
-|**2026-04-15**|**Seeing Through Experts Eyes A Foundational Vision Language Model Trained on Radiologists Gaze and Reasoning**|Unconfirmed|[2604.14316](http://arxiv.org/abs/2604.14316)|null|
-|**2026-04-16**|**One Token per Highly Selective Frame: Towards Extreme Compression for Long Video Understanding**|Unconfirmed|[2604.14149](http://arxiv.org/abs/2604.14149)|null|
-|**2026-04-15**|**HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System**|Unconfirmed|[2604.14125](http://arxiv.org/abs/2604.14125)|**[link](https://tianshuoy.github.io/HiVLA-page/)**|
-|**2026-04-15**|**Training-Free Semantic Multi-Object Tracking with Vision-Language Models**|Unconfirmed|[2604.14074](http://arxiv.org/abs/2604.14074)|null|
-|**2026-04-15**|**Reward Design for Physical Reasoning in Vision-Language Models**|Unconfirmed|[2604.13993](http://arxiv.org/abs/2604.13993)|null|
-|**2026-04-15**|**MApLe: Multi-instance Alignment of Diagnostic Reports and Large Medical Images**|Unconfirmed|[2604.13970](http://arxiv.org/abs/2604.13970)|**[link](https://openreview.net/forum?id=M8OO3CRbL9#discussion)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 54 / 131 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 54 / 132 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-55.html">55</a>
 <a href="./page-56.html">56</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-55.html" rel="next">下一页</a>
 </nav>
 

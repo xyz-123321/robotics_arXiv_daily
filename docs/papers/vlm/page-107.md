@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 107 / 132 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-108.html">108</a>
 <a href="./page-109.html">109</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-108.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-03**|**E-ARMOR: Edge case Assessment and Review of Multilingual Optical Character Recognition**|Unconfirmed|[2509.03615](http://arxiv.org/abs/2509.03615)|null|
+|**2025-09-05**|**Unveiling the Response of Large Vision-Language Models to Visually Absent Tokens**|Unconfirmed|[2509.03025](http://arxiv.org/abs/2509.03025)|null|
+|**2025-09-02**|**A-SEA3L-QA: A Fully Automated Self-Evolving, Adversarial Workflow for Arabic Long-Context Question-Answer Generation**|Unconfirmed|[2509.02864](http://arxiv.org/abs/2509.02864)|null|
+|**2025-09-02**|**Challenges in Understanding Modality Conflict in Vision-Language Models**|Unconfirmed|[2509.02805](http://arxiv.org/abs/2509.02805)|null|
+|**2025-08-31**|**Radio Astronomy in the Era of Vision-Language Models: Prompt Sensitivity and Adaptation**|Unconfirmed|[2509.02615](http://arxiv.org/abs/2509.02615)|null|
+|**2025-09-02**|**Language-Guided Long Horizon Manipulation with LLM-based Planning and Visual Perception**|Unconfirmed|[2509.02324](http://arxiv.org/abs/2509.02324)|null|
+|**2025-09-02**|**RS-OOD: A Vision-Language Augmented Framework for Out-of-Distribution Detection in Remote Sensing**|Unconfirmed|[2509.02273](http://arxiv.org/abs/2509.02273)|null|
+|**2025-09-02**|**E-THER: A PCT-Grounded Dataset for Benchmarking Empathic AI**|Unconfirmed|[2509.02100](http://arxiv.org/abs/2509.02100)|null|
+|**2025-09-02**|**Structure-aware Contrastive Learning for Diagram Understanding of Multimodal Models**|Unconfirmed|[2509.01959](http://arxiv.org/abs/2509.01959)|null|
 |**2025-09-02**|**RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events**|Unconfirmed|[2509.01907](http://arxiv.org/abs/2509.01907)|**[link](https://github.com/Bili-Sakura/RSCC)**|
 |**2025-09-02**|**Automated Wildfire Damage Assessment from Multi view Ground level Imagery Via Vision Language Models**|Unconfirmed|[2509.01895](http://arxiv.org/abs/2509.01895)|null|
 |**2025-09-01**|**MoTo: A Zero-shot Plug-in Interaction-aware Navigation for General Mobile Manipulation**|Unconfirmed|[2509.01658](http://arxiv.org/abs/2509.01658)|**[link](https://gary3410.github.io/MoTo/)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-01**|**Object Detection with Multimodal Large Vision-Language Models: An In-depth Review**|Unconfirmed|[2508.19294](http://arxiv.org/abs/2508.19294)|null|
 |**2025-08-26**|**Do LVLMs Know What They Know? A Systematic Study of Knowledge Boundary Perception in LVLMs**|Unconfirmed|[2508.19111](http://arxiv.org/abs/2508.19111)|null|
 |**2025-08-26**|**ProPy: Building Interactive Prompt Pyramids upon CLIP for Partially Relevant Video Retrieval**|Unconfirmed|[2508.19024](http://arxiv.org/abs/2508.19024)|**[link](https://github.com/BUAAPY/ProPy)**|
-|**2025-08-26**|**Ask Me Again Differently: GRAS for Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone**|Unconfirmed|[2508.18989](http://arxiv.org/abs/2508.18989)|null|
-|**2025-08-28**|**Enhancing Document VQA Models via Retrieval-Augmented Generation**|Unconfirmed|[2508.18984](http://arxiv.org/abs/2508.18984)|null|
-|**2025-08-26**|**Toward Robust Medical Fairness: Debiased Dual-Modal Alignment via Text-Guided Attribute-Disentangled Prompt Learning for Vision-Language Models**|Unconfirmed|[2508.18886](http://arxiv.org/abs/2508.18886)|null|
-|**2025-08-26**|**Hidden Tail: Adversarial Image Causing Stealthy Resource Consumption in Vision-Language Models**|Unconfirmed|[2508.18805](http://arxiv.org/abs/2508.18805)|**[link](https://github.com/zhangrui4041/Hidden_Tail)**|
-|**2025-08-26**|**Rethinking Human-Object Interaction Evaluation for both Vision-Language Models and HOI-Specific Methods**|Unconfirmed|[2508.18753](http://arxiv.org/abs/2508.18753)|null|
-|**2025-08-26**|**Knowing or Guessing? Robust Medical Visual Question Answering via Joint Consistency and Contrastive Learning**|Unconfirmed|[2508.18687](http://arxiv.org/abs/2508.18687)|null|
-|**2025-08-26**|**PRISM: Robust VLM Alignment with Principled Reasoning for Integrated Safety in Multimodality**|Unconfirmed|[2508.18649](http://arxiv.org/abs/2508.18649)|**[link](https://github.com/SaFoLab-WISC/PRISM)**|
-|**2025-08-25**|**CLARIFY: A Specialist-Generalist Framework for Accurate and Lightweight Dermatological Visual Question Answering**|Unconfirmed|[2508.18430](http://arxiv.org/abs/2508.18430)|null|
-|**2025-08-25**|**Language-Specific Layer Matters: Efficient Multilingual Enhancement for Large Vision-Language Models**|Unconfirmed|[2508.18381](http://arxiv.org/abs/2508.18381)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 107 / 131 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 107 / 132 页 · 显示 5301–5350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-106.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-108.html">108</a>
 <a href="./page-109.html">109</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-108.html" rel="next">下一页</a>
 </nav>
 

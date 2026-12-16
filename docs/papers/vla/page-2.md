@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 2 / 55 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 2 / 55 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-11**|**Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies**|China Mobile (Hangzhou) Information Technology Co <small>[Source](https://arxiv.org/html/2612.17870)</small>|[2612.17870](https://arxiv.org/abs/2612.17870)|null|
+|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.17766)</small>|[2612.17766](https://arxiv.org/abs/2612.17766)|**[link](https://zeeshank95.github.io/pacegrpo/)**|
+|**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|University of Nebraska-Lincoln <small>[Source](https://arxiv.org/html/2612.17748)</small>|[2612.17748](https://arxiv.org/abs/2612.17748)|null|
+|**2026-12-10**|**Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation**|Northwestern Polytechnical University<br>Huawei Technologies Ltd <small>[Source](https://arxiv.org/html/2612.17206)</small>|[2612.17206](https://arxiv.org/abs/2612.17206)|null|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Unconfirmed|[2612.17172](https://arxiv.org/abs/2612.17172)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/coder/)**|
+|**2026-12-10**|**Real-Time VLAs with World Model Foresight**|Unconfirmed|[2612.17132](https://arxiv.org/abs/2612.17132)|null|
+|**2026-12-10**|**From My Robot to Yours: Turning Local Experience into Transferable Robot Skills**|Unconfirmed|[2612.17072](https://arxiv.org/abs/2612.17072)|**[link](https://robot-opensauce.github.io/)**|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Unconfirmed|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Unconfirmed|[2612.16918](https://arxiv.org/abs/2612.16918)|**[link](https://weiyu0726.github.io/midivla/)**|
 |**2026-12-10**|**Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning**|Nanyang Technological University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2612.16706)</small>|[2612.16706](https://arxiv.org/abs/2612.16706)|null|
 |**2026-12-10**|**PhAIL: Real-Robot Policy Benchmarking from First Principles**|Unconfirmed|[2612.16633](https://arxiv.org/abs/2612.16633)|**[link](https://phail.ai)**|
 |**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16579)</small>|[2612.16579](https://arxiv.org/abs/2612.16579)|null|
@@ -73,19 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation**|University of Notre Dame<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.14004)</small>|[2612.14004](https://arxiv.org/abs/2612.14004)|null|
 |**2026-12-08**|**CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs**|University of Wisconsin-Milwaukee<br>IBM Research <small>[Source](https://arxiv.org/html/2612.13899)</small>|[2612.13899](https://arxiv.org/abs/2612.13899)|null|
 |**2026-12-08**|**Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies**|University of Illinois Urbana-Champaign<br>Stanford University <small>[Source](https://arxiv.org/html/2612.13884)</small>|[2612.13884](https://arxiv.org/abs/2612.13884)|null|
-|**2026-12-08**|**Agentic Progress Estimation for Robotic Tasks**|KAIST<br>Ajou University <small>[Source](https://arxiv.org/html/2612.13848)</small>|[2612.13848](https://arxiv.org/abs/2612.13848)|null|
-|**2026-12-08**|**Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment**|Georgia Institute of Technology<br>Max Planck Institute for Intelligent Systems <small>[Source](https://arxiv.org/html/2612.13815)</small>|[2612.13815](https://arxiv.org/abs/2612.13815)|null|
-|**2026-12-08**|**Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations**|Unconfirmed|[2612.13810](https://arxiv.org/abs/2612.13810)|null|
-|**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Unconfirmed|[2612.13645](https://arxiv.org/abs/2612.13645)|**[link](https://github.com/sweta-98/RSAI_VLA_interp)**|
-|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|University of Turku <small>[Source](https://arxiv.org/html/2612.13613)</small>|[2612.13613](https://arxiv.org/abs/2612.13613)|null|
-|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
-|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
-|**2026-12-08**|**Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation**|Northwestern Polytechnical University<br>China University of Geosciences <small>[Source](https://arxiv.org/html/2612.13510)</small>|[2612.13510](https://arxiv.org/abs/2612.13510)|null|
-|**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 2 / 55 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 2 / 55 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

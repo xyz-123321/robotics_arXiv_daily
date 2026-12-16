@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 55 / 55 页 · 显示 2701–2719 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 55 / 55 页 · 显示 2701–2728 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -30,6 +30,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-18**|**GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents**|Unconfirmed|[2504.10458](http://arxiv.org/abs/2504.10458)|null|
+|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|Unconfirmed|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
+|**2025-04-02**|**Grounding Multimodal LLMs to Embodied Agents that Ask for Help with Reinforcement Learning**|Unconfirmed|[2504.00907](http://arxiv.org/abs/2504.00907)|null|
+|**2025-03-27**|**CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models**|Unconfirmed|[2503.22020](http://arxiv.org/abs/2503.22020)|**[link](https://cot-vla.github.io/)**|
+|**2025-04-14**|**MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation**|Unconfirmed|[2503.20384](http://arxiv.org/abs/2503.20384)|null|
+|**2025-03-25**|**Gemini Robotics: Bringing AI into the Physical World**|Unconfirmed|[2503.20020](http://arxiv.org/abs/2503.20020)|null|
+|**2025-03-25**|**Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy**|Unconfirmed|[2503.19757](http://arxiv.org/abs/2503.19757)|**[link](https://robodita.github.io)**|
+|**2025-03-25**|**DataPlatter: Boosting Robotic Manipulation Generalization with Minimal Costly Data**|Unconfirmed|[2503.19516](http://arxiv.org/abs/2503.19516)|null|
+|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
 |**2025-03-15**|**ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis**|Unconfirmed|[2503.14526](http://arxiv.org/abs/2503.14526)|**[link](https://yuffish.github.io/rebot/)**|
 |**2025-03-17**|**MoManipVLA: Transferring Vision-language-action Models for General Mobile Manipulation**|Unconfirmed|[2503.13446](http://arxiv.org/abs/2503.13446)|**[link](https://gary3410.github.io/momanipVLA/)**|
 |**2025-03-17**|**HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model**|Unconfirmed|[2503.10631](http://arxiv.org/abs/2503.10631)|null|
@@ -52,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 55 / 55 页 · 显示 2701–2719 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 55 / 55 页 · 显示 2701–2728 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

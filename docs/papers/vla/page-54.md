@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 54 / 55 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 54 / 55 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -32,6 +32,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-31**|**LoHoVLA: A Unified Vision-Language-Action Model for Long-Horizon Embodied Tasks**|Unconfirmed|[2506.00411](http://arxiv.org/abs/2506.00411)|null|
+|**2025-05-30**|**Towards a Generalizable Bimanual Foundation Policy via Flow-based Video Prediction**|Unconfirmed|[2505.24156](http://arxiv.org/abs/2505.24156)|null|
+|**2025-05-29**|**Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better**|Unconfirmed|[2505.23705](http://arxiv.org/abs/2505.23705)|null|
+|**2025-05-29**|**Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents**|Unconfirmed|[2505.23450](http://arxiv.org/abs/2505.23450)|null|
+|**2025-05-29**|**TrackVLA: Embodied Visual Tracking in the Wild**|Unconfirmed|[2505.23189](http://arxiv.org/abs/2505.23189)|null|
+|**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
+|**2025-05-29**|**ChatVLA-2: Vision-Language-Action Model with Open-World Embodied Reasoning from Pretrained Knowledge**|Unconfirmed|[2505.21906](http://arxiv.org/abs/2505.21906)|**[link](https://chatvla-2.github.io/)**|
+|**2025-05-27**|**EaqVLA: Encoding-aligned Quantization for Vision-Language-Action Models**|Unconfirmed|[2505.21567](http://arxiv.org/abs/2505.21567)|null|
+|**2025-06-02**|**Hume: Introducing System-2 Thinking in Visual-Language-Action Model**|Unconfirmed|[2505.21432](http://arxiv.org/abs/2505.21432)|null|
 |**2025-05-27**|**Think Twice, Act Once: Token-Aware Compression and Action Reuse for Efficient Inference in Vision-Language-Action Models**|Unconfirmed|[2505.21200](http://arxiv.org/abs/2505.21200)|null|
 |**2025-05-26**|**Embodied AI with Foundation Models for Mobile Service Robots: A Systematic Review**|Unconfirmed|[2505.20503](http://arxiv.org/abs/2505.20503)|null|
 |**2025-05-26**|**What Can RL Bring to VLA Generalization? An Empirical Study**|Unconfirmed|[2505.19789](http://arxiv.org/abs/2505.19789)|null|
@@ -73,19 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-28**|**NORA: A Small Open-Sourced Generalist Vision Language Action Model for Embodied Tasks**|Unconfirmed|[2504.19854](http://arxiv.org/abs/2504.19854)|null|
 |**2025-04-22**|**$π_{0.5}$ : a Vision-Language-Action Model with Open-World Generalization**|Unconfirmed|[2504.16054](http://arxiv.org/abs/2504.16054)|null|
 |**2025-04-22**|**Few-Shot Vision-Language Action-Incremental Policy Learning**|Unconfirmed|[2504.15517](http://arxiv.org/abs/2504.15517)|null|
-|**2025-04-18**|**GUI-R1 : A Generalist R1-Style Vision-Language Action Model For GUI Agents**|Unconfirmed|[2504.10458](http://arxiv.org/abs/2504.10458)|null|
-|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|Unconfirmed|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
-|**2025-04-02**|**Grounding Multimodal LLMs to Embodied Agents that Ask for Help with Reinforcement Learning**|Unconfirmed|[2504.00907](http://arxiv.org/abs/2504.00907)|null|
-|**2025-03-27**|**CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models**|Unconfirmed|[2503.22020](http://arxiv.org/abs/2503.22020)|**[link](https://cot-vla.github.io/)**|
-|**2025-04-14**|**MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation**|Unconfirmed|[2503.20384](http://arxiv.org/abs/2503.20384)|null|
-|**2025-03-25**|**Gemini Robotics: Bringing AI into the Physical World**|Unconfirmed|[2503.20020](http://arxiv.org/abs/2503.20020)|null|
-|**2025-03-25**|**Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy**|Unconfirmed|[2503.19757](http://arxiv.org/abs/2503.19757)|**[link](https://robodita.github.io)**|
-|**2025-03-25**|**DataPlatter: Boosting Robotic Manipulation Generalization with Minimal Costly Data**|Unconfirmed|[2503.19516](http://arxiv.org/abs/2503.19516)|null|
-|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 54 / 55 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 54 / 55 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

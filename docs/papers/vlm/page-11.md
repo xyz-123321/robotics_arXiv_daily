@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 11 / 131 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
+|**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|Alibaba Group <small>[Source](https://arxiv.org/html/2611.06433)</small>|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
+|**2026-11-04**|**Beyond Scene Shortcuts: Action-Centric Video-Text Alignment for Fine-Grained Action Understanding**|Unconfirmed|[2611.06302](http://arxiv.org/abs/2611.06302)|null|
+|**2026-11-04**|**MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection**|AITech Lab<br>of Technology <small>[Source](https://arxiv.org/html/2611.06282)</small>|[2611.06282](http://arxiv.org/abs/2611.06282)|null|
+|**2026-11-04**|**A Systematic Benchmark for Evaluating Multimodal Personalized Reasoning of Vision-Language Models**|University of Seoul<br>Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.06259)</small>|[2611.06259](http://arxiv.org/abs/2611.06259)|**[link](https://github.com/kkdh15/MPRBench)**|
+|**2026-11-04**|**UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence**|Juhaokan Technology Co <small>[Source](https://arxiv.org/html/2611.06075)</small>|[2611.06075](http://arxiv.org/abs/2611.06075)|null|
+|**2026-11-04**|**RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.06047)</small>|[2611.06047](http://arxiv.org/abs/2611.06047)|null|
+|**2026-11-04**|**USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling**|Unconfirmed|[2611.06040](http://arxiv.org/abs/2611.06040)|**[link](https://github.com/SKY-Zhu-91/USI-Brain)**|
+|**2026-11-04**|**FedIA: Instance-Aware Cross-Modal Representations for Federated Prompt Learning**|Xi&#x27;an Jiaotong University<br>Air Force Engineering University <small>[Source](https://arxiv.org/html/2611.05994)</small>|[2611.05994](http://arxiv.org/abs/2611.05994)|null|
 |**2026-11-04**|**RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.05894)</small>|[2611.05894](http://arxiv.org/abs/2611.05894)|**[link](https://github.com/Senmo996/RECAP-official-code)**|
 |**2026-11-03**|**How Do Artificial Agents Make Decisions in Light of Visual Data?**|Lamar University<br>Oak Ridge National Laboratory <small>[Source](https://arxiv.org/html/2611.05671)</small>|[2611.05671](http://arxiv.org/abs/2611.05671)|null|
 |**2026-11-03**|**CAPTOR: text-encoder-free grounding by counting caption co-occurrence over the visual words of a frozen encoder**|Tel Aviv University <small>[Source](https://arxiv.org/html/2611.05599)</small>|[2611.05599](http://arxiv.org/abs/2611.05599)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|University of Science<br>Vietnam National University <small>[Source](https://arxiv.org/html/2611.02363)</small>|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
 |**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|University of North Texas <small>[Source](https://arxiv.org/html/2611.02356)</small>|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
 |**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|Westlake University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.02306)</small>|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
-|**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Université Paris-Saclay<br>IBISC <small>[Source](https://arxiv.org/html/2611.02284)</small>|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
-|**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|University of Naples Federico II <small>[Source](https://arxiv.org/html/2611.02096)</small>|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
-|**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|AI<br>AI Institute <small>[Source](https://arxiv.org/html/2611.02056)</small>|[2611.02056](http://arxiv.org/abs/2611.02056)|null|
-|**2026-11-01**|**Learning to Look: A Foundation for Visual Understanding**|Aalto University<br>ELLIS Institute Finland <small>[Source](https://arxiv.org/html/2611.02053)</small>|[2611.02053](http://arxiv.org/abs/2611.02053)|null|
-|**2026-11-01**|**Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models**|NLPR<br>MAIS <small>[Source](https://arxiv.org/html/2611.02026)</small>|[2611.02026](http://arxiv.org/abs/2611.02026)|null|
-|**2026-10-30**|**SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion**|Unconfirmed|[2610.41844](http://arxiv.org/abs/2610.41844)|null|
-|**2026-10-30**|**Latent-Lens: Visual Perception in Small Language Models Through Latent Communication**|Unconfirmed|[2610.41751](http://arxiv.org/abs/2610.41751)|null|
-|**2026-10-30**|**When Depth Lies: Benchmarking Vision-Language Models on Mirror-Induced RGB-D Ambiguity**|Unconfirmed|[2610.41651](http://arxiv.org/abs/2610.41651)|**[link](https://github.com/EvaYin-cloud/MIRA-Bench)**|
-|**2026-10-30**|**GRIT: Gradient Masking for Visually Misgrounded Tokens in Text-Rich Reasoning**|Unconfirmed|[2610.41629](http://arxiv.org/abs/2610.41629)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 11 / 131 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 

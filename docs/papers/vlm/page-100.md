@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 100 / 132 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-101.html">101</a>
 <a href="./page-102.html">102</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-101.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-08**|**Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices**|Unconfirmed|[2510.07545](http://arxiv.org/abs/2510.07545)|null|
+|**2025-10-09**|**TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics**|Unconfirmed|[2510.07181](http://arxiv.org/abs/2510.07181)|null|
+|**2025-10-08**|**Few-Shot Adaptation Benchmark for Remote Sensing Vision-Language Models**|Unconfirmed|[2510.07135](http://arxiv.org/abs/2510.07135)|**[link](https://github.com/elkhouryk/fewshot_RSVLMs)**|
+|**2025-10-08**|**TALENT: Table VQA via Augmented Language-Enhanced Natural-text Transcription**|Unconfirmed|[2510.07098](http://arxiv.org/abs/2510.07098)|null|
+|**2025-10-08**|**Vision-Language-Action Models for Robotics: A Review Towards Real-World Applications**|Unconfirmed|[2510.07077](http://arxiv.org/abs/2510.07077)|**[link](https://vla-survey.github.io)**|
+|**2025-10-08**|**Unified Molecule Pre-training with Flexible 2D and 3D Modalities: Single and Paired Modality Integration**|Unconfirmed|[2510.07035](http://arxiv.org/abs/2510.07035)|**[link](https://github.com/tewiSong/FlexMol)**|
+|**2025-10-08**|**Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness**|Unconfirmed|[2510.06790](http://arxiv.org/abs/2510.06790)|null|
+|**2025-10-08**|**TTRV: Test-Time Reinforcement Learning for Vision Language Models**|Unconfirmed|[2510.06783](http://arxiv.org/abs/2510.06783)|null|
+|**2025-10-08**|**ToolMem: Enhancing Multimodal Agents with Learnable Tool Capability Memory**|Unconfirmed|[2510.06664](http://arxiv.org/abs/2510.06664)|null|
 |**2025-10-08**|**VUGEN: Visual Understanding priors for GENeration**|Unconfirmed|[2510.06529](http://arxiv.org/abs/2510.06529)|null|
 |**2025-10-07**|**ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations**|Unconfirmed|[2510.06292](http://arxiv.org/abs/2510.06292)|null|
 |**2025-10-06**|**Surgeons Are Indian Males and Speech Therapists Are White Females: Auditing Biases in Vision-Language Models for Healthcare Professionals**|Unconfirmed|[2510.06280](http://arxiv.org/abs/2510.06280)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|Unconfirmed|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
 |**2025-10-02**|**Multimodal Function Vectors for Spatial Relations**|Unconfirmed|[2510.02528](http://arxiv.org/abs/2510.02528)|null|
 |**2025-10-02**|**From Behavioral Performance to Internal Competence: Interpreting Vision-Language Models with VLM-Lens**|Unconfirmed|[2510.02292](http://arxiv.org/abs/2510.02292)|**[link](https://github.com/compling-wat/vlm-lens)**|
-|**2025-10-02**|**microCLIP: Unsupervised CLIP Adaptation via Coarse-Fine Token Fusion for Fine-Grained Image Classification**|Unconfirmed|[2510.02270](http://arxiv.org/abs/2510.02270)|**[link](https://github.com/sathiiii/microCLIP)**|
-|**2025-10-02**|**Say One Thing, Do Another? Diagnosing Reasoning-Execution Gaps in VLM-Powered Mobile-Use Agents**|Unconfirmed|[2510.02204](http://arxiv.org/abs/2510.02204)|null|
-|**2025-10-02**|**GeoPurify: A Data-Efficient Geometric Distillation Framework for Open-Vocabulary 3D Segmentation**|Unconfirmed|[2510.02186](http://arxiv.org/abs/2510.02186)|**[link](https://github.com/tj12323/GeoPurify)**|
-|**2025-10-02**|**Unlocking Vision-Language Models for Video Anomaly Detection via Fine-Grained Prompting**|Unconfirmed|[2510.02155](http://arxiv.org/abs/2510.02155)|null|
-|**2025-10-02**|**Accelerating Attention with Basis Decomposition**|Unconfirmed|[2510.01718](http://arxiv.org/abs/2510.01718)|**[link](https://github.com/abcbdf/basis-decomposition-official)**|
-|**2025-10-02**|**Contrastive Representation Regularization for Vision-Language-Action Models**|Unconfirmed|[2510.01711](http://arxiv.org/abs/2510.01711)|null|
-|**2025-10-02**|**VaPR -- Vision-language Preference alignment for Reasoning**|Unconfirmed|[2510.01700](http://arxiv.org/abs/2510.01700)|null|
-|**2025-10-02**|**Look Less, Reason More: Rollout-Guided Adaptive Pixel-Space Reasoning**|Unconfirmed|[2510.01681](http://arxiv.org/abs/2510.01681)|null|
-|**2025-10-02**|**Source-Free Cross-Domain Continual Learning**|Unconfirmed|[2510.01649](http://arxiv.org/abs/2510.01649)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 100 / 131 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 100 / 132 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-101.html">101</a>
 <a href="./page-102.html">102</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-101.html" rel="next">下一页</a>
 </nav>
 

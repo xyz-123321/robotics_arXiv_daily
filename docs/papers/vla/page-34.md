@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 34 / 55 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 34 / 55 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-07**|**FiberTune: Preserving Action-Fiber Visual Residuals in Vision-Language-Action Fine-Tuning**|Unconfirmed|[2606.08653](http://arxiv.org/abs/2606.08653)|**[link](https://fibertune.github.io/)**|
+|**2026-06-07**|**GEAR-VLA: Learning Geometry-Aware Action Representations for Generalizable Robotic Manipulation**|Unconfirmed|[2606.08530](http://arxiv.org/abs/2606.08530)|**[link](https://github.com/babynabeauty/GEAR-VLA)**|
+|**2026-06-07**|**EgoPriMo: Egocentric Motion Generation for Interactive Humanoid Control**|Unconfirmed|[2606.08495](http://arxiv.org/abs/2606.08495)|null|
+|**2026-06-06**|**MotionVLA: Injecting Geometric Motion into Vision-Language-Action Model**|Unconfirmed|[2606.08288](http://arxiv.org/abs/2606.08288)|null|
+|**2026-06-06**|**SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation**|Unconfirmed|[2606.08278](http://arxiv.org/abs/2606.08278)|null|
+|**2026-06-06**|**CLASP: Language-Driven Robot Skill Selection and Composition using Task-Parameterized Learning**|Unconfirmed|[2606.08169](http://arxiv.org/abs/2606.08169)|null|
+|**2026-06-06**|**vla.cpp: A Unified Inference Runtime for Vision-Language-Action Models**|Unconfirmed|[2606.08094](http://arxiv.org/abs/2606.08094)|**[link](https://github.com/VinRobotics/vla.cpp)**|
+|**2026-06-06**|**Q-VGM: Q-Guided Value-Gradient Matching for Flow-Matching VLA Policies**|Unconfirmed|[2606.08015](http://arxiv.org/abs/2606.08015)|null|
+|**2026-06-05**|**TBD-VLA: Temporal Block Diffusion Vision Language Action Model**|Unconfirmed|[2606.07895](http://arxiv.org/abs/2606.07895)|null|
 |**2026-06-05**|**Spline Policy: A Structured Representation for Robot Policies**|Unconfirmed|[2606.07386](http://arxiv.org/abs/2606.07386)|null|
 |**2026-06-05**|**RhinoVLA Technical Report**|Unconfirmed|[2606.07383](http://arxiv.org/abs/2606.07383)|**[link](https://github.com/HuixiAI/RhinoVLA)**|
 |**2026-06-05**|**Robotic Policy Adaptation via Weight-Space Meta-Learning**|Unconfirmed|[2606.07217](http://arxiv.org/abs/2606.07217)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-14**|**D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models**|Unconfirmed|[2605.13276](http://arxiv.org/abs/2605.13276)|null|
 |**2026-05-13**|**Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models**|Unconfirmed|[2605.13119](http://arxiv.org/abs/2605.13119)|null|
 |**2026-05-13**|**What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models**|Unconfirmed|[2605.13105](http://arxiv.org/abs/2605.13105)|null|
-|**2026-05-12**|**SenseNova-U1: Unifying Multimodal Understanding and Generation with NEO-unify Architecture**|Unconfirmed|[2605.12500](http://arxiv.org/abs/2605.12500)|**[link](https://github.com/OpenSenseNova/SenseNova-U1)**|
-|**2026-05-12**|**SafeManip: A Property-Driven Benchmark for Temporal Safety Evaluation in Robotic Manipulation**|Unconfirmed|[2605.12386](http://arxiv.org/abs/2605.12386)|null|
-|**2026-05-12**|**GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization**|Unconfirmed|[2605.12369](http://arxiv.org/abs/2605.12369)|**[link](https://guidedvla.github.io/project_page/)**|
-|**2026-05-12**|**Reinforcing VLAs in Task-Agnostic World Models**|Unconfirmed|[2605.12334](http://arxiv.org/abs/2605.12334)|null|
-|**2026-05-12**|**Premover: Fast Vision-Language-Action Control by Acting Before Instructions Are Complete**|Unconfirmed|[2605.12160](http://arxiv.org/abs/2605.12160)|null|
-|**2026-05-12**|**World Action Models: The Next Frontier in Embodied AI**|Unconfirmed|[2605.12090](http://arxiv.org/abs/2605.12090)|null|
-|**2026-05-12**|**Learning Action Manifold with Multi-view Latent Priors for Robotic Manipulation**|Unconfirmed|[2605.11832](http://arxiv.org/abs/2605.11832)|null|
-|**2026-05-12**|**See What Matters: Differentiable Grid Sample Pruning for Generalizable Vision-Language-Action Model**|Unconfirmed|[2605.11817](http://arxiv.org/abs/2605.11817)|**[link](https://github.com/Fediory/Grid-Sampler)**|
-|**2026-05-12**|**Beyond World-Frame Action Heads: Motion-Centric Action Frames for Vision-Language-Action Models**|Unconfirmed|[2605.11809](http://arxiv.org/abs/2605.11809)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 34 / 55 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 34 / 55 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

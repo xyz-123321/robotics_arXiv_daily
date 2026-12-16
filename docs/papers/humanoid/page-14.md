@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1026 篇 · 第 14 / 21 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 14 / 21 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-01**|**Minimalist Compliance Control**|Unconfirmed|[2603.00913](http://arxiv.org/abs/2603.00913)|**[link](https://minimalist-compliance-control.github.io/)**|
+|**2026-02-27**|**Humanoid Robots as First Assistants in Endoscopic Surgery**|Unconfirmed|[2602.24156](http://arxiv.org/abs/2602.24156)|null|
+|**2026-02-27**|**OmniTrack: General Motion Tracking via Physics-Consistent Reference**|Unconfirmed|[2602.23832](http://arxiv.org/abs/2602.23832)|**[link](https://omnitrack-humanoid.github.io/)**|
+|**2026-02-26**|**EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents**|Unconfirmed|[2602.23205](http://arxiv.org/abs/2602.23205)|null|
+|**2026-02-25**|**Humanizing Robot Gaze Shifts: A Framework for Natural Gaze Shifts in Humanoid Robots**|Unconfirmed|[2602.21983](http://arxiv.org/abs/2602.21983)|null|
+|**2026-02-25**|**LessMimic: Long-Horizon Humanoid Interaction with Unified Distance Field Representations**|Unconfirmed|[2602.21723](http://arxiv.org/abs/2602.21723)|null|
+|**2026-02-24**|**Task-oriented grasping for dexterous robots using postural synergies and reinforcement learning**|Unconfirmed|[2602.20915](http://arxiv.org/abs/2602.20915)|null|
 |**2026-02-24**|**Learning Humanoid End-Effector Control for Open-Vocabulary Visual Loco-Manipulation**|Unconfirmed|[2602.16705](http://arxiv.org/abs/2602.16705)|**[link](https://hero-humanoid.github.io/)**|
 |**2026-02-17**|**Perceptive Humanoid Parkour: Chaining Dynamic Human Skills via Motion Matching**|Unconfirmed|[2602.15827](http://arxiv.org/abs/2602.15827)|null|
 |**2026-02-17**|**MeshMimic: Geometry-Aware Humanoid Motion Learning through 3D Scene Reconstruction**|Unconfirmed|[2602.15733](http://arxiv.org/abs/2602.15733)|null|
@@ -78,17 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-24**|**Real-Time Synchronized Interaction Framework for Emotion-Aware Humanoid Robots**|Unconfirmed|[2601.17287](http://arxiv.org/abs/2601.17287)|null|
 |**2026-01-21**|**Learning a Unified Latent Space for Cross-Embodiment Robot Control**|Unconfirmed|[2601.15419](http://arxiv.org/abs/2601.15419)|null|
 |**2026-01-21**|**Vision-Language Models on the Edge for Real-Time Robotic Perception**|Unconfirmed|[2601.14921](http://arxiv.org/abs/2601.14921)|null|
-|**2026-01-21**|**HumanoidVLM: Vision-Language-Guided Impedance Control for Contact-Rich Humanoid Manipulation**|Unconfirmed|[2601.14874](http://arxiv.org/abs/2601.14874)|null|
-|**2026-01-19**|**FRoM-W1: Towards General Humanoid Whole-Body Control with Language Instructions**|Unconfirmed|[2601.12799](http://arxiv.org/abs/2601.12799)|**[link](https://openmoss.github.io/FRoM-W1)**|
-|**2026-01-19**|**FocusNav: Spatial Selective Attention with Waypoint Guidance for Humanoid Local Navigation**|Unconfirmed|[2601.12790](http://arxiv.org/abs/2601.12790)|null|
-|**2026-01-20**|**ProjecTA: A Semi-Humanoid Robotic Teaching Assistant with In-Situ Projection for Guided Tours**|Unconfirmed|[2601.11328](http://arxiv.org/abs/2601.11328)|null|
-|**2026-01-15**|**FastStair: Learning to Run Up Stairs with Humanoid Robots**|Unconfirmed|[2601.10365](http://arxiv.org/abs/2601.10365)|null|
-|**2026-01-13**|**Heterogeneous computing platform for real-time robotics**|Unconfirmed|[2601.09755](http://arxiv.org/abs/2601.09755)|null|
-|**2026-01-14**|**Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations**|Unconfirmed|[2601.09518](http://arxiv.org/abs/2601.09518)|null|
 
 </div>
 
-<p class="page-summary">共 1026 篇 · 第 14 / 21 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 14 / 21 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 55 / 132 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-56.html">56</a>
 <a href="./page-57.html">57</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-56.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-16**|**H2VLR: Heterogeneous Hypergraph Vision-Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2604.14507](http://arxiv.org/abs/2604.14507)|null|
+|**2026-04-15**|**Scouting By Reward: VLM-TO-IRL-Driven Player Selection For Esports**|Unconfirmed|[2604.14474](http://arxiv.org/abs/2604.14474)|null|
+|**2026-04-15**|**SpaceMind: A Modular and Self-Evolving Embodied Vision-Language Agent Framework for Autonomous On-orbit Servicing**|Unconfirmed|[2604.14399](http://arxiv.org/abs/2604.14399)|**[link](https://github.com/wuaodi/SpaceMind)**|
+|**2026-04-15**|**Seeing Through Experts Eyes A Foundational Vision Language Model Trained on Radiologists Gaze and Reasoning**|Unconfirmed|[2604.14316](http://arxiv.org/abs/2604.14316)|null|
+|**2026-04-16**|**One Token per Highly Selective Frame: Towards Extreme Compression for Long Video Understanding**|Unconfirmed|[2604.14149](http://arxiv.org/abs/2604.14149)|null|
+|**2026-04-15**|**HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System**|Unconfirmed|[2604.14125](http://arxiv.org/abs/2604.14125)|**[link](https://tianshuoy.github.io/HiVLA-page/)**|
+|**2026-04-15**|**Training-Free Semantic Multi-Object Tracking with Vision-Language Models**|Unconfirmed|[2604.14074](http://arxiv.org/abs/2604.14074)|null|
+|**2026-04-15**|**Reward Design for Physical Reasoning in Vision-Language Models**|Unconfirmed|[2604.13993](http://arxiv.org/abs/2604.13993)|null|
+|**2026-04-15**|**MApLe: Multi-instance Alignment of Diagnostic Reports and Large Medical Images**|Unconfirmed|[2604.13970](http://arxiv.org/abs/2604.13970)|**[link](https://openreview.net/forum?id=M8OO3CRbL9#discussion)**|
 |**2026-04-15**|**GeoAgentBench: A Dynamic Execution Benchmark for Tool-Augmented Agents in Spatial Analysis**|Unconfirmed|[2604.13888](http://arxiv.org/abs/2604.13888)|null|
 |**2026-04-15**|**Gaslight, Gatekeep, V1-V3: Early Visual Cortex Alignment Shields Vision-Language Models from Sycophantic Manipulation**|Unconfirmed|[2604.13803](http://arxiv.org/abs/2604.13803)|**[link](https://github.com/aryashah2k/Gaslight-Gatekeep-Sycophantic-Manipulation}{GitHub)**|
 |**2026-04-15**|**Failure Identification in Imitation Learning Via Statistical and Semantic Filtering**|Unconfirmed|[2604.13788](http://arxiv.org/abs/2604.13788)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-13**|**Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference**|Unconfirmed|[2604.11496](http://arxiv.org/abs/2604.11496)|null|
 |**2026-04-13**|**Anthropogenic Regional Adaptation in Multimodal Vision-Language Model**|Unconfirmed|[2604.11490](http://arxiv.org/abs/2604.11490)|null|
 |**2026-04-13**|**Scene Change Detection with Vision-Language Representation Learning**|Unconfirmed|[2604.11402](http://arxiv.org/abs/2604.11402)|null|
-|**2026-04-13**|**What Do Vision-Language Models Encode for Personalized Image Aesthetics Assessment?**|Unconfirmed|[2604.11374](http://arxiv.org/abs/2604.11374)|**[link](https://github.com/ynklab/vlm-latent-piaa)**|
-|**2026-04-13**|**CLASP: Closed-loop Asynchronous Spatial Perception for Open-vocabulary Desktop Object Grasping**|Unconfirmed|[2604.11320](http://arxiv.org/abs/2604.11320)|null|
-|**2026-04-13**|**Decoupled Similarity for Task-Aware Token Pruning in Large Vision-Language Models**|Unconfirmed|[2604.11240](http://arxiv.org/abs/2604.11240)|null|
-|**2026-04-13**|**Sign Language Recognition in the Age of LLMs**|Unconfirmed|[2604.11225](http://arxiv.org/abs/2604.11225)|null|
-|**2026-04-13**|**MedP-CLIP: Medical CLIP with Region-Aware Prompt Integration**|Unconfirmed|[2604.11197](http://arxiv.org/abs/2604.11197)|null|
-|**2026-04-13**|**Do Thought Streams Matter? Evaluating Reasoning in Gemini Vision-Language Models for Video Scene Understanding**|Unconfirmed|[2604.11177](http://arxiv.org/abs/2604.11177)|null|
-|**2026-04-13**|**Precision Synthesis of Multi-Tracer PET via VLM-Modulated Rectified Flow for Stratifying Mild Cognitive Impairment**|Unconfirmed|[2604.11176](http://arxiv.org/abs/2604.11176)|**[link](https://github.com/ladderlab-xjtu/DIReCT-PLUS)**|
-|**2026-04-13**|**Hierarchical Textual Knowledge for Enhanced Image Clustering**|Unconfirmed|[2604.11144](http://arxiv.org/abs/2604.11144)|null|
-|**2026-04-13**|**RESP: Reference-guided Sequential Prompting for Visual Glitch Detection in Video Games**|Unconfirmed|[2604.11082](http://arxiv.org/abs/2604.11082)|**[link](https://github.com/PipiZong/RefGlitch-Bench.git)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 55 / 131 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 55 / 132 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-56.html">56</a>
 <a href="./page-57.html">57</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-56.html" rel="next">下一页</a>
 </nav>
 

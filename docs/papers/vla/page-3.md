@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2719 篇 · 第 3 / 55 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 3 / 55 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**Agentic Progress Estimation for Robotic Tasks**|KAIST<br>Ajou University <small>[Source](https://arxiv.org/html/2612.13848)</small>|[2612.13848](https://arxiv.org/abs/2612.13848)|null|
+|**2026-12-08**|**Ranking Is Not Deciding: Anytime Regret Guarantees for Robot Policy Deployment**|Georgia Institute of Technology<br>Max Planck Institute for Intelligent Systems <small>[Source](https://arxiv.org/html/2612.13815)</small>|[2612.13815](https://arxiv.org/abs/2612.13815)|null|
+|**2026-12-08**|**Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations**|Unconfirmed|[2612.13810](https://arxiv.org/abs/2612.13810)|null|
+|**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Unconfirmed|[2612.13645](https://arxiv.org/abs/2612.13645)|**[link](https://github.com/sweta-98/RSAI_VLA_interp)**|
+|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|University of Turku <small>[Source](https://arxiv.org/html/2612.13613)</small>|[2612.13613](https://arxiv.org/abs/2612.13613)|null|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
+|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
+|**2026-12-08**|**Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation**|Northwestern Polytechnical University<br>China University of Geosciences <small>[Source](https://arxiv.org/html/2612.13510)</small>|[2612.13510](https://arxiv.org/abs/2612.13510)|null|
+|**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 |**2026-12-08**|**PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding**|Unconfirmed|[2612.13404](https://arxiv.org/abs/2612.13404)|**[link](https://pbench-team.github.io/PrototypeBench/)**|
 |**2026-12-08**|**Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2612.13296)</small>|[2612.13296](https://arxiv.org/abs/2612.13296)|null|
 |**2026-12-08**|**WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis**|Unconfirmed|[2612.13258](https://arxiv.org/abs/2612.13258)|**[link](https://github.com/MassLab-SII/WorldAAKit)**|
@@ -74,19 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning**|Unconfirmed|[2612.10381](https://arxiv.org/abs/2612.10381)|**[link](https://vmvla.github.io)**|
 |**2026-12-07**|**Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control**|Shandong University. Jinan Luke Intelligent Technology Co <small>[Source](https://arxiv.org/html/2612.10340)</small>|[2612.10340](https://arxiv.org/abs/2612.10340)|null|
 |**2026-12-07**|**Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding**|Peking University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.10332)</small>|[2612.10332](https://arxiv.org/abs/2612.10332)|null|
-|**2026-12-07**|**Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments**|Nanjing University of Science and Technology<br>Nanjing Forestry University <small>[Source](https://arxiv.org/html/2612.10315)</small>|[2612.10315](https://arxiv.org/abs/2612.10315)|**[link](https://github.com/QianfengY/SmokeVLA)**|
-|**2026-12-07**|**Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning**|The Ohio State University<br>Amazon <small>[Source](https://arxiv.org/html/2612.10306)</small>|[2612.10306](https://arxiv.org/abs/2612.10306)|null|
-|**2026-12-07**|**WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies**|College of Smart Agriculture (College of Artificial Intelligence)<br>Nanjing Agricultural University <small>[Source](https://arxiv.org/html/2612.10297)</small>|[2612.10297](https://arxiv.org/abs/2612.10297)|null|
-|**2026-12-07**|**Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation**|National University of Singapore<br>University of Maryland <small>[Source](https://arxiv.org/html/2612.10240)</small>|[2612.10240](https://arxiv.org/abs/2612.10240)|**[link](https://zhaooo1166.github.io/Sisyphus/)**|
-|**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Southeast University <small>[Source](https://arxiv.org/html/2612.10228)</small>|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
-|**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.10186)</small>|[2612.10186](https://arxiv.org/abs/2612.10186)|null|
-|**2026-12-07**|**DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove**|Unconfirmed|[2612.10136](https://arxiv.org/abs/2612.10136)|**[link](https://jaylee00.github.io/Dex-FIT/)**|
-|**2026-12-06**|**PhysicalHarm: Safety Testing of Foundation Models for Robotics**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.10080)</small>|[2612.10080](https://arxiv.org/abs/2612.10080)|**[link](https://physicalharm.pages.dev/)**|
-|**2026-12-06**|**NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory**|AI Faculty of Information Technology<br>Monash University Melbourne <small>[Source](https://arxiv.org/html/2612.10030)</small>|[2612.10030](https://arxiv.org/abs/2612.10030)|null|
 
 </div>
 
-<p class="page-summary">共 2719 篇 · 第 3 / 55 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2728 篇 · 第 3 / 55 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

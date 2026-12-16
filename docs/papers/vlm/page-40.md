@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 40 / 132 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-41.html">41</a>
 <a href="./page-42.html">42</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-41.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-07**|**DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control**|Unconfirmed|[2607.05883](http://arxiv.org/abs/2607.05883)|null|
+|**2026-07-07**|**AVA-VLM: Adaptive Visual Attention-Vision Language Model for In-the-Wild Construction Site Monitoring**|Unconfirmed|[2607.05859](http://arxiv.org/abs/2607.05859)|null|
+|**2026-07-07**|**SAMPLe: SAM-based Optimizer for Prompt Learning in VLMs**|Unconfirmed|[2607.05727](http://arxiv.org/abs/2607.05727)|null|
+|**2026-07-07**|**Nemotron-Labs-Diffusion: A Tri-Mode Language Model Unifying Autoregressive, Diffusion, and Self-Speculation Decoding**|Unconfirmed|[2607.05722](http://arxiv.org/abs/2607.05722)|null|
+|**2026-07-06**|**Cross-Contextual Vision-Language Adaptation with LoRA for Personalized Severe Adverse Event Detection in Clinical Wound Monitoring**|Unconfirmed|[2607.05625](http://arxiv.org/abs/2607.05625)|null|
+|**2026-07-06**|**Foundation Models for Automatic CAD Generation**|Unconfirmed|[2607.05573](http://arxiv.org/abs/2607.05573)|null|
+|**2026-07-06**|**Harnessing Generative Image Models for Training-Free Primitive Shape Abstraction**|Unconfirmed|[2607.05568](http://arxiv.org/abs/2607.05568)|null|
+|**2026-07-06**|**Beyond Isolated Objects: Relationship-aware Open Vocabulary Scene Understanding via 3D Scene Graph Analysis**|Unconfirmed|[2607.05348](http://arxiv.org/abs/2607.05348)|**[link](https://cxavireh.github.io/relgraphov-projectpage)**|
+|**2026-07-06**|**Evaluating and Understanding Model Editing for Medical Vision Language Models**|Unconfirmed|[2607.05310](http://arxiv.org/abs/2607.05310)|**[link](https://github.com/BioMed-AI-Lab-U-Michgan/M3Bench)**|
 |**2026-07-06**|**Is the Geometry Doing the Work? An Operating-Point Audit of Hierarchy in Hyperbolic Vision-Language Models**|Unconfirmed|[2607.05268](http://arxiv.org/abs/2607.05268)|**[link](https://openreview.net/forum?id=Rj5ewBz62j)**|
 |**2026-07-06**|**SteelBench: Evaluating Vision-Language Models in Real-World Industrial Environments**|Unconfirmed|[2607.05264](http://arxiv.org/abs/2607.05264)|null|
 |**2026-07-06**|**Repurposing CLIP to Localize at Pixel Level**|Unconfirmed|[2607.05253](http://arxiv.org/abs/2607.05253)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-01**|**LongVQUBench: Benchmarking Long-Term Video Quality Understanding of Vision-Language Models**|Unconfirmed|[2607.01086](http://arxiv.org/abs/2607.01086)|null|
 |**2026-07-01**|**Where Am I? Semantic Map Grounding via Vision-Language Models for Multi-Modal Localization**|Unconfirmed|[2607.01079](http://arxiv.org/abs/2607.01079)|null|
 |**2026-07-01**|**RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation**|Unconfirmed|[2607.01060](http://arxiv.org/abs/2607.01060)|**[link](https://byeongguks.github.io/RoboWorld/)**|
-|**2026-07-01**|**GenAU: Language-Grounded Industrial Anomaly Understanding with Vision-Language Models**|Unconfirmed|[2607.01049](http://arxiv.org/abs/2607.01049)|null|
-|**2026-07-01**|**GMO-E $^2$ DIT: Grounded Multi-Operation Editing for E-Commerce Images**|Unconfirmed|[2607.00920](http://arxiv.org/abs/2607.00920)|null|
-|**2026-07-01**|**LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives**|Unconfirmed|[2607.00784](http://arxiv.org/abs/2607.00784)|null|
-|**2026-07-01**|**M2Note: Continual Evolution of Vision Language Models via Mistake Notebook Learning**|Unconfirmed|[2607.00685](http://arxiv.org/abs/2607.00685)|null|
-|**2026-07-01**|**AdaBoosting Text Prompts for Vision-Language Models**|Unconfirmed|[2607.00684](http://arxiv.org/abs/2607.00684)|null|
-|**2026-07-01**|**DART: Difficulty-Adaptive Routing for Zero-Shot Video Temporal Grounding**|Unconfirmed|[2607.00672](http://arxiv.org/abs/2607.00672)|null|
-|**2026-07-01**|**Checked Program Recovery from Execution Video: A Sound Oracle for Untrusted Generators**|Unconfirmed|[2607.00635](http://arxiv.org/abs/2607.00635)|null|
-|**2026-07-01**|**MindEdit-Bench: Benchmarking Object-Level Counterfactual Spatial Reasoning in VLMs from In-the-Wild Photos**|Unconfirmed|[2607.00491](http://arxiv.org/abs/2607.00491)|**[link](https://huggingface.co/datasets/ZODAOfficial/MindEdit-Bench)**|
-|**2026-07-01**|**VLM-AR3L: Vision-Language Models for Absolute and Relative Rewards in Reinforcement Learning**|Unconfirmed|[2607.00483](http://arxiv.org/abs/2607.00483)|**[link](https://vlm-ar3l.github.io/})**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 40 / 131 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 40 / 132 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-41.html">41</a>
 <a href="./page-42.html">42</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-41.html" rel="next">下一页</a>
 </nav>
 

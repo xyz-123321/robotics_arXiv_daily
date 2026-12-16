@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 8 / 132 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|University of Technology Sydney<br>Adelaide University <small>[Source](https://arxiv.org/html/2611.25297)</small>|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
+|**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|Unconfirmed|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
+|**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|Oklahoma State University<br>OK <small>[Source](https://arxiv.org/html/2611.25243)</small>|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
+|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|ETH Zurich<br>Apple <small>[Source](https://arxiv.org/html/2611.25215)</small>|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
+|**2026-11-18**|**Recurrent Vision Language Models Solve the Shell Game**|Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.25210)</small>|[2611.25210](http://arxiv.org/abs/2611.25210)|null|
+|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.25199)</small>|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
+|**2026-11-18**|**UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation**|SSE<br>CUHKSZ <small>[Source](https://arxiv.org/html/2611.24941)</small>|[2611.24941](http://arxiv.org/abs/2611.24941)|**[link](https://ultratex.vercel.app/)**|
+|**2026-11-18**|**$Z$ -sight: Unifying Vision-Language-Action and Latent World Modeling**|Unconfirmed|[2611.24940](https://arxiv.org/abs/2611.24940)|**[link](https://junjieye.com/Z-sight/)**|
+|**2026-11-18**|**Read Together, Answer Apart: How Earlier Questions Help Vision-Language Models Look**|South China Normal University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24785)</small>|[2611.24785](http://arxiv.org/abs/2611.24785)|null|
 |**2026-11-18**|**Jeveration: System One Models Now Generate**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.24738)</small>|[2611.24738](http://arxiv.org/abs/2611.24738)|**[link](https://github.com/Carol-lyh/Jeveration)**|
 |**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Unconfirmed|[2611.24643](http://arxiv.org/abs/2611.24643)|null|
 |**2026-11-18**|**EgoJev: Finding Evidence in Egocentric Video by Reading VLM Decisions**|Harvard University <small>[Source](https://arxiv.org/html/2611.24616)</small>|[2611.24616](http://arxiv.org/abs/2611.24616)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling**|Unconfirmed|[2611.20507](https://arxiv.org/abs/2611.20507)|**[link](https://github.com/MengfeiD/VoxSAOR)**|
 |**2026-11-15**|**The Flip Test: Video World Models Fail to Learn the World State**|Google<br>DeepMind <small>[Source](https://arxiv.org/html/2611.19822)</small>|[2611.19822](https://arxiv.org/abs/2611.19822)|**[link](https://flip-test.github.io/)**|
 |**2026-11-15**|**Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning**|XMU<br>CUMT <small>[Source](https://arxiv.org/html/2611.19803)</small>|[2611.19803](https://arxiv.org/abs/2611.19803)|**[link](https://pros4d.github.io/)**|
-|**2026-11-13**|**Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging**|Sorbonne Université<br>CNRS <small>[Source](https://arxiv.org/html/2611.18891)</small>|[2611.18891](https://arxiv.org/abs/2611.18891)|null|
-|**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|AI<br>University of Huddersfield <small>[Source](https://arxiv.org/html/2611.18372)</small>|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
-|**2026-11-13**|**VLAN: Vision-Language Accessible Navigation**|Hunan University <small>[Source](https://arxiv.org/html/2611.18346)</small>|[2611.18346](https://arxiv.org/abs/2611.18346)|**[link](https://github.com/InSAI-Lab/VLAN)**|
-|**2026-11-13**|**Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation**|Unconfirmed|[2611.18298](https://arxiv.org/abs/2611.18298)|**[link](https://zihaolu001.github.io/oap-project/)**|
-|**2026-11-13**|**A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space**|Unconfirmed|[2611.18026](https://arxiv.org/abs/2611.18026)|null|
-|**2026-11-12**|**Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety**|McGill University <small>[Source](https://arxiv.org/html/2611.17566)</small>|[2611.17566](https://arxiv.org/abs/2611.17566)|null|
-|**2026-11-12**|**Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling**|Texas A&amp;M University<br>Oregon Health &amp; Science University <small>[Source](https://arxiv.org/html/2611.17105)</small>|[2611.17105](http://arxiv.org/abs/2611.17105)|**[link](https://github.com/Advanced-Vision-and-Learning-Lab/ALD_VLM)**|
-|**2026-11-12**|**Report of the 8th LSVOS Challenge: Mobile Unified Multimodal Understanding**|Unconfirmed|[2611.16925](http://arxiv.org/abs/2611.16925)|**[link](https://lsvos.github.io/mumu)**|
-|**2026-11-12**|**Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents**|Unconfirmed|[2611.16744](http://arxiv.org/abs/2611.16744)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 8 / 131 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 8 / 132 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-9.html">9</a>
 <a href="./page-10.html">10</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-9.html" rel="next">下一页</a>
 </nav>
 

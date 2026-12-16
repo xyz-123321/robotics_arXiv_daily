@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 43 / 131 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 43 / 132 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-44.html">44</a>
 <a href="./page-45.html">45</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-44.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-23**|**World Value Models for Robotic Manipulation**|Unconfirmed|[2606.24742](http://arxiv.org/abs/2606.24742)|null|
+|**2026-06-23**|**BioMedVR: Confusion-Aware Mixture-of-Prompt Experts for Biomedical Visual Reprogramming**|Unconfirmed|[2606.24740](http://arxiv.org/abs/2606.24740)|**[link](https://jxliu-ai.github.io/biomedvr-page/)**|
+|**2026-06-23**|**Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations**|Unconfirmed|[2606.24716](http://arxiv.org/abs/2606.24716)|**[link](https://github.com/JonasKlotz/sae-concept-eval)**|
+|**2026-06-23**|**Are Text-to-Image Models Inductivist Turkeys? A Counterfactual Benchmark for Causal Reasoning**|Unconfirmed|[2606.24548](http://arxiv.org/abs/2606.24548)|**[link](https://github.com/jylei16/CF-World.github.io)**|
+|**2026-06-23**|**VisCritic: Visual State Comparison as Process Reward for GUI Agents**|Unconfirmed|[2606.24525](http://arxiv.org/abs/2606.24525)|null|
+|**2026-06-23**|**Reinforcement Learning for Computer-Use Agents with Autonomous Evaluation**|Unconfirmed|[2606.24515](http://arxiv.org/abs/2606.24515)|null|
+|**2026-06-23**|**Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods**|Unconfirmed|[2606.24484](http://arxiv.org/abs/2606.24484)|**[link](https://github.com/YesianRohn/WATER)**|
+|**2026-06-23**|**P-MTP: Efficient Document Parsing via Multi-Token Prediction with Progressive Depth Scaling**|Unconfirmed|[2606.24447](http://arxiv.org/abs/2606.24447)|null|
+|**2026-06-23**|**EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**|Unconfirmed|[2606.24422](http://arxiv.org/abs/2606.24422)|**[link](https://leiyj23.github.io/EgoSAT/)**|
 |**2026-06-23**|**PHANTOM: A Large-Scale Dataset of Multimodal Adversarial Attacks for Vision-Language Models**|Unconfirmed|[2606.24388](http://arxiv.org/abs/2606.24388)|**[link](https://huggingface.co/datasets/it4lia/PHANTOM)**|
 |**2026-06-23**|**Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints**|Unconfirmed|[2606.24353](http://arxiv.org/abs/2606.24353)|null|
 |**2026-06-23**|**Ill-Posed by Design: Probing Evidence Use in VLMs**|Unconfirmed|[2606.24335](http://arxiv.org/abs/2606.24335)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-19**|**HPP: Hierarchical Programmatic Probing for Long Video Understanding by Decoupling Perception and Reasoning**|Unconfirmed|[2606.21734](http://arxiv.org/abs/2606.21734)|**[link](https://awaisrauf.com/HPP)**|
 |**2026-06-19**|**Chehre: An Emoji-Prompted Video Dataset for Perceptually Diverse Facial Expression Recognition**|Unconfirmed|[2606.21657](http://arxiv.org/abs/2606.21657)|null|
 |**2026-06-19**|**T-MOR: Learning Motion-Aware Skeleton Representations for Human Action Recognition**|Unconfirmed|[2606.21607](http://arxiv.org/abs/2606.21607)|null|
-|**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
-|**2026-06-19**|**Decoupling the Declarative from the Procedural in Vision-Language-Action Models**|Unconfirmed|[2606.21496](http://arxiv.org/abs/2606.21496)|null|
-|**2026-06-19**|**ASCII Art Turns LLMs into VLA Controllers**|Unconfirmed|[2606.21470](http://arxiv.org/abs/2606.21470)|null|
-|**2026-06-18**|**TimeProVe: Propose, then Verify for Efficient Long Video Temporal Reasoning in Activities of Daily Living**|Unconfirmed|[2606.20561](http://arxiv.org/abs/2606.20561)|null|
-|**2026-06-18**|**Scalable Training of Spatially Grounded 2D Vision-Language Models for Radiology**|Unconfirmed|[2606.20477](http://arxiv.org/abs/2606.20477)|null|
-|**2026-06-18**|**Spectral Query-Key Product Weight Steering for Training-Free VLM Hallucination Mitigation**|Unconfirmed|[2606.20419](http://arxiv.org/abs/2606.20419)|null|
-|**2026-06-18**|**SPOT-E: Test-Time Entropy Shaping with Visual Spotlights for Frozen VLMs**|Unconfirmed|[2606.20244](http://arxiv.org/abs/2606.20244)|**[link](https://github.com/YinBo0927/SPOT-E)**|
-|**2026-06-18**|**WeGenBench: A Multidimensional Diagnostic Benchmark towards Text-to-Image Model Optimization**|Unconfirmed|[2606.20100](http://arxiv.org/abs/2606.20100)|null|
-|**2026-06-18**|**Vision-Reasoning-Guided Occlusion Removal from Light Fields**|Unconfirmed|[2606.19985](http://arxiv.org/abs/2606.19985)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 43 / 131 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 43 / 132 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-44.html">44</a>
 <a href="./page-45.html">45</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-44.html" rel="next">下一页</a>
 </nav>
 

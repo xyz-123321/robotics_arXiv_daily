@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 128 / 132 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-127.html" rel="prev">上一页</a>
@@ -26,7 +26,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">128</span>
 <a href="./page-129.html">129</a>
 <a href="./page-130.html">130</a>
-<a href="./page-131.html">131</a>
+<span class="page-gap">…</span>
+<a href="./page-132.html">132</a>
 <a href="./page-129.html" rel="next">下一页</a>
 </nav>
 
@@ -34,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-29**|**Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization**|Unconfirmed|[2504.21063](http://arxiv.org/abs/2504.21063)|**[link](https://github.com/GongShuai8210/TRIP)**|
+|**2025-04-29**|**Real-Time Wayfinding Assistant for Blind and Low-Vision Users**|Unconfirmed|[2504.20976](http://arxiv.org/abs/2504.20976)|null|
+|**2025-04-29**|**FedMVP: Federated Multi-modal Visual Prompt Tuning for Vision-Language Models**|Unconfirmed|[2504.20860](http://arxiv.org/abs/2504.20860)|**[link](https://github.com/mainaksingha01/FedMVP)**|
+|**2025-04-29**|**In-Context Edit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer**|Unconfirmed|[2504.20690](http://arxiv.org/abs/2504.20690)|**[link](https://github.com/River-Zhang/ICEdit)**|
+|**2025-04-29**|**SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data**|Unconfirmed|[2504.20648](http://arxiv.org/abs/2504.20648)|null|
+|**2025-04-29**|**PRISM: Projection-based Reward Integration for Scene-Aware Real-to-Sim-to-Real Transfer with Few Demonstrations**|Unconfirmed|[2504.20520](http://arxiv.org/abs/2504.20520)|null|
+|**2025-04-29**|**Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception**|Unconfirmed|[2504.20468](http://arxiv.org/abs/2504.20468)|null|
+|**2025-04-29**|**Plant Disease Detection through Multimodal Large Language Models and Convolutional Neural Networks**|Unconfirmed|[2504.20419](http://arxiv.org/abs/2504.20419)|null|
+|**2025-04-29**|**FiLA-Video: Spatio-Temporal Compression for Fine-Grained Long Video Understanding**|Unconfirmed|[2504.20384](http://arxiv.org/abs/2504.20384)|null|
 |**2025-04-28**|**A Multimodal Pipeline for Clinical Data Extraction: Applying Vision-Language Models to Scans of Transfusion Reaction Reports**|Unconfirmed|[2504.20220](http://arxiv.org/abs/2504.20220)|null|
 |**2025-04-28**|**Weaving Context Across Images: Improving Vision-Language Models through Focus-Centric Visual Chains**|Unconfirmed|[2504.20199](http://arxiv.org/abs/2504.20199)|null|
 |**2025-04-28**|**SpatialReasoner: Towards Explicit and Generalizable 3D Spatial Reasoning**|Unconfirmed|[2504.20024](http://arxiv.org/abs/2504.20024)|**[link](https://spatial-reasoner.github.io)**|
@@ -75,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|Unconfirmed|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
 |**2025-04-22**|**LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale**|Unconfirmed|[2504.16030](http://arxiv.org/abs/2504.16030)|null|
 |**2025-04-24**|**Meta-Entity Driven Triplet Mining for Aligning Medical Vision-Language Models**|Unconfirmed|[2504.15929](http://arxiv.org/abs/2504.15929)|null|
-|**2025-04-21**|**CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting**|Unconfirmed|[2504.15485](http://arxiv.org/abs/2504.15485)|**[link](https://github.com/atinpothiraj/CAPTURe)**|
-|**2025-04-21**|**Eagle 2.5: Boosting Long-Context Post-Training for Frontier Vision-Language Models**|Unconfirmed|[2504.15271](http://arxiv.org/abs/2504.15271)|null|
-|**2025-04-21**|**KGMEL: Knowledge Graph-Enhanced Multimodal Entity Linking**|Unconfirmed|[2504.15135](http://arxiv.org/abs/2504.15135)|**[link](https://github.com/juyeonnn/kgmel)**|
-|**2025-04-21**|**Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation**|Unconfirmed|[2504.14988](http://arxiv.org/abs/2504.14988)|**[link](https://github.com/seu-vipgroup/fg-bmk)**|
-|**2025-04-21**|**VLM as Policy: Common-Law Content Moderation Framework for Short Video Platform**|Unconfirmed|[2504.14904](http://arxiv.org/abs/2504.14904)|null|
-|**2025-04-21**|**Object-Level Verbalized Confidence Calibration in Vision-Language Models via Semantic Perturbation**|Unconfirmed|[2504.14848](http://arxiv.org/abs/2504.14848)|null|
-|**2025-04-20**|**OmniV-Med: Scaling Medical Vision-Language Model for Universal Visual Understanding**|Unconfirmed|[2504.14692](http://arxiv.org/abs/2504.14692)|null|
-|**2025-04-20**|**NVSMask3D: Hard Visual Prompting with Camera Pose Interpolation for 3D Open Vocabulary Instance Segmentation**|Unconfirmed|[2504.14638](http://arxiv.org/abs/2504.14638)|null|
-|**2025-04-20**|**LGD: Leveraging Generative Descriptions for Zero-Shot Referring Image Segmentation**|Unconfirmed|[2504.14467](http://arxiv.org/abs/2504.14467)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 128 / 131 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 128 / 132 页 · 显示 6351–6400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-127.html" rel="prev">上一页</a>
@@ -98,7 +99,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">128</span>
 <a href="./page-129.html">129</a>
 <a href="./page-130.html">130</a>
-<a href="./page-131.html">131</a>
+<span class="page-gap">…</span>
+<a href="./page-132.html">132</a>
 <a href="./page-129.html" rel="next">下一页</a>
 </nav>
 

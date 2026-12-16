@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 89 / 132 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-90.html">90</a>
 <a href="./page-91.html">91</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-90.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-02**|**GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization**|Unconfirmed|[2512.02697](http://arxiv.org/abs/2512.02697)|**[link](https://github.com/MiliLab/GeoBridge)**|
+|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|Unconfirmed|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
+|**2025-12-01**|**PAI-Bench: A Comprehensive Benchmark For Physical AI**|Unconfirmed|[2512.01989](http://arxiv.org/abs/2512.01989)|null|
+|**2025-12-01**|**Low-Rank Prehab: Preparing Neural Networks for SVD Compression**|Unconfirmed|[2512.01980](http://arxiv.org/abs/2512.01980)|**[link](https://github.com/niqretnuh/PREHAB-SVD)**|
+|**2025-12-01**|**Chain-of-Ground: Improving GUI Grounding via Iterative Reasoning and Reference Feedback**|Unconfirmed|[2512.01979](http://arxiv.org/abs/2512.01979)|null|
+|**2025-12-01**|**GrndCtrl: Grounding World Models via Self-Supervised Reward Alignment**|Unconfirmed|[2512.01952](http://arxiv.org/abs/2512.01952)|null|
+|**2025-12-01**|**Script: Graph-Structured and Query-Conditioned Semantic Token Pruning for Multimodal Large Language Models**|Unconfirmed|[2512.01949](http://arxiv.org/abs/2512.01949)|**[link](https://01yzzyu.github.io/script.github.io/)**|
+|**2025-12-01**|**Guardian: Detecting Robotic Planning and Execution Errors with Vision-Language Models**|Unconfirmed|[2512.01946](http://arxiv.org/abs/2512.01946)|**[link](https://www.di.ens.fr/willow/research/guardian/)**|
+|**2025-12-01**|**Med-VCD: Mitigating Hallucination for Medical Large Vision Language Models through Visual Contrastive Decoding**|Unconfirmed|[2512.01922](http://arxiv.org/abs/2512.01922)|null|
 |**2025-12-01**|**PhyDetEx: Detecting and Explaining the Physical Plausibility of T2V Models**|Unconfirmed|[2512.01843](http://arxiv.org/abs/2512.01843)|**[link](https://github.com/Zeqing-Wang/PhyDetEx}{https://github.com/Zeqing-Wang/PhyDetEx)**|
 |**2025-12-01**|**CauSight: Learning to Supersense for Visual Causal Discovery**|Unconfirmed|[2512.01827](http://arxiv.org/abs/2512.01827)|**[link](https://github.com/OpenCausaLab/CauSight)**|
 |**2025-12-01**|**Seeing through Imagination: Learning Scene Geometry via Implicit Spatial World Modeling**|Unconfirmed|[2512.01821](http://arxiv.org/abs/2512.01821)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-26**|**IntAttention: A Fully Integer Attention Pipeline for Efficient Edge Inference**|Unconfirmed|[2511.21513](http://arxiv.org/abs/2511.21513)|**[link](https://github.com/WanliZhong/IntAttention)**|
 |**2025-11-26**|**From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings**|Unconfirmed|[2511.21428](http://arxiv.org/abs/2511.21428)|null|
 |**2025-11-26**|**SAM Guided Semantic and Motion Changed Region Mining for Remote Sensing Change Captioning**|Unconfirmed|[2511.21420](http://arxiv.org/abs/2511.21420)|**[link](https://github.com/Event-AHU/SAM_ChangeCaptioning)**|
-|**2025-11-26**|**Do Reasoning Vision-Language Models Inversely Scale in Test-Time Compute? A Distractor-centric Empirical Analysis**|Unconfirmed|[2511.21397](http://arxiv.org/abs/2511.21397)|null|
-|**2025-11-26**|**Monet: Reasoning in Latent Visual Space Beyond Images and Language**|Unconfirmed|[2511.21395](http://arxiv.org/abs/2511.21395)|**[link](https://github.com/NOVAglow646/Monet)**|
-|**2025-11-26**|**Thinking With Bounding Boxes: Enhancing Spatio-Temporal Video Grounding via Reinforcement Fine-Tuning**|Unconfirmed|[2511.21375](http://arxiv.org/abs/2511.21375)|null|
-|**2025-11-26**|**SurgMLLMBench: A Multimodal Large Language Model Benchmark Dataset for Surgical Scene Understanding**|Unconfirmed|[2511.21339](http://arxiv.org/abs/2511.21339)|null|
-|**2025-11-26**|**Co-Training Vision Language Models for Remote Sensing Multi-task Learning**|Unconfirmed|[2511.21272](http://arxiv.org/abs/2511.21272)|null|
-|**2025-11-26**|**Multi-Reward GRPO for Stable and Prosodic Single-Codebook TTS LLMs at Scale**|Unconfirmed|[2511.21270](http://arxiv.org/abs/2511.21270)|null|
-|**2025-11-26**|**AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs**|Unconfirmed|[2511.21251](http://arxiv.org/abs/2511.21251)|null|
-|**2025-11-26**|**Towards an Effective Action-Region Tracking Framework for Fine-grained Video Action Recognition**|Unconfirmed|[2511.21202](http://arxiv.org/abs/2511.21202)|null|
-|**2025-11-26**|**When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.21192](http://arxiv.org/abs/2511.21192)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 89 / 131 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 89 / 132 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-90.html">90</a>
 <a href="./page-91.html">91</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-90.html" rel="next">下一页</a>
 </nav>
 

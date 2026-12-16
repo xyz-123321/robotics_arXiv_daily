@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 9 / 132 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-10.html">10</a>
 <a href="./page-11.html">11</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-10.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-13**|**Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging**|Sorbonne Université<br>CNRS <small>[Source](https://arxiv.org/html/2611.18891)</small>|[2611.18891](https://arxiv.org/abs/2611.18891)|null|
+|**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|AI<br>University of Huddersfield <small>[Source](https://arxiv.org/html/2611.18372)</small>|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
+|**2026-11-13**|**VLAN: Vision-Language Accessible Navigation**|Hunan University <small>[Source](https://arxiv.org/html/2611.18346)</small>|[2611.18346](https://arxiv.org/abs/2611.18346)|**[link](https://github.com/InSAI-Lab/VLAN)**|
+|**2026-11-13**|**Objectives as Policies: Vision-Language Model Cost Programs for Contact-Rich Manipulation**|Unconfirmed|[2611.18298](https://arxiv.org/abs/2611.18298)|**[link](https://zihaolu001.github.io/oap-project/)**|
+|**2026-11-13**|**A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space**|Unconfirmed|[2611.18026](https://arxiv.org/abs/2611.18026)|null|
+|**2026-11-12**|**Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety**|McGill University <small>[Source](https://arxiv.org/html/2611.17566)</small>|[2611.17566](https://arxiv.org/abs/2611.17566)|null|
+|**2026-11-12**|**Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling**|Texas A&amp;M University<br>Oregon Health &amp; Science University <small>[Source](https://arxiv.org/html/2611.17105)</small>|[2611.17105](http://arxiv.org/abs/2611.17105)|**[link](https://github.com/Advanced-Vision-and-Learning-Lab/ALD_VLM)**|
+|**2026-11-12**|**Report of the 8th LSVOS Challenge: Mobile Unified Multimodal Understanding**|Unconfirmed|[2611.16925](http://arxiv.org/abs/2611.16925)|**[link](https://lsvos.github.io/mumu)**|
+|**2026-11-12**|**Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents**|Unconfirmed|[2611.16744](http://arxiv.org/abs/2611.16744)|null|
 |**2026-11-12**|**NSDL: Neuro-Symbolic Division of Labor for Multi-Robot Task Planning**|Zhejiang University<br>Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2611.16671)</small>|[2611.16671](https://arxiv.org/abs/2611.16671)|**[link](https://github.com/Xincheng-Tan/NSDL)**|
 |**2026-11-12**|**Safety as a Budget: Calibrating the Control Channel of Constrained GRPO for Vision-Language Models**|Lanzhou University <small>[Source](https://arxiv.org/html/2611.16628)</small>|[2611.16628](http://arxiv.org/abs/2611.16628)|null|
 |**2026-11-12**|**Do the Details Help the Whole? One-Way Transfer from Person Actions to Group Intent in VLMs on JRDB-Social**|Monash University<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.16581)</small>|[2611.16581](http://arxiv.org/abs/2611.16581)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Multimodal Road Closure Mapping via Cross-Modal Graph Attention**|Amazon <small>[Source](https://arxiv.org/html/2611.13192)</small>|[2611.13192](http://arxiv.org/abs/2611.13192)|null|
 |**2026-11-09**|**Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.12869)</small>|[2611.12869](http://arxiv.org/abs/2611.12869)|**[link](https://github.com/ExplainableML/prh-closer-look)**|
 |**2026-11-09**|**OptiCover: A Scalable and Multi-Surface Framework for Cold-Start Visual Optimization under Semantic Constraints**|Unconfirmed|[2611.12727](http://arxiv.org/abs/2611.12727)|null|
-|**2026-11-09**|**GeoScope: Training-Free Program Execution beyond the Counting Horizon for Ultra-High-Resolution Remote Sensing Question Answering**|Anhui University<br>Xiangtan University <small>[Source](https://arxiv.org/html/2611.12699)</small>|[2611.12699](http://arxiv.org/abs/2611.12699)|**[link](https://avalon-s.github.io/GeoScope/)**|
-|**2026-11-09**|**Evaluating Cross-Signal Coherence in Mammography Vision-Language Models**|Yonsei University<br>Emory University <small>[Source](https://arxiv.org/html/2611.12574)</small>|[2611.12574](http://arxiv.org/abs/2611.12574)|null|
-|**2026-11-09**|**GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery**|Dalhousie University<br>NS <small>[Source](https://arxiv.org/html/2611.12564)</small>|[2611.12564](http://arxiv.org/abs/2611.12564)|null|
-|**2026-11-09**|**EditJudge-Bench: Auditing VLM Image-Edit Judges with Synthetic Ground Truth**|Technical University of Denmark<br>Pioneer Centre for AI <small>[Source](https://arxiv.org/html/2611.12524)</small>|[2611.12524](http://arxiv.org/abs/2611.12524)|**[link](https://jenspars.github.io/EditJudge-Bench/)**|
-|**2026-11-09**|**TMT: Adapting CLIP to Infrared Imagery via Text-Derived Modality Knowledge Transfer**|College of Electronic Science and Technology<br>National University of Defense Technology <small>[Source](https://arxiv.org/html/2611.12345)</small>|[2611.12345](http://arxiv.org/abs/2611.12345)|null|
-|**2026-11-09**|**Harnessing Vision-Language Models for Federated Unsupervised Visual Recognition**|Unconfirmed|[2611.12187](http://arxiv.org/abs/2611.12187)|null|
-|**2026-11-09**|**Next-Generation Segmentation in Radiotherapy: A Narrative Review from Atlas-Based Methods to Agentic Vision-Language Models**|Technical University of Munich<br>BC <small>[Source](https://arxiv.org/html/2611.12085)</small>|[2611.12085](http://arxiv.org/abs/2611.12085)|null|
-|**2026-11-09**|**ExCritique: An Interactive Visual Interface to Evaluate AI-Generated Explanations at Scale**|University of Iowa <small>[Source](https://arxiv.org/html/2611.11932)</small>|[2611.11932](http://arxiv.org/abs/2611.11932)|null|
-|**2026-11-09**|**Where Does Proposal Selection Fail? Diagnosing Frozen Vision-Language Queries over Detector Proposals**|Auckland University of Technology<br>Guilin University of Electronic Technology <small>[Source](https://arxiv.org/html/2611.11873)</small>|[2611.11873](http://arxiv.org/abs/2611.11873)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 9 / 131 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 9 / 132 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-10.html">10</a>
 <a href="./page-11.html">11</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-10.html" rel="next">下一页</a>
 </nav>
 

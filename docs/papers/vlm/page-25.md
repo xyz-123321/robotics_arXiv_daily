@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 25 / 132 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-26.html">26</a>
 <a href="./page-27.html">27</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-26.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|Unconfirmed|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
+|**2026-09-04**|**Think-Verify-Revise: Neuro-Symbolic Visual Reasoning with Vision-Language Models and Dynamic Logic Tensor Networks**|Unconfirmed|[2609.05388](http://arxiv.org/abs/2609.05388)|**[link](https://github.com/homayoun-afshari/nesy)**|
+|**2026-09-04**|**Cross-Domain Tracker Adaptation Without Target-Domain Labels via Vision-Language Agents**|Unconfirmed|[2609.05239](http://arxiv.org/abs/2609.05239)|null|
+|**2026-09-04**|**From Vision to Language: Investigating Causal Information Flow in Multimodal Decision-Making**|Unconfirmed|[2609.05149](http://arxiv.org/abs/2609.05149)|null|
+|**2026-09-04**|**Learning 3D Editing without Paired Supervision via Generative Prior Distillation**|Unconfirmed|[2609.04942](http://arxiv.org/abs/2609.04942)|**[link](https://github.com/thiamine128/PriorEdit3D)**|
+|**2026-09-04**|**MM-IFEval-Pro: A Multilingual and Attack-Resistant Benchmark for Instruction-Following in Vision-Language Models**|Unconfirmed|[2609.04859](http://arxiv.org/abs/2609.04859)|null|
+|**2026-09-04**|**ElderBench: Benchmarking Autonomous Mobile Agents for Older Adults**|Unconfirmed|[2609.04850](http://arxiv.org/abs/2609.04850)|null|
+|**2026-09-04**|**Where to Look Matters: Learning Influential Views for VLM-based 3D Visual Grounding**|Unconfirmed|[2609.04741](http://arxiv.org/abs/2609.04741)|null|
+|**2026-09-04**|**Knowing What Not to Answer: Selective Non-Compliance in Vision-Language Models**|Unconfirmed|[2609.04720](http://arxiv.org/abs/2609.04720)|**[link](https://github.com/mz-kim/KoNA)**|
 |**2026-09-04**|**Latent-Aligned Reasoning for Multimodal Recommendation**|Unconfirmed|[2609.04645](http://arxiv.org/abs/2609.04645)|null|
 |**2026-09-04**|**Open-Set 3D Scene Graphs for Field Robotics: An Outdoor Case Study**|Unconfirmed|[2609.04607](http://arxiv.org/abs/2609.04607)|null|
 |**2026-09-04**|**PetQA: Benchmarking Veterinary Knowledge and Clinical Reasoning**|Unconfirmed|[2609.04598](http://arxiv.org/abs/2609.04598)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-01**|**MERGED: Multimodal Entity Resolution via Generated Expert Reasoning Distillation**|Unconfirmed|[2609.01913](http://arxiv.org/abs/2609.01913)|null|
 |**2026-09-01**|**Does Playing it Safe Count as Faithfulness? Reassessing LVLM Hallucination Mitigation Methods**|Unconfirmed|[2609.01888](http://arxiv.org/abs/2609.01888)|null|
 |**2026-09-01**|**Video2Reaction: Training Foundation Video Models to Predict Audience Reaction**|Unconfirmed|[2609.01816](http://arxiv.org/abs/2609.01816)|null|
-|**2026-09-01**|**MemeCULT-1K: Benchmarking South Asian Cultural Context and Humor Understanding of Multimodal Models**|Unconfirmed|[2609.01772](http://arxiv.org/abs/2609.01772)|null|
-|**2026-09-01**|**FairLens: Benchmarking Fairness in Vision-Language Models for High-Stakes Decision-Making**|Unconfirmed|[2609.01691](http://arxiv.org/abs/2609.01691)|**[link](https://vectorinstitute.github.io/fairlens)**|
-|**2026-09-02**|**Selective Agent Guidance via Entropy: Learning Autonomous Policies from Imperfect VLM Teachers**|Unconfirmed|[2609.01567](http://arxiv.org/abs/2609.01567)|null|
-|**2026-09-01**|**EdiTikZ: Scientific Figure Editing from Revision Trajectories**|Unconfirmed|[2609.01409](http://arxiv.org/abs/2609.01409)|**[link](https://github.com/NL2G/EdiTikZ)**|
-|**2026-09-01**|**Dyn-3D: Unveiling and Resolving Ego-Motion Ambiguity in Vision-Language Models**|Unconfirmed|[2609.01059](http://arxiv.org/abs/2609.01059)|null|
-|**2026-09-01**|**From Terminology to Diagrams: Visual-Instruction Generation for Scientific Diagram Understanding**|Unconfirmed|[2609.00948](http://arxiv.org/abs/2609.00948)|null|
-|**2026-09-01**|**A multicenter benchmark and clinically structured metric for coronary CTA report generation**|Unconfirmed|[2609.00909](http://arxiv.org/abs/2609.00909)|null|
-|**2026-09-01**|**The Visual Insensitivity Gap: Diagnosing When Vision-Language Models Fail to Use Visual Evidence**|Unconfirmed|[2609.00868](http://arxiv.org/abs/2609.00868)|null|
-|**2026-09-01**|**Benchmarking Vision-Language Models for Automated Pathology Diagnosis and Report Generation**|Unconfirmed|[2609.00866](http://arxiv.org/abs/2609.00866)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 25 / 131 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 25 / 132 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-26.html">26</a>
 <a href="./page-27.html">27</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-26.html" rel="next">下一页</a>
 </nav>
 

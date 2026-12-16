@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 120 / 132 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-121.html">121</a>
 <a href="./page-122.html">122</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-121.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-09**|**Mimicking or Reasoning: Rethinking Multi-Modal In-Context Learning in Vision-Language Models**|Unconfirmed|[2506.07936](http://arxiv.org/abs/2506.07936)|null|
+|**2025-06-09**|**SAM2Auto: Auto Annotation Using FLASH**|Unconfirmed|[2506.07850](http://arxiv.org/abs/2506.07850)|null|
+|**2025-06-09**|**Image Reconstruction as a Tool for Feature Analysis**|Unconfirmed|[2506.07803](http://arxiv.org/abs/2506.07803)|null|
+|**2025-06-09**|**Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger**|Unconfirmed|[2506.07785](http://arxiv.org/abs/2506.07785)|**[link](https://github.com/yannqi/RCTS-RAG)**|
+|**2025-06-09**|**Language-Vision Planner and Executor for Text-to-Visual Reasoning**|Unconfirmed|[2506.07778](http://arxiv.org/abs/2506.07778)|null|
+|**2025-06-10**|**ArchiLense: A Framework for Quantitative Analysis of Architectural Styles Based on Vision Large Language Models**|Unconfirmed|[2506.07739](http://arxiv.org/abs/2506.07739)|null|
+|**2025-06-09**|**OpenSplat3D: Open-Vocabulary 3D Instance Segmentation using Gaussian Splatting**|Unconfirmed|[2506.07697](http://arxiv.org/abs/2506.07697)|null|
+|**2025-06-09**|**Unblocking Fine-Grained Evaluation of Detailed Captions: An Explaining AutoRater and Critic-and-Revise Pipeline**|Unconfirmed|[2506.07631](http://arxiv.org/abs/2506.07631)|null|
+|**2025-06-09**|**Event-Priori-Based Vision-Language Model for Efficient Visual Understanding**|Unconfirmed|[2506.07627](http://arxiv.org/abs/2506.07627)|null|
 |**2025-06-10**|**SAFEFLOW: A Principled Protocol for Trustworthy and Transactional Autonomous Agent Systems**|Unconfirmed|[2506.07564](http://arxiv.org/abs/2506.07564)|null|
 |**2025-06-10**|**GTR-CoT: Graph Traversal as Visual Chain of Thought for Molecular Structure Recognition**|Unconfirmed|[2506.07553](http://arxiv.org/abs/2506.07553)|null|
 |**2025-06-09**|**Taking Flight with Dialogue: Enabling Natural Language Control for PX4-based Drone Agent**|Unconfirmed|[2506.07509](http://arxiv.org/abs/2506.07509)|**[link](https://github.com/limshoonkit/ros2-agent-ws)**|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-04**|**Vocabulary-free few-shot learning for Vision-Language Models**|Unconfirmed|[2506.04005](http://arxiv.org/abs/2506.04005)|**[link](https://github.com/MaxZanella/vocabulary-free-FSL)**|
 |**2025-06-04**|**DiffCAP: Diffusion-based Cumulative Adversarial Purification for Vision Language Models**|Unconfirmed|[2506.03933](http://arxiv.org/abs/2506.03933)|**[link](https://github.com/JasonFu1998/DiffCAP)**|
 |**2025-06-04**|**Zero-Shot Temporal Interaction Localization for Egocentric Videos**|Unconfirmed|[2506.03662](http://arxiv.org/abs/2506.03662)|**[link](https://github.com/IRMVLab/EgoLoc)**|
-|**2025-06-04**|**Spatial Understanding from Videos: Structured Prompts Meet Simulation Data**|Unconfirmed|[2506.03642](http://arxiv.org/abs/2506.03642)|null|
-|**2025-06-04**|**VLMs Can Aggregate Scattered Training Patches**|Unconfirmed|[2506.03614](http://arxiv.org/abs/2506.03614)|**[link](https://github.com/ZHZisZZ/visual-stitching)**|
-|**2025-06-04**|**BiMa: Towards Biases Mitigation for Text-Video Retrieval via Scene Element Guidance**|Unconfirmed|[2506.03589](http://arxiv.org/abs/2506.03589)|null|
-|**2025-06-04**|**MiMo-VL Technical Report**|Unconfirmed|[2506.03569](http://arxiv.org/abs/2506.03569)|**[link](https://github.com/XiaomiMiMo/MiMo-VL)**|
-|**2025-06-04**|**Target Semantics Clustering via Text Representations for Robust Universal Domain Adaptation**|Unconfirmed|[2506.03521](http://arxiv.org/abs/2506.03521)|null|
-|**2025-06-04**|**DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models**|Unconfirmed|[2506.03517](http://arxiv.org/abs/2506.03517)|**[link](https://snap-research.github.io/DenseDPO/)**|
-|**2025-06-04**|**POLARIS: A High-contrast Polarimetric Imaging Benchmark Dataset for Exoplanetary Disk Representation Learning**|Unconfirmed|[2506.03511](http://arxiv.org/abs/2506.03511)|**[link](https://github.com/astraeus999/POLARIS_img_analysis)**|
-|**2025-06-03**|**Toward Reliable VLM: A Fine-Grained Benchmark and Framework for Exposure, Bias, and Inference in Korean Street Views**|Unconfirmed|[2506.03371](http://arxiv.org/abs/2506.03371)|null|
-|**2025-06-03**|**Robustness in Both Domains: CLIP Needs a Robust Text Encoder**|Unconfirmed|[2506.03355](http://arxiv.org/abs/2506.03355)|**[link](https://github.com/LIONS-EPFL/LEAF)**|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 120 / 131 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 120 / 132 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-121.html">121</a>
 <a href="./page-122.html">122</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-121.html" rel="next">下一页</a>
 </nav>
 

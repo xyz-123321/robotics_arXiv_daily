@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1026 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -34,6 +34,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-18**|**StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening**|Unconfirmed|[2509.13200](http://arxiv.org/abs/2509.13200)|null|
+|**2025-09-14**|**Quantum deep reinforcement learning for humanoid robot navigation task**|Unconfirmed|[2509.11388](http://arxiv.org/abs/2509.11388)|null|
+|**2025-09-16**|**FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers**|Unconfirmed|[2509.11109](http://arxiv.org/abs/2509.11109)|null|
+|**2025-09-16**|**Data-fused Model Predictive Control with Guarantees: Application to Flying Humanoid Robots**|Unconfirmed|[2509.10353](http://arxiv.org/abs/2509.10353)|null|
+|**2025-09-11**|**MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos**|Unconfirmed|[2509.09769](http://arxiv.org/abs/2509.09769)|null|
+|**2025-09-11**|**AGILOped: Agile Open-Source Humanoid Robot for Research**|Unconfirmed|[2509.09364](http://arxiv.org/abs/2509.09364)|null|
+|**2025-09-09**|**Attribute-based Object Grounding and Robot Grasp Detection with Spatial Reasoning**|Unconfirmed|[2509.08126](http://arxiv.org/abs/2509.08126)|null|
 |**2025-09-09**|**Interactive Shaping of Granular Media Using Reinforcement Learning**|Unconfirmed|[2509.06469](http://arxiv.org/abs/2509.06469)|null|
 |**2025-09-06**|**Learning to Walk in Costume: Adversarial Motion Priors for Aesthetically Constrained Humanoids**|Unconfirmed|[2509.05581](http://arxiv.org/abs/2509.05581)|null|
 |**2025-09-08**|**Hierarchical Reduced-Order Model Predictive Control for Robust Locomotion on Humanoid Robots**|Unconfirmed|[2509.04722](http://arxiv.org/abs/2509.04722)|null|
@@ -77,17 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-27**|**LRR-Bench: Left, Right or Rotate? Vision-Language models Still Struggle With Spatial Understanding Tasks**|Unconfirmed|[2507.20174](http://arxiv.org/abs/2507.20174)|**[link](https://github.com/kong13661/LRR-Bench)**|
 |**2025-07-25**|**How Age Influences the Interpretation of Emotional Body Language in Humanoid Robots -- long paper version**|Unconfirmed|[2507.19335](http://arxiv.org/abs/2507.19335)|null|
 |**2025-07-24**|**Experimental Comparison of Whole-Body Control Formulations for Humanoid Robots in Task Acceleration and Task Force Spaces**|Unconfirmed|[2507.18502](http://arxiv.org/abs/2507.18502)|**[link](https://youtu.be/Nfm50ycz-FU)**|
-|**2025-07-22**|**Humanoid Robot Whole-body Geometric Calibration with Embedded Sensors and a Single Plane**|Unconfirmed|[2507.16369](http://arxiv.org/abs/2507.16369)|null|
-|**2025-07-20**|**Integrating Reason-Based Moral Decision-Making in the Reinforcement Learning Architecture**|Unconfirmed|[2507.15895](http://arxiv.org/abs/2507.15895)|null|
-|**2025-07-21**|**EMP: Executable Motion Prior for Humanoid Robot Standing Upper-body Motion Imitation**|Unconfirmed|[2507.15649](http://arxiv.org/abs/2507.15649)|null|
-|**2025-07-16**|**Robot Drummer: Learning Rhythmic Skills for Humanoid Drumming**|Unconfirmed|[2507.11498](http://arxiv.org/abs/2507.11498)|null|
-|**2025-07-15**|**From Production Logistics to Smart Manufacturing: The Vision for a New RoboCup Industrial League**|Unconfirmed|[2507.11402](http://arxiv.org/abs/2507.11402)|null|
-|**2025-07-14**|**Physics-Informed Neural Networks with Unscented Kalman Filter for Sensorless Joint Torque Estimation in Humanoid Robots**|Unconfirmed|[2507.10105](http://arxiv.org/abs/2507.10105)|null|
-|**2025-07-11**|**Learning Robust Motion Skills via Critical Adversarial Attacks for Humanoid Robots**|Unconfirmed|[2507.08303](http://arxiv.org/abs/2507.08303)|null|
 
 </div>
 
-<p class="page-summary">共 1026 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1033 篇 · 第 18 / 21 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

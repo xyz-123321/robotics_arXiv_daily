@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 83 / 132 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-84.html">84</a>
 <a href="./page-85.html">85</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-84.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-26**|**Training-free Conditional Image Embedding Framework Leveraging Large Vision Language Models**|Unconfirmed|[2512.21860](http://arxiv.org/abs/2512.21860)|null|
+|**2025-12-26**|**Few Tokens Matter: Entropy Guided Attacks on Vision-Language Models**|Unconfirmed|[2512.21815](http://arxiv.org/abs/2512.21815)|null|
+|**2025-12-25**|**Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models**|Unconfirmed|[2512.21778](http://arxiv.org/abs/2512.21778)|null|
+|**2025-12-25**|**MAction-SocialNav: Multi-Action Socially Compliant Navigation via Reasoning-enhanced Prompt Tuning**|Unconfirmed|[2512.21722](http://arxiv.org/abs/2512.21722)|null|
+|**2025-12-25**|**Towards Responsible and Explainable AI Agents with Consensus-Driven Reasoning**|Unconfirmed|[2512.21699](http://arxiv.org/abs/2512.21699)|null|
+|**2025-12-25**|**SlideChain: Semantic Provenance for Lecture Understanding via Blockchain Registration**|Unconfirmed|[2512.21684](http://arxiv.org/abs/2512.21684)|null|
+|**2025-12-25**|**The Deepfake Detective: Interpreting Neural Forensics Through Sparse Features and Manifolds**|Unconfirmed|[2512.21670](http://arxiv.org/abs/2512.21670)|null|
+|**2025-12-25**|**Training-Free Disentangled Text-Guided Image Editing via Sparse Latent Constraints**|Unconfirmed|[2512.21637](http://arxiv.org/abs/2512.21637)|null|
+|**2025-12-25**|**A Medical Multimodal Diagnostic Framework Integrating Vision-Language Models and Logic Tree Reasoning**|Unconfirmed|[2512.21583](http://arxiv.org/abs/2512.21583)|null|
 |**2025-12-25**|**Towards Long-window Anchoring in Vision-Language Model Distillation**|Unconfirmed|[2512.21576](http://arxiv.org/abs/2512.21576)|null|
 |**2025-12-25**|**Toward Intelligent Scene Augmentation for Context-Aware Object Placement and Sponsor-Logo Integration**|Unconfirmed|[2512.21560](http://arxiv.org/abs/2512.21560)|null|
 |**2025-12-25**|**Hierarchy-Aware Fine-Tuning of Vision-Language Models**|Unconfirmed|[2512.21529](http://arxiv.org/abs/2512.21529)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-22**|**MaP-AVR: A Meta-Action Planner for Agents Leveraging Vision Language Models and Retrieval-Augmented Generation**|Unconfirmed|[2512.19453](http://arxiv.org/abs/2512.19453)|null|
 |**2025-12-22**|**EchoTrail-GUI: Building Actionable Memory for GUI Agents via Critic-Guided Self-Exploration**|Unconfirmed|[2512.19396](http://arxiv.org/abs/2512.19396)|null|
 |**2025-12-22**|**SafeMed-R1: Adversarial Reinforcement Learning for Generalizable and Robust Medical Reasoning in Vision-Language Models**|Unconfirmed|[2512.19317](http://arxiv.org/abs/2512.19317)|null|
-|**2025-12-22**|**Bridging Semantics and Geometry: A Decoupled LVLM-SAM Framework for Reasoning Segmentation in Remote Sensing**|Unconfirmed|[2512.19302](http://arxiv.org/abs/2512.19302)|null|
-|**2025-12-22**|**Towards Minimal Fine-Tuning of VLMs**|Unconfirmed|[2512.19219](http://arxiv.org/abs/2512.19219)|null|
-|**2025-12-22**|**Vision-Language-Policy Model for Dynamic Robot Task Planning**|Unconfirmed|[2512.19178](http://arxiv.org/abs/2512.19178)|null|
-|**2025-12-22**|**Watch Closely: Mitigating Object Hallucinations in Large Vision-Language Models with Disentangled Decoding**|Unconfirmed|[2512.19070](http://arxiv.org/abs/2512.19070)|**[link](https://github.com/rickeyhhh/Hallucination-Disentangled-Decoding)**|
-|**2025-12-21**|**Delta-LLaVA: Base-then-Specialize Alignment for Token-Efficient Vision-Language Models**|Unconfirmed|[2512.18910](http://arxiv.org/abs/2512.18910)|null|
-|**2025-12-21**|**Thinking Beyond Labels: Vocabulary-Free Fine-Grained Recognition using Reasoning-Augmented LMMs**|Unconfirmed|[2512.18897](http://arxiv.org/abs/2512.18897)|null|
-|**2025-12-21**|**Revealing Perception and Generation Dynamics in LVLMs: Mitigating Hallucinations via Validated Dominance Correction**|Unconfirmed|[2512.18813](http://arxiv.org/abs/2512.18813)|null|
-|**2025-12-21**|**ChronoDreamer: Action-Conditioned World Model as an Online Simulator for Robotic Planning**|Unconfirmed|[2512.18619](http://arxiv.org/abs/2512.18619)|null|
-|**2025-12-21**|**SimpleCall: A Lightweight Image Restoration Agent in Label-Free Environments with MLLM Perceptual Feedback**|Unconfirmed|[2512.18599](http://arxiv.org/abs/2512.18599)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 83 / 131 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 83 / 132 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-84.html">84</a>
 <a href="./page-85.html">85</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-84.html" rel="next">下一页</a>
 </nav>
 

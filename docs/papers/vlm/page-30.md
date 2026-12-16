@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-15 14:11（北京时间）。
+最近成功抓取：2026-12-16 10:01（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6550 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 30 / 132 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-18**|**Learning What Not to Learn: Adversarial Disentangled Prompt Tuning for Robust Vision-Language Models**|Unconfirmed|[2608.17306](http://arxiv.org/abs/2608.17306)|**[link](https://github.com/cheny02/ADAPT-ACMMM2026)**|
+|**2026-08-18**|**Co-RL: Unsupervised Reasoning Emerges from Diverse Cohort in Multi-agent RL**|Unconfirmed|[2608.17253](http://arxiv.org/abs/2608.17253)|**[link](https://github.com/DrStranded/Co-RL)**|
+|**2026-08-17**|**Which Source Wins? Task-Dependent Reliance in Vision-Language Models**|Unconfirmed|[2608.17205](http://arxiv.org/abs/2608.17205)|**[link](https://github.com/Ro-netizen004/multimodal-arbitration-artifact)**|
+|**2026-08-17**|**Expressivity In Multimodal Contrastive Learning**|Unconfirmed|[2608.17203](http://arxiv.org/abs/2608.17203)|null|
+|**2026-08-17**|**PDDL-ART: Autonomous Symbolic Abstraction From Demonstration For Long-Horizon Robotic Manipulation Using Vision-Language Models**|Unconfirmed|[2608.17146](http://arxiv.org/abs/2608.17146)|null|
+|**2026-08-17**|**PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents**|Unconfirmed|[2608.17129](http://arxiv.org/abs/2608.17129)|**[link](https://github.com/vineet2104/MG-VQA)**|
+|**2026-08-17**|**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**|Unconfirmed|[2608.16978](http://arxiv.org/abs/2608.16978)|null|
+|**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|Unconfirmed|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
+|**2026-08-17**|**Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models**|Unconfirmed|[2608.16805](http://arxiv.org/abs/2608.16805)|null|
 |**2026-08-17**|**Neurosymbolic Embodied Agents**|Unconfirmed|[2608.16794](http://arxiv.org/abs/2608.16794)|null|
 |**2026-08-17**|**TransAnyText: Translating Arbitrary Text in E-commerce Images via Structured Visual Generation**|Unconfirmed|[2608.16284](http://arxiv.org/abs/2608.16284)|null|
 |**2026-08-17**|**Seeing Before Answering: Training-Free Visual Layer Profiling for Vision-Language Models**|Unconfirmed|[2608.16263](http://arxiv.org/abs/2608.16263)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-13**|**Polish Medical Visual Question Answering: Vision-Language Models Underutilize Visual Evidence**|Unconfirmed|[2608.12928](http://arxiv.org/abs/2608.12928)|null|
 |**2026-08-13**|**NaviDC-OCR: Navigating Document Parsing Across Digital and Camera-Captured Documents**|Unconfirmed|[2608.12898](http://arxiv.org/abs/2608.12898)|null|
 |**2026-08-13**|**The Role of Natural Language Understanding in Multimodal Video-Based Dengue Diagnosis**|Unconfirmed|[2608.12677](http://arxiv.org/abs/2608.12677)|null|
-|**2026-08-12**|**StrAD: A Streaming Method and Benchmark for Audio Description Generation for Long-form Videos**|Unconfirmed|[2608.12549](http://arxiv.org/abs/2608.12549)|null|
-|**2026-08-12**|**MASCOT: Model-Aware Submodular Coverage for Composite-Attribute Text-to-Image Retrieval**|Unconfirmed|[2608.12532](http://arxiv.org/abs/2608.12532)|null|
-|**2026-08-12**|**Can Vision-Language Models Assess Proxemic Risk from Egocentric Robot Images?**|Unconfirmed|[2608.12515](http://arxiv.org/abs/2608.12515)|null|
-|**2026-08-12**|**SCOUT: Unlocking Enhanced Spatial Reasoning via Structured Chain-of-Thought and Multi-Objective Process Reward**|Unconfirmed|[2608.12220](http://arxiv.org/abs/2608.12220)|null|
-|**2026-08-12**|**Look What the Probes Dragged In! Real-World Chest X-ray Shortcuts in MedCLIP**|Unconfirmed|[2608.12086](http://arxiv.org/abs/2608.12086)|**[link](https://github.com/nikodice4/MedCLIP_shortcuts)**|
-|**2026-08-12**|**Do You See What You Draw? A Semantic Closed-Loop Framework for Holistic Evaluation of Unified Multimodal Models**|Unconfirmed|[2608.11907](http://arxiv.org/abs/2608.11907)|null|
-|**2026-08-12**|**LookBack: Where and How to Score LVLM Responses via Visual Reference Usage**|Unconfirmed|[2608.11847](http://arxiv.org/abs/2608.11847)|**[link](https://github.com/bscho333/LookBack)**|
-|**2026-08-12**|**How China-Origin Vision-Language Models Move from Refusal to Reframing in State Alignment**|Unconfirmed|[2608.11816](http://arxiv.org/abs/2608.11816)|null|
-|**2026-08-12**|**HUGIN: Enhancing Vision-Language Planning for Autonomous Logistics Sorting**|Unconfirmed|[2608.11692](http://arxiv.org/abs/2608.11692)|null|
 
 </div>
 
-<p class="page-summary">共 6550 篇 · 第 30 / 131 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6559 篇 · 第 30 / 132 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-31.html">31</a>
 <a href="./page-32.html">32</a>
 <span class="page-gap">…</span>
-<a href="./page-131.html">131</a>
+<a href="./page-132.html">132</a>
 <a href="./page-31.html" rel="next">下一页</a>
 </nav>
 
