@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -8,6 +9,7 @@ from unittest.mock import patch
 import yaml
 
 import daily_arxiv
+from daily_schedule import fetch_due
 
 
 def result(paper_id, comment=None, summary=""):
@@ -19,6 +21,35 @@ def row(code="null", title="Example | title"):
 
 
 class UpdateTests(unittest.TestCase):
+    def test_scheduled_checks_retry_until_a_success_in_this_window(self):
+        now = datetime.fromisoformat("2026-12-17T12:37:00+08:00")
+        for last in (None, "2026-12-16T02:01:22+00:00", "2026-12-17T08:16:59+08:00"):
+            self.assertTrue(fetch_due("schedule", last, now))
+        for last in ("2026-12-17T00:17:00+00:00", "2026-12-17T10:00:00+08:00"):
+            self.assertFalse(fetch_due("schedule", last, now))
+            for event in ("push", "workflow_dispatch"):
+                self.assertTrue(fetch_due(event, last, now))
+
+    def test_delayed_schedule_across_beijing_midnight(self):
+        last = "2026-12-16T14:37:00+00:00"
+        late = datetime.fromisoformat("2026-12-17T01:20:00+08:00")
+        morning = datetime.fromisoformat("2026-12-17T08:17:00+08:00")
+        self.assertFalse(fetch_due("schedule", last, late))
+        self.assertTrue(fetch_due("schedule", late.isoformat(), morning))
+
+    def test_daily_gate_runs_after_checkout_and_guards_all_update_steps(self):
+        root = Path(__file__).resolve().parents[1]
+        workflow = yaml.load((root / ".github/workflows/cv-arxiv-daily.yml").read_text(), Loader=yaml.BaseLoader)
+        self.assertEqual([entry["cron"] for entry in workflow["on"]["schedule"]],
+                         ["17 0 * * *", "37 4,9,14 * * *"])
+        self.assertIn("daily_schedule.py", workflow["on"]["push"]["paths"])
+        steps = workflow["jobs"]["build"]["steps"]
+        self.assertEqual(steps[0]["with"]["ref"], "${{ github.ref_name }}")
+        self.assertEqual(steps[1]["run"], "python3 daily_schedule.py")
+        self.assertEqual(steps[1]["id"], "daily")
+        for step in steps[2:]:
+            self.assertIn("steps.daily.outputs.due == 'true'", step["if"])
+
     def test_prefers_repository_over_project_and_strips_punctuation(self):
         paper = result("2610.00001", "Project: https://example.org/project. Code: https://github.com/example/robot).")
         self.assertEqual(daily_arxiv.extract_code_link(paper), "https://github.com/example/robot")
