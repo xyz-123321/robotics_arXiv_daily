@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1033 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1047 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-06**|**Cooperative Long Rope Skipping via Multi-Agent Reinforcement Learning**|Unconfirmed|[2606.08064](http://arxiv.org/abs/2606.08064)|null|
+|**2026-06-06**|**IntentNav: Learning Spatial-Visual Object Navigation from Human Demonstrations**|Unconfirmed|[2606.08029](http://arxiv.org/abs/2606.08029)|null|
+|**2026-06-09**|**HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers**|Unconfirmed|[2606.06493](http://arxiv.org/abs/2606.06493)|**[link](https://lzyang2000.github.io/HANDOFF/)**|
+|**2026-06-04**|**MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation**|Unconfirmed|[2606.06139](http://arxiv.org/abs/2606.06139)|null|
+|**2026-06-04**|**LadderMan: Learning Humanoid Perceptive Ladder Climbing**|Unconfirmed|[2606.05873](http://arxiv.org/abs/2606.05873)|null|
+|**2026-06-03**|**Flash-WAM: Modality-Aware Distillation for World Action Models**|Unconfirmed|[2606.05254](http://arxiv.org/abs/2606.05254)|**[link](https://flashwam.github.io)**|
+|**2026-06-03**|**GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors**|Unconfirmed|[2606.05160](http://arxiv.org/abs/2606.05160)|**[link](https://research.nvidia.com/labs/dair/grail/)**|
+|**2026-06-03**|**M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking**|Unconfirmed|[2606.04829](http://arxiv.org/abs/2606.04829)|**[link](https://github.com/Renforce-Dynamics/MultiModalWBC)**|
+|**2026-06-03**|**CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation**|Unconfirmed|[2606.04718](http://arxiv.org/abs/2606.04718)|null|
+|**2026-06-02**|**Let the Dynamics Flow: Stable Flow Matching Dynamical Systems**|Unconfirmed|[2606.03834](http://arxiv.org/abs/2606.03834)|null|
+|**2026-06-02**|**Bionic Human-Motion Style Transfer for Physically Executable Whole-Body Control of Humanoid Robots**|Unconfirmed|[2606.03536](http://arxiv.org/abs/2606.03536)|**[link](https://huangtc233.github.io/bionic-style-transfer/)**|
+|**2026-06-02**|**Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots**|Unconfirmed|[2606.03476](http://arxiv.org/abs/2606.03476)|**[link](https://huangtc233.github.io/human2humanoid_website/)**|
+|**2026-06-02**|**PHASOR: Phase-Anchored Universal Action Representations for Humanoid Embodiments**|Unconfirmed|[2606.01851](http://arxiv.org/abs/2606.01851)|null|
+|**2026-05-31**|**LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World**|Unconfirmed|[2606.01458](http://arxiv.org/abs/2606.01458)|**[link](https://legsvla.github.io/)**|
 |**2026-05-30**|**Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion**|Unconfirmed|[2606.00637](http://arxiv.org/abs/2606.00637)|null|
 |**2026-05-29**|**Constrained Whole-Body Tracking for Humanoid Robots**|Unconfirmed|[2606.00374](http://arxiv.org/abs/2606.00374)|null|
 |**2026-05-29**|**HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads**|Unconfirmed|[2606.00252](http://arxiv.org/abs/2606.00252)|null|
@@ -71,24 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-18**|**Leveraging VR Robot Games to Facilitate Data Collection for Embodied Intelligence Tasks**|Unconfirmed|[2604.16903](http://arxiv.org/abs/2604.16903)|null|
 |**2026-04-16**|**Switch: Learning Agile Skills Switching for Humanoid Robots**|Unconfirmed|[2604.14834](http://arxiv.org/abs/2604.14834)|null|
 |**2026-04-14**|**Vectorizing Projection in Manifold-Constrained Motion Planning for Real-Time Whole-Body Control**|Unconfirmed|[2604.13323](http://arxiv.org/abs/2604.13323)|null|
-|**2026-04-27**|**Learning Versatile Humanoid Manipulation with Touch Dreaming**|Unconfirmed|[2604.13015](http://arxiv.org/abs/2604.13015)|null|
-|**2026-04-14**|**Tree Learning: A Multi-Skill Continual Learning Framework for Humanoid Robots**|Unconfirmed|[2604.12909](http://arxiv.org/abs/2604.12909)|null|
-|**2026-04-13**|**Safe Human-to-Humanoid Motion Imitation Using Control Barrier Functions**|Unconfirmed|[2604.11447](http://arxiv.org/abs/2604.11447)|null|
-|**2026-04-17**|**CLAW: Composable Language-Annotated Whole-body Motion Generation**|Unconfirmed|[2604.11251](http://arxiv.org/abs/2604.11251)|**[link](https://github.com/JianuoCao/CLAW)**|
-|**2026-04-10**|**Physically Grounded 3D Generative Reconstruction under Hand Occlusion using Proprioception and Multi-Contact Touch**|Unconfirmed|[2604.09100](http://arxiv.org/abs/2604.09100)|null|
-|**2026-04-09**|**HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation**|Unconfirmed|[2604.07993](http://arxiv.org/abs/2604.07993)|**[link](https://hex-humanoid.github.io/)**|
-|**2026-04-07**|**Beyond Tools and Persons: Who Are They? Classifying Robots and AI Agents for Proportional Governance**|Unconfirmed|[2604.05568](http://arxiv.org/abs/2604.05568)|null|
-|**2026-04-05**|**Dynamic Whole-Body Dancing with Humanoid Robots -- A Model-Based Control Approach**|Unconfirmed|[2604.03999](http://arxiv.org/abs/2604.03999)|null|
-|**2026-04-03**|**A Rapid Instrument Exchange System for Humanoid Robots in Minimally Invasive Surgery**|Unconfirmed|[2604.02707](http://arxiv.org/abs/2604.02707)|null|
-|**2026-04-08**|**A Dynamic Toolkit for Transmission Characteristics of Precision Reducers with Explicit Contact Geometry**|Unconfirmed|[2604.02387](http://arxiv.org/abs/2604.02387)|null|
-|**2026-04-02**|**Realistic Lip Motion Generation Based on 3D Dynamic Viseme and Coarticulation Modeling for Human-Robot Interaction**|Unconfirmed|[2604.01756](http://arxiv.org/abs/2604.01756)|**[link](https://github.com/yuesheng21/Phoneme-to-Lip-14DOF)**|
-|**2026-04-01**|**BAT: Balancing Agility and Stability via Online Policy Switching for Long-Horizon Whole-Body Humanoid Control**|Unconfirmed|[2604.01064](http://arxiv.org/abs/2604.01064)|null|
-|**2026-04-01**|**Learning Humanoid Navigation from Human Data**|Unconfirmed|[2604.00416](http://arxiv.org/abs/2604.00416)|null|
-|**2026-03-31**|**DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors**|Unconfirmed|[2604.00202](http://arxiv.org/abs/2604.00202)|null|
 
 </div>
 
-<p class="page-summary">共 1033 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1047 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

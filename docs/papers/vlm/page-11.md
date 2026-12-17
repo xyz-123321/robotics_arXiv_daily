@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6559 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](http://arxiv.org/abs/2611.08308)|null|
+|**2026-11-05**|**Multimodal Hierarchical Mixture-of-Experts for 3D Medical Vision-Language Modeling**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.08185)</small>|[2611.08185](http://arxiv.org/abs/2611.08185)|null|
+|**2026-11-05**|**ATHAAR: A Medieval Scientific Arabic Manuscript Dataset for Handwritten Text Recognition**|IRIT<br>Université de Toulouse <small>[Source](https://arxiv.org/html/2611.08091)</small>|[2611.08091](http://arxiv.org/abs/2611.08091)|null|
+|**2026-11-05**|**NutriVisRAG: Multimodal Exemplar Grounding for Nutrient Estimation with Vision-Language Models**|University of Bern<br>Maastricht University Medical Centre+ <small>[Source](https://arxiv.org/html/2611.08054)</small>|[2611.08054](http://arxiv.org/abs/2611.08054)|null|
+|**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
+|**2026-11-05**|**PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion**|Shanghai Jiao Tong University<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.07679)</small>|[2611.07679](http://arxiv.org/abs/2611.07679)|null|
+|**2026-11-05**|**Egocentric Action Recognition with Objects and Vision-Language Affordances**|University of Alicante<br>Aalborg University <small>[Source](https://arxiv.org/html/2611.07673)</small>|[2611.07673](http://arxiv.org/abs/2611.07673)|null|
+|**2026-11-05**|**TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs**|Vanderbilt University<br>NVIDIA\[0.5em\] <small>[Source](https://arxiv.org/html/2611.07593)</small>|[2611.07593](http://arxiv.org/abs/2611.07593)|null|
+|**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|The Chinese University of Hong Kong, Shenzhen<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.07532)</small>|[2611.07532](http://arxiv.org/abs/2611.07532)|null|
+|**2026-11-05**|**Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model**|University of Sydney<br>TokenRhythm Technologies <small>[Source](https://arxiv.org/html/2611.07513)</small>|[2611.07513](http://arxiv.org/abs/2611.07513)|**[link](https://github.com/lose4578/Concertina)**|
+|**2026-11-05**|**MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments**|Stanford University <small>[Source](https://arxiv.org/html/2611.07417)</small>|[2611.07417](http://arxiv.org/abs/2611.07417)|null|
+|**2026-11-05**|**Where Do Reported Long-Video QA Gains Come From? A Controlled Audit of Frame Selection, Evidence Injection, and Expert Routing**|Unconfirmed|[2611.07329](http://arxiv.org/abs/2611.07329)|**[link](https://github.com/mikeslin-ir/long-video-qa-audit)**|
+|**2026-11-04**|**Compositional Unalignment: Auditing Safety in Large Vision-Language Models**|Emory University <small>[Source](https://arxiv.org/html/2611.07216)</small>|[2611.07216](http://arxiv.org/abs/2611.07216)|null|
+|**2026-11-04**|**SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.07063)</small>|[2611.07063](http://arxiv.org/abs/2611.07063)|**[link](https://github.com/MR-Sherif/SD-LoRA.git)**|
+|**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.06993)</small>|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
+|**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.06854)</small>|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
+|**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|The Hong Kong University of Science and Technology<br>Tencent <small>[Source](https://arxiv.org/html/2611.06748)</small>|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
 |**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
 |**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|Alibaba Group <small>[Source](https://arxiv.org/html/2611.06433)</small>|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
 |**2026-11-04**|**Beyond Scene Shortcuts: Action-Centric Video-Text Alignment for Fine-Grained Action Understanding**|Unconfirmed|[2611.06302](http://arxiv.org/abs/2611.06302)|null|
@@ -68,27 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**GroundSeek-CXR: Retrospective Evaluation-Guided Active Observation Framework for Multi-Label Chest Radiography Diagnosis**|Unconfirmed|[2611.04286](http://arxiv.org/abs/2611.04286)|null|
 |**2026-11-03**|**AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds**|Tencent<br>Jilin University <small>[Source](https://arxiv.org/html/2611.04241)</small>|[2611.04241](http://arxiv.org/abs/2611.04241)|null|
 |**2026-11-03**|**Co-Occurrence Priors Override Visual Spatial Evidence: Understanding False Alarms in Vision-Language Models for Construction Struck-By Hazard Detection**|Unconfirmed|[2611.04112](http://arxiv.org/abs/2611.04112)|null|
-|**2026-11-02**|**SurgEye: Instruction Tuning-Free Perception-Reasoning Framework for Surgical Scene Understanding**|Unconfirmed|[2611.04012](http://arxiv.org/abs/2611.04012)|null|
-|**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2611.04006)</small>|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
-|**2026-11-02**|**Behavioral Affinity Transduction for Zero-Shot Vision-Language Classification**|Unconfirmed|[2611.03132](http://arxiv.org/abs/2611.03132)|null|
-|**2026-11-02**|**SurgPace: Complexity-Aware Progressive Distillation for Surgical Multimodal Large Language Models**|The Chinese University of Hong Kong<br>Stanford University <small>[Source](https://arxiv.org/html/2611.03125)</small>|[2611.03125](http://arxiv.org/abs/2611.03125)|**[link](https://github.com/hezhicheng2002/SurgPace)**|
-|**2026-11-02**|**DR Pixel: Page-Native Deep Research with Vision-Language Models**|NYU<br>Toyota <small>[Source](https://arxiv.org/html/2611.03097)</small>|[2611.03097](http://arxiv.org/abs/2611.03097)|null|
-|**2026-11-02**|**VL-Dedup: Graded Multimodal Entity Resolution for Image-Text Data Deduplication**|Zhejiang University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.03080)</small>|[2611.03080](http://arxiv.org/abs/2611.03080)|null|
-|**2026-11-02**|**VLM-as-a-Judge for Person Re-Identification**|University of Alicante<br>LIGM <small>[Source](https://arxiv.org/html/2611.03027)</small>|[2611.03027](http://arxiv.org/abs/2611.03027)|**[link](https://github.com/bdager/JudgeReID)**|
-|**2026-11-02**|**VizDAGuide: Misleading Chart Question Answering in Compact Vision Language Models via DAG-Structured Supervision**|East China Normal University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.03023)</small>|[2611.03023](http://arxiv.org/abs/2611.03023)|null|
-|**2026-11-02**|**Bridging Low-Level Image Fusion and High-Level Semantic Understanding**|NUS<br>Peking University <small>[Source](https://arxiv.org/html/2611.02896)</small>|[2611.02896](http://arxiv.org/abs/2611.02896)|null|
-|**2026-11-02**|**Trace4D: Grounded Spatiotemporal Reasoning via 4D State Sequences**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2611.02759)</small>|[2611.02759](http://arxiv.org/abs/2611.02759)|**[link](https://cvlab-kaist.github.io/Trace4D)**|
-|**2026-11-02**|**GeoGuesser Bench: Benchmarking Vision-Language Agents on Interactive Geolocation**|Unconfirmed|[2611.02698](http://arxiv.org/abs/2611.02698)|null|
-|**2026-11-02**|**PriCBMs: Multi-granular Concept Bottleneck Vision-Language Models for Visual Privacy Recognition**|Unconfirmed|[2611.02661](http://arxiv.org/abs/2611.02661)|**[link](https://github.com/sun2293674491-dotcom/PriCBMs)**|
-|**2026-11-02**|**SMILE: A Structured Multi-Agent Clinical Reasoning for Liver Ultrasound Understanding**|Yonsei University<br>The Catholic University of Korea <small>[Source](https://arxiv.org/html/2611.02581)</small>|[2611.02581](http://arxiv.org/abs/2611.02581)|**[link](https://github.com/CMME-Lab/SMILE}{here)**|
-|**2026-11-02**|**Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence**|Instituto Tecnológico de Costa Rica<br>University of Würzburg <small>[Source](https://arxiv.org/html/2611.02433)</small>|[2611.02433](http://arxiv.org/abs/2611.02433)|null|
-|**2026-11-02**|**GEAR: Generative Editing for Scene-Conditioned Outfit Retrieval for VR Travel**|University of Science<br>Vietnam National University <small>[Source](https://arxiv.org/html/2611.02363)</small>|[2611.02363](http://arxiv.org/abs/2611.02363)|null|
-|**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|University of North Texas <small>[Source](https://arxiv.org/html/2611.02356)</small>|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
-|**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|Westlake University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.02306)</small>|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
 
 </div>
 
-<p class="page-summary">共 6559 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

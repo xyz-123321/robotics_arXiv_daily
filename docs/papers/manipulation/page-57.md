@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 57 / 88 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-58.html">58</a>
 <a href="./page-59.html">59</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-58.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-06**|**SOP: A Scalable Online Post-Training System for Vision-Language-Action Models**|Unconfirmed|[2601.03044](http://arxiv.org/abs/2601.03044)|null|
+|**2026-01-05**|**InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation**|Unconfirmed|[2601.02456](http://arxiv.org/abs/2601.02456)|**[link](https://internrobotics.github.io/internvla-a1.github.io/)**|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2026-01-05**|**Learning Diffusion Policy from Primitive Skills for Robot Manipulation**|Unconfirmed|[2601.01948](http://arxiv.org/abs/2601.01948)|null|
+|**2026-01-04**|**STEMNIST: Spiking Tactile Extended MNIST Neuromorphic Dataset**|Unconfirmed|[2601.01658](http://arxiv.org/abs/2601.01658)|null|
+|**2026-01-04**|**Action-Sketcher: From Reasoning to Action via Visual Sketches for Long-Horizon Robotic Manipulation**|Unconfirmed|[2601.01618](http://arxiv.org/abs/2601.01618)|null|
+|**2026-01-04**|**Online Estimation and Manipulation of Articulated Objects**|Unconfirmed|[2601.01438](http://arxiv.org/abs/2601.01438)|null|
+|**2026-01-02**|**Value Vision-Language-Action Planning & Search**|Unconfirmed|[2601.00969](http://arxiv.org/abs/2601.00969)|null|
+|**2026-01-08**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|Unconfirmed|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
+|**2026-01-01**|**Imitation from Observations with Trajectory-Level Generative Embeddings**|Unconfirmed|[2601.00452](http://arxiv.org/abs/2601.00452)|null|
+|**2026-01-05**|**Compositional Diffusion with Guided Search for Long-Horizon Planning**|Unconfirmed|[2601.00126](http://arxiv.org/abs/2601.00126)|null|
+|**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|Unconfirmed|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
+|**2025-12-31**|**Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow**|Unconfirmed|[2512.24766](http://arxiv.org/abs/2512.24766)|**[link](https://dream2flow.github.io/)**|
+|**2026-01-06**|**RoboMIND 2.0: A Multimodal, Bimanual Mobile Manipulation Dataset for Generalizable Embodied Intelligence**|Unconfirmed|[2512.24653](http://arxiv.org/abs/2512.24653)|null|
+|**2025-12-31**|**Resolving State Ambiguity in Robot Manipulation via Adaptive Working Memory Recoding**|Unconfirmed|[2512.24638](http://arxiv.org/abs/2512.24638)|null|
+|**2025-12-30**|**Subsecond 3D Mesh Generation for Robot Manipulation**|Unconfirmed|[2512.24428](http://arxiv.org/abs/2512.24428)|null|
+|**2025-12-30**|**Real-world Reinforcement Learning from Suboptimal Interventions**|Unconfirmed|[2512.24288](http://arxiv.org/abs/2512.24288)|null|
+|**2025-12-30**|**Local Path Optimization in The Latent Space Using Learned Distance Gradient**|Unconfirmed|[2512.24272](http://arxiv.org/abs/2512.24272)|null|
+|**2025-12-30**|**GR-Dexter Technical Report**|Unconfirmed|[2512.24210](http://arxiv.org/abs/2512.24210)|null|
 |**2026-01-01**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|Unconfirmed|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
 |**2025-12-29**|**Robo-Dopamine: General Process Reward Modeling for High-Precision Robotic Manipulation**|Unconfirmed|[2512.23703](http://arxiv.org/abs/2512.23703)|null|
 |**2025-12-29**|**Interactive Robot Programming for Surface Finishing via Task-Centric Mixed Reality Interfaces**|Unconfirmed|[2512.23616](http://arxiv.org/abs/2512.23616)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-22**|**TwinAligner: Visual-Dynamic Alignment Empowers Physics-aware Real2Sim2Real for Robotic Manipulation**|Unconfirmed|[2512.19390](http://arxiv.org/abs/2512.19390)|null|
 |**2025-12-22**|**OMP: One-step Meanflow Policy with Directional Alignment**|Unconfirmed|[2512.19347](http://arxiv.org/abs/2512.19347)|null|
 |**2025-12-22**|**Translating Flow to Policy via Hindsight Online Imitation**|Unconfirmed|[2512.19269](http://arxiv.org/abs/2512.19269)|null|
-|**2025-12-22**|**DTCCL: Disengagement-Triggered Contrastive Continual Learning for Autonomous Bus Planners**|Unconfirmed|[2512.18988](http://arxiv.org/abs/2512.18988)|null|
-|**2025-12-21**|**ChronoDreamer: Action-Conditioned World Model as an Online Simulator for Robotic Planning**|Unconfirmed|[2512.18619](http://arxiv.org/abs/2512.18619)|null|
-|**2025-12-21**|**SD2AIL: Adversarial Imitation Learning from Synthetic Demonstrations via Diffusion Models**|Unconfirmed|[2512.18583](http://arxiv.org/abs/2512.18583)|**[link](https://github.com/positron-lpc/SD2AIL)**|
-|**2025-12-20**|**STORM: Search-Guided Generative World Models for Robotic Manipulation**|Unconfirmed|[2512.18477](http://arxiv.org/abs/2512.18477)|null|
-|**2025-12-20**|**AOMGen: Photoreal, Physics-Consistent Demonstration Generation for Articulated Object Manipulation**|Unconfirmed|[2512.18396](http://arxiv.org/abs/2512.18396)|null|
-|**2025-12-20**|**Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation**|Unconfirmed|[2512.18368](http://arxiv.org/abs/2512.18368)|null|
-|**2025-12-19**|**SurgiPose: Estimating Surgical Tool Kinematics from Monocular Video for Surgical Robot Learning**|Unconfirmed|[2512.18068](http://arxiv.org/abs/2512.18068)|null|
-|**2025-12-19**|**Embodied4C: Measuring What Matters for Embodied Vision-Language Navigation**|Unconfirmed|[2512.18028](http://arxiv.org/abs/2512.18028)|null|
-|**2025-12-19**|**Robotic VLA Benefits from Joint Learning with Motion Image Diffusion**|Unconfirmed|[2512.18007](http://arxiv.org/abs/2512.18007)|**[link](https://vla-motion.github.io/)**|
-|**2025-12-19**|**Distributionally Robust Imitation Learning: Layered Control Architecture for Certifiable Autonomy**|Unconfirmed|[2512.17899](http://arxiv.org/abs/2512.17899)|null|
-|**2025-12-19**|**AnyTask: an Automated Task and Data Generation Framework for Advancing Sim-to-Real Policy Learning**|Unconfirmed|[2512.17853](http://arxiv.org/abs/2512.17853)|null|
-|**2025-12-19**|**Kinematics-Aware Diffusion Policy with Consistent 3D Observation and Action Space for Whole-Arm Robotic Manipulation**|Unconfirmed|[2512.17568](http://arxiv.org/abs/2512.17568)|**[link](https://kinematics-aware-diffusion-policy.github.io)**|
-|**2025-12-19**|**Learning-Based Safety-Aware Task Scheduling for Efficient Human-Robot Collaboration**|Unconfirmed|[2512.17560](http://arxiv.org/abs/2512.17560)|null|
-|**2025-12-19**|**Mitty: Diffusion-based Human-to-Robot Video Generation**|Unconfirmed|[2512.17253](http://arxiv.org/abs/2512.17253)|null|
-|**2025-12-19**|**Semantic Co-Speech Gesture Synthesis and Real-Time Control for Humanoid Robots**|Unconfirmed|[2512.17183](http://arxiv.org/abs/2512.17183)|null|
-|**2025-12-18**|**Lang2Manip: A Tool for LLM-Based Symbolic-to-Geometric Planning for Manipulation**|Unconfirmed|[2512.17062](http://arxiv.org/abs/2512.17062)|null|
-|**2025-12-18**|**Posterior Behavioral Cloning: Pretraining BC Policies for Efficient RL Finetuning**|Unconfirmed|[2512.16911](http://arxiv.org/abs/2512.16911)|null|
-|**2025-12-18**|**PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies**|Unconfirmed|[2512.16881](http://arxiv.org/abs/2512.16881)|**[link](https://polaris-evals.github.io/)**|
-|**2025-12-18**|**ReinforceGen: Hybrid Skill Policies with Automated Data Generation and Reinforcement Learning**|Unconfirmed|[2512.16861](http://arxiv.org/abs/2512.16861)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 57 / 88 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-58.html">58</a>
 <a href="./page-59.html">59</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-58.html" rel="next">下一页</a>
 </nav>
 

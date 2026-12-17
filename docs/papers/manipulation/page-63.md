@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 63 / 88 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 63 / 89 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**Robot Metacognition: Decision Making with Confidence for Tool Invention**|Unconfirmed|[2511.16390](http://arxiv.org/abs/2511.16390)|null|
+|**2025-11-20**|**Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning**|Unconfirmed|[2511.16333](http://arxiv.org/abs/2511.16333)|null|
+|**2025-11-20**|**Safe and Optimal Variable Impedance Control via Certified Reinforcement Learning**|Unconfirmed|[2511.16330](http://arxiv.org/abs/2511.16330)|null|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-20**|**DynaMimicGen: A Data Generation Framework for Robot Learning of Dynamic Tasks**|Unconfirmed|[2511.16223](http://arxiv.org/abs/2511.16223)|null|
+|**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
+|**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|Unconfirmed|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
+|**2025-11-20**|**EvoVLA: Self-Evolving Vision-Language-Action Model**|Unconfirmed|[2511.16166](http://arxiv.org/abs/2511.16166)|**[link](https://github.com/AIGeeksGroup/EvoVLA)**|
+|**2025-11-20**|**MagBotSim: Physics-Based Simulation and Reinforcement Learning Environments for Magnetic Robotics**|Unconfirmed|[2511.16158](http://arxiv.org/abs/2511.16158)|null|
+|**2025-11-20**|**Real-Time 3D Object Detection with Inference-Aligned Learning**|Unconfirmed|[2511.16140](http://arxiv.org/abs/2511.16140)|null|
+|**2025-11-20**|**Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers**|Unconfirmed|[2511.16050](http://arxiv.org/abs/2511.16050)|null|
+|**2025-11-20**|**PushingBots: Collaborative Pushing via Neural Accelerated Combinatorial Hybrid Optimization**|Unconfirmed|[2511.15995](http://arxiv.org/abs/2511.15995)|null|
+|**2025-11-19**|**Optimus-Q: Utilizing Federated Learning in Adaptive Robots for Intelligent Nuclear Power Plant Operations through Quantum Cryptography**|Unconfirmed|[2511.15614](http://arxiv.org/abs/2511.15614)|null|
+|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
+|**2025-11-19**|**Learning from Mistakes: Loss-Aware Memory Enhanced Continual Learning for LiDAR Place Recognition**|Unconfirmed|[2511.15597](http://arxiv.org/abs/2511.15597)|**[link](https://github.com/repo/KDF-plus)**|
+|**2025-11-19**|**NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**|Unconfirmed|[2511.15532](http://arxiv.org/abs/2511.15532)|null|
+|**2025-11-19**|**Decentralized Gaussian Process Classification and an Application in Subsea Robotics**|Unconfirmed|[2511.15529](http://arxiv.org/abs/2511.15529)|null|
+|**2025-11-19**|**Theoretical Closed-loop Stability Bounds for Dynamical System Coupled with Diffusion Policies**|Unconfirmed|[2511.15520](http://arxiv.org/abs/2511.15520)|null|
+|**2025-11-19**|**IPR-1: Interactive Physical Reasoner**|Unconfirmed|[2511.15407](http://arxiv.org/abs/2511.15407)|**[link](https://mybearyzhang.github.io/ipr-1)**|
 |**2025-11-19**|**Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention**|Unconfirmed|[2511.15358](http://arxiv.org/abs/2511.15358)|null|
 |**2025-11-19**|**Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation**|Unconfirmed|[2511.15292](http://arxiv.org/abs/2511.15292)|null|
 |**2025-11-19**|**Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments**|Unconfirmed|[2511.15284](http://arxiv.org/abs/2511.15284)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|Unconfirmed|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
 |**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|Unconfirmed|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
 |**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|Unconfirmed|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
-|**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|Unconfirmed|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
-|**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|Unconfirmed|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
-|**2025-11-17**|**Learning Branching Policies for MILPs with Proximal Policy Optimization**|Unconfirmed|[2511.12986](http://arxiv.org/abs/2511.12986)|null|
-|**2025-11-17**|**ArtiWorld: LLM-Driven Articulation of 3D Objects in Scenes**|Unconfirmed|[2511.12977](http://arxiv.org/abs/2511.12977)|null|
-|**2025-11-17**|**DiffuDepGrasp: Diffusion-based Depth Noise Modeling Empowers Sim2Real Robotic Grasping**|Unconfirmed|[2511.12912](http://arxiv.org/abs/2511.12912)|null|
-|**2025-11-17**|**Uni-Hand: Universal Hand Motion Forecasting in Egocentric Views**|Unconfirmed|[2511.12878](http://arxiv.org/abs/2511.12878)|**[link](https://github.com/IRMVLab/UniHand)**|
-|**2025-11-17**|**Structured Imitation Learning of Interactive Policies through Inverse Games**|Unconfirmed|[2511.12848](http://arxiv.org/abs/2511.12848)|**[link](https://sites.google.com/view/gai-hri/)**|
-|**2025-11-17**|**Mapping fNIRS Signals to Agent Performance: Toward Reinforcement Learning from Neural Feedback**|Unconfirmed|[2511.12844](http://arxiv.org/abs/2511.12844)|null|
-|**2025-11-16**|**Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation**|Unconfirmed|[2511.12779](http://arxiv.org/abs/2511.12779)|null|
-|**2025-11-16**|**Task-Aware Morphology Optimization of Planar Manipulators via Reinforcement Learning**|Unconfirmed|[2511.12650](http://arxiv.org/abs/2511.12650)|null|
-|**2025-11-16**|**Botany Meets Robotics in Alpine Scree Monitoring**|Unconfirmed|[2511.12526](http://arxiv.org/abs/2511.12526)|null|
-|**2025-11-16**|**RoboAfford++: A Generative AI-Enhanced Dataset for Multimodal Affordance Learning in Robotic Manipulation and Navigation**|Unconfirmed|[2511.12436](http://arxiv.org/abs/2511.12436)|null|
-|**2025-11-14**|**Volumetric Ergodic Control**|Unconfirmed|[2511.11533](http://arxiv.org/abs/2511.11533)|**[link](https://murpheylab.github.io/vec/)**|
-|**2025-11-14**|**Terrain Costmap Generation via Scaled Preference Conditioning**|Unconfirmed|[2511.11529](http://arxiv.org/abs/2511.11529)|null|
-|**2025-11-14**|**Scalable Policy Evaluation with Video World Models**|Unconfirmed|[2511.11520](http://arxiv.org/abs/2511.11520)|null|
-|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
-|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
-|**2025-11-14**|**Simulating an Autonomous System in CARLA using ROS 2**|Unconfirmed|[2511.11310](http://arxiv.org/abs/2511.11310)|null|
-|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 63 / 88 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 63 / 89 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-64.html">64</a>
 <a href="./page-65.html">65</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-64.html" rel="next">下一页</a>
 </nav>
 

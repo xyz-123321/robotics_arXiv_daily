@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 88 / 88 页 · 显示 4351–4393 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -24,12 +24,33 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-86.html">86</a>
 <a href="./page-87.html">87</a>
 <span aria-current="page">88</span>
+<a href="./page-89.html">89</a>
+<a href="./page-89.html" rel="next">下一页</a>
 </nav>
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-09**|**Developing Modular Grasping and Manipulation Pipeline Infrastructure to Streamline Performance Benchmarking**|Unconfirmed|[2504.06819](http://arxiv.org/abs/2504.06819)|null|
+|**2025-04-09**|**Interactive Expressive Motion Generation Using Dynamic Movement Primitives**|Unconfirmed|[2504.06735](http://arxiv.org/abs/2504.06735)|null|
+|**2025-04-09**|**Overcoming Dynamic Environments: A Hybrid Approach to Motion Planning for Manipulators**|Unconfirmed|[2504.06596](http://arxiv.org/abs/2504.06596)|null|
+|**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|Unconfirmed|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
+|**2025-04-08**|**ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface**|Unconfirmed|[2504.06156](http://arxiv.org/abs/2504.06156)|null|
+|**2025-04-08**|**MAPLE: Encoding Dexterous Robotic Manipulation Priors Learned From Egocentric Videos**|Unconfirmed|[2504.06084](http://arxiv.org/abs/2504.06084)|null|
+|**2025-04-08**|**Learning-enhanced electronic skin for tactile sensing on deformable surface based on electrical impedance tomography**|Unconfirmed|[2504.05987](http://arxiv.org/abs/2504.05987)|null|
+|**2025-04-08**|**Stratified Expert Cloning with Adaptive Selection for User Retention in Large-Scale Recommender Systems**|Unconfirmed|[2504.05628](http://arxiv.org/abs/2504.05628)|null|
+|**2025-04-08**|**TW-CRL: Time-Weighted Contrastive Reward Learning for Efficient Inverse Reinforcement Learning**|Unconfirmed|[2504.05585](http://arxiv.org/abs/2504.05585)|null|
+|**2025-04-07**|**SPARK-Remote: A Cost-Effective System for Remote Bimanual Robot Teleoperation**|Unconfirmed|[2504.05488](http://arxiv.org/abs/2504.05488)|null|
+|**2025-04-07**|**RobustDexGrasp: Robust Dexterous Grasping of General Objects from Single-view Perception**|Unconfirmed|[2504.05287](http://arxiv.org/abs/2504.05287)|**[link](https://zdchan.github.io/Robust_DexGrasp/)**|
+|**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|Unconfirmed|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/ppjmchen/vlmpc)**|
+|**2025-04-07**|**Wavelet Policy: Imitation Policy Learning in Frequency Domain with Wavelet Transforms**|Unconfirmed|[2504.04991](http://arxiv.org/abs/2504.04991)|null|
+|**2025-04-07**|**Embodied Perception for Test-time Grasping Detection Adaptation with Knowledge Infusion**|Unconfirmed|[2504.04795](http://arxiv.org/abs/2504.04795)|null|
+|**2025-04-06**|**Tool-as-Interface: Learning Robot Policies from Human Tool Usage through Imitation Learning**|Unconfirmed|[2504.04612](http://arxiv.org/abs/2504.04612)|**[link](https://tool-as-interface.github.io)**|
+|**2025-04-06**|**Diffusion-Based Approximate MPC: Fast and Consistent Imitation of Multi-Modal Action Distributions**|Unconfirmed|[2504.04603](http://arxiv.org/abs/2504.04603)|null|
+|**2025-04-06**|**DexTOG: Learning Task-Oriented Dexterous Grasp with Language**|Unconfirmed|[2504.04573](http://arxiv.org/abs/2504.04573)|null|
+|**2025-04-06**|**DexSinGrasp: Learning a Unified Policy for Dexterous Object Singulation and Grasping in Cluttered Environments**|Unconfirmed|[2504.04516](http://arxiv.org/abs/2504.04516)|null|
+|**2025-04-06**|**Human-Level Competitive Pokémon via Scalable Offline Reinforcement Learning with Transformers**|Unconfirmed|[2504.04395](http://arxiv.org/abs/2504.04395)|null|
 |**2025-04-05**|**ORCA: An Open-Source, Reliable, Cost-Effective, Anthropomorphic Robotic Hand for Uninterrupted Dexterous Task Learning**|Unconfirmed|[2504.04259](http://arxiv.org/abs/2504.04259)|null|
 |**2025-04-09**|**Digital Gene: Learning about the Physical World through Analytic Concepts**|Unconfirmed|[2504.04170](http://arxiv.org/abs/2504.04170)|null|
 |**2025-04-04**|**Dexterous Manipulation through Imitation Learning: A Survey**|Unconfirmed|[2504.03515](http://arxiv.org/abs/2504.03515)|null|
@@ -61,22 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2024-11-05**|**ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data**|Unconfirmed|[2406.19464](http://arxiv.org/abs/2406.19464)|**[link](https://maniwav.github.io/)**|
 |**2023-10-31**|**Learning Robot Manipulation from Cross-Morphology Demonstration**|Unconfirmed|[2304.03833](http://arxiv.org/abs/2304.03833)|null|
 |**2022-11-17**|**ToolFlowNet: Robotic Manipulation with Tools via Predicting Tool Flow from Point Clouds**|Unconfirmed|[2211.09006](http://arxiv.org/abs/2211.09006)|**[link](https://sites.google.com/view/point-cloud-policy/home)**|
-|**2022-11-16**|**Learning and Retrieval from Prior Data for Skill-based Imitation Learning**|Unconfirmed|[2210.11435](http://arxiv.org/abs/2210.11435)|null|
-|**2023-03-09**|**VIOLA: Imitation Learning for Vision-Based Manipulation with Object Proposal Priors**|Unconfirmed|[2210.11339](http://arxiv.org/abs/2210.11339)|null|
-|**2022-10-12**|**Self-Supervised Learning of Multi-Object Keypoints for Robotic Manipulation**|Unconfirmed|[2205.08316](http://arxiv.org/abs/2205.08316)|null|
-|**2022-11-21**|**R3M: A Universal Visual Representation for Robot Manipulation**|Unconfirmed|[2203.12601](http://arxiv.org/abs/2203.12601)|null|
-|**2022-02-07**|**BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning**|Unconfirmed|[2202.02005](http://arxiv.org/abs/2202.02005)|null|
-|**2021-11-02**|**Learning Language-Conditioned Robot Behavior from Offline Data and Crowd-Sourced Annotation**|Unconfirmed|[2109.01115](http://arxiv.org/abs/2109.01115)|null|
-|**2021-06-11**|**Coarse-to-Fine Imitation Learning: Robot Manipulation from a Single Demonstration**|Unconfirmed|[2105.06411](http://arxiv.org/abs/2105.06411)|**[link](https://www.robot-learning.uk/coarse-to-fine-imitation-learning)**|
-|**2022-03-09**|**Interactive Imitation Learning in State-Space**|Unconfirmed|[2008.00524](http://arxiv.org/abs/2008.00524)|null|
-|**2020-05-19**|**On-Policy Robot Imitation Learning from a Converging Supervisor**|Unconfirmed|[1907.03423](http://arxiv.org/abs/1907.03423)|null|
-|**2018-11-08**|**RoboTurk: A Crowdsourcing Platform for Robotic Skill Learning through Imitation**|Unconfirmed|[1811.02790](http://arxiv.org/abs/1811.02790)|null|
-|**2018-10-09**|**Robustness via Retrying: Closed-Loop Robotic Manipulation with Self-Supervised Learning**|Unconfirmed|[1810.03043](http://arxiv.org/abs/1810.03043)|null|
-|**2017-10-27**|**Learning Robotic Manipulation of Granular Media**|Unconfirmed|[1709.02833](http://arxiv.org/abs/1709.02833)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 88 / 88 页 · 显示 4351–4393 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -85,5 +94,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-86.html">86</a>
 <a href="./page-87.html">87</a>
 <span aria-current="page">88</span>
+<a href="./page-89.html">89</a>
+<a href="./page-89.html" rel="next">下一页</a>
 </nav>
 

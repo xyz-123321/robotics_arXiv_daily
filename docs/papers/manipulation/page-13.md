@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 13 / 88 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 13 / 89 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-03**|**HiLo-WAM: Decoupling Long-Horizon Task Evolution and Local Dynamics in World Action Models**|CoCoMatrix<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.05023)</small>|[2611.05023](http://arxiv.org/abs/2611.05023)|null|
+|**2026-11-03**|**Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots**|Southeast University<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.04522)</small>|[2611.04522](http://arxiv.org/abs/2611.04522)|null|
+|**2026-11-03**|**Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation**|The University of Hong Kong <small>[Source](https://arxiv.org/html/2611.04493)</small>|[2611.04493](http://arxiv.org/abs/2611.04493)|null|
+|**2026-11-03**|**All-For-One: Distilling Visual Foundation Models to a Fast, Memory-Efficient Visuomotor Policy**|KAIST<br>Holiday Robotics <small>[Source](https://arxiv.org/html/2611.04485)</small>|[2611.04485](http://arxiv.org/abs/2611.04485)|null|
+|**2026-11-03**|**Spectrally Routed Diffusion Policy for Multi-Task Robotic Manipulation**|Beijing Institute of Technology<br>LingYu Robotics <small>[Source](https://arxiv.org/html/2611.04477)</small>|[2611.04477](http://arxiv.org/abs/2611.04477)|null|
+|**2026-11-03**|**Embodied AI for Scientific Discovery: From Physical Action to Scientific Evidence**|Unconfirmed|[2611.04371](http://arxiv.org/abs/2611.04371)|null|
+|**2026-11-02**|**MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning**|University of Toronto<br>ON <small>[Source](https://arxiv.org/html/2611.04083)</small>|[2611.04083](http://arxiv.org/abs/2611.04083)|**[link](https://robotmabel.github.io/website/)**|
+|**2026-11-02**|**Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.03648)</small>|[2611.03648](http://arxiv.org/abs/2611.03648)|**[link](https://pixel-robot.com/pixel)**|
+|**2026-11-02**|**D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models**|University of Washington<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.03622)</small>|[2611.03622](http://arxiv.org/abs/2611.03622)|**[link](https://weirdlabuw.github.io/dna)**|
+|**2026-11-02**|**When Robots Outweigh Objects: How Inertia Mismatch Shapes Robot Policy Learning**|MIT <small>[Source](https://arxiv.org/html/2611.03501)</small>|[2611.03501](http://arxiv.org/abs/2611.03501)|**[link](https://younghyopark.me/inertia-mismatch/)**|
+|**2026-11-02**|**Exploring Proximity and Tactile Sensing for Robotic Manipulation**|Unconfirmed|[2611.03489](http://arxiv.org/abs/2611.03489)|null|
+|**2026-11-02**|**VerifLM: Physically Verified Image-Edit-Guided Goal Pose Generation for Robotic Manipulation**|Unconfirmed|[2611.03268](http://arxiv.org/abs/2611.03268)|null|
+|**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|Imperial College London <small>[Source](https://arxiv.org/html/2611.03168)</small>|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
+|**2026-11-02**|**KlaskTron: An Open-Source Platform for Physical Adversarial Multi-Agent RL**|ETH Zürich <small>[Source](https://arxiv.org/html/2611.03138)</small>|[2611.03138](http://arxiv.org/abs/2611.03138)|**[link](https://github.com/IDSCETHZurich/klask_software)**|
+|**2026-11-02**|**VLALagBench: Understanding When and Why VLA Inference Latency Matters**|Unconfirmed|[2611.03103](http://arxiv.org/abs/2611.03103)|**[link](https://github.com/codestrongestx/VLALagBench)**|
+|**2026-11-02**|**KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge**|ETH Zürich<br>IDSC <small>[Source](https://arxiv.org/html/2611.03091)</small>|[2611.03091](http://arxiv.org/abs/2611.03091)|null|
+|**2026-11-02**|**BeyondContact: A Reinforcement Learning Framework for Airflow-Based Non-Contact Manipulation**|Unconfirmed|[2611.03059](http://arxiv.org/abs/2611.03059)|**[link](https://github.com/iit-DLSLab/BeyondContact)**|
+|**2026-11-02**|**PointPilot: Unified Robotic Manipulation via Object-Centric 3D Point Flow Prediction**|The Chinese University of Hong Kong, Shenzhen<br>DexForce Technology Co <small>[Source](https://arxiv.org/html/2611.02930)</small>|[2611.02930](http://arxiv.org/abs/2611.02930)|null|
+|**2026-11-02**|**SomaAlign: Reliability-Aware Multimodal Representation Learning for Soft Robotic Grasping**|Unconfirmed|[2611.02794](http://arxiv.org/abs/2611.02794)|null|
 |**2026-11-02**|**Visuo-tactile Diffusion Policy for Robotic Manipulation with Auxiliary Tactile Dynamics Prediction**|Unconfirmed|[2611.02677](http://arxiv.org/abs/2611.02677)|null|
 |**2026-11-02**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Shanghai Jiao Tong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.02629)</small>|[2611.02629](http://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
 |**2026-11-02**|**W2A: Distilling World Priors into Action Models for Real-Time Robotic Control**|of Technology <small>[Source](https://arxiv.org/html/2611.02600)</small>|[2611.02600](http://arxiv.org/abs/2611.02600)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**SwapBot: Tool-Centric Robot Manipulation via Interchangeable End-Effectors and Tactile Sensing**|University of Washington <small>[Source](https://arxiv.org/html/2610.40646)</small>|[2610.40646](http://arxiv.org/abs/2610.40646)|null|
 |**2026-10-29**|**HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model**|Nanjing University of Science and Technology<br>National University of Singapore <small>[Source](https://arxiv.org/html/2610.40373)</small>|[2610.40373](http://arxiv.org/abs/2610.40373)|null|
 |**2026-10-29**|**JEDI: Joint-Embedding Demonstration Compression for In-Context Imitation Learning**|New York University Tandon School of Engineering<br>NYU <small>[Source](https://arxiv.org/html/2610.40356)</small>|[2610.40356](http://arxiv.org/abs/2610.40356)|null|
-|**2026-10-29**|**TouchBridge: Tactile-Conditioned Human-to-Robot Transfer for Dexterous Manipulation**|Tsinghua University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.40349)</small>|[2610.40349](http://arxiv.org/abs/2610.40349)|null|
-|**2026-10-29**|**RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning**|Tao Lu Shanghai Artificial Intelligence Laboratory<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.40207)</small>|[2610.40207](http://arxiv.org/abs/2610.40207)|null|
-|**2026-10-29**|**Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles**|Shanghai Jiao Tong University<br>Tongji University <small>[Source](https://arxiv.org/html/2610.40075)</small>|[2610.40075](http://arxiv.org/abs/2610.40075)|null|
-|**2026-10-29**|**Mastering Multi-State Dynamics: Continuum Damage and Viscoplastic MPM for RL-Based Dexterous Manipulation**|Peking University <small>[Source](https://arxiv.org/html/2610.39975)</small>|[2610.39975](http://arxiv.org/abs/2610.39975)|null|
-|**2026-10-29**|**AI for Science in Space: Orbital Laboratories, Planetary Fieldwork, and Embodied Autonomy**|Astroup Lab<br>Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2610.39689)</small>|[2610.39689](http://arxiv.org/abs/2610.39689)|null|
-|**2026-10-29**|**Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning**|The University of Tokyo<br>RIKEN <small>[Source](https://arxiv.org/html/2610.39451)</small>|[2610.39451](http://arxiv.org/abs/2610.39451)|null|
-|**2026-10-29**|**ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning**|NVIDIA<br>The University of Texas at Austin <small>[Source](https://arxiv.org/html/2610.39429)</small>|[2610.39429](http://arxiv.org/abs/2610.39429)|**[link](https://schedulegen.github.io/)**|
-|**2026-10-29**|**UMI-Live for In-The-Wild Bimanual Robotics Data Collection**|Yale University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.39385)</small>|[2610.39385](http://arxiv.org/abs/2610.39385)|null|
-|**2026-10-29**|**EgoContact: Evaluating Physical Intelligence with Egocentric Video**|Unconfirmed|[2610.39167](http://arxiv.org/abs/2610.39167)|**[link](https://egocontact.github.io)**|
-|**2026-10-28**|**Robotic Data Inoculation**|Unconfirmed|[2610.39054](http://arxiv.org/abs/2610.39054)|null|
-|**2026-10-28**|**Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation**|Unconfirmed|[2610.38657](http://arxiv.org/abs/2610.38657)|null|
-|**2026-10-28**|**CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization**|Unconfirmed|[2610.38357](http://arxiv.org/abs/2610.38357)|null|
-|**2026-10-28**|**SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery**|Unconfirmed|[2610.38234](http://arxiv.org/abs/2610.38234)|null|
-|**2026-10-28**|**CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data**|Unconfirmed|[2610.38221](http://arxiv.org/abs/2610.38221)|**[link](https://github.com/jiuyixu25/CuraEval)**|
-|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|Unconfirmed|[2610.38199](http://arxiv.org/abs/2610.38199)|**[link](https://lair-research-nyu.github.io/Embodied-at-Sea/)**|
-|**2026-10-28**|**Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning**|Unconfirmed|[2610.38104](http://arxiv.org/abs/2610.38104)|null|
-|**2026-10-27**|**Self-Labeled Preference Transfer for Steerable Robot Manipulation**|Unconfirmed|[2610.38000](http://arxiv.org/abs/2610.38000)|null|
-|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|Unconfirmed|[2610.37666](http://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
-|**2026-10-27**|**EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance**|Unconfirmed|[2610.37582](http://arxiv.org/abs/2610.37582)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 13 / 88 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 13 / 89 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 

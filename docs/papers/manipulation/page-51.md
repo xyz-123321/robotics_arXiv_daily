@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 51 / 88 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 51 / 89 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-52.html">52</a>
 <a href="./page-53.html">53</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-52.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-01**|**RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design**|Unconfirmed|[2603.01229](http://arxiv.org/abs/2603.01229)|**[link](https://rmbench.github.io/)**|
+|**2026-03-01**|**ArtLLM: Generating Articulated Assets via 3D LLM**|Unconfirmed|[2603.01142](http://arxiv.org/abs/2603.01142)|**[link](https://authoritywang.github.io/artllm/)**|
+|**2026-03-01**|**Compact Task-Aligned Imitation Learning for Laboratory Automation**|Unconfirmed|[2603.01110](http://arxiv.org/abs/2603.01110)|null|
+|**2026-03-01**|**DAM-VLA: A Dynamic Action Model-Based Vision-Language-Action Framework for Robot Manipulation**|Unconfirmed|[2603.00926](http://arxiv.org/abs/2603.00926)|null|
+|**2026-03-01**|**Minimalist Compliance Control**|Unconfirmed|[2603.00913](http://arxiv.org/abs/2603.00913)|**[link](https://minimalist-compliance-control.github.io/)**|
+|**2026-03-01**|**A Novel Reconfigurable Dexterous Hand Based on Triple-Symmetric Bricard Parallel Mechanism**|Unconfirmed|[2603.00892](http://arxiv.org/abs/2603.00892)|null|
+|**2026-02-28**|**COMBAT: Conditional World Models for Behavioral Agent Training**|Unconfirmed|[2603.00825](http://arxiv.org/abs/2603.00825)|null|
+|**2026-02-28**|**UniHM: Unified Dexterous Hand Manipulation with Vision Language Model**|Unconfirmed|[2603.00732](http://arxiv.org/abs/2603.00732)|null|
+|**2026-02-28**|**TGM-VLA: Task-Guided Mixup for Sampling-Efficient and Robust Robotic Manipulation**|Unconfirmed|[2603.00615](http://arxiv.org/abs/2603.00615)|**[link](https://github.com/PuFanqi23/TGM-VLA)**|
+|**2026-02-28**|**Zero-Shot Robotic Manipulation via 3D Gaussian Splatting-Enhanced Multimodal Retrieval-Augmented Generation**|Unconfirmed|[2603.00500](http://arxiv.org/abs/2603.00500)|null|
+|**2026-02-27**|**Planning from Observation and Interaction**|Unconfirmed|[2602.24121](http://arxiv.org/abs/2602.24121)|null|
+|**2026-02-27**|**ABPolicy: Asynchronous B-Spline Flow Policy for Real-Time and Smooth Robotic Manipulation**|Unconfirmed|[2602.23901](http://arxiv.org/abs/2602.23901)|null|
+|**2026-02-27**|**Hybrid Offline-Online Reinforcement Learning for Sensorless, High-Precision Force Regulation in Surgical Robotic Grasping**|Unconfirmed|[2602.23870](http://arxiv.org/abs/2602.23870)|null|
+|**2026-02-27**|**Beyond State-Wise Mirror Descent: Offline Policy Optimization with Parameteric Policies**|Unconfirmed|[2602.23811](http://arxiv.org/abs/2602.23811)|null|
+|**2026-02-27**|**Actor-Critic Pretraining for Proximal Policy Optimization**|Unconfirmed|[2602.23804](http://arxiv.org/abs/2602.23804)|null|
+|**2026-02-27**|**StemVLA:An Open-Source Vision-Language-Action Model with Future 3D Spatial Geometry Knowledge and 4D Historical Representation**|Unconfirmed|[2602.23721](http://arxiv.org/abs/2602.23721)|null|
+|**2026-02-27**|**FAVLA: A Force-Adaptive Fast-Slow VLA model for Contact-Rich Robotic Manipulation**|Unconfirmed|[2602.23648](http://arxiv.org/abs/2602.23648)|null|
+|**2026-02-27**|**VCA: Vision-Click-Action Framework for Precise Manipulation of Segmented Objects in Target Ambiguous Environments**|Unconfirmed|[2602.23583](http://arxiv.org/abs/2602.23583)|null|
+|**2026-02-26**|**Demystifying Action Space Design for Robotic Manipulation Policies**|Unconfirmed|[2602.23408](http://arxiv.org/abs/2602.23408)|null|
 |**2026-02-26**|**Interface-Aware Trajectory Reconstruction of Limited Demonstrations for Robot Learning**|Unconfirmed|[2602.23287](http://arxiv.org/abs/2602.23287)|null|
 |**2026-02-26**|**Automated Robotic Needle Puncture for Percutaneous Dilatational Tracheostomy**|Unconfirmed|[2602.22952](http://arxiv.org/abs/2602.22952)|null|
 |**2026-02-27**|**DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation**|Unconfirmed|[2602.22896](http://arxiv.org/abs/2602.22896)|**[link](https://github.com/PKU-SEC-Lab/DYSL_VLA)**|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-23**|**AdaWorldPolicy: World-Model-Driven Diffusion Policy with Online Adaptive Learning for Robotic Manipulation**|Unconfirmed|[2602.20057](http://arxiv.org/abs/2602.20057)|**[link](https://AdaWorldPolicy.github.io)**|
 |**2026-02-23**|**Beyond Mimicry: Toward Lifelong Adaptability in Imitation Learning**|Unconfirmed|[2602.19930](http://arxiv.org/abs/2602.19930)|null|
 |**2026-02-23**|**Hilbert-Augmented Reinforcement Learning for Scalable Multi-Robot Coverage and Exploration**|Unconfirmed|[2602.19400](http://arxiv.org/abs/2602.19400)|null|
-|**2026-02-22**|**Seeing Farther and Smarter: Value-Guided Multi-Path Reflection for VLM Policy Optimization**|Unconfirmed|[2602.19372](http://arxiv.org/abs/2602.19372)|null|
-|**2026-02-22**|**The Price Is Not Right: Neuro-Symbolic Methods Outperform VLAs on Structured Long-Horizon Manipulation Tasks with Significantly Lower Energy Consumption**|Unconfirmed|[2602.19260](http://arxiv.org/abs/2602.19260)|null|
-|**2026-02-22**|**Human-to-Robot Interaction: Learning from Video Demonstration for Robot Imitation**|Unconfirmed|[2602.19184](http://arxiv.org/abs/2602.19184)|null|
-|**2026-02-21**|**TactEx: An Explainable Multimodal Robotic Interaction Framework for Human-Like Touch and Hardness Estimation**|Unconfirmed|[2602.18967](http://arxiv.org/abs/2602.18967)|null|
-|**2026-02-21**|**TPRU: Advancing Temporal and Procedural Understanding in Large Multimodal Models**|Unconfirmed|[2602.18884](http://arxiv.org/abs/2602.18884)|**[link](https://github.com/Stephen-gzk/TPRU)**|
-|**2026-02-21**|**Issues with Measuring Task Complexity via Random Policies in Robotic Tasks**|Unconfirmed|[2602.18856](http://arxiv.org/abs/2602.18856)|null|
-|**2026-02-21**|**HeRO: Hierarchical 3D Semantic Representation for Pose-aware Object Manipulation**|Unconfirmed|[2602.18817](http://arxiv.org/abs/2602.18817)|**[link](https://github.com/Chongyang-99/HeRO)**|
-|**2026-02-21**|**RoboCurate: Harnessing Diversity with Action-Verified Neural Trajectory for Robot Learning**|Unconfirmed|[2602.18742](http://arxiv.org/abs/2602.18742)|**[link](https://seungkukim.github.io/robocurate/)**|
-|**2026-02-20**|**Enhancing Goal Inference via Correction Timing**|Unconfirmed|[2602.18603](http://arxiv.org/abs/2602.18603)|null|
-|**2026-02-20**|**SimVLA: A Simple VLA Baseline for Robotic Manipulation**|Unconfirmed|[2602.18224](http://arxiv.org/abs/2602.18224)|null|
-|**2026-02-20**|**UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models**|Unconfirmed|[2602.18020](http://arxiv.org/abs/2602.18020)|null|
-|**2026-02-20**|**Quasi-Periodic Gaussian Process Predictive Iterative Learning Control**|Unconfirmed|[2602.18014](http://arxiv.org/abs/2602.18014)|null|
-|**2026-02-20**|**Learning Optimal and Sample-Efficient Decision Policies with Guarantees**|Unconfirmed|[2602.17978](http://arxiv.org/abs/2602.17978)|null|
-|**2026-02-20**|**Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO**|Unconfirmed|[2602.17954](http://arxiv.org/abs/2602.17954)|null|
-|**2026-02-20**|**ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models**|Unconfirmed|[2602.17951](http://arxiv.org/abs/2602.17951)|**[link](https://github.com/CASE-Lab-UMD/ROCKET-VLA)**|
-|**2026-02-19**|**MePoly: Max Entropy Polynomial Policy Optimization**|Unconfirmed|[2602.17832](http://arxiv.org/abs/2602.17832)|null|
-|**2026-02-19**|**IRIS: Learning-Driven Task-Specific Cinema Robot Arm for Visuomotor Motion Control**|Unconfirmed|[2602.17537](http://arxiv.org/abs/2602.17537)|null|
-|**2026-02-19**|**Benchmarking the Effects of Object Pose Estimation and Reconstruction on Robotic Grasping Success**|Unconfirmed|[2602.17101](http://arxiv.org/abs/2602.17101)|null|
-|**2026-02-18**|**SparTa: Sparse Graphical Task Models from a Handful of Demonstrations**|Unconfirmed|[2602.16911](http://arxiv.org/abs/2602.16911)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 51 / 88 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 51 / 89 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-52.html">52</a>
 <a href="./page-53.html">53</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-52.html" rel="next">下一页</a>
 </nav>
 

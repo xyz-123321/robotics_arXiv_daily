@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 604 篇 · 第 13 / 13 页 · 显示 601–604 篇 · 每页 50 篇</p>
+<p class="page-summary">共 628 篇 · 第 13 / 13 页 · 显示 601–628 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -30,6 +30,30 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-28**|**MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment**|Unconfirmed|[2610.38248](https://arxiv.org/abs/2610.38248)|null|
+|**2026-10-27**|**Learning from Relative Action Credit for Escaping Local Minima**|Unconfirmed|[2610.38034](https://arxiv.org/abs/2610.38034)|null|
+|**2026-10-27**|**GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning**|Unconfirmed|[2610.37926](https://arxiv.org/abs/2610.37926)|**[link](https://github.com/DoganUrgun/GARDEN)**|
+|**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|Unconfirmed|[2610.37865](https://arxiv.org/abs/2610.37865)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|Unconfirmed|[2610.37666](https://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
+|**2026-10-27**|**When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies**|Unconfirmed|[2610.37547](https://arxiv.org/abs/2610.37547)|null|
+|**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|Unconfirmed|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
+|**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|Unconfirmed|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
+|**2026-10-27**|**Autonomous fixed-wing interception using reinforcement learning**|Unconfirmed|[2610.37470](https://arxiv.org/abs/2610.37470)|null|
+|**2026-10-27**|**Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction**|Unconfirmed|[2610.37441](https://arxiv.org/abs/2610.37441)|null|
+|**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|Unconfirmed|[2610.37378](https://arxiv.org/abs/2610.37378)|null|
+|**2026-10-27**|**Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration**|Unconfirmed|[2610.37203](https://arxiv.org/abs/2610.37203)|null|
+|**2026-10-27**|**Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision**|Unconfirmed|[2610.36968](https://arxiv.org/abs/2610.36968)|null|
+|**2026-10-27**|**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**|Unconfirmed|[2610.36791](https://arxiv.org/abs/2610.36791)|**[link](https://github.com/alibaba-damo-academy/RynnWorld-Latent)**|
+|**2026-10-27**|**Learning Side-by-Side Navigation for Personal Mobility Vehicles from Human Drivers**|Unconfirmed|[2610.36726](https://arxiv.org/abs/2610.36726)|null|
+|**2026-10-27**|**MyoAcross: A Framework for Scalable Individualized Musculoskeletal Simulation with a Generalist Morphology-Conditioned Policy**|Unconfirmed|[2610.36535](https://arxiv.org/abs/2610.36535)|**[link](https://woodater-thu.github.io/MyoAcross/)**|
+|**2026-10-26**|**Bridging Exploration and Loss of Plasticity in On-Policy Reinforcement Learning**|Unconfirmed|[2610.36309](https://arxiv.org/abs/2610.36309)|null|
+|**2026-10-26**|**The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents**|Unconfirmed|[2610.36077](https://arxiv.org/abs/2610.36077)|null|
+|**2026-10-26**|**OmniBrain-0: A Unified Agentic Model for Embodied Intelligence**|Unconfirmed|[2610.36013](https://arxiv.org/abs/2610.36013)|**[link](https://public-bots.github.io/OmniBrain-0/)**|
+|**2026-10-26**|**Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution**|Unconfirmed|[2610.35733](https://arxiv.org/abs/2610.35733)|null|
+|**2026-10-26**|**Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation**|Unconfirmed|[2610.35636](https://arxiv.org/abs/2610.35636)|null|
+|**2026-10-26**|**RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies**|Unconfirmed|[2610.35604](https://arxiv.org/abs/2610.35604)|**[link](https://robodoctor-rsi.github.io/)**|
+|**2026-10-26**|**Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition**|Unconfirmed|[2610.35494](https://arxiv.org/abs/2610.35494)|null|
+|**2026-10-26**|**MemVLN: Streaming Episodic Memory for Vision-Language Navigation**|Unconfirmed|[2610.35066](https://arxiv.org/abs/2610.35066)|**[link](https://memvln.github.io/)**|
 |**2026-10-26**|**VISTA: Active Exploration for Self-Improvement in Embodied Agents**|Unconfirmed|[2610.35051](https://arxiv.org/abs/2610.35051)|**[link](https://github.com/AgenticEI/VISTA)**|
 |**2026-10-26**|**Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning**|Unconfirmed|[2610.34839](https://arxiv.org/abs/2610.34839)|**[link](https://objective-mismatch-hri.github.io/supplementary/)**|
 |**2026-10-26**|**Dream to Assist: Intent-Conditioned World Models for Shared Vehicle Control**|Unconfirmed|[2610.34650](https://arxiv.org/abs/2610.34650)|null|
@@ -37,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 604 篇 · 第 13 / 13 页 · 显示 601–604 篇 · 每页 50 篇</p>
+<p class="page-summary">共 628 篇 · 第 13 / 13 页 · 显示 601–628 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

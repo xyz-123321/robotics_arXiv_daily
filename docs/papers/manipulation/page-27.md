@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 27 / 88 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 27 / 89 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-25**|**A Durable Vision-Based Tactile Fingertip for Robotic Manipulation**|Unconfirmed|[2608.24242](http://arxiv.org/abs/2608.24242)|null|
+|**2026-08-25**|**Robust Slip Detection and Material Classification via Spatiotemporal Transformers on a Uniformly-Illuminated Visuo-Tactile Sensor**|Unconfirmed|[2608.24162](http://arxiv.org/abs/2608.24162)|null|
+|**2026-08-25**|**Trajectory-Level Continuous Action Representation for Robotic Manipulation**|Unconfirmed|[2608.24111](http://arxiv.org/abs/2608.24111)|null|
+|**2026-08-25**|**Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**|Unconfirmed|[2608.24042](http://arxiv.org/abs/2608.24042)|**[link](https://hoar012.github.io/HSR-Project)**|
+|**2026-08-25**|**NeurRAFT: Robot Motion Planning via Anchor-Level Flow Matching with Clearance-Aware Preference Tuning**|Unconfirmed|[2608.24026](http://arxiv.org/abs/2608.24026)|null|
+|**2026-08-25**|**Bridging Teacher Expectations and Robot Learning via Coupling Dynamics**|Unconfirmed|[2608.23994](http://arxiv.org/abs/2608.23994)|null|
+|**2026-08-25**|**GlanceWAM: Sparse Test-Time Imagination for World-Action Models**|Unconfirmed|[2608.23927](http://arxiv.org/abs/2608.23927)|**[link](https://github.com/linhanwang/GlanceWAM)**|
+|**2026-08-25**|**Dynamical System-Based Imitation Learning and Neuroadaptive Control for Trajectory Recovery in Autonomous Ships**|Unconfirmed|[2608.23924](http://arxiv.org/abs/2608.23924)|null|
+|**2026-08-24**|**InstructMove: A Text-Indispensable Benchmark for Instruction-Following Manipulation**|Unconfirmed|[2608.22990](http://arxiv.org/abs/2608.22990)|**[link](https://github.com/HorizonRobotics/RoboOrchardSim)**|
+|**2026-08-24**|**CSymPlan: Certified Symbolic Planning and Control for High-DOF Manipulators**|Unconfirmed|[2608.22983](http://arxiv.org/abs/2608.22983)|null|
+|**2026-08-24**|**Triplet2Track: A Hierarchical System with Object-Centric Representations for Reliable Long-Horizon Manipulation**|Unconfirmed|[2608.22800](http://arxiv.org/abs/2608.22800)|null|
+|**2026-08-24**|**Reproducible Vision-Guided 6-DoF Robotic Manipulator with a Mixed Stepper-Driver Architecture and Browser-Native Control**|Unconfirmed|[2608.22799](http://arxiv.org/abs/2608.22799)|**[link](https://github.com/Lasan-Perera/6-dof-arm-neuralnexus)**|
+|**2026-08-24**|**Physics Filtering Favors the Generalization of Robot Learning**|Unconfirmed|[2608.22701](http://arxiv.org/abs/2608.22701)|null|
+|**2026-08-23**|**WorldToken: Time-First Sequence Modeling for Robotic Imitation Learning**|Unconfirmed|[2608.22591](http://arxiv.org/abs/2608.22591)|null|
+|**2026-08-23**|**Robust Bimanual Vision-Language-Action Models via Embarrassingly Simple Modality Masking**|Unconfirmed|[2608.22419](http://arxiv.org/abs/2608.22419)|null|
+|**2026-08-23**|**MotionDLO: Hybrid Event- and Frame-Based Tracking of Deformable Linear Objects**|Unconfirmed|[2608.22398](http://arxiv.org/abs/2608.22398)|null|
+|**2026-08-22**|**Contact-Rich Robotic Manipulation in Construction via Zero-Shot Learning: A Diffusion Policy-Guided Adaptive Control**|Unconfirmed|[2608.22100](http://arxiv.org/abs/2608.22100)|null|
+|**2026-08-22**|**Inferring Action from Future Latent State for Robotic Manipulation**|Unconfirmed|[2608.22067](http://arxiv.org/abs/2608.22067)|null|
+|**2026-08-22**|**CIDER: Continual Interactive Distillation for Embodied Reinforcement Learning**|Unconfirmed|[2608.21899](http://arxiv.org/abs/2608.21899)|null|
 |**2026-08-21**|**Force/Torque-Based Kinematic Adaptation for Robotic Manipulation Tasks**|Unconfirmed|[2608.21592](http://arxiv.org/abs/2608.21592)|null|
 |**2026-08-21**|**Beyond Imitation: Self-Improving Robot Policies via Off-Policy Q-Planning**|Unconfirmed|[2608.21204](http://arxiv.org/abs/2608.21204)|**[link](https://varungiridhar.github.io/qplanning/)**|
 |**2026-08-21**|**Teaching is a Process: The TOSS Framework for Modeling Human Teaching Decisions in Human-Interactive Robot Learning**|Unconfirmed|[2608.21083](http://arxiv.org/abs/2608.21083)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-18**|**UniReflex: Plug-and-Play Force Control for Pretrained Generative Policies via Fast-Slow Reflex**|Unconfirmed|[2608.17432](http://arxiv.org/abs/2608.17432)|null|
 |**2026-08-18**|**MANIGUARD: A Benchmark and Data Suite for Specification-Grounded Safety Evaluation and Improvement of Robotic Manipulation**|Unconfirmed|[2608.17386](http://arxiv.org/abs/2608.17386)|null|
 |**2026-08-18**|**Repetition as Reinforcement: Enhancing Sample Efficiency via Instant Episode Repetition in Reinforcement Learning**|Unconfirmed|[2608.17347](http://arxiv.org/abs/2608.17347)|**[link](https://github.com/UoA-CARES/instant-episode-repetition)**|
-|**2026-08-18**|**ORPA: Online Residual Policy Adaptation for Robot Manipulation Control with Human Feedback**|Unconfirmed|[2608.17323](http://arxiv.org/abs/2608.17323)|null|
-|**2026-08-18**|**Robust Brachiation on a Life-Sized Dual-Arm Robot Using Waypoint-Guided Reinforcement Learning**|Unconfirmed|[2608.17320](http://arxiv.org/abs/2608.17320)|null|
-|**2026-08-17**|**Teach and Grow: An Agent-Centered Architecture for General Robot Learning**|Unconfirmed|[2608.17209](http://arxiv.org/abs/2608.17209)|**[link](https://tgl.changnie.top)**|
-|**2026-08-17**|**PDDL-ART: Autonomous Symbolic Abstraction From Demonstration For Long-Horizon Robotic Manipulation Using Vision-Language Models**|Unconfirmed|[2608.17146](http://arxiv.org/abs/2608.17146)|null|
-|**2026-08-17**|**PROBE: Manipulation-Grounded Visual Question Answering with VLM Agents**|Unconfirmed|[2608.17129](http://arxiv.org/abs/2608.17129)|**[link](https://github.com/vineet2104/MG-VQA)**|
-|**2026-08-17**|**VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation**|Unconfirmed|[2608.16978](http://arxiv.org/abs/2608.16978)|null|
-|**2026-08-17**|**Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory**|Unconfirmed|[2608.16889](http://arxiv.org/abs/2608.16889)|null|
-|**2026-08-17**|**$τ_0$ -VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation**|Unconfirmed|[2608.16885](http://arxiv.org/abs/2608.16885)|**[link](https://tau0-vla.github.io/)**|
-|**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|Unconfirmed|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
-|**2026-08-17**|**Design Optimization for Large High-Force Soft Robot Manipulators Under Gravitational Loads**|Unconfirmed|[2608.16728](http://arxiv.org/abs/2608.16728)|null|
-|**2026-08-17**|**MatchingPolicy: Correspondence-Aware Policy Enables Cross-Object In-Context Learning**|Unconfirmed|[2608.16715](http://arxiv.org/abs/2608.16715)|null|
-|**2026-08-17**|**NebulaVLA: A Dual-Frequency Vision-Language-Action Model With Guide Action for Robotic Manipulation**|Unconfirmed|[2608.16503](http://arxiv.org/abs/2608.16503)|null|
-|**2026-08-18**|**PANDA: A Matrix-Free Differentiable NMPC Solver via Proximal Averaged Quasi-Newton with Adaptive Linesearch Algorithm**|Unconfirmed|[2608.16280](http://arxiv.org/abs/2608.16280)|null|
-|**2026-08-17**|**Unified Condition-Action Modeling for Accurate One-Step Action Generation**|Unconfirmed|[2608.16153](http://arxiv.org/abs/2608.16153)|null|
-|**2026-08-17**|**SurgVIL: Scaling Surgical Robot Imitation Learning with Open-source Surgical Videos**|Unconfirmed|[2608.16058](http://arxiv.org/abs/2608.16058)|null|
-|**2026-08-16**|**Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies**|Unconfirmed|[2608.15938](http://arxiv.org/abs/2608.15938)|null|
-|**2026-08-16**|**RAPAC-DP: Response-Aligned Pending-Action Compensation for Diffusion Policies under Delayed Execution**|Unconfirmed|[2608.15924](http://arxiv.org/abs/2608.15924)|null|
-|**2026-08-16**|**Learning Stock Trading Policies via Barycenter-Based Adversarial Inverse Reinforcement Learning**|Unconfirmed|[2608.15770](http://arxiv.org/abs/2608.15770)|null|
-|**2026-08-16**|**GAINS: Leveraging Inconsistent Human Intervention Signals in Reinforcement Learning**|Unconfirmed|[2608.15707](http://arxiv.org/abs/2608.15707)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 27 / 88 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 27 / 89 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-28.html">28</a>
 <a href="./page-29.html">29</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-28.html" rel="next">下一页</a>
 </nav>
 

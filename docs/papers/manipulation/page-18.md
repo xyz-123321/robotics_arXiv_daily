@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 18 / 88 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 18 / 89 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**Reliability-Aware Future Conditioning for Temporally Robust Robot Manipulation**|Unconfirmed|[2610.11956](http://arxiv.org/abs/2610.11956)|null|
+|**2026-10-08**|**TACROSS: An Efficient and Low-Cost Scalable Human Touch System Across Heterogeneous Tactile Sensors for Dexterous Robot Learning**|Unconfirmed|[2610.11945](http://arxiv.org/abs/2610.11945)|null|
+|**2026-10-08**|**Fast Pose Tracking of Rigid Objects with Compact Pose Graph Optimization**|Unconfirmed|[2610.11815](http://arxiv.org/abs/2610.11815)|null|
+|**2026-10-08**|**WARP-VLA: Wrist-Camera Adaptation for View-Robust Policy Execution in Vision-Language-Action Models**|Unconfirmed|[2610.11508](http://arxiv.org/abs/2610.11508)|null|
+|**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|Unconfirmed|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
+|**2026-10-08**|**WAM-Cache: Staleness-Bounded KV Reuse for Efficient World Action Models**|Unconfirmed|[2610.11401](http://arxiv.org/abs/2610.11401)|**[link](https://dingkai0302.github.io/wam-cache/)**|
+|**2026-10-08**|**USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation**|Unconfirmed|[2610.11322](http://arxiv.org/abs/2610.11322)|**[link](https://xingyoujun.github.io/usdcraft)**|
+|**2026-10-08**|**Higher-Order Action Supervision Makes A Strong Policy Class**|Unconfirmed|[2610.11175](http://arxiv.org/abs/2610.11175)|null|
+|**2026-10-08**|**PMTRM: Pseudo-Memory Temporal Re-encoding Module for Embodied Policy Learning**|Unconfirmed|[2610.11168](http://arxiv.org/abs/2610.11168)|null|
+|**2026-10-08**|**FOCUS: From Privileged States to RGB-D with Controlled Modality Switching and Representation Alignment**|Unconfirmed|[2610.11119](http://arxiv.org/abs/2610.11119)|null|
+|**2026-10-07**|**RoboPrompt: Intuitive Robot Policy Steering with Sparse Human Input**|Unconfirmed|[2610.10534](http://arxiv.org/abs/2610.10534)|null|
+|**2026-10-07**|**EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution**|Unconfirmed|[2610.10498](http://arxiv.org/abs/2610.10498)|null|
+|**2026-10-07**|**Robotic Boomerang Throwing via Model-Based Release Design**|Unconfirmed|[2610.10472](http://arxiv.org/abs/2610.10472)|**[link](https://robot-boomerang.github.io)**|
+|**2026-10-07**|**Self-correction Optimization for Interleaved Multimodal Generation**|Unconfirmed|[2610.10400](http://arxiv.org/abs/2610.10400)|null|
+|**2026-10-07**|**OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework**|Unconfirmed|[2610.10384](http://arxiv.org/abs/2610.10384)|**[link](https://fvl-repo.github.io/OpenViTac/)**|
+|**2026-10-07**|**TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning**|Unconfirmed|[2610.10288](http://arxiv.org/abs/2610.10288)|**[link](https://touch-scale.github.io/)**|
+|**2026-10-07**|**Towards Accurate End-Effector Localization for UMI-Style Robotic Manipulation Teaching**|Unconfirmed|[2610.09857](http://arxiv.org/abs/2610.09857)|**[link](https://mild-web.github.io)**|
+|**2026-10-07**|**RoboPace: Contact-Aware Time-Optimal Retiming for Action-Chunk Policies**|Unconfirmed|[2610.09696](http://arxiv.org/abs/2610.09696)|**[link](https://robopace.airoa.io/)**|
+|**2026-10-07**|**Targeted Modality Dropout for Real-Robot Manipulation Robust to Intermittent Vision Loss**|Unconfirmed|[2610.09566](http://arxiv.org/abs/2610.09566)|null|
 |**2026-10-07**|**Contact-Aware Imitation Learning Through Contact Factorization**|Unconfirmed|[2610.09533](http://arxiv.org/abs/2610.09533)|null|
 |**2026-10-07**|**Sparse Feature Policy Unlearning Mitigates State Hallucination in Vision-Language-Action Models**|Unconfirmed|[2610.09496](http://arxiv.org/abs/2610.09496)|null|
 |**2026-10-07**|**RLHND: Video Foundation Models as Physically Grounded Hand Trackers for Robot Learning**|Unconfirmed|[2610.09455](http://arxiv.org/abs/2610.09455)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
 |**2026-10-05**|**Talk Like You: Imitating How You Speak in Real-Time Talking Head Generation**|Unconfirmed|[2610.06658](http://arxiv.org/abs/2610.06658)|**[link](https://bq-wang0511.github.io/TalkLikeYou/)**|
 |**2026-10-05**|**AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images**|Unconfirmed|[2610.06643](http://arxiv.org/abs/2610.06643)|**[link](https://affordcraft.github.io)**|
-|**2026-10-05**|**GAMBIT: Learning to Plan Continuous Multi-Robot Trajectories**|Unconfirmed|[2610.06290](http://arxiv.org/abs/2610.06290)|null|
-|**2026-10-05**|**Future Anchored Verification and Online Recovery for World Action Models**|Unconfirmed|[2610.06280](http://arxiv.org/abs/2610.06280)|null|
-|**2026-10-05**|**Robotizing Human Videos with Physically Consistent Interactions**|Unconfirmed|[2610.06137](http://arxiv.org/abs/2610.06137)|null|
-|**2026-10-05**|**Conditional Trajectory Peaks: Single-Pass Multimodal Policies over Action Chunks**|Unconfirmed|[2610.06104](http://arxiv.org/abs/2610.06104)|**[link](https://embodied.magiclab.top/works/ctp/index.html)**|
-|**2026-10-05**|**Adaptive Mean Flow for Responsive Closed-Loop Robot Control**|Unconfirmed|[2610.06089](http://arxiv.org/abs/2610.06089)|**[link](https://github.com/akselva/Adaptive-mean-flow-RoboticIL)**|
-|**2026-10-05**|**Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning**|Unconfirmed|[2610.05882](http://arxiv.org/abs/2610.05882)|**[link](https://mulligan.page/)**|
-|**2026-10-05**|**Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation**|Unconfirmed|[2610.05765](http://arxiv.org/abs/2610.05765)|null|
-|**2026-10-05**|**FreeSpeed: Training-Free Speed Control for Generative Robot Policies**|Unconfirmed|[2610.05734](http://arxiv.org/abs/2610.05734)|**[link](https://yuxuanhu9.github.io/FreeSpeed/)**|
-|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|Unconfirmed|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-05**|**Learning Coordinated Visuomotor Box-Pushing from Solo Demonstrations**|Unconfirmed|[2610.05677](http://arxiv.org/abs/2610.05677)|null|
-|**2026-10-04**|**EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation**|Unconfirmed|[2610.05418](http://arxiv.org/abs/2610.05418)|null|
-|**2026-10-04**|**RMMBench: A Comprehensive Benchmark for Robotic Mobile Manipulation**|Unconfirmed|[2610.05414](http://arxiv.org/abs/2610.05414)|null|
-|**2026-10-04**|**Optimal Control with Learned Critics under Unmodeled State Dependencies**|Unconfirmed|[2610.05359](http://arxiv.org/abs/2610.05359)|null|
-|**2026-10-04**|**FreeLoc: Online Floorplan Localization via Diffusion-Aided Pose Refinement**|Unconfirmed|[2610.05011](http://arxiv.org/abs/2610.05011)|**[link](https://zju3dv.github.io/freeloc/)**|
-|**2026-10-04**|**Reflection-Robust 6DoF Object Tracking with Light Fields**|Unconfirmed|[2610.04883](http://arxiv.org/abs/2610.04883)|null|
-|**2026-10-03**|**ExStereo: Lifting 2D Vision-Language-Action Models to 3D with Explicit Stereo Representations**|Unconfirmed|[2610.04805](http://arxiv.org/abs/2610.04805)|null|
-|**2026-10-03**|**Robot Learning with Visual Predicted Force**|Unconfirmed|[2610.04741](http://arxiv.org/abs/2610.04741)|**[link](https://visual-force.github.io/)**|
-|**2026-10-01**|**SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation**|Unconfirmed|[2610.02120](http://arxiv.org/abs/2610.02120)|null|
-|**2026-10-01**|**Robot Learning on Discrete Surfaces: Theory and Applications**|Unconfirmed|[2610.01910](http://arxiv.org/abs/2610.01910)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 18 / 88 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 18 / 89 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 

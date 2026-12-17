@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 94 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 97 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -27,6 +27,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-16**|**asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger**|Unconfirmed|[2612.26141](https://arxiv.org/abs/2612.26141)|null|
+|**2026-12-15**|**EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations**|Unconfirmed|[2612.25410](https://arxiv.org/abs/2612.25410)|null|
+|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Unconfirmed|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
 |**2026-12-13**|**EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video**|Tsinghua University<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.20864)</small>|[2612.20864](https://arxiv.org/abs/2612.20864)|null|
 |**2026-12-12**|**Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.19892)</small>|[2612.19892](https://arxiv.org/abs/2612.19892)|**[link](https://renming-huang.github.io/EgoMINT/)**|
 |**2026-12-11**|**CoEgoGuide: Learning Handler-Aware Navigation for Robot Guide Dogs from Paired Robot and Human Egocentric Views**|Karlsruhe Institute of Technology<br>ETH Zurich <small>[Source](https://arxiv.org/html/2612.19403)</small>|[2612.19403](https://arxiv.org/abs/2612.19403)|null|
@@ -74,13 +77,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-20**|**RoboCap-10k: A Metrically Accurate Egocentric Dataset for Robot Learning**|Unconfirmed|[2611.26916](https://arxiv.org/abs/2611.26916)|**[link](https://robocap10k.com)**|
 |**2026-11-18**|**SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data**|Unconfirmed|[2611.24585](https://arxiv.org/abs/2611.24585)|**[link](https://li-yaping.github.io/SHAPE/)**|
 |**2026-11-16**|**HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning**|Hub Labs <small>[Source](https://arxiv.org/html/2611.21938)</small>|[2611.21938](https://arxiv.org/abs/2611.21938)|**[link](https://huggingface.co/datasets/HubLabs/HubEgo-100K)**|
-|**2026-11-16**|**Driving the Style: Velocity-Conditioned Whole-Body Control from Motion Demonstrations**|LS Wiiri Innovation Center <small>[Source](https://arxiv.org/html/2611.20888)</small>|[2611.20888](https://arxiv.org/abs/2611.20888)|null|
-|**2026-11-15**|**EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations**|University of Science <small>[Source](https://arxiv.org/html/2611.20100)</small>|[2611.20100](https://arxiv.org/abs/2611.20100)|**[link](https://xitong-c.github.io/EgoSwarm_Page/)**|
-|**2026-11-14**|**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**|University of Notre Dame <small>[Source](https://arxiv.org/html/2611.19196)</small>|[2611.19196](https://arxiv.org/abs/2611.19196)|null|
 
 </div>
 
-<p class="page-summary">共 94 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 97 篇 · 第 1 / 2 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

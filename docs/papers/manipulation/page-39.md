@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 39 / 88 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 39 / 89 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-40.html">40</a>
 <a href="./page-41.html">41</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-40.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-09**|**LAFP: Preserving Latent Action Structure in Latent Policy Learning via Flow Matching**|Unconfirmed|[2606.10517](http://arxiv.org/abs/2606.10517)|null|
+|**2026-06-09**|**UMI-Bench 1.0: An Open and Reproducible Real-World Benchmark for Tabletop Robotic Manipulation with UMI Data**|Unconfirmed|[2606.10382](http://arxiv.org/abs/2606.10382)|null|
+|**2026-06-09**|**HiMem-WAM: Hierarchical Memory-Gated World Action Models for Robotic Manipulation**|Unconfirmed|[2606.10363](http://arxiv.org/abs/2606.10363)|null|
+|**2026-06-09**|**SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation**|Unconfirmed|[2606.10305](http://arxiv.org/abs/2606.10305)|null|
+|**2026-06-09**|**What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents**|Unconfirmed|[2606.10267](http://arxiv.org/abs/2606.10267)|null|
+|**2026-06-08**|**FlexPath: Learned Semantic Path Priors for Image-Based Planning**|Unconfirmed|[2606.10167](http://arxiv.org/abs/2606.10167)|null|
+|**2026-06-08**|**GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation**|Unconfirmed|[2606.10025](http://arxiv.org/abs/2606.10025)|null|
+|**2026-06-08**|**MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models**|Unconfirmed|[2606.09827](http://arxiv.org/abs/2606.09827)|**[link](https://shihao1895.github.io/MemoryVLA-PP-Web)**|
+|**2026-06-08**|**AHA-WAM:Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing**|Unconfirmed|[2606.09811](http://arxiv.org/abs/2606.09811)|**[link](https://serene-sivy.github.io/aha-wam/)**|
+|**2026-06-08**|**AetheRock: An Arm-Worn Robot Teaching System for Force-Guided Vision-Tactile Learning**|Unconfirmed|[2606.09777](http://arxiv.org/abs/2606.09777)|null|
+|**2026-06-08**|**Difference-Aware Retrieval Policies for Imitation Learning**|Unconfirmed|[2606.09758](http://arxiv.org/abs/2606.09758)|**[link](https://weirdlabuw.github.io/darp-site/)**|
+|**2026-06-08**|**Your Model Already Knows: Attention-Guided Safety Filter for Vision-Language-Action Models**|Unconfirmed|[2606.09749](http://arxiv.org/abs/2606.09749)|null|
+|**2026-06-08**|**ProbeAct: Probe-Guided Training-Free Failure Recovery in Vision-Language-Action Models**|Unconfirmed|[2606.09740](http://arxiv.org/abs/2606.09740)|null|
+|**2026-06-08**|**DexPIE: Stable Dexterous Policy Improvement from Real-World Experience**|Unconfirmed|[2606.09615](http://arxiv.org/abs/2606.09615)|**[link](https://siiuuuuuu.github.io/DexPIE)**|
+|**2026-06-08**|**CT-VAM: A Cerebello-Thalamic-Inspired Vision-Action Model for Efficient Visuomotor Control**|Unconfirmed|[2606.09572](http://arxiv.org/abs/2606.09572)|null|
+|**2026-06-08**|**Targeting World Models to Compromise Robot Learning Pipelines**|Unconfirmed|[2606.09499](http://arxiv.org/abs/2606.09499)|null|
+|**2026-06-08**|**Goal Sets, Not Goal States: Queryable Robot Goals through Goal-Set Hindsight Relabeling**|Unconfirmed|[2606.09476](http://arxiv.org/abs/2606.09476)|null|
+|**2026-06-08**|**ReGIL: Retrieval-Guided Imitation Learning from a Single Demonstration**|Unconfirmed|[2606.09381](http://arxiv.org/abs/2606.09381)|null|
+|**2026-06-08**|**TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation**|Unconfirmed|[2606.09337](http://arxiv.org/abs/2606.09337)|**[link](https://torl-vla.github.io/)**|
 |**2026-06-08**|**EgoTactile: Learning Grasp Pressure for Everyday Objects from Egocentric Video**|Unconfirmed|[2606.09243](http://arxiv.org/abs/2606.09243)|null|
 |**2026-06-08**|**EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation**|Unconfirmed|[2606.08980](http://arxiv.org/abs/2606.08980)|**[link](https://github.com/Runsong123/EPS3D}{https://github.com/Runsong123/EPS3D})**|
 |**2026-06-07**|**Benchmarking Vision-Language-Action Models on SO-101: Failure and Recovery Analysis**|Unconfirmed|[2606.08881](http://arxiv.org/abs/2606.08881)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-04**|**Towards a Data Flywheel for Embodied Intelligence in Logistics**|Unconfirmed|[2606.05960](http://arxiv.org/abs/2606.05960)|null|
 |**2026-06-04**|**Visuotactile and Explicitly Force-Controlled Robotic Ultrasound for Abdominal Volumetric Reconstruction**|Unconfirmed|[2606.05848](http://arxiv.org/abs/2606.05848)|null|
 |**2026-06-04**|**Safe Embodied AI for Long-horizon Tasks: A Cross-layer Analysis of Robotic Manipulation**|Unconfirmed|[2606.05660](http://arxiv.org/abs/2606.05660)|null|
-|**2026-06-04**|**Auditing Demonstration Curation Metrics: Action-Only Scorers Fail on the Structural Defects That Degrade Imitation Policies**|Unconfirmed|[2606.05588](http://arxiv.org/abs/2606.05588)|null|
-|**2026-06-03**|**MoDex: A Diffusion Policy for Sequential Multi-Object Dexterous Grasping**|Unconfirmed|[2606.05407](http://arxiv.org/abs/2606.05407)|null|
-|**2026-06-03**|**Efficient Computation of Distance Functions for Navigation Vector Fields in Lie Groups**|Unconfirmed|[2606.05372](http://arxiv.org/abs/2606.05372)|null|
-|**2026-06-03**|**Inverse Manipulation through Symbolic Planning and Residual Operator Learning**|Unconfirmed|[2606.05248](http://arxiv.org/abs/2606.05248)|null|
-|**2026-06-03**|**X4Val: Learning Neural Surrogates for Variance-Reduced Policy Evaluation**|Unconfirmed|[2606.05159](http://arxiv.org/abs/2606.05159)|null|
-|**2026-06-03**|**Reinforcement Learning from Rich Feedback with Distributional DAgger**|Unconfirmed|[2606.05152](http://arxiv.org/abs/2606.05152)|null|
-|**2026-06-03**|**Generalization of World Models under Environmental Variability for Vision-based Quadrotor Navigation**|Unconfirmed|[2606.05015](http://arxiv.org/abs/2606.05015)|null|
-|**2026-06-03**|**HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning**|Unconfirmed|[2606.04825](http://arxiv.org/abs/2606.04825)|null|
-|**2026-06-04**|**Dream.exe: Can Video Generation Models Dream Executable Robot Manipulation?**|Unconfirmed|[2606.04811](http://arxiv.org/abs/2606.04811)|**[link](https://github.com/showlab/Dream.exe)**|
-|**2026-06-03**|**A model-free approach to control barrier functions for higher-order systems**|Unconfirmed|[2606.04790](http://arxiv.org/abs/2606.04790)|null|
-|**2026-06-02**|**Instant-Fold: In-Context Imitation Learning for Deformable Object Manipulation**|Unconfirmed|[2606.04269](http://arxiv.org/abs/2606.04269)|**[link](https://instant-fold.github.io)**|
-|**2026-06-02**|**What Are We Actually Benchmarking in Robot Manipulation?**|Unconfirmed|[2606.04233](http://arxiv.org/abs/2606.04233)|null|
-|**2026-06-02**|**CoPark: Learning Reactive Parking via Self-Play**|Unconfirmed|[2606.04149](http://arxiv.org/abs/2606.04149)|null|
-|**2026-06-02**|**CLAW: Learning Continuous Latent Action World Models via Adversarial Latent Regularization**|Unconfirmed|[2606.04130](http://arxiv.org/abs/2606.04130)|null|
-|**2026-06-02**|**SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image**|Unconfirmed|[2606.03994](http://arxiv.org/abs/2606.03994)|**[link](https://snuvclab.github.io/SimuScene/)**|
-|**2026-06-02**|**Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories**|Unconfirmed|[2606.03979](http://arxiv.org/abs/2606.03979)|null|
-|**2026-06-02**|**Preference-Calibrated Human-in-the-Loop Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2606.03949](http://arxiv.org/abs/2606.03949)|null|
-|**2026-06-02**|**PointAction: 3D Points as Universal Action Representations for Robot Control**|Unconfirmed|[2606.03943](http://arxiv.org/abs/2606.03943)|**[link](https://oriontmt.github.io/pointaction/)**|
-|**2026-06-02**|**Let the Dynamics Flow: Stable Flow Matching Dynamical Systems**|Unconfirmed|[2606.03834](http://arxiv.org/abs/2606.03834)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 39 / 88 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 39 / 89 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-40.html">40</a>
 <a href="./page-41.html">41</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-40.html" rel="next">下一页</a>
 </nav>
 

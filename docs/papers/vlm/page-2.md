@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6559 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-10**|**UruBots RoboCup@Home 2027 Team Description Paper**|Unconfirmed|[2612.17670](https://arxiv.org/abs/2612.17670)|null|
+|**2026-12-10**|**SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering**|Unconfirmed|[2612.17180](https://arxiv.org/abs/2612.17180)|**[link](https://github.com/Nathan-Hwang/SEAL)**|
+|**2026-12-10**|**SOPAN: Turning Scene Understanding into Aerial Object Navigation**|Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2612.16723)</small>|[2612.16723](https://arxiv.org/abs/2612.16723)|null|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16579)</small>|[2612.16579](https://arxiv.org/abs/2612.16579)|null|
+|**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Shandong University<br>China University of Petroleum (East China) <small>[Source](https://arxiv.org/html/2612.16456)</small>|[2612.16456](https://arxiv.org/abs/2612.16456)|null|
+|**2026-12-10**|**ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**|University of Tehran <small>[Source](https://arxiv.org/html/2612.16436)</small>|[2612.16436](https://arxiv.org/abs/2612.16436)|null|
+|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16356)</small>|[2612.16356](https://arxiv.org/abs/2612.16356)|null|
+|**2026-12-10**|**LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories**|Unconfirmed|[2612.16223](https://arxiv.org/abs/2612.16223)|null|
+|**2026-12-10**|**Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents**|Unconfirmed|[2612.16165](https://arxiv.org/abs/2612.16165)|null|
+|**2026-12-10**|**DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste**|Unconfirmed|[2612.16100](https://arxiv.org/abs/2612.16100)|null|
+|**2026-12-10**|**BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy**|The Chinese University of Hong Kong, Shenzhen<br>DexForce Technology Co <small>[Source](https://arxiv.org/html/2612.16041)</small>|[2612.16041](https://arxiv.org/abs/2612.16041)|null|
+|**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Meta Reality Labs<br>University of California, Los Angeles <small>[Source](https://arxiv.org/html/2612.15996)</small>|[2612.15996](https://arxiv.org/abs/2612.15996)|null|
+|**2026-12-09**|**Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation**|University of Seville<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.15907)</small>|[2612.15907](https://arxiv.org/abs/2612.15907)|null|
+|**2026-12-09**|**RobotArena $\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring**|Unconfirmed|[2612.15479](https://arxiv.org/abs/2612.15479)|**[link](https://robotarena360.github.io/)**|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Unconfirmed|[2612.15277](https://arxiv.org/abs/2612.15277)|null|
+|**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
 |**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Technical University of Munich<br>University of Virginia <small>[Source](https://arxiv.org/html/2612.15179)</small>|[2612.15179](https://arxiv.org/abs/2612.15179)|**[link](https://agentreconarena.github.io/)**|
 |**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.15093)</small>|[2612.15093](https://arxiv.org/abs/2612.15093)|**[link](https://robolive-latent2target.github.io)**|
 |**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|FusionBrain Lab<br>NUS <small>[Source](https://arxiv.org/html/2612.14847)</small>|[2612.14847](https://arxiv.org/abs/2612.14847)|**[link](https://github.com/emb-ai/FairACT)**|
@@ -65,27 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries**|Simon Fraser University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.10795)</small>|[2612.10795](https://arxiv.org/abs/2612.10795)|null|
 |**2026-12-07**|**ToaSt: Touch as a State for Agentic Robot Manipulation**|KAIST<br>Physics Sim Lab <small>[Source](https://arxiv.org/html/2612.10533)</small>|[2612.10533](https://arxiv.org/abs/2612.10533)|**[link](https://jaewony-agilab.github.io/ToaSt/)**|
 |**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.10501)</small>|[2612.10501](https://arxiv.org/abs/2612.10501)|**[link](https://github.com/roboquiz/roboquiz)**|
-|**2026-12-07**|**End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions**|Unconfirmed|[2612.10434](https://arxiv.org/abs/2612.10434)|null|
-|**2026-12-07**|**WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies**|College of Smart Agriculture (College of Artificial Intelligence)<br>Nanjing Agricultural University <small>[Source](https://arxiv.org/html/2612.10297)</small>|[2612.10297](https://arxiv.org/abs/2612.10297)|null|
-|**2026-12-07**|**NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop**|Unconfirmed|[2612.10197](https://arxiv.org/abs/2612.10197)|null|
-|**2026-12-06**|**NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory**|AI Faculty of Information Technology<br>Monash University Melbourne <small>[Source](https://arxiv.org/html/2612.10030)</small>|[2612.10030](https://arxiv.org/abs/2612.10030)|null|
-|**2026-12-06**|**RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.10013)</small>|[2612.10013](https://arxiv.org/abs/2612.10013)|null|
-|**2026-12-06**|**RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench**|Tsinghua University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.09980)</small>|[2612.09980](https://arxiv.org/abs/2612.09980)|**[link](https://cscg.fit/roboshadow/)**|
-|**2026-12-06**|**Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation**|Johns Hopkins University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.09771)</small>|[2612.09771](https://arxiv.org/abs/2612.09771)|null|
-|**2026-12-06**|**CityLoop: Sandbox for Tool-Grounded Urban Navigation**|National University of Singapore<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.09755)</small>|[2612.09755](https://arxiv.org/abs/2612.09755)|**[link](https://github.com/lalayang123456-ctrl/cityloop)**|
-|**2026-12-06**|**Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry**|Shanghai Jiao Tong University<br>Alibaba Token Hub <small>[Source](https://arxiv.org/html/2612.09691)</small>|[2612.09691](https://arxiv.org/abs/2612.09691)|null|
-|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Sichuan University <small>[Source](https://arxiv.org/html/2612.09664)</small>|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://chongyang-99.github.io/SparseToBody/)**|
-|**2026-12-06**|**EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation**|Unconfirmed|[2612.09399](https://arxiv.org/abs/2612.09399)|null|
-|**2026-12-06**|**STAROcc: Structural Semantic Attraction-Resistant Modeling for Indoor Open-Vocabulary Occupancy Prediction**|Unconfirmed|[2612.09356](https://arxiv.org/abs/2612.09356)|**[link](https://github.com/Leooncode/STAROcc)**|
-|**2026-12-05**|**JEV-WAM: In-Context Learning from Human Ego Demonstrations**|Unconfirmed|[2612.09104](https://arxiv.org/abs/2612.09104)|null|
-|**2026-12-05**|**TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation**|Beijing Institute of Technology<br>Westlake University <small>[Source](https://arxiv.org/html/2612.08977)</small>|[2612.08977](https://arxiv.org/abs/2612.08977)|null|
-|**2026-12-05**|**LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation**|Nanjing University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.08956)</small>|[2612.08956](https://arxiv.org/abs/2612.08956)|null|
-|**2026-12-05**|**DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?**|gSogang University<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2612.08887)</small>|[2612.08887](https://arxiv.org/abs/2612.08887)|**[link](https://demoshift.github.io/)**|
-|**2026-12-05**|**EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views**|Unconfirmed|[2612.08858](https://arxiv.org/abs/2612.08858)|null|
 
 </div>
 
-<p class="page-summary">共 6559 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

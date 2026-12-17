@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 73 / 88 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 73 / 89 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-11**|**Self-Augmented Robot Trajectory: Efficient Imitation Learning via Safe Self-augmentation with Demonstrator-annotated Precision**|Unconfirmed|[2509.09893](http://arxiv.org/abs/2509.09893)|null|
+|**2025-09-11**|**Off Policy Lyapunov Stability in Reinforcement Learning**|Unconfirmed|[2509.09863](http://arxiv.org/abs/2509.09863)|null|
+|**2025-09-11**|**MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos**|Unconfirmed|[2509.09769](http://arxiv.org/abs/2509.09769)|null|
+|**2025-09-11**|**SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning**|Unconfirmed|[2509.09674](http://arxiv.org/abs/2509.09674)|**[link](https://github.com/PRIME-RL/SimpleVLA-RL)**|
+|**2025-09-11**|**Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference-Scoped Exploration**|Unconfirmed|[2509.09671](http://arxiv.org/abs/2509.09671)|null|
+|**2025-09-11**|**A Neuromorphic Incipient Slip Detection System using Papillae Morphology**|Unconfirmed|[2509.09546](http://arxiv.org/abs/2509.09546)|null|
+|**2025-09-11**|**KoopMotion: Learning Almost Divergence Free Koopman Flow Fields for Motion Planning**|Unconfirmed|[2509.09074](http://arxiv.org/abs/2509.09074)|null|
+|**2025-09-11**|**Joint Model-based Model-free Diffusion for Planning with Constraints**|Unconfirmed|[2509.08775](http://arxiv.org/abs/2509.08775)|null|
+|**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
+|**2025-09-10**|**PegasusFlow: Parallel Rolling-Denoising Score Sampling for Robot Diffusion Planner Flow Matching**|Unconfirmed|[2509.08435](http://arxiv.org/abs/2509.08435)|null|
+|**2025-09-10**|**Grasp Like Humans: Learning Generalizable Multi-Fingered Grasping from Human Proprioceptive Sensorimotor Integration**|Unconfirmed|[2509.08354](http://arxiv.org/abs/2509.08354)|null|
+|**2025-09-10**|**Input-gated Bilateral Teleoperation: An Easy-to-implement Force Feedback Teleoperation Method for Low-cost Hardware**|Unconfirmed|[2509.08226](http://arxiv.org/abs/2509.08226)|null|
+|**2025-09-09**|**TA-VLA: Elucidating the Design Space of Torque-aware Vision-Language-Action Models**|Unconfirmed|[2509.07962](http://arxiv.org/abs/2509.07962)|**[link](https://zzongzheng0918.github.io/Torque-Aware-VLA.github.io/})**|
+|**2025-09-09**|**Graph-Fused Vision-Language-Action for Policy Reasoning in Multi-Arm Robotic Manipulation**|Unconfirmed|[2509.07957](http://arxiv.org/abs/2509.07957)|null|
+|**2025-09-09**|**RaC: Robot Learning for Long-Horizon Tasks by Scaling Recovery and Correction**|Unconfirmed|[2509.07953](http://arxiv.org/abs/2509.07953)|null|
+|**2025-09-09**|**Text2Touch: Tactile In-Hand Manipulation with LLM-Designed Reward Functions**|Unconfirmed|[2509.07445](http://arxiv.org/abs/2509.07445)|null|
+|**2025-09-08**|**Quantum Machine Learning and Grover's Algorithm for Quantum Optimization of Robotic Manipulators**|Unconfirmed|[2509.07216](http://arxiv.org/abs/2509.07216)|null|
+|**2025-09-08**|**Design of Input-Output Observers for a Population of Systems with Bounded Frequency-Domain Variation using $DK$ -iteration**|Unconfirmed|[2509.07201](http://arxiv.org/abs/2509.07201)|null|
+|**2025-09-08**|**First Plan Then Evaluate: Use a Vectorized Motion Planner for Grasping**|Unconfirmed|[2509.07162](http://arxiv.org/abs/2509.07162)|null|
 |**2025-09-08**|**Deep Reactive Policy: Learning Reactive Manipulator Motion Planning for Dynamic Environments**|Unconfirmed|[2509.06953](http://arxiv.org/abs/2509.06953)|null|
 |**2025-09-10**|**LLaDA-VLA: Vision Language Diffusion Action Models**|Unconfirmed|[2509.06932](http://arxiv.org/abs/2509.06932)|null|
 |**2025-09-08**|**Cortex-Synth: Differentiable Topology-Aware 3D Skeleton Synthesis with Hierarchical Graph Attention**|Unconfirmed|[2509.06705](http://arxiv.org/abs/2509.06705)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-02**|**U-ARM : Ultra low-cost general teleoperation interface for robot manipulation**|Unconfirmed|[2509.02437](http://arxiv.org/abs/2509.02437)|**[link](https://github.com/MINT-SJTU/LeRobot-Anything-U-Arm)**|
 |**2025-09-05**|**Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance**|Unconfirmed|[2509.02055](http://arxiv.org/abs/2509.02055)|null|
 |**2025-09-01**|**ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training**|Unconfirmed|[2509.01819](http://arxiv.org/abs/2509.01819)|null|
-|**2025-09-01**|**Non-conflicting Energy Minimization in Reinforcement Learning based Robot Control**|Unconfirmed|[2509.01765](http://arxiv.org/abs/2509.01765)|null|
-|**2025-09-01**|**Fail2Progress: Learning from Real-World Robot Failures with Stein Variational Inference**|Unconfirmed|[2509.01746](http://arxiv.org/abs/2509.01746)|null|
-|**2025-09-01**|**Articulated Object Estimation in the Wild**|Unconfirmed|[2509.01708](http://arxiv.org/abs/2509.01708)|null|
-|**2025-09-01**|**Data Retrieval with Importance Weights for Few-Shot Imitation Learning**|Unconfirmed|[2509.01657](http://arxiv.org/abs/2509.01657)|null|
-|**2025-09-01**|**Disentangled Multi-Context Meta-Learning: Unlocking robust and Generalized Task Learning**|Unconfirmed|[2509.01297](http://arxiv.org/abs/2509.01297)|null|
-|**2025-08-31**|**One-Step Model Predictive Path Integral for Manipulator Motion Planning Using Configuration Space Distance Fields**|Unconfirmed|[2509.00836](http://arxiv.org/abs/2509.00836)|null|
-|**2025-08-31**|**An Effective Trajectory Planning and an Optimized Path Planning for a 6-Degree-of-Freedom Robot Manipulator**|Unconfirmed|[2509.00828](http://arxiv.org/abs/2509.00828)|null|
-|**2025-08-31**|**Inverse Kinematics for a 6-Degree-of-Freedom Robot Manipulator Using Comprehensive Gröbner Systems**|Unconfirmed|[2509.00823](http://arxiv.org/abs/2509.00823)|null|
-|**2025-08-30**|**Learning Dolly-In Filming From Demonstration Using a Ground-Based Robot**|Unconfirmed|[2509.00574](http://arxiv.org/abs/2509.00574)|null|
-|**2025-08-30**|**NeuralSVCD for Efficient Swept Volume Collision Detection**|Unconfirmed|[2509.00499](http://arxiv.org/abs/2509.00499)|null|
-|**2025-08-29**|**Can a mobile robot learn from a pedestrian model to prevent the sidewalk salsa?**|Unconfirmed|[2508.21690](http://arxiv.org/abs/2508.21690)|null|
-|**2025-08-29**|**Robust Convex Model Predictive Control with collision avoidance guarantees for robot manipulators**|Unconfirmed|[2508.21677](http://arxiv.org/abs/2508.21677)|null|
-|**2025-08-29**|**Learning Agile Gate Traversal via Analytical Optimal Policy Gradient**|Unconfirmed|[2508.21592](http://arxiv.org/abs/2508.21592)|null|
-|**2025-08-29**|**Estimated Informed Anytime Search for Sampling-Based Planning via Adaptive Sampler**|Unconfirmed|[2508.21549](http://arxiv.org/abs/2508.21549)|null|
-|**2025-08-29**|**Few-Shot Neuro-Symbolic Imitation Learning for Long-Horizon Planning and Acting**|Unconfirmed|[2508.21501](http://arxiv.org/abs/2508.21501)|null|
-|**2025-08-29**|**RoboInspector: Unveiling the Unreliability of Policy Code for LLM-enabled Robotic Manipulation**|Unconfirmed|[2508.21378](http://arxiv.org/abs/2508.21378)|null|
-|**2025-08-29**|**Dynamics-Compliant Trajectory Diffusion for Super-Nominal Payload Manipulation**|Unconfirmed|[2508.21375](http://arxiv.org/abs/2508.21375)|null|
-|**2025-08-29**|**Learning to Assemble the Soma Cube with Legal-Action Masked DQN and Safe ZYZ Regrasp on a Doosan M0609**|Unconfirmed|[2508.21272](http://arxiv.org/abs/2508.21272)|null|
-|**2025-08-28**|**Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation**|Unconfirmed|[2508.21065](http://arxiv.org/abs/2508.21065)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 73 / 88 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 73 / 89 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-74.html">74</a>
 <a href="./page-75.html">75</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-74.html" rel="next">下一页</a>
 </nav>
 

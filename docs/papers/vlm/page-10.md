@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6559 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-10**|**From Show Programs to Linked Data**|Unconfirmed|[2611.14037](http://arxiv.org/abs/2611.14037)|null|
+|**2026-11-10**|**Specify Privacy Yourself: Assessing Inference-Time Personalized Privacy Preservation Ability of Large Vision-Language Models**|Tsinghua University<br>Microsoft Research Asia <small>[Source](https://arxiv.org/html/2611.13997)</small>|[2611.13997](http://arxiv.org/abs/2611.13997)|**[link](https://github.com/achernarwang/specify-privacy-yourself)**|
+|**2026-11-10**|**EVAThink: Evidence Sufficiency-Guided Training for Adaptive Thinking in Video Understanding**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.13907)</small>|[2611.13907](http://arxiv.org/abs/2611.13907)|**[link](https://github.com/ChangtiWu/EVAThink}{EVAThink)**|
+|**2026-11-10**|**Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs**|NTNU <small>[Source](https://arxiv.org/html/2611.13903)</small>|[2611.13903](http://arxiv.org/abs/2611.13903)|**[link](https://kimachristensen.github.io/maritime_3dsg)**|
+|**2026-11-10**|**Towards Text-Only Remote Sensing Scene Classification via Semantic Proxy**|Unconfirmed|[2611.13851](http://arxiv.org/abs/2611.13851)|**[link](https://github.com/sstary/SSRS)**|
+|**2026-11-10**|**CASCADE: Constraint-Aware SCAffolded DEcomposition for Logical Anomaly Detection**|Unconfirmed|[2611.13820](http://arxiv.org/abs/2611.13820)|null|
+|**2026-11-10**|**DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery**|Unconfirmed|[2611.13776](http://arxiv.org/abs/2611.13776)|**[link](https://github.com/ZhijianLi2003/DisasterAgent)**|
+|**2026-11-10**|**A computational framework for understanding embodied plans**|Yale University<br>CT <small>[Source](https://arxiv.org/html/2611.13669)</small>|[2611.13669](http://arxiv.org/abs/2611.13669)|null|
+|**2026-11-10**|**Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.13596)</small>|[2611.13596](http://arxiv.org/abs/2611.13596)|**[link](https://github.com/xinyuw922-pixel/Towards-Reliable-VLM-Judge)**|
+|**2026-11-10**|**How Hyperbolic Are Hyperbolic Vision-Language Models?**|University of Amsterdam<br>WAIR <small>[Source](https://arxiv.org/html/2611.13384)</small>|[2611.13384](http://arxiv.org/abs/2611.13384)|**[link](https://github.com/fbyrman/hyperbolic-vlms)**|
+|**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|University of Maryland, College Park<br>University of Utah <small>[Source](https://arxiv.org/html/2611.13334)</small>|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
+|**2026-11-09**|**STAR: Semantic-Criticality Tiered Allocation of Radio Resources via Zero-Shot Learning**|Unconfirmed|[2611.13238](http://arxiv.org/abs/2611.13238)|null|
+|**2026-11-09**|**Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood**|Stanford University <small>[Source](https://arxiv.org/html/2611.13213)</small>|[2611.13213](http://arxiv.org/abs/2611.13213)|**[link](https://laubravo.github.io/nest_website/}{this)**|
+|**2026-11-09**|**Image Quality and the Reliability of Fabric-Density Measurement: Counting Threads from Smartphone Photos Through a Pick Glass**|Indian Institute of Technology Madras <small>[Source](https://arxiv.org/html/2611.13200)</small>|[2611.13200](http://arxiv.org/abs/2611.13200)|null|
+|**2026-11-09**|**Multimodal Road Closure Mapping via Cross-Modal Graph Attention**|Amazon <small>[Source](https://arxiv.org/html/2611.13192)</small>|[2611.13192](http://arxiv.org/abs/2611.13192)|null|
+|**2026-11-09**|**Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.12869)</small>|[2611.12869](http://arxiv.org/abs/2611.12869)|**[link](https://github.com/ExplainableML/prh-closer-look)**|
+|**2026-11-09**|**OptiCover: A Scalable and Multi-Surface Framework for Cold-Start Visual Optimization under Semantic Constraints**|Unconfirmed|[2611.12727](http://arxiv.org/abs/2611.12727)|null|
 |**2026-11-09**|**GeoScope: Training-Free Program Execution beyond the Counting Horizon for Ultra-High-Resolution Remote Sensing Question Answering**|Anhui University<br>Xiangtan University <small>[Source](https://arxiv.org/html/2611.12699)</small>|[2611.12699](http://arxiv.org/abs/2611.12699)|**[link](https://avalon-s.github.io/GeoScope/)**|
 |**2026-11-09**|**Evaluating Cross-Signal Coherence in Mammography Vision-Language Models**|Yonsei University<br>Emory University <small>[Source](https://arxiv.org/html/2611.12574)</small>|[2611.12574](http://arxiv.org/abs/2611.12574)|null|
 |**2026-11-09**|**GHiML: VLM-Guided Hierarchical Multi-Label Learning with Applications to Benthic Imagery**|Dalhousie University<br>NS <small>[Source](https://arxiv.org/html/2611.12564)</small>|[2611.12564](http://arxiv.org/abs/2611.12564)|null|
@@ -68,27 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-05**|**VoluCompose: Constructing Compact Volumetric Visual Representations for Medical Image Understanding**|Unconfirmed|[2611.08649](http://arxiv.org/abs/2611.08649)|**[link](https://github.com/yezanting/VoluCompose)**|
 |**2026-11-05**|**VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding**|Unconfirmed|[2611.08449](http://arxiv.org/abs/2611.08449)|null|
 |**2026-11-05**|**Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception**|Queen Mary University of London<br>Imperial College London <small>[Source](https://arxiv.org/html/2611.08441)</small>|[2611.08441](http://arxiv.org/abs/2611.08441)|null|
-|**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](http://arxiv.org/abs/2611.08308)|null|
-|**2026-11-05**|**Multimodal Hierarchical Mixture-of-Experts for 3D Medical Vision-Language Modeling**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.08185)</small>|[2611.08185](http://arxiv.org/abs/2611.08185)|null|
-|**2026-11-05**|**ATHAAR: A Medieval Scientific Arabic Manuscript Dataset for Handwritten Text Recognition**|IRIT<br>Université de Toulouse <small>[Source](https://arxiv.org/html/2611.08091)</small>|[2611.08091](http://arxiv.org/abs/2611.08091)|null|
-|**2026-11-05**|**NutriVisRAG: Multimodal Exemplar Grounding for Nutrient Estimation with Vision-Language Models**|University of Bern<br>Maastricht University Medical Centre+ <small>[Source](https://arxiv.org/html/2611.08054)</small>|[2611.08054](http://arxiv.org/abs/2611.08054)|null|
-|**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
-|**2026-11-05**|**PhySA: Decoupling Aesthetic and Physical Rewards for Humanoid Locomotion**|Shanghai Jiao Tong University<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.07679)</small>|[2611.07679](http://arxiv.org/abs/2611.07679)|null|
-|**2026-11-05**|**Egocentric Action Recognition with Objects and Vision-Language Affordances**|University of Alicante<br>Aalborg University <small>[Source](https://arxiv.org/html/2611.07673)</small>|[2611.07673](http://arxiv.org/abs/2611.07673)|null|
-|**2026-11-05**|**TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs**|Vanderbilt University<br>NVIDIA\[0.5em\] <small>[Source](https://arxiv.org/html/2611.07593)</small>|[2611.07593](http://arxiv.org/abs/2611.07593)|null|
-|**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|The Chinese University of Hong Kong, Shenzhen<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.07532)</small>|[2611.07532](http://arxiv.org/abs/2611.07532)|null|
-|**2026-11-05**|**Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model**|University of Sydney<br>TokenRhythm Technologies <small>[Source](https://arxiv.org/html/2611.07513)</small>|[2611.07513](http://arxiv.org/abs/2611.07513)|**[link](https://github.com/lose4578/Concertina)**|
-|**2026-11-05**|**MessyNav: Zero-Shot Navigation via Manipulation in Messy Environments**|Stanford University <small>[Source](https://arxiv.org/html/2611.07417)</small>|[2611.07417](http://arxiv.org/abs/2611.07417)|null|
-|**2026-11-05**|**Where Do Reported Long-Video QA Gains Come From? A Controlled Audit of Frame Selection, Evidence Injection, and Expert Routing**|Unconfirmed|[2611.07329](http://arxiv.org/abs/2611.07329)|**[link](https://github.com/mikeslin-ir/long-video-qa-audit)**|
-|**2026-11-04**|**Compositional Unalignment: Auditing Safety in Large Vision-Language Models**|Emory University <small>[Source](https://arxiv.org/html/2611.07216)</small>|[2611.07216](http://arxiv.org/abs/2611.07216)|null|
-|**2026-11-04**|**SD-LoRA: Training-Time Structural Distillation into LoRA for Few-Shot Vision-Language Adaptation**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.07063)</small>|[2611.07063](http://arxiv.org/abs/2611.07063)|**[link](https://github.com/MR-Sherif/SD-LoRA.git)**|
-|**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.06993)</small>|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
-|**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.06854)</small>|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
-|**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|The Hong Kong University of Science and Technology<br>Tencent <small>[Source](https://arxiv.org/html/2611.06748)</small>|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
 
 </div>
 
-<p class="page-summary">共 6559 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6559 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,9 +30,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-16**|**Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO**|Unconfirmed|[2612.26338](https://arxiv.org/abs/2612.26338)|null|
+|**2026-12-16**|**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**|Unconfirmed|[2612.26252](https://arxiv.org/abs/2612.26252)|null|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Unconfirmed|[2612.25144](https://arxiv.org/abs/2612.25144)|**[link](https://github.com/curryabalone/PokeBot-Code)**|
+|**2026-12-15**|**NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models**|Unconfirmed|[2612.25045](https://arxiv.org/abs/2612.25045)|**[link](https://navmoments.github.io)**|
+|**2026-12-15**|**Mind the Cache: Agentic KV Memory Control for World Action Models**|Unconfirmed|[2612.24836](https://arxiv.org/abs/2612.24836)|**[link](https://artificer-ai-lab.github.io/AMiND/)**|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Unconfirmed|[2612.24835](https://arxiv.org/abs/2612.24835)|**[link](https://anneal.dex-gem.com)**|
+|**2026-12-15**|**HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection**|Unconfirmed|[2612.24829](https://arxiv.org/abs/2612.24829)|**[link](https://hazard-relevant-ood-detection.github.io/)**|
+|**2026-12-15**|**Benchmarking vision-language models for surgical action anticipation**|Unconfirmed|[2612.24762](https://arxiv.org/abs/2612.24762)|null|
+|**2026-12-15**|**How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences**|Unconfirmed|[2612.24717](https://arxiv.org/abs/2612.24717)|null|
+|**2026-12-15**|**Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents**|Unconfirmed|[2612.24607](https://arxiv.org/abs/2612.24607)|null|
+|**2026-12-15**|**SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability**|Unconfirmed|[2612.24500](https://arxiv.org/abs/2612.24500)|null|
+|**2026-12-15**|**Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video**|Unconfirmed|[2612.24470](https://arxiv.org/abs/2612.24470)|**[link](https://pairlab.github.io/know-where-to-go)**|
+|**2026-12-15**|**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**|Unconfirmed|[2612.24235](https://arxiv.org/abs/2612.24235)|null|
+|**2026-12-15**|**Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action**|Unconfirmed|[2612.24106](https://arxiv.org/abs/2612.24106)|null|
+|**2026-12-15**|**UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control**|Unconfirmed|[2612.23990](https://arxiv.org/abs/2612.23990)|null|
 |**2026-12-15**|**Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering**|Boston University<br>Google <small>[Source](https://arxiv.org/html/2612.23627)</small>|[2612.23627](https://arxiv.org/abs/2612.23627)|null|
 |**2026-12-14**|**Semi-Privileged Critics for Real-World RL**|Unconfirmed|[2612.23433](https://arxiv.org/abs/2612.23433)|null|
 |**2026-12-14**|**Resonating with Machinelike Bodies: The Human-Robot Experience (HRX) Theatre Methodology for Embodied, More-than-Human Prototyping**|Unconfirmed|[2612.23233](https://arxiv.org/abs/2612.23233)|null|
+|**2026-12-14**|**What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models**|Unconfirmed|[2612.23105](https://arxiv.org/abs/2612.23105)|**[link](https://choiszt.github.io/context-for-vla)**|
+|**2026-12-13**|**FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure**|Unconfirmed|[2612.23083](https://arxiv.org/abs/2612.23083)|null|
 |**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2612.22942)</small>|[2612.22942](https://arxiv.org/abs/2612.22942)|**[link](https://cvlab-kaist.github.io/TAM)**|
 |**2026-12-14**|**Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment**|Unconfirmed|[2612.22941](https://arxiv.org/abs/2612.22941)|**[link](https://github.com/manyuan97/spar)**|
 |**2026-12-14**|**Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents**|The Hong Kong University of Science and Technology (Guangzhou)<br>IDEA Research <small>[Source](https://arxiv.org/html/2612.22791)</small>|[2612.22791](https://arxiv.org/abs/2612.22791)|**[link](https://github.com/DataArcTech/Bayesian-RUA)**|
@@ -63,27 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-11**|**HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation**|Southern University of Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2612.18017)</small>|[2612.18017](https://arxiv.org/abs/2612.18017)|null|
 |**2026-12-11**|**ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation**|Unconfirmed|[2612.17877](https://arxiv.org/abs/2612.17877)|null|
 |**2026-12-10**|**HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views**|The University of Texas at Austin<br>Unity Technologies <small>[Source](https://arxiv.org/html/2612.17691)</small>|[2612.17691](https://arxiv.org/abs/2612.17691)|null|
-|**2026-12-10**|**UruBots RoboCup@Home 2027 Team Description Paper**|Unconfirmed|[2612.17670](https://arxiv.org/abs/2612.17670)|null|
-|**2026-12-10**|**SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering**|Unconfirmed|[2612.17180](https://arxiv.org/abs/2612.17180)|**[link](https://github.com/Nathan-Hwang/SEAL)**|
-|**2026-12-10**|**SOPAN: Turning Scene Understanding into Aerial Object Navigation**|Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2612.16723)</small>|[2612.16723](https://arxiv.org/abs/2612.16723)|null|
-|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16579)</small>|[2612.16579](https://arxiv.org/abs/2612.16579)|null|
-|**2026-12-10**|**Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness**|Shandong University<br>China University of Petroleum (East China) <small>[Source](https://arxiv.org/html/2612.16456)</small>|[2612.16456](https://arxiv.org/abs/2612.16456)|null|
-|**2026-12-10**|**ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping**|University of Tehran <small>[Source](https://arxiv.org/html/2612.16436)</small>|[2612.16436](https://arxiv.org/abs/2612.16436)|null|
-|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16356)</small>|[2612.16356](https://arxiv.org/abs/2612.16356)|null|
-|**2026-12-10**|**LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories**|Unconfirmed|[2612.16223](https://arxiv.org/abs/2612.16223)|null|
-|**2026-12-10**|**Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents**|Unconfirmed|[2612.16165](https://arxiv.org/abs/2612.16165)|null|
-|**2026-12-10**|**DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste**|Unconfirmed|[2612.16100](https://arxiv.org/abs/2612.16100)|null|
-|**2026-12-10**|**BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy**|The Chinese University of Hong Kong, Shenzhen<br>DexForce Technology Co <small>[Source](https://arxiv.org/html/2612.16041)</small>|[2612.16041](https://arxiv.org/abs/2612.16041)|null|
-|**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Meta Reality Labs<br>University of California, Los Angeles <small>[Source](https://arxiv.org/html/2612.15996)</small>|[2612.15996](https://arxiv.org/abs/2612.15996)|null|
-|**2026-12-09**|**Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation**|University of Seville<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.15907)</small>|[2612.15907](https://arxiv.org/abs/2612.15907)|null|
-|**2026-12-09**|**RobotArena $\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring**|Unconfirmed|[2612.15479](https://arxiv.org/abs/2612.15479)|**[link](https://robotarena360.github.io/)**|
-|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
-|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Unconfirmed|[2612.15277](https://arxiv.org/abs/2612.15277)|null|
-|**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
 
 </div>
 
-<p class="page-summary">共 6559 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6576 篇 · 第 1 / 132 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

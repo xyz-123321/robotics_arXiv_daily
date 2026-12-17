@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 44 / 88 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 44 / 89 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-15**|**A Mechanistic Analysis of Sim-and-Real Co-Training in Generative Robot Policies**|Unconfirmed|[2604.13645](http://arxiv.org/abs/2604.13645)|**[link](https://science-of-co-training.github.io/)**|
+|**2026-04-15**|**Evolvable Embodied Agent for Robotic Manipulation via Long Short-Term Reflection and Optimization**|Unconfirmed|[2604.13533](http://arxiv.org/abs/2604.13533)|null|
+|**2026-04-14**|**Utilizing Inpainting for Keypoint Detection for Vision-Based Control of Robotic Manipulators**|Unconfirmed|[2604.13309](http://arxiv.org/abs/2604.13309)|null|
+|**2026-04-16**|**XRZero-G0: Pushing the Frontier of Dexterous Robotic Manipulation with Interfaces, Quality and Ratios**|Unconfirmed|[2604.13001](http://arxiv.org/abs/2604.13001)|**[link](https://github.com/X-Square-Robot/XRZero-G0)**|
+|**2026-04-14**|**Robotic Manipulation is Vision-to-Geometry Mapping ( $f(v) \rightarrow G$ ): Vision-Geometry Backbones over Language and Video Models**|Unconfirmed|[2604.12908](http://arxiv.org/abs/2604.12908)|null|
+|**2026-04-14**|**Detecting Precise Hand Touch Moments in Egocentric Video**|Unconfirmed|[2604.12343](http://arxiv.org/abs/2604.12343)|null|
+|**2026-04-13**|**Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores**|Unconfirmed|[2604.11948](http://arxiv.org/abs/2604.11948)|null|
+|**2026-04-13**|**Disentangled Point Diffusion for Precise Object Placement**|Unconfirmed|[2604.11793](http://arxiv.org/abs/2604.11793)|null|
+|**2026-04-13**|**AffordSim: A Scalable Data Generator and Benchmark for Affordance-Aware Robotic Manipulation**|Unconfirmed|[2604.11674](http://arxiv.org/abs/2604.11674)|null|
+|**2026-04-13**|**WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models**|Unconfirmed|[2604.11351](http://arxiv.org/abs/2604.11351)|**[link](https://github.com/czs12354-xxdbd/WM-Dagger)**|
+|**2026-04-13**|**CLASP: Closed-loop Asynchronous Spatial Perception for Open-vocabulary Desktop Object Grasping**|Unconfirmed|[2604.11320](http://arxiv.org/abs/2604.11320)|null|
+|**2026-04-13**|**3D-Anchored Lookahead Planning for Persistent Robotic Scene Memory via World-Model-Based MCTS**|Unconfirmed|[2604.11302](http://arxiv.org/abs/2604.11302)|null|
+|**2026-04-14**|**CLAW: Composable Language-Annotated Whole-body Motion Generation**|Unconfirmed|[2604.11251](http://arxiv.org/abs/2604.11251)|**[link](https://github.com/JianuoCao/CLAW)**|
+|**2026-04-13**|**ScoRe-Flow: Complete Distributional Control via Score-Based Reinforcement Learning for Flow Matching**|Unconfirmed|[2604.10962](http://arxiv.org/abs/2604.10962)|null|
+|**2026-04-12**|**LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment**|Unconfirmed|[2604.10677](http://arxiv.org/abs/2604.10677)|null|
+|**2026-04-12**|**OmniUMI: Towards Physically Grounded Robot Learning via Human-Aligned Multimodal Interaction**|Unconfirmed|[2604.10647](http://arxiv.org/abs/2604.10647)|null|
+|**2026-04-12**|**AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Afford Correspondence**|Unconfirmed|[2604.10579](http://arxiv.org/abs/2604.10579)|null|
+|**2026-04-14**|**AnySlot: Goal-Conditioned Vision-Language-Action Policies for Zero-Shot Slot-Level Placement**|Unconfirmed|[2604.10432](http://arxiv.org/abs/2604.10432)|null|
+|**2026-04-11**|**Device-Conditioned Neural Architecture Search for Efficient Robotic Manipulation**|Unconfirmed|[2604.10170](http://arxiv.org/abs/2604.10170)|null|
 |**2026-04-11**|**MoRI: Mixture of RL and IL Experts for Long-Horizon Manipulation Tasks**|Unconfirmed|[2604.10165](http://arxiv.org/abs/2604.10165)|null|
 |**2026-04-11**|**Vision-Language-Action Model, Robustness, Multi-modal Learning, Robot Manipulation**|Unconfirmed|[2604.10055](http://arxiv.org/abs/2604.10055)|null|
 |**2026-04-10**|**Text-Guided 6D Object Pose Rearrangement via Closed-Loop VLM Agents**|Unconfirmed|[2604.09781](http://arxiv.org/abs/2604.09781)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-07**|**Uncovering Linguistic Fragility in Vision-Language-Action Models via Diversity-Aware Red Teaming**|Unconfirmed|[2604.05595](http://arxiv.org/abs/2604.05595)|null|
 |**2026-04-07**|**Referring-Aware Visuomotor Policy Learning for Closed-Loop Manipulation**|Unconfirmed|[2604.05544](http://arxiv.org/abs/2604.05544)|null|
 |**2026-04-06**|**RoboPlayground: Democratizing Robotic Evaluation through Structured Physical Domains**|Unconfirmed|[2604.05226](http://arxiv.org/abs/2604.05226)|null|
-|**2026-04-04**|**From Video to Control: A Survey of Learning Manipulation Interfaces from Temporal Visual Data**|Unconfirmed|[2604.04974](http://arxiv.org/abs/2604.04974)|null|
-|**2026-04-06**|**Feasibility-Aware Imitation Learning for Benders Decomposition**|Unconfirmed|[2604.04801](http://arxiv.org/abs/2604.04801)|null|
-|**2026-04-06**|**Greedy and Transformer-Based Multi-Port Selection for Slow Fluid Antenna Multiple Access**|Unconfirmed|[2604.04589](http://arxiv.org/abs/2604.04589)|null|
-|**2026-04-06**|**Veo-Act: How Far Can Frontier Video Models Advance Generalizable Robot Manipulation?**|Unconfirmed|[2604.04502](http://arxiv.org/abs/2604.04502)|null|
-|**2026-04-05**|**Learning from Imperfect Demonstrations via Temporal Behavior Tree-Guided Trajectory Repair**|Unconfirmed|[2604.04225](http://arxiv.org/abs/2604.04225)|null|
-|**2026-04-05**|**Robots Need Some Education: On the complexity of learning in evolutionary robotics**|Unconfirmed|[2604.04196](http://arxiv.org/abs/2604.04196)|null|
-|**2026-04-05**|**Adaptive Action Chunking at Inference-time for Vision-Language-Action Models**|Unconfirmed|[2604.04161](http://arxiv.org/abs/2604.04161)|null|
-|**2026-04-05**|**VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models**|Unconfirmed|[2604.03956](http://arxiv.org/abs/2604.03956)|null|
-|**2026-04-04**|**Build on Priors: Vision--Language--Guided Neuro-Symbolic Imitation Learning for Data-Efficient Real-World Robot Manipulation**|Unconfirmed|[2604.03759](http://arxiv.org/abs/2604.03759)|null|
-|**2026-04-04**|**A Multi-View 3D Telepresence System for XR Robot Teleoperation**|Unconfirmed|[2604.03730](http://arxiv.org/abs/2604.03730)|null|
-|**2026-04-04**|**Human-Robot Copilot for Data-Efficient Imitation Learning**|Unconfirmed|[2604.03613](http://arxiv.org/abs/2604.03613)|null|
-|**2026-04-04**|**CRAFT: Video Diffusion for Bimanual Robot Data Generation**|Unconfirmed|[2604.03552](http://arxiv.org/abs/2604.03552)|null|
-|**2026-04-04**|**Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control**|Unconfirmed|[2604.03540](http://arxiv.org/abs/2604.03540)|**[link](https://github.com/YuxuanGao0822/DBPO)**|
-|**2026-04-04**|**Optimizing Neurorobot Policy under Limited Demonstration Data through Preference Regret**|Unconfirmed|[2604.03523](http://arxiv.org/abs/2604.03523)|**[link](https://github.com/rxng8/neurorobot-preference-regret-learning)**|
-|**2026-04-03**|**Multi-View Video Diffusion Policy: A 3D Spatio-Temporal-Aware Video Action Model**|Unconfirmed|[2604.03181](http://arxiv.org/abs/2604.03181)|**[link](https://lpy1219.github.io/MV-VDP-Web/)**|
-|**2026-04-03**|**ARM: Advantage Reward Modeling for Long-Horizon Manipulation**|Unconfirmed|[2604.03037](http://arxiv.org/abs/2604.03037)|null|
-|**2026-04-03**|**Behavior-Constrained Reinforcement Learning with Receding-Horizon Credit Assignment for High-Performance Control**|Unconfirmed|[2604.03023](http://arxiv.org/abs/2604.03023)|null|
-|**2026-04-03**|**Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision**|Unconfirmed|[2604.02812](http://arxiv.org/abs/2604.02812)|null|
-|**2026-04-03**|**Complex-Valued GNNs for Distributed Basis-Invariant Control of Planar Systems**|Unconfirmed|[2604.02615](http://arxiv.org/abs/2604.02615)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 44 / 88 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 44 / 89 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-45.html">45</a>
 <a href="./page-46.html">46</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-45.html" rel="next">下一页</a>
 </nav>
 

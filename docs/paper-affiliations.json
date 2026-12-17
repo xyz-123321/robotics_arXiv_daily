@@ -24215,5 +24215,15 @@
     "status": "not_found",
     "checked_at": "2026-12-16T02:06:38.792094+00:00",
     "parser_version": 1
+  },
+  "2612.24612": {
+    "institutions": [
+      "Mitsubishi Electric Corporation",
+      "Mitsubishi Electric Research Laboratories"
+    ],
+    "source_url": "https://arxiv.org/abs/2612.24612",
+    "method": "arxiv_api_author_affiliation",
+    "status": "found",
+    "checked_at": "2026-12-17T03:17:21.872931+00:00"
   }
 }

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-16 10:01（北京时间）。
+最近成功抓取：2026-12-17 11:16（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4393 篇 · 第 82 / 88 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 82 / 89 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-83.html">83</a>
 <a href="./page-84.html">84</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-83.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-04**|**STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization**|Unconfirmed|[2506.03863](http://arxiv.org/abs/2506.03863)|**[link](https://github.com/jiutian-vl/star)**|
+|**2025-06-04**|**SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models**|Unconfirmed|[2506.03574](http://arxiv.org/abs/2506.03574)|**[link](https://switchvla.github.io)**|
+|**2025-06-03**|**ORV: 4D Occupancy-centric Robot Video Generation**|Unconfirmed|[2506.03079](http://arxiv.org/abs/2506.03079)|**[link](https://github.com/OrangeSodahub/ORV)**|
+|**2025-06-03**|**Geometric Visual Servo Via Optimal Transport**|Unconfirmed|[2506.02768](http://arxiv.org/abs/2506.02768)|null|
+|**2025-06-03**|**Rodrigues Network for Learning Robot Actions**|Unconfirmed|[2506.02618](http://arxiv.org/abs/2506.02618)|null|
+|**2025-06-03**|**Reachability Weighted Offline Goal-conditioned Resampling**|Unconfirmed|[2506.02577](http://arxiv.org/abs/2506.02577)|null|
+|**2025-06-02**|**Fast-in-Slow: A Dual-System Foundation Model Unifying Fast Manipulation within Slow Reasoning**|Unconfirmed|[2506.01953](http://arxiv.org/abs/2506.01953)|null|
+|**2025-06-02**|**Feel the Force: Contact-Driven Learning from Humans**|Unconfirmed|[2506.01944](http://arxiv.org/abs/2506.01944)|null|
+|**2025-06-02**|**Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control**|Unconfirmed|[2506.01943](http://arxiv.org/abs/2506.01943)|**[link](https://fuxiao0719.github.io/projects/robomaster/)**|
+|**2025-06-02**|**FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation**|Unconfirmed|[2506.01941](http://arxiv.org/abs/2506.01941)|null|
+|**2025-06-02**|**Learning with pyCub: A New Simulation and Exercise Framework for Humanoid Robotics**|Unconfirmed|[2506.01756](http://arxiv.org/abs/2506.01756)|null|
+|**2025-06-02**|**Reasoning-Table: Exploring Reinforcement Learning for Table Reasoning**|Unconfirmed|[2506.01710](http://arxiv.org/abs/2506.01710)|**[link](https://github.com/MJinXiang/Reasoning-Table)**|
+|**2025-06-02**|**WoMAP: World Models For Embodied Open-Vocabulary Object Localization**|Unconfirmed|[2506.01600](http://arxiv.org/abs/2506.01600)|null|
+|**2025-06-02**|**FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens**|Unconfirmed|[2506.01583](http://arxiv.org/abs/2506.01583)|**[link](https://github.com/4DVLab/Freqpolicy)**|
+|**2025-06-02**|**Trajectory First: A Curriculum for Discovering Diverse Policies**|Unconfirmed|[2506.01568](http://arxiv.org/abs/2506.01568)|null|
+|**2025-06-02**|**Variational Adaptive Noise and Dropout towards Stable Recurrent Neural Networks**|Unconfirmed|[2506.01350](http://arxiv.org/abs/2506.01350)|null|
+|**2025-06-01**|**OG-VLA: 3D-Aware Vision Language Action Model via Orthographic Image Generation**|Unconfirmed|[2506.01196](http://arxiv.org/abs/2506.01196)|null|
+|**2025-06-01**|**HoMeR: Learning In-the-Wild Mobile Manipulation via Hybrid Imitation and Whole-Body Control**|Unconfirmed|[2506.01185](http://arxiv.org/abs/2506.01185)|null|
+|**2025-06-01**|**Jailbreak-R1: Exploring the Jailbreak Capabilities of LLMs via Reinforcement Learning**|Unconfirmed|[2506.00782](http://arxiv.org/abs/2506.00782)|null|
 |**2025-05-31**|**XYZ-IBD: High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity**|Unconfirmed|[2506.00599](http://arxiv.org/abs/2506.00599)|null|
 |**2025-05-31**|**Dyna-Think: Synergizing Reasoning, Acting, and World Model Simulation in AI Agents**|Unconfirmed|[2506.00320](http://arxiv.org/abs/2506.00320)|null|
 |**2025-05-30**|**3D Gaussian Splat Vulnerabilities**|Unconfirmed|[2506.00280](http://arxiv.org/abs/2506.00280)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-27**|**Learning What to Do and What Not To Do: Offline Imitation from Expert and Undesirable Demonstrations**|Unconfirmed|[2505.21182](http://arxiv.org/abs/2505.21182)|null|
 |**2025-05-27**|**Object-Centric Action-Enhanced Representations for Robot Visuo-Motor Policy Learning**|Unconfirmed|[2505.20962](http://arxiv.org/abs/2505.20962)|null|
 |**2025-05-27**|**Learning Unified Force and Position Control for Legged Loco-Manipulation**|Unconfirmed|[2505.20829](http://arxiv.org/abs/2505.20829)|**[link](https://unified-force.github.io/)**|
-|**2025-05-27**|**Spatial RoboGrasp: Generalized Robotic Grasping Control Policy**|Unconfirmed|[2505.20814](http://arxiv.org/abs/2505.20814)|null|
-|**2025-05-27**|**Learning Generalizable Robot Policy with Human Demonstration Video as a Prompt**|Unconfirmed|[2505.20795](http://arxiv.org/abs/2505.20795)|null|
-|**2025-05-28**|**ControlTac: Force- and Position-Controlled Tactile Data Augmentation with a Single Reference Image**|Unconfirmed|[2505.20498](http://arxiv.org/abs/2505.20498)|null|
-|**2025-05-26**|**OSVI-WM: One-Shot Visual Imitation for Unseen Tasks using World-Model-Guided Trajectory Generation**|Unconfirmed|[2505.20425](http://arxiv.org/abs/2505.20425)|**[link](https://github.com/raktimgg/osvi-wm)**|
-|**2025-05-26**|**Co-Design of Soft Gripper with Neural Physics**|Unconfirmed|[2505.20404](http://arxiv.org/abs/2505.20404)|null|
-|**2025-05-26**|**EgoZero: Robot Learning from Smart Glasses**|Unconfirmed|[2505.20290](http://arxiv.org/abs/2505.20290)|null|
-|**2025-05-26**|**URPlanner: A Universal Paradigm For Collision-Free Robotic Motion Planning Based on Deep Reinforcement Learning**|Unconfirmed|[2505.20175](http://arxiv.org/abs/2505.20175)|null|
-|**2025-05-27**|**MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents**|Unconfirmed|[2505.20148](http://arxiv.org/abs/2505.20148)|**[link](https://github.com/mineanybuild/mineanybuild)**|
-|**2025-05-26**|**Inverse Q-Learning Done Right: Offline Imitation Learning in $Q^π$ -Realizable MDPs**|Unconfirmed|[2505.19946](http://arxiv.org/abs/2505.19946)|null|
-|**2025-05-26**|**TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning**|Unconfirmed|[2505.19769](http://arxiv.org/abs/2505.19769)|null|
-|**2025-05-26**|**Extremum Flow Matching for Offline Goal Conditioned Reinforcement Learning**|Unconfirmed|[2505.19717](http://arxiv.org/abs/2505.19717)|null|
-|**2025-05-25**|**Structured Reinforcement Learning for Combinatorial Decision-Making**|Unconfirmed|[2505.19053](http://arxiv.org/abs/2505.19053)|**[link](https://github.com/tumbais/structured-rl)**|
-|**2025-05-25**|**WorldEval: World Model as Real-World Robot Policies Evaluator**|Unconfirmed|[2505.19017](http://arxiv.org/abs/2505.19017)|**[link](https://worldeval.github.io)**|
-|**2025-05-25**|**Online Knowledge Distillation with Reward Guidance**|Unconfirmed|[2505.18952](http://arxiv.org/abs/2505.18952)|null|
-|**2025-05-24**|**Guided by Guardrails: Control Barrier Functions as Safety Instructors for Robotic Learning**|Unconfirmed|[2505.18858](http://arxiv.org/abs/2505.18858)|null|
-|**2025-05-24**|**On the Dual-Use Dilemma in Physical Reasoning and Force**|Unconfirmed|[2505.18792](http://arxiv.org/abs/2505.18792)|null|
-|**2025-05-24**|**VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning**|Unconfirmed|[2505.18719](http://arxiv.org/abs/2505.18719)|null|
-|**2025-05-24**|**MisoDICE: Multi-Agent Imitation from Unlabeled Mixed-Quality Demonstrations**|Unconfirmed|[2505.18595](http://arxiv.org/abs/2505.18595)|null|
-|**2025-05-24**|**Grounding Bodily Awareness in Visual Representations for Efficient Policy Learning**|Unconfirmed|[2505.18487](http://arxiv.org/abs/2505.18487)|null|
 
 </div>
 
-<p class="page-summary">共 4393 篇 · 第 82 / 88 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4412 篇 · 第 82 / 89 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-83.html">83</a>
 <a href="./page-84.html">84</a>
 <span class="page-gap">…</span>
-<a href="./page-88.html">88</a>
+<a href="./page-89.html">89</a>
 <a href="./page-83.html" rel="next">下一页</a>
 </nav>
 
