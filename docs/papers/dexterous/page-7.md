@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 834 篇 · 第 7 / 17 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 839 篇 · 第 7 / 17 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|Unconfirmed|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
+|**2026-09-30**|**OccluDex: Hierarchical 3D Visuo-Tactile Representation Learning for Egocentric Dexterous Manipulation under Self-Occlusion**|Unconfirmed|[2609.39017](http://arxiv.org/abs/2609.39017)|null|
+|**2026-09-29**|**Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies**|Unconfirmed|[2609.38537](http://arxiv.org/abs/2609.38537)|null|
+|**2026-09-29**|**Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation**|Unconfirmed|[2609.37398](http://arxiv.org/abs/2609.37398)|null|
+|**2026-09-29**|**Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations**|Unconfirmed|[2609.36676](http://arxiv.org/abs/2609.36676)|null|
 |**2026-09-29**|**HACo: Learning Haptic Active Compliance for Force-Aware Dexterous Manipulation**|Unconfirmed|[2609.36596](http://arxiv.org/abs/2609.36596)|null|
 |**2026-09-28**|**Action Chunking Proximal Policy Optimization with Feedback Correction**|Unconfirmed|[2609.36250](http://arxiv.org/abs/2609.36250)|**[link](https://github.com/hshhahn/ACPPO)**|
 |**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Unconfirmed|[2609.35761](http://arxiv.org/abs/2609.35761)|**[link](https://dexroam.github.io/)**|
@@ -80,15 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Unconfirmed|[2609.15726](http://arxiv.org/abs/2609.15726)|**[link](https://bench2dex.github.io/)**|
 |**2026-09-16**|**Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation**|Unconfirmed|[2609.14878](http://arxiv.org/abs/2609.14878)|null|
 |**2026-09-16**|**Primitive-Informed Sampling-Based MPC for Multi-Fingered Dexterous Manipulation**|Unconfirmed|[2609.14868](http://arxiv.org/abs/2609.14868)|null|
-|**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|Unconfirmed|[2609.13761](http://arxiv.org/abs/2609.13761)|**[link](https://junxiaolin.github.io/poise-website/)**|
-|**2026-09-18**|**STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation**|Unconfirmed|[2609.12549](http://arxiv.org/abs/2609.12549)|null|
-|**2026-09-10**|**Rapid Learning of Dexterous In-Hand Pen Writing through Real-Time Jacobian Estimation**|Unconfirmed|[2609.11775](http://arxiv.org/abs/2609.11775)|**[link](https://srl-ethz.github.io/rapid-dexterous-writing/)**|
-|**2026-09-10**|**SEED-UMI: Sharing the Exoskeleton between human and robot for onE-to-one Dexterous demonstration**|Unconfirmed|[2609.11753](http://arxiv.org/abs/2609.11753)|null|
-|**2026-09-09**|**Assembling Two Parts in One Hand**|Unconfirmed|[2609.10137](http://arxiv.org/abs/2609.10137)|**[link](https://ltbgbird.github.io/in-hand-assembly-page/)**|
 
 </div>
 
-<p class="page-summary">共 834 篇 · 第 7 / 17 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 839 篇 · 第 7 / 17 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

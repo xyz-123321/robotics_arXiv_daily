@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 87 / 89 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 87 / 89 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>
@@ -33,6 +33,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-27**|**PolyTouch: A Robust Multi-Modal Tactile Sensor for Contact-rich Manipulation Using Tactile-Diffusion Policies**|Unconfirmed|[2504.19341](http://arxiv.org/abs/2504.19341)|null|
+|**2025-04-29**|**Learned Perceptive Forward Dynamics Model for Safe and Platform-aware Robotic Navigation**|Unconfirmed|[2504.19322](http://arxiv.org/abs/2504.19322)|**[link](https://github.com/leggedrobotics/fdm)**|
+|**2025-04-27**|**Learning to Drive from a World Model**|Unconfirmed|[2504.19077](http://arxiv.org/abs/2504.19077)|null|
+|**2025-04-26**|**RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning**|Unconfirmed|[2504.18904](http://arxiv.org/abs/2504.18904)|null|
+|**2025-04-26**|**Hierarchical Reinforcement Learning in Multi-Goal Spatial Navigation with Autonomous Mobile Robots**|Unconfirmed|[2504.18794](http://arxiv.org/abs/2504.18794)|null|
+|**2025-04-26**|**STDArm: Transferring Visuomotor Policies From Static Data Training to Dynamic Robot Manipulation**|Unconfirmed|[2504.18792](http://arxiv.org/abs/2504.18792)|null|
+|**2025-04-25**|**Generalization Capability for Imitation Learning**|Unconfirmed|[2504.18538](http://arxiv.org/abs/2504.18538)|null|
+|**2025-04-25**|**Instrumentation for Better Demonstrations: A Case Study**|Unconfirmed|[2504.18481](http://arxiv.org/abs/2504.18481)|null|
+|**2025-04-25**|**Action Flow Matching for Continual Robot Learning**|Unconfirmed|[2504.18471](http://arxiv.org/abs/2504.18471)|**[link](https://github.com/AlejandroMllo/action_flow_matching)**|
+|**2025-04-25**|**Design and Evaluation of a UGV-Based Robotic Platform for Precision Soil Moisture Remote Sensing**|Unconfirmed|[2504.18284](http://arxiv.org/abs/2504.18284)|null|
+|**2025-04-28**|**Implementation Analysis of Collaborative Robot Digital Twins in Physics Engines**|Unconfirmed|[2504.18200](http://arxiv.org/abs/2504.18200)|null|
+|**2025-04-25**|**Offline Learning of Controllable Diverse Behaviors**|Unconfirmed|[2504.18160](http://arxiv.org/abs/2504.18160)|null|
+|**2025-04-24**|**CIVIL: Causal and Intuitive Visual Imitation Learning**|Unconfirmed|[2504.17959](http://arxiv.org/abs/2504.17959)|null|
+|**2025-04-24**|**Collaborating Action by Action: A Multi-agent LLM Framework for Embodied Reasoning**|Unconfirmed|[2504.17950](http://arxiv.org/abs/2504.17950)|null|
+|**2025-04-24**|**Learning Attentive Neural Processes for Planning with Pushing Actions**|Unconfirmed|[2504.17924](http://arxiv.org/abs/2504.17924)|null|
+|**2025-04-24**|**CaRL: Learning Scalable Planning Policies with Simple Rewards**|Unconfirmed|[2504.17838](http://arxiv.org/abs/2504.17838)|null|
+|**2025-04-23**|**Learning Underwater Active Perception in Simulation**|Unconfirmed|[2504.17817](http://arxiv.org/abs/2504.17817)|null|
+|**2025-04-24**|**Gripper Keypose and Object Pointflow as Interfaces for Bimanual Robotic Manipulation**|Unconfirmed|[2504.17784](http://arxiv.org/abs/2504.17784)|null|
+|**2025-04-24**|**Integrating Learning-Based Manipulation and Physics-Based Locomotion for Whole-Body Badminton Robot Control**|Unconfirmed|[2504.17771](http://arxiv.org/abs/2504.17771)|**[link](https://dreamstarring.github.io/HAMLET/)**|
+|**2025-04-24**|**Robotic Grinding Skills Learning Based on Geodesic Length Dynamic Motion Primitives**|Unconfirmed|[2504.17216](http://arxiv.org/abs/2504.17216)|null|
+|**2025-04-23**|**Geometric Formulation of Unified Force-Impedance Control on SE(3) for Robotic Manipulators**|Unconfirmed|[2504.17080](http://arxiv.org/abs/2504.17080)|**[link](https://github.com/Joohwan-Seo/GUFIC_mujoco)**|
+|**2025-04-23**|**A Systematic Approach to Design Real-World Human-in-the-Loop Deep Reinforcement Learning: Salient Features, Challenges and Trade-offs**|Unconfirmed|[2504.17006](http://arxiv.org/abs/2504.17006)|null|
 |**2025-04-23**|**Latent Diffusion Planning for Imitation Learning**|Unconfirmed|[2504.16925](http://arxiv.org/abs/2504.16925)|null|
 |**2025-04-23**|**MOSAIC: A Skill-Centric Algorithmic Framework for Long-Horizon Manipulation Planning**|Unconfirmed|[2504.16738](http://arxiv.org/abs/2504.16738)|**[link](https://skill-mosaic.github.io)**|
 |**2025-04-23**|**ManipDreamer: Boosting Robotic Manipulation World Model with Action Tree and Visual Guidance**|Unconfirmed|[2504.16464](http://arxiv.org/abs/2504.16464)|null|
@@ -61,32 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-17**|**TSGS: Improving Gaussian Splatting for Transparent Surface Reconstruction via Normal and De-lighting Priors**|Unconfirmed|[2504.12799](http://arxiv.org/abs/2504.12799)|**[link](https://longxiang-ai.github.io/TSGS/)**|
 |**2025-04-17**|**Trajectory Adaptation using Large Language Models**|Unconfirmed|[2504.12755](http://arxiv.org/abs/2504.12755)|null|
 |**2025-04-17**|**Embodied Neuromorphic Control Applied on a 7-DOF Robotic Manipulator**|Unconfirmed|[2504.12702](http://arxiv.org/abs/2504.12702)|**[link](https://bitbucket.org/icubdataset/inverse-dynamic)**|
-|**2025-04-21**|**A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation**|Unconfirmed|[2504.12636](http://arxiv.org/abs/2504.12636)|null|
-|**2025-04-17**|**Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration**|Unconfirmed|[2504.12609](http://arxiv.org/abs/2504.12609)|null|
-|**2025-04-16**|**Adapting a World Model for Trajectory Following in a 3D Game**|Unconfirmed|[2504.12299](http://arxiv.org/abs/2504.12299)|null|
-|**2025-04-16**|**Towards Forceful Robotic Foundation Models: a Literature Survey**|Unconfirmed|[2504.11827](http://arxiv.org/abs/2504.11827)|null|
-|**2025-04-17**|**Toward Aligning Human and Robot Actions via Multi-Modal Demonstration Learning**|Unconfirmed|[2504.11493](http://arxiv.org/abs/2504.11493)|null|
-|**2025-04-15**|**Next-Future: Sample-Efficient Policy Learning for Robotic-Arm Tasks**|Unconfirmed|[2504.11247](http://arxiv.org/abs/2504.11247)|null|
-|**2025-04-17**|**CAP-Net: A Unified Network for 6D Pose and Size Estimation of Categorical Articulated Parts from a Single RGB-D Image**|Unconfirmed|[2504.11230](http://arxiv.org/abs/2504.11230)|null|
-|**2025-04-15**|**Superfast Configuration-Space Convex Set Computation on GPUs for Online Motion Planning**|Unconfirmed|[2504.10783](http://arxiv.org/abs/2504.10783)|**[link](https://github.com/wernerpe/csdecomp)**|
-|**2025-04-14**|**Improving In-Context Learning with Reasoning Distillation**|Unconfirmed|[2504.10647](http://arxiv.org/abs/2504.10647)|**[link](https://github.com/NafisSadeq/reasoning-distillation.git)**|
-|**2025-04-14**|**Flying Hand: End-Effector-Centric Framework for Versatile Aerial Manipulation Teleoperation and Policy Learning**|Unconfirmed|[2504.10334](http://arxiv.org/abs/2504.10334)|null|
-|**2025-04-14**|**Look-to-Touch: A Vision-Enhanced Proximity and Tactile Sensor for Distance and Geometry Perception in Robotic Manipulation**|Unconfirmed|[2504.10280](http://arxiv.org/abs/2504.10280)|null|
-|**2025-04-14**|**Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models**|Unconfirmed|[2504.10041](http://arxiv.org/abs/2504.10041)|**[link](https://github.com/hren20/naivibridger)**|
-|**2025-04-14**|**Efficient Task-specific Conditional Diffusion Policies: Shortcut Model Acceleration and SO(3) Optimization**|Unconfirmed|[2504.09927](http://arxiv.org/abs/2504.09927)|null|
-|**2025-04-12**|**Compliant Explicit Reference Governor for Contact Friendly Robotic Manipulators**|Unconfirmed|[2504.09188](http://arxiv.org/abs/2504.09188)|null|
-|**2025-04-11**|**BiFlex: A Passive Bimodal Stiffness Flexible Wrist for Manipulation in Unstructured Environments**|Unconfirmed|[2504.08706](http://arxiv.org/abs/2504.08706)|null|
-|**2025-04-11**|**Diffusion Models for Robotic Manipulation: A Survey**|Unconfirmed|[2504.08438](http://arxiv.org/abs/2504.08438)|null|
-|**2025-04-10**|**Echo: An Open-Source, Low-Cost Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|Unconfirmed|[2504.07939](http://arxiv.org/abs/2504.07939)|null|
-|**2025-04-10**|**TOCALib: Optimal control library with interpolation for bimanual manipulation and obstacles avoidance**|Unconfirmed|[2504.07708](http://arxiv.org/abs/2504.07708)|null|
-|**2025-04-10**|**Novel Diffusion Models for Multimodal 3D Hand Trajectory Prediction**|Unconfirmed|[2504.07375](http://arxiv.org/abs/2504.07375)|**[link](https://github.com/irmvlab/mmtwin)**|
-|**2025-04-09**|**Adaptive Vision-Guided Robotic Arm Control for Precision Pruning in Dynamic Orchard Environments**|Unconfirmed|[2504.07309](http://arxiv.org/abs/2504.07309)|null|
-|**2025-04-09**|**AssistanceZero: Scalably Solving Assistance Games**|Unconfirmed|[2504.07091](http://arxiv.org/abs/2504.07091)|**[link](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)**|
-|**2025-04-09**|**Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation**|Unconfirmed|[2504.06961](http://arxiv.org/abs/2504.06961)|null|
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 87 / 89 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 87 / 89 页 · 显示 4301–4350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-86.html" rel="prev">上一页</a>

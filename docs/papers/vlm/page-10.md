@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6576 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,10 +35,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-12**|**RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing**|East China Normal University <small>[Source](https://arxiv.org/html/2611.16413)</small>|[2611.16413](http://arxiv.org/abs/2611.16413)|**[link](https://github.com/Xldln/RICapBench)**|
+|**2026-11-12**|**Gravity and Flight: Learning to Navigate Fine-Grained Remote Sensing Scenes**|Robotics<br>Nankai University <small>[Source](https://arxiv.org/html/2611.16408)</small>|[2611.16408](http://arxiv.org/abs/2611.16408)|**[link](https://github.com/Z0ngL1ng/Gravity-and-Flight)**|
+|**2026-11-12**|**TransXplainRRG: A Radiologist-Evaluated LVLM for Chest Radiograph Report Generation**|Unconfirmed|[2611.16393](http://arxiv.org/abs/2611.16393)|null|
+|**2026-11-12**|**Description-Guided CLIP Adaptation with Local Evidence Calibration for Few-Shot Plant Disease Recognition**|Unconfirmed|[2611.16373](http://arxiv.org/abs/2611.16373)|null|
+|**2026-11-12**|**DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models**|National Taiwan University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.16345)</small>|[2611.16345](http://arxiv.org/abs/2611.16345)|null|
+|**2026-11-11**|**Pothole Risk Assessment with Geometrically Grounded Vision Language Models**|Unconfirmed|[2611.16061](http://arxiv.org/abs/2611.16061)|**[link](https://github.com/malekaburaddaha/Pothole_Assessment_Pipeline)**|
+|**2026-11-11**|**Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery**|Planet Labs<br>Cornell University <small>[Source](https://arxiv.org/html/2611.16000)</small>|[2611.16000](http://arxiv.org/abs/2611.16000)|**[link](https://github.com/ShreelekhaR/predicting-the-needle)**|
+|**2026-11-11**|**COMBS: Concealed Object Multi-modal Bayesian Search**|Robotics<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.15964)</small>|[2611.15964](https://arxiv.org/abs/2611.15964)|null|
+|**2026-11-11**|**Prior-as-Skill: Remember Outside and Read Inside with On-Policy Self-Distillation for Self-Evolving VLM Agents**|Newcastle University<br>University of Manchester <small>[Source](https://arxiv.org/html/2611.15766)</small>|[2611.15766](http://arxiv.org/abs/2611.15766)|null|
+|**2026-11-11**|**How Far Can Frozen Vision-Language Models Go on Event Data? A Training-Free Study on EventBench**|Shahjalal University of Science and Technology<br>North South University <small>[Source](https://arxiv.org/html/2611.15756)</small>|[2611.15756](http://arxiv.org/abs/2611.15756)|null|
+|**2026-11-11**|**SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol**|University of Oxford <small>[Source](https://arxiv.org/html/2611.15680)</small>|[2611.15680](http://arxiv.org/abs/2611.15680)|null|
+|**2026-11-11**|**TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models**|Duke University <small>[Source](https://arxiv.org/html/2611.15569)</small>|[2611.15569](http://arxiv.org/abs/2611.15569)|**[link](https://github.com/AK-DREAM/TraceKV)**|
+|**2026-11-11**|**ActionCodec2: A Streaming Action Tokenizer**|Unconfirmed|[2611.15490](https://arxiv.org/abs/2611.15490)|null|
+|**2026-11-11**|**Decide Before You Move: Diffusion-Generated Search Reference for Zero-Shot Open-Vocabulary Object Navigation in Semi-Static Environments**|Unconfirmed|[2611.15093](https://arxiv.org/abs/2611.15093)|null|
+|**2026-11-10**|**C $^2$ -Routing: Complementary Cropping and Compression for Efficient Vision-Language Inference**|Leiden University <small>[Source](https://arxiv.org/html/2611.14469)</small>|[2611.14469](http://arxiv.org/abs/2611.14469)|null|
+|**2026-11-10**|**Metric-Aligned Group Relative Policy Optimization for Explainable Deepfake Detection**|University of Ljubljana <small>[Source](https://arxiv.org/html/2611.14436)</small>|[2611.14436](http://arxiv.org/abs/2611.14436)|null|
+|**2026-11-10**|**Sckwoky at SHROOM-Visions: Character-Level Hallucination-Span Detection in Image-Conditioned VLMs via Dual-Prompted LoRA Decoders**|Novosibirsk State University <small>[Source](https://arxiv.org/html/2611.14100)</small>|[2611.14100](http://arxiv.org/abs/2611.14100)|null|
+|**2026-11-10**|**ZoomGain: Mining Global-to-Zoom Perception Gaps for Fine-Grained Visual Supervision**|Zhejiang University<br>Om AI Research <small>[Source](https://arxiv.org/html/2611.14076)</small>|[2611.14076](http://arxiv.org/abs/2611.14076)|**[link](https://github.com/inclusionAI/ZoomGain)**|
+|**2026-11-10**|**Where Do Vision-Language Models Get Left and Right? Position-Code Counterfactuals in Qwen2.5-VL, Qwen3-VL and InternVL3**|Changzhou University <small>[Source](https://arxiv.org/html/2611.14060)</small>|[2611.14060](http://arxiv.org/abs/2611.14060)|**[link](https://github.com/chen4study-hub/where-vlms-get-left-right)**|
 |**2026-11-10**|**From Show Programs to Linked Data**|Unconfirmed|[2611.14037](http://arxiv.org/abs/2611.14037)|null|
 |**2026-11-10**|**Specify Privacy Yourself: Assessing Inference-Time Personalized Privacy Preservation Ability of Large Vision-Language Models**|Tsinghua University<br>Microsoft Research Asia <small>[Source](https://arxiv.org/html/2611.13997)</small>|[2611.13997](http://arxiv.org/abs/2611.13997)|**[link](https://github.com/achernarwang/specify-privacy-yourself)**|
 |**2026-11-10**|**EVAThink: Evidence Sufficiency-Guided Training for Adaptive Thinking in Video Understanding**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.13907)</small>|[2611.13907](http://arxiv.org/abs/2611.13907)|**[link](https://github.com/ChangtiWu/EVAThink}{EVAThink)**|
-|**2026-11-10**|**Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs**|NTNU <small>[Source](https://arxiv.org/html/2611.13903)</small>|[2611.13903](http://arxiv.org/abs/2611.13903)|**[link](https://kimachristensen.github.io/maritime_3dsg)**|
+|**2026-11-10**|**Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs**|University of Science<br>NTNU <small>[Source](https://arxiv.org/html/2611.13903)</small>|[2611.13903](http://arxiv.org/abs/2611.13903)|**[link](https://kimachristensen.github.io/maritime_3dsg)**|
 |**2026-11-10**|**Towards Text-Only Remote Sensing Scene Classification via Semantic Proxy**|Unconfirmed|[2611.13851](http://arxiv.org/abs/2611.13851)|**[link](https://github.com/sstary/SSRS)**|
 |**2026-11-10**|**CASCADE: Constraint-Aware SCAffolded DEcomposition for Logical Anomaly Detection**|Unconfirmed|[2611.13820](http://arxiv.org/abs/2611.13820)|null|
 |**2026-11-10**|**DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery**|Unconfirmed|[2611.13776](http://arxiv.org/abs/2611.13776)|**[link](https://github.com/ZhijianLi2003/DisasterAgent)**|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**When to Trust Adaptation: Contextual Fusion for Transferable Vision-Language Prompting**|College of Computer Science<br>Nankai University <small>[Source](https://arxiv.org/html/2611.11824)</small>|[2611.11824](http://arxiv.org/abs/2611.11824)|**[link](https://github.com/zhenyuanchenai/CAF)**|
 |**2026-11-08**|**LocateAnyMesh: Grounding 3D Mesh Queries in 2D Images with Vision-Language Models**|NVIDIA Research <small>[Source](https://arxiv.org/html/2611.11692)</small>|[2611.11692](http://arxiv.org/abs/2611.11692)|null|
 |**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2611.11665)</small>|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
-|**2026-11-08**|**Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation**|The Hong Kong University of Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.11510)</small>|[2611.11510](http://arxiv.org/abs/2611.11510)|null|
-|**2026-11-08**|**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**|Zhejiang University<br>Joy Future Academy <small>[Source](https://arxiv.org/html/2611.11421)</small>|[2611.11421](http://arxiv.org/abs/2611.11421)|null|
-|**2026-11-08**|**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**|Hong Kong Baptist University<br>ByteDance Seed <small>[Source](https://arxiv.org/html/2611.11344)</small>|[2611.11344](http://arxiv.org/abs/2611.11344)|**[link](https://github.com/tmlr-group/Spatial-Harness)**|
-|**2026-11-08**|**MOSU2: Long-range Navigation System with Multi-modal Scene Understanding**|Unconfirmed|[2611.11148](http://arxiv.org/abs/2611.11148)|null|
-|**2026-11-06**|**Seeing What Matters: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation**|Columbia University<br>Stanford University <small>[Source](https://arxiv.org/html/2611.09794)</small>|[2611.09794](http://arxiv.org/abs/2611.09794)|null|
-|**2026-11-06**|**Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models**|Institut Polytechnique de Paris<br>CNR-ISASI <small>[Source](https://arxiv.org/html/2611.09655)</small>|[2611.09655](http://arxiv.org/abs/2611.09655)|**[link](https://github.com/IemProg/DMC)**|
-|**2026-11-06**|**SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration**|Unconfirmed|[2611.09380](http://arxiv.org/abs/2611.09380)|null|
-|**2026-11-06**|**Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning**|The Hong Kong University of Science and Technology (Guangzhou)<br>CISPA Helmholtz Center for Information Security <small>[Source](https://arxiv.org/html/2611.09154)</small>|[2611.09154](http://arxiv.org/abs/2611.09154)|**[link](https://github.com/HongbinLin3589/DR-BOLT)**|
-|**2026-11-06**|**PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation**|Intelligent Digital and Molecular Pathology Lab<br>Bioinformatics Institute <small>[Source](https://arxiv.org/html/2611.09117)</small>|[2611.09117](http://arxiv.org/abs/2611.09117)|null|
-|**2026-11-06**|**Training-Free Active Test-Time Adaptation for Vision-Language Models**|KAIST <small>[Source](https://arxiv.org/html/2611.09084)</small>|[2611.09084](http://arxiv.org/abs/2611.09084)|**[link](https://github.com/kaist-dmlab/ACTOR)**|
-|**2026-11-06**|**Did I See It or Think It? Probing Reality Monitoring in Vision-Language Models with Concept Injection**|University of Southern California <small>[Source](https://arxiv.org/html/2611.09014)</small>|[2611.09014](http://arxiv.org/abs/2611.09014)|null|
-|**2026-11-06**|**HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety**|University of Toronto <small>[Source](https://arxiv.org/html/2611.08914)</small>|[2611.08914](http://arxiv.org/abs/2611.08914)|null|
-|**2026-11-06**|**Segmenting Geometric Textures of 3D Meshes**|CSSE<br>Shenzhen University <small>[Source](https://arxiv.org/html/2611.08897)</small>|[2611.08897](http://arxiv.org/abs/2611.08897)|null|
-|**2026-11-05**|**On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need**|Unconfirmed|[2611.08800](http://arxiv.org/abs/2611.08800)|null|
-|**2026-11-05**|**AtariBench: Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay**|University of California San Diego<br>Google <small>[Source](https://arxiv.org/html/2611.08755)</small>|[2611.08755](http://arxiv.org/abs/2611.08755)|null|
-|**2026-11-05**|**Turkish Multimodal Video Fact-Checking: A New Dataset and a Comparison of Zero-Shot Agentic and Fine-Tuned Systems**|Unconfirmed|[2611.08651](http://arxiv.org/abs/2611.08651)|null|
-|**2026-11-05**|**VoluCompose: Constructing Compact Volumetric Visual Representations for Medical Image Understanding**|Unconfirmed|[2611.08649](http://arxiv.org/abs/2611.08649)|**[link](https://github.com/yezanting/VoluCompose)**|
-|**2026-11-05**|**VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding**|Unconfirmed|[2611.08449](http://arxiv.org/abs/2611.08449)|null|
-|**2026-11-05**|**Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception**|Queen Mary University of London<br>Imperial College London <small>[Source](https://arxiv.org/html/2611.08441)</small>|[2611.08441](http://arxiv.org/abs/2611.08441)|null|
 
 </div>
 
-<p class="page-summary">共 6576 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 10 / 132 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

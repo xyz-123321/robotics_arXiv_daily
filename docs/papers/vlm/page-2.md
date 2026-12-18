@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6576 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-13**|**&quot;Subtask Is All You Need&quot; (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench**|Unconfirmed|[2612.20742](https://arxiv.org/abs/2612.20742)|null|
+|**2026-12-13**|**LiteScenePhys: Fine-Grained Material Recognition from a Real Indoor Image with a Lightweight Vision-Language Model**|Unconfirmed|[2612.20656](https://arxiv.org/abs/2612.20656)|null|
+|**2026-12-13**|**Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks**|Unconfirmed|[2612.20497](https://arxiv.org/abs/2612.20497)|null|
+|**2026-12-12**|**EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models**|University of Texas at San Antonio <small>[Source](https://arxiv.org/html/2612.20218)</small>|[2612.20218](https://arxiv.org/abs/2612.20218)|**[link](https://github.com/UTSA-VIRLab/EgoShift)**|
+|**2026-12-12**|**Understanding Active Perception in MLLM-Based Robot Policies**|University of California, Los Angeles <small>[Source](https://arxiv.org/html/2612.20083)</small>|[2612.20083](https://arxiv.org/abs/2612.20083)|null|
+|**2026-12-12**|**ReMemGeo: Recurrent Memory of Geometry for UAV Navigation**|Di XuNorthwestern Polytechnical University<br>Huawei Technologies Ltd <small>[Source](https://arxiv.org/html/2612.20068)</small>|[2612.20068](https://arxiv.org/abs/2612.20068)|null|
+|**2026-12-12**|**FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects**|Simon Fraser University<br>University of California, Irvine <small>[Source](https://arxiv.org/html/2612.19799)</small>|[2612.19799](https://arxiv.org/abs/2612.19799)|**[link](https://3dlg-hcvc.github.io/fulldexart/)**|
+|**2026-12-11**|**Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy**|Amazon<br>Iowa State University <small>[Source](https://arxiv.org/html/2612.19314)</small>|[2612.19314](https://arxiv.org/abs/2612.19314)|**[link](https://huggingface.co/pkulium/RoboReward-R1)**|
+|**2026-12-11**|**LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence**|Yonsei University<br>Adobe Research <small>[Source](https://arxiv.org/html/2612.18693)</small>|[2612.18693](https://arxiv.org/abs/2612.18693)|**[link](https://youngbeomyoo.github.io/LiveSpace/)**|
+|**2026-12-11**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Unconfirmed|[2612.18627](https://arxiv.org/abs/2612.18627)|null|
+|**2026-12-11**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|National University of Defense Technology<br>AGIBOT Innovation (Shanghai) Technology Co <small>[Source](https://arxiv.org/html/2612.18284)</small>|[2612.18284](https://arxiv.org/abs/2612.18284)|**[link](https://genie-universal-algorithm.github.io/TERN/)**|
+|**2026-12-11**|**SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation**|Unconfirmed|[2612.18237](https://arxiv.org/abs/2612.18237)|**[link](https://kaibooo.github.io/SAFARI/)**|
+|**2026-12-11**|**ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments**|Unconfirmed|[2612.18174](https://arxiv.org/abs/2612.18174)|null|
+|**2026-12-11**|**Active Listening: Learning to Move for Embodied Target Speech Extraction**|Wuhan University <small>[Source](https://arxiv.org/html/2612.18140)</small>|[2612.18140](https://arxiv.org/abs/2612.18140)|null|
+|**2026-12-11**|**ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control**|College of Information Science and Electronic Engineering<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.18067)</small>|[2612.18067](https://arxiv.org/abs/2612.18067)|null|
+|**2026-12-11**|**HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation**|Southern University of Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2612.18017)</small>|[2612.18017](https://arxiv.org/abs/2612.18017)|null|
+|**2026-12-11**|**ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation**|Unconfirmed|[2612.17877](https://arxiv.org/abs/2612.17877)|null|
+|**2026-12-10**|**HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views**|The University of Texas at Austin<br>Unity Technologies <small>[Source](https://arxiv.org/html/2612.17691)</small>|[2612.17691](https://arxiv.org/abs/2612.17691)|null|
 |**2026-12-10**|**UruBots RoboCup@Home 2027 Team Description Paper**|Unconfirmed|[2612.17670](https://arxiv.org/abs/2612.17670)|null|
 |**2026-12-10**|**SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering**|Unconfirmed|[2612.17180](https://arxiv.org/abs/2612.17180)|**[link](https://github.com/Nathan-Hwang/SEAL)**|
 |**2026-12-10**|**SOPAN: Turning Scene Understanding into Aerial Object Navigation**|Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2612.16723)</small>|[2612.16723](https://arxiv.org/abs/2612.16723)|null|
@@ -64,28 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**Agentic Progress Estimation for Robotic Tasks**|KAIST<br>Ajou University <small>[Source](https://arxiv.org/html/2612.13848)</small>|[2612.13848](https://arxiv.org/abs/2612.13848)|null|
 |**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Unconfirmed|[2612.13645](https://arxiv.org/abs/2612.13645)|**[link](https://github.com/sweta-98/RSAI_VLA_interp)**|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
-|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
-|**2026-12-08**|**PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding**|Unconfirmed|[2612.13404](https://arxiv.org/abs/2612.13404)|**[link](https://pbench-team.github.io/PrototypeBench/)**|
-|**2026-12-08**|**ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models**|Beihang University<br>Peking University <small>[Source](https://arxiv.org/html/2612.13170)</small>|[2612.13170](https://arxiv.org/abs/2612.13170)|**[link](https://actrefiner.github.io/)**|
-|**2026-12-08**|**Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning**|LAAS-RIS<br>LAAS <small>[Source](https://arxiv.org/abs/2612.13060)</small>|[2612.13060](https://arxiv.org/abs/2612.13060)|null|
-|**2026-12-08**|**PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12919)</small>|[2612.12919](https://arxiv.org/abs/2612.12919)|null|
-|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12606)</small>|[2612.12606](https://arxiv.org/abs/2612.12606)|null|
-|**2026-12-08**|**Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools**|Unconfirmed|[2612.12425](https://arxiv.org/abs/2612.12425)|null|
-|**2026-12-08**|**SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions**|Unconfirmed|[2612.12251](https://arxiv.org/abs/2612.12251)|null|
-|**2026-12-07**|**SPECTRE: Skeleton Priority Estimation Conditioned on TAMP Refinement Evidence**|Princeton University <small>[Source](https://arxiv.org/html/2612.12126)</small>|[2612.12126](https://arxiv.org/abs/2612.12126)|**[link](https://spectre-tamp.github.io/)**|
-|**2026-12-07**|**Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin**|Massachusetts Institute of Technology<br>Boston University <small>[Source](https://arxiv.org/html/2612.12095)</small>|[2612.12095](https://arxiv.org/abs/2612.12095)|null|
-|**2026-12-07**|**WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**|Unconfirmed|[2612.11709](https://arxiv.org/abs/2612.11709)|**[link](https://github.com/PolyU-VCLab/WorldGround3D)**|
-|**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.11628)</small>|[2612.11628](https://arxiv.org/abs/2612.11628)|**[link](https://blinleaf.github.io/spavla)**|
-|**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Unconfirmed|[2612.11564](https://arxiv.org/abs/2612.11564)|null|
-|**2026-12-07**|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2612.10940)</small>|[2612.10940](https://arxiv.org/abs/2612.10940)|null|
-|**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Harbin Institute of Technology<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.10836)</small>|[2612.10836](https://arxiv.org/abs/2612.10836)|null|
-|**2026-12-07**|**Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries**|Simon Fraser University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.10795)</small>|[2612.10795](https://arxiv.org/abs/2612.10795)|null|
-|**2026-12-07**|**ToaSt: Touch as a State for Agentic Robot Manipulation**|KAIST<br>Physics Sim Lab <small>[Source](https://arxiv.org/html/2612.10533)</small>|[2612.10533](https://arxiv.org/abs/2612.10533)|**[link](https://jaewony-agilab.github.io/ToaSt/)**|
-|**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.10501)</small>|[2612.10501](https://arxiv.org/abs/2612.10501)|**[link](https://github.com/roboquiz/roboquiz)**|
 
 </div>
 
-<p class="page-summary">共 6576 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 2 / 132 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

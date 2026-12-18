@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -35,6 +35,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-11**|**PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation**|Unconfirmed|[2601.07060](http://arxiv.org/abs/2601.07060)|null|
+|**2026-01-13**|**On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning**|Unconfirmed|[2601.06748](http://arxiv.org/abs/2601.06748)|null|
+|**2026-01-13**|**Robotic Tele-Operation for Upper Aerodigestive Tract Microsurgery: System Design and Validation**|Unconfirmed|[2601.06617](http://arxiv.org/abs/2601.06617)|null|
+|**2026-01-10**|**CulinaryCut-VLAP: A Vision-Language-Action-Physics Framework for Food Cutting via a Force-Aware Material Point Method**|Unconfirmed|[2601.06451](http://arxiv.org/abs/2601.06451)|null|
+|**2026-01-09**|**Intelligent Singularity Avoidance in UR10 Robotic Arm Path Planning Using Hybrid Fuzzy Logic and Reinforcement Learning**|Unconfirmed|[2601.05836](http://arxiv.org/abs/2601.05836)|null|
+|**2026-01-09**|**SceneFoundry: Generating Interactive Infinite 3D Worlds**|Unconfirmed|[2601.05810](http://arxiv.org/abs/2601.05810)|null|
+|**2026-01-09**|**EvoQRE: Modeling Bounded Rationality in Safety-Critical Traffic Simulation via Evolutionary Quantal Response Equilibrium**|Unconfirmed|[2601.05653](http://arxiv.org/abs/2601.05653)|null|
+|**2026-01-09**|**TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds**|Unconfirmed|[2601.05499](http://arxiv.org/abs/2601.05499)|null|
+|**2026-01-09**|**Assembling Solar Panels by Dual Robot Arms Towards Full Autonomous Lunar Base Construction**|Unconfirmed|[2601.05491](http://arxiv.org/abs/2601.05491)|null|
+|**2026-01-08**|**Imitation Learning for Combinatorial Optimisation under Uncertainty**|Unconfirmed|[2601.05383](http://arxiv.org/abs/2601.05383)|null|
+|**2026-01-08**|**Intent at a Glance: Gaze-Guided Robotic Manipulation via Foundation Models**|Unconfirmed|[2601.05336](http://arxiv.org/abs/2601.05336)|null|
+|**2026-01-08**|**LaST $_{0}$ : Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model**|Unconfirmed|[2601.05248](http://arxiv.org/abs/2601.05248)|**[link](https://vla-last0.github.io/)**|
+|**2026-01-08**|**RoboVIP: Multi-View Video Generation with Visual Identity Prompting Augments Robot Manipulation**|Unconfirmed|[2601.05241](http://arxiv.org/abs/2601.05241)|null|
+|**2026-01-08**|**Plenoptic Video Generation**|Unconfirmed|[2601.05239](http://arxiv.org/abs/2601.05239)|**[link](https://research.nvidia.com/labs/dir/plenopticdreamer/)**|
+|**2026-01-08**|**UniBiDex: A Unified Teleoperation Framework for Robotic Bimanual Dexterous Manipulation**|Unconfirmed|[2601.04629](http://arxiv.org/abs/2601.04629)|null|
+|**2026-01-08**|**Multiagent Reinforcement Learning with Neighbor Action Estimation**|Unconfirmed|[2601.04511](http://arxiv.org/abs/2601.04511)|null|
+|**2026-01-07**|**Choreographing a World of Dynamic Objects**|Unconfirmed|[2601.04194](http://arxiv.org/abs/2601.04194)|null|
+|**2026-01-07**|**Wow, wo, val! A Comprehensive Embodied World Model Evaluation Turing Test**|Unconfirmed|[2601.04137](http://arxiv.org/abs/2601.04137)|null|
+|**2026-01-07**|**PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation**|Unconfirmed|[2601.03782](http://arxiv.org/abs/2601.03782)|null|
+|**2026-01-07**|**Accounting for Optimal Control in the Sizing of Isolated Hybrid Renewable Energy Systems Using Imitation Learning**|Unconfirmed|[2601.03679](http://arxiv.org/abs/2601.03679)|null|
+|**2026-01-07**|**Can LLMs See Without Pixels? Benchmarking Spatial Intelligence from Textual Descriptions**|Unconfirmed|[2601.03590](http://arxiv.org/abs/2601.03590)|**[link](https://github.com/binisalegend/SiT-Bench)**|
+|**2026-01-06**|**A High-Fidelity Digital Twin for Robotic Manipulation Based on 3D Gaussian Splatting**|Unconfirmed|[2601.03200](http://arxiv.org/abs/2601.03200)|null|
 |**2026-01-06**|**SOP: A Scalable Online Post-Training System for Vision-Language-Action Models**|Unconfirmed|[2601.03044](http://arxiv.org/abs/2601.03044)|null|
 |**2026-01-05**|**InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation**|Unconfirmed|[2601.02456](http://arxiv.org/abs/2601.02456)|**[link](https://internrobotics.github.io/internvla-a1.github.io/)**|
 |**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
@@ -63,32 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-30**|**SurgWorld: Learning Surgical Robot Policies from Videos via World Modeling**|Unconfirmed|[2512.23162](http://arxiv.org/abs/2512.23162)|null|
 |**2025-12-28**|**A Note on Hybrid Online Reinforcement and Imitation Learning for LLMs: Formulations and Algorithms**|Unconfirmed|[2512.23097](http://arxiv.org/abs/2512.23097)|null|
 |**2025-12-28**|**Embodied Robot Manipulation in the Era of Foundation Models: Planning and Learning Perspectives**|Unconfirmed|[2512.22983](http://arxiv.org/abs/2512.22983)|null|
-|**2025-12-28**|**ByteLoom: Weaving Geometry-Consistent Human-Object Interactions through Progressive Curriculum Learning**|Unconfirmed|[2512.22854](http://arxiv.org/abs/2512.22854)|null|
-|**2025-12-28**|**TEACH: Temporal Variance-Driven Curriculum for Reinforcement Learning**|Unconfirmed|[2512.22824](http://arxiv.org/abs/2512.22824)|null|
-|**2025-12-27**|**ParaMaP: Parallel Mapping and Collision-free Motion Planning for Reactive Robot Manipulation**|Unconfirmed|[2512.22575](http://arxiv.org/abs/2512.22575)|null|
-|**2025-12-27**|**Clutter-Resistant Vision-Language-Action Models through Object-Centric and Geometry Grounding**|Unconfirmed|[2512.22519](http://arxiv.org/abs/2512.22519)|**[link](https://uark-aicv.github.io/OBEYED_VLA)**|
-|**2025-12-26**|**StereoVLA: Enhancing Vision-Language-Action Models with Stereo Vision**|Unconfirmed|[2512.21970](http://arxiv.org/abs/2512.21970)|null|
-|**2025-12-26**|**Flexible Multitask Learning with Factorized Diffusion Policy**|Unconfirmed|[2512.21898](http://arxiv.org/abs/2512.21898)|null|
-|**2025-12-26**|**Optimal Trajectory Planning for Orbital Robot Rendezvous and Docking**|Unconfirmed|[2512.21882](http://arxiv.org/abs/2512.21882)|null|
-|**2025-12-25**|**Videos are Sample-Efficient Supervisions: Behavior Cloning from Videos via Latent Representations**|Unconfirmed|[2512.21586](http://arxiv.org/abs/2512.21586)|null|
-|**2025-12-26**|**RoboCade: Gamifying Robot Data Collection**|Unconfirmed|[2512.21235](http://arxiv.org/abs/2512.21235)|null|
-|**2025-12-24**|**Language-Guided Grasp Detection with Coarse-to-Fine Learning for Robotic Manipulation**|Unconfirmed|[2512.21065](http://arxiv.org/abs/2512.21065)|null|
-|**2025-12-24**|**Tracing Energy Flow: Learning Tactile-based Grasping Force Control to Prevent Slippage in Dynamic Object Interaction**|Unconfirmed|[2512.21043](http://arxiv.org/abs/2512.21043)|null|
-|**2025-12-24**|**Proprioception Enhances Vision Language Model in Generating Captions and Subtask Segmentations for Robot Task**|Unconfirmed|[2512.20876](http://arxiv.org/abs/2512.20876)|null|
-|**2025-12-23**|**YCB-Handovers Dataset: Analyzing Object Weight Impact on Human Handovers to Adapt Robotic Handover Motion**|Unconfirmed|[2512.20847](http://arxiv.org/abs/2512.20847)|null|
-|**2025-12-23**|**Asynchronous Fast-Slow Vision-Language-Action Policies for Whole-Body Robotic Manipulation**|Unconfirmed|[2512.20188](http://arxiv.org/abs/2512.20188)|null|
-|**2025-12-23**|**LoLA: Long Horizon Latent Action Learning for General Robot Manipulation**|Unconfirmed|[2512.20166](http://arxiv.org/abs/2512.20166)|null|
-|**2025-12-22**|**Learning Generalizable Hand-Object Tracking from Synthetic Demonstrations**|Unconfirmed|[2512.19583](http://arxiv.org/abs/2512.19583)|null|
-|**2025-12-22**|**REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation**|Unconfirmed|[2512.19562](http://arxiv.org/abs/2512.19562)|null|
-|**2025-12-22**|**A Gauss-Newton-Induced Structure-Exploiting Algorithm for Differentiable Optimal Control**|Unconfirmed|[2512.19447](http://arxiv.org/abs/2512.19447)|null|
-|**2025-12-22**|**Real2Edit2Real: Generating Robotic Demonstrations via a 3D Control Interface**|Unconfirmed|[2512.19402](http://arxiv.org/abs/2512.19402)|null|
-|**2025-12-22**|**TwinAligner: Visual-Dynamic Alignment Empowers Physics-aware Real2Sim2Real for Robotic Manipulation**|Unconfirmed|[2512.19390](http://arxiv.org/abs/2512.19390)|null|
-|**2025-12-22**|**OMP: One-step Meanflow Policy with Directional Alignment**|Unconfirmed|[2512.19347](http://arxiv.org/abs/2512.19347)|null|
-|**2025-12-22**|**Translating Flow to Policy via Hindsight Online Imitation**|Unconfirmed|[2512.19269](http://arxiv.org/abs/2512.19269)|null|
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 57 / 89 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>

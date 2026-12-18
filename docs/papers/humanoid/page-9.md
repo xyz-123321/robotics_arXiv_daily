@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1047 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 9 / 22 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-10.html">10</a>
 <a href="./page-11.html">11</a>
 <span class="page-gap">…</span>
-<a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-10.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-24**|**BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video**|Unconfirmed|[2609.29850](http://arxiv.org/abs/2609.29850)|null|
+|**2026-09-28**|**Anthropomimetic Soft Robotic Forearm with Independently Articulated Carpal Bones Enabling Human-Like Adaptive Stiffness Modulability**|Unconfirmed|[2609.29176](http://arxiv.org/abs/2609.29176)|**[link](https://github.com/TogoLab/anthropomimetic-forearm-carpal-stiffness)**|
+|**2026-09-24**|**Echo in the Steps: Learning Perceptive Humanoid Parkour with Gated Memory**|Unconfirmed|[2609.28960](http://arxiv.org/abs/2609.28960)|null|
+|**2026-09-24**|**TactileStep: Sole Tactile Learning for Regulating Foot-Terrain Interaction in Humanoid Locomotion**|Unconfirmed|[2609.28959](http://arxiv.org/abs/2609.28959)|null|
+|**2026-09-23**|**ForgetMimic: Motion Unlearning for Reinforcement Learning Humanoid Control**|Unconfirmed|[2609.28378](http://arxiv.org/abs/2609.28378)|**[link](https://github.com/Zili1000/ForgetMimic)**|
+|**2026-09-22**|**Learning Expressive Humanoid Locomotion from Monocular Runway Videos for Robot Fashion Shows**|Unconfirmed|[2609.27003](http://arxiv.org/abs/2609.27003)|null|
+|**2026-09-22**|**MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection**|Unconfirmed|[2609.26520](http://arxiv.org/abs/2609.26520)|null|
+|**2026-09-22**|**PLAT: Sparse Timed Keyframe Motion Tracking for Humanoid Control via Privileged Latent Transition Learning**|Unconfirmed|[2609.25754](http://arxiv.org/abs/2609.25754)|null|
 |**2026-09-22**|**Teaching Reinforcement Learning and Humanoid Robotics to High-School Students: An Expert-Validated Curriculum Design on a Low-Cost Open Platform**|Unconfirmed|[2609.25674](http://arxiv.org/abs/2609.25674)|null|
 |**2026-09-22**|**Formal verification of tilt estimation using the Rocq prover**|Unconfirmed|[2609.25561](http://arxiv.org/abs/2609.25561)|null|
 |**2026-09-21**|**Brace Yourself: Task-Conditioned Environmental Bracing for Forceful Humanoid Manipulation**|Unconfirmed|[2609.25486](http://arxiv.org/abs/2609.25486)|**[link](https://youtu.be/zPrGLxWJzI4.)**|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-07**|**Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence**|Unconfirmed|[2609.02134](http://arxiv.org/abs/2609.02134)|null|
 |**2026-09-01**|**A System for Fast, Resilient, and Adaptable Loco-Manipulation Behaviors on Humanoid Robots**|Unconfirmed|[2609.01518](http://arxiv.org/abs/2609.01518)|**[link](https://www.youtube.com/playlist?list=PLJK5CTyotYqsfgfnXb-09YNFeBose6uEY)**|
 |**2026-08-30**|**Learning Agile Perceptive Traversal of Sparse 3D Structures for Humanoids**|Unconfirmed|[2608.29769](http://arxiv.org/abs/2608.29769)|null|
-|**2026-09-01**|**AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization**|Unconfirmed|[2608.29242](http://arxiv.org/abs/2608.29242)|**[link](https://xpeng-robotics.github.io/anyworld/)**|
-|**2026-08-27**|**RoboGesture: Real-Time Semantic-aligned Co-Speech Gestures Generation for Humanoid Interaction**|Unconfirmed|[2608.28693](http://arxiv.org/abs/2608.28693)|**[link](https://RoboGesture.github.io)**|
-|**2026-08-28**|**PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots**|Unconfirmed|[2608.28213](http://arxiv.org/abs/2608.28213)|null|
-|**2026-08-28**|**Stay Seated: Learning Omnidirectional Humanoid Locomotion on a Passive Mobile Chair with Casters**|Unconfirmed|[2608.28090](http://arxiv.org/abs/2608.28090)|**[link](https://kan5r.github.io/stay-seated/)**|
-|**2026-08-26**|**EgoNav: Bridging Learned Waypoints and Geometry-Aware Local Control for Robust Indoor Navigation**|Unconfirmed|[2608.25642](http://arxiv.org/abs/2608.25642)|null|
-|**2026-08-23**|**DreamMimic: Learning Visuomotor Whole-Body Loco-Manipulation via World Model**|Unconfirmed|[2608.22278](http://arxiv.org/abs/2608.22278)|**[link](https://github.com/DreamMimic/DreamMimic}{DreamMimic)**|
-|**2026-08-21**|**GOLEM: Modular Humanoid Autonomy Towards Electric Vehicle Battery Disassembly**|Unconfirmed|[2608.21550](http://arxiv.org/abs/2608.21550)|null|
-|**2026-08-20**|**Humanoid Musical Robots as Experimental Interfaces for Music-Evoked Emotion**|Unconfirmed|[2608.20433](http://arxiv.org/abs/2608.20433)|null|
 
 </div>
 
-<p class="page-summary">共 1047 篇 · 第 9 / 21 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 9 / 22 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-10.html">10</a>
 <a href="./page-11.html">11</a>
 <span class="page-gap">…</span>
-<a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-10.html" rel="next">下一页</a>
 </nav>
 

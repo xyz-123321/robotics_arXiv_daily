@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2760 篇 · 第 46 / 56 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2781 篇 · 第 46 / 56 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-23**|**LoLA: Long Horizon Latent Action Learning for General Robot Manipulation**|Unconfirmed|[2512.20166](http://arxiv.org/abs/2512.20166)|null|
+|**2025-12-23**|**Bring My Cup! Personalizing Vision-Language-Action Models with Visual Attentive Prompting**|Unconfirmed|[2512.20014](http://arxiv.org/abs/2512.20014)|**[link](https://vap-project.github.io/)**|
+|**2025-12-22**|**REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation**|Unconfirmed|[2512.19562](http://arxiv.org/abs/2512.19562)|null|
+|**2025-12-22**|**Point What You Mean: Visually Grounded Instruction Policy**|Unconfirmed|[2512.18933](http://arxiv.org/abs/2512.18933)|null|
+|**2025-12-20**|**STORM: Search-Guided Generative World Models for Robotic Manipulation**|Unconfirmed|[2512.18477](http://arxiv.org/abs/2512.18477)|null|
+|**2025-12-20**|**AOMGen: Photoreal, Physics-Consistent Demonstration Generation for Articulated Object Manipulation**|Unconfirmed|[2512.18396](http://arxiv.org/abs/2512.18396)|null|
+|**2025-12-19**|**Robotic VLA Benefits from Joint Learning with Motion Image Diffusion**|Unconfirmed|[2512.18007](http://arxiv.org/abs/2512.18007)|**[link](https://vla-motion.github.io/)**|
+|**2025-12-18**|**GeoPredict: Leveraging Predictive Kinematics and 3D Gaussian Geometry for Precise VLA Manipulation**|Unconfirmed|[2512.16811](http://arxiv.org/abs/2512.16811)|null|
+|**2025-12-17**|**Large Video Planner Enables Generalizable Robot Control**|Unconfirmed|[2512.15840](http://arxiv.org/abs/2512.15840)|null|
+|**2025-12-19**|**mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs**|Unconfirmed|[2512.15692](http://arxiv.org/abs/2512.15692)|null|
+|**2025-12-19**|**MiVLA: Towards Generalizable Vision-Language-Action Model with Human-Robot Mutual Imitation Pre-training**|Unconfirmed|[2512.15411](http://arxiv.org/abs/2512.15411)|null|
+|**2025-12-19**|**VLA-AN: An Efficient and Onboard Vision-Language-Action Framework for Aerial Navigation in Complex Environments**|Unconfirmed|[2512.15258](http://arxiv.org/abs/2512.15258)|null|
+|**2025-12-16**|**EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models**|Unconfirmed|[2512.14666](http://arxiv.org/abs/2512.14666)|null|
+|**2025-12-16**|**Sample-Efficient Robot Skill Learning for Construction Tasks: Benchmarking Hierarchical Reinforcement Learning and Vision-Language-Action VLA Model**|Unconfirmed|[2512.14031](http://arxiv.org/abs/2512.14031)|null|
+|**2025-12-15**|**Spatial-Aware VLA Pretraining through Visual-Physical Alignment from Human Videos**|Unconfirmed|[2512.13080](http://arxiv.org/abs/2512.13080)|null|
+|**2025-12-15**|**Motus: A Unified Latent Action World Model**|Unconfirmed|[2512.13030](http://arxiv.org/abs/2512.13030)|null|
+|**2025-12-11**|**Towards Accessible Physical AI: LoRA-Based Fine-Tuning of VLA Models for Real-World Robot Control**|Unconfirmed|[2512.11921](http://arxiv.org/abs/2512.11921)|null|
+|**2025-12-10**|**Safe Learning for Contact-Rich Robot Tasks: A Survey from Classical Learning-Based Methods to Safe Foundation Models**|Unconfirmed|[2512.11908](http://arxiv.org/abs/2512.11908)|**[link](https://github.com/jack-sherman01/Awesome-Learning4Safe-Contact-rich-tasks}{Project)**|
+|**2025-12-09**|**VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer**|Unconfirmed|[2512.11891](http://arxiv.org/abs/2512.11891)|null|
+|**2025-12-12**|**BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Models**|Unconfirmed|[2512.11769](http://arxiv.org/abs/2512.11769)|**[link](https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model)**|
+|**2025-12-12**|**Embodied Image Compression**|Unconfirmed|[2512.11612](http://arxiv.org/abs/2512.11612)|null|
 |**2025-12-12**|**Atomic Action Slicing: Planner-Aligned Options for Generalist VLA Agents**|Unconfirmed|[2512.11584](http://arxiv.org/abs/2512.11584)|null|
 |**2025-12-19**|**An Anatomy of Vision-Language-Action Models: From Modules to Milestones and Challenges**|Unconfirmed|[2512.11362](http://arxiv.org/abs/2512.11362)|**[link](https://suyuz1.github.io/VLA-Survey-Anatomy/)**|
 |**2025-12-12**|**Benchmarking the Generality of Vision-Language-Action Models**|Unconfirmed|[2512.11315](http://arxiv.org/abs/2512.11315)|null|
@@ -64,31 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-04**|**SAM3-I: Segment Anything with Instructions**|Unconfirmed|[2512.04585](http://arxiv.org/abs/2512.04585)|**[link](https://github.com/debby-0527/SAM3-I)**|
 |**2025-12-04**|**X-Humanoid: Robotize Human Videos to Generate Humanoid Videos at Scale**|Unconfirmed|[2512.04537](http://arxiv.org/abs/2512.04537)|null|
 |**2025-12-04**|**Vision-Language-Action Models for Selective Robotic Disassembly: A Case Study on Critical Component Extraction from Desktops**|Unconfirmed|[2512.04446](http://arxiv.org/abs/2512.04446)|null|
-|**2025-12-04**|**FALCON: Actively Decoupled Visuomotor Policies for Loco-Manipulation with Foundation-Model-Based Coordination**|Unconfirmed|[2512.04381](http://arxiv.org/abs/2512.04381)|null|
-|**2025-12-04**|**Mitigating Object and Action Hallucinations in Multimodal LLMs via Self-Augmented Contrastive Alignment**|Unconfirmed|[2512.04356](http://arxiv.org/abs/2512.04356)|**[link](https://kpc0810.github.io/santa/)**|
-|**2025-12-04**|**TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning**|Unconfirmed|[2512.03963](http://arxiv.org/abs/2512.03963)|null|
-|**2025-12-03**|**Hierarchical Vision Language Action Model Using Success and Failure Demonstrations**|Unconfirmed|[2512.03913](http://arxiv.org/abs/2512.03913)|**[link](https://vine-vla.github.io/)**|
-|**2025-12-08**|**PosA-VLA: Enhancing Action Generation via Pose-Conditioned Anchor Attention**|Unconfirmed|[2512.03724](http://arxiv.org/abs/2512.03724)|null|
-|**2025-12-03**|**Towards Object-centric Understanding for Instructional Videos**|Unconfirmed|[2512.03479](http://arxiv.org/abs/2512.03479)|null|
-|**2025-12-02**|**VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling**|Unconfirmed|[2512.02902](http://arxiv.org/abs/2512.02902)|null|
-|**2025-12-02**|**Action Anticipation at a Glimpse: To What Extent Can Multimodal Cues Replace Video?**|Unconfirmed|[2512.02846](http://arxiv.org/abs/2512.02846)|null|
-|**2025-12-02**|**Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach**|Unconfirmed|[2512.02834](http://arxiv.org/abs/2512.02834)|null|
-|**2025-12-02**|**Radiologist Copilot: An Agentic Assistant with Orchestrated Tools for Radiology Reporting with Quality Control**|Unconfirmed|[2512.02814](http://arxiv.org/abs/2512.02814)|null|
-|**2025-12-03**|**Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols**|Unconfirmed|[2512.02787](http://arxiv.org/abs/2512.02787)|**[link](https://x1nyuzhou.github.io/vifailback.github.io/)**|
-|**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
-|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|Unconfirmed|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
-|**2025-12-02**|**Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos**|Unconfirmed|[2512.01803](http://arxiv.org/abs/2512.01803)|null|
-|**2025-12-02**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|Unconfirmed|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
-|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|Unconfirmed|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
-|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|Unconfirmed|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
-|**2025-12-01**|**NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction**|Unconfirmed|[2512.01550](http://arxiv.org/abs/2512.01550)|null|
-|**2025-11-30**|**VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference**|Unconfirmed|[2512.01031](http://arxiv.org/abs/2512.01031)|**[link](https://github.com/mit-han-lab/vlash)**|
-|**2025-11-30**|**CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding**|Unconfirmed|[2512.01022](http://arxiv.org/abs/2512.01022)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
-|**2025-11-30**|**MM-ACT: Learn from Multimodal Parallel Generation to Act**|Unconfirmed|[2512.00975](http://arxiv.org/abs/2512.00975)|**[link](https://github.com/HHYHRHY/MM-ACT)**|
 
 </div>
 
-<p class="page-summary">共 2760 篇 · 第 46 / 56 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2781 篇 · 第 46 / 56 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

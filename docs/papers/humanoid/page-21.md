@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1047 篇 · 第 21 / 21 页 · 显示 1001–1047 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -24,12 +24,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span aria-current="page">21</span>
+<a href="./page-22.html">22</a>
+<a href="./page-22.html" rel="next">下一页</a>
 </nav>
 
 <div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-06**|**AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control**|Unconfirmed|[2505.03738](http://arxiv.org/abs/2505.03738)|**[link](https://amo-humanoid.github.io)**|
+|**2025-05-13**|**Visual Imitation Enables Contextual Humanoid Control**|Unconfirmed|[2505.03729](http://arxiv.org/abs/2505.03729)|**[link](https://www.videomimic.net/)**|
+|**2025-05-05**|**TWIST: Teleoperated Whole-Body Imitation System**|Unconfirmed|[2505.02833](http://arxiv.org/abs/2505.02833)|**[link](https://humanoid-teleop.github.io)**|
+|**2025-04-30**|**LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning**|Unconfirmed|[2504.21738](http://arxiv.org/abs/2504.21738)|null|
+|**2025-04-29**|**SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings**|Unconfirmed|[2504.20808](http://arxiv.org/abs/2504.20808)|null|
+|**2025-04-27**|**Personalized Artificial General Intelligence (AGI) via Neuroscience-Inspired Continuous Learning Systems**|Unconfirmed|[2504.20109](http://arxiv.org/abs/2504.20109)|null|
+|**2025-04-24**|**Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot**|Unconfirmed|[2504.17249](http://arxiv.org/abs/2504.17249)|null|
+|**2025-04-20**|**ExFace: Expressive Facial Control for Humanoid Robots with Diffusion Transformers and Bootstrap Training**|Unconfirmed|[2504.14477](http://arxiv.org/abs/2504.14477)|null|
 |**2025-04-19**|**Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning**|Unconfirmed|[2504.14305](http://arxiv.org/abs/2504.14305)|**[link](https://github.com/TeleHuman/ALMI-Open)**|
 |**2025-04-18**|**Robust Humanoid Walking on Compliant and Uneven Terrain with Deep Reinforcement Learning**|Unconfirmed|[2504.13619](http://arxiv.org/abs/2504.13619)|**[link](https://github.com/rohanpsingh/learninghumanoidwalking)**|
 |**2025-04-16**|**EmoACT: a Framework to Embed Emotions into Artificial Agents Based on Affect Control Theory**|Unconfirmed|[2504.12125](http://arxiv.org/abs/2504.12125)|null|
@@ -72,15 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2018-10-22**|**Online Balanced Motion Generation for Humanoid Robots**|Unconfirmed|[1810.08388](http://arxiv.org/abs/1810.08388)|null|
 |**2018-10-01**|**NimbRo-OP2: Grown-up 3D Printed Open Humanoid Platform for Research**|Unconfirmed|[1809.11144](http://arxiv.org/abs/1809.11144)|null|
 |**2018-10-01**|**A ROS-based Software Framework for the NimbRo-OP Humanoid Open Platform**|Unconfirmed|[1809.11051](http://arxiv.org/abs/1809.11051)|null|
-|**2017-01-11**|**Automatic Gain Tuning of a Momentum Based Balancing Controller for Humanoid Robots**|Unconfirmed|[1610.02849](http://arxiv.org/abs/1610.02849)|null|
-|**2017-07-18**|**Walking of the iCub humanoid robot in different scenarios: implementation and performance analysis**|Unconfirmed|[1607.08525](http://arxiv.org/abs/1607.08525)|null|
-|**2017-01-16**|**Walking on Partial Footholds Including Line Contacts with the Humanoid Robot Atlas**|Unconfirmed|[1607.08089](http://arxiv.org/abs/1607.08089)|null|
-|**2016-07-19**|**Design and implementation of computational platform for social-humanoid robot Lumen as an exhibition guide in Electrical Engineering Days 2015**|Unconfirmed|[1607.04763](http://arxiv.org/abs/1607.04763)|null|
-|**2016-11-18**|**Gaze Stabilization for Humanoid Robots: a Comprehensive Framework**|Unconfirmed|[1411.3525](http://arxiv.org/abs/1411.3525)|null|
 
 </div>
 
-<p class="page-summary">共 1047 篇 · 第 21 / 21 页 · 显示 1001–1047 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -89,5 +94,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span aria-current="page">21</span>
+<a href="./page-22.html">22</a>
+<a href="./page-22.html" rel="next">下一页</a>
 </nav>
 

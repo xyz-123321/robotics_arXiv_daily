@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1047 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 12 / 22 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -27,7 +27,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-13.html">13</a>
 <a href="./page-14.html">14</a>
 <span class="page-gap">…</span>
-<a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-13.html" rel="next">下一页</a>
 </nav>
 
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-09**|**MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds**|Unconfirmed|[2606.10288](http://arxiv.org/abs/2606.10288)|null|
+|**2026-06-08**|**VAIC: Vision-Guided Humanoid Agile Object Interaction Control via Decoupled Commands**|Unconfirmed|[2606.09286](http://arxiv.org/abs/2606.09286)|**[link](https://vaic-humanoid.github.io/)**|
+|**2026-06-08**|**PTDL:Multi-Terrain Fall Recovery via Phase-Terrain Decoupled Learning**|Unconfirmed|[2606.08922](http://arxiv.org/abs/2606.08922)|null|
+|**2026-06-07**|**OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation**|Unconfirmed|[2606.08548](http://arxiv.org/abs/2606.08548)|**[link](https://oasis-humanoid.github.io/)**|
+|**2026-06-07**|**EgoPriMo: Egocentric Motion Generation for Interactive Humanoid Control**|Unconfirmed|[2606.08495](http://arxiv.org/abs/2606.08495)|null|
+|**2026-06-06**|**SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation**|Unconfirmed|[2606.08278](http://arxiv.org/abs/2606.08278)|null|
+|**2026-06-06**|**Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking**|Unconfirmed|[2606.08253](http://arxiv.org/abs/2606.08253)|null|
+|**2026-06-06**|**Vision-Guided Dual-Arm Humanoid Robotic Disassembly of End-of-Life 18650 Lithium-ion Battery Packs**|Unconfirmed|[2606.08152](http://arxiv.org/abs/2606.08152)|null|
 |**2026-06-06**|**Cooperative Long Rope Skipping via Multi-Agent Reinforcement Learning**|Unconfirmed|[2606.08064](http://arxiv.org/abs/2606.08064)|null|
 |**2026-06-06**|**IntentNav: Learning Spatial-Visual Object Navigation from Human Demonstrations**|Unconfirmed|[2606.08029](http://arxiv.org/abs/2606.08029)|null|
 |**2026-06-09**|**HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers**|Unconfirmed|[2606.06493](http://arxiv.org/abs/2606.06493)|**[link](https://lzyang2000.github.io/HANDOFF/)**|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-23**|**A Replicable Robotics Awareness Method Using LLM-Enabled Robotics Interaction: Evidence from a Corporate Challenge**|Unconfirmed|[2604.21377](http://arxiv.org/abs/2604.21377)|null|
 |**2026-04-23**|**RPG: Robust Policy Gating for Smooth Multi-Skill Transitions in Humanoid Fighting**|Unconfirmed|[2604.21355](http://arxiv.org/abs/2604.21355)|null|
 |**2026-04-23**|**Learn Weightlessness: Imitate Non-Self-Stabilizing Motions on Humanoid Robot**|Unconfirmed|[2604.21351](http://arxiv.org/abs/2604.21351)|null|
-|**2026-04-21**|**Assessing VLM-Driven Semantic-Affordance Inference for Non-Humanoid Robot Morphologies**|Unconfirmed|[2604.19509](http://arxiv.org/abs/2604.19509)|null|
-|**2026-04-21**|**Multi-Gait Learning for Humanoid Robots Using Reinforcement Learning with Selective Adversarial Motion Prior**|Unconfirmed|[2604.19102](http://arxiv.org/abs/2604.19102)|null|
-|**2026-04-19**|**Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking**|Unconfirmed|[2604.17335](http://arxiv.org/abs/2604.17335)|null|
-|**2026-04-19**|**A Rapid Deployment Pipeline for Autonomous Humanoid Grasping Based on Foundation Models**|Unconfirmed|[2604.17258](http://arxiv.org/abs/2604.17258)|null|
-|**2026-04-18**|**Towards Universal Skeleton-Based Action Recognition**|Unconfirmed|[2604.17013](http://arxiv.org/abs/2604.17013)|**[link](https://github.com/jidongkuang/Universal-Skeleton)**|
-|**2026-04-18**|**Leveraging VR Robot Games to Facilitate Data Collection for Embodied Intelligence Tasks**|Unconfirmed|[2604.16903](http://arxiv.org/abs/2604.16903)|null|
-|**2026-04-16**|**Switch: Learning Agile Skills Switching for Humanoid Robots**|Unconfirmed|[2604.14834](http://arxiv.org/abs/2604.14834)|null|
-|**2026-04-14**|**Vectorizing Projection in Manifold-Constrained Motion Planning for Real-Time Whole-Body Control**|Unconfirmed|[2604.13323](http://arxiv.org/abs/2604.13323)|null|
 
 </div>
 
-<p class="page-summary">共 1047 篇 · 第 12 / 21 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 12 / 22 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -100,7 +100,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-13.html">13</a>
 <a href="./page-14.html">14</a>
 <span class="page-gap">…</span>
-<a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-13.html" rel="next">下一页</a>
 </nav>
 

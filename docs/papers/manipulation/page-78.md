@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 78 / 89 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 78 / 89 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>
@@ -35,6 +35,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-17**|**ZipMPC: Compressed Context-Dependent MPC Cost via Imitation Learning**|Unconfirmed|[2507.13088](http://arxiv.org/abs/2507.13088)|null|
+|**2025-07-17**|**Generalist Bimanual Manipulation via Foundation Video Diffusion Models**|Unconfirmed|[2507.12898](http://arxiv.org/abs/2507.12898)|null|
+|**2025-07-17**|**Supervised Fine Tuning on Curated Data is Reinforcement Learning (and can be improved)**|Unconfirmed|[2507.12856](http://arxiv.org/abs/2507.12856)|**[link](https://independentresearch.ai/posts/iwsft)**|
+|**2025-07-17**|**DEMONSTRATE: Zero-shot Language to Robotic Control via Multi-task Demonstration Learning**|Unconfirmed|[2507.12855](http://arxiv.org/abs/2507.12855)|null|
+|**2025-07-17**|**Learning to Predict Mobile Robot Stability in Off-Road Environments**|Unconfirmed|[2507.12731](http://arxiv.org/abs/2507.12731)|null|
+|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|Unconfirmed|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
+|**2025-07-16**|**The Developments and Challenges towards Dexterous and Embodied Robotic Manipulation: A Survey**|Unconfirmed|[2507.11840](http://arxiv.org/abs/2507.11840)|null|
+|**2025-07-15**|**Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification**|Unconfirmed|[2507.11662](http://arxiv.org/abs/2507.11662)|**[link](https://mshalimay.github.io/agreement-bias-sgv/)**|
+|**2025-07-15**|**MPC-based Coarse-to-Fine Motion Planning for Robotic Object Transportation in Cluttered Environments**|Unconfirmed|[2507.11211](http://arxiv.org/abs/2507.11211)|null|
+|**2025-07-15**|**A Robust Controller based on Gaussian Processes for Robotic Manipulators with Unknown Uncertainty**|Unconfirmed|[2507.11170](http://arxiv.org/abs/2507.11170)|null|
+|**2025-07-15**|**Enhancing Autonomous Manipulator Control with Human-in-loop for Uncertain Assembly Environments**|Unconfirmed|[2507.11006](http://arxiv.org/abs/2507.11006)|null|
+|**2025-07-15**|**Object-Centric Mobile Manipulation through SAM2-Guided Perception and Imitation Learning**|Unconfirmed|[2507.10899](http://arxiv.org/abs/2507.10899)|null|
+|**2025-07-14**|**Versatile and Generalizable Manipulation via Goal-Conditioned Reinforcement Learning with Grounded Object Detection**|Unconfirmed|[2507.10814](http://arxiv.org/abs/2507.10814)|null|
+|**2025-07-14**|**rt-RISeg: Real-Time Model-Free Robot Interactive Segmentation for Active Instance-Level Object Understanding**|Unconfirmed|[2507.10776](http://arxiv.org/abs/2507.10776)|null|
+|**2025-07-14**|**A New Dataset and Performance Benchmark for Real-time Spacecraft Segmentation in Onboard Flight Computers**|Unconfirmed|[2507.10775](http://arxiv.org/abs/2507.10775)|**[link](https://github.com/RiceD2KLab/SWiM)**|
+|**2025-07-14**|**Vision Language Action Models in Robotic Manipulation: A Systematic Review**|Unconfirmed|[2507.10672](http://arxiv.org/abs/2507.10672)|null|
+|**2025-07-16**|**GHPO: Adaptive Guidance for Stable and Efficient LLM Reinforcement Learning**|Unconfirmed|[2507.10628](http://arxiv.org/abs/2507.10628)|**[link](https://github.com/hkgc-1/GHPO)**|
+|**2025-07-14**|**MP1: Mean Flow Tames Policy Learning in 1-step for Robotic Manipulation**|Unconfirmed|[2507.10543](http://arxiv.org/abs/2507.10543)|**[link](https://github.com/LogSSim/MP1)**|
+|**2025-07-14**|**Prompt Informed Reinforcement Learning for Visual Coverage Path Planning**|Unconfirmed|[2507.10284](http://arxiv.org/abs/2507.10284)|null|
+|**2025-07-14**|**Should We Ever Prefer Decision Transformer for Offline Reinforcement Learning?**|Unconfirmed|[2507.10174](http://arxiv.org/abs/2507.10174)|null|
+|**2025-07-16**|**MTF-Grasp: A Multi-tier Federated Learning Approach for Robotic Grasping**|Unconfirmed|[2507.10158](http://arxiv.org/abs/2507.10158)|null|
+|**2025-07-13**|**Learning to Control Dynamical Agents via Spiking Neural Networks and Metropolis-Hastings Sampling**|Unconfirmed|[2507.09540](http://arxiv.org/abs/2507.09540)|null|
 |**2025-07-13**|**SegVec3D: A Method for Vector Embedding of 3D Objects Oriented Towards Robot manipulation**|Unconfirmed|[2507.09459](http://arxiv.org/abs/2507.09459)|null|
 |**2025-07-12**|**DAA*: Deep Angular A Star for Image-based Path Planning**|Unconfirmed|[2507.09305](http://arxiv.org/abs/2507.09305)|**[link](https://github.com/zwxu064/DAAStar.git)**|
 |**2025-07-15**|**Learning and Transferring Better with Depth Information in Visual Reinforcement Learning**|Unconfirmed|[2507.09180](http://arxiv.org/abs/2507.09180)|null|
@@ -63,32 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-08**|**Learning Agile Tensile Perching for Aerial Robots from Demonstrations**|Unconfirmed|[2507.06172](http://arxiv.org/abs/2507.06172)|null|
 |**2025-07-08**|**SCCRUB: Surface Cleaning Compliant Robot Utilizing Bristles**|Unconfirmed|[2507.06053](http://arxiv.org/abs/2507.06053)|null|
 |**2025-07-08**|**Hybrid Diffusion Policies with Projective Geometric Algebra for Efficient Robot Manipulation Learning**|Unconfirmed|[2507.05695](http://arxiv.org/abs/2507.05695)|null|
-|**2025-07-08**|**Integrating Diffusion-based Multi-task Learning with Online Reinforcement Learning for Robust Quadruped Robot Control**|Unconfirmed|[2507.05674](http://arxiv.org/abs/2507.05674)|null|
-|**2025-07-08**|**Stable Tracking-in-the-Loop Control of Cable-Driven Surgical Manipulators under Erroneous Kinematic Chains**|Unconfirmed|[2507.05663](http://arxiv.org/abs/2507.05663)|null|
-|**2025-07-08**|**DreamGrasp: Zero-Shot 3D Multi-Object Reconstruction from Partial-View Images for Robotic Manipulation**|Unconfirmed|[2507.05627](http://arxiv.org/abs/2507.05627)|null|
-|**2025-07-07**|**Gaussian Process-Based Active Exploration Strategies in Vision and Touch**|Unconfirmed|[2507.05522](http://arxiv.org/abs/2507.05522)|**[link](https://events.seas.upenn.edu/event/meam-masters-thesis-defense-gaussian-process-based-active-exploration-strategies-in-vision-and-touch/)**|
-|**2025-07-07**|**A Careful Examination of Large Behavior Models for Multitask Dexterous Manipulation**|Unconfirmed|[2507.05331](http://arxiv.org/abs/2507.05331)|null|
-|**2025-07-07**|**VOTE: Vision-Language-Action Optimization with Trajectory Ensemble Voting**|Unconfirmed|[2507.05116](http://arxiv.org/abs/2507.05116)|**[link](https://github.com/LukeLIN-web/VOTE)**|
-|**2025-07-07**|**When Imitation Learning Outperforms Reinforcement Learning in Surgical Action Planning**|Unconfirmed|[2507.05011](http://arxiv.org/abs/2507.05011)|null|
-|**2025-07-07**|**Training-free Generation of Temporally Consistent Rewards from VLMs**|Unconfirmed|[2507.04789](http://arxiv.org/abs/2507.04789)|null|
-|**2025-07-07**|**DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics**|Unconfirmed|[2507.04661](http://arxiv.org/abs/2507.04661)|null|
-|**2025-07-07**|**PRISM: Pointcloud Reintegrated Inference via Segmentation and Cross-attention for Manipulation**|Unconfirmed|[2507.04633](http://arxiv.org/abs/2507.04633)|**[link](https://github.com/czknuaa/PRISM)**|
-|**2025-07-07**|**Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts**|Unconfirmed|[2507.04631](http://arxiv.org/abs/2507.04631)|**[link](https://github.com/cocowy1/SMoE-Stereo)**|
-|**2025-07-06**|**VLM-TDP: VLM-guided Trajectory-conditioned Diffusion Policy for Robust Long-Horizon Manipulation**|Unconfirmed|[2507.04524](http://arxiv.org/abs/2507.04524)|null|
-|**2025-07-06**|**DreamVLA: A Vision-Language-Action Model Dreamed with Comprehensive World Knowledge**|Unconfirmed|[2507.04447](http://arxiv.org/abs/2507.04447)|null|
-|**2025-07-06**|**Wavelet Policy: Lifting Scheme for Policy Learning in Long-Horizon Tasks**|Unconfirmed|[2507.04331](http://arxiv.org/abs/2507.04331)|null|
-|**2025-07-05**|**Are Learning-Based Approaches Ready for Real-World Indoor Navigation? A Case for Imitation Learning**|Unconfirmed|[2507.04086](http://arxiv.org/abs/2507.04086)|null|
-|**2025-07-05**|**Breaking Imitation Bottlenecks: Reinforced Diffusion Powers Diverse Trajectory Generation**|Unconfirmed|[2507.04049](http://arxiv.org/abs/2507.04049)|null|
-|**2025-07-08**|**RwoR: Generating Robot Demonstrations from Human Hand Collection for Policy Learning without Robot**|Unconfirmed|[2507.03930](http://arxiv.org/abs/2507.03930)|null|
-|**2025-07-05**|**DK-RRT: Deep Koopman RRT for Collision-Aware Motion Planning of Space Manipulators in Dynamic Debris Environments**|Unconfirmed|[2507.03878](http://arxiv.org/abs/2507.03878)|null|
-|**2025-07-04**|**Dexterous Teleoperation of 20-DoF ByteDexter Hand via Human Motion Retargeting**|Unconfirmed|[2507.03227](http://arxiv.org/abs/2507.03227)|**[link](https://byte-dexter.github.io/)**|
-|**2025-07-02**|**cVLA: Towards Efficient Camera-Space VLAs**|Unconfirmed|[2507.02190](http://arxiv.org/abs/2507.02190)|null|
-|**2025-07-02**|**Towards Bio-Inspired Robotic Trajectory Planning via Self-Supervised RNN**|Unconfirmed|[2507.02171](http://arxiv.org/abs/2507.02171)|null|
-|**2025-07-02**|**TypeTele: Releasing Dexterity in Teleoperation by Dexterous Manipulation Types**|Unconfirmed|[2507.01857](http://arxiv.org/abs/2507.01857)|**[link](https://isee-laboratory.github.io/TypeTele)**|
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 78 / 89 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 78 / 89 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>

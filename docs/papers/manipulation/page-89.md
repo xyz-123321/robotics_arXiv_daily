@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 89 / 89 页 · 显示 4401–4412 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 89 / 89 页 · 显示 4401–4434 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -30,6 +30,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-02**|**TransforMerger: Transformer-based Voice-Gesture Fusion for Robust Human-Robot Communication**|Unconfirmed|[2504.01708](http://arxiv.org/abs/2504.01708)|null|
+|**2025-04-02**|**8-DoFs Cable Driven Parallel Robots for Bimanual Teleportation**|Unconfirmed|[2504.01554](http://arxiv.org/abs/2504.01554)|null|
+|**2025-04-02**|**Bi-LAT: Bilateral Control-Based Imitation Learning via Natural Language and Action Chunking with Transformers**|Unconfirmed|[2504.01301](http://arxiv.org/abs/2504.01301)|null|
+|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
+|**2025-04-01**|**Energy Weighted Learning Progress Guided Interleaved Multi-Task Learning**|Unconfirmed|[2504.00707](http://arxiv.org/abs/2504.00707)|null|
+|**2025-04-01**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
+|**2025-04-01**|**Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation**|Unconfirmed|[2504.00420](http://arxiv.org/abs/2504.00420)|null|
+|**2025-03-31**|**CBIL: Collective Behavior Imitation Learning for Fish from Real Videos**|Unconfirmed|[2504.00234](http://arxiv.org/abs/2504.00234)|null|
+|**2025-04-02**|**Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation**|Unconfirmed|[2503.24361](http://arxiv.org/abs/2503.24361)|**[link](https://co-training.github.io/)**|
+|**2025-04-02**|**AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World**|Unconfirmed|[2503.24278](http://arxiv.org/abs/2503.24278)|**[link](https://github.com/zhouzypaul/auto_eval)**|
+|**2025-03-31**|**HACTS: a Human-As-Copilot Teleoperation System for Robot Learning**|Unconfirmed|[2503.24070](http://arxiv.org/abs/2503.24070)|null|
+|**2025-03-31**|**Learning 3D-Gaussian Simulators from RGB Videos**|Unconfirmed|[2503.24009](http://arxiv.org/abs/2503.24009)|null|
+|**2025-03-31**|**ZeroMimic: Distilling Robotic Manipulation Skills from Web Videos**|Unconfirmed|[2503.23877](http://arxiv.org/abs/2503.23877)|**[link](https://github.com/everloom-129/rekep)**|
+|**2025-03-31**|**Disambiguate Gripper State in Grasp-Based Tasks: Pseudo-Tactile as Feedback Enables Pure Simulation Learning**|Unconfirmed|[2503.23835](http://arxiv.org/abs/2503.23835)|**[link](https://yifei-y.github.io/project-pages/Pseudo-Tactile-Feedback/)**|
+|**2025-03-30**|**Can Visuo-motor Policies Benefit from Random Exploration Data? A Case Study on Stacking**|Unconfirmed|[2503.23571](http://arxiv.org/abs/2503.23571)|null|
+|**2025-08-26**|**BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities**|Unconfirmed|[2503.05652](http://arxiv.org/abs/2503.05652)|**[link](https://behavior-robot-suite.github.io/)**|
+|**2024-12-17**|**TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning**|Unconfirmed|[2412.10447](http://arxiv.org/abs/2412.10447)|**[link](https://tidybot2.github.io)**|
+|**2025-01-08**|**3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing**|Unconfirmed|[2410.24091](http://arxiv.org/abs/2410.24091)|null|
+|**2024-10-24**|**SPIRE: Synergistic Planning, Imitation, and Reinforcement Learning for Long-Horizon Manipulation**|Unconfirmed|[2410.18065](http://arxiv.org/abs/2410.18065)|null|
+|**2024-11-05**|**ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data**|Unconfirmed|[2406.19464](http://arxiv.org/abs/2406.19464)|**[link](https://maniwav.github.io/)**|
+|**2023-10-31**|**Learning Robot Manipulation from Cross-Morphology Demonstration**|Unconfirmed|[2304.03833](http://arxiv.org/abs/2304.03833)|null|
+|**2022-11-17**|**ToolFlowNet: Robotic Manipulation with Tools via Predicting Tool Flow from Point Clouds**|Unconfirmed|[2211.09006](http://arxiv.org/abs/2211.09006)|**[link](https://sites.google.com/view/point-cloud-policy/home)**|
 |**2022-11-16**|**Learning and Retrieval from Prior Data for Skill-based Imitation Learning**|Unconfirmed|[2210.11435](http://arxiv.org/abs/2210.11435)|null|
 |**2023-03-09**|**VIOLA: Imitation Learning for Vision-Based Manipulation with Object Proposal Priors**|Unconfirmed|[2210.11339](http://arxiv.org/abs/2210.11339)|null|
 |**2022-10-12**|**Self-Supervised Learning of Multi-Object Keypoints for Robotic Manipulation**|Unconfirmed|[2205.08316](http://arxiv.org/abs/2205.08316)|null|
@@ -45,7 +67,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 89 / 89 页 · 显示 4401–4412 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 89 / 89 页 · 显示 4401–4434 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>

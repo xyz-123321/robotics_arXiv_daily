@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1047 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 20 / 22 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -25,6 +25,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <span aria-current="page">20</span>
 <a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 
@@ -32,6 +33,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-13**|**mimic-one: a Scalable Model Recipe for General Purpose Robot Dexterity**|Unconfirmed|[2506.11916](http://arxiv.org/abs/2506.11916)|null|
+|**2025-06-11**|**Exploring EEG Responses during Observation of Actions Performed by Human Actor and Humanoid Robot**|Unconfirmed|[2506.10170](http://arxiv.org/abs/2506.10170)|null|
+|**2025-06-11**|**Locomotion on Constrained Footholds via Layered Architectures and Model Predictive Control**|Unconfirmed|[2506.09979](http://arxiv.org/abs/2506.09979)|null|
+|**2025-06-11**|**Attention-Based Map Encoding for Learning Generalized Legged Locomotion**|Unconfirmed|[2506.09588](http://arxiv.org/abs/2506.09588)|null|
+|**2025-06-11**|**Bipedal Balance Control with Whole-body Musculoskeletal Standing and Falling Simulations**|Unconfirmed|[2506.09383](http://arxiv.org/abs/2506.09383)|null|
+|**2025-06-11**|**SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending**|Unconfirmed|[2506.09366](http://arxiv.org/abs/2506.09366)|**[link](https://github.com/Humanoid-SkillBlender/SkillBlender)**|
+|**2025-06-10**|**Fast Estimation of Globally Optimal Independent Contact Regions for Robust Grasping and Manipulation**|Unconfirmed|[2506.08856](http://arxiv.org/abs/2506.08856)|null|
+|**2025-06-12**|**MoRE: Mixture of Residual Experts for Humanoid Lifelike Gaits Learning on Complex Terrains**|Unconfirmed|[2506.08840](http://arxiv.org/abs/2506.08840)|null|
 |**2025-06-10**|**Periodic Bipedal Gait Learning Using Reward Composition Based on a Novel Gait Planner for Humanoid Robots**|Unconfirmed|[2506.08416](http://arxiv.org/abs/2506.08416)|null|
 |**2025-06-05**|**Realizing Text-Driven Motion Generation on NAO Robot: A Reinforcement Learning-Optimized Control Pipeline**|Unconfirmed|[2506.05117](http://arxiv.org/abs/2506.05117)|**[link](https://github.com/southwestCat/text2motion-nao)**|
 |**2025-06-04**|**Phase-based Nonlinear Model Predictive Control for Humanoid Walking Stabilization with Single and Double Support Time Adjustments**|Unconfirmed|[2506.03856](http://arxiv.org/abs/2506.03856)|null|
@@ -74,18 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-09**|**Safe-EF: Error Feedback for Nonsmooth Constrained Optimization**|Unconfirmed|[2505.06053](http://arxiv.org/abs/2505.06053)|null|
 |**2025-05-09**|**Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots with Torso-Arm Coordination**|Unconfirmed|[2505.05773](http://arxiv.org/abs/2505.05773)|null|
 |**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
-|**2025-05-06**|**AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control**|Unconfirmed|[2505.03738](http://arxiv.org/abs/2505.03738)|**[link](https://amo-humanoid.github.io)**|
-|**2025-05-13**|**Visual Imitation Enables Contextual Humanoid Control**|Unconfirmed|[2505.03729](http://arxiv.org/abs/2505.03729)|**[link](https://www.videomimic.net/)**|
-|**2025-05-05**|**TWIST: Teleoperated Whole-Body Imitation System**|Unconfirmed|[2505.02833](http://arxiv.org/abs/2505.02833)|**[link](https://humanoid-teleop.github.io)**|
-|**2025-04-30**|**LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning**|Unconfirmed|[2504.21738](http://arxiv.org/abs/2504.21738)|null|
-|**2025-04-29**|**SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings**|Unconfirmed|[2504.20808](http://arxiv.org/abs/2504.20808)|null|
-|**2025-04-27**|**Personalized Artificial General Intelligence (AGI) via Neuroscience-Inspired Continuous Learning Systems**|Unconfirmed|[2504.20109](http://arxiv.org/abs/2504.20109)|null|
-|**2025-04-24**|**Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot**|Unconfirmed|[2504.17249](http://arxiv.org/abs/2504.17249)|null|
-|**2025-04-20**|**ExFace: Expressive Facial Control for Humanoid Robots with Diffusion Transformers and Bootstrap Training**|Unconfirmed|[2504.14477](http://arxiv.org/abs/2504.14477)|null|
 
 </div>
 
-<p class="page-summary">共 1047 篇 · 第 20 / 21 页 · 显示 951–1000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 20 / 22 页 · 显示 951–1000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-19.html" rel="prev">上一页</a>
@@ -95,6 +96,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <span aria-current="page">20</span>
 <a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-21.html" rel="next">下一页</a>
 </nav>
 

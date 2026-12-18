@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 37 / 89 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 37 / 89 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -35,6 +35,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-19**|**Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models**|Unconfirmed|[2606.21672](http://arxiv.org/abs/2606.21672)|**[link](https://viccccciv.github.io/glam/)**|
+|**2026-06-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Unconfirmed|[2606.21600](http://arxiv.org/abs/2606.21600)|**[link](https://vqactflow.github.io/vqactflow/)**|
+|**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
+|**2026-06-19**|**UniviewVLA: A Unified Multiview Vision-Language-Action Model with World Modeling**|Unconfirmed|[2606.21501](http://arxiv.org/abs/2606.21501)|null|
+|**2026-06-19**|**Robot Self-Improvement via Human-Video Dynamics Models**|Unconfirmed|[2606.21406](http://arxiv.org/abs/2606.21406)|**[link](https://ethz-mrl.github.io/robot-self-improvement-website/)**|
+|**2026-06-19**|**VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models**|Unconfirmed|[2606.21386](http://arxiv.org/abs/2606.21386)|null|
+|**2026-06-19**|**Factor-Aware Mixture-of-Experts with Pretrained Encoder for Combinatorial Generalization**|Unconfirmed|[2606.21100](http://arxiv.org/abs/2606.21100)|null|
+|**2026-06-19**|**MV-WAM: Manifold-Aware World Action Model with Value Augmentation**|Unconfirmed|[2606.21088](http://arxiv.org/abs/2606.21088)|null|
+|**2026-06-18**|**MemoryWAM: Efficient World Action Modeling with Persistent Memory**|Unconfirmed|[2606.20562](http://arxiv.org/abs/2606.20562)|null|
+|**2026-06-18**|**Generating Robot Hands from Human Demonstrations**|Unconfirmed|[2606.20549](http://arxiv.org/abs/2606.20549)|null|
+|**2026-06-18**|**TaCauchy: An Extensible FEM Framework for Vision-Based Tactile Simulation**|Unconfirmed|[2606.20426](http://arxiv.org/abs/2606.20426)|null|
+|**2026-06-18**|**CoLI: A Reproducible Platform for Continuum Robot Learning via Monolithic 3D Printing and Isomorphic Teleoperation**|Unconfirmed|[2606.20389](http://arxiv.org/abs/2606.20389)|null|
+|**2026-06-18**|**Co-VLA: Coordination-Aware Structured Action Modeling for Dual-Arm Vision-Language-Action Systems**|Unconfirmed|[2606.20285](http://arxiv.org/abs/2606.20285)|null|
+|**2026-06-18**|**Finetuning Vision-Language-Action Models Requires Fewer Layers Than You Think**|Unconfirmed|[2606.20246](http://arxiv.org/abs/2606.20246)|null|
+|**2026-06-18**|**Frequency-Aware Flow Matching for Continuous and Consistent Robotic Action Generation**|Unconfirmed|[2606.20135](http://arxiv.org/abs/2606.20135)|**[link](https://github.com/gakakulicc/FAFM)**|
+|**2026-06-18**|**EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies**|Unconfirmed|[2606.20092](http://arxiv.org/abs/2606.20092)|null|
+|**2026-06-18**|**VFILC: Accurate Frequency Extrapolations in Imitation Learning via Sampling Frequency ILC**|Unconfirmed|[2606.20056](http://arxiv.org/abs/2606.20056)|null|
+|**2026-06-18**|**ENPIRE: Agentic Robot Policy Self-Improvement in the Real World**|Unconfirmed|[2606.19980](http://arxiv.org/abs/2606.19980)|null|
+|**2026-06-18**|**EquiVLA: A General Framework for Rotationally Equivariant Vision-Language-Action Models**|Unconfirmed|[2606.19784](http://arxiv.org/abs/2606.19784)|**[link](https://equivla.github.io/)**|
+|**2026-06-18**|**Temporal Self-Imitation Learning**|Unconfirmed|[2606.19752](http://arxiv.org/abs/2606.19752)|null|
+|**2026-06-17**|**One Demo is Worth a Thousand Trajectories: Action-View Augmentation for Visuomotor Policies**|Unconfirmed|[2606.19586](http://arxiv.org/abs/2606.19586)|**[link](https://chuerpan.com/1001-demos.github.io/.)**|
+|**2026-06-17**|**3D-DLP: Self-Supervised 3D Object-Centric Scene Representation Learning**|Unconfirmed|[2606.19451](http://arxiv.org/abs/2606.19451)|**[link](https://eubooks3003.github.io/3d-dlp)**|
 |**2026-06-17**|**Playful Agentic Robot Learning**|Unconfirmed|[2606.19419](http://arxiv.org/abs/2606.19419)|**[link](https://playful-rats.github.io/)**|
 |**2026-06-17**|**Do as I Do: Dexterous Manipulation Data from Everyday Human Videos**|Unconfirmed|[2606.19333](http://arxiv.org/abs/2606.19333)|**[link](https://do-as-i-do.com/)**|
 |**2026-06-17**|**Invertible Neural Network Adapter for One-Step Flow Matching in Robot Manipulation**|Unconfirmed|[2606.19194](http://arxiv.org/abs/2606.19194)|null|
@@ -63,32 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-15**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|Unconfirmed|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
 |**2026-06-15**|**Geometric Action Model for Robot Policy Learning**|Unconfirmed|[2606.17046](http://arxiv.org/abs/2606.17046)|**[link](https://cvlab-kaist.github.io/Geometric-Action-Model/)**|
 |**2026-06-15**|**R2RDreamer: 3D-aware Data Augmentation for Spatially-generalized 2D Manipulation Policies**|Unconfirmed|[2606.17040](http://arxiv.org/abs/2606.17040)|**[link](https://r2rdreamer.github.io/)**|
-|**2026-06-16**|**Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation**|Unconfirmed|[2606.17030](http://arxiv.org/abs/2606.17030)|null|
-|**2026-06-16**|**Unified Motion-Action Modeling for Heterogeneous Robot Learning**|Unconfirmed|[2606.16917](http://arxiv.org/abs/2606.16917)|**[link](https://uma-manipulation.github.io/)**|
-|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|Unconfirmed|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
-|**2026-06-15**|**PATCH: Action-Chunk-Conditioned Latent Patch Innovation Monitoring for Robot Manipulation**|Unconfirmed|[2606.16690](http://arxiv.org/abs/2606.16690)|null|
-|**2026-06-15**|**APEX: Adaptive Policy Execution for Precise Manipulation**|Unconfirmed|[2606.16504](http://arxiv.org/abs/2606.16504)|null|
-|**2026-06-15**|**Robots that Collaborate: Sequential Asymmetric Imitation for Learning Coupled Robot Policies**|Unconfirmed|[2606.16490](http://arxiv.org/abs/2606.16490)|null|
-|**2026-06-15**|**Decoupled Object-Centric Video Understanding for Generating Robotic Manipulation Commands**|Unconfirmed|[2606.16470](http://arxiv.org/abs/2606.16470)|null|
-|**2026-06-15**|**Training and Evaluating Diffusion Policies with Long Context Lengths**|Unconfirmed|[2606.16447](http://arxiv.org/abs/2606.16447)|null|
-|**2026-06-15**|**ART-Glove: Articulated Tactile Glove for Contact-Grounded Dexterous Interaction Capture**|Unconfirmed|[2606.16370](http://arxiv.org/abs/2606.16370)|null|
-|**2026-06-15**|**FlowMPC: Improving Flow Matching policies with World Models**|Unconfirmed|[2606.16286](http://arxiv.org/abs/2606.16286)|null|
-|**2026-06-15**|**ATHENA: Accelerated Multi-Task Heterogeneous Influence Functions for Robot Data Curation**|Unconfirmed|[2606.16208](http://arxiv.org/abs/2606.16208)|null|
-|**2026-06-15**|**Scaling Short-Term Memory of Visuomotor Policies for Long-Horizon Tasks**|Unconfirmed|[2606.16178](http://arxiv.org/abs/2606.16178)|null|
-|**2026-06-14**|**GeoTLM: Geometry-aware Tactile-Language Models for Contact Motion Orientation Reasoning of Dynamic Objects**|Unconfirmed|[2606.15909](http://arxiv.org/abs/2606.15909)|null|
-|**2026-06-14**|**Perfect Demo Makes Poor Teacher: Learning Robust Alignment from Critical Motion Segments**|Unconfirmed|[2606.15587](http://arxiv.org/abs/2606.15587)|null|
-|**2026-06-14**|**SAPS: Shared Autonomy for Policy Steering by Blending Teleoperation with a Pretrained VLA**|Unconfirmed|[2606.15568](http://arxiv.org/abs/2606.15568)|null|
-|**2026-06-13**|**Reinforcement Learning-Guided Retrieval with Soft Fusion for Robust Multimodal Imitation Learning under Missing Modalities**|Unconfirmed|[2606.15514](http://arxiv.org/abs/2606.15514)|**[link](https://github.com/h-ismkhan/Reinforcement-Learning-via-kNN-for-Robotic-Learning-with-Missing-Camera)**|
-|**2026-06-13**|**Acting While Understanding: Asynchronous Semantic-Action Decoupling for Real-Time Vision-Language-Action Models**|Unconfirmed|[2606.15285](http://arxiv.org/abs/2606.15285)|null|
-|**2026-06-13**|**Rethinking Implicit Spatial Representation in Visuomotor Policy Learning**|Unconfirmed|[2606.15232](http://arxiv.org/abs/2606.15232)|null|
-|**2026-06-13**|**Seam-to-Graph Reconstruction for Garment Configuration Alignment**|Unconfirmed|[2606.15171](http://arxiv.org/abs/2606.15171)|null|
-|**2026-06-13**|**MimicIK: Real-Time Generative Inverse Kinematics from Teleoperation with FK Consistency**|Unconfirmed|[2606.15148](http://arxiv.org/abs/2606.15148)|null|
-|**2026-06-12**|**EgoGuide: Egocentric Guidance for Efficient Robot-Free Demonstration Collection and Learning**|Unconfirmed|[2606.14665](http://arxiv.org/abs/2606.14665)|null|
-|**2026-06-12**|**ORCA: A Platform for Open-Source Dexterity Research**|Unconfirmed|[2606.14561](http://arxiv.org/abs/2606.14561)|null|
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 37 / 89 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 37 / 89 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>

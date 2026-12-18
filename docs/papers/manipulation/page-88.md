@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4412 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -32,6 +32,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-21**|**A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation**|Unconfirmed|[2504.12636](http://arxiv.org/abs/2504.12636)|null|
+|**2025-04-17**|**Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration**|Unconfirmed|[2504.12609](http://arxiv.org/abs/2504.12609)|null|
+|**2025-04-16**|**Adapting a World Model for Trajectory Following in a 3D Game**|Unconfirmed|[2504.12299](http://arxiv.org/abs/2504.12299)|null|
+|**2025-04-16**|**Towards Forceful Robotic Foundation Models: a Literature Survey**|Unconfirmed|[2504.11827](http://arxiv.org/abs/2504.11827)|null|
+|**2025-04-17**|**Toward Aligning Human and Robot Actions via Multi-Modal Demonstration Learning**|Unconfirmed|[2504.11493](http://arxiv.org/abs/2504.11493)|null|
+|**2025-04-15**|**Next-Future: Sample-Efficient Policy Learning for Robotic-Arm Tasks**|Unconfirmed|[2504.11247](http://arxiv.org/abs/2504.11247)|null|
+|**2025-04-17**|**CAP-Net: A Unified Network for 6D Pose and Size Estimation of Categorical Articulated Parts from a Single RGB-D Image**|Unconfirmed|[2504.11230](http://arxiv.org/abs/2504.11230)|null|
+|**2025-04-15**|**Superfast Configuration-Space Convex Set Computation on GPUs for Online Motion Planning**|Unconfirmed|[2504.10783](http://arxiv.org/abs/2504.10783)|**[link](https://github.com/wernerpe/csdecomp)**|
+|**2025-04-14**|**Improving In-Context Learning with Reasoning Distillation**|Unconfirmed|[2504.10647](http://arxiv.org/abs/2504.10647)|**[link](https://github.com/NafisSadeq/reasoning-distillation.git)**|
+|**2025-04-14**|**Flying Hand: End-Effector-Centric Framework for Versatile Aerial Manipulation Teleoperation and Policy Learning**|Unconfirmed|[2504.10334](http://arxiv.org/abs/2504.10334)|null|
+|**2025-04-14**|**Look-to-Touch: A Vision-Enhanced Proximity and Tactile Sensor for Distance and Geometry Perception in Robotic Manipulation**|Unconfirmed|[2504.10280](http://arxiv.org/abs/2504.10280)|null|
+|**2025-04-14**|**Prior Does Matter: Visual Navigation via Denoising Diffusion Bridge Models**|Unconfirmed|[2504.10041](http://arxiv.org/abs/2504.10041)|**[link](https://github.com/hren20/naivibridger)**|
+|**2025-04-14**|**Efficient Task-specific Conditional Diffusion Policies: Shortcut Model Acceleration and SO(3) Optimization**|Unconfirmed|[2504.09927](http://arxiv.org/abs/2504.09927)|null|
+|**2025-04-12**|**Compliant Explicit Reference Governor for Contact Friendly Robotic Manipulators**|Unconfirmed|[2504.09188](http://arxiv.org/abs/2504.09188)|null|
+|**2025-04-11**|**BiFlex: A Passive Bimodal Stiffness Flexible Wrist for Manipulation in Unstructured Environments**|Unconfirmed|[2504.08706](http://arxiv.org/abs/2504.08706)|null|
+|**2025-04-11**|**Diffusion Models for Robotic Manipulation: A Survey**|Unconfirmed|[2504.08438](http://arxiv.org/abs/2504.08438)|null|
+|**2025-04-10**|**Echo: An Open-Source, Low-Cost Teleoperation System with Force Feedback for Dataset Collection in Robot Learning**|Unconfirmed|[2504.07939](http://arxiv.org/abs/2504.07939)|null|
+|**2025-04-10**|**TOCALib: Optimal control library with interpolation for bimanual manipulation and obstacles avoidance**|Unconfirmed|[2504.07708](http://arxiv.org/abs/2504.07708)|null|
+|**2025-04-10**|**Novel Diffusion Models for Multimodal 3D Hand Trajectory Prediction**|Unconfirmed|[2504.07375](http://arxiv.org/abs/2504.07375)|**[link](https://github.com/irmvlab/mmtwin)**|
+|**2025-04-09**|**Adaptive Vision-Guided Robotic Arm Control for Precision Pruning in Dynamic Orchard Environments**|Unconfirmed|[2504.07309](http://arxiv.org/abs/2504.07309)|null|
+|**2025-04-09**|**AssistanceZero: Scalably Solving Assistance Games**|Unconfirmed|[2504.07091](http://arxiv.org/abs/2504.07091)|**[link](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)**|
+|**2025-04-09**|**Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation**|Unconfirmed|[2504.06961](http://arxiv.org/abs/2504.06961)|null|
 |**2025-04-09**|**Developing Modular Grasping and Manipulation Pipeline Infrastructure to Streamline Performance Benchmarking**|Unconfirmed|[2504.06819](http://arxiv.org/abs/2504.06819)|null|
 |**2025-04-09**|**Interactive Expressive Motion Generation Using Dynamic Movement Primitives**|Unconfirmed|[2504.06735](http://arxiv.org/abs/2504.06735)|null|
 |**2025-04-09**|**Overcoming Dynamic Environments: A Hybrid Approach to Motion Planning for Manipulators**|Unconfirmed|[2504.06596](http://arxiv.org/abs/2504.06596)|null|
@@ -60,32 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-02**|**RoboAct-CLIP: Video-Driven Pre-training of Atomic Action Understanding for Robotics**|Unconfirmed|[2504.02069](http://arxiv.org/abs/2504.02069)|null|
 |**2025-04-02**|**Slot-Level Robotic Placement via Visual Imitation from Single Human Video**|Unconfirmed|[2504.01959](http://arxiv.org/abs/2504.01959)|null|
 |**2025-04-02**|**Learning with Imperfect Models: When Multi-step Prediction Mitigates Compounding Error**|Unconfirmed|[2504.01766](http://arxiv.org/abs/2504.01766)|null|
-|**2025-04-02**|**TransforMerger: Transformer-based Voice-Gesture Fusion for Robust Human-Robot Communication**|Unconfirmed|[2504.01708](http://arxiv.org/abs/2504.01708)|null|
-|**2025-04-02**|**8-DoFs Cable Driven Parallel Robots for Bimanual Teleportation**|Unconfirmed|[2504.01554](http://arxiv.org/abs/2504.01554)|null|
-|**2025-04-02**|**Bi-LAT: Bilateral Control-Based Imitation Learning via Natural Language and Action Chunking with Transformers**|Unconfirmed|[2504.01301](http://arxiv.org/abs/2504.01301)|null|
-|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
-|**2025-04-01**|**Energy Weighted Learning Progress Guided Interleaved Multi-Task Learning**|Unconfirmed|[2504.00707](http://arxiv.org/abs/2504.00707)|null|
-|**2025-04-01**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
-|**2025-04-01**|**Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation**|Unconfirmed|[2504.00420](http://arxiv.org/abs/2504.00420)|null|
-|**2025-03-31**|**CBIL: Collective Behavior Imitation Learning for Fish from Real Videos**|Unconfirmed|[2504.00234](http://arxiv.org/abs/2504.00234)|null|
-|**2025-04-02**|**Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation**|Unconfirmed|[2503.24361](http://arxiv.org/abs/2503.24361)|**[link](https://co-training.github.io/)**|
-|**2025-04-02**|**AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World**|Unconfirmed|[2503.24278](http://arxiv.org/abs/2503.24278)|**[link](https://github.com/zhouzypaul/auto_eval)**|
-|**2025-03-31**|**HACTS: a Human-As-Copilot Teleoperation System for Robot Learning**|Unconfirmed|[2503.24070](http://arxiv.org/abs/2503.24070)|null|
-|**2025-03-31**|**Learning 3D-Gaussian Simulators from RGB Videos**|Unconfirmed|[2503.24009](http://arxiv.org/abs/2503.24009)|null|
-|**2025-03-31**|**ZeroMimic: Distilling Robotic Manipulation Skills from Web Videos**|Unconfirmed|[2503.23877](http://arxiv.org/abs/2503.23877)|**[link](https://github.com/everloom-129/rekep)**|
-|**2025-03-31**|**Disambiguate Gripper State in Grasp-Based Tasks: Pseudo-Tactile as Feedback Enables Pure Simulation Learning**|Unconfirmed|[2503.23835](http://arxiv.org/abs/2503.23835)|**[link](https://yifei-y.github.io/project-pages/Pseudo-Tactile-Feedback/)**|
-|**2025-03-30**|**Can Visuo-motor Policies Benefit from Random Exploration Data? A Case Study on Stacking**|Unconfirmed|[2503.23571](http://arxiv.org/abs/2503.23571)|null|
-|**2025-08-26**|**BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities**|Unconfirmed|[2503.05652](http://arxiv.org/abs/2503.05652)|**[link](https://behavior-robot-suite.github.io/)**|
-|**2024-12-17**|**TidyBot++: An Open-Source Holonomic Mobile Manipulator for Robot Learning**|Unconfirmed|[2412.10447](http://arxiv.org/abs/2412.10447)|**[link](https://tidybot2.github.io)**|
-|**2025-01-08**|**3D-ViTac: Learning Fine-Grained Manipulation with Visuo-Tactile Sensing**|Unconfirmed|[2410.24091](http://arxiv.org/abs/2410.24091)|null|
-|**2024-10-24**|**SPIRE: Synergistic Planning, Imitation, and Reinforcement Learning for Long-Horizon Manipulation**|Unconfirmed|[2410.18065](http://arxiv.org/abs/2410.18065)|null|
-|**2024-11-05**|**ManiWAV: Learning Robot Manipulation from In-the-Wild Audio-Visual Data**|Unconfirmed|[2406.19464](http://arxiv.org/abs/2406.19464)|**[link](https://maniwav.github.io/)**|
-|**2023-10-31**|**Learning Robot Manipulation from Cross-Morphology Demonstration**|Unconfirmed|[2304.03833](http://arxiv.org/abs/2304.03833)|null|
-|**2022-11-17**|**ToolFlowNet: Robotic Manipulation with Tools via Predicting Tool Flow from Point Clouds**|Unconfirmed|[2211.09006](http://arxiv.org/abs/2211.09006)|**[link](https://sites.google.com/view/point-cloud-policy/home)**|
 
 </div>
 
-<p class="page-summary">共 4412 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4434 篇 · 第 88 / 89 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1047 篇 · 第 19 / 21 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 19 / 22 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -26,6 +26,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">19</span>
 <a href="./page-20.html">20</a>
 <a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-20.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +34,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-14**|**MASH: Cooperative-Heterogeneous Multi-Agent Reinforcement Learning for Single Humanoid Robot Locomotion**|Unconfirmed|[2508.10423](http://arxiv.org/abs/2508.10423)|null|
+|**2025-08-13**|**GBC: Generalized Behavior-Cloning Framework for Whole-Body Humanoid Imitation**|Unconfirmed|[2508.09960](http://arxiv.org/abs/2508.09960)|null|
+|**2025-08-11**|**PCHands: PCA-based Hand Pose Synergy Representation on Manipulators with N-DoF**|Unconfirmed|[2508.07945](http://arxiv.org/abs/2508.07945)|null|
+|**2025-08-11**|**End-to-End Humanoid Robot Safe and Comfortable Locomotion Policy**|Unconfirmed|[2508.07611](http://arxiv.org/abs/2508.07611)|null|
+|**2025-08-09**|**Learning a Vision-Based Footstep Planner for Hierarchical Walking Control**|Unconfirmed|[2508.06779](http://arxiv.org/abs/2508.06779)|null|
+|**2025-08-07**|**Examining the legibility of humanoid robot arm movements in a pointing task**|Unconfirmed|[2508.05104](http://arxiv.org/abs/2508.05104)|null|
+|**2025-08-06**|**INTENTION: Inferring Tendencies of Humanoid Robot Motion Through Interactive Intuition and Grounded VLM**|Unconfirmed|[2508.04931](http://arxiv.org/abs/2508.04931)|**[link](https://robo-intention.github.io)**|
+|**2025-08-06**|**On the causality between affective impact and coordinated human-robot reactions**|Unconfirmed|[2508.04834](http://arxiv.org/abs/2508.04834)|null|
 |**2025-08-06**|**Binaural Sound Event Localization and Detection Neural Network based on HRTF Localization Cues for Humanoid Robots**|Unconfirmed|[2508.04333](http://arxiv.org/abs/2508.04333)|null|
 |**2025-08-08**|**Would you let a humanoid play storytelling with your child? A usability study on LLM-powered narrative Human-Robot Interaction**|Unconfirmed|[2508.02505](http://arxiv.org/abs/2508.02505)|null|
 |**2025-08-04**|**Towards Immersive Human-X Interaction: A Real-Time Framework for Physically Plausible Motion Synthesis**|Unconfirmed|[2508.02106](http://arxiv.org/abs/2508.02106)|null|
@@ -75,18 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-19**|**From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots**|Unconfirmed|[2506.12779](http://arxiv.org/abs/2506.12779)|null|
 |**2025-06-15**|**RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control**|Unconfirmed|[2506.12769](http://arxiv.org/abs/2506.12769)|null|
 |**2025-06-14**|**Explosive Output to Enhance Jumping Ability: A Variable Reduction Ratio Design Paradigm for Humanoid Robots Knee Joint**|Unconfirmed|[2506.12314](http://arxiv.org/abs/2506.12314)|null|
-|**2025-06-13**|**mimic-one: a Scalable Model Recipe for General Purpose Robot Dexterity**|Unconfirmed|[2506.11916](http://arxiv.org/abs/2506.11916)|null|
-|**2025-06-11**|**Exploring EEG Responses during Observation of Actions Performed by Human Actor and Humanoid Robot**|Unconfirmed|[2506.10170](http://arxiv.org/abs/2506.10170)|null|
-|**2025-06-11**|**Locomotion on Constrained Footholds via Layered Architectures and Model Predictive Control**|Unconfirmed|[2506.09979](http://arxiv.org/abs/2506.09979)|null|
-|**2025-06-11**|**Attention-Based Map Encoding for Learning Generalized Legged Locomotion**|Unconfirmed|[2506.09588](http://arxiv.org/abs/2506.09588)|null|
-|**2025-06-11**|**Bipedal Balance Control with Whole-body Musculoskeletal Standing and Falling Simulations**|Unconfirmed|[2506.09383](http://arxiv.org/abs/2506.09383)|null|
-|**2025-06-11**|**SkillBlender: Towards Versatile Humanoid Whole-Body Loco-Manipulation via Skill Blending**|Unconfirmed|[2506.09366](http://arxiv.org/abs/2506.09366)|**[link](https://github.com/Humanoid-SkillBlender/SkillBlender)**|
-|**2025-06-10**|**Fast Estimation of Globally Optimal Independent Contact Regions for Robust Grasping and Manipulation**|Unconfirmed|[2506.08856](http://arxiv.org/abs/2506.08856)|null|
-|**2025-06-12**|**MoRE: Mixture of Residual Experts for Humanoid Lifelike Gaits Learning on Complex Terrains**|Unconfirmed|[2506.08840](http://arxiv.org/abs/2506.08840)|null|
 
 </div>
 
-<p class="page-summary">共 1047 篇 · 第 19 / 21 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1055 篇 · 第 19 / 22 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -97,6 +98,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <span aria-current="page">19</span>
 <a href="./page-20.html">20</a>
 <a href="./page-21.html">21</a>
+<a href="./page-22.html">22</a>
 <a href="./page-20.html" rel="next">下一页</a>
 </nav>
 

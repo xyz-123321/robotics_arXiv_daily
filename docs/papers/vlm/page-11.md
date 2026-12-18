@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6576 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Reaching Is Not Finding: Map-Anchored Visual Prompting for the Last Mile of Aerial Vision-Language Navigation**|The Hong Kong University of Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.11510)</small>|[2611.11510](http://arxiv.org/abs/2611.11510)|null|
+|**2026-11-08**|**GenRM-Flow: Generators are Process-aware Reward Models in Flow Matching**|Zhejiang University<br>Joy Future Academy <small>[Source](https://arxiv.org/html/2611.11421)</small>|[2611.11421](http://arxiv.org/abs/2611.11421)|null|
+|**2026-11-08**|**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**|Hong Kong Baptist University<br>ByteDance Seed <small>[Source](https://arxiv.org/html/2611.11344)</small>|[2611.11344](http://arxiv.org/abs/2611.11344)|**[link](https://github.com/tmlr-group/Spatial-Harness)**|
+|**2026-11-08**|**MOSU2: Long-range Navigation System with Multi-modal Scene Understanding**|Unconfirmed|[2611.11148](http://arxiv.org/abs/2611.11148)|null|
+|**2026-11-06**|**Seeing What Matters: Benchmarking Task-Conditioned Actionable Spatial Belief for Manipulation**|Columbia University<br>Stanford University <small>[Source](https://arxiv.org/html/2611.09794)</small>|[2611.09794](http://arxiv.org/abs/2611.09794)|null|
+|**2026-11-06**|**Decoupled Mode Connectivity for Base-to-Novel Generalization in Vision-Language Models**|Institut Polytechnique de Paris<br>CNR-ISASI <small>[Source](https://arxiv.org/html/2611.09655)</small>|[2611.09655](http://arxiv.org/abs/2611.09655)|**[link](https://github.com/IemProg/DMC)**|
+|**2026-11-06**|**SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration**|Unconfirmed|[2611.09380](http://arxiv.org/abs/2611.09380)|null|
+|**2026-11-06**|**Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning**|The Hong Kong University of Science and Technology (Guangzhou)<br>CISPA Helmholtz Center for Information Security <small>[Source](https://arxiv.org/html/2611.09154)</small>|[2611.09154](http://arxiv.org/abs/2611.09154)|**[link](https://github.com/HongbinLin3589/DR-BOLT)**|
+|**2026-11-06**|**PathXAI: Evidence-guided structured pathology reporting by transferable tissue segmentation**|Intelligent Digital and Molecular Pathology Lab<br>Bioinformatics Institute <small>[Source](https://arxiv.org/html/2611.09117)</small>|[2611.09117](http://arxiv.org/abs/2611.09117)|null|
+|**2026-11-06**|**Training-Free Active Test-Time Adaptation for Vision-Language Models**|KAIST <small>[Source](https://arxiv.org/html/2611.09084)</small>|[2611.09084](http://arxiv.org/abs/2611.09084)|**[link](https://github.com/kaist-dmlab/ACTOR)**|
+|**2026-11-06**|**Did I See It or Think It? Probing Reality Monitoring in Vision-Language Models with Concept Injection**|University of Southern California <small>[Source](https://arxiv.org/html/2611.09014)</small>|[2611.09014](http://arxiv.org/abs/2611.09014)|null|
+|**2026-11-06**|**HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety**|University of Toronto <small>[Source](https://arxiv.org/html/2611.08914)</small>|[2611.08914](http://arxiv.org/abs/2611.08914)|null|
+|**2026-11-06**|**Segmenting Geometric Textures of 3D Meshes**|CSSE<br>Shenzhen University <small>[Source](https://arxiv.org/html/2611.08897)</small>|[2611.08897](http://arxiv.org/abs/2611.08897)|null|
+|**2026-11-05**|**On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need**|Unconfirmed|[2611.08800](http://arxiv.org/abs/2611.08800)|null|
+|**2026-11-05**|**AtariBench: Evaluating Spatiotemporal Reasoning of Vision-Language Models in Atari Gameplay**|University of California San Diego<br>Google <small>[Source](https://arxiv.org/html/2611.08755)</small>|[2611.08755](http://arxiv.org/abs/2611.08755)|null|
+|**2026-11-05**|**Turkish Multimodal Video Fact-Checking: A New Dataset and a Comparison of Zero-Shot Agentic and Fine-Tuned Systems**|Unconfirmed|[2611.08651](http://arxiv.org/abs/2611.08651)|null|
+|**2026-11-05**|**VoluCompose: Constructing Compact Volumetric Visual Representations for Medical Image Understanding**|Unconfirmed|[2611.08649](http://arxiv.org/abs/2611.08649)|**[link](https://github.com/yezanting/VoluCompose)**|
+|**2026-11-05**|**VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding**|Unconfirmed|[2611.08449](http://arxiv.org/abs/2611.08449)|null|
+|**2026-11-05**|**Edge-Assisted Crowdsensing for Explainable Cyclist Safety Perception**|Queen Mary University of London<br>Imperial College London <small>[Source](https://arxiv.org/html/2611.08441)</small>|[2611.08441](http://arxiv.org/abs/2611.08441)|null|
 |**2026-11-05**|**RM-VLM: From Natural-Language Task Descriptions to Vision-Grounded Reward Machines**|Unconfirmed|[2611.08308](http://arxiv.org/abs/2611.08308)|null|
 |**2026-11-05**|**Multimodal Hierarchical Mixture-of-Experts for 3D Medical Vision-Language Modeling**|Technical University of Munich<br>Munich Center for Machine Learning <small>[Source](https://arxiv.org/html/2611.08185)</small>|[2611.08185](http://arxiv.org/abs/2611.08185)|null|
 |**2026-11-05**|**ATHAAR: A Medieval Scientific Arabic Manuscript Dataset for Handwritten Text Recognition**|IRIT<br>Université de Toulouse <small>[Source](https://arxiv.org/html/2611.08091)</small>|[2611.08091](http://arxiv.org/abs/2611.08091)|null|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**CAPTOR: text-encoder-free grounding by counting caption co-occurrence over the visual words of a frozen encoder**|Tel Aviv University <small>[Source](https://arxiv.org/html/2611.05599)</small>|[2611.05599](http://arxiv.org/abs/2611.05599)|null|
 |**2026-11-03**|**Discarded or Unreachable? Diagnosing and Repairing Spatial Relation Failure in Vision--Language Similarity**|Huawei Technologies Canada <small>[Source](https://arxiv.org/html/2611.05565)</small>|[2611.05565](http://arxiv.org/abs/2611.05565)|**[link](https://github.com/mahdims/vl-spatial-moment)**|
 |**2026-11-03**|**How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning**|Rensselaer Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.05559)</small>|[2611.05559](http://arxiv.org/abs/2611.05559)|null|
-|**2026-11-03**|**Recasting Visual Language Models as EEG Foundation Models for Clinical Neurodiagnostics**|Binghamton University<br>State University of New York <small>[Source](https://arxiv.org/html/2611.05538)</small>|[2611.05538](http://arxiv.org/abs/2611.05538)|null|
-|**2026-11-03**|**GUILD: Guided Iterative Data Collection for Imitation Learning**|University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.05368)</small>|[2611.05368](http://arxiv.org/abs/2611.05368)|null|
-|**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Marco Pavone NVIDIA<br>Princeton University <small>[Source](https://arxiv.org/html/2611.05249)</small>|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
-|**2026-11-03**|**Asynchronous Robot Policies**|IN<br>Sofia University St. Kliment Ohridski <small>[Source](https://arxiv.org/html/2611.05155)</small>|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://arp.insait.ai)**|
-|**2026-11-03**|**WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation**|UC Berkeley<br>ETH Zurich <small>[Source](https://arxiv.org/html/2611.05129)</small>|[2611.05129](http://arxiv.org/abs/2611.05129)|null|
-|**2026-11-03**|**VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models**|Tsinghua University<br>The University of Sydney <small>[Source](https://arxiv.org/html/2611.05066)</small>|[2611.05066](http://arxiv.org/abs/2611.05066)|**[link](https://github.com/THU-BPM/Vigor)**|
-|**2026-11-03**|**Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture**|University of Delaware<br>Toyota Motor Corporation <small>[Source](https://arxiv.org/html/2611.04972)</small>|[2611.04972](http://arxiv.org/abs/2611.04972)|null|
-|**2026-11-03**|**Learning Where to Look: Observation Policy Optimization for Thinking with Images**|University of Science and Technology of China<br>Alibaba Group <small>[Source](https://arxiv.org/html/2611.04943)</small>|[2611.04943](http://arxiv.org/abs/2611.04943)|**[link](https://github.com/Yann0122/Observation-Policy-Optimization)**|
-|**2026-11-03**|**Heads That Write, Not Just Point: Image Retrieval Heads in Vision-Language Models**|Seoul National University<br>AI <small>[Source](https://arxiv.org/html/2611.04903)</small>|[2611.04903](http://arxiv.org/abs/2611.04903)|**[link](https://github.com/parkquasar/Image-Retrieval-Heads)**|
-|**2026-11-03**|**OCR in the Foundation Model Era: From Specialist Models to Unified Models**|Unconfirmed|[2611.04874](http://arxiv.org/abs/2611.04874)|**[link](https://github.com/zhihengli-casia/Awesome-OCR-in-the-Foundation-Model-Era)**|
-|**2026-11-03**|**The Pen is Mightier than the Pixel: Natural Textual Unlearnable Example for Large Vision Language Models**|Unconfirmed|[2611.04817](http://arxiv.org/abs/2611.04817)|null|
-|**2026-11-03**|**CLARA: A Cognitively-Driven Clarification Framework for Grounding Ambiguous Requests**|Robotics Institute<br>Athena Research Center <small>[Source](https://arxiv.org/html/2611.04708)</small>|[2611.04708](http://arxiv.org/abs/2611.04708)|null|
-|**2026-11-03**|**BtsPruner: Role-Aware Visual Token Pruning for Large Vision-Language Models**|Unconfirmed|[2611.04537](http://arxiv.org/abs/2611.04537)|null|
-|**2026-11-03**|**Bridging CLIP with DINO: Cross-Modal Information Maximization for Online Test-Time Adaptation**|Korea University<br>Ajou University <small>[Source](https://arxiv.org/html/2611.04489)</small>|[2611.04489](http://arxiv.org/abs/2611.04489)|**[link](https://github.com/B1ueC1oud/CDIM)**|
-|**2026-11-03**|**Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models**|United International University<br>BRAC University <small>[Source](https://arxiv.org/html/2611.04438)</small>|[2611.04438](http://arxiv.org/abs/2611.04438)|**[link](https://github.com/alvi-uiu/EGDR)**|
-|**2026-11-03**|**Sketchpad: certified exact arithmetic with a small vision-language model**|MIT Media Lab <small>[Source](https://arxiv.org/html/2611.04434)</small>|[2611.04434](http://arxiv.org/abs/2611.04434)|**[link](https://github.com/NeoVand/sketchpad)**|
-|**2026-11-03**|**GroundSeek-CXR: Retrospective Evaluation-Guided Active Observation Framework for Multi-Label Chest Radiography Diagnosis**|Unconfirmed|[2611.04286](http://arxiv.org/abs/2611.04286)|null|
-|**2026-11-03**|**AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds**|Tencent<br>Jilin University <small>[Source](https://arxiv.org/html/2611.04241)</small>|[2611.04241](http://arxiv.org/abs/2611.04241)|null|
-|**2026-11-03**|**Co-Occurrence Priors Override Visual Spatial Evidence: Understanding False Alarms in Vision-Language Models for Construction Struck-By Hazard Detection**|Unconfirmed|[2611.04112](http://arxiv.org/abs/2611.04112)|null|
 
 </div>
 
-<p class="page-summary">共 6576 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 11 / 132 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-17 11:16（北京时间）。
+最近成功抓取：2026-12-18 13:13（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6576 篇 · 第 21 / 132 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 21 / 132 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-24**|**ProCAP: Probabilistic Cross-Attentive Prompt Learning for Vision-Language Models**|Unconfirmed|[2609.30434](http://arxiv.org/abs/2609.30434)|null|
+|**2026-09-24**|**OmniFabric: Coherent UV Space Texture Synthesis for 3D Garment Reconstruction**|Unconfirmed|[2609.30234](http://arxiv.org/abs/2609.30234)|**[link](https://humansensinglab.github.io/OmniFabric/)**|
+|**2026-09-24**|**Jev-Mobile: Jev as an Executor for Mobile GUI Agents**|Unconfirmed|[2609.30186](http://arxiv.org/abs/2609.30186)|null|
+|**2026-09-24**|**Multimodal Thinking with Renderable Programs**|Unconfirmed|[2609.30130](http://arxiv.org/abs/2609.30130)|null|
+|**2026-09-24**|**GHOST-Q: Towards Studying Grounding Hallucinations Overlooked Under Same-score TradeOffs in Quantized VLMS**|Unconfirmed|[2609.29999](http://arxiv.org/abs/2609.29999)|null|
+|**2026-09-24**|**World Action Agent: Harnessing VLMs for Robot Manipulation via World Action Rehearsal**|Unconfirmed|[2609.29964](http://arxiv.org/abs/2609.29964)|null|
+|**2026-09-24**|**An Empirical Study of VLM Pipelines for Long-Document QA**|Unconfirmed|[2609.29933](http://arxiv.org/abs/2609.29933)|null|
+|**2026-09-24**|**Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation**|Unconfirmed|[2609.29389](http://arxiv.org/abs/2609.29389)|null|
+|**2026-09-24**|**Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs**|Unconfirmed|[2609.29382](http://arxiv.org/abs/2609.29382)|null|
+|**2026-09-24**|**Domain Recentering and Confidence-Weighted Prior Calibration for Vision-Language Models**|Unconfirmed|[2609.29358](http://arxiv.org/abs/2609.29358)|null|
+|**2026-09-24**|**Reasoning Instructions Can Break Answer Decoding in Vision--Language Models**|Unconfirmed|[2609.29278](http://arxiv.org/abs/2609.29278)|null|
+|**2026-09-24**|**HistoRAG: A Citation-Grounded Question Answering Assistant for Teaching with Scanned Local History and Heritage Archives**|Unconfirmed|[2609.29184](http://arxiv.org/abs/2609.29184)|null|
+|**2026-09-24**|**Through Human Eyes and Machine Eyes: Understanding View Mismatch in Video See-Through Extended Reality**|Unconfirmed|[2609.29173](http://arxiv.org/abs/2609.29173)|null|
+|**2026-09-24**|**Med-AR: Autoregressive Vision-Language Pretraining for Long-Tailed Chest X-Ray Classification and Uncertainty-Aware Evaluation**|Unconfirmed|[2609.29156](http://arxiv.org/abs/2609.29156)|null|
+|**2026-09-24**|**TraceGuard: Adaptive Multimodal Poison Filtering through Cross-Feature Rank Agreement**|Unconfirmed|[2609.29099](http://arxiv.org/abs/2609.29099)|null|
+|**2026-09-24**|**Seeing Is Not Measuring: Tool-Augmented Metric Spatial Reasoning for Vision-Language Models**|Unconfirmed|[2609.29073](http://arxiv.org/abs/2609.29073)|null|
+|**2026-09-24**|**Where Hallucinations Live: A Cross-Architecture Circuit in VQ-Tokenized Vision-Language Models**|Unconfirmed|[2609.29048](http://arxiv.org/abs/2609.29048)|**[link](https://shamanthak-hegde.github.io/where-hallucinations-live)**|
+|**2026-09-24**|**Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge**|Unconfirmed|[2609.29029](http://arxiv.org/abs/2609.29029)|null|
+|**2026-09-23**|**MEVL-STP: Multi-Encoder and Vision Language Model for Arbitrarily Shaped Scene Text Spotting**|Unconfirmed|[2609.28857](http://arxiv.org/abs/2609.28857)|**[link](https://github.com/doubleblind-afk/MEVL-STP)**|
 |**2026-09-23**|**Looks the Same, Answers Differently: Flip-Direction Steering for Robust Vision-Language Reasoning**|Unconfirmed|[2609.28851](http://arxiv.org/abs/2609.28851)|null|
 |**2026-09-23**|**CinematicVQA: Benchmarking Film-Grammar Reasoning in Large Vision-Language Models**|Unconfirmed|[2609.28813](http://arxiv.org/abs/2609.28813)|null|
 |**2026-09-23**|**TANDEM: Task and Motion Planning with As-Needed Demonstrations for Efficient Vision-Language-Action Model Fine-tuning**|Unconfirmed|[2609.28314](http://arxiv.org/abs/2609.28314)|**[link](https://prpl-group.com/tandem/.)**|
@@ -66,29 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**Capability-Aware Arbitration for Semantic Intent-Based Shared Control**|Unconfirmed|[2609.25369](http://arxiv.org/abs/2609.25369)|null|
 |**2026-09-21**|**MIGU: Multimodal Instruction Grounding under Uncertainty for Manipulation Planning**|Unconfirmed|[2609.24995](http://arxiv.org/abs/2609.24995)|null|
 |**2026-09-21**|**SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models**|Unconfirmed|[2609.24875](http://arxiv.org/abs/2609.24875)|**[link](https://github.com/Pushazf/SPHQuant)**|
-|**2026-09-21**|**INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing**|Unconfirmed|[2609.24813](http://arxiv.org/abs/2609.24813)|null|
-|**2026-09-21**|**PrismGPT: Proxy-Guided Learning for Region-Aware Photo Editing with Self-Synthesized Reasoning**|Unconfirmed|[2609.24768](http://arxiv.org/abs/2609.24768)|null|
-|**2026-09-21**|**What do VLM-Based Vision-Language Navigation Models Rely on: Interpreting and Steering Policy Behavior**|Unconfirmed|[2609.24576](http://arxiv.org/abs/2609.24576)|null|
-|**2026-09-21**|**HyperCLIP++: Fine-tuning CLIP forOpen-vocabulary Semantic Segmentation in Hyperbolic Space**|Unconfirmed|[2609.24564](http://arxiv.org/abs/2609.24564)|null|
-|**2026-09-21**|**ME-VLM:A Unified VLM for Embodied Cognition and Agent Coordination**|Unconfirmed|[2609.24526](http://arxiv.org/abs/2609.24526)|**[link](https://github.com/MachEmbodied/ME-VLM)**|
-|**2026-09-21**|**AgentSTAR: Agentic Shape Tracking and Reconstruction from Monocular Videos**|Unconfirmed|[2609.24487](http://arxiv.org/abs/2609.24487)|null|
-|**2026-09-21**|**VPRune: Efficient Training-free Pre-LLM Visual Token Pruning**|Unconfirmed|[2609.24485](http://arxiv.org/abs/2609.24485)|null|
-|**2026-09-21**|**VLM-in-Sandbox: Visual Workspaces for Agentic Visual Reasoning**|Unconfirmed|[2609.24362](http://arxiv.org/abs/2609.24362)|null|
-|**2026-09-21**|**Multitask Jet Analysis with Vision-Language Models: A Physics-Informed Four-Panel Representation**|Unconfirmed|[2609.24334](http://arxiv.org/abs/2609.24334)|null|
-|**2026-09-21**|**Hierarchical Prompt Learning for Hyperbolic Vision-Language Models**|Unconfirmed|[2609.24276](http://arxiv.org/abs/2609.24276)|null|
-|**2026-09-21**|**Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation Enforcement**|Unconfirmed|[2609.24243](http://arxiv.org/abs/2609.24243)|**[link](https://github.com/henrymao2004/TAME)**|
-|**2026-09-21**|**SKstars at SHROOM: Visions Agreement-Guided Ensembling of Zero-Shot and LoRA-Adapted Vision--Language Models**|Unconfirmed|[2609.24198](http://arxiv.org/abs/2609.24198)|**[link](https://github.com/aliathar1401/SK-Stars-shroom-visions-2026)**|
-|**2026-09-21**|**LegendBench: A Diagnostic Benchmark for Legend Understanding with Counterfactual Interventions**|Unconfirmed|[2609.24172](http://arxiv.org/abs/2609.24172)|null|
-|**2026-09-21**|**WidgetVA: A Widget-Centric Framework and Benchmark for Agentic Visual Analytics**|Unconfirmed|[2609.24094](http://arxiv.org/abs/2609.24094)|**[link](https://github.com/Hiverwin/widgetva)**|
-|**2026-09-21**|**DocMIDE: Learning Multi-Hop Implicit Derivation in Visually Rich Documents**|Unconfirmed|[2609.24092](http://arxiv.org/abs/2609.24092)|null|
-|**2026-09-21**|**A paired synthetic construction-site image dataset for robust computer vision under adverse conditions**|Unconfirmed|[2609.24075](http://arxiv.org/abs/2609.24075)|null|
-|**2026-09-21**|**All-in-One Multilingual Scene Text Recognition with Script-aware Mixture-of-Experts**|Unconfirmed|[2609.24058](http://arxiv.org/abs/2609.24058)|**[link](https://github.com/YesianRohn/ScriptMoE)**|
-|**2026-09-21**|**RoboTalk: Learning Multi-Robot Communication and Coordination from Multimodal Demonstrations**|Unconfirmed|[2609.23997](http://arxiv.org/abs/2609.23997)|null|
-|**2026-09-20**|**Topology-Informed Visual Prompting For Vision Language Action Policies**|Unconfirmed|[2609.23944](http://arxiv.org/abs/2609.23944)|null|
 
 </div>
 
-<p class="page-summary">共 6576 篇 · 第 21 / 132 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6595 篇 · 第 21 / 132 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
