@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -37,7 +37,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding**|Unconfirmed|[2612.13404](https://arxiv.org/abs/2612.13404)|**[link](https://pbench-team.github.io/PrototypeBench/)**|
 |**2026-12-08**|**ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models**|Beihang University<br>Peking University <small>[Source](https://arxiv.org/html/2612.13170)</small>|[2612.13170](https://arxiv.org/abs/2612.13170)|**[link](https://actrefiner.github.io/)**|
 |**2026-12-08**|**Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning**|LAAS-RIS<br>LAAS <small>[Source](https://arxiv.org/abs/2612.13060)</small>|[2612.13060](https://arxiv.org/abs/2612.13060)|null|
-|**2026-12-08**|**Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation**|Unconfirmed|[2612.13021](https://arxiv.org/abs/2612.13021)|null|
+|**2026-12-08**|**Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation**|Fudan University<br>University of Surrey <small>[Source](https://arxiv.org/html/2612.13021)</small>|[2612.13021](https://arxiv.org/abs/2612.13021)|null|
 |**2026-12-08**|**PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12919)</small>|[2612.12919](https://arxiv.org/abs/2612.12919)|null|
 |**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12606)</small>|[2612.12606](https://arxiv.org/abs/2612.12606)|null|
 |**2026-12-08**|**Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools**|Unconfirmed|[2612.12425](https://arxiv.org/abs/2612.12425)|null|

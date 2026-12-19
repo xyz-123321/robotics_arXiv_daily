@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -76,8 +76,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-15**|**TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion**|Unconfirmed|[2612.23745](https://arxiv.org/abs/2612.23745)|null|
 |**2026-12-15**|**Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control**|Unconfirmed|[2612.23741](https://arxiv.org/abs/2612.23741)|null|
 |**2026-12-15**|**R2DL: Feedforward Motion Compensation for Tendon-Driven Continuum Manipulators under Load Using RL-Guided Calibration**|Unconfirmed|[2612.23736](https://arxiv.org/abs/2612.23736)|null|
-|**2026-12-15**|**EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry**|Unconfirmed|[2612.23722](https://arxiv.org/abs/2612.23722)|**[link](https://envdex.github.io)**|
-|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Unconfirmed|[2612.23701](https://arxiv.org/abs/2612.23701)|null|
+|**2026-12-15**|**EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry**|Zhejiang University<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.23722)</small>|[2612.23722](https://arxiv.org/abs/2612.23722)|**[link](https://envdex.github.io)**|
+|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2612.23701)</small>|[2612.23701](https://arxiv.org/abs/2612.23701)|null|
 |**2026-12-15**|**CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation**|Unconfirmed|[2612.23656](https://arxiv.org/abs/2612.23656)|null|
 |**2026-12-15**|**See2Push: Distilling Privileged Policies into Point-Cloud Policies for Non-Prehensile Loco-Manipulation**|University of Minnesota <small>[Source](https://arxiv.org/html/2612.23528)</small>|[2612.23528](https://arxiv.org/abs/2612.23528)|**[link](https://rpm-lab-umn.github.io/see2push/)**|
 

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -35,25 +35,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-27**|**When Black-Box Robot Policies Fail: Online Sensor Diagnosis and Repair with a Transparent Surrogate**|Unconfirmed|[2610.36852](http://arxiv.org/abs/2610.36852)|null|
-|**2026-10-27**|**Evolving Agent Teams**|Unconfirmed|[2610.36848](http://arxiv.org/abs/2610.36848)|**[link](https://github.com/caoshiyi/EAT)**|
+|**2026-10-27**|**When Black-Box Robot Policies Fail: Online Sensor Diagnosis and Repair with a Transparent Surrogate**|Technical University of Munich<br>Siemens Mobility <small>[Source](https://arxiv.org/html/2610.36852)</small>|[2610.36852](http://arxiv.org/abs/2610.36852)|null|
+|**2026-10-27**|**Evolving Agent Teams**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.36848)</small>|[2610.36848](http://arxiv.org/abs/2610.36848)|**[link](https://github.com/caoshiyi/EAT)**|
 |**2026-10-27**|**TAPESTRY: A Single Backbone for Video Generation and Robot Control**|Unconfirmed|[2610.36823](http://arxiv.org/abs/2610.36823)|null|
-|**2026-10-27**|**On Shaky Ground: Characterising Non-Rigid Base Effects in Mobile Manipulation**|Unconfirmed|[2610.36725](http://arxiv.org/abs/2610.36725)|null|
-|**2026-10-27**|**TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation**|Unconfirmed|[2610.36694](http://arxiv.org/abs/2610.36694)|null|
+|**2026-10-27**|**On Shaky Ground: Characterising Non-Rigid Base Effects in Mobile Manipulation**|Australian Cobotics Centre<br>QUT Centre for Robotics <small>[Source](https://arxiv.org/html/2610.36725)</small>|[2610.36725](http://arxiv.org/abs/2610.36725)|null|
+|**2026-10-27**|**TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.36694)</small>|[2610.36694](http://arxiv.org/abs/2610.36694)|null|
 |**2026-10-27**|**RoboSTD: Zero-Shot Single-to-Dual Transfer via Sagittal Mirroring for Bimanual Learning**|Unconfirmed|[2610.36685](http://arxiv.org/abs/2610.36685)|null|
 |**2026-10-27**|**From Biological Curves to Soft Modular Robots: Learning-Based Inverse Design with Uncertainty-Guided Refinement**|Unconfirmed|[2610.36681](http://arxiv.org/abs/2610.36681)|null|
-|**2026-10-27**|**SWIM: Learning What Matters from Behaviors for JEPA World Models**|Unconfirmed|[2610.36662](http://arxiv.org/abs/2610.36662)|null|
-|**2026-10-27**|**Adapting Video Models for Robot Control via Motion-guided Asymmetric Prediction**|Unconfirmed|[2610.36624](http://arxiv.org/abs/2610.36624)|**[link](https://ismty0805.github.io/mogap/)**|
-|**2026-10-26**|**Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition**|Unconfirmed|[2610.35494](http://arxiv.org/abs/2610.35494)|null|
-|**2026-10-26**|**RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation**|Unconfirmed|[2610.35458](http://arxiv.org/abs/2610.35458)|null|
-|**2026-10-26**|**MMGNet: Multi-Modal 6-DoF Grasp Synthesis for Cluttered Scenes**|Unconfirmed|[2610.34893](http://arxiv.org/abs/2610.34893)|null|
+|**2026-10-27**|**SWIM: Learning What Matters from Behaviors for JEPA World Models**|Boston University<br>Unity Technologies <small>[Source](https://arxiv.org/html/2610.36662)</small>|[2610.36662](http://arxiv.org/abs/2610.36662)|null|
+|**2026-10-27**|**Adapting Video Models for Robot Control via Motion-guided Asymmetric Prediction**|KAIST<br>RLWRLD <small>[Source](https://arxiv.org/html/2610.36624)</small>|[2610.36624](http://arxiv.org/abs/2610.36624)|**[link](https://ismty0805.github.io/mogap/)**|
+|**2026-10-26**|**Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition**|Cardiff University <small>[Source](https://arxiv.org/html/2610.35494)</small>|[2610.35494](http://arxiv.org/abs/2610.35494)|null|
+|**2026-10-26**|**RoKON: Efficient and Adaptive Data-Enabled Predictive Control for Robotic Manipulation**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.35458)</small>|[2610.35458](http://arxiv.org/abs/2610.35458)|null|
+|**2026-10-26**|**MMGNet: Multi-Modal 6-DoF Grasp Synthesis for Cluttered Scenes**|The Chinese University of Hong Kong<br>Sino-German College of Intelligent Manufacturing <small>[Source](https://arxiv.org/html/2610.34893)</small>|[2610.34893](http://arxiv.org/abs/2610.34893)|null|
 |**2026-10-26**|**Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning**|Unconfirmed|[2610.34839](http://arxiv.org/abs/2610.34839)|**[link](https://objective-mismatch-hri.github.io/supplementary/)**|
 |**2026-10-26**|**RobotAgentBench: Towards Open-world Robot Autonomy**|Unconfirmed|[2610.34649](http://arxiv.org/abs/2610.34649)|**[link](https://aetherlabsai.github.io/RobotAgentBench/)**|
-|**2026-10-25**|**TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning**|Unconfirmed|[2610.34519](http://arxiv.org/abs/2610.34519)|null|
+|**2026-10-25**|**TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning**|Seoul National University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.34519)</small>|[2610.34519](http://arxiv.org/abs/2610.34519)|null|
 |**2026-10-25**|**Nonlinear Control of Aerial Manipulator**|Unconfirmed|[2610.34454](http://arxiv.org/abs/2610.34454)|null|
-|**2026-10-25**|**Scaling Dexterous Manipulation via Action Representation Pretraining**|Unconfirmed|[2610.34453](http://arxiv.org/abs/2610.34453)|**[link](https://arpg-project.github.io/)**|
-|**2026-10-25**|**AuRA: From Atoms to Bits through Autonomous Robot Interaction**|Unconfirmed|[2610.34452](http://arxiv.org/abs/2610.34452)|**[link](https://aura-robot.github.io/)**|
-|**2026-10-25**|**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**|Unconfirmed|[2610.34356](http://arxiv.org/abs/2610.34356)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-Latent)**|
+|**2026-10-25**|**Scaling Dexterous Manipulation via Action Representation Pretraining**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.34453)</small>|[2610.34453](http://arxiv.org/abs/2610.34453)|**[link](https://arpg-project.github.io/)**|
+|**2026-10-25**|**AuRA: From Atoms to Bits through Autonomous Robot Interaction**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.34452)</small>|[2610.34452](http://arxiv.org/abs/2610.34452)|**[link](https://aura-robot.github.io/)**|
+|**2026-10-25**|**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**|Hong Kong Embodied AI Lab<br>CUHK <small>[Source](https://arxiv.org/html/2610.34356)</small>|[2610.34356](http://arxiv.org/abs/2610.34356)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-Latent)**|
 |**2026-10-25**|**Variational Cognitive Memory Abstraction for Long-Horizon Vision-Language-Action Models**|Unconfirmed|[2610.34251](http://arxiv.org/abs/2610.34251)|null|
 |**2026-10-24**|**TurboWAM: Learning What Matters for Fast World Action Models**|Unconfirmed|[2610.33941](http://arxiv.org/abs/2610.33941)|**[link](https://turbowam.github.io/)**|
 |**2026-10-24**|**Late Breaking Results: Audio-Language-Action Models with Direct Speech Conditioning for Robotic Manipulation**|Unconfirmed|[2610.33866](http://arxiv.org/abs/2610.33866)|null|

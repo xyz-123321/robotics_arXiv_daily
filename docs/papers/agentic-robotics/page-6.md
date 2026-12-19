@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -51,7 +51,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-26**|**VideoCoS: When Do Executable World States Help Video Reasoning and Generation?**|UNC Chapel Hill <small>[Source](https://arxiv.org/html/2611.35375)</small>|[2611.35375](https://arxiv.org/abs/2611.35375)|**[link](https://videocos.github.io/)**|
 |**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Emory University<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.34778)</small>|[2611.34778](https://arxiv.org/abs/2611.34778)|null|
 |**2026-11-25**|**RoboEvo $^2$ : Recursive Robot Self-Improvement via Harness-Policy Co-Evolution**|The University of Hong Kong<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.34675)</small>|[2611.34675](https://arxiv.org/abs/2611.34675)|**[link](https://kaiknower.github.io/RoboEvo2/)**|
-|**2026-11-25**|**AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos**|Tencent<br>Robotics <small>[Source](https://arxiv.org/html/2611.34347)</small>|[2611.34347](https://arxiv.org/abs/2611.34347)|null|
+|**2026-11-25**|**AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos**|Tencent Robotics X Lab <small>[Source](https://arxiv.org/html/2611.34347)</small>|[2611.34347](https://arxiv.org/abs/2611.34347)|null|
 |**2026-11-25**|**SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation**|Nanyang Technological University<br>Microsoft Research <small>[Source](https://arxiv.org/html/2611.33915)</small>|[2611.33915](https://arxiv.org/abs/2611.33915)|null|
 |**2026-11-25**|**MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation**|Beihang University<br>XREAL <small>[Source](https://arxiv.org/html/2611.33819)</small>|[2611.33819](https://arxiv.org/abs/2611.33819)|null|
 |**2026-11-25**|**RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills**|Robotics<br>Xiamen University Malaysia <small>[Source](https://arxiv.org/html/2611.33739)</small>|[2611.33739](https://arxiv.org/abs/2611.33739)|null|

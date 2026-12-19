@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -47,7 +47,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Can Astra Solve RoboMME without Breaking the Bank?**|Stanford University <small>[Source](https://arxiv.org/html/2611.06184)</small>|[2611.06184](http://arxiv.org/abs/2611.06184)|**[link](https://bingaochen.github.io/Astra-on-RoboMME/)**|
 |**2026-11-04**|**LumiTac: Compact, High-Rate Six-Axis Optical Tactile Sensing for Human-Robot Interaction**|Unconfirmed|[2611.05936](http://arxiv.org/abs/2611.05936)|null|
 |**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|Unconfirmed|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
-|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2611.05738)</small>|[2611.05738](http://arxiv.org/abs/2611.05738)|null|
+|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2611.05738)</small>|[2611.05738](http://arxiv.org/abs/2611.05738)|null|
 |**2026-11-03**|**ELA: End-to-End Latent Action Policy Learning from Video Demonstrations**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.05571)</small>|[2611.05571](http://arxiv.org/abs/2611.05571)|null|
 |**2026-11-03**|**MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics**|Georgia Institute of Technology<br>Georgia Tech Research Institute <small>[Source](https://arxiv.org/html/2611.05567)</small>|[2611.05567](http://arxiv.org/abs/2611.05567)|**[link](https://pairlab.github.io/MESA)**|
 |**2026-11-03**|**GUILD: Guided Iterative Data Collection for Imitation Learning**|University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.05368)</small>|[2611.05368](http://arxiv.org/abs/2611.05368)|null|

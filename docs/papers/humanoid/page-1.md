@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -50,8 +50,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Mitsubishi Electric Corporation<br>Mitsubishi Electric Research Laboratories <small>[Source](https://arxiv.org/abs/2612.24612)</small>|[2612.24612](https://arxiv.org/abs/2612.24612)|null|
 |**2026-12-15**|**Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality**|IU International University of Applied Sciences <small>[Source](https://arxiv.org/html/2612.24210)</small>|[2612.24210](https://arxiv.org/abs/2612.24210)|null|
 |**2026-12-15**|**XRetarget: Cross-Robot Humanoid Motion Retargeting via Transfer of Link Orientations and Foot-Contact Timing**|National University of Defense Technology<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23821)</small>|[2612.23821](https://arxiv.org/abs/2612.23821)|null|
-|**2026-12-15**|**PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids**|Unconfirmed|[2612.23708](https://arxiv.org/abs/2612.23708)|null|
-|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Unconfirmed|[2612.23701](https://arxiv.org/abs/2612.23701)|null|
+|**2026-12-15**|**PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids**|University of Connecticut<br>University of California, Irvine <small>[Source](https://arxiv.org/html/2612.23708)</small>|[2612.23708](https://arxiv.org/abs/2612.23708)|null|
+|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2612.23701)</small>|[2612.23701](https://arxiv.org/abs/2612.23701)|null|
 |**2026-12-15**|**Super Visual Mimic: Learning Perceptive Humanoid Control in Hours**|Yale University<br>CT <small>[Source](https://arxiv.org/html/2612.23596)</small>|[2612.23596](https://arxiv.org/abs/2612.23596)|**[link](https://supervisualmimic.github.io/)**|
 |**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23185)</small>|[2612.23185](https://arxiv.org/abs/2612.23185)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Unconfirmed|[2612.22962](https://arxiv.org/abs/2612.22962)|null|

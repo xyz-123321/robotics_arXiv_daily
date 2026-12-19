@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -37,10 +37,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |:---|:---|:---|:---|:---|
 |**2026-12-02**|**Not Where You Think: Which Steps Matter to Robot Policies**|Tsinghua University<br>Chongqing University <small>[Source](https://arxiv.org/html/2612.03212)</small>|[2612.03212](https://arxiv.org/abs/2612.03212)|**[link](https://github.com/FlowerNeverFade/Not-Where-You-Think)**|
 |**2026-12-02**|**AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models**|Sehee KweonSeoul National University<br>Wooyul JungSeoul National University <small>[Source](https://arxiv.org/html/2612.03209)</small>|[2612.03209](https://arxiv.org/abs/2612.03209)|null|
-|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
 |**2026-12-01**|**Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.02685)</small>|[2612.02685](https://arxiv.org/abs/2612.02685)|null|
 |**2026-12-01**|**Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning**|Unconfirmed|[2612.02557](https://arxiv.org/abs/2612.02557)|null|
-|**2026-12-01**|**Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.02433)</small>|[2612.02433](https://arxiv.org/abs/2612.02433)|**[link](https://relate2act.github.io/)**|
+|**2026-12-01**|**Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2612.02433)</small>|[2612.02433](https://arxiv.org/abs/2612.02433)|**[link](https://relate2act.github.io/)**|
 |**2026-12-01**|**Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations**|Arizona State University <small>[Source](https://arxiv.org/html/2612.02385)</small>|[2612.02385](https://arxiv.org/abs/2612.02385)|null|
 |**2026-12-01**|**PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation**|The Chinese University of Hong Kong<br>Khalifa University <small>[Source](https://arxiv.org/html/2612.02329)</small>|[2612.02329](https://arxiv.org/abs/2612.02329)|null|
 |**2026-12-01**|**Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems**|Unconfirmed|[2612.02229](https://arxiv.org/abs/2612.02229)|null|

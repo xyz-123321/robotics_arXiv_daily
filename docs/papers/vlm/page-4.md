@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-02**|**MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation**|Tsinghua University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.03290)</small>|[2612.03290](https://arxiv.org/abs/2612.03290)|null|
 |**2026-12-02**|**Measuring Agentic Physical Reasoning**|UC Berkeley <small>[Source](https://arxiv.org/html/2612.03204)</small>|[2612.03204](https://arxiv.org/abs/2612.03204)|**[link](https://kyunnilee.github.io/blog/2026/apro/)**|
 |**2026-12-02**|**On-Policy Distillation for Compact VLM Planners in Physical Harnesses**|The Hong Kong University of Science and Technology (Guangzhou)<br>Zhejiang CreateLink Technology <small>[Source](https://arxiv.org/html/2612.03077)</small>|[2612.03077](https://arxiv.org/abs/2612.03077)|**[link](https://github.com/LilRodriguez/opd4phyAgent)**|
-|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
 |**2026-12-02**|**ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2612.02981)</small>|[2612.02981](https://arxiv.org/abs/2612.02981)|null|
 |**2026-12-02**|**PIVOT: Part-Wise Identification of Volume-Aware Density for Articulated Objects**|Unconfirmed|[2612.02921](https://arxiv.org/abs/2612.02921)|null|
 |**2026-12-01**|**Judging the Robot Arena: Cheap Video-Language Models versus Human A/B Votes**|Unconfirmed|[2612.02846](https://arxiv.org/abs/2612.02846)|null|

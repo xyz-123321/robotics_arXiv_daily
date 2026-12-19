@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -64,7 +64,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**A computational framework for understanding embodied plans**|Yale University<br>CT <small>[Source](https://arxiv.org/html/2611.13669)</small>|[2611.13669](http://arxiv.org/abs/2611.13669)|null|
 |**2026-11-10**|**Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.13596)</small>|[2611.13596](http://arxiv.org/abs/2611.13596)|**[link](https://github.com/xinyuw922-pixel/Towards-Reliable-VLM-Judge)**|
 |**2026-11-10**|**How Hyperbolic Are Hyperbolic Vision-Language Models?**|University of Amsterdam<br>WAIR <small>[Source](https://arxiv.org/html/2611.13384)</small>|[2611.13384](http://arxiv.org/abs/2611.13384)|**[link](https://github.com/fbyrman/hyperbolic-vlms)**|
-|**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|University of Maryland, College Park<br>University of Utah <small>[Source](https://arxiv.org/html/2611.13334)</small>|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
+|**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2611.13334)</small>|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
 |**2026-11-09**|**STAR: Semantic-Criticality Tiered Allocation of Radio Resources via Zero-Shot Learning**|Unconfirmed|[2611.13238](http://arxiv.org/abs/2611.13238)|null|
 |**2026-11-09**|**Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood**|Stanford University <small>[Source](https://arxiv.org/html/2611.13213)</small>|[2611.13213](http://arxiv.org/abs/2611.13213)|**[link](https://laubravo.github.io/nest_website/}{this)**|
 |**2026-11-09**|**Image Quality and the Reliability of Fabric-Density Measurement: Counting Threads from Smartphone Photos Through a Pick Glass**|Indian Institute of Technology Madras <small>[Source](https://arxiv.org/html/2611.13200)</small>|[2611.13200](http://arxiv.org/abs/2611.13200)|null|

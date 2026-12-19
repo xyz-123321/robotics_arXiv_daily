@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -65,26 +65,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning**|The University of Tokyo<br>RIKEN <small>[Source](https://arxiv.org/html/2610.39451)</small>|[2610.39451](http://arxiv.org/abs/2610.39451)|null|
 |**2026-10-29**|**ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning**|NVIDIA<br>The University of Texas at Austin <small>[Source](https://arxiv.org/html/2610.39429)</small>|[2610.39429](http://arxiv.org/abs/2610.39429)|**[link](https://schedulegen.github.io/)**|
 |**2026-10-29**|**UMI-Live for In-The-Wild Bimanual Robotics Data Collection**|Yale University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.39385)</small>|[2610.39385](http://arxiv.org/abs/2610.39385)|null|
-|**2026-10-29**|**EgoContact: Evaluating Physical Intelligence with Egocentric Video**|Unconfirmed|[2610.39167](http://arxiv.org/abs/2610.39167)|**[link](https://egocontact.github.io)**|
+|**2026-10-29**|**EgoContact: Evaluating Physical Intelligence with Egocentric Video**|University of Cambridge<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2610.39167)</small>|[2610.39167](http://arxiv.org/abs/2610.39167)|**[link](https://egocontact.github.io)**|
 |**2026-10-28**|**Robotic Data Inoculation**|Unconfirmed|[2610.39054](http://arxiv.org/abs/2610.39054)|null|
-|**2026-10-28**|**Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation**|Unconfirmed|[2610.38657](http://arxiv.org/abs/2610.38657)|null|
-|**2026-10-28**|**CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization**|Unconfirmed|[2610.38357](http://arxiv.org/abs/2610.38357)|null|
-|**2026-10-28**|**SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery**|Unconfirmed|[2610.38234](http://arxiv.org/abs/2610.38234)|null|
-|**2026-10-28**|**CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data**|Unconfirmed|[2610.38221](http://arxiv.org/abs/2610.38221)|**[link](https://github.com/jiuyixu25/CuraEval)**|
-|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|Unconfirmed|[2610.38199](http://arxiv.org/abs/2610.38199)|**[link](https://lair-research-nyu.github.io/Embodied-at-Sea/)**|
-|**2026-10-28**|**Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning**|Unconfirmed|[2610.38104](http://arxiv.org/abs/2610.38104)|null|
-|**2026-10-27**|**Self-Labeled Preference Transfer for Steerable Robot Manipulation**|Unconfirmed|[2610.38000](http://arxiv.org/abs/2610.38000)|null|
-|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|Unconfirmed|[2610.37666](http://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
-|**2026-10-27**|**EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance**|Unconfirmed|[2610.37582](http://arxiv.org/abs/2610.37582)|null|
-|**2026-10-27**|**Learning Visuomotor Quadrotor Flight Through Dynamic Narrow Gaps via Differentiable Simulation**|Unconfirmed|[2610.37557](http://arxiv.org/abs/2610.37557)|null|
-|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Unconfirmed|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
+|**2026-10-28**|**Explore Where It Matters: Targeted Exploration for Efficient Rover Adaptation**|University of Texas at Austin<br>California Institute of Technology <small>[Source](https://arxiv.org/html/2610.38657)</small>|[2610.38657](http://arxiv.org/abs/2610.38657)|null|
+|**2026-10-28**|**CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization**|Harbin Institute of Technology (Shenzhen) <small>[Source](https://arxiv.org/html/2610.38357)</small>|[2610.38357](http://arxiv.org/abs/2610.38357)|null|
+|**2026-10-28**|**SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery**|PhD<br>Weill Cornell Medical College <small>[Source](https://arxiv.org/html/2610.38234)</small>|[2610.38234](http://arxiv.org/abs/2610.38234)|null|
+|**2026-10-28**|**CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data**|University of Southern California<br>Northeastern University <small>[Source](https://arxiv.org/html/2610.38221)</small>|[2610.38221](http://arxiv.org/abs/2610.38221)|**[link](https://github.com/jiuyixu25/CuraEval)**|
+|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|New York University<br>L-Università ta&#x27; Malta <small>[Source](https://arxiv.org/html/2610.38199)</small>|[2610.38199](http://arxiv.org/abs/2610.38199)|**[link](https://lair-research-nyu.github.io/Embodied-at-Sea/)**|
+|**2026-10-28**|**Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning**|New York University<br>University of California San Diego <small>[Source](https://arxiv.org/html/2610.38104)</small>|[2610.38104](http://arxiv.org/abs/2610.38104)|null|
+|**2026-10-27**|**Self-Labeled Preference Transfer for Steerable Robot Manipulation**|University of Illinois Urbana-Champaign<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.38000)</small>|[2610.38000](http://arxiv.org/abs/2610.38000)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|NVIDIA<br>KAIST <small>[Source](https://arxiv.org/html/2610.37666)</small>|[2610.37666](http://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
+|**2026-10-27**|**EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance**|University of California San Diego<br>AI <small>[Source](https://arxiv.org/html/2610.37582)</small>|[2610.37582](http://arxiv.org/abs/2610.37582)|null|
+|**2026-10-27**|**Learning Visuomotor Quadrotor Flight Through Dynamic Narrow Gaps via Differentiable Simulation**|University of Zurich <small>[Source](https://arxiv.org/html/2610.37557)</small>|[2610.37557](http://arxiv.org/abs/2610.37557)|null|
+|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Université Laval<br>Mila – Quebec AI Institute <small>[Source](https://arxiv.org/html/2610.37533)</small>|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
 |**2026-10-27**|**Ego-CEVR: Learning Cross-Embodiment Visual Representations from Human Egocentric Videos**|Unconfirmed|[2610.37509](http://arxiv.org/abs/2610.37509)|null|
-|**2026-10-27**|**Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer**|Unconfirmed|[2610.37330](http://arxiv.org/abs/2610.37330)|null|
+|**2026-10-27**|**Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2610.37330)</small>|[2610.37330](http://arxiv.org/abs/2610.37330)|null|
 |**2026-10-27**|**From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and $π_{0.5}$ Scale on a Low-Cost Arm**|Unconfirmed|[2610.37170](http://arxiv.org/abs/2610.37170)|null|
 |**2026-10-27**|**GAWM: A Compact Latent World-Action Model for Multi-Task Robot Manipulation**|Unconfirmed|[2610.37091](http://arxiv.org/abs/2610.37091)|**[link](https://github.com/gaoxiang12/ga-wm)**|
 |**2026-10-27**|**State estimation for a hybrid rigid-continuum space manipulator system**|Unconfirmed|[2610.37043](http://arxiv.org/abs/2610.37043)|null|
 |**2026-10-27**|**Structure-Actuation Co-Design of All-Electric Heavy-Duty Robotic Manipulators**|Unconfirmed|[2610.36996](http://arxiv.org/abs/2610.36996)|null|
-|**2026-10-27**|**ActiveAlign: Aligning Egocentric Manipulation via Active Perception**|Unconfirmed|[2610.36859](http://arxiv.org/abs/2610.36859)|null|
+|**2026-10-27**|**ActiveAlign: Aligning Egocentric Manipulation via Active Perception**|NVIDIA<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.36859)</small>|[2610.36859](http://arxiv.org/abs/2610.36859)|null|
 
 </div>
 

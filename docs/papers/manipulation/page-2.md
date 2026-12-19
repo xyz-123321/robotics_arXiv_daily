@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -47,7 +47,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-14**|**TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning**|The University of Hong Kong<br>INFIFORCE <small>[Source](https://arxiv.org/html/2612.21340)</small>|[2612.21340](https://arxiv.org/abs/2612.21340)|**[link](https://github.com/Agentic-Intelligence-Lab/TATE)**|
 |**2026-12-14**|**Moisture-State-Dependent Manipulation of Textile Materials through Imitation Learning with Contact Heat-Flow Sensing**|Unconfirmed|[2612.21338](https://arxiv.org/abs/2612.21338)|null|
 |**2026-12-14**|**Mix and Match: Amplifying Human Demonstrations with Mixed-Embodiment Data**|UCLA<br>University of Southern California <small>[Source](https://arxiv.org/html/2612.21253)</small>|[2612.21253](https://arxiv.org/abs/2612.21253)|**[link](https://mixed-embodiment.github.io)**|
-|**2026-12-13**|**Task-State Energy Fields for Safe Reactive Control under Contact Constraints: Theory and Application to Bimanual Robotic Manipulation**|University of Maryland, College Park<br>MD <small>[Source](https://arxiv.org/html/2612.21149)</small>|[2612.21149](https://arxiv.org/abs/2612.21149)|null|
+|**2026-12-13**|**Task-State Energy Fields for Safe Reactive Control under Contact Constraints: Theory and Application to Bimanual Robotic Manipulation**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2612.21149)</small>|[2612.21149](https://arxiv.org/abs/2612.21149)|null|
 |**2026-12-13**|**StereoHOI: Metric 3D Hand-Object Interaction Recovery from Egocentric Stereo Videos**|ShanghaiTech University<br>Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2612.21135)</small>|[2612.21135](https://arxiv.org/abs/2612.21135)|**[link](https://eacsai.github.io/StereoHOI-page/)**|
 |**2026-12-13**|**Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes**|University of Science and Technology of China<br>Huawei Technologies Ltd <small>[Source](https://arxiv.org/html/2612.20880)</small>|[2612.20880](https://arxiv.org/abs/2612.20880)|**[link](https://github.com/Linzeyin/RoboClutter)**|
 |**2026-12-13**|**EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video**|Tsinghua University<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.20864)</small>|[2612.20864](https://arxiv.org/abs/2612.20864)|**[link](https://github.com/EgoHOIR/EgoHOIR)**|

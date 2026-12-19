@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -43,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Online Adaptation to Latent Physical Properties for Learning from Demonstration**|University of Tsukuba<br>CNRS <small>[Source](https://arxiv.org/html/2611.06118)</small>|[2611.06118](https://arxiv.org/abs/2611.06118)|null|
 |**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](https://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
 |**2026-11-04**|**Diversity-Aware Experience Replay via Statistical Leverage Scores**|are in the Instrumentation &amp; Controls Group at Los Alamos National Laboratory<br>is a PhD student at the University of New Mexico <small>[Source](https://arxiv.org/html/2611.05929)</small>|[2611.05929](https://arxiv.org/abs/2611.05929)|null|
-|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|University of Maryland, College Park <small>[Source](https://arxiv.org/html/2611.05738)</small>|[2611.05738](https://arxiv.org/abs/2611.05738)|null|
+|**2026-11-03**|**OdorSpaces: Visual-Olfactory Embodied Navigation in 3D Environments**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2611.05738)</small>|[2611.05738](https://arxiv.org/abs/2611.05738)|null|
 |**2026-11-03**|**Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning**|Karlsruhe Institute of Technology (KIT)<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.05667)</small>|[2611.05667](https://arxiv.org/abs/2611.05667)|null|
 |**2026-11-03**|**PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning**|New York University Abu Dhabi<br>New York University <small>[Source](https://arxiv.org/html/2611.05372)</small>|[2611.05372](https://arxiv.org/abs/2611.05372)|**[link](https://github.com/Tinaliu0123/PolicyIK)**|
 |**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|UC Berkeley<br>Physical Intelligence <small>[Source](https://arxiv.org/html/2611.05295)</small>|[2611.05295](https://arxiv.org/abs/2611.05295)|null|

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -64,7 +64,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Frankfurt Institute for Advanced Studies <small>[Source](https://arxiv.org/html/2611.11868)</small>|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
 |**2026-11-09**|**PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation**|University of Virginia<br>Virginia Tech <small>[Source](https://arxiv.org/html/2611.11798)</small>|[2611.11798](http://arxiv.org/abs/2611.11798)|null|
 |**2026-11-08**|**Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary**|Purdue University Fort Wayne <small>[Source](https://arxiv.org/html/2611.11674)</small>|[2611.11674](http://arxiv.org/abs/2611.11674)|null|
-|**2026-11-08**|**ForeAct: Geometry-Guided Action Learning from World Representations**|The Hong Kong University of Science and Technology (Guangzhou)<br>JD <small>[Source](https://arxiv.org/html/2611.11500)</small>|[2611.11500](http://arxiv.org/abs/2611.11500)|null|
+|**2026-11-08**|**ForeAct: Geometry-Guided Action Learning from World Representations**|The Hong Kong University of Science and Technology (Guangzhou)<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2611.11500)</small>|[2611.11500](http://arxiv.org/abs/2611.11500)|null|
 |**2026-11-08**|**HARP-Bench: Benchmarking Robot Manipulation Around Active Humans**|University of Massachusetts Amherst<br>University of Minnesota Twin Cities <small>[Source](https://arxiv.org/html/2611.11123)</small>|[2611.11123](http://arxiv.org/abs/2611.11123)|**[link](https://github.com/UMass-Embodied-AGI/harp)**|
 |**2026-11-08**|**Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution**|Center for Advanced Intelligence Project<br>RIKEN <small>[Source](https://arxiv.org/html/2611.11089)</small>|[2611.11089](http://arxiv.org/abs/2611.11089)|null|
 |**2026-11-08**|**SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables**|Stanford University <small>[Source](https://arxiv.org/html/2611.11087)</small>|[2611.11087](http://arxiv.org/abs/2611.11087)|null|

@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,29 +60,29 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**MRC-MMAgent: Reinforcement Learning for Multi-Role Collaboration in Multimodal Tool-Using Agents**|Unconfirmed|[2610.39324](http://arxiv.org/abs/2610.39324)|null|
 |**2026-10-29**|**What Does "Now" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click**|Unconfirmed|[2610.39282](http://arxiv.org/abs/2610.39282)|**[link](https://github.com/multimodal-ai-engineering/preflight-bench)**|
 |**2026-10-27**|**Perceiving and Predicting Dynamic Sports: Spatiotemporal Intelligence in Vision Models for Egocentric Tennis Video**|Unconfirmed|[2610.37619](http://arxiv.org/abs/2610.37619)|**[link](https://tennis-vision.csail.mit.edu/)**|
-|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Unconfirmed|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
+|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Université Laval<br>Mila – Quebec AI Institute <small>[Source](https://arxiv.org/html/2610.37533)</small>|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
 |**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|Unconfirmed|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
 |**2026-10-27**|**TimeLineXR: An Interactive Exploration of Time in Vision-Language Models**|Unconfirmed|[2610.37349](http://arxiv.org/abs/2610.37349)|**[link](https://github.com/sterngefeuert/timeline-xr)**|
 |**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|Unconfirmed|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
-|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|Unconfirmed|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
-|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|Unconfirmed|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
-|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|Unconfirmed|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
-|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|Unconfirmed|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
-|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|Unconfirmed|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
-|**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|Unconfirmed|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
-|**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|Unconfirmed|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
-|**2026-10-27**|**Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs**|Unconfirmed|[2610.36671](http://arxiv.org/abs/2610.36671)|null|
+|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|King Abdullah University of Science and Technology <small>[Source](https://arxiv.org/html/2610.37098)</small>|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
+|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|Wuhan University<br>of Technology <small>[Source](https://arxiv.org/html/2610.37093)</small>|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
+|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|Korea University<br>Amazon <small>[Source](https://arxiv.org/html/2610.37019)</small>|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
+|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|Li Auto Inc <small>[Source](https://arxiv.org/html/2610.36986)</small>|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
+|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|University of California, Los Angeles<br>Transtreams Technologies <small>[Source](https://arxiv.org/html/2610.36978)</small>|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
+|**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|HKUST<br>National University of Singapore <small>[Source](https://arxiv.org/html/2610.36925)</small>|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
+|**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|Shanghai Jiao Tong University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.36877)</small>|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
+|**2026-10-27**|**Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs**|KAIST<br>AITRICS <small>[Source](https://arxiv.org/html/2610.36671)</small>|[2610.36671](http://arxiv.org/abs/2610.36671)|null|
 |**2026-10-27**|**PRISM-BENCH: Diagnosing Grounded and Faithful Multimodal Reasoning Beyond Final-Answer Accuracy**|Unconfirmed|[2610.36554](http://arxiv.org/abs/2610.36554)|**[link](https://huggingface.co/datasets/vanshbhatia/PRISM-BENCH)**|
-|**2026-10-27**|**A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs**|Unconfirmed|[2610.36449](http://arxiv.org/abs/2610.36449)|null|
-|**2026-10-26**|**Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging**|Unconfirmed|[2610.36379](http://arxiv.org/abs/2610.36379)|null|
-|**2026-10-26**|**The Great Chat in the Sky: Aligning Exotic Astronomical Data to Language with AstroBridge**|Unconfirmed|[2610.36375](http://arxiv.org/abs/2610.36375)|null|
-|**2026-10-26**|**Learning to Read Braille: Benchmarking and Improving Braille Recognition Capabilities of VLMs**|Unconfirmed|[2610.36195](http://arxiv.org/abs/2610.36195)|**[link](https://github.com/kartik0806/BrailleBench)**|
-|**2026-10-26**|**E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling**|Unconfirmed|[2610.36011](http://arxiv.org/abs/2610.36011)|null|
-|**2026-10-27**|**Pretraining Knows What, Simulation Teaches How: Compositional Generalization in a Sim-Trained Robot Agent**|Unconfirmed|[2610.35817](http://arxiv.org/abs/2610.35817)|null|
+|**2026-10-27**|**A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs**|Google<br>DeepMind <small>[Source](https://arxiv.org/html/2610.36449)</small>|[2610.36449](http://arxiv.org/abs/2610.36449)|null|
+|**2026-10-26**|**Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging**|Southern Illinois University<br>IL <small>[Source](https://arxiv.org/html/2610.36379)</small>|[2610.36379](http://arxiv.org/abs/2610.36379)|null|
+|**2026-10-26**|**The Great Chat in the Sky: Aligning Exotic Astronomical Data to Language with AstroBridge**|UniverseTBD<br>University of Toronto <small>[Source](https://arxiv.org/html/2610.36375)</small>|[2610.36375](http://arxiv.org/abs/2610.36375)|null|
+|**2026-10-26**|**Learning to Read Braille: Benchmarking and Improving Braille Recognition Capabilities of VLMs**|Nilekani Centre at AI4Bharat<br>Indian Institute of Technology <small>[Source](https://arxiv.org/html/2610.36195)</small>|[2610.36195](http://arxiv.org/abs/2610.36195)|**[link](https://github.com/kartik0806/BrailleBench)**|
+|**2026-10-26**|**E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling**|X-Era AI Lab<br>AI <small>[Source](https://arxiv.org/html/2610.36011)</small>|[2610.36011](http://arxiv.org/abs/2610.36011)|null|
+|**2026-10-27**|**Pretraining Knows What, Simulation Teaches How: Compositional Generalization in a Sim-Trained Robot Agent**|AI <small>[Source](https://arxiv.org/html/2610.35817)</small>|[2610.35817](http://arxiv.org/abs/2610.35817)|null|
 |**2026-10-26**|**Explainable Multimodal AI Approach to Reduce Unnecessary Breast Biopsies**|Unconfirmed|[2610.35704](http://arxiv.org/abs/2610.35704)|null|
-|**2026-10-26**|**TrySee: Modular Perception-Enhanced VLM Grounding for Closed-Loop Robot Task Planning in Specialized Domains**|Unconfirmed|[2610.35687](http://arxiv.org/abs/2610.35687)|null|
+|**2026-10-26**|**TrySee: Modular Perception-Enhanced VLM Grounding for Closed-Loop Robot Task Planning in Specialized Domains**|FZI Research Center for Information Technology<br>Machine Intelligence and Robotics Lab (MaiRo) <small>[Source](https://arxiv.org/html/2610.35687)</small>|[2610.35687](http://arxiv.org/abs/2610.35687)|null|
 |**2026-10-26**|**ArchiveLens: A Generative Spatial Knowledge Framework for Semantic Reconstruction of Historical Maps**|Unconfirmed|[2610.35606](http://arxiv.org/abs/2610.35606)|null|
-|**2026-10-26**|**Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**|Unconfirmed|[2610.35542](http://arxiv.org/abs/2610.35542)|null|
+|**2026-10-26**|**Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**|The Hong Kong University of Science and Technology (Guangzhou)<br>University of Tsukuba <small>[Source](https://arxiv.org/html/2610.35542)</small>|[2610.35542](http://arxiv.org/abs/2610.35542)|null|
 |**2026-10-26**|**TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration**|Unconfirmed|[2610.35489](http://arxiv.org/abs/2610.35489)|**[link](https://github.com/yuanhui0325/TP-JSCC)**|
 |**2026-10-26**|**Shared Context, Separate Engines: Streaming Vision--Language Inference on Edge SoCs**|Unconfirmed|[2610.35309](http://arxiv.org/abs/2610.35309)|null|
 

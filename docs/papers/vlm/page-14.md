@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-18 13:13（北京时间）。
+最近成功抓取：2026-12-19 13:02（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -35,18 +35,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-26**|**Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks**|Unconfirmed|[2610.35244](http://arxiv.org/abs/2610.35244)|null|
+|**2026-10-26**|**Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks**|National Institute of Informatics<br>The Graduate University for Advanced Studies <small>[Source](https://arxiv.org/html/2610.35244)</small>|[2610.35244](http://arxiv.org/abs/2610.35244)|null|
 |**2026-10-26**|**Improving VLMs on Scientific Chart Analysis via Autonomous Evolution**|Unconfirmed|[2610.35077](http://arxiv.org/abs/2610.35077)|**[link](https://github.com/AbhinavDubey30/VLM-Autonomous-Evolution)**|
 |**2026-10-26**|**LOCUS: Locate Once, Check Until Settled. Draft-and-Verify Visual Grounding with a Box Head and Coordinate-Token Verification**|Unconfirmed|[2610.35053](http://arxiv.org/abs/2610.35053)|**[link](https://github.com/muhammad-talha-ad/LOCUS)**|
-|**2026-10-26**|**Reason or Recite: Complementary Specialists with an LLM Judge for Traffic Anomaly Reasoning**|Unconfirmed|[2610.34993](http://arxiv.org/abs/2610.34993)|null|
-|**2026-10-26**|**GUIFlow: Temporal Redundancy-Aware Incremental Inference for GUI Agents**|Unconfirmed|[2610.34959](http://arxiv.org/abs/2610.34959)|null|
+|**2026-10-26**|**Reason or Recite: Complementary Specialists with an LLM Judge for Traffic Anomaly Reasoning**|AI <small>[Source](https://arxiv.org/html/2610.34993)</small>|[2610.34993](http://arxiv.org/abs/2610.34993)|null|
+|**2026-10-26**|**GUIFlow: Temporal Redundancy-Aware Incremental Inference for GUI Agents**|Tsinghua University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2610.34959)</small>|[2610.34959](http://arxiv.org/abs/2610.34959)|null|
 |**2026-10-26**|**PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds**|Unconfirmed|[2610.34921](http://arxiv.org/abs/2610.34921)|null|
-|**2026-10-26**|**LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation**|Unconfirmed|[2610.34901](http://arxiv.org/abs/2610.34901)|**[link](https://github.com/pavodi-NM/le-gda)**|
+|**2026-10-26**|**LE-GDA: Layer Ensemble Gaussian Discriminant Analysis for Training-Free Few-Shot CLIP Adaptation**|Pescie Honore Kinkani Mampuya L&#x27;Or Wolo Sieka Temple University Japan Campus<br>Université de Kinshasa <small>[Source](https://arxiv.org/html/2610.34901)</small>|[2610.34901](http://arxiv.org/abs/2610.34901)|**[link](https://github.com/pavodi-NM/le-gda)**|
 |**2026-10-26**|**DecoyCount: Evaluating Visual-Reasoning Misalignment in Counting**|Unconfirmed|[2610.34855](http://arxiv.org/abs/2610.34855)|**[link](https://github.com/elorian-ai/DecoyCount)**|
-|**2026-10-26**|**Seeing Before Naming: Context-Grounded Learning of Novel Visual Concepts**|Unconfirmed|[2610.34846](http://arxiv.org/abs/2610.34846)|null|
-|**2026-10-26**|**Good Rankings, Poor Choices? Rethinking Language-Only Vision-Language Model Selection**|Unconfirmed|[2610.34685](http://arxiv.org/abs/2610.34685)|null|
-|**2026-10-26**|**Video World Models Need Predictable Latents**|Unconfirmed|[2610.34663](http://arxiv.org/abs/2610.34663)|**[link](https://github.com/mattia-scardecchia/predictable-latents)**|
-|**2026-10-26**|**StreamVibe: Proactive Video Agents for Evolving User Intent**|Unconfirmed|[2610.34662](http://arxiv.org/abs/2610.34662)|null|
+|**2026-10-26**|**Seeing Before Naming: Context-Grounded Learning of Novel Visual Concepts**|Texas A&amp;M University-Commerce <small>[Source](https://arxiv.org/html/2610.34846)</small>|[2610.34846](http://arxiv.org/abs/2610.34846)|null|
+|**2026-10-26**|**Good Rankings, Poor Choices? Rethinking Language-Only Vision-Language Model Selection**|Yonsei University <small>[Source](https://arxiv.org/html/2610.34685)</small>|[2610.34685](http://arxiv.org/abs/2610.34685)|null|
+|**2026-10-26**|**Video World Models Need Predictable Latents**|New York University <small>[Source](https://arxiv.org/html/2610.34663)</small>|[2610.34663](http://arxiv.org/abs/2610.34663)|**[link](https://github.com/mattia-scardecchia/predictable-latents)**|
+|**2026-10-26**|**StreamVibe: Proactive Video Agents for Evolving User Intent**|Google<br>University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2610.34662)</small>|[2610.34662](http://arxiv.org/abs/2610.34662)|null|
 |**2026-10-25**|**Audio-R1: Audio Reasoning through Reinforcement Learning on Self-Supervised Tasks**|Unconfirmed|[2610.34609](http://arxiv.org/abs/2610.34609)|null|
 |**2026-10-23**|**MiD-VLM: Detecting and Grounding Global Semantic Misinformation in Image-Caption Pairs**|Unconfirmed|[2610.32967](http://arxiv.org/abs/2610.32967)|null|
 |**2026-10-23**|**Beyond Discrete Tokens: Preserving Numerical Continuity in Medical Vision-Language Models**|Unconfirmed|[2610.32948](http://arxiv.org/abs/2610.32948)|null|
