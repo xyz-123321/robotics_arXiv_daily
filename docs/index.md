@@ -4,7 +4,7 @@ layout: default
 
 <link rel="stylesheet" href="./assets/pagination.css">
 
-## Updated on 2026.12.19
+## Updated on 2026.12.20
 > Usage instructions: [here](./README.html#usage)
 
 研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。
@@ -15,7 +15,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 各栏目每页 50 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。
 
-最近成功抓取：2026-12-19 13:02（北京时间）。
+最近成功抓取：2026-12-20 12:52（北京时间）。
 
 **Research topics**
 
@@ -588,7 +588,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-15**|**Super Visual Mimic: Learning Perceptive Humanoid Control in Hours**|Yale University<br>CT <small>[Source](https://arxiv.org/html/2612.23596)</small>|[2612.23596](https://arxiv.org/abs/2612.23596)|**[link](https://supervisualmimic.github.io/)**|
 |**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23185)</small>|[2612.23185](https://arxiv.org/abs/2612.23185)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Unconfirmed|[2612.22962](https://arxiv.org/abs/2612.22962)|null|
-|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Amazon FAR<br>AI <small>[Source](https://arxiv.org/html/2612.22832)</small>|[2612.22832](https://arxiv.org/abs/2612.22832)|**[link](https://matcha-humanoid.github.io/)**|
+|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Amazon FAR (Frontier AI &amp; Robotics) UIUC<br>UCSD <small>[Source](https://arxiv.org/html/2612.22832)</small>|[2612.22832](https://arxiv.org/abs/2612.22832)|**[link](https://matcha-humanoid.github.io/)**|
 |**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Khoury College of Computer Sciences<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.22772)</small>|[2612.22772](https://arxiv.org/abs/2612.22772)|**[link](https://neu-3dvi.github.io/DIRECT/)**|
 |**2026-12-14**|**LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution**|AGIBOT <small>[Source](https://arxiv.org/html/2612.22771)</small>|[2612.22771](https://arxiv.org/abs/2612.22771)|null|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|KAIST<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.22298)</small>|[2612.22298](https://arxiv.org/abs/2612.22298)|null|

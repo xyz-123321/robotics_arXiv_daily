@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-19 13:02（北京时间）。
+最近成功抓取：2026-12-20 12:52（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -72,7 +72,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-02**|**Exploiting Textual Semantics for Robust Cross-View Object Correspondence**|University of North Texas <small>[Source](https://arxiv.org/html/2611.02356)</small>|[2611.02356](http://arxiv.org/abs/2611.02356)|**[link](https://github.com/VAIL-Fan/TeSCo)**|
 |**2026-11-01**|**Lie Routing Vision Language Models for View-Robust 3D Understanding**|Westlake University<br>University of Amsterdam <small>[Source](https://arxiv.org/html/2611.02306)</small>|[2611.02306](http://arxiv.org/abs/2611.02306)|null|
 |**2026-11-01**|**SVD-Prune: Spectral Vision Token Pruning under Extreme Compression**|Université Paris-Saclay<br>IBISC <small>[Source](https://arxiv.org/html/2611.02284)</small>|[2611.02284](http://arxiv.org/abs/2611.02284)|**[link](https://github.com/anoncvlab/svdPrune)**|
-|**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|University of Naples Federico II <small>[Source](https://arxiv.org/html/2611.02096)</small>|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
+|**2026-11-01**|**EarthJev: Calibrated, Non-Generative Answers to Natural-Language Questions about Sentinel-2 Land Cover**|DIETI<br>University of Naples Federico II <small>[Source](https://arxiv.org/html/2611.02096)</small>|[2611.02096](http://arxiv.org/abs/2611.02096)|**[link](https://github.com/CosmoIknosLab/EarthJev)**|
 |**2026-11-01**|**Do Embodied VLMs Actually Use Their Scene-Graph Memory?**|AI<br>AI Institute <small>[Source](https://arxiv.org/html/2611.02056)</small>|[2611.02056](http://arxiv.org/abs/2611.02056)|null|
 |**2026-11-01**|**Learning to Look: A Foundation for Visual Understanding**|Aalto University<br>ELLIS Institute Finland <small>[Source](https://arxiv.org/html/2611.02053)</small>|[2611.02053](http://arxiv.org/abs/2611.02053)|null|
 |**2026-11-01**|**Reconstruction as Spatial Evaluation: Diagnosing Cross-View Spatial Intelligence in Large Vision-Language Models**|NLPR<br>MAIS <small>[Source](https://arxiv.org/html/2611.02026)</small>|[2611.02026](http://arxiv.org/abs/2611.02026)|null|
