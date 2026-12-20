@@ -46,7 +46,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-08**|**Operating Within the Operational Design Domain: Zero-Shot Perception with Vision-Language Models**|Unconfirmed|[2605.07649](http://arxiv.org/abs/2605.07649)|null|
 |**2026-05-08**|**LithoBench: Benchmarking Large Multimodal Models for Remote-Sensing Lithology Interpretation**|Unconfirmed|[2605.07640](http://arxiv.org/abs/2605.07640)|null|
 |**2026-05-08**|**PolarVLM: Bridging the Semantic-Physical Gap in Vision-Language Models**|Unconfirmed|[2605.07574](http://arxiv.org/abs/2605.07574)|null|
-|**2026-05-08**|**Beyond GSD-as-Token: Continuous Scale Conditioning for Remote Sensing VLMs**|Unconfirmed|[2605.07562](http://arxiv.org/abs/2605.07562)|null|
+|**2026-05-08**|**Beyond GSD-as-Token: Continuous Scale Conditioning for Remote Sensing VLMs**|Unconfirmed|[2605.07562](http://arxiv.org/abs/2605.07562)|**[link](https://github.com/deep-efficiency-ntu/ScaleEarth)**|
 |**2026-05-08**|**From Pixels to Prompts: Vision-Language Models**|Unconfirmed|[2605.07544](http://arxiv.org/abs/2605.07544)|null|
 |**2026-05-08**|**Hierarchical Dual-Subspace Decoupling for Continual Learning in Vision-Language Models**|Unconfirmed|[2605.07512](http://arxiv.org/abs/2605.07512)|null|
 |**2026-05-08**|**DIMoE-Adapters: Dynamic Expert Evolution for Continual Learning in Vision-Language Models**|Unconfirmed|[2605.07494](http://arxiv.org/abs/2605.07494)|null|

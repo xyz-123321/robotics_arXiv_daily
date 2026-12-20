@@ -61,7 +61,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See**|Unconfirmed|[2611.30209](https://arxiv.org/abs/2611.30209)|**[link](https://RoboAda.github.io/)**|
 |**2026-11-23**|**Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2611.30178)</small>|[2611.30178](https://arxiv.org/abs/2611.30178)|**[link](https://github.com/ForeverBlue816/LoopQ)**|
 |**2026-11-23**|**Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI**|Shanghai Jiao Tong University<br>ICT <small>[Source](https://arxiv.org/html/2611.30177)</small>|[2611.30177](http://arxiv.org/abs/2611.30177)|null|
-|**2026-11-23**|**RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models**|Unconfirmed|[2611.30145](https://arxiv.org/abs/2611.30145)|null|
+|**2026-11-23**|**RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models**|Unconfirmed|[2611.30145](https://arxiv.org/abs/2611.30145)|**[link](https://github.com/Ideny42/RMR-VLA)**|
 |**2026-11-23**|**RoboThink: Let the Agent Think, Let the Policy Act**|Unconfirmed|[2611.30111](https://arxiv.org/abs/2611.30111)|**[link](https://robo-think.github.io/)**|
 |**2026-11-23**|**MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack**|Unconfirmed|[2611.30083](https://arxiv.org/abs/2611.30083)|null|
 |**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.29873)</small>|[2611.29873](https://arxiv.org/abs/2611.29873)|null|

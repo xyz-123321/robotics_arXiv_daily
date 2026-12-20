@@ -82,7 +82,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation**|Unconfirmed|[2609.24411](http://arxiv.org/abs/2609.24411)|null|
 |**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|Unconfirmed|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
 |**2026-09-21**|**Zero-Knowledge Remote Adversarial Attack against Wi-Fi-based Human Activity Recognition for Privacy Protection**|Unconfirmed|[2609.24173](http://arxiv.org/abs/2609.24173)|null|
-|**2026-09-21**|**An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond**|Unconfirmed|[2609.24170](http://arxiv.org/abs/2609.24170)|null|
+|**2026-09-21**|**An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond**|Unconfirmed|[2609.24170](http://arxiv.org/abs/2609.24170)|**[link](https://github.com/RoboProbe/RoboProbe)**|
 |**2026-09-21**|**Object-Centric Conditioning for Visuomotor Flow Matching**|Unconfirmed|[2609.24155](http://arxiv.org/abs/2609.24155)|null|
 |**2026-09-21**|**ActiveArena: Benchmarking and Understanding Active Perception in Robotic Manipulation**|Unconfirmed|[2609.24124](http://arxiv.org/abs/2609.24124)|**[link](https://leeibo.github.io/ActiveArena)**|
 

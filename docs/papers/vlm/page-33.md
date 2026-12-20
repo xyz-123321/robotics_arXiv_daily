@@ -80,7 +80,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-05**|**DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models**|Unconfirmed|[2608.04496](http://arxiv.org/abs/2608.04496)|**[link](https://github.com/Zhong-Chenchen/DIVE.git)**|
 |**2026-08-05**|**Not All Redundant Tokens Are Alike: Analyzing Visual Token Pruning through Token Roles**|Unconfirmed|[2608.04483](http://arxiv.org/abs/2608.04483)|**[link](https://github.com/jaykim9870/Not_All_Redundant_Tokens_Are_Alike)**|
 |**2026-08-05**|**REZE: Recognition-Based Zero-Shot Extraction for Video Temporal Grounding**|Unconfirmed|[2608.04480](http://arxiv.org/abs/2608.04480)|null|
-|**2026-08-05**|**Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models**|Unconfirmed|[2608.04454](http://arxiv.org/abs/2608.04454)|null|
+|**2026-08-05**|**Beyond Global Routing Aggregation: Phase-Aware Expert Merging for MoE Vision-Language Models**|Unconfirmed|[2608.04454](http://arxiv.org/abs/2608.04454)|**[link](https://github.com/zhy617/RoleMerge)**|
 |**2026-08-05**|**ReGround: Restoring Visual Grounding in Multi-Step Reasoning through Self-Diagnosis and Visual Re-Examination**|Unconfirmed|[2608.04385](http://arxiv.org/abs/2608.04385)|**[link](https://github.com/sespoir/ReGround)**|
 |**2026-08-04**|**TriCLE: Tri-Modal Vision-Language Reasoning for Edge-Deployed Fine-Grained Clustering**|Unconfirmed|[2608.04175](http://arxiv.org/abs/2608.04175)|null|
 |**2026-08-04**|**RUTA: Principled Visual Token Allocation via Rate-Utility Optimization**|Unconfirmed|[2608.04132](http://arxiv.org/abs/2608.04132)|null|

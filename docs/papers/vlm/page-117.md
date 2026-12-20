@@ -78,7 +78,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-24**|**Scaffolding Dexterous Manipulation with Vision-Language Models**|Unconfirmed|[2506.19212](http://arxiv.org/abs/2506.19212)|null|
 |**2025-06-23**|**Reading Smiles: Proxy Bias in Foundation Models for Facial Emotion Recognition**|Unconfirmed|[2506.19079](http://arxiv.org/abs/2506.19079)|null|
 |**2025-06-23**|**HAWAII: Hierarchical Visual Knowledge Transfer for Efficient Vision-Language Models**|Unconfirmed|[2506.19072](http://arxiv.org/abs/2506.19072)|**[link](https://github.com/yimuwangcs/wise-hawaii)**|
-|**2025-06-23**|**GLIMPSE: Gradient-Layer Importance Mapping for Prompted Visual Saliency Explanation for Generative LVLMs**|Unconfirmed|[2506.18985](http://arxiv.org/abs/2506.18985)|null|
+|**2025-06-23**|**GLIMPSE: Gradient-Layer Importance Mapping for Prompted Visual Saliency Explanation for Generative LVLMs**|Unconfirmed|[2506.18985](http://arxiv.org/abs/2506.18985)|**[link](https://github.com/guanxi-shen/GLIMPSE)**|
 |**2025-06-23**|**VQ-Insight: Teaching VLMs for AI-Generated Video Quality Understanding via Progressive Visual Reinforcement Learning**|Unconfirmed|[2506.18564](http://arxiv.org/abs/2506.18564)|null|
 |**2025-06-23**|**Generalizing Vision-Language Models to Novel Domains: A Comprehensive Survey**|Unconfirmed|[2506.18504](http://arxiv.org/abs/2506.18504)|null|
 |**2025-06-23**|**InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2506.18385](http://arxiv.org/abs/2506.18385)|null|

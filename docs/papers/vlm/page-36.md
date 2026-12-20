@@ -41,7 +41,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-29**|**Hearsay: Vision-Language Medical Diagnoses Without an Image**|Unconfirmed|[2607.26886](http://arxiv.org/abs/2607.26886)|null|
 |**2026-07-29**|**Dual Inversion for Text-to-Image Diffusion Models: From Both Prompt and Noise Perspectives**|Unconfirmed|[2607.26735](http://arxiv.org/abs/2607.26735)|null|
 |**2026-07-29**|**Level, Sharpness, and Corpus: Why Zero-Shot OOD Detector Rankings Do Not Transfer**|Unconfirmed|[2607.26582](http://arxiv.org/abs/2607.26582)|null|
-|**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|Unconfirmed|[2607.26579](http://arxiv.org/abs/2607.26579)|null|
+|**2026-07-29**|**ContactFlow: A video action conditioning that transfers across embodiments**|Unconfirmed|[2607.26579](http://arxiv.org/abs/2607.26579)|**[link](https://github.com/rpl-bonn/contactflow)**|
 |**2026-07-29**|**Recover, Decode, Reguard: Guard-Agnostic Defense Amplification againstEncoded VLM Jailbreaks**|Unconfirmed|[2607.26574](http://arxiv.org/abs/2607.26574)|null|
 |**2026-07-29**|**Speech2Grasp: Data-Efficient Transfer of Text-Conditioned Grasp Detection to Speech in Humanoid Robots**|Unconfirmed|[2607.26567](http://arxiv.org/abs/2607.26567)|null|
 |**2026-07-29**|**MedARC: Training-Free Adaptive Redundancy Compression of Visual Tokens for 3D Medical Vision-Language Models**|Unconfirmed|[2607.26554](http://arxiv.org/abs/2607.26554)|null|
