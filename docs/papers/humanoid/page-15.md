@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 15 / 22 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 15 / 22 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-12**|**HAIC: Humanoid Agile Object Interaction Control via Dynamics-Aware World Model**|Unconfirmed|[2602.11758](http://arxiv.org/abs/2602.11758)|**[link](https://haic-humanoid.github.io/)**|
+|**2026-02-11**|**APEX: Learning Adaptive High-Platform Traversal for Humanoid Robots**|Unconfirmed|[2602.11143](http://arxiv.org/abs/2602.11143)|**[link](https://apex-humanoid.github.io/)**|
+|**2026-02-11**|**Towards Learning a Generalizable 3D Scene Representation from 2D Observations**|Unconfirmed|[2602.10943](http://arxiv.org/abs/2602.10943)|null|
+|**2026-02-10**|**Humanoid Factors: Design Principles for AI Humanoids in Human Worlds**|Unconfirmed|[2602.10069](http://arxiv.org/abs/2602.10069)|null|
+|**2026-02-10**|**TeleGate: Whole-Body Humanoid Teleoperation via Gated Expert Selection with Motion Prior**|Unconfirmed|[2602.09628](http://arxiv.org/abs/2602.09628)|**[link](https://anywitresearch.github.io/TeleGate/)**|
+|**2026-02-09**|**Learning Human-Like Badminton Skills for Humanoid Robots**|Unconfirmed|[2602.08370](http://arxiv.org/abs/2602.08370)|null|
+|**2026-02-14**|**VividFace: Real-Time and Realistic Facial Expression Shadowing for Humanoid Robots**|Unconfirmed|[2602.07506](http://arxiv.org/abs/2602.07506)|null|
+|**2026-02-07**|**TextOp: Real-time Interactive Text-Driven Humanoid Robot Motion Generation and Control**|Unconfirmed|[2602.07439](http://arxiv.org/abs/2602.07439)|**[link](https://text-op.github.io/)**|
+|**2026-02-07**|**Bridging Speech, Emotion, and Motion: a VLM-based Multimodal Edge-deployable Framework for Humanoid Robots**|Unconfirmed|[2602.07434](http://arxiv.org/abs/2602.07434)|null|
+|**2026-02-06**|**ECO: Energy-Constrained Optimization with Reinforcement Learning for Humanoid Walking**|Unconfirmed|[2602.06445](http://arxiv.org/abs/2602.06445)|null|
+|**2026-02-05**|**A Hybrid Autoencoder for Robust Heightmap Generation from Fused Lidar and Depth Data for Humanoid Robot Locomotion**|Unconfirmed|[2602.05855](http://arxiv.org/abs/2602.05855)|null|
 |**2026-02-05**|**Scalable and General Whole-Body Control for Cross-Humanoid Locomotion**|Unconfirmed|[2602.05791](http://arxiv.org/abs/2602.05791)|null|
 |**2026-02-05**|**TOLEBI: Learning Fault-Tolerant Bipedal Locomotion via Online Status Estimation and Fallibility Rewards**|Unconfirmed|[2602.05596](http://arxiv.org/abs/2602.05596)|null|
 |**2026-02-05**|**Learning Soccer Skills for Humanoid Robots: A Progressive Perception-Action Framework**|Unconfirmed|[2602.05310](http://arxiv.org/abs/2602.05310)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-06**|**Soft Responsive Materials Enhance Humanoid Safety**|Unconfirmed|[2601.02857](http://arxiv.org/abs/2601.02857)|null|
 |**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
 |**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|Unconfirmed|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
-|**2025-12-31**|**Antagonistic Bowden-Cable Actuation of a Lightweight Robotic Hand: Toward Dexterous Manipulation for Payload Constrained Humanoids**|Unconfirmed|[2512.24657](http://arxiv.org/abs/2512.24657)|null|
-|**2025-12-30**|**UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots**|Unconfirmed|[2512.24321](http://arxiv.org/abs/2512.24321)|**[link](https://jnnan.github.io/uniact/)**|
-|**2026-01-04**|**Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control**|Unconfirmed|[2512.23650](http://arxiv.org/abs/2512.23650)|null|
-|**2025-12-25**|**World-Coordinate Human Motion Retargeting via SAM 3D Body**|Unconfirmed|[2512.21573](http://arxiv.org/abs/2512.21573)|null|
-|**2025-12-24**|**Wireless Center of Pressure Feedback System for Humanoid Robot Balance Control using ESP32-C3**|Unconfirmed|[2512.21219](http://arxiv.org/abs/2512.21219)|null|
-|**2025-12-19**|**Semantic Co-Speech Gesture Synthesis and Real-Time Control for Humanoid Robots**|Unconfirmed|[2512.17183](http://arxiv.org/abs/2512.17183)|null|
-|**2025-12-18**|**PhysBrain: Human Egocentric Data as a Bridge from Vision Language Models to Physical Intelligence**|Unconfirmed|[2512.16793](http://arxiv.org/abs/2512.16793)|null|
-|**2025-12-16**|**CHIP: Adaptive Compliance for Humanoid Control through Hindsight Perturbation**|Unconfirmed|[2512.14689](http://arxiv.org/abs/2512.14689)|**[link](https://nvlabs.github.io/CHIP/)**|
-|**2025-12-15**|**Humanoid Robot Running Through Random Stepping Stones and Jumping Over Obstacles: Step Adaptation Using Spring-Mass Trajectories**|Unconfirmed|[2512.13304](http://arxiv.org/abs/2512.13304)|**[link](https://youtu.be/HlAg2nbNct4)**|
-|**2025-12-15**|**PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations**|Unconfirmed|[2512.13093](http://arxiv.org/abs/2512.13093)|null|
-|**2025-12-13**|**Sim2Real Reinforcement Learning for Soccer skills**|Unconfirmed|[2512.12437](http://arxiv.org/abs/2512.12437)|null|
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 15 / 22 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 15 / 22 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

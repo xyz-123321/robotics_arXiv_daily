@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2781 篇 · 第 28 / 56 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 28 / 56 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-14**|**AdvDex: Learning Dexterous Manipulation from Human Demonstrations via Joint-Aligned Actions and Adversarial Learning**|Unconfirmed|[2608.14028](http://arxiv.org/abs/2608.14028)|null|
+|**2026-08-14**|**BICPO-VLA: Behavior-Identified Continuation Preference Optimization for Smooth Asynchronous Vision-Language-Action Control**|Unconfirmed|[2608.13924](http://arxiv.org/abs/2608.13924)|null|
+|**2026-08-13**|**Decoding Task Progress from VLA Representations**|Unconfirmed|[2608.13474](http://arxiv.org/abs/2608.13474)|null|
+|**2026-08-13**|**UniTexture: Cross-Task Universal Adversarial Textures for Vision-Language-Action Models**|Unconfirmed|[2608.13453](http://arxiv.org/abs/2608.13453)|null|
+|**2026-08-13**|**Temporal GRPO: Beyond Trajectory-Level Credit in Vision-Language-Action Reinforcement Learning**|Unconfirmed|[2608.13026](http://arxiv.org/abs/2608.13026)|null|
+|**2026-08-13**|**ARIES-Mission2: A Zero-Shot Vision-Language-Action Framework for Fast Large-Scale Aerial Mission Generation**|Unconfirmed|[2608.12763](http://arxiv.org/abs/2608.12763)|null|
+|**2026-08-12**|**RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills**|Unconfirmed|[2608.12416](http://arxiv.org/abs/2608.12416)|null|
+|**2026-08-12**|**Policy-Induced Hand Priors in Humanoid Dual-Arm Manipulation: Diagnosing and Mitigating Initial-Pose Dependence**|Unconfirmed|[2608.11769](http://arxiv.org/abs/2608.11769)|null|
+|**2026-08-12**|**G0.5: One Autoregressive Stream for Robot Reasoning and Action**|Unconfirmed|[2608.11739](http://arxiv.org/abs/2608.11739)|null|
+|**2026-08-12**|**StellaVLA: In-Context Structured Demonstration for Generalizable Vision-Language-Action Models**|Unconfirmed|[2608.11671](http://arxiv.org/abs/2608.11671)|null|
+|**2026-08-11**|**Neural Introspection Gating for Adaptive KV-Cache Reuse in Vision-Language-Action Models**|Unconfirmed|[2608.10824](http://arxiv.org/abs/2608.10824)|**[link](https://zjw4321.github.io/neural-introspection-gating-page/)**|
+|**2026-08-11**|**Embodied Multimodal Grounding for Open-Vocabulary Mobile Manipulation via Semantic 3D Gaussian Splatting**|Unconfirmed|[2608.10756](http://arxiv.org/abs/2608.10756)|null|
+|**2026-08-11**|**Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models**|Unconfirmed|[2608.10484](http://arxiv.org/abs/2608.10484)|null|
+|**2026-08-11**|**Hidden in Plain Sight: Diffusion-Based Unrestricted Robotic Attacks on Vision-Language-Action Models**|Unconfirmed|[2608.10393](http://arxiv.org/abs/2608.10393)|null|
+|**2026-08-10**|**SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation**|Unconfirmed|[2608.09771](http://arxiv.org/abs/2608.09771)|**[link](https://kzz1031.github.io/slim-project-page/)**|
 |**2026-08-10**|**World Tokens: Enhancing Embodied Policies with Training-Time World Modeling**|Unconfirmed|[2608.09730](http://arxiv.org/abs/2608.09730)|null|
 |**2026-08-10**|**RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation**|Unconfirmed|[2608.09467](http://arxiv.org/abs/2608.09467)|null|
 |**2026-08-12**|**VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction**|Unconfirmed|[2608.09448](http://arxiv.org/abs/2608.09448)|null|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-05**|**PhyAI: Real-Time Physical AI at the Edge, Scalable Rollouts in the Cloud**|Unconfirmed|[2608.03682](http://arxiv.org/abs/2608.03682)|**[link](https://github.com/mingti-org/phyai)**|
 |**2026-08-04**|**Continue or Replan? Bernoulli-Continuation Policy Learning for Adaptive Horizon Execution**|Unconfirmed|[2608.03483](http://arxiv.org/abs/2608.03483)|**[link](https://fleetfootwork.github.io/BCP/)**|
 |**2026-08-04**|**Structure-Aware Robust Fine-Tuning: Defending Vision-Language-Action Robots Against Physical Attention Hijacking**|Unconfirmed|[2608.03231](http://arxiv.org/abs/2608.03231)|null|
-|**2026-08-04**|**DRIFT: Derailing Denoising Trajectories of Flow-Matching VLAs with Adversarial Patch Attack**|Unconfirmed|[2608.03207](http://arxiv.org/abs/2608.03207)|null|
-|**2026-08-04**|**How Should Vision-Language-Action Models Use Proprioceptive State?**|Unconfirmed|[2608.03052](http://arxiv.org/abs/2608.03052)|null|
-|**2026-08-03**|**ValueFormer: A Causal Transformer Value Function with Stage-Aware Labels for Semi-Autonomous Vision-Language-Action Policies**|Unconfirmed|[2608.02958](http://arxiv.org/abs/2608.02958)|**[link](https://bit.ly/4i4kWTL)**|
-|**2026-08-03**|**Ego2Robot: Scalable Robot Data Synthesis from Egocentric Human Data**|Unconfirmed|[2608.02580](http://arxiv.org/abs/2608.02580)|null|
-|**2026-08-03**|**Grounded Semantic Re-Binding for Robust Instruction Generalization in Vision-Language-Action Models**|Unconfirmed|[2608.02497](http://arxiv.org/abs/2608.02497)|null|
-|**2026-08-04**|**ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation**|Unconfirmed|[2608.02326](http://arxiv.org/abs/2608.02326)|**[link](https://muqy1818.github.io/chainvla-web/)**|
-|**2026-08-03**|**Learning Panorama-Aware VLA for Mobile Manipulation with Whole-Body Teleoperation**|Unconfirmed|[2608.02257](http://arxiv.org/abs/2608.02257)|null|
-|**2026-08-03**|**Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models**|Unconfirmed|[2608.02197](http://arxiv.org/abs/2608.02197)|null|
-|**2026-08-03**|**Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills**|Unconfirmed|[2608.01851](http://arxiv.org/abs/2608.01851)|null|
-|**2026-08-03**|**Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies**|Unconfirmed|[2608.01826](http://arxiv.org/abs/2608.01826)|null|
-|**2026-08-03**|**ReTouch: Empowering Contact-Rich Dexterous Manipulation with Online-Refined Tactile Prediction**|Unconfirmed|[2608.01824](http://arxiv.org/abs/2608.01824)|null|
-|**2026-08-03**|**Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models**|Unconfirmed|[2608.01573](http://arxiv.org/abs/2608.01573)|null|
-|**2026-08-02**|**Demystifying When and Why VLAs Fail in Contact-Rich Tasks and How to Fix Them**|Unconfirmed|[2608.01402](http://arxiv.org/abs/2608.01402)|null|
-|**2026-08-02**|**DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation**|Unconfirmed|[2608.01381](http://arxiv.org/abs/2608.01381)|null|
-|**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|Unconfirmed|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
 
 </div>
 
-<p class="page-summary">共 2781 篇 · 第 28 / 56 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 28 / 56 页 · 显示 1351–1400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-27.html" rel="prev">上一页</a>

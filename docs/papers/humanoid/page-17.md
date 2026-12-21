@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 17 / 22 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 17 / 22 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-13**|**DecARt Leg: Design and Evaluation of a Novel Humanoid Robot Leg with Decoupled Actuation for Agile Locomotion**|Unconfirmed|[2511.10021](http://arxiv.org/abs/2511.10021)|null|
+|**2025-11-12**|**SPIDER: Scalable Physics-Informed Dexterous Retargeting**|Unconfirmed|[2511.09484](http://arxiv.org/abs/2511.09484)|**[link](https://jc-bao.github.io/spider-project/)**|
+|**2025-11-12**|**Unveiling the Impact of Data and Model Scaling on High-Level Control for Humanoid Robots**|Unconfirmed|[2511.09241](http://arxiv.org/abs/2511.09241)|null|
+|**2025-11-12**|**RGMP: Recurrent Geometric-prior Multimodal Policy for Generalizable Humanoid Robot Manipulation**|Unconfirmed|[2511.09141](http://arxiv.org/abs/2511.09141)|null|
+|**2025-11-10**|**Unified Humanoid Fall-Safety Policy from a Few Demonstrations**|Unconfirmed|[2511.07407](http://arxiv.org/abs/2511.07407)|null|
+|**2025-11-10**|**Human-Level Actuation for Humanoids**|Unconfirmed|[2511.06796](http://arxiv.org/abs/2511.06796)|null|
+|**2025-11-11**|**Towards Adaptive Humanoid Control via Multi-Behavior Distillation and Reinforced Fine-Tuning**|Unconfirmed|[2511.06371](http://arxiv.org/abs/2511.06371)|null|
+|**2025-11-08**|**Towards Human-AI-Robot Collaboration and AI-Agent based Digital Twins for Parkinson's Disease Management: Review and Outlook**|Unconfirmed|[2511.06036](http://arxiv.org/abs/2511.06036)|null|
+|**2025-11-06**|**ScheduleStream: Temporal Planning with Samplers for GPU-Accelerated Multi-Arm Task and Motion Planning & Scheduling**|Unconfirmed|[2511.04758](http://arxiv.org/abs/2511.04758)|**[link](https://schedulestream.github.io)**|
+|**2025-11-06**|**GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction**|Unconfirmed|[2511.04679](http://arxiv.org/abs/2511.04679)|**[link](https://gentle-humanoid.axell.top)**|
+|**2025-11-06**|**BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning**|Unconfirmed|[2511.04131](http://arxiv.org/abs/2511.04131)|null|
 |**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
 |**2025-11-05**|**OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera**|Unconfirmed|[2511.03571](http://arxiv.org/abs/2511.03571)|**[link](https://github.com/MasterHow/OneOcc)**|
 |**2025-11-04**|**TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System**|Unconfirmed|[2511.02832](http://arxiv.org/abs/2511.02832)|**[link](https://yanjieze.com/TWIST2)**|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-05**|**Stability-Aware Retargeting for Humanoid Multi-Contact Teleoperation**|Unconfirmed|[2510.04353](http://arxiv.org/abs/2510.04353)|null|
 |**2025-10-03**|**LapSurgie: Humanoid Robots Performing Surgery via Teleoperated Handheld Laparoscopy**|Unconfirmed|[2510.03529](http://arxiv.org/abs/2510.03529)|null|
 |**2025-10-03**|**Embracing Evolution: A Call for Body-Control Co-Design in Embodied Humanoid Robot**|Unconfirmed|[2510.03081](http://arxiv.org/abs/2510.03081)|null|
-|**2025-10-03**|**HumanoidExo: Scalable Whole-Body Humanoid Manipulation via Wearable Exoskeleton**|Unconfirmed|[2510.03022](http://arxiv.org/abs/2510.03022)|null|
-|**2025-10-02**|**Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking**|Unconfirmed|[2510.02252](http://arxiv.org/abs/2510.02252)|**[link](https://github.com/YanjieZe/GMR)**|
-|**2025-10-02**|**Stand Up, NAO! Increasing the Reliability of Stand-Up Motions Through Error Compensation in Position Control**|Unconfirmed|[2510.02129](http://arxiv.org/abs/2510.02129)|null|
-|**2025-10-02**|**Like Playing a Video Game: Spatial-Temporal Optimization of Foot Trajectories for Controlled Football Kicking in Bipedal Robots**|Unconfirmed|[2510.01843](http://arxiv.org/abs/2510.01843)|null|
-|**2025-09-30**|**Learning Human Reaching Optimality Principles from Minimal Observation Inverse Reinforcement Learning**|Unconfirmed|[2510.00329](http://arxiv.org/abs/2510.00329)|null|
-|**2025-10-08**|**OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction**|Unconfirmed|[2509.26633](http://arxiv.org/abs/2509.26633)|**[link](https://omniretarget.github.io)**|
-|**2025-09-30**|**ISyHand: A Dexterous Multi-finger Robot Hand with an Articulated Palm**|Unconfirmed|[2509.26236](http://arxiv.org/abs/2509.26236)|null|
-|**2025-09-30**|**Evolutionary Continuous Adaptive RL-Powered Co-Design for Humanoid Chin-Up Performance**|Unconfirmed|[2509.26082](http://arxiv.org/abs/2509.26082)|null|
-|**2025-10-06**|**CoTaP: Compliant Task Pipeline and Reinforcement Learning of Its Controller with Compliance Modulation**|Unconfirmed|[2509.25443](http://arxiv.org/abs/2509.25443)|null|
-|**2025-09-29**|**Stabilizing Humanoid Robot Trajectory Generation via Physics-Informed Learning and Control-Informed Steering**|Unconfirmed|[2509.24697](http://arxiv.org/abs/2509.24697)|null|
-|**2025-09-29**|**Game Theory to Study Cooperation in Human-Robot Mixed Groups: Exploring the Potential of the Public Good Game**|Unconfirmed|[2509.24530](http://arxiv.org/abs/2509.24530)|null|
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 17 / 22 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 17 / 22 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

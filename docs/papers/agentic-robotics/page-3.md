@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 433 篇 · 第 3 / 9 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 448 篇 · 第 3 / 9 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-10**|**Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors**|Unconfirmed|[2612.16873](https://arxiv.org/abs/2612.16873)|null|
+|**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|HKUST (Guangzhou)<br>BrainCo <small>[Source](https://arxiv.org/html/2612.16866)</small>|[2612.16866](https://arxiv.org/abs/2612.16866)|**[link](https://reveal-inhand.github.io/)**|
+|**2026-12-10**|**CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires**|Unconfirmed|[2612.16773](https://arxiv.org/abs/2612.16773)|null|
+|**2026-12-10**|**Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance**|Seoul National University <small>[Source](https://arxiv.org/html/2612.16660)</small>|[2612.16660](https://arxiv.org/abs/2612.16660)|null|
+|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16356)</small>|[2612.16356](https://arxiv.org/abs/2612.16356)|null|
+|**2026-12-10**|**Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents**|Unconfirmed|[2612.16165](https://arxiv.org/abs/2612.16165)|null|
+|**2026-12-09**|**RobotArena $\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring**|Unconfirmed|[2612.15479](https://arxiv.org/abs/2612.15479)|**[link](https://robotarena360.github.io/)**|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
+|**2026-12-09**|**Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work**|Alibaba Token Foundry<br>Tencent <small>[Source](https://arxiv.org/html/2612.15352)</small>|[2612.15352](https://arxiv.org/abs/2612.15352)|null|
+|**2026-12-09**|**WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction**|Unconfirmed|[2612.15307](https://arxiv.org/abs/2612.15307)|null|
+|**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
+|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Technical University of Munich<br>University of Virginia <small>[Source](https://arxiv.org/html/2612.15179)</small>|[2612.15179](https://arxiv.org/abs/2612.15179)|**[link](https://agentreconarena.github.io/)**|
+|**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.15093)</small>|[2612.15093](https://arxiv.org/abs/2612.15093)|**[link](https://robolive-latent2target.github.io)**|
+|**2026-12-09**|**SpecRUA: Speculative Robot-Use Agents**|Nanjing University<br>University of California San Diego <small>[Source](https://arxiv.org/html/2612.14929)</small>|[2612.14929](https://arxiv.org/abs/2612.14929)|null|
+|**2026-12-09**|**Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners**|NTU<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.14682)</small>|[2612.14682](https://arxiv.org/abs/2612.14682)|null|
 |**2026-12-09**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Northwestern Polytechnical University <small>[Source](https://arxiv.org/html/2612.14607)</small>|[2612.14607](https://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
 |**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Unconfirmed|[2612.14378](https://arxiv.org/abs/2612.14378)|**[link](https://jingliangli.com/DaP/)**|
 |**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Unconfirmed|[2612.14377](https://arxiv.org/abs/2612.14377)|**[link](https://github.com/kaname-madoka18/MobileRUA)**|
@@ -68,25 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Southeast University <small>[Source](https://arxiv.org/html/2612.10228)</small>|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
 |**2026-12-06**|**RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench**|Tsinghua University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.09980)</small>|[2612.09980](https://arxiv.org/abs/2612.09980)|**[link](https://cscg.fit/roboshadow/)**|
 |**2026-12-06**|**CityLoop: Sandbox for Tool-Grounded Urban Navigation**|National University of Singapore<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.09755)</small>|[2612.09755](https://arxiv.org/abs/2612.09755)|**[link](https://github.com/lalayang123456-ctrl/cityloop)**|
-|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Sichuan University <small>[Source](https://arxiv.org/html/2612.09664)</small>|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://chongyang-99.github.io/SparseToBody/)**|
-|**2026-12-06**|**TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models**|Unconfirmed|[2612.09653](https://arxiv.org/abs/2612.09653)|null|
-|**2026-12-06**|**AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition**|Northwestern Polytechnical University<br>Huawei Technologies Ltd <small>[Source](https://arxiv.org/html/2612.09613)</small>|[2612.09613](https://arxiv.org/abs/2612.09613)|null|
-|**2026-12-05**|**&quot;The Robot Was Listening to Me&quot;: Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration**|Georgia Institute of Technology<br>Electronics and Telecommunications Research Institute <small>[Source](https://arxiv.org/html/2612.09151)</small>|[2612.09151](https://arxiv.org/abs/2612.09151)|null|
-|**2026-12-05**|**LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation**|Nanjing University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.08956)</small>|[2612.08956](https://arxiv.org/abs/2612.08956)|null|
-|**2026-12-05**|**DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?**|gSogang University<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2612.08887)</small>|[2612.08887](https://arxiv.org/abs/2612.08887)|**[link](https://demoshift.github.io/)**|
-|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Unconfirmed|[2612.08790](https://arxiv.org/abs/2612.08790)|null|
-|**2026-12-05**|**SteeringRSI: Self-Improving Steering for Persistent Deployment of Generalist Robot Policies**|The Chinese University of Hong Kong<br>South China University <small>[Source](https://arxiv.org/html/2612.08756)</small>|[2612.08756](https://arxiv.org/abs/2612.08756)|**[link](https://rip4kobe.github.io/SteeringRSI/)**|
-|**2026-12-05**|**Harness4D: Closed-Loop 4D Perception, Physical Verification, and Interaction-Specific Refinement for Agentic Monocular Real2Sim**|Unconfirmed|[2612.08678](https://arxiv.org/abs/2612.08678)|null|
-|**2026-12-05**|**Mixed-Initiative Hierarchical Robot Control with Procedural Memory**|University of Michigan<br>Toyota <small>[Source](https://arxiv.org/html/2612.08595)</small>|[2612.08595](https://arxiv.org/abs/2612.08595)|null|
-|**2026-12-04**|**An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation**|Autodesk Research <small>[Source](https://arxiv.org/html/2612.08405)</small>|[2612.08405](https://arxiv.org/abs/2612.08405)|null|
-|**2026-12-04**|**What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents**|The University of Manchester<br>University College London <small>[Source](https://arxiv.org/html/2612.08379)</small>|[2612.08379](https://arxiv.org/abs/2612.08379)|null|
-|**2026-12-04**|**Action-Efficient Planning with Memory-Augmented Latent World Models**|New York University <small>[Source](https://arxiv.org/html/2612.08301)</small>|[2612.08301](https://arxiv.org/abs/2612.08301)|null|
-|**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Unconfirmed|[2612.08233](https://arxiv.org/abs/2612.08233)|null|
-|**2026-12-04**|**EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities**|Unconfirmed|[2612.08218](https://arxiv.org/abs/2612.08218)|**[link](https://github.com/perceptron-ai-inc/egohome_public_release)**|
 
 </div>
 
-<p class="page-summary">共 433 篇 · 第 3 / 9 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 448 篇 · 第 3 / 9 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

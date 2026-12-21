@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Robotics Engineering Department<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2610.25701)</small>|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
+|**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.25628)</small>|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
+|**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|ETH Zürich <small>[Source](https://arxiv.org/html/2610.25288)</small>|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
+|**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|College of Computing<br>United Arab Emirates University <small>[Source](https://arxiv.org/html/2610.24559)</small>|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
+|**2026-10-16**|**Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.24312)</small>|[2610.24312](http://arxiv.org/abs/2610.24312)|null|
+|**2026-10-19**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Peking University<br>Renmin University of China <small>[Source](https://arxiv.org/html/2610.23288)</small>|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
+|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Unconfirmed|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
+|**2026-10-15**|**Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation**|Unconfirmed|[2610.22119](http://arxiv.org/abs/2610.22119)|**[link](https://venki1899.github.io/c-gmt/)**|
+|**2026-10-15**|**TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion**|Unconfirmed|[2610.21515](http://arxiv.org/abs/2610.21515)|**[link](https://github.com/Multimodal-Perception-Action/TRACE)**|
+|**2026-10-14**|**Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE**|Unconfirmed|[2610.19635](http://arxiv.org/abs/2610.19635)|null|
+|**2026-10-14**|**Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control**|Unconfirmed|[2610.19393](http://arxiv.org/abs/2610.19393)|null|
 |**2026-10-12**|**LiDAR-based Humanoid Navigation in Dynamic, Non-Convex Environments via Spatio-Temporal Safe Corridors**|Unconfirmed|[2610.17232](http://arxiv.org/abs/2610.17232)|null|
 |**2026-10-12**|**Design and Analysis of a Nonlinear Parallel Mechanism Coupling for Dynamic Humanoid Legs**|Unconfirmed|[2610.16604](http://arxiv.org/abs/2610.16604)|null|
 |**2026-10-11**|**Embodiment-Aware Inference-Time Search for Human Reaction Selection in Humanoid Retargeting**|Unconfirmed|[2610.15274](http://arxiv.org/abs/2610.15274)|null|
@@ -74,21 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**RoboAssist: Interactive Human-Humanoid Planning for Long-Horizon Surgical Assistance**|Unconfirmed|[2609.39384](http://arxiv.org/abs/2609.39384)|**[link](https://roboassist.github.io)**|
 |**2026-09-30**|**NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation**|Unconfirmed|[2609.39000](http://arxiv.org/abs/2609.39000)|null|
 |**2026-09-29**|**Dense Temporal Motion Retargeting for Legged Robots**|Unconfirmed|[2609.38617](http://arxiv.org/abs/2609.38617)|**[link](https://jaeryeongnicolekim.com/Dense-Temporal-Motion-Retargeting-For-Legged-Robots/)**|
-|**2026-09-29**|**GestAdapt: Workspace-Conditioned Co-Speech Gesture Generation for Humanoid Robots**|Unconfirmed|[2609.38400](http://arxiv.org/abs/2609.38400)|null|
-|**2026-09-29**|**Learning Expressive and Compositional Motion Representation via Spectral Skills**|Unconfirmed|[2609.37677](http://arxiv.org/abs/2609.37677)|null|
-|**2026-09-29**|**OTRetarget: Joint Robot and Object Motion Retargeting via Optimal Transport**|Unconfirmed|[2609.36602](http://arxiv.org/abs/2609.36602)|null|
-|**2026-09-29**|**A robust single-sensing-element tactile sensor for concurrent pressure and tackiness detection with real-time signal decoupling capability**|Unconfirmed|[2609.36558](http://arxiv.org/abs/2609.36558)|null|
-|**2026-09-28**|**HOI-Retarget: Contact-Centric Retargeting for Human-Object Interaction**|Unconfirmed|[2609.34674](http://arxiv.org/abs/2609.34674)|**[link](http://shinben0327.github.io/hoi-retarget)**|
-|**2026-09-28**|**Model-Informed Safe Reinforcement Learning for Bipedal Locomotion via Step-to-Step Prediction**|Unconfirmed|[2609.34486](http://arxiv.org/abs/2609.34486)|null|
-|**2026-09-27**|**SocialHumanoid: Towards Expressive Humanoid Behavior via One-Step Co-Speech Motion Generation**|Unconfirmed|[2609.33311](http://arxiv.org/abs/2609.33311)|null|
-|**2026-09-27**|**Humanoids for Robot-Assisted Surgery: Bimanual Base Placement and Tool-Mount Optimization via Capability Maps**|Unconfirmed|[2609.33096](http://arxiv.org/abs/2609.33096)|null|
-|**2026-09-27**|**REALM: A Coarse-to-Fine Generative Framework for Embodied Reactive Listening**|Unconfirmed|[2609.33095](http://arxiv.org/abs/2609.33095)|**[link](https://github.com/lipzh5/REALM)**|
-|**2026-09-26**|**RoboSTAR: Next-Scale Autoregressive Sign Language Translation for Humanoid Robots**|Unconfirmed|[2609.32250](http://arxiv.org/abs/2609.32250)|null|
-|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Unconfirmed|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

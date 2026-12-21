@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 4 / 22 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 4 / 22 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-02**|**Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation**|Unconfirmed|[2612.03218](https://arxiv.org/abs/2612.03218)|null|
+|**2026-12-02**|**State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots**|Tokyo University of Science<br>CNRS <small>[Source](https://arxiv.org/html/2612.03166)</small>|[2612.03166](https://arxiv.org/abs/2612.03166)|null|
+|**2026-12-02**|**BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments**|Unconfirmed|[2612.03153](https://arxiv.org/abs/2612.03153)|null|
+|**2026-12-02**|**Safety-Conditioned Motion Tracking for Humanoid Robots**|Amazon FAR<br>Stanford University <small>[Source](https://arxiv.org/html/2612.03087)</small>|[2612.03087](https://arxiv.org/abs/2612.03087)|null|
+|**2026-12-02**|**SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain**|University of Virginia <small>[Source](https://arxiv.org/abs/2612.03074)</small>|[2612.03074](https://arxiv.org/abs/2612.03074)|**[link](https://aneeshc12.github.io/SplatSlopes/)**|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2612.03019)</small>|[2612.03019](https://arxiv.org/abs/2612.03019)|**[link](https://jiayi-wu-leo.github.io/robotzero/)**|
+|**2026-12-02**|**ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems**|CSIRO Technology<br>The University of Adelaide <small>[Source](https://arxiv.org/html/2612.02952)</small>|[2612.02952](https://arxiv.org/abs/2612.02952)|null|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Mohamed bin Zayed University of Artificial Intelligence<br>MBZUAI <small>[Source](https://arxiv.org/html/2612.02450)</small>|[2612.02450](https://arxiv.org/abs/2612.02450)|**[link](https://kmaksatk.github.io/rococo)**|
+|**2026-12-01**|**Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain**|Unconfirmed|[2612.02168](https://arxiv.org/abs/2612.02168)|null|
+|**2026-12-01**|**TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields**|Yonsei University<br>Jeonbuk National University <small>[Source](https://arxiv.org/html/2612.01924)</small>|[2612.01924](https://arxiv.org/abs/2612.01924)|null|
+|**2026-12-01**|**Artificial Personality for robots and agents: Behaviora**|Unconfirmed|[2612.01743](https://arxiv.org/abs/2612.01743)|null|
 |**2026-12-01**|**PoolBot: A Humanoid Robot for Playing Complete Racks of Pool**|Peking University <small>[Source](https://arxiv.org/html/2612.01696)</small>|[2612.01696](https://arxiv.org/abs/2612.01696)|**[link](https://github.com/Alice-in-oven/PoolBot)**|
 |**2026-12-01**|**LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation**|Shanghai Jiao Tong University<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2612.01678)</small>|[2612.01678](https://arxiv.org/abs/2612.01678)|null|
 |**2026-12-01**|**Re-enact, Don&#x27;t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data**|Unconfirmed|[2612.01632](https://arxiv.org/abs/2612.01632)|null|
@@ -73,21 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Unconfirmed|[2611.39194](https://arxiv.org/abs/2611.39194)|**[link](https://atlas-humanoid.github.io)**|
 |**2026-11-28**|**InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving**|Unconfirmed|[2611.38824](https://arxiv.org/abs/2611.38824)|null|
 |**2026-11-28**|**ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment**|Unconfirmed|[2611.38651](https://arxiv.org/abs/2611.38651)|null|
-|**2026-11-28**|**FMP: Flow-Matching Motion Prior for Humanoid Control**|Unconfirmed|[2611.38630](https://arxiv.org/abs/2611.38630)|null|
-|**2026-11-28**|**GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding**|Unconfirmed|[2611.38624](https://arxiv.org/abs/2611.38624)|null|
-|**2026-11-28**|**Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids**|Unconfirmed|[2611.38538](https://arxiv.org/abs/2611.38538)|**[link](https://juunghyeon.github.io/hold-before-you-step/)**|
-|**2026-11-27**|**AnSER: Learning Ankle and Stepping Exploitation for Robust Humanoid Control based on Reduced-Order Representations**|Unconfirmed|[2611.38331](https://arxiv.org/abs/2611.38331)|null|
-|**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Unconfirmed|[2611.37854](https://arxiv.org/abs/2611.37854)|null|
-|**2026-11-27**|**Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots**|University of Science and Technology of China<br>Beihang University <small>[Source](https://arxiv.org/html/2611.37799)</small>|[2611.37799](https://arxiv.org/abs/2611.37799)|null|
-|**2026-11-27**|**Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation**|Unconfirmed|[2611.37099](https://arxiv.org/abs/2611.37099)|null|
-|**2026-11-27**|**Predicting Body-Part Engagement for Humanoid Loco-Manipulation**|Robotics<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.37025)</small>|[2611.37025](https://arxiv.org/abs/2611.37025)|**[link](https://impel-humanoid.github.io/)**|
-|**2026-11-27**|**Who and Where Am I? Embodied Cognition-Aware Humanoid Agents**|Tongji University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.37012)</small>|[2611.37012](https://arxiv.org/abs/2611.37012)|null|
-|**2026-11-27**|**PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces**|Unconfirmed|[2611.36906](https://arxiv.org/abs/2611.36906)|null|
-|**2026-11-27**|**InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding**|University of Glasgow<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.36812)</small>|[2611.36812](https://arxiv.org/abs/2611.36812)|null|
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 4 / 22 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 4 / 22 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

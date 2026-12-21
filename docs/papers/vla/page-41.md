@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2781 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries**|Unconfirmed|[2603.12942](http://arxiv.org/abs/2603.12942)|null|
+|**2026-03-13**|**PVI: Plug-in Visual Injection for Vision-Language-Action Models**|Unconfirmed|[2603.12772](http://arxiv.org/abs/2603.12772)|null|
+|**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
+|**2026-03-13**|**Altered Thoughts, Altered Actions: Probing Chain-of-Thought Vulnerabilities in VLA Robotic Manipulation**|Unconfirmed|[2603.12717](http://arxiv.org/abs/2603.12717)|null|
+|**2026-03-13**|**TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation**|Unconfirmed|[2603.12665](http://arxiv.org/abs/2603.12665)|null|
+|**2026-03-13**|**Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation**|Unconfirmed|[2603.12553](http://arxiv.org/abs/2603.12553)|null|
+|**2026-03-12**|**Red-Teaming Vision-Language-Action Models via Quality Diversity Prompt Generation for Robust Robot Policies**|Unconfirmed|[2603.12510](http://arxiv.org/abs/2603.12510)|null|
+|**2026-03-12**|**SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics**|Unconfirmed|[2603.12193](http://arxiv.org/abs/2603.12193)|**[link](https://lmzpai.github.io/SaPaVe)**|
+|**2026-03-12**|**Simple Recipe Works: Vision-Language-Action Models are Natural Continual Learners with Reinforcement Learning**|Unconfirmed|[2603.11653](http://arxiv.org/abs/2603.11653)|**[link](https://github.com/UT-Austin-RobIn/continual-vla-rl)**|
+|**2026-03-12**|**RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks**|Unconfirmed|[2603.11558](http://arxiv.org/abs/2603.11558)|**[link](https://github.com/RoboClaw-Robotics/RoboClaw)**|
+|**2026-03-11**|**Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics**|Unconfirmed|[2603.11383](http://arxiv.org/abs/2603.11383)|null|
+|**2026-03-11**|**RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation**|Unconfirmed|[2603.11106](http://arxiv.org/abs/2603.11106)|null|
+|**2026-03-10**|**SELF-VLA: A Skill Enhanced Agentic Vision-Language-Action Framework for Contact-Rich Disassembly**|Unconfirmed|[2603.11080](http://arxiv.org/abs/2603.11080)|null|
+|**2026-03-11**|**FG-CLTP: Fine-Grained Contrastive Language Tactile Pretraining for Robotic Manipulation**|Unconfirmed|[2603.10871](http://arxiv.org/abs/2603.10871)|null|
+|**2026-03-11**|**FutureVLA: Joint Visuomotor Prediction for Vision-Language-Action Model**|Unconfirmed|[2603.10712](http://arxiv.org/abs/2603.10712)|null|
 |**2026-03-11**|**DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference**|Unconfirmed|[2603.10469](http://arxiv.org/abs/2603.10469)|null|
 |**2026-03-11**|**DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control**|Unconfirmed|[2603.10448](http://arxiv.org/abs/2603.10448)|**[link](https://dit4dit.github.io/)**|
 |**2026-03-11**|**World2Act: Latent Action Post-Training via Skill-Compositional World Models**|Unconfirmed|[2603.10422](http://arxiv.org/abs/2603.10422)|**[link](https://wm2act.github.io/)**|
@@ -70,25 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-05**|**Observing and Controlling Features in Vision-Language-Action Models**|Unconfirmed|[2603.05487](http://arxiv.org/abs/2603.05487)|null|
 |**2026-03-05**|**PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking**|Unconfirmed|[2603.05410](http://arxiv.org/abs/2603.05410)|null|
 |**2026-03-05**|**OpenFrontier: General Navigation with Visual-Language Grounded Frontiers**|Unconfirmed|[2603.05377](http://arxiv.org/abs/2603.05377)|null|
-|**2026-03-05**|**Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation**|Unconfirmed|[2603.05185](http://arxiv.org/abs/2603.05185)|null|
-|**2026-03-05**|**Act, Think or Abstain: Complexity-Aware Adaptive Inference for Vision-Language-Action Models**|Unconfirmed|[2603.05147](http://arxiv.org/abs/2603.05147)|null|
-|**2026-03-05**|**SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation**|Unconfirmed|[2603.05117](http://arxiv.org/abs/2603.05117)|**[link](https://github.com/Youqiang-Gui/SeedPolicy)**|
-|**2026-03-05**|**VPWEM: Non-Markovian Visuomotor Policy with Working and Episodic Memory**|Unconfirmed|[2603.04910](http://arxiv.org/abs/2603.04910)|**[link](https://github.com/HarryLui98/code_vpwem)**|
-|**2026-03-04**|**RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies**|Unconfirmed|[2603.04639](http://arxiv.org/abs/2603.04639)|null|
-|**2026-03-04**|**SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse**|Unconfirmed|[2603.03836](http://arxiv.org/abs/2603.03836)|null|
-|**2026-03-04**|**Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning**|Unconfirmed|[2603.03818](http://arxiv.org/abs/2603.03818)|**[link](https://continual-vlas.github.io/forget-me-not/)**|
-|**2026-03-04**|**Cognition to Control - Multi-Agent Learning for Human-Humanoid Collaborative Transport**|Unconfirmed|[2603.03768](http://arxiv.org/abs/2603.03768)|null|
-|**2026-03-04**|**PROSPECT: Unified Streaming Vision-Language Navigation via Semantic--Spatial Fusion and Latent Predictive Representation**|Unconfirmed|[2603.03739](http://arxiv.org/abs/2603.03739)|null|
-|**2026-03-08**|**MEM: Multi-Scale Embodied Memory for Vision Language Action Models**|Unconfirmed|[2603.03596](http://arxiv.org/abs/2603.03596)|**[link](https://pi.website/research/memory)**|
-|**2026-03-03**|**LiteVLA-Edge: Quantized On-Device Multimodal Control for Embedded Robotics**|Unconfirmed|[2603.03380](http://arxiv.org/abs/2603.03380)|null|
-|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|Unconfirmed|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
-|**2026-03-03**|**Chain of World: World Model Thinking in Latent Motion**|Unconfirmed|[2603.03195](http://arxiv.org/abs/2603.03195)|**[link](https://fx-hit.github.io/cowvla-io/)**|
-|**2026-03-01**|**Characterizing VLA Models: Identifying the Action Generation Bottleneck for Edge AI Architectures**|Unconfirmed|[2603.02271](http://arxiv.org/abs/2603.02271)|null|
-|**2026-03-02**|**$π$ -StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs**|Unconfirmed|[2603.02083](http://arxiv.org/abs/2603.02083)|null|
 
 </div>
 
-<p class="page-summary">共 2781 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

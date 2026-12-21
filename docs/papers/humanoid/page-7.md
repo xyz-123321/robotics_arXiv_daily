@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 7 / 22 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 7 / 22 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|National University of Singapore<br>BitRobot <small>[Source](https://arxiv.org/html/2611.10994)</small>|[2611.10994](http://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
+|**2026-11-06**|**Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors**|University of Delaware<br>National Technical University of Athens <small>[Source](https://arxiv.org/html/2611.10169)</small>|[2611.10169](http://arxiv.org/abs/2611.10169)|null|
+|**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.09266)</small>|[2611.09266](http://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Technical University of Darmstadt<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.08857)</small>|[2611.08857](http://arxiv.org/abs/2611.08857)|null|
+|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](http://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
+|**2026-11-05**|**Social Humanoid: Socially Responsive Human-Humanoid Interaction**|UC Berkeley<br>Meta <small>[Source](https://arxiv.org/html/2611.08407)</small>|[2611.08407](http://arxiv.org/abs/2611.08407)|**[link](https://von31.github.io/social-humanoid/)**|
+|**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
+|**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2611.07712)</small>|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
+|**2026-11-05**|**Whole-Body Elasto-Geometrical Calibration of Wheeled Humanoid Robots Using a Shared-Waist Dual-Chain Model**|Unconfirmed|[2611.07560](http://arxiv.org/abs/2611.07560)|null|
+|**2026-11-05**|**CRISP: Constraint-Resolved Interactions between Subsystems for Predictive Whole-Body Cooperation**|University of Texas at El Paso <small>[Source](https://arxiv.org/html/2611.07268)</small>|[2611.07268](http://arxiv.org/abs/2611.07268)|null|
+|**2026-11-04**|**Perceptive Humanoid Motion from Simulation**|Apple <small>[Source](https://arxiv.org/html/2611.06908)</small>|[2611.06908](http://arxiv.org/abs/2611.06908)|**[link](https://apple-aiml-research.github.io/ml-halo/)**|
 |**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|University of Science and Technology of China<br>BIGAI <small>[Source](https://arxiv.org/html/2611.06564)</small>|[2611.06564](http://arxiv.org/abs/2611.06564)|null|
 |**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Hubei University<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.06523)</small>|[2611.06523](http://arxiv.org/abs/2611.06523)|null|
 |**2026-11-04**|**Robots in the City: Persona-Based Perceptions of Urban Robots**|Unconfirmed|[2611.05954](http://arxiv.org/abs/2611.05954)|null|
@@ -70,25 +81,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2610.28431)</small>|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
 |**2026-10-20**|**EchoNav: Evidential BEV Completion from Historical Observations for Visual Navigation**|Unconfirmed|[2610.27616](http://arxiv.org/abs/2610.27616)|null|
 |**2026-10-19**|**Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder**|Unconfirmed|[2610.27162](http://arxiv.org/abs/2610.27162)|null|
-|**2026-10-19**|**HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control**|Unconfirmed|[2610.26584](http://arxiv.org/abs/2610.26584)|null|
+|**2026-10-19**|**HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control**|Xi&#x27;an Jiaotong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.26584)</small>|[2610.26584](http://arxiv.org/abs/2610.26584)|null|
 |**2026-10-19**|**RoboMMT: Learning Stable Tracking of Modulated Expressive and Interactive Robot Motion**|Unconfirmed|[2610.26414](http://arxiv.org/abs/2610.26414)|null|
 |**2026-10-19**|**Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection**|Unconfirmed|[2610.26170](http://arxiv.org/abs/2610.26170)|null|
-|**2026-10-19**|**SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance**|Unconfirmed|[2610.25711](http://arxiv.org/abs/2610.25711)|**[link](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/)**|
-|**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Unconfirmed|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
-|**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Unconfirmed|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
-|**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|Unconfirmed|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
-|**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|Unconfirmed|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
-|**2026-10-16**|**Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids**|Unconfirmed|[2610.24312](http://arxiv.org/abs/2610.24312)|null|
-|**2026-10-19**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Unconfirmed|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
-|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Unconfirmed|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
-|**2026-10-15**|**Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation**|Unconfirmed|[2610.22119](http://arxiv.org/abs/2610.22119)|**[link](https://venki1899.github.io/c-gmt/)**|
-|**2026-10-15**|**TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion**|Unconfirmed|[2610.21515](http://arxiv.org/abs/2610.21515)|**[link](https://github.com/Multimodal-Perception-Action/TRACE)**|
-|**2026-10-14**|**Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE**|Unconfirmed|[2610.19635](http://arxiv.org/abs/2610.19635)|null|
-|**2026-10-14**|**Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control**|Unconfirmed|[2610.19393](http://arxiv.org/abs/2610.19393)|null|
+|**2026-10-19**|**SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance**|Carnegie Mellon University<br>Amazon FAR <small>[Source](https://arxiv.org/html/2610.25711)</small>|[2610.25711](http://arxiv.org/abs/2610.25711)|**[link](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/)**|
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 7 / 22 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 7 / 22 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

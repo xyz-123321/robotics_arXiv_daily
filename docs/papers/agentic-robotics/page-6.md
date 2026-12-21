@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 433 篇 · 第 6 / 9 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 448 篇 · 第 6 / 9 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -34,6 +34,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-29**|**Grounded Recursive Self-Improvement of Robot Agents**|Shenzhen University<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.39595)</small>|[2611.39595](https://arxiv.org/abs/2611.39595)|**[link](https://github.com/Fibonaccirabbit/GroundedRSI)**|
+|**2026-11-29**|**Agentic Robotics: A Functional Perspective**|Unconfirmed|[2611.39572](https://arxiv.org/abs/2611.39572)|null|
+|**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Unconfirmed|[2611.39553](https://arxiv.org/abs/2611.39553)|null|
+|**2026-11-29**|**KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks**|University of Oxford<br>C. Hori and D. Romeres are research scientists at MERL. Email: <small>[Source](https://arxiv.org/html/2611.39507)</small>|[2611.39507](https://arxiv.org/abs/2611.39507)|null|
+|**2026-11-29**|**Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation**|Unconfirmed|[2611.39453](https://arxiv.org/abs/2611.39453)|**[link](https://orangerangeangenge.github.io/Demo2Skill/)**|
+|**2026-11-29**|**RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving**|Unconfirmed|[2611.39431](https://arxiv.org/abs/2611.39431)|null|
+|**2026-11-29**|**STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World**|Unconfirmed|[2611.39251](https://arxiv.org/abs/2611.39251)|null|
+|**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Unconfirmed|[2611.39194](https://arxiv.org/abs/2611.39194)|**[link](https://atlas-humanoid.github.io)**|
+|**2026-11-28**|**Short--Long Memory Cooperation for Streaming Scene Reconstruction**|Unconfirmed|[2611.38765](https://arxiv.org/abs/2611.38765)|null|
+|**2026-11-28**|**S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning**|Peking University<br>BeingBeyond <small>[Source](https://arxiv.org/html/2611.38666)</small>|[2611.38666](https://arxiv.org/abs/2611.38666)|**[link](https://research.beingbeyond.com/s3al)**|
+|**2026-11-28**|**Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision**|The University of Hong Kong<br>ViTai Robotics <small>[Source](https://arxiv.org/html/2611.38632)</small>|[2611.38632](https://arxiv.org/abs/2611.38632)|**[link](https://iairplane.github.io/tactile_agent_page/)**|
+|**2026-11-28**|**MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design**|Unconfirmed|[2611.38523](https://arxiv.org/abs/2611.38523)|null|
+|**2026-11-28**|**ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies**|University of Southern California<br>Emory University <small>[Source](https://arxiv.org/html/2611.38435)</small>|[2611.38435](https://arxiv.org/abs/2611.38435)|null|
+|**2026-11-27**|**Dex-S0: A Hand-Object Interaction Controller to Map Coarse Behaviors into Fine-Grained Actions**|Amazon FAR <small>[Source](https://arxiv.org/html/2611.38281)</small>|[2611.38281](https://arxiv.org/abs/2611.38281)|**[link](https://dexs0.com)**|
+|**2026-11-27**|**Seeing or Guessing? An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals**|Tsinghua University<br>Sun Yat-Sen University <small>[Source](https://arxiv.org/html/2611.38120)</small>|[2611.38120](https://arxiv.org/abs/2611.38120)|null|
 |**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Shanghai Jiao Tong University<br>Xiaomi <small>[Source](https://arxiv.org/html/2611.37941)</small>|[2611.37941](https://arxiv.org/abs/2611.37941)|null|
 |**2026-11-27**|**What Remains and What Is Missing? Learning Point Cloud Semantic Representations for Partial Observations**|TU Delft<br>RPTU <small>[Source](https://arxiv.org/html/2611.37348)</small>|[2611.37348](https://arxiv.org/abs/2611.37348)|null|
 |**2026-11-27**|**EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?**|Beijing Institute for General Artificial Intelligence<br>BIGAI <small>[Source](https://arxiv.org/html/2611.37053)</small>|[2611.37053](https://arxiv.org/abs/2611.37053)|null|
@@ -69,25 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**RoboProbe: Benchmarking Physical Plausibility of Robot World Models**|Unconfirmed|[2611.32152](https://arxiv.org/abs/2611.32152)|null|
 |**2026-11-24**|**RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation**|Chunhua ShenZhejiang University <small>[Source](https://arxiv.org/html/2611.32016)</small>|[2611.32016](https://arxiv.org/abs/2611.32016)|null|
 |**2026-11-23**|**CATWAY: Cost-sensitive agentic three-way robot decisions with calibrated language-model confidence**|Unconfirmed|[2611.31694](https://arxiv.org/abs/2611.31694)|null|
-|**2026-11-23**|**Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2611.31201)</small>|[2611.31201](https://arxiv.org/abs/2611.31201)|**[link](https://dravenalg.github.io/projects/Embo-Harness/)**|
-|**2026-11-23**|**EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation**|Unconfirmed|[2611.31173](https://arxiv.org/abs/2611.31173)|null|
-|**2026-11-23**|**Self-Upgrading Embodied Agents**|Unconfirmed|[2611.31117](https://arxiv.org/abs/2611.31117)|null|
-|**2026-11-23**|**RUIBench: What Makes a Good Robot-Use Interface?**|Unconfirmed|[2611.31115](https://arxiv.org/abs/2611.31115)|**[link](https://showlab.github.io/RUIBench)**|
-|**2026-11-23**|**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**|University of Illinois Urbana-Champaign<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.31098)</small>|[2611.31098](https://arxiv.org/abs/2611.31098)|null|
-|**2026-11-23**|**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**|Zhejiang University<br>Stanford University <small>[Source](https://arxiv.org/abs/2611.31053)</small>|[2611.31053](https://arxiv.org/abs/2611.31053)|**[link](https://github.com/xuyicheng-zju/ReWeave)**|
-|**2026-11-23**|**OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?**|Shanghai Jiao Tong University<br>Beijing University of Technology <small>[Source](https://arxiv.org/html/2611.31022)</small>|[2611.31022](https://arxiv.org/abs/2611.31022)|null|
-|**2026-11-23**|**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**|Unconfirmed|[2611.31002](https://arxiv.org/abs/2611.31002)|**[link](https://lab.einsia.ai/robo-universe/)**|
-|**2026-11-23**|**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**|University of Central Florida<br>University of Southern California <small>[Source](https://arxiv.org/html/2611.30997)</small>|[2611.30997](https://arxiv.org/abs/2611.30997)|null|
-|**2026-11-23**|**WorldLeague: Benchmarking Physical Agency**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.30989)</small>|[2611.30989](https://arxiv.org/abs/2611.30989)|null|
-|**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Imperial College London<br>KAUST <small>[Source](https://arxiv.org/html/2611.30777)</small>|[2611.30777](https://arxiv.org/abs/2611.30777)|**[link](https://miraymen.github.io/avataranyone)**|
-|**2026-11-23**|**Trustworthy agentic lunar robotics: safety-constrained contingent planning with a foundation-model planner**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.30179)</small>|[2611.30179](https://arxiv.org/abs/2611.30179)|null|
-|**2026-11-23**|**RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?**|CMU<br>Amazon <small>[Source](https://arxiv.org/html/2611.30047)</small>|[2611.30047](https://arxiv.org/abs/2611.30047)|**[link](https://robolivemem.github.io/)**|
-|**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|The University of Queensland <small>[Source](https://arxiv.org/html/2611.29969)</small>|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
-|**2026-11-23**|**SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems**|Zhejiang University<br>BYD New Technology Research Institute <small>[Source](https://arxiv.org/html/2611.29912)</small>|[2611.29912](https://arxiv.org/abs/2611.29912)|**[link](https://zju3dv.github.io/SuperNav-1.5/)**|
 
 </div>
 
-<p class="page-summary">共 433 篇 · 第 6 / 9 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 448 篇 · 第 6 / 9 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

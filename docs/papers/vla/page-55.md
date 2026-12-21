@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2781 篇 · 第 55 / 56 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 55 / 56 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -32,6 +32,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-10**|**Hybrid Reasoning for Perception, Explanation, and Autonomous Action in Manufacturing**|Unconfirmed|[2506.08462](http://arxiv.org/abs/2506.08462)|null|
+|**2025-06-11**|**TGRPO :Fine-tuning Vision-Language-Action Model via Trajectory-wise Group Relative Policy Optimization**|Unconfirmed|[2506.08440](http://arxiv.org/abs/2506.08440)|null|
+|**2025-06-11**|**HiBerNAC: Hierarchical Brain-emulated Robotic Neural Agent Collective for Disentangling Complex Manipulation**|Unconfirmed|[2506.08296](http://arxiv.org/abs/2506.08296)|null|
+|**2025-06-14**|**Agentic Surgical AI: Surgeon Style Fingerprinting and Privacy Risk Quantification via Discrete Diffusion in a Vision-Language-Action Framework**|Unconfirmed|[2506.08185](http://arxiv.org/abs/2506.08185)|**[link](https://github.com/huixin-zhan-ai/surgeon_style_fingerprinting)**|
+|**2025-06-09**|**BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models**|Unconfirmed|[2506.07961](http://arxiv.org/abs/2506.07961)|null|
+|**2025-06-09**|**Fast ECoT: Efficient Embodied Chain-of-Thought via Thoughts Reuse**|Unconfirmed|[2506.07639](http://arxiv.org/abs/2506.07639)|null|
+|**2025-06-09**|**BitVLA: 1-bit Vision-Language-Action Models for Robotics Manipulation**|Unconfirmed|[2506.07530](http://arxiv.org/abs/2506.07530)|**[link](https://github.com/ustcwhy/bitvla)**|
+|**2025-06-09**|**Real-Time Execution of Action Chunking Flow Policies**|Unconfirmed|[2506.07339](http://arxiv.org/abs/2506.07339)|null|
+|**2025-06-12**|**Robotic Policy Learning via Human-assisted Action Preference Optimization**|Unconfirmed|[2506.07127](http://arxiv.org/abs/2506.07127)|**[link](https://github.com/GeWu-Lab/Action-Preference-Optimization)**|
+|**2025-06-07**|**RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation**|Unconfirmed|[2506.06677](http://arxiv.org/abs/2506.06677)|null|
+|**2025-06-06**|**MapleGrasp: Mask-guided Feature Pooling for Language-driven Efficient Robotic Grasping**|Unconfirmed|[2506.06535](http://arxiv.org/abs/2506.06535)|null|
+|**2025-06-04**|**SwitchVLA: Execution-Aware Task Switching for Vision-Language-Action Models**|Unconfirmed|[2506.03574](http://arxiv.org/abs/2506.03574)|**[link](https://switchvla.github.io)**|
+|**2025-06-03**|**Adversarial Attacks on Robotic Vision Language Action Models**|Unconfirmed|[2506.03350](http://arxiv.org/abs/2506.03350)|**[link](https://github.com/eliotjones1/robogcg)**|
+|**2025-06-02**|**Fast-in-Slow: A Dual-System Foundation Model Unifying Fast Manipulation within Slow Reasoning**|Unconfirmed|[2506.01953](http://arxiv.org/abs/2506.01953)|null|
+|**2025-06-02**|**SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics**|Unconfirmed|[2506.01844](http://arxiv.org/abs/2506.01844)|**[link](https://github.com/huggingface/lerobot)**|
 |**2025-06-02**|**MLA-Trust: Benchmarking Trustworthiness of Multimodal LLM Agents in GUI Environments**|Unconfirmed|[2506.01616](http://arxiv.org/abs/2506.01616)|null|
 |**2025-06-02**|**ReAgent-V: A Reward-Driven Multi-Agent Framework for Video Understanding**|Unconfirmed|[2506.01300](http://arxiv.org/abs/2506.01300)|null|
 |**2025-06-01**|**OG-VLA: 3D-Aware Vision Language Action Model via Orthographic Image Generation**|Unconfirmed|[2506.01196](http://arxiv.org/abs/2506.01196)|null|
@@ -67,25 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-17**|**OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning**|Unconfirmed|[2505.11917](http://arxiv.org/abs/2505.11917)|null|
 |**2025-05-16**|**Unveiling the Potential of Vision-Language-Action Models with Open-Ended Multimodal Instructions**|Unconfirmed|[2505.11214](http://arxiv.org/abs/2505.11214)|null|
 |**2025-05-16**|**Conditioning Matters: Training Diffusion Policies is Faster Than You Think**|Unconfirmed|[2505.11123](http://arxiv.org/abs/2505.11123)|null|
-|**2025-05-14**|**Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware**|Unconfirmed|[2505.09601](http://arxiv.org/abs/2505.09601)|null|
-|**2025-05-14**|**RT-cache: Efficient Robot Trajectory Retrieval System**|Unconfirmed|[2505.09040](http://arxiv.org/abs/2505.09040)|null|
-|**2025-05-13**|**From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation**|Unconfirmed|[2505.08548](http://arxiv.org/abs/2505.08548)|**[link](https://embodied-fsd.github.io/)**|
-|**2025-05-17**|**Training Strategies for Efficient Embodied Reasoning**|Unconfirmed|[2505.08243](http://arxiv.org/abs/2505.08243)|null|
-|**2025-05-12**|**Pixel Motion as Universal Representation for Robot Control**|Unconfirmed|[2505.07817](http://arxiv.org/abs/2505.07817)|null|
-|**2025-05-12**|**ReinboT: Amplifying Robot Visual-Language Manipulation with Reinforcement Learning**|Unconfirmed|[2505.07395](http://arxiv.org/abs/2505.07395)|null|
-|**2025-05-15**|**UniVLA: Learning to Act Anywhere with Task-centric Latent Actions**|Unconfirmed|[2505.06111](http://arxiv.org/abs/2505.06111)|**[link](https://github.com/opendrivelab/univla)**|
-|**2025-05-09**|**3D CAVLA: Leveraging Depth and 3D Context to Generalize Vision Language Action Models for Unseen Tasks**|Unconfirmed|[2505.05800](http://arxiv.org/abs/2505.05800)|null|
-|**2025-05-08**|**Benchmarking Vision, Language, & Action Models in Procedurally Generated, Open Ended Action Environments**|Unconfirmed|[2505.05540](http://arxiv.org/abs/2505.05540)|**[link](https://github.com/ManifoldRG/MultiNet)**|
-|**2025-05-09**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
-|**2025-05-06**|**OpenHelix: A Short Survey, Empirical Analysis, and Open-Source Dual-System VLA Model for Robotic Manipulation**|Unconfirmed|[2505.03912](http://arxiv.org/abs/2505.03912)|**[link](https://github.com/OpenHelix-robot/OpenHelix)**|
-|**2025-05-16**|**Task Reconstruction and Extrapolation for $π_0$ using Text Latent**|Unconfirmed|[2505.03500](http://arxiv.org/abs/2505.03500)|null|
-|**2025-05-06**|**GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data**|Unconfirmed|[2505.03233](http://arxiv.org/abs/2505.03233)|null|
-|**2025-05-04**|**CrayonRobo: Object-Centric Prompt-Driven Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2505.02166](http://arxiv.org/abs/2505.02166)|null|
-|**2025-05-04**|**Interleave-VLA: Enhancing Robot Manipulation with Interleaved Image-Text Instructions**|Unconfirmed|[2505.02152](http://arxiv.org/abs/2505.02152)|null|
 
 </div>
 
-<p class="page-summary">共 2781 篇 · 第 55 / 56 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2796 篇 · 第 55 / 56 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

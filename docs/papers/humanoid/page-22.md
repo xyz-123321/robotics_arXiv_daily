@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1055 篇 · 第 22 / 22 页 · 显示 1051–1055 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 22 / 22 页 · 显示 1051–1066 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -30,6 +30,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2024-10-17**|**Harmon: Whole-Body Motion Generation of Humanoid Robots from Language Descriptions**|Unconfirmed|[2410.12773](http://arxiv.org/abs/2410.12773)|**[link](https://ut-austin-rpl.github.io/Harmon/)**|
+|**2023-12-29**|**How to Raise a Robot -- A Case for Neuro-Symbolic AI in Constrained Task Planning for Humanoid Assistive Robots**|Unconfirmed|[2312.08820](http://arxiv.org/abs/2312.08820)|**[link](https://dl.acm.org/doi/abs/10.1145/3589608.3595078)**|
+|**2022-11-28**|**Optimization of Humanoid Robot Designs for Human-Robot Ergonomic Payload Lifting**|Unconfirmed|[2211.13503](http://arxiv.org/abs/2211.13503)|null|
+|**2022-10-20**|**Dialogue system with humanoid robot**|Unconfirmed|[2210.10151](http://arxiv.org/abs/2210.10151)|null|
+|**2021-04-20**|**The MIT Humanoid Robot: Design, Motion Planning, and Control For Acrobatic Behaviors**|Unconfirmed|[2104.09025](http://arxiv.org/abs/2104.09025)|null|
+|**2019-09-24**|**Whole-Body Geometric Retargeting for Humanoid Robots**|Unconfirmed|[1909.10080](http://arxiv.org/abs/1909.10080)|null|
+|**2019-09-06**|**NimbRo Robots Winning RoboCup 2018 Humanoid AdultSize Soccer Competitions**|Unconfirmed|[1909.02385](http://arxiv.org/abs/1909.02385)|null|
+|**2018-10-22**|**NimbRo-OP2X: Adult-sized Open-source 3D Printed Humanoid Robot**|Unconfirmed|[1810.08395](http://arxiv.org/abs/1810.08395)|null|
+|**2018-10-22**|**Online Balanced Motion Generation for Humanoid Robots**|Unconfirmed|[1810.08388](http://arxiv.org/abs/1810.08388)|null|
+|**2018-10-01**|**NimbRo-OP2: Grown-up 3D Printed Open Humanoid Platform for Research**|Unconfirmed|[1809.11144](http://arxiv.org/abs/1809.11144)|null|
+|**2018-10-01**|**A ROS-based Software Framework for the NimbRo-OP Humanoid Open Platform**|Unconfirmed|[1809.11051](http://arxiv.org/abs/1809.11051)|null|
 |**2017-01-11**|**Automatic Gain Tuning of a Momentum Based Balancing Controller for Humanoid Robots**|Unconfirmed|[1610.02849](http://arxiv.org/abs/1610.02849)|null|
 |**2017-07-18**|**Walking of the iCub humanoid robot in different scenarios: implementation and performance analysis**|Unconfirmed|[1607.08525](http://arxiv.org/abs/1607.08525)|null|
 |**2017-01-16**|**Walking on Partial Footholds Including Line Contacts with the Humanoid Robot Atlas**|Unconfirmed|[1607.08089](http://arxiv.org/abs/1607.08089)|null|
@@ -38,7 +49,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 1055 篇 · 第 22 / 22 页 · 显示 1051–1055 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1066 篇 · 第 22 / 22 页 · 显示 1051–1066 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

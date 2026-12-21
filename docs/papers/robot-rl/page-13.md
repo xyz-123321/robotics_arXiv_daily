@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-20 12:52（北京时间）。
+最近成功抓取：2026-12-21 13:28（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 652 篇 · 第 13 / 14 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 672 篇 · 第 13 / 14 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -32,6 +32,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-02**|**Positive Safety Margins from Artificial Potential Field Reward Augmentation for Size-Robust Obstacle Avoidance under Partial Observability**|The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.02947)</small>|[2611.02947](https://arxiv.org/abs/2611.02947)|**[link](https://github.com/Hao-Ziyi/apf-reward-margin)**|
+|**2026-11-02**|**An intelligent satellite must do nothing well**|Unconfirmed|[2611.02922](https://arxiv.org/abs/2611.02922)|null|
+|**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|University of Chinese Academy of Sciences<br>AI <small>[Source](https://arxiv.org/html/2611.02777)</small>|[2611.02777](https://arxiv.org/abs/2611.02777)|null|
+|**2026-11-02**|**Beyond $L_\infty$ -Norm Sets: Synthesizing Interpretable Non-Uniform Uncertainty Sets for Evaluation-Time State-Adversarial Robustness**|Unconfirmed|[2611.02576](https://arxiv.org/abs/2611.02576)|null|
+|**2026-11-02**|**Neuro Inspired Robotics: What Robot Learning Can Borrow from the Sensorimotor Brain**|MIT <small>[Source](https://arxiv.org/html/2611.02510)</small>|[2611.02510](https://arxiv.org/abs/2611.02510)|null|
+|**2026-11-02**|**To Coordinate or Not to Coordinate? Learning to Swim with Eight Soft Arms**|College of Design and Engineering<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.02468)</small>|[2611.02468](https://arxiv.org/abs/2611.02468)|null|
+|**2026-11-02**|**Learning Purposeful Co-designs of Bio-inspired Quadrupedal Robots**|Unconfirmed|[2611.02462](https://arxiv.org/abs/2611.02462)|null|
+|**2026-11-02**|**Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse**|University of Southern California<br>University of California Irvine <small>[Source](https://arxiv.org/html/2611.02391)</small>|[2611.02391](https://arxiv.org/abs/2611.02391)|null|
+|**2026-11-01**|**Iterative Gumbel Planning for Continuous Control**|Texas A&amp;M University<br>MIT <small>[Source](https://arxiv.org/html/2611.02236)</small>|[2611.02236](https://arxiv.org/abs/2611.02236)|null|
+|**2026-11-01**|**Value Forcing: Aligning Return Distributions at All Noise Levels**|Princeton University <small>[Source](https://arxiv.org/html/2611.02160)</small>|[2611.02160](https://arxiv.org/abs/2611.02160)|null|
+|**2026-11-01**|**OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining**|CASIA<br>UCAS <small>[Source](https://arxiv.org/html/2611.01844)</small>|[2611.01844](https://arxiv.org/abs/2611.01844)|**[link](https://github.com/OpenSpace-Lab/OpenNWM)**|
+|**2026-11-01**|**From Single-Agent Self-Discovery to Multi-Agent Adaptation: Scaling Laws of Partner Feedback and Convention Rigidity in Meta Reinforcement Learning Algorithms**|Unconfirmed|[2611.01742](https://arxiv.org/abs/2611.01742)|null|
+|**2026-11-01**|**ODE Policy: Robot Learning via Action Dynamics, Not Actions**|Unconfirmed|[2611.01729](https://arxiv.org/abs/2611.01729)|**[link](https://github.com/NTUMARS/ODE-POLICY)**|
+|**2026-11-01**|**Recursive Self-Improvement of Exoskeleton Assistance Policies through Human-in-the-Loop Feedback**|Unconfirmed|[2611.01581](https://arxiv.org/abs/2611.01581)|null|
+|**2026-11-01**|**Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining**|Stanford University<br>Carnegie Mellon UniversityEqual advising <small>[Source](https://arxiv.org/html/2611.01565)</small>|[2611.01565](https://arxiv.org/abs/2611.01565)|null|
+|**2026-10-31**|**Hi-CoLA: High Confidence Lower Bound Approximation Based Reinforcement Learning for Flex-Route Transit Operation Control**|Northeastern University<br>I2R <small>[Source](https://arxiv.org/html/2611.01071)</small>|[2611.01071](https://arxiv.org/abs/2611.01071)|null|
+|**2026-10-31**|**Behavioral Steering of Vision-Language-Action Models in the Low-Parameter Regime**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.00522)</small>|[2611.00522](https://arxiv.org/abs/2611.00522)|null|
+|**2026-10-31**|**WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation**|Unconfirmed|[2611.00513](https://arxiv.org/abs/2611.00513)|null|
+|**2026-10-30**|**OmniPiano: Diverse Dexterous Piano-Playing Challenges for Standard, Robust, Safe, and Multi-Agent RL**|University of California, Berkeley<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.00243)</small>|[2611.00243](https://arxiv.org/abs/2611.00243)|null|
+|**2026-10-30**|**Hierarchical World Models with Implicit Dynamics**|Courant Institute<br>New York University <small>[Source](https://arxiv.org/html/2610.42146)</small>|[2610.42146](https://arxiv.org/abs/2610.42146)|null|
 |**2026-10-30**|**ROOF: Learning Humanoid Fall Recovery under Overhead Constraints**|The University of Hong Kong<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.42097)</small>|[2610.42097](https://arxiv.org/abs/2610.42097)|null|
 |**2026-10-30**|**Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective**|Unconfirmed|[2610.41903](https://arxiv.org/abs/2610.41903)|null|
 |**2026-10-30**|**Online Learning of Heterogeneous Locomotion Dynamics under Reinforcement Learning Policies for Precise Loco-Manipulation**|Unconfirmed|[2610.41892](https://arxiv.org/abs/2610.41892)|**[link](https://youtu.be/H-u8buk86C0)**|
@@ -47,7 +67,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**LLM-guided Planar Loco-Manipulation for Quadruped Robots**|Unconfirmed|[2610.40248](https://arxiv.org/abs/2610.40248)|null|
 |**2026-10-29**|**Reinforcement Learning Under Runtime Confounding: Policy Learning and Off-Policy Evaluation**|Cornell Tech<br>Cornell University <small>[Source](https://arxiv.org/html/2610.40056)</small>|[2610.40056](https://arxiv.org/abs/2610.40056)|null|
 |**2026-10-29**|**Cheap Retrieval and Observation Credit Assignment from One Quantity: The Value of Information**|Technical University of Munich<br>Nanjing University <small>[Source](https://arxiv.org/html/2610.40030)</small>|[2610.40030](https://arxiv.org/abs/2610.40030)|**[link](https://corl2026-memory.github.io/)**|
-|**2026-10-29**|**Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids**|National University of Singapore<br>EngineAI <small>[Source](https://arxiv.org/html/2610.40003)</small>|[2610.40003](https://arxiv.org/abs/2610.40003)|null|
+|**2026-10-29**|**Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids**|National University of Singapore<br>Shenzhen EngineAI Robotics Technology Co <small>[Source](https://arxiv.org/html/2610.40003)</small>|[2610.40003](https://arxiv.org/abs/2610.40003)|null|
 |**2026-10-29**|**Event2Reward: Learning Robotic Rewards from Progress Relations**|Peking University<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2610.39212)</small>|[2610.39212](https://arxiv.org/abs/2610.39212)|null|
 |**2026-10-28**|**Robotic Data Inoculation**|Unconfirmed|[2610.39054](https://arxiv.org/abs/2610.39054)|null|
 |**2026-10-28**|**Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models**|Northeastern University<br>USC Institute for Creative Technologies <small>[Source](https://arxiv.org/html/2610.38661)</small>|[2610.38661](https://arxiv.org/abs/2610.38661)|**[link](https://github.com/jiuyixu25/QbD-VLA}{)**|
@@ -62,30 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|Unconfirmed|[2610.37865](https://arxiv.org/abs/2610.37865)|null|
 |**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|NVIDIA<br>KAIST <small>[Source](https://arxiv.org/html/2610.37666)</small>|[2610.37666](https://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
 |**2026-10-27**|**When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.37547)</small>|[2610.37547](https://arxiv.org/abs/2610.37547)|null|
-|**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|Delft University of Technology <small>[Source](https://arxiv.org/html/2610.37543)</small>|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
-|**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|Unconfirmed|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
-|**2026-10-27**|**Autonomous fixed-wing interception using reinforcement learning**|Unconfirmed|[2610.37470](https://arxiv.org/abs/2610.37470)|null|
-|**2026-10-27**|**Multi-Agent Reinforcement Learning of Co-Adaptive Hip Exoskeleton Control (MARL-Exo) for Metabolic Energy Reduction**|Unconfirmed|[2610.37441](https://arxiv.org/abs/2610.37441)|null|
-|**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|University of Science and Technology of China<br>USTC <small>[Source](https://arxiv.org/html/2610.37378)</small>|[2610.37378](https://arxiv.org/abs/2610.37378)|null|
-|**2026-10-27**|**Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration**|Unconfirmed|[2610.37203](https://arxiv.org/abs/2610.37203)|null|
-|**2026-10-27**|**Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision**|Unconfirmed|[2610.36968](https://arxiv.org/abs/2610.36968)|null|
-|**2026-10-27**|**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**|Hong Kong Embodied AI Lab<br>CUHK <small>[Source](https://arxiv.org/html/2610.36791)</small>|[2610.36791](https://arxiv.org/abs/2610.36791)|**[link](https://github.com/alibaba-damo-academy/RynnWorld-Latent)**|
-|**2026-10-27**|**Learning Side-by-Side Navigation for Personal Mobility Vehicles from Human Drivers**|Unconfirmed|[2610.36726](https://arxiv.org/abs/2610.36726)|null|
-|**2026-10-27**|**MyoAcross: A Framework for Scalable Individualized Musculoskeletal Simulation with a Generalist Morphology-Conditioned Policy**|Tsinghua University <small>[Source](https://arxiv.org/html/2610.36535)</small>|[2610.36535](https://arxiv.org/abs/2610.36535)|**[link](https://woodater-thu.github.io/MyoAcross/)**|
-|**2026-10-26**|**Bridging Exploration and Loss of Plasticity in On-Policy Reinforcement Learning**|DAUIN<br>SAIL Research Unit <small>[Source](https://arxiv.org/html/2610.36309)</small>|[2610.36309](https://arxiv.org/abs/2610.36309)|null|
-|**2026-10-26**|**The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents**|The Trinity Research <small>[Source](https://arxiv.org/html/2610.36077)</small>|[2610.36077](https://arxiv.org/abs/2610.36077)|null|
-|**2026-10-26**|**OmniBrain-0: A Unified Agentic Model for Embodied Intelligence**|University of Macau<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.36013)</small>|[2610.36013](https://arxiv.org/abs/2610.36013)|**[link](https://public-bots.github.io/OmniBrain-0/)**|
-|**2026-10-26**|**Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution**|Northeastern University<br>Emory University <small>[Source](https://arxiv.org/html/2610.35733)</small>|[2610.35733](https://arxiv.org/abs/2610.35733)|null|
-|**2026-10-26**|**Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2610.35636)</small>|[2610.35636](https://arxiv.org/abs/2610.35636)|null|
-|**2026-10-26**|**RoboDoctor: Training-Free Recursive Self-Improvement for Robot Policies**|Tsinghua University<br>New York University <small>[Source](https://arxiv.org/html/2610.35604)</small>|[2610.35604](https://arxiv.org/abs/2610.35604)|**[link](https://robodoctor-rsi.github.io/)**|
-|**2026-10-26**|**Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition**|Cardiff University <small>[Source](https://arxiv.org/html/2610.35494)</small>|[2610.35494](https://arxiv.org/abs/2610.35494)|null|
-|**2026-10-26**|**MemVLN: Streaming Episodic Memory for Vision-Language Navigation**|BIGAI<br>Peking University <small>[Source](https://arxiv.org/html/2610.35066)</small>|[2610.35066](https://arxiv.org/abs/2610.35066)|**[link](https://memvln.github.io/)**|
-|**2026-10-26**|**VISTA: Active Exploration for Self-Improvement in Embodied Agents**|Unconfirmed|[2610.35051](https://arxiv.org/abs/2610.35051)|**[link](https://github.com/AgenticEI/VISTA)**|
-|**2026-10-26**|**Behavioural Quality Is Not Learning Utility: Objective Mismatch in Human Behaviour Models for Robot Learning**|Unconfirmed|[2610.34839](https://arxiv.org/abs/2610.34839)|**[link](https://objective-mismatch-hri.github.io/supplementary/)**|
 
 </div>
 
-<p class="page-summary">共 652 篇 · 第 13 / 14 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 672 篇 · 第 13 / 14 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
