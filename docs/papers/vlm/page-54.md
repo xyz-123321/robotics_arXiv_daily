@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 54 / 133 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 54 / 133 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-23**|**Reinforcing 3D Understanding in Point-VLMs via Geometric Reward Credit Assignment**|Unconfirmed|[2604.21160](http://arxiv.org/abs/2604.21160)|null|
+|**2026-04-22**|**Beyond Pixels: Introspective and Interactive Grounding for Visualization Agents**|Unconfirmed|[2604.21134](http://arxiv.org/abs/2604.21134)|null|
+|**2026-04-22**|**Weighting What Matters: Boosting Sample Efficiency in Medical Report Generation via Token Reweighting**|Unconfirmed|[2604.21082](http://arxiv.org/abs/2604.21082)|null|
 |**2026-04-22**|**Foveated Reasoning: Stateful, Action-based Visual Focusing for Vision-Language Models**|Unconfirmed|[2604.21079](http://arxiv.org/abs/2604.21079)|null|
 |**2026-04-22**|**InVitroVision: a Multi-Modal AI Model for Automated Description of Embryo Development using Natural Language**|Unconfirmed|[2604.21061](http://arxiv.org/abs/2604.21061)|null|
 |**2026-04-22**|**Thinking Like a Botanist: Challenging Multimodal Language Models with Intent-Driven Chain-of-Inquiry**|Unconfirmed|[2604.20983](http://arxiv.org/abs/2604.20983)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-20**|**Mitigating Multimodal Hallucination via Phase-wise Self-reward**|Unconfirmed|[2604.17982](http://arxiv.org/abs/2604.17982)|null|
 |**2026-04-20**|**From Heads to Neurons: Causal Attribution and Steering in Multi-Task Vision-Language Models**|Unconfirmed|[2604.17941](http://arxiv.org/abs/2604.17941)|**[link](https://github.com/petergit1/HONES)**|
 |**2026-04-20**|**SpaceDex: Generalizable Dexterous Grasping in Tiered Workspaces**|Unconfirmed|[2604.17888](http://arxiv.org/abs/2604.17888)|null|
-|**2026-04-20**|**When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias**|Unconfirmed|[2604.17768](http://arxiv.org/abs/2604.17768)|null|
-|**2026-04-19**|**BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs**|Unconfirmed|[2604.17629](http://arxiv.org/abs/2604.17629)|**[link](https://github.com/mainaksingha01/BioVLM)**|
-|**2026-04-19**|**PBSBench: A Multi-Level Vision-Language Framework and Benchmark for Hematopathology Whole Slide Image Interpretation**|Unconfirmed|[2604.17570](http://arxiv.org/abs/2604.17570)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 54 / 133 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 54 / 133 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

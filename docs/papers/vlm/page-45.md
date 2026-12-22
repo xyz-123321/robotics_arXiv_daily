@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 45 / 133 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 45 / 133 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-20**|**GTA-Net: Cooperative Game Theory for Vision-Language Alignment in Chest X-Ray Report Generation**|Unconfirmed|[2606.21915](http://arxiv.org/abs/2606.21915)|null|
+|**2026-06-20**|**Zero-Shot Vision-Language Models for Classroom Engagement Recognition: A Benchmark Study of Prompt Sensitivity and Cross-Dataset Generalization**|Unconfirmed|[2606.21861](http://arxiv.org/abs/2606.21861)|null|
+|**2026-06-19**|**HPP: Hierarchical Programmatic Probing for Long Video Understanding by Decoupling Perception and Reasoning**|Unconfirmed|[2606.21734](http://arxiv.org/abs/2606.21734)|**[link](https://awaisrauf.com/HPP)**|
 |**2026-06-19**|**Chehre: An Emoji-Prompted Video Dataset for Perceptually Diverse Facial Expression Recognition**|Unconfirmed|[2606.21657](http://arxiv.org/abs/2606.21657)|null|
 |**2026-06-19**|**T-MOR: Learning Motion-Aware Skeleton Representations for Human Action Recognition**|Unconfirmed|[2606.21607](http://arxiv.org/abs/2606.21607)|null|
 |**2026-06-19**|**Robot Critics that Sweat the Small Stuff**|Unconfirmed|[2606.21572](http://arxiv.org/abs/2606.21572)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-16**|**FinAcumen: Financial Multimodal Reasoning via Self-Evolving Experience Memory Harness**|Unconfirmed|[2606.17642](http://arxiv.org/abs/2606.17642)|**[link](https://github.com/CamelliaLilium/FinAcumen)**|
 |**2026-06-16**|**ERQA-Plus: A Diagnostic Benchmark for Reasoning in Embodied AI**|Unconfirmed|[2606.17639](http://arxiv.org/abs/2606.17639)|**[link](https://github.com/LUNAProject22/erqa-plus)**|
 |**2026-06-16**|**Divide, Deliberate, Decide: A Multi-Agent Framework for Fine-Grained Egocentric Action Recognition**|Unconfirmed|[2606.17627](http://arxiv.org/abs/2606.17627)|null|
-|**2026-06-16**|**Surrogate Assisted Pedestrian Protection Design via a Foundation Model Orchestrated Workflow**|Unconfirmed|[2606.17577](http://arxiv.org/abs/2606.17577)|null|
-|**2026-06-16**|**Reinforcing Dual-Path Reasoning in Spatial Vision Language Models**|Unconfirmed|[2606.17539](http://arxiv.org/abs/2606.17539)|null|
-|**2026-06-16**|**SPHINX: First Explain, Then Explore**|Unconfirmed|[2606.17482](http://arxiv.org/abs/2606.17482)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 45 / 133 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 45 / 133 页 · 显示 2201–2250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-44.html" rel="prev">上一页</a>

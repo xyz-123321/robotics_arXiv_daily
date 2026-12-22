@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 672 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -30,6 +30,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
+|**2026-12-18**|**Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning**|Harvard University<br>EPFL <small>[Source](https://arxiv.org/html/2612.31641)</small>|[2612.31641](https://arxiv.org/abs/2612.31641)|null|
+|**2026-12-18**|**What goals are ahead? Kerl: Kernel Mean Embedding to scale RL**|Unconfirmed|[2612.31531](https://arxiv.org/abs/2612.31531)|**[link](https://github.com/Simple-Robotics/kerl)**|
 |**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.31359)</small>|[2612.31359](https://arxiv.org/abs/2612.31359)|null|
 |**2026-12-18**|**Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning**|The George Washington University<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.30970)</small>|[2612.30970](https://arxiv.org/abs/2612.30970)|null|
 |**2026-12-18**|**ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.30834)</small>|[2612.30834](https://arxiv.org/abs/2612.30834)|null|
@@ -77,13 +80,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
 |**2026-12-16**|**Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda**|Unconfirmed|[2612.25789](https://arxiv.org/abs/2612.25789)|null|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Peking University<br>ByteDance <small>[Source](https://arxiv.org/html/2612.25745)</small>|[2612.25745](https://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
-|**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Unconfirmed|[2612.25728](https://arxiv.org/abs/2612.25728)|**[link](https://ru-arcl.github.io/ADAPT-M/)**|
-|**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Unconfirmed|[2612.25700](https://arxiv.org/abs/2612.25700)|null|
-|**2026-12-16**|**Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering**|Unconfirmed|[2612.25689](https://arxiv.org/abs/2612.25689)|null|
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 11 / 56 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 11 / 56 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-24**|**Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs**|Ben-Gurion University of the Negev <small>[Source](https://arxiv.org/html/2611.32705)</small>|[2611.32705](https://arxiv.org/abs/2611.32705)|null|
+|**2026-11-24**|**DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models**|Unconfirmed|[2611.32665](https://arxiv.org/abs/2611.32665)|null|
 |**2026-11-24**|**DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation**|University of California, San Diego<br>EPFL <small>[Source](https://arxiv.org/html/2611.32654)</small>|[2611.32654](https://arxiv.org/abs/2611.32654)|null|
 |**2026-11-24**|**ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2611.32639)</small>|[2611.32639](https://arxiv.org/abs/2611.32639)|null|
 |**2026-11-24**|**MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory**|Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.32564)</small>|[2611.32564](https://arxiv.org/abs/2611.32564)|**[link](https://jialong-peng.github.io/mxi-memicl/)**|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-22**|**Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models**|University of Alabama at Birmingham <small>[Source](https://arxiv.org/html/2611.29813)</small>|[2611.29813](https://arxiv.org/abs/2611.29813)|null|
 |**2026-11-22**|**JKO-GRPO: Augmenting GRPO with Wasserstein Proximal Steps for Flow-Matching VLAs**|IN <small>[Source](https://arxiv.org/html/2611.29646)</small>|[2611.29646](https://arxiv.org/abs/2611.29646)|null|
 |**2026-11-22**|**Detecting Is Not Choosing: What a World Model Needs to Keep a VLA Policy Safe**|Unconfirmed|[2611.29553](https://arxiv.org/abs/2611.29553)|**[link](https://openreview.net/forum?id=oIzsAcOuYl)**|
-|**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|University of Science and Technology of China<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.29501)</small>|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
-|**2026-11-22**|**Representation Alignment Is Only as Good as the Teacher&#x27;s Behavioral Structure**|The University of Tokyo<br>University of the Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.29483)</small>|[2611.29483](https://arxiv.org/abs/2611.29483)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 11 / 56 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 11 / 56 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

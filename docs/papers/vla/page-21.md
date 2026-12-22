@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 21 / 56 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 21 / 56 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|Unconfirmed|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|
+|**2026-10-02**|**MixVLA: Adaptive Mixing of Non-Invariant Information for Generalizable Vision-Language-Action Models**|Unconfirmed|[2610.02898](http://arxiv.org/abs/2610.02898)|null|
 |**2026-10-02**|**FastOPD: On-Policy Distillation for Lightweight VLA Deployment**|Unconfirmed|[2610.02832](http://arxiv.org/abs/2610.02832)|**[link](https://fastopd.github.io/)**|
 |**2026-10-02**|**SARI: Phase-Split Sim-Real Co-Training for Contact-Rich Manipulation**|Unconfirmed|[2610.02804](http://arxiv.org/abs/2610.02804)|null|
 |**2026-10-02**|**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**|Unconfirmed|[2610.02802](http://arxiv.org/abs/2610.02802)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**Cue the Flow: Steering Flow-Matching Policies for Open-World Delivery Manipulation**|Unconfirmed|[2609.38989](http://arxiv.org/abs/2609.38989)|**[link](https://hatchetproject.github.io/delivery_steer/)**|
 |**2026-09-30**|**PRICE the Action Chunks: Physical Relational Credit Assignment for Embodied Reinforcement Learning**|Unconfirmed|[2609.38890](http://arxiv.org/abs/2609.38890)|null|
 |**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
-|**2026-09-29**|**EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation**|Unconfirmed|[2609.38046](http://arxiv.org/abs/2609.38046)|null|
-|**2026-09-29**|**Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents**|Unconfirmed|[2609.37810](http://arxiv.org/abs/2609.37810)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 21 / 56 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 21 / 56 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

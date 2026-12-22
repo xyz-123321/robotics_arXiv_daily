@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 22 / 133 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 22 / 133 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-23**|**Can Vision-Language Models Analyze Human-Centered Video? Mapping Model Capabilities and Human-AI Collaborative Workflows**|Unconfirmed|[2609.27327](http://arxiv.org/abs/2609.27327)|null|
+|**2026-09-23**|**What Converges in the Platonic Representation Hypothesis? Structure over Geometry**|Unconfirmed|[2609.27252](http://arxiv.org/abs/2609.27252)|null|
+|**2026-09-22**|**Feed the Panel Dimensions, Not Verdicts: Rubric-Decomposed Fusion of Vision-Language Aesthetic Judges**|Unconfirmed|[2609.27110](http://arxiv.org/abs/2609.27110)|null|
 |**2026-09-22**|**Evaluating the Semantic-to-Geometric Gap in Adversarial Defenses Against Vision-Language Model-Based Plagiarism**|Unconfirmed|[2609.26733](http://arxiv.org/abs/2609.26733)|null|
 |**2026-09-22**|**Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding**|Unconfirmed|[2609.26638](http://arxiv.org/abs/2609.26638)|null|
 |**2026-09-22**|**Semantically-Guided Domain Randomization for Industrial Object Detection in Low-Image-Budget Regimes**|Unconfirmed|[2609.26505](http://arxiv.org/abs/2609.26505)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-18**|**Touvigation: Embodied Adaptive Object Acquisition for Blind and Low-Vision Users in Unfamiliar Indoor Environments**|Unconfirmed|[2609.21828](http://arxiv.org/abs/2609.21828)|null|
 |**2026-09-18**|**Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation**|Unconfirmed|[2609.21767](http://arxiv.org/abs/2609.21767)|**[link](https://github.com/rapid-vlm/rapid-vlm-rl)**|
 |**2026-09-18**|**Beyond Benchmark Scores: Auditing Medical Vision-Language Models for Chest X-Ray Tuberculosis Screening**|Unconfirmed|[2609.21763](http://arxiv.org/abs/2609.21763)|null|
-|**2026-09-18**|**ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction**|Unconfirmed|[2609.21755](http://arxiv.org/abs/2609.21755)|null|
-|**2026-09-18**|**Configurable Multi-Stage Vision Pipeline for Crop Disease and Pest Diagnosis**|Unconfirmed|[2609.21651](http://arxiv.org/abs/2609.21651)|null|
-|**2026-09-18**|**From Retrieval to Recognition:How Vision--Language Models Become OCR Specialists**|Unconfirmed|[2609.21543](http://arxiv.org/abs/2609.21543)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 22 / 133 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 22 / 133 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

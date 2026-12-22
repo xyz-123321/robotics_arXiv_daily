@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 6 / 22 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 6 / 22 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.27338)</small>|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
+|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Xiamen University<br>Chery NEXTAI Research Institute <small>[Source](https://arxiv.org/html/2611.27181)</small>|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
+|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
 |**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Oxford Robotics Institute<br>University of Oxford <small>[Source](https://arxiv.org/html/2611.26596)</small>|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
 |**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|University of Arkansas<br>University of Stuttgart <small>[Source](https://arxiv.org/html/2611.26565)</small>|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
 |**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|Unconfirmed|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-11**|**Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles**|Simon Fraser University<br>BC <small>[Source](https://arxiv.org/html/2611.14853)</small>|[2611.14853](https://arxiv.org/abs/2611.14853)|null|
 |**2026-11-10**|**Personalized Affective Perception via Continual Learning in Human-Agent Negotiation**|Unconfirmed|[2611.14247](http://arxiv.org/abs/2611.14247)|null|
 |**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|The Hong Kong Polytechnic University<br>College of Information Science and Technology <small>[Source](https://arxiv.org/html/2611.13929)</small>|[2611.13929](http://arxiv.org/abs/2611.13929)|null|
-|**2026-11-16**|**AHEADance: Anticipatory Humanoid Dance from Streaming Audio**|Unconfirmed|[2611.13370](http://arxiv.org/abs/2611.13370)|null|
-|**2026-11-09**|**Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation**|University of Genoa<br>DIBRIS <small>[Source](https://arxiv.org/html/2611.12409)</small>|[2611.12409](http://arxiv.org/abs/2611.12409)|null|
-|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2611.11665)</small>|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 6 / 22 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 6 / 22 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 43 / 56 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 43 / 56 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-23**|**Universal Pose Pretraining for Generalizable Vision-Language-Action Policies**|Unconfirmed|[2602.19710](http://arxiv.org/abs/2602.19710)|**[link](https://hetolin.github.io/PoseVLA)**|
+|**2026-02-22**|**TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics**|Unconfirmed|[2602.19313](http://arxiv.org/abs/2602.19313)|null|
 |**2026-02-22**|**The Price Is Not Right: Neuro-Symbolic Methods Outperform VLAs on Structured Long-Horizon Manipulation Tasks with Significantly Lower Energy Consumption**|Unconfirmed|[2602.19260](http://arxiv.org/abs/2602.19260)|null|
 |**2026-02-21**|**Habilis- $β$ : A Fast-Motion and Long-Lasting On-Device Vision-Language-Action Model**|Unconfirmed|[2602.18813](http://arxiv.org/abs/2602.18813)|null|
 |**2026-02-20**|**VLANeXt: Recipes for Building Strong VLA Models**|Unconfirmed|[2602.18532](http://arxiv.org/abs/2602.18532)|**[link](https://dravenalg.github.io/VLANeXt/)**|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-11**|**BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation**|Unconfirmed|[2602.09849](http://arxiv.org/abs/2602.09849)|null|
 |**2026-02-10**|**NavDreamer: Video Models as Zero-Shot 3D Navigators**|Unconfirmed|[2602.09765](http://arxiv.org/abs/2602.09765)|null|
 |**2026-02-10**|**Rethinking Visual-Language-Action Model Scaling: Alignment, Mixture, and Regularization**|Unconfirmed|[2602.09722](http://arxiv.org/abs/2602.09722)|null|
-|**2026-02-10**|**AutoFly: Vision-Language-Action Model for UAV Autonomous Navigation in the Wild**|Unconfirmed|[2602.09657](http://arxiv.org/abs/2602.09657)|null|
-|**2026-02-10**|**Sci-VLA: Agentic VLA Inference Plugin for Long-Horizon Tasks in Scientific Experiments**|Unconfirmed|[2602.09430](http://arxiv.org/abs/2602.09430)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 43 / 56 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 43 / 56 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

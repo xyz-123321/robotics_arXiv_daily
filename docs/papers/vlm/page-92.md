@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 92 / 133 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 92 / 133 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-24**|**MedSAM3: Delving into Segment Anything with Medical Concepts**|Unconfirmed|[2511.19046](http://arxiv.org/abs/2511.19046)|**[link](https://github.com/Joey-S-Liu/MedSAM3)**|
+|**2025-11-24**|**Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric**|Unconfirmed|[2511.19032](http://arxiv.org/abs/2511.19032)|**[link](https://github.com/xiangjieSui/Bench-C)**|
+|**2025-11-24**|**Rethinking Plant Disease Diagnosis: Bridging the Academic-Practical Gap with Vision Transformers and Zero-Shot Learning**|Unconfirmed|[2511.18989](http://arxiv.org/abs/2511.18989)|null|
 |**2025-11-21**|**RynnVLA-002: A Unified Vision-Language-Action and World Model**|Unconfirmed|[2511.17502](http://arxiv.org/abs/2511.17502)|null|
 |**2025-11-21**|**Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small Multimodal Models**|Unconfirmed|[2511.17487](http://arxiv.org/abs/2511.17487)|**[link](https://web.stanford.edu/~markendo/projects/downscaling_intelligence)**|
 |**2025-11-21**|**Counterfactual World Models via Digital Twin-conditioned Video Diffusion**|Unconfirmed|[2511.17481](http://arxiv.org/abs/2511.17481)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-19**|**Hierarchical Semantic Tree Anchoring for CLIP-Based Class-Incremental Learning**|Unconfirmed|[2511.15633](http://arxiv.org/abs/2511.15633)|**[link](https://github.com/LAMDA-CL/NeurIPS2026-HASTEN)**|
 |**2025-11-19**|**The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification**|Unconfirmed|[2511.15622](http://arxiv.org/abs/2511.15622)|null|
 |**2025-11-19**|**When to Think and When to Look: Uncertainty-Guided Lookback**|Unconfirmed|[2511.15613](http://arxiv.org/abs/2511.15613)|null|
-|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
-|**2025-11-19**|**AVATAAR: Agentic Video Answering via Temporal Adaptive Alignment and Reasoning**|Unconfirmed|[2511.15578](http://arxiv.org/abs/2511.15578)|null|
-|**2025-11-19**|**Computer-Use Agents as Judges for Generative User Interface**|Unconfirmed|[2511.15567](http://arxiv.org/abs/2511.15567)|**[link](https://showlab.github.io/AUI)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 92 / 133 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 92 / 133 页 · 显示 4551–4600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-91.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 130 / 133 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 130 / 133 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-129.html" rel="prev">上一页</a>
@@ -34,6 +34,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-22**|**Vision language models are unreliable at trivial spatial cognition**|Unconfirmed|[2504.16061](http://arxiv.org/abs/2504.16061)|null|
+|**2025-04-22**|**Vision-Language Models Are Not Pragmatically Competent in Referring Expression Generation**|Unconfirmed|[2504.16060](http://arxiv.org/abs/2504.16060)|**[link](https://vlm-reg.github.io/)**|
+|**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|Unconfirmed|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
 |**2025-04-22**|**LiveCC: Learning Video LLM with Streaming Speech Transcription at Scale**|Unconfirmed|[2504.16030](http://arxiv.org/abs/2504.16030)|null|
 |**2025-04-24**|**Meta-Entity Driven Triplet Mining for Aligning Medical Vision-Language Models**|Unconfirmed|[2504.15929](http://arxiv.org/abs/2504.15929)|null|
 |**2025-04-21**|**CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting**|Unconfirmed|[2504.15485](http://arxiv.org/abs/2504.15485)|**[link](https://github.com/atinpothiraj/CAPTURe)**|
@@ -81,13 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-15**|**Co-STAR: Collaborative Curriculum Self-Training with Adaptive Regularization for Source-Free Video Domain Adaptation**|Unconfirmed|[2504.11669](http://arxiv.org/abs/2504.11669)|**[link](https://github.com/Plrbear/Co-Star)**|
 |**2025-04-17**|**PATFinger: Prompt-Adapted Transferable Fingerprinting against Unauthorized Multimodal Dataset Usage**|Unconfirmed|[2504.11509](http://arxiv.org/abs/2504.11509)|null|
 |**2025-04-15**|**From Gaze to Insight: Bridging Human Visual Attention and Vision Language Model Explanation for Weakly-Supervised Medical Image Segmentation**|Unconfirmed|[2504.11368](http://arxiv.org/abs/2504.11368)|**[link](https://github.com/jingkunchen/FGI)**|
-|**2025-04-17**|**UI-E2I-Synth: Advancing GUI Grounding with Large-Scale Instruction Synthesis**|Unconfirmed|[2504.11257](http://arxiv.org/abs/2504.11257)|null|
-|**2025-04-15**|**R-TPT: Improving Adversarial Robustness of Vision-Language Models through Test-Time Prompt Tuning**|Unconfirmed|[2504.11195](http://arxiv.org/abs/2504.11195)|**[link](https://github.com/TomSheng21/R-TPT)**|
-|**2025-06-30**|**Benchmarking Vision Language Models on German Factual Data**|Unconfirmed|[2504.11108](http://arxiv.org/abs/2504.11108)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 130 / 133 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 130 / 133 页 · 显示 6451–6500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-129.html" rel="prev">上一页</a>

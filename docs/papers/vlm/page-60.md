@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 60 / 133 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 60 / 133 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-03**|**Fine-tuning DeepSeek-OCR-2 for Molecular Structure Recognition**|Unconfirmed|[2604.03476](http://arxiv.org/abs/2604.03476)|null|
+|**2026-04-03**|**RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation**|Unconfirmed|[2604.03454](http://arxiv.org/abs/2604.03454)|null|
+|**2026-04-03**|**CoME-VL: Scaling Complementary Multi-Encoder Vision-Language Learning**|Unconfirmed|[2604.03231](http://arxiv.org/abs/2604.03231)|null|
 |**2026-04-03**|**The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling**|Unconfirmed|[2604.03191](http://arxiv.org/abs/2604.03191)|null|
 |**2026-04-03**|**EffiMiniVLM: A Compact Dual-Encoder Regression Framework**|Unconfirmed|[2604.03172](http://arxiv.org/abs/2604.03172)|null|
 |**2026-04-03**|**Chart-RL: Policy Optimization Reinforcement Learning for Enhanced Visual Reasoning in Chart Question Answering with Vision Language Models**|Unconfirmed|[2604.03157](http://arxiv.org/abs/2604.03157)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-01**|**A 4D Representation for Training-Free Agentic Reasoning from Monocular Laparoscopic Video**|Unconfirmed|[2604.00867](http://arxiv.org/abs/2604.00867)|null|
 |**2026-04-01**|**LinguDistill: Recovering Linguistic Ability in Vision- Language Models via Selective Cross-Modal Distillation**|Unconfirmed|[2604.00829](http://arxiv.org/abs/2604.00829)|null|
 |**2026-04-01**|**Continual Vision-Language Learning for Remote Sensing: Benchmarking and Analysis**|Unconfirmed|[2604.00820](http://arxiv.org/abs/2604.00820)|null|
-|**2026-04-01**|**An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models**|Unconfirmed|[2604.00784](http://arxiv.org/abs/2604.00784)|null|
-|**2026-04-01**|**IWP: Token Pruning as Implicit Weight Pruning in Large Vision Language Models**|Unconfirmed|[2604.00757](http://arxiv.org/abs/2604.00757)|null|
-|**2026-04-01**|**HarassGuard: Detecting Harassment Behaviors in Social Virtual Reality with Vision-Language Models**|Unconfirmed|[2604.00592](http://arxiv.org/abs/2604.00592)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 60 / 133 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 60 / 133 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>

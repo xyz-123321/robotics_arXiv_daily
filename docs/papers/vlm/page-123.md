@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 123 / 133 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 123 / 133 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-30**|**CSVQA: A Chinese Multimodal Benchmark for Evaluating STEM Reasoning Capabilities of VLMs**|Unconfirmed|[2505.24120](http://arxiv.org/abs/2505.24120)|null|
+|**2025-05-29**|**mRAG: Elucidating the Design Space of Multi-modal Retrieval-Augmented Generation**|Unconfirmed|[2505.24073](http://arxiv.org/abs/2505.24073)|null|
+|**2025-05-29**|**Multi-RAG: A Multimodal Retrieval-Augmented Generation System for Adaptive Video Understanding**|Unconfirmed|[2505.23990](http://arxiv.org/abs/2505.23990)|null|
 |**2025-05-29**|**ZeroGUI: Automating Online GUI Learning at Zero Human Cost**|Unconfirmed|[2505.23762](http://arxiv.org/abs/2505.23762)|**[link](https://github.com/opengvlab/zerogui)**|
 |**2025-05-29**|**Puzzled by Puzzles: When Vision-Language Models Can't Take a Hint**|Unconfirmed|[2505.23759](http://arxiv.org/abs/2505.23759)|**[link](https://github.com/kyunnilee/visual_puzzles)**|
 |**2025-05-29**|**To Trust Or Not To Trust Your Vision-Language Model's Prediction**|Unconfirmed|[2505.23745](http://arxiv.org/abs/2505.23745)|**[link](https://github.com/epfl-imos/trustvlm)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-27**|**LazyVLM: Neuro-Symbolic Approach to Video Analytics**|Unconfirmed|[2505.21459](http://arxiv.org/abs/2505.21459)|null|
 |**2025-05-27**|**DeCAF: Decentralized Consensus-And-Factorization for Low-Rank Adaptation of Foundation Models**|Unconfirmed|[2505.21382](http://arxiv.org/abs/2505.21382)|null|
 |**2025-05-27**|**XBOUND: Exploring the Capability Boundaries of Device-Control Agents through Trajectory Tree Exploration**|Unconfirmed|[2505.21279](http://arxiv.org/abs/2505.21279)|null|
-|**2025-05-27**|**Interpreting Social Bias in LVLMs via Information Flow Analysis and Multi-Round Dialogue Evaluation**|Unconfirmed|[2505.21106](http://arxiv.org/abs/2505.21106)|null|
-|**2025-05-27**|**DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response**|Unconfirmed|[2505.21089](http://arxiv.org/abs/2505.21089)|**[link](https://github.com/Junjue-Wang/DisasterM3)**|
-|**2025-05-27**|**LPOI: Listwise Preference Optimization for Vision Language Models**|Unconfirmed|[2505.21061](http://arxiv.org/abs/2505.21061)|**[link](https://github.com/fatemehpesaran310/lpoi)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 123 / 133 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 123 / 133 页 · 显示 6101–6150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-122.html" rel="prev">上一页</a>

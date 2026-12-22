@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 25 / 90 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 25 / 90 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-15**|**SAVLA: Symmetry-Aware Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2609.16641](http://arxiv.org/abs/2609.16641)|null|
+|**2026-09-15**|**ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation**|Unconfirmed|[2609.16586](http://arxiv.org/abs/2609.16586)|**[link](https://proxidex.github.io/)**|
+|**2026-09-15**|**Beyond Gestures: Estimating Full Hand Pose and Contact Forces from Wrist-Worn Pressure Sensor Array**|Unconfirmed|[2609.16518](http://arxiv.org/abs/2609.16518)|null|
+|**2026-09-14**|**ManiSkillFormer: Demonstration-Free Compositional Manipulation via Task-Conditioned Geometric Contracts**|Unconfirmed|[2609.16331](http://arxiv.org/abs/2609.16331)|null|
 |**2026-09-14**|**Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing**|Unconfirmed|[2609.15921](http://arxiv.org/abs/2609.15921)|null|
 |**2026-09-14**|**Uncertainty-Guided Sparse Refinement for Action Chunking Transformer Policies**|Unconfirmed|[2609.15840](http://arxiv.org/abs/2609.15840)|null|
 |**2026-09-14**|**Continuous Manifold-Decomposed Impedance Retargeting for Contact-Rich Imitation Learning**|Unconfirmed|[2609.15716](http://arxiv.org/abs/2609.15716)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-09**|**HaWMPO: Hallucination-Aware World Model-based Policy Optimization for Generalist Robot Policy**|Unconfirmed|[2609.09941](http://arxiv.org/abs/2609.09941)|null|
 |**2026-09-09**|**InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds**|Unconfirmed|[2609.09821](http://arxiv.org/abs/2609.09821)|**[link](https://scripter36.github.io/projects/instantmimic/)**|
 |**2026-09-09**|**GTA-2: A Multi-VLM Framework for Synthesizing Robot Manipulation Skills via Grounded Task Axes**|Unconfirmed|[2609.09808](http://arxiv.org/abs/2609.09808)|null|
-|**2026-09-09**|**JEPA Policy: Diffusion-Free Imitation Learning via Paired Action and Future Representation Prediction**|Unconfirmed|[2609.09630](http://arxiv.org/abs/2609.09630)|**[link](https://github.com/jiejie567/JEPA-Policy)**|
-|**2026-09-09**|**Compact Visuotactile World Models for Lifting: Prediction, Reward Alignment, and Force Constraints**|Unconfirmed|[2609.09597](http://arxiv.org/abs/2609.09597)|null|
-|**2026-09-09**|**Modality-Decoupled Federated Learning for Privacy-Preserving Embodied Intelligence in 6G**|Unconfirmed|[2609.09591](http://arxiv.org/abs/2609.09591)|null|
-|**2026-09-08**|**Actuator Dynamics Curricula for Narrow-Viability Tasks in Legged Robot Learning**|Unconfirmed|[2609.09492](http://arxiv.org/abs/2609.09492)|**[link](https://saxionmechatronics.github.io/adc/)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 25 / 90 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 25 / 90 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>

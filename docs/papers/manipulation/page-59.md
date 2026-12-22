@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 59 / 90 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 59 / 90 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-19**|**SurgiPose: Estimating Surgical Tool Kinematics from Monocular Video for Surgical Robot Learning**|Unconfirmed|[2512.18068](http://arxiv.org/abs/2512.18068)|null|
+|**2025-12-19**|**Embodied4C: Measuring What Matters for Embodied Vision-Language Navigation**|Unconfirmed|[2512.18028](http://arxiv.org/abs/2512.18028)|null|
+|**2025-12-19**|**Robotic VLA Benefits from Joint Learning with Motion Image Diffusion**|Unconfirmed|[2512.18007](http://arxiv.org/abs/2512.18007)|**[link](https://vla-motion.github.io/)**|
+|**2025-12-19**|**Distributionally Robust Imitation Learning: Layered Control Architecture for Certifiable Autonomy**|Unconfirmed|[2512.17899](http://arxiv.org/abs/2512.17899)|null|
 |**2025-12-19**|**AnyTask: an Automated Task and Data Generation Framework for Advancing Sim-to-Real Policy Learning**|Unconfirmed|[2512.17853](http://arxiv.org/abs/2512.17853)|null|
 |**2025-12-19**|**Kinematics-Aware Diffusion Policy with Consistent 3D Observation and Action Space for Whole-Arm Robotic Manipulation**|Unconfirmed|[2512.17568](http://arxiv.org/abs/2512.17568)|**[link](https://kinematics-aware-diffusion-policy.github.io)**|
 |**2025-12-19**|**Learning-Based Safety-Aware Task Scheduling for Efficient Human-Robot Collaboration**|Unconfirmed|[2512.17560](http://arxiv.org/abs/2512.17560)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-10**|**One-Shot Real-World Demonstration Synthesis for Scalable Bimanual Manipulation**|Unconfirmed|[2512.09297](http://arxiv.org/abs/2512.09297)|**[link](https://hnuzhy.github.io/projects/BiDemoSyn/)**|
 |**2025-12-10**|**UPETrack: Unidirectional Position Estimation for Tracking Occluded Deformable Linear Objects**|Unconfirmed|[2512.09283](http://arxiv.org/abs/2512.09283)|null|
 |**2025-12-09**|**Masked Generative Policy for Robotic Control**|Unconfirmed|[2512.09101](http://arxiv.org/abs/2512.09101)|null|
-|**2025-12-09**|**Bridging Scale Discrepancies in Robotic Control via Language-Based Action Representations**|Unconfirmed|[2512.08548](http://arxiv.org/abs/2512.08548)|null|
-|**2025-12-09**|**Curriculum Guided Massive Multi Agent System Solving For Robust Long Horizon Tasks**|Unconfirmed|[2512.08545](http://arxiv.org/abs/2512.08545)|null|
-|**2025-12-09**|**Learning Robot Manipulation from Audio World Models**|Unconfirmed|[2512.08405](http://arxiv.org/abs/2512.08405)|null|
-|**2025-12-09**|**Embodied Tree of Thoughts: Deliberate Manipulation Planning with Embodied World Model**|Unconfirmed|[2512.08188](http://arxiv.org/abs/2512.08188)|**[link](https://embodied-tree-of-thoughts.github.io)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 59 / 90 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 59 / 90 页 · 显示 2901–2950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-58.html" rel="prev">上一页</a>

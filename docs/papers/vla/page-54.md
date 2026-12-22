@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 54 / 56 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 54 / 56 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>
@@ -33,6 +33,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-31**|**XRoboToolkit: A Cross-Platform Framework for Robot Teleoperation**|Unconfirmed|[2508.00097](http://arxiv.org/abs/2508.00097)|**[link](https://github.com/XR-Robotics)**|
+|**2025-07-31**|**villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models**|Unconfirmed|[2507.23682](http://arxiv.org/abs/2507.23682)|**[link](https://aka.ms/villa-x)**|
 |**2025-07-30**|**Spec-VLA: Speculative Decoding for Vision-Language-Action Models with Relaxed Acceptance**|Unconfirmed|[2507.22424](http://arxiv.org/abs/2507.22424)|null|
 |**2025-07-23**|**InstructVLA: Vision-Language-Action Instruction Tuning from Understanding to Manipulation**|Unconfirmed|[2507.17520](http://arxiv.org/abs/2507.17520)|null|
 |**2025-07-23**|**ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents**|Unconfirmed|[2507.17462](http://arxiv.org/abs/2507.17462)|null|
@@ -81,12 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-11**|**EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models**|Unconfirmed|[2506.10100](http://arxiv.org/abs/2506.10100)|null|
 |**2025-06-11**|**SAFE: Multitask Failure Detection for Vision-Language-Action Models**|Unconfirmed|[2506.09937](http://arxiv.org/abs/2506.09937)|**[link](https://vla-safe.github.io/)**|
 |**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|Unconfirmed|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
-|**2025-06-17**|**An Open-Source Software Toolkit & Benchmark Suite for the Evaluation and Adaptation of Multimodal Action Models**|Unconfirmed|[2506.09172](http://arxiv.org/abs/2506.09172)|null|
-|**2025-06-10**|**FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency**|Unconfirmed|[2506.08822](http://arxiv.org/abs/2506.08822)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 54 / 56 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 54 / 56 页 · 显示 2651–2700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-53.html" rel="prev">上一页</a>

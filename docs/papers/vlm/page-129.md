@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 129 / 133 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 129 / 133 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-30**|**Black-Box Visual Prompt Engineering for Mitigating Object Hallucination in Large Vision Language Models**|Unconfirmed|[2504.21559](http://arxiv.org/abs/2504.21559)|null|
+|**2025-04-30**|**RoboGround: Robotic Manipulation with Grounded Vision-Language Priors**|Unconfirmed|[2504.21530](http://arxiv.org/abs/2504.21530)|null|
+|**2025-04-30**|**Vision-Language Model-Based Semantic-Guided Imaging Biomarker for Early Lung Cancer Detection**|Unconfirmed|[2504.21344](http://arxiv.org/abs/2504.21344)|**[link](https://github.com/luotingzhuang/CLIP_nodule)**|
 |**2025-04-29**|**MemeBLIP2: A novel lightweight multimodal system to detect harmful memes**|Unconfirmed|[2504.21226](http://arxiv.org/abs/2504.21226)|null|
 |**2025-04-29**|**GLIP-OOD: Zero-Shot Graph OOD Detection with Foundation Model**|Unconfirmed|[2504.21186](http://arxiv.org/abs/2504.21186)|null|
 |**2025-04-29**|**Token-Level Prompt Mixture with Parameter-Free Routing for Federated Domain Generalization**|Unconfirmed|[2504.21063](http://arxiv.org/abs/2504.21063)|**[link](https://github.com/GongShuai8210/TRIP)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-22**|**MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention**|Unconfirmed|[2504.16083](http://arxiv.org/abs/2504.16083)|null|
 |**2025-04-22**|**MR. Video: "MapReduce" is the Principle for Long Video Understanding**|Unconfirmed|[2504.16082](http://arxiv.org/abs/2504.16082)|**[link](https://github.com/ziqipang/MR-Video)**|
 |**2025-04-22**|**Describe Anything: Detailed Localized Image and Video Captioning**|Unconfirmed|[2504.16072](http://arxiv.org/abs/2504.16072)|**[link](https://describe-anything.github.io/)**|
-|**2025-04-22**|**Vision language models are unreliable at trivial spatial cognition**|Unconfirmed|[2504.16061](http://arxiv.org/abs/2504.16061)|null|
-|**2025-04-22**|**Vision-Language Models Are Not Pragmatically Competent in Referring Expression Generation**|Unconfirmed|[2504.16060](http://arxiv.org/abs/2504.16060)|**[link](https://vlm-reg.github.io/)**|
-|**2025-04-22**|**Evaluating Vision Language Models (VLMs) for Radiology: A Comprehensive Analysis**|Unconfirmed|[2504.16047](http://arxiv.org/abs/2504.16047)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 129 / 133 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 129 / 133 页 · 显示 6401–6450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-128.html" rel="prev">上一页</a>

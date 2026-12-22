@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 48 / 90 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 48 / 90 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-23**|**OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation**|Unconfirmed|[2603.19201](http://arxiv.org/abs/2603.19201)|**[link](https://mrsecant.github.io/OmniVTA)**|
+|**2026-03-19**|**Sparse Autoencoders Reveal Interpretable and Steerable Features in VLA Models**|Unconfirmed|[2603.19183](http://arxiv.org/abs/2603.19183)|null|
+|**2026-03-20**|**Articulated-Body Dynamics Network: Dynamics-Grounded Prior for Robot Learning**|Unconfirmed|[2603.19078](http://arxiv.org/abs/2603.19078)|null|
+|**2026-03-19**|**Safety-Guaranteed Imitation Learning from Nonlinear Model Predictive Control for Spacecraft Close Proximity Operations**|Unconfirmed|[2603.18910](http://arxiv.org/abs/2603.18910)|null|
 |**2026-03-19**|**V-Dreamer: Automating Robotic Simulation and Trajectory Synthesis via Video Generation Priors**|Unconfirmed|[2603.18811](http://arxiv.org/abs/2603.18811)|null|
 |**2026-03-19**|**ViTac-Tracing: Visual-Tactile Imitation Learning of Deformable Object Tracing**|Unconfirmed|[2603.18784](http://arxiv.org/abs/2603.18784)|null|
 |**2026-03-19**|**MemoAct: Atkinson-Shiffrin-Inspired Memory-Augmented Visuomotor Policy for Robotic Manipulation**|Unconfirmed|[2603.18494](http://arxiv.org/abs/2603.18494)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-15**|**A Real-Time Neuro-Symbolic Ethical Governor for Safe Decision Control in Autonomous Robotic Manipulation**|Unconfirmed|[2603.14221](http://arxiv.org/abs/2603.14221)|null|
 |**2026-03-15**|**On Globally Optimal Stochastic Policy Gradient Methods for Domain Randomized LQR Synthesis**|Unconfirmed|[2603.14197](http://arxiv.org/abs/2603.14197)|null|
 |**2026-03-14**|**ToMPC: Task-oriented Model Predictive Control via ADMM for Safe Robotic Manipulation**|Unconfirmed|[2603.13944](http://arxiv.org/abs/2603.13944)|null|
-|**2026-03-14**|**SmoothVLA: Aligning Vision-Language-Action Models with Physical Constraints via Intrinsic Smoothness Optimization**|Unconfirmed|[2603.13925](http://arxiv.org/abs/2603.13925)|null|
-|**2026-03-14**|**GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization**|Unconfirmed|[2603.13832](http://arxiv.org/abs/2603.13832)|null|
-|**2026-03-14**|**ST-VLA: Enabling 4D-Aware Spatiotemporal Understanding for General Robot Manipulation**|Unconfirmed|[2603.13788](http://arxiv.org/abs/2603.13788)|null|
-|**2026-03-14**|**KoopmanFlow: Spectrally Decoupled Generative Control Policy via Koopman Structural Bias**|Unconfirmed|[2603.13781](http://arxiv.org/abs/2603.13781)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 48 / 90 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 48 / 90 页 · 显示 2351–2400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-47.html" rel="prev">上一页</a>

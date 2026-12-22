@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 53 / 56 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 53 / 56 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -34,6 +34,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-09**|**Leveraging Vision-Language Large Models for Interpretable Video Action Recognition with Semantic Tokenization**|Unconfirmed|[2509.05695](http://arxiv.org/abs/2509.05695)|null|
+|**2025-09-06**|**SpecPrune-VLA: Accelerating Vision-Language-Action Models via Action-Aware Self-Speculative Pruning**|Unconfirmed|[2509.05614](http://arxiv.org/abs/2509.05614)|**[link](https://github.com/alexwhz-sjtu/SpecPrune-VLA)**|
 |**2025-09-06**|**OccVLA: Vision-Language-Action Model with Implicit 3D Occupancy Supervision**|Unconfirmed|[2509.05578](http://arxiv.org/abs/2509.05578)|null|
 |**2025-09-05**|**OpenEgo: A Large-Scale Multimodal Egocentric Dataset for Dexterous Manipulation**|Unconfirmed|[2509.05513](http://arxiv.org/abs/2509.05513)|null|
 |**2025-09-05**|**FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Action Flow Policies**|Unconfirmed|[2509.04996](http://arxiv.org/abs/2509.04996)|null|
@@ -82,12 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-04**|**CO-RFT: Efficient Fine-Tuning of Vision-Language-Action Models through Chunked Offline Reinforcement Learning**|Unconfirmed|[2508.02219](http://arxiv.org/abs/2508.02219)|null|
 |**2025-08-04**|**FedVLA: Federated Vision-Language-Action Learning with Dual Gating Mixture-of-Experts for Robotic Manipulation**|Unconfirmed|[2508.02190](http://arxiv.org/abs/2508.02190)|null|
 |**2025-08-04**|**RICL: Adding In-Context Adaptability to Pre-Trained Vision-Language-Action Models**|Unconfirmed|[2508.02062](http://arxiv.org/abs/2508.02062)|null|
-|**2025-07-31**|**XRoboToolkit: A Cross-Platform Framework for Robot Teleoperation**|Unconfirmed|[2508.00097](http://arxiv.org/abs/2508.00097)|**[link](https://github.com/XR-Robotics)**|
-|**2025-07-31**|**villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models**|Unconfirmed|[2507.23682](http://arxiv.org/abs/2507.23682)|**[link](https://aka.ms/villa-x)**|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 53 / 56 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 53 / 56 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

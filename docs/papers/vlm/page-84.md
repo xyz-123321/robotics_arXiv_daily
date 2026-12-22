@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 84 / 133 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 84 / 133 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-26**|**See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning**|Unconfirmed|[2512.22120](http://arxiv.org/abs/2512.22120)|null|
+|**2025-12-26**|**Look Closer! An Adversarial Parametric Editing Framework for Hallucination Mitigation in VLMs**|Unconfirmed|[2512.21999](http://arxiv.org/abs/2512.21999)|**[link](https://github.com/hujiayu1223/ALEAHallu)**|
+|**2025-12-26**|**LVLM-Aided Alignment of Task-Specific Vision Models**|Unconfirmed|[2512.21985](http://arxiv.org/abs/2512.21985)|null|
 |**2025-12-26**|**Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?**|Unconfirmed|[2512.21871](http://arxiv.org/abs/2512.21871)|null|
 |**2025-12-26**|**Frozen LVLMs for Micro-Video Recommendation: A Systematic Study of Feature Extraction and Fusion**|Unconfirmed|[2512.21863](http://arxiv.org/abs/2512.21863)|null|
 |**2025-12-26**|**Training-free Conditional Image Embedding Framework Leveraging Large Vision Language Models**|Unconfirmed|[2512.21860](http://arxiv.org/abs/2512.21860)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-23**|**LoLA: Long Horizon Latent Action Learning for General Robot Manipulation**|Unconfirmed|[2512.20166](http://arxiv.org/abs/2512.20166)|null|
 |**2025-12-23**|**SE360: Semantic Edit in 360 $^\circ$ Panoramas via Hierarchical Data Construction**|Unconfirmed|[2512.19943](http://arxiv.org/abs/2512.19943)|null|
 |**2025-12-22**|**Beyond CLIP: Knowledge-Enhanced Multimodal Transformers for Cross-Modal Alignment in Diabetic Retinopathy Diagnosis**|Unconfirmed|[2512.19663](http://arxiv.org/abs/2512.19663)|null|
-|**2025-12-22**|**CASA: Cross-Attention via Self-Attention for Efficient Vision-Language Fusion**|Unconfirmed|[2512.19535](http://arxiv.org/abs/2512.19535)|null|
-|**2025-12-22**|**QuantiPhy: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models**|Unconfirmed|[2512.19526](http://arxiv.org/abs/2512.19526)|null|
-|**2025-12-22**|**MaP-AVR: A Meta-Action Planner for Agents Leveraging Vision Language Models and Retrieval-Augmented Generation**|Unconfirmed|[2512.19453](http://arxiv.org/abs/2512.19453)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 84 / 133 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 84 / 133 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>

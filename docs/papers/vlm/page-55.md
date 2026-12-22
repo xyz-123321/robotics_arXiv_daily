@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 55 / 133 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 55 / 133 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-20**|**When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias**|Unconfirmed|[2604.17768](http://arxiv.org/abs/2604.17768)|null|
+|**2026-04-19**|**BioVLM: Routing Prompts, Not Parameters, for Cross-Modality Generalization in Biomedical VLMs**|Unconfirmed|[2604.17629](http://arxiv.org/abs/2604.17629)|**[link](https://github.com/mainaksingha01/BioVLM)**|
+|**2026-04-19**|**PBSBench: A Multi-Level Vision-Language Framework and Benchmark for Hematopathology Whole Slide Image Interpretation**|Unconfirmed|[2604.17570](http://arxiv.org/abs/2604.17570)|null|
 |**2026-04-19**|**RS-HyRe-R1: A Hybrid Reward Mechanism to Overcome Perceptual Inertia for Remote Sensing Images Understanding**|Unconfirmed|[2604.17504](http://arxiv.org/abs/2604.17504)|**[link](https://github.com/geox-lab/RS-HyRe-R1)**|
 |**2026-04-19**|**SkillGraph: Self-Evolving Multi-Agent Collaboration with Multimodal Graph Topology**|Unconfirmed|[2604.17503](http://arxiv.org/abs/2604.17503)|**[link](https://github.com/niez233/skillgraph)**|
 |**2026-04-19**|**AutoVQA-G: Self-Improving Agentic Framework for Automated Visual Question Answering and Grounding Annotation**|Unconfirmed|[2604.17488](http://arxiv.org/abs/2604.17488)|**[link](https://github.com/rohnson1999/AutoVQA-G)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-16**|**Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models**|Unconfirmed|[2604.14888](http://arxiv.org/abs/2604.14888)|null|
 |**2026-04-16**|**MetaDent: Labeling Clinical Images for Vision-Language Models in Dentistry**|Unconfirmed|[2604.14866](http://arxiv.org/abs/2604.14866)|**[link](https://menxli.github.io/metadent)**|
 |**2026-04-16**|**Zero-Shot Retail Theft Detection via Orchestrated Vision Models: A Model-Agnostic, Cost-Effective Alternative to Trained Single-Model Systems**|Unconfirmed|[2604.14846](http://arxiv.org/abs/2604.14846)|**[link](https://github.com/xHaileab/Paza-AI)**|
-|**2026-04-16**|**Knowing When Not to Answer: Evaluating Abstention in Multimodal Reasoning Systems**|Unconfirmed|[2604.14799](http://arxiv.org/abs/2604.14799)|null|
-|**2026-04-16**|**AIM: Asymmetric Information Masking for Visual Question Answering Continual Learning**|Unconfirmed|[2604.14779](http://arxiv.org/abs/2604.14779)|null|
-|**2026-04-16**|**Rethinking Patient Education as Multi-turn Multi-modal Interaction**|Unconfirmed|[2604.14656](http://arxiv.org/abs/2604.14656)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 55 / 133 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 55 / 133 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

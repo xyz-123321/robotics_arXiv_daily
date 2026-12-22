@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 35 / 133 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 35 / 133 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-03**|**Messages, Not Tokens: Grounded Coresets for Faithful VLM Compression**|Unconfirmed|[2608.02134](http://arxiv.org/abs/2608.02134)|null|
+|**2026-08-03**|**HAFI-VLM: A Frequency Perspective for Diagnosing and Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2608.02124](http://arxiv.org/abs/2608.02124)|null|
+|**2026-08-03**|**CAVE: Competence-Aware Visual Boundary Evidence Alignment for Video Temporal Grounding**|Unconfirmed|[2608.02078](http://arxiv.org/abs/2608.02078)|null|
 |**2026-08-03**|**RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?**|Unconfirmed|[2608.02039](http://arxiv.org/abs/2608.02039)|**[link](https://github.com/HongjieZhou0329/RSVideo)**|
 |**2026-08-03**|**DiffPrune: differentiable information throttling for token pruning in vision-language models**|Unconfirmed|[2608.01985](http://arxiv.org/abs/2608.01985)|null|
 |**2026-08-03**|**Roomer: Reflective Object-Grounded Model Editing and Repair for 3D Indoor Layout Synthesis**|Unconfirmed|[2608.01973](http://arxiv.org/abs/2608.01973)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-30**|**Can Vision-Language Models Reason about AI Edits in Images?**|Unconfirmed|[2607.28464](http://arxiv.org/abs/2607.28464)|null|
 |**2026-07-30**|**VisualRouter: Query-Grounded Visual Sampling for Long Video Understanding**|Unconfirmed|[2607.28463](http://arxiv.org/abs/2607.28463)|null|
 |**2026-07-30**|**ViewMind3D: Modular View-Aware Inference for Training-Free 3D-QA**|Unconfirmed|[2607.28442](http://arxiv.org/abs/2607.28442)|null|
-|**2026-07-30**|**Beyond Visual Ambiguity: Guiding Robust Monocular Depth Estimation in Challenging Scenarios via Detailed Long Captions**|Unconfirmed|[2607.28285](http://arxiv.org/abs/2607.28285)|null|
-|**2026-07-30**|**Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation**|Unconfirmed|[2607.28269](http://arxiv.org/abs/2607.28269)|null|
-|**2026-07-30**|**FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification**|Unconfirmed|[2607.28225](http://arxiv.org/abs/2607.28225)|**[link](https://github.com/Mosi-AI/FaithEyes)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 35 / 133 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 35 / 133 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

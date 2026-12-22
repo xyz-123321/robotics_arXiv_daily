@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 79 / 133 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 79 / 133 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-26**|**TC-IDM: Grounding Video Generation for Executable Zero-shot Robot Motion**|Unconfirmed|[2601.18323](http://arxiv.org/abs/2601.18323)|null|
+|**2026-01-26**|**Vision-Language-Model-Guided Differentiable Ray Tracing for Fast and Accurate Multi-Material RF Parameter Estimation**|Unconfirmed|[2601.18242](http://arxiv.org/abs/2601.18242)|null|
+|**2026-01-26**|**GAIA: A Data Flywheel System for Training GUI Test-Time Scaling Critic Models**|Unconfirmed|[2601.18197](http://arxiv.org/abs/2601.18197)|**[link](https://github.com/SeerRay-Lab/GAIA)**|
 |**2026-01-26**|**Spatial-Conditioned Reasoning in Long-Egocentric Videos**|Unconfirmed|[2601.18100](http://arxiv.org/abs/2601.18100)|null|
 |**2026-01-26**|**Grounded Concreteness: Human-Like Concreteness Sensitivity in Vision-Language Models**|Unconfirmed|[2601.18065](http://arxiv.org/abs/2601.18065)|null|
 |**2026-01-25**|**RemEdit: Efficient Diffusion Editing with Riemannian Geometry**|Unconfirmed|[2601.17927](http://arxiv.org/abs/2601.17927)|**[link](https://www.github.com/eashanadhikarla/RemEdit)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-20**|**GutenOCR: A Grounded Vision-Language Front-End for Documents**|Unconfirmed|[2601.14490](http://arxiv.org/abs/2601.14490)|null|
 |**2026-01-20**|**LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR**|Unconfirmed|[2601.14251](http://arxiv.org/abs/2601.14251)|null|
 |**2026-01-20**|**Transformer Architectures for Respiratory Sound Analysis and Multimodal Diagnosis**|Unconfirmed|[2601.14227](http://arxiv.org/abs/2601.14227)|null|
-|**2026-01-20**|**IIR-VLM: In-Context Instance-level Recognition for Large Vision-Language Models**|Unconfirmed|[2601.14188](http://arxiv.org/abs/2601.14188)|null|
-|**2026-01-20**|**TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers**|Unconfirmed|[2601.14133](http://arxiv.org/abs/2601.14133)|**[link](https://github.com/ZGC-EmbodyAI/TwinBrainVLA)**|
-|**2026-01-20**|**Zero-shot adaptable task planning for autonomous construction robots: a comparative study of lightweight single and multi-AI agent systems**|Unconfirmed|[2601.14091](http://arxiv.org/abs/2601.14091)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 79 / 133 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 79 / 133 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 13 / 56 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 13 / 56 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
+|**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Beihang University <small>[Source](https://arxiv.org/html/2611.25461)</small>|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
 |**2026-11-19**|**LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models**|Unconfirmed|[2611.25460](https://arxiv.org/abs/2611.25460)|null|
 |**2026-11-19**|**Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation**|University of Glasgow<br>Shenzhen University of Advanced Technology <small>[Source](https://arxiv.org/html/2611.25400)</small>|[2611.25400](https://arxiv.org/abs/2611.25400)|null|
 |**2026-11-19**|**RefreshGrad: An Online Adaptive Data-sampling Method for Diffusion-based Visuomotor Learning**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2611.25398)</small>|[2611.25398](https://arxiv.org/abs/2611.25398)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**ReRead: Wrong Predictions, Useful Representations - Correcting Frozen Robot Policies by Re-reading Their Own Representations**|Tsinghua University<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.20465)</small>|[2611.20465](https://arxiv.org/abs/2611.20465)|null|
 |**2026-11-16**|**Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models**|Imperial College London <small>[Source](https://arxiv.org/html/2611.20460)</small>|[2611.20460](https://arxiv.org/abs/2611.20460)|null|
 |**2026-11-15**|**NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning**|University of Pennsylvania<br>Australian National University <small>[Source](https://arxiv.org/html/2611.20314)</small>|[2611.20314](https://arxiv.org/abs/2611.20314)|null|
-|**2026-11-15**|**Right Goal, Wrong Body: Re-grounding Frozen VLAs under Actuation Shift**|University of Texas at San Antonio <small>[Source](https://arxiv.org/html/2611.20244)</small>|[2611.20244](https://arxiv.org/abs/2611.20244)|null|
-|**2026-11-15**|**PlanDiv: Test-Time Scaling with Latent Plans for Vision-Language-Action Models**|University College London<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.20010)</small>|[2611.20010](https://arxiv.org/abs/2611.20010)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 13 / 56 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 13 / 56 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

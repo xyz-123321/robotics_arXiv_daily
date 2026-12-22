@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 672 篇 · 第 10 / 14 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 10 / 14 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|University of Freiburg<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.24836)</small>|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
+|**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|Unconfirmed|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
+|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|University of Southern California<br>Meta <small>[Source](https://arxiv.org/html/2611.24512)</small>|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
 |**2026-11-18**|**CommDreamer: Radio-Geometric World Models for Mapless Cellular-Connected UAV Trajectory Planning**|Harbin Institute of Technology, Shenzhen<br>Peng Cheng Laboratory (PCL) <small>[Source](https://arxiv.org/html/2611.24244)</small>|[2611.24244](https://arxiv.org/abs/2611.24244)|null|
 |**2026-11-18**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Beijing University of Posts and Telecommunications<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.24138)</small>|[2611.24138](https://arxiv.org/abs/2611.24138)|null|
 |**2026-11-18**|**VESPA: Verifiable Symbolic Policy Adaptation for Safe Reinforcement Learning**|Unconfirmed|[2611.24083](https://arxiv.org/abs/2611.24083)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-13**|**Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment**|AI<br>University of Huddersfield <small>[Source](https://arxiv.org/html/2611.18372)</small>|[2611.18372](https://arxiv.org/abs/2611.18372)|null|
 |**2026-11-13**|**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**|Unconfirmed|[2611.18176](https://arxiv.org/abs/2611.18176)|**[link](https://github.com/ZERITH-ZLab/ESI)**|
 |**2026-11-13**|**A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space**|Unconfirmed|[2611.18026](https://arxiv.org/abs/2611.18026)|null|
-|**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|Korea Institute of Science and Technology (KIST)<br>Yonsei University <small>[Source](https://arxiv.org/html/2611.18003)</small>|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
-|**2026-11-13**|**When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning**|Wuhan University<br>University of Adelaide <small>[Source](https://arxiv.org/html/2611.17917)</small>|[2611.17917](https://arxiv.org/abs/2611.17917)|null|
-|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2611.17394)</small>|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 10 / 14 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 10 / 14 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

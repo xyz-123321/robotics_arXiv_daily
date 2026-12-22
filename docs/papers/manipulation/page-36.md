@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 36 / 90 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 36 / 90 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-27**|**Human2Any: Human-to-Robot Transfer via Constraint-Aware Compositional Planning**|Unconfirmed|[2606.28813](http://arxiv.org/abs/2606.28813)|null|
+|**2026-06-26**|**Robotic Arm-Based Spectral Sensing for Strawberry Positioning and Non-Destructive Sweetness Measurement**|Unconfirmed|[2606.28555](http://arxiv.org/abs/2606.28555)|null|
+|**2026-06-26**|**WARP-RM: A Warp-Augmented Relative Progress Reward Model for Data Curation**|Unconfirmed|[2606.28320](http://arxiv.org/abs/2606.28320)|null|
+|**2026-06-26**|**Translation as a Bridging Action: Transferring Manipulation Skills from Humans to Robots**|Unconfirmed|[2606.28133](http://arxiv.org/abs/2606.28133)|**[link](https://translation-as-a-bridging-action.github.io/)**|
 |**2026-06-26**|**PhysisForcing: Physics Reinforced World Simulator for Robotic Manipulation**|Unconfirmed|[2606.28128](http://arxiv.org/abs/2606.28128)|**[link](https://github.com/DAGroup-PKU/PhysisForcing)**|
 |**2026-06-26**|**S $^2$ -VLA: State-Space Guided Vision-Language-Action Models for Long-Horizon Manipulation**|Unconfirmed|[2606.27872](http://arxiv.org/abs/2606.27872)|null|
 |**2026-06-26**|**Drop-Then-Recovery: How Redundant Are Vision-Language-Action Models?**|Unconfirmed|[2606.27755](http://arxiv.org/abs/2606.27755)|**[link](https://github.com/s1ghhh/VLADrop)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-22**|**Learning to See While Learning to Act: Diffusion Models for Active Perception in Robot Imitation**|Unconfirmed|[2606.23625](http://arxiv.org/abs/2606.23625)|**[link](https://github.com/KuanchengWang/See2Act)**|
 |**2026-06-22**|**dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models**|Unconfirmed|[2606.23623](http://arxiv.org/abs/2606.23623)|null|
 |**2026-06-22**|**RECALL: Recovery Experience Collection for Active Lifelong Learning in Vision-Language-Action Models**|Unconfirmed|[2606.23617](http://arxiv.org/abs/2606.23617)|null|
-|**2026-06-22**|**KEMO: Event-Driven Keyframe Memory for Long-Horizon Robot Manipulation with VLA Policies**|Unconfirmed|[2606.23589](http://arxiv.org/abs/2606.23589)|null|
-|**2026-06-22**|**Flowing With Purpose: Latent Action Guided Flow Matching Policies For Robotic Manipulation**|Unconfirmed|[2606.23420](http://arxiv.org/abs/2606.23420)|null|
-|**2026-06-22**|**TSD: A Physics-Inspired Trajectory Saliency Detector for Efficient Imitation Learning**|Unconfirmed|[2606.23371](http://arxiv.org/abs/2606.23371)|null|
-|**2026-06-22**|**Flow6D: Discrete-to-Continuous Flow Matching for Efficient and Accurate Category-Level 6D Pose Estimation**|Unconfirmed|[2606.23293](http://arxiv.org/abs/2606.23293)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 36 / 90 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 36 / 90 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>

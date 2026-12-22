@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-14**|**ST-VLA: Enabling 4D-Aware Spatiotemporal Understanding for General Robot Manipulation**|Unconfirmed|[2603.13788](http://arxiv.org/abs/2603.13788)|null|
+|**2026-03-14**|**Your Vision-Language-Action Model Already Has Attention Heads For Path Deviation Detection**|Unconfirmed|[2603.13782](http://arxiv.org/abs/2603.13782)|null|
 |**2026-03-13**|**ReMem-VLA: Empowering Vision-Language-Action Model with Memory via Dual-Level Recurrent Queries**|Unconfirmed|[2603.12942](http://arxiv.org/abs/2603.12942)|null|
 |**2026-03-13**|**PVI: Plug-in Visual Injection for Vision-Language-Action Models**|Unconfirmed|[2603.12772](http://arxiv.org/abs/2603.12772)|null|
 |**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-06**|**AnyCamVLA: Zero-Shot Camera Adaptation for Viewpoint Robust Vision-Language-Action Models**|Unconfirmed|[2603.05868](http://arxiv.org/abs/2603.05868)|**[link](https://heo0224.github.io/AnyCamVLA/)**|
 |**2026-03-05**|**Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation**|Unconfirmed|[2603.05754](http://arxiv.org/abs/2603.05754)|null|
 |**2026-03-05**|**Observing and Controlling Features in Vision-Language-Action Models**|Unconfirmed|[2603.05487](http://arxiv.org/abs/2603.05487)|null|
-|**2026-03-05**|**PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking**|Unconfirmed|[2603.05410](http://arxiv.org/abs/2603.05410)|null|
-|**2026-03-05**|**OpenFrontier: General Navigation with Visual-Language Grounded Frontiers**|Unconfirmed|[2603.05377](http://arxiv.org/abs/2603.05377)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 41 / 56 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 85 / 133 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 85 / 133 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-22**|**CASA: Cross-Attention via Self-Attention for Efficient Vision-Language Fusion**|Unconfirmed|[2512.19535](http://arxiv.org/abs/2512.19535)|null|
+|**2025-12-22**|**QuantiPhy: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models**|Unconfirmed|[2512.19526](http://arxiv.org/abs/2512.19526)|null|
+|**2025-12-22**|**MaP-AVR: A Meta-Action Planner for Agents Leveraging Vision Language Models and Retrieval-Augmented Generation**|Unconfirmed|[2512.19453](http://arxiv.org/abs/2512.19453)|null|
 |**2025-12-22**|**EchoTrail-GUI: Building Actionable Memory for GUI Agents via Critic-Guided Self-Exploration**|Unconfirmed|[2512.19396](http://arxiv.org/abs/2512.19396)|null|
 |**2025-12-22**|**SafeMed-R1: Adversarial Reinforcement Learning for Generalizable and Robust Medical Reasoning in Vision-Language Models**|Unconfirmed|[2512.19317](http://arxiv.org/abs/2512.19317)|null|
 |**2025-12-22**|**Bridging Semantics and Geometry: A Decoupled LVLM-SAM Framework for Reasoning Segmentation in Remote Sensing**|Unconfirmed|[2512.19302](http://arxiv.org/abs/2512.19302)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-18**|**Scaling Spatial Reasoning in MLLMs through Programmatic Data Synthesis**|Unconfirmed|[2512.16237](http://arxiv.org/abs/2512.16237)|null|
 |**2025-12-18**|**Visual Alignment of Medical Vision-Language Models for Grounded Radiology Report Generation**|Unconfirmed|[2512.16201](http://arxiv.org/abs/2512.16201)|null|
 |**2025-12-18**|**C-DGPA: Class-Centric Dual-Alignment Generative Prompt Adaptation**|Unconfirmed|[2512.16164](http://arxiv.org/abs/2512.16164)|null|
-|**2025-12-18**|**MRG-R1: Reinforcement Learning for Clinically Aligned Medical Report Generation**|Unconfirmed|[2512.16145](http://arxiv.org/abs/2512.16145)|null|
-|**2025-12-18**|**Auto-Vocabulary 3D Object Detection**|Unconfirmed|[2512.16077](http://arxiv.org/abs/2512.16077)|null|
-|**2025-12-17**|**Are vision-language models ready to zero-shot replace supervised classification models in agriculture?**|Unconfirmed|[2512.15977](http://arxiv.org/abs/2512.15977)|**[link](https://github.com/Project-AgML/agml-bench)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 85 / 133 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 85 / 133 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

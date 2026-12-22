@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 19 / 133 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 19 / 133 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|Unconfirmed|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
+|**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|Unconfirmed|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
+|**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|Unconfirmed|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
 |**2026-10-05**|**ReMem: Streaming Video Understanding With Long Context Retention**|Unconfirmed|[2610.05940](http://arxiv.org/abs/2610.05940)|null|
 |**2026-10-05**|**Fitting Vision Adapters at Frontier Scales**|Unconfirmed|[2610.05897](http://arxiv.org/abs/2610.05897)|null|
 |**2026-10-05**|**Imagine to Act: High-Fidelity Data Synthesis via Image Editing World Model for Scalable GUI Agent Training**|Unconfirmed|[2610.05861](http://arxiv.org/abs/2610.05861)|**[link](https://github.com/swaydy-n/Infinite-Dreamer)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
 |**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
 |**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
-|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
-|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 19 / 133 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 19 / 133 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

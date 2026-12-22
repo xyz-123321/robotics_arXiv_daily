@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 16 / 22 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 16 / 22 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-06**|**Soft Responsive Materials Enhance Humanoid Safety**|Unconfirmed|[2601.02857](http://arxiv.org/abs/2601.02857)|null|
+|**2026-01-05**|**Genie Sim 3.0 : A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot**|Unconfirmed|[2601.02078](http://arxiv.org/abs/2601.02078)|**[link](https://github.com/AgibotTech/genie_sim)**|
+|**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|Unconfirmed|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
 |**2025-12-31**|**Antagonistic Bowden-Cable Actuation of a Lightweight Robotic Hand: Toward Dexterous Manipulation for Payload Constrained Humanoids**|Unconfirmed|[2512.24657](http://arxiv.org/abs/2512.24657)|null|
 |**2025-12-30**|**UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots**|Unconfirmed|[2512.24321](http://arxiv.org/abs/2512.24321)|**[link](https://jnnan.github.io/uniact/)**|
 |**2026-01-04**|**Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control**|Unconfirmed|[2512.23650](http://arxiv.org/abs/2512.23650)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-24**|**Agility Meets Stability: Versatile Humanoid Control with Heterogeneous Data**|Unconfirmed|[2511.17373](http://arxiv.org/abs/2511.17373)|null|
 |**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
 |**2025-11-27**|**VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation**|Unconfirmed|[2511.15200](http://arxiv.org/abs/2511.15200)|**[link](https://viral-humanoid.github.io/)**|
-|**2025-11-18**|**HMC: Learning Heterogeneous Meta-Control for Contact-Rich Loco-Manipulation**|Unconfirmed|[2511.14756](http://arxiv.org/abs/2511.14756)|null|
-|**2025-11-15**|**Learning Adaptive Neural Teleoperation for Humanoid Robots: From Inverse Kinematics to End-to-End Control**|Unconfirmed|[2511.12390](http://arxiv.org/abs/2511.12390)|null|
-|**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|Unconfirmed|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 16 / 22 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 16 / 22 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

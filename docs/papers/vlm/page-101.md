@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 101 / 133 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 101 / 133 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-09**|**GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models**|Unconfirmed|[2510.07791](http://arxiv.org/abs/2510.07791)|**[link](https://github.com/X-Luffy/GTR-Bench)**|
+|**2025-10-09**|**IntentionVLA: Generalizable and Efficient Embodied Intention Reasoning for Human-Robot Interaction**|Unconfirmed|[2510.07778](http://arxiv.org/abs/2510.07778)|null|
+|**2025-10-09**|**Multimodal Safety Evaluation in Generative Agent Social Simulations**|Unconfirmed|[2510.07709](http://arxiv.org/abs/2510.07709)|null|
 |**2025-10-09**|**Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models**|Unconfirmed|[2510.07632](http://arxiv.org/abs/2510.07632)|null|
 |**2025-10-08**|**Cross-Modal Attention Guided Unlearning in Vision-Language Models**|Unconfirmed|[2510.07567](http://arxiv.org/abs/2510.07567)|null|
 |**2025-10-08**|**Deploying Tiny LVLM Judges for Real-World Evaluation of Chart Models: Lessons Learned and Best Practices**|Unconfirmed|[2510.07545](http://arxiv.org/abs/2510.07545)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-03**|**Reasoning Riddles: How Explainability Reveals Cognitive Limits in Vision-Language Models**|Unconfirmed|[2510.02780](http://arxiv.org/abs/2510.02780)|null|
 |**2025-10-03**|**AdaRD-key: Adaptive Relevance-Diversity Keyframe Sampling for Long-form Video understanding**|Unconfirmed|[2510.02778](http://arxiv.org/abs/2510.02778)|**[link](https://github.com/Xian867/AdaRD-Key)**|
 |**2025-10-03**|**Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models**|Unconfirmed|[2510.02750](http://arxiv.org/abs/2510.02750)|null|
-|**2025-10-03**|**Team Xiaomi EV-AD VLA: Caption-Guided Retrieval System for Cross-Modal Drone Navigation -- Technical Report for IROS 2025 RoboSense Challenge Track 4**|Unconfirmed|[2510.02728](http://arxiv.org/abs/2510.02728)|null|
-|**2025-10-03**|**ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks**|Unconfirmed|[2510.02677](http://arxiv.org/abs/2510.02677)|**[link](https://arms-redteaming-agent.github.io)**|
-|**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|Unconfirmed|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 101 / 133 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 101 / 133 页 · 显示 5001–5050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-100.html" rel="prev">上一页</a>

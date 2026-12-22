@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 103 / 133 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 103 / 133 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-29**|**Can you SPLICE it together? A Human Curated Benchmark for Probing Visual Reasoning in VLMs**|Unconfirmed|[2509.24640](http://arxiv.org/abs/2509.24640)|null|
+|**2025-09-30**|**Inducing Dyslexia in Vision Language Models**|Unconfirmed|[2509.24597](http://arxiv.org/abs/2509.24597)|null|
+|**2025-09-29**|**TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models**|Unconfirmed|[2509.24566](http://arxiv.org/abs/2509.24566)|null|
 |**2025-09-29**|**CORE-3D: Context-aware Open-vocabulary Retrieval by Embeddings in 3D**|Unconfirmed|[2509.24528](http://arxiv.org/abs/2509.24528)|null|
 |**2025-09-29**|**PhysiAgent: An Embodied Agent Framework in Physical World**|Unconfirmed|[2509.24524](http://arxiv.org/abs/2509.24524)|null|
 |**2025-09-29**|**GRPO-MA: Multi-Answer Generation in GRPO for Stable and Efficient Chain-of-Thought Training**|Unconfirmed|[2509.24494](http://arxiv.org/abs/2509.24494)|**[link](https://github.com/whcpumpkin/GRPO-MA)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-25**|**Provenance Analysis of Archaeological Artifacts via Multimodal RAG Systems**|Unconfirmed|[2509.20769](http://arxiv.org/abs/2509.20769)|null|
 |**2025-09-25**|**Seeing Through Words, Speaking Through Pixels: Deep Representational Alignment Between Vision and Language Models**|Unconfirmed|[2509.20751](http://arxiv.org/abs/2509.20751)|null|
 |**2025-09-25**|**Recov-Vision: Linking Street View Imagery and Vision-Language Models for Post-Disaster Recovery**|Unconfirmed|[2509.20628](http://arxiv.org/abs/2509.20628)|null|
-|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|Unconfirmed|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
-|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|Unconfirmed|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
-|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|Unconfirmed|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 103 / 133 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 103 / 133 页 · 显示 5101–5150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-102.html" rel="prev">上一页</a>

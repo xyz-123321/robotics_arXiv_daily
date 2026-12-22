@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 38 / 90 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 38 / 90 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-17**|**Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement**|Unconfirmed|[2606.18953](http://arxiv.org/abs/2606.18953)|null|
+|**2026-06-17**|**SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation**|Unconfirmed|[2606.18610](http://arxiv.org/abs/2606.18610)|null|
+|**2026-06-17**|**Benchmarking Action Spaces in Reinforcement Learning for Vision-based Robotic Manipulation**|Unconfirmed|[2606.18594](http://arxiv.org/abs/2606.18594)|null|
+|**2026-06-17**|**MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction**|Unconfirmed|[2606.18558](http://arxiv.org/abs/2606.18558)|null|
 |**2026-06-16**|**PAIWorld: A 3D-Consistent World Foundation Model for Robotic Manipulation**|Unconfirmed|[2606.18375](http://arxiv.org/abs/2606.18375)|null|
 |**2026-06-16**|**Learning Red Agent Policy from Observations for Neurosymbolic Autonomous Cyber Agents**|Unconfirmed|[2606.18223](http://arxiv.org/abs/2606.18223)|null|
 |**2026-06-16**|**WireCraft: A Simulation Benchmark for Industrial DLO Manipulation**|Unconfirmed|[2606.18097](http://arxiv.org/abs/2606.18097)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-12**|**Elastic Queries Reinforcement Learning: Self-Aware Policy Execution for VLA Models**|Unconfirmed|[2606.14375](http://arxiv.org/abs/2606.14375)|null|
 |**2026-06-12**|**More with LESS -- Local Scene Representations for Tactile Imaging**|Unconfirmed|[2606.14344](http://arxiv.org/abs/2606.14344)|null|
 |**2026-06-12**|**FloVerse: Floor Plan-Guided Multi-Modal Navigation**|Unconfirmed|[2606.14267](http://arxiv.org/abs/2606.14267)|null|
-|**2026-06-12**|**ReactVLA: Fast and Lightweight Reactive Robot Manipulation via Improved Mean Flow Action Generation**|Unconfirmed|[2606.14255](http://arxiv.org/abs/2606.14255)|null|
-|**2026-06-12**|**Environment-Aware Stable Neural Koopman Dynamics Learning for Input-Driven Systems under Environmental Constraints**|Unconfirmed|[2606.14136](http://arxiv.org/abs/2606.14136)|null|
-|**2026-06-12**|**Self-Improving VLA Policies: Selected Diffusion Noise for Spurious-Robust Action Smoothing**|Unconfirmed|[2606.14084](http://arxiv.org/abs/2606.14084)|null|
-|**2026-06-12**|**The N2D Haptic Glove: A Multi-Finger Glove for 2D Directional Force Feedback for Contact Rich Manipulation**|Unconfirmed|[2606.14083](http://arxiv.org/abs/2606.14083)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 38 / 90 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 38 / 90 页 · 显示 1851–1900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-37.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 448 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 450 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-02**|**ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation**|Unconfirmed|[2612.03729](https://arxiv.org/abs/2612.03729)|**[link](https://activemoma.github.io/)**|
+|**2026-12-02**|**EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments**|HKUST<br>SCUT <small>[Source](https://arxiv.org/html/2612.03496)</small>|[2612.03496](https://arxiv.org/abs/2612.03496)|null|
 |**2026-12-02**|**Robot Control Does Not Make Agents More Robust to Visual Attacks**|Beihang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/abs/2612.03452)</small>|[2612.03452](https://arxiv.org/abs/2612.03452)|null|
 |**2026-12-02**|**EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents**|The Hong Kong Polytechnic University<br>XPENG <small>[Source](https://arxiv.org/html/2612.03276)</small>|[2612.03276](https://arxiv.org/abs/2612.03276)|null|
 |**2026-12-02**|**Measuring Agentic Physical Reasoning**|UC Berkeley <small>[Source](https://arxiv.org/html/2612.03204)</small>|[2612.03204](https://arxiv.org/abs/2612.03204)|**[link](https://kyunnilee.github.io/blog/2026/apro/)**|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**Frontier-as-Token: Structured Spatial Reasoning for Zero-shot Object Navigation**|University of North Carolina at Chapel Hill <small>[Source](https://arxiv.org/html/2611.40343)</small>|[2611.40343](https://arxiv.org/abs/2611.40343)|null|
 |**2026-11-30**|**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**|Columbia University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2611.40331)</small>|[2611.40331](https://arxiv.org/abs/2611.40331)|null|
 |**2026-11-29**|**Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware**|Physical Intelligence Lab<br>Tongji University <small>[Source](https://arxiv.org/html/2611.39816)</small>|[2611.39816](https://arxiv.org/abs/2611.39816)|null|
-|**2026-11-29**|**Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds**|Unconfirmed|[2611.39809](https://arxiv.org/abs/2611.39809)|**[link](http://roboprobe.org/blog/self-improving-embodied-agents/)**|
-|**2026-11-29**|**EmbodiedBrain: 3D Visual Harness for Embodied Agents**|Zhejiang University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.39655)</small>|[2611.39655](https://arxiv.org/abs/2611.39655)|**[link](https://aim-uofa.github.io/EmbodiedBrain/)**|
 
 </div>
 
-<p class="page-summary">共 448 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 450 篇 · 第 5 / 9 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

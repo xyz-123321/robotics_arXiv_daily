@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 4 / 90 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 4 / 90 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|University of Turku <small>[Source](https://arxiv.org/html/2612.13613)</small>|[2612.13613](https://arxiv.org/abs/2612.13613)|**[link](https://github.com/DufreWu/VLA_HIL)**|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
+|**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Unconfirmed|[2612.13492](https://arxiv.org/abs/2612.13492)|**[link](https://github.com/ssj9596/MobileMambaV2)**|
+|**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 |**2026-12-08**|**Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation**|Unconfirmed|[2612.13380](https://arxiv.org/abs/2612.13380)|null|
 |**2026-12-08**|**Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience**|University of Electronic Science and Technology of China<br>Peking University <small>[Source](https://arxiv.org/html/2612.13357)</small>|[2612.13357](https://arxiv.org/abs/2612.13357)|null|
 |**2026-12-08**|**Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2612.13296)</small>|[2612.13296](https://arxiv.org/abs/2612.13296)|null|
@@ -80,14 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-06**|**PAI-Router: A MaaS Platform for Universal Physical AI**|Physical Intelligence<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2612.09630)</small>|[2612.09630](https://arxiv.org/abs/2612.09630)|null|
 |**2026-12-06**|**Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation**|Unconfirmed|[2612.09464](https://arxiv.org/abs/2612.09464)|null|
 |**2026-12-06**|**EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation**|Unconfirmed|[2612.09399](https://arxiv.org/abs/2612.09399)|null|
-|**2026-12-06**|**EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction**|University at Buffalo<br>SUNY <small>[Source](https://arxiv.org/html/2612.09386)</small>|[2612.09386](https://arxiv.org/abs/2612.09386)|null|
-|**2026-12-05**|**Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control**|Unconfirmed|[2612.09240](https://arxiv.org/abs/2612.09240)|null|
-|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Unconfirmed|[2612.09076](https://arxiv.org/abs/2612.09076)|null|
-|**2026-12-05**|**From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics**|Shanghai AI Laboratory<br>Nanjing University <small>[Source](https://arxiv.org/html/2612.09072)</small>|[2612.09072](https://arxiv.org/abs/2612.09072)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 4 / 90 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 4 / 90 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

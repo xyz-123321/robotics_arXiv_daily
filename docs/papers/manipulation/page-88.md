@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 88 / 90 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 88 / 90 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -33,6 +33,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-22**|**VibeCheck: Using Active Acoustic Tactile Sensing for Contact-Rich Manipulation**|Unconfirmed|[2504.15535](http://arxiv.org/abs/2504.15535)|null|
+|**2025-04-22**|**Few-Shot Vision-Language Action-Incremental Policy Learning**|Unconfirmed|[2504.15517](http://arxiv.org/abs/2504.15517)|null|
+|**2025-04-21**|**LAPP: Large Language Model Feedback for Preference-Driven Reinforcement Learning**|Unconfirmed|[2504.15472](http://arxiv.org/abs/2504.15472)|null|
+|**2025-04-23**|**Advancing Embodied Intelligence in Robotic-Assisted Endovascular Procedures: A Systematic Review of AI Solutions**|Unconfirmed|[2504.15327](http://arxiv.org/abs/2504.15327)|null|
 |**2025-04-21**|**Immersive Teleoperation Framework for Locomanipulation Tasks**|Unconfirmed|[2504.15229](http://arxiv.org/abs/2504.15229)|null|
 |**2025-04-21**|**A Genetic Fuzzy-Enabled Framework on Robotic Manipulation for In-Space Servicing**|Unconfirmed|[2504.15226](http://arxiv.org/abs/2504.15226)|null|
 |**2025-04-21**|**A General Infrastructure and Workflow for Quadrotor Deep Reinforcement Learning and Reality Deployment**|Unconfirmed|[2504.15129](http://arxiv.org/abs/2504.15129)|null|
@@ -79,14 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-09**|**OPAL: Encoding Causal Understanding of Physical Systems for Robot Learning**|Unconfirmed|[2504.06538](http://arxiv.org/abs/2504.06538)|null|
 |**2025-04-08**|**ViTaMIn: Learning Contact-Rich Tasks Through Robot-Free Visuo-Tactile Manipulation Interface**|Unconfirmed|[2504.06156](http://arxiv.org/abs/2504.06156)|null|
 |**2025-04-08**|**MAPLE: Encoding Dexterous Robotic Manipulation Priors Learned From Egocentric Videos**|Unconfirmed|[2504.06084](http://arxiv.org/abs/2504.06084)|null|
-|**2025-04-08**|**Learning-enhanced electronic skin for tactile sensing on deformable surface based on electrical impedance tomography**|Unconfirmed|[2504.05987](http://arxiv.org/abs/2504.05987)|null|
-|**2025-04-08**|**Stratified Expert Cloning with Adaptive Selection for User Retention in Large-Scale Recommender Systems**|Unconfirmed|[2504.05628](http://arxiv.org/abs/2504.05628)|null|
-|**2025-04-08**|**TW-CRL: Time-Weighted Contrastive Reward Learning for Efficient Inverse Reinforcement Learning**|Unconfirmed|[2504.05585](http://arxiv.org/abs/2504.05585)|null|
-|**2025-04-07**|**SPARK-Remote: A Cost-Effective System for Remote Bimanual Robot Teleoperation**|Unconfirmed|[2504.05488](http://arxiv.org/abs/2504.05488)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 88 / 90 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 88 / 90 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>

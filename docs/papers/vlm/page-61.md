@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 61 / 133 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 61 / 133 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-01**|**An Approach to Enriching Surgical Video Datasets for Fine-Grained Spatial-Temporal Understanding of Vision-Language Models**|Unconfirmed|[2604.00784](http://arxiv.org/abs/2604.00784)|null|
+|**2026-04-01**|**IWP: Token Pruning as Implicit Weight Pruning in Large Vision Language Models**|Unconfirmed|[2604.00757](http://arxiv.org/abs/2604.00757)|null|
+|**2026-04-01**|**HarassGuard: Detecting Harassment Behaviors in Social Virtual Reality with Vision-Language Models**|Unconfirmed|[2604.00592](http://arxiv.org/abs/2604.00592)|null|
 |**2026-04-01**|**AceTone: Bridging Words and Colors for Conditional Image Grading**|Unconfirmed|[2604.00530](http://arxiv.org/abs/2604.00530)|null|
 |**2026-04-01**|**Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding**|Unconfirmed|[2604.00528](http://arxiv.org/abs/2604.00528)|null|
 |**2026-04-01**|**A Reasoning-Enabled Vision-Language Foundation Model for Chest X-ray Interpretation**|Unconfirmed|[2604.00493](http://arxiv.org/abs/2604.00493)|**[link](https://github.com/YBZh/CheXOne)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-30**|**Efficient Inference of Large Vision Language Models**|Unconfirmed|[2603.27960](http://arxiv.org/abs/2603.27960)|null|
 |**2026-03-30**|**JaWildText: A Benchmark for Vision-Language Models on Japanese Scene Text Understanding**|Unconfirmed|[2603.27942](http://arxiv.org/abs/2603.27942)|null|
 |**2026-03-29**|**OpenDPR: Open-Vocabulary Change Detection via Vision-Centric Diffusion-Guided Prototype Retrieval for Remote Sensing Imagery**|Unconfirmed|[2603.27645](http://arxiv.org/abs/2603.27645)|**[link](https://github.com/guoqi2002/OpenDPR)**|
-|**2026-03-29**|**RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition**|Unconfirmed|[2603.27571](http://arxiv.org/abs/2603.27571)|null|
-|**2026-03-29**|**Hidden Ads: Behavior Triggered Semantic Backdoors for Advertisement Injection in Vision Language Models**|Unconfirmed|[2603.27522](http://arxiv.org/abs/2603.27522)|null|
-|**2026-03-29**|**Streamlined Open-Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2603.27500](http://arxiv.org/abs/2603.27500)|**[link](https://github.com/MPI-Lab/SL-HOI)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 61 / 133 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 61 / 133 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>

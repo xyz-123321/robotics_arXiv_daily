@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 27 / 56 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 27 / 56 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-25**|**Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**|Unconfirmed|[2608.24042](http://arxiv.org/abs/2608.24042)|**[link](https://hoar012.github.io/HSR-Project)**|
+|**2026-08-24**|**Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models**|Unconfirmed|[2608.23478](http://arxiv.org/abs/2608.23478)|**[link](https://leesangoh.github.io/indi-project-page/)**|
 |**2026-08-24**|**ROS2SmolVLA: Enabling Small Vision-Language-Action Models for Integration into Industrial-Grade Lightweight Robots**|Unconfirmed|[2608.23320](http://arxiv.org/abs/2608.23320)|null|
 |**2026-08-24**|**Think Only When Needed: Prompt-Authority Control for Selective Slow-Path Intervention in Vision-Language-Action Manipulation**|Unconfirmed|[2608.23224](http://arxiv.org/abs/2608.23224)|null|
 |**2026-08-24**|**Pointing-VLA: Typed Spatial Grounding Interfaces for Vision-Language-Action Manipulation**|Unconfirmed|[2608.23138](http://arxiv.org/abs/2608.23138)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-15**|**StructRL: Structured Action-Space Exploration for Flow-Based VLAs**|Unconfirmed|[2608.15139](http://arxiv.org/abs/2608.15139)|null|
 |**2026-08-15**|**PACE: Phase-Progress-Aware Credit for Long-Horizon Embodied Manipulation**|Unconfirmed|[2608.15026](http://arxiv.org/abs/2608.15026)|null|
 |**2026-08-15**|**ForceU-VLA: A Force-Aware Vision-Language-Action Model for Embodied Ultrasound Scanning**|Unconfirmed|[2608.15009](http://arxiv.org/abs/2608.15009)|**[link](https://github.com/VMVLab/ForceU-VLA)**|
-|**2026-08-14**|**Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation**|Unconfirmed|[2608.14379](http://arxiv.org/abs/2608.14379)|null|
-|**2026-08-14**|**Evolve Vision-Language-Action Model into an Agent with On-the-fly Tool-use**|Unconfirmed|[2608.14047](http://arxiv.org/abs/2608.14047)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 27 / 56 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 27 / 56 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>

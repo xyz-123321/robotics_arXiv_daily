@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 86 / 90 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 86 / 90 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-14**|**Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation**|Unconfirmed|[2505.09144](http://arxiv.org/abs/2505.09144)|null|
+|**2025-05-14**|**FoldNet: Learning Generalizable Closed-Loop Policy for Garment Folding via Keypoint-Driven Asset and Demonstration Synthesis**|Unconfirmed|[2505.09109](http://arxiv.org/abs/2505.09109)|**[link](https://pku-epic.github.io/FoldNet/)**|
+|**2025-05-14**|**Imitation Learning for Adaptive Control of a Virtual Soft Exoglove**|Unconfirmed|[2505.09099](http://arxiv.org/abs/2505.09099)|null|
+|**2025-05-13**|**ChicGrasp: Imitation-Learning based Customized Dual-Jaw Gripper Control for Delicate, Irregular Bio-products Manipulation**|Unconfirmed|[2505.08986](http://arxiv.org/abs/2505.08986)|null|
 |**2025-05-13**|**Augmented Reality for RObots (ARRO): Pointing Visuomotor Policies Towards Visual Robustness**|Unconfirmed|[2505.08627](http://arxiv.org/abs/2505.08627)|null|
 |**2025-05-13**|**Beyond Predefined Actions: Integrating Behavior Trees and Dynamic Movement Primitives for Robot Learning from Demonstration**|Unconfirmed|[2505.08625](http://arxiv.org/abs/2505.08625)|null|
 |**2025-05-13**|**From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation**|Unconfirmed|[2505.08548](http://arxiv.org/abs/2505.08548)|**[link](https://embodied-fsd.github.io/)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-05**|**Sim2Real Transfer for Vision-Based Grasp Verification**|Unconfirmed|[2505.03046](http://arxiv.org/abs/2505.03046)|**[link](https://github.com/pauamargant/hsr-graspsynth)**|
 |**2025-05-05**|**Zero-shot Sim2Real Transfer for Magnet-Based Tactile Sensor on Insertion Tasks**|Unconfirmed|[2505.02915](http://arxiv.org/abs/2505.02915)|null|
 |**2025-05-05**|**Re-purposing a modular origami manipulator into an adaptive physical computer for machine learning and robotic perception**|Unconfirmed|[2505.02744](http://arxiv.org/abs/2505.02744)|null|
-|**2025-05-05**|**Spatiotemporal Non-Uniformity-Aware Online Task Scheduling in Collaborative Edge Computing for Industrial Internet of Things**|Unconfirmed|[2505.02597](http://arxiv.org/abs/2505.02597)|null|
-|**2025-05-05**|**Automated Hybrid Reward Scheduling via Large Language Models for Robotic Skill Learning**|Unconfirmed|[2505.02483](http://arxiv.org/abs/2505.02483)|null|
-|**2025-05-05**|**MetaScenes: Towards Automated Replica Creation for Real-world 3D Scans**|Unconfirmed|[2505.02388](http://arxiv.org/abs/2505.02388)|null|
-|**2025-05-04**|**Coupled Distributional Random Expert Distillation for World Model Online Imitation Learning**|Unconfirmed|[2505.02228](http://arxiv.org/abs/2505.02228)|**[link](https://github.com/TobyLeelsz/CDRED-WM)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 86 / 90 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 86 / 90 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>

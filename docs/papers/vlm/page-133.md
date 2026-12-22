@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 133 / 133 页 · 显示 6601–6611 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 133 / 133 页 · 显示 6601–6614 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-132.html" rel="prev">上一页</a>
@@ -30,6 +30,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|Unconfirmed|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
+|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|Unconfirmed|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
+|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|Unconfirmed|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
 |**2025-05-19**|**Evaluating Vision-Language Models as Evaluators in Path Planning**|Unconfirmed|[2411.18711](http://arxiv.org/abs/2411.18711)|null|
 |**2025-03-11**|**ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding**|Unconfirmed|[2410.00982](http://arxiv.org/abs/2410.00982)|**[link](https://github.com/datadrivenwheels/ScVLM)**|
 |**2024-09-24**|**Behavioral Bias of Vision-Language Models: A Behavioral Finance View**|Unconfirmed|[2409.15256](http://arxiv.org/abs/2409.15256)|**[link](https://github.com/mydcxiao/vlm_behavioral_fin)**|
@@ -44,7 +47,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 133 / 133 页 · 显示 6601–6611 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 133 / 133 页 · 显示 6601–6614 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-132.html" rel="prev">上一页</a>

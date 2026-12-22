@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 55 / 90 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 55 / 90 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-06**|**World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy**|Unconfirmed|[2602.06508](http://arxiv.org/abs/2602.06508)|null|
+|**2026-02-06**|**Nipping the Drift in the Bud: Retrospective Rectification for Robust Vision-Language Navigation**|Unconfirmed|[2602.06356](http://arxiv.org/abs/2602.06356)|null|
+|**2026-02-06**|**A High-Fidelity Robotic Manipulator Teleoperation Framework for Human-Centered Augmented Reality Evaluation**|Unconfirmed|[2602.06273](http://arxiv.org/abs/2602.06273)|null|
+|**2026-02-05**|**TaSA: Two-Phased Deep Predictive Learning of Tactile Sensory Attenuation for Improving In-Grasp Manipulation**|Unconfirmed|[2602.05468](http://arxiv.org/abs/2602.05468)|null|
 |**2026-02-05**|**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**|Unconfirmed|[2602.05233](http://arxiv.org/abs/2602.05233)|null|
 |**2026-02-04**|**VISTA: Enhancing Visual Conditioning via Track-Following Preference Optimization in Vision-Language-Action Models**|Unconfirmed|[2602.05049](http://arxiv.org/abs/2602.05049)|**[link](https://vista-vla.github.io/)**|
 |**2026-02-04**|**CoWTracker: Tracking by Warping instead of Correlation**|Unconfirmed|[2602.04877](http://arxiv.org/abs/2602.04877)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-29**|**Causal World Modeling for Robot Control**|Unconfirmed|[2601.21998](http://arxiv.org/abs/2601.21998)|**[link](https://technology.robbyant.com/lingbot-va)**|
 |**2026-01-29**|**MoE-ACT: Improving Surgical Imitation Learning Policies through Supervised Mixture-of-Experts**|Unconfirmed|[2601.21971](http://arxiv.org/abs/2601.21971)|null|
 |**2026-01-29**|**Information Filtering via Variational Regularization for Robot Manipulation**|Unconfirmed|[2601.21926](http://arxiv.org/abs/2601.21926)|null|
-|**2026-01-29**|**When does predictive inverse dynamics outperform behavior cloning?**|Unconfirmed|[2601.21718](http://arxiv.org/abs/2601.21718)|null|
-|**2026-01-29**|**Spotlighting Task-Relevant Features: Object-Centric Representations for Better Generalization in Robotic Manipulation**|Unconfirmed|[2601.21416](http://arxiv.org/abs/2601.21416)|null|
-|**2026-01-29**|**Towards Space-Based Environmentally-Adaptive Grasping**|Unconfirmed|[2601.21394](http://arxiv.org/abs/2601.21394)|null|
-|**2026-01-29**|**Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies**|Unconfirmed|[2601.21251](http://arxiv.org/abs/2601.21251)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 55 / 90 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 55 / 90 页 · 显示 2701–2750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-54.html" rel="prev">上一页</a>

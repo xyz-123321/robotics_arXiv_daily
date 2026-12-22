@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 82 / 90 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 82 / 90 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-11**|**From Intention to Execution: Probing the Generalization Boundaries of Vision-Language-Action Models**|Unconfirmed|[2506.09930](http://arxiv.org/abs/2506.09930)|null|
+|**2025-06-11**|**CHIP: A multi-sensor dataset for 6D pose estimation of chairs in industrial settings**|Unconfirmed|[2506.09699](http://arxiv.org/abs/2506.09699)|null|
+|**2025-06-11**|**Advances on Affordable Hardware Platforms for Human Demonstration Acquisition in Agricultural Applications**|Unconfirmed|[2506.09494](http://arxiv.org/abs/2506.09494)|null|
+|**2025-06-11**|**DCIRNet: Depth Completion with Iterative Refinement for Dexterous Grasping of Transparent and Reflective Objects**|Unconfirmed|[2506.09491](http://arxiv.org/abs/2506.09491)|null|
 |**2025-06-11**|**Time-Unified Diffusion Policy with Action Discrimination for Robotic Manipulation**|Unconfirmed|[2506.09422](http://arxiv.org/abs/2506.09422)|null|
 |**2025-06-11**|**Analyzing Key Objectives in Human-to-Robot Retargeting for Dexterous Manipulation**|Unconfirmed|[2506.09384](http://arxiv.org/abs/2506.09384)|null|
 |**2025-06-11**|**ContextBuddy: AI-Enhanced Contextual Insights for Security Alert Investigation (Applied to Intrusion Detection)**|Unconfirmed|[2506.09365](http://arxiv.org/abs/2506.09365)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-03**|**Geometric Visual Servo Via Optimal Transport**|Unconfirmed|[2506.02768](http://arxiv.org/abs/2506.02768)|null|
 |**2025-06-03**|**Rodrigues Network for Learning Robot Actions**|Unconfirmed|[2506.02618](http://arxiv.org/abs/2506.02618)|null|
 |**2025-06-03**|**Reachability Weighted Offline Goal-conditioned Resampling**|Unconfirmed|[2506.02577](http://arxiv.org/abs/2506.02577)|null|
-|**2025-06-02**|**Fast-in-Slow: A Dual-System Foundation Model Unifying Fast Manipulation within Slow Reasoning**|Unconfirmed|[2506.01953](http://arxiv.org/abs/2506.01953)|null|
-|**2025-06-02**|**Feel the Force: Contact-Driven Learning from Humans**|Unconfirmed|[2506.01944](http://arxiv.org/abs/2506.01944)|null|
-|**2025-06-02**|**Learning Video Generation for Robotic Manipulation with Collaborative Trajectory Control**|Unconfirmed|[2506.01943](http://arxiv.org/abs/2506.01943)|**[link](https://fuxiao0719.github.io/projects/robomaster/)**|
-|**2025-06-02**|**FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation**|Unconfirmed|[2506.01941](http://arxiv.org/abs/2506.01941)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 82 / 90 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 82 / 90 页 · 显示 4051–4100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-81.html" rel="prev">上一页</a>

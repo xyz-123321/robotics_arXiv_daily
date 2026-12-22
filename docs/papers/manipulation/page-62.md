@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 62 / 90 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 62 / 90 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-28**|**SafeHumanoid: VLM-RAG-driven Control of Upper Body Impedance for Humanoid Robot**|Unconfirmed|[2511.23300](http://arxiv.org/abs/2511.23300)|null|
+|**2025-11-28**|**Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods**|Unconfirmed|[2511.23241](http://arxiv.org/abs/2511.23241)|null|
+|**2025-11-28**|**Obstruction reasoning for robotic grasping**|Unconfirmed|[2511.23186](http://arxiv.org/abs/2511.23186)|null|
+|**2025-11-28**|**LatBot: Distilling Universal Latent Actions for Vision-Language-Action Models**|Unconfirmed|[2511.23034](http://arxiv.org/abs/2511.23034)|**[link](https://mm-robot.github.io/distill_latent_action/)**|
 |**2025-11-28**|**Commanding Humanoid by Free-form Language: A Large Language Action Model with Unified Motion Vocabulary**|Unconfirmed|[2511.22963](http://arxiv.org/abs/2511.22963)|**[link](https://humanoidlla.github.io/)**|
 |**2025-11-28**|**DM $^3$ T: Harmonizing Modalities via Diffusion for Multi-Object Tracking**|Unconfirmed|[2511.22896](http://arxiv.org/abs/2511.22896)|null|
 |**2025-11-27**|**Switching control of underactuated multi-channel systems with input constraints for cooperative manipulation**|Unconfirmed|[2511.22810](http://arxiv.org/abs/2511.22810)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-25**|**WPT: World-to-Policy Transfer via Online World Model Distillation**|Unconfirmed|[2511.20095](http://arxiv.org/abs/2511.20095)|null|
 |**2025-11-25**|**Energy Costs and Neural Complexity Evolution in Changing Environments**|Unconfirmed|[2511.20018](http://arxiv.org/abs/2511.20018)|null|
 |**2025-11-25**|**ShapeForce: Low-Cost Soft Robotic Wrist for Contact-Rich Manipulation**|Unconfirmed|[2511.19955](http://arxiv.org/abs/2511.19955)|null|
-|**2025-11-25**|**Collaborate sim and real: Robot Bin Packing Learning in Real-world and Physical Engine**|Unconfirmed|[2511.19932](http://arxiv.org/abs/2511.19932)|null|
-|**2025-11-25**|**GigaWorld-0: World Models as Data Engine to Empower Embodied AI**|Unconfirmed|[2511.19861](http://arxiv.org/abs/2511.19861)|**[link](https://gigaworld0.github.io/)**|
-|**2025-11-25**|**Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation**|Unconfirmed|[2511.19859](http://arxiv.org/abs/2511.19859)|null|
-|**2025-11-24**|**Multi-Hypotheses Ego-Tracking for Resilient Navigation**|Unconfirmed|[2511.19770](http://arxiv.org/abs/2511.19770)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 62 / 90 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 62 / 90 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>

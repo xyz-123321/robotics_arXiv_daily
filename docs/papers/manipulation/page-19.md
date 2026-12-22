@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 19 / 90 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 19 / 90 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**USDCraft: Geometrically Grounded Programmatic Modeling of Articulated 3D Assets for Simulation**|Unconfirmed|[2610.11322](http://arxiv.org/abs/2610.11322)|**[link](https://xingyoujun.github.io/usdcraft)**|
+|**2026-10-08**|**Higher-Order Action Supervision Makes A Strong Policy Class**|Unconfirmed|[2610.11175](http://arxiv.org/abs/2610.11175)|null|
+|**2026-10-08**|**PMTRM: Pseudo-Memory Temporal Re-encoding Module for Embodied Policy Learning**|Unconfirmed|[2610.11168](http://arxiv.org/abs/2610.11168)|null|
+|**2026-10-08**|**FOCUS: From Privileged States to RGB-D with Controlled Modality Switching and Representation Alignment**|Unconfirmed|[2610.11119](http://arxiv.org/abs/2610.11119)|null|
 |**2026-10-07**|**RoboPrompt: Intuitive Robot Policy Steering with Sparse Human Input**|Unconfirmed|[2610.10534](http://arxiv.org/abs/2610.10534)|null|
 |**2026-10-07**|**EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution**|Unconfirmed|[2610.10498](http://arxiv.org/abs/2610.10498)|null|
 |**2026-10-07**|**Robotic Boomerang Throwing via Model-Based Release Design**|Unconfirmed|[2610.10472](http://arxiv.org/abs/2610.10472)|**[link](https://robot-boomerang.github.io)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Conditional Trajectory Peaks: Single-Pass Multimodal Policies over Action Chunks**|Unconfirmed|[2610.06104](http://arxiv.org/abs/2610.06104)|**[link](https://embodied.magiclab.top/works/ctp/index.html)**|
 |**2026-10-05**|**Adaptive Mean Flow for Responsive Closed-Loop Robot Control**|Unconfirmed|[2610.06089](http://arxiv.org/abs/2610.06089)|**[link](https://github.com/akselva/Adaptive-mean-flow-RoboticIL)**|
 |**2026-10-05**|**Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning**|Unconfirmed|[2610.05882](http://arxiv.org/abs/2610.05882)|**[link](https://mulligan.page/)**|
-|**2026-10-05**|**Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation**|Unconfirmed|[2610.05765](http://arxiv.org/abs/2610.05765)|null|
-|**2026-10-05**|**FreeSpeed: Training-Free Speed Control for Generative Robot Policies**|Unconfirmed|[2610.05734](http://arxiv.org/abs/2610.05734)|**[link](https://yuxuanhu9.github.io/FreeSpeed/)**|
-|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|Unconfirmed|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-05**|**Learning Coordinated Visuomotor Box-Pushing from Solo Demonstrations**|Unconfirmed|[2610.05677](http://arxiv.org/abs/2610.05677)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 19 / 90 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 19 / 90 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 44 / 133 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 44 / 133 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-23**|**fARfetch: Enabling Collocated AR-HRC in Large Visually Diverse Environments with VLM-Driven AR Content Adaptation**|Unconfirmed|[2606.25162](http://arxiv.org/abs/2606.25162)|null|
+|**2026-06-23**|**Toward Low-Latency Vision-Language Models with Doubly-Correct Predictions in Egocentric Visual Understanding**|Unconfirmed|[2606.25160](http://arxiv.org/abs/2606.25160)|null|
+|**2026-06-23**|**Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control**|Unconfirmed|[2606.25136](http://arxiv.org/abs/2606.25136)|null|
 |**2026-06-23**|**Do vision-language models search like humans? Reasoning tokens as a reaction-time analog in classic visual-search paradigms**|Unconfirmed|[2606.25066](http://arxiv.org/abs/2606.25066)|null|
 |**2026-06-23**|**Vision-Language Model Reasoning for Contextual Semantic Mapping in Intralogistics**|Unconfirmed|[2606.24814](http://arxiv.org/abs/2606.24814)|null|
 |**2026-06-23**|**World Value Models for Robotic Manipulation**|Unconfirmed|[2606.24742](http://arxiv.org/abs/2606.24742)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-20**|**Improving Reasoning in Vision-Language Models via Perception Verified Self-Training**|Unconfirmed|[2606.22158](http://arxiv.org/abs/2606.22158)|null|
 |**2026-06-20**|**When Does a Video-Language Model Stop Watching? Reward Strength Controls the Formation and Reversal of Visual Shortcuts in Multimodal RLVR**|Unconfirmed|[2606.22043](http://arxiv.org/abs/2606.22043)|null|
 |**2026-06-20**|**Look Before You Zoom: Adaptive Routing for the Resolution-Context Trade-off in Visual RAG**|Unconfirmed|[2606.21968](http://arxiv.org/abs/2606.21968)|null|
-|**2026-06-20**|**GTA-Net: Cooperative Game Theory for Vision-Language Alignment in Chest X-Ray Report Generation**|Unconfirmed|[2606.21915](http://arxiv.org/abs/2606.21915)|null|
-|**2026-06-20**|**Zero-Shot Vision-Language Models for Classroom Engagement Recognition: A Benchmark Study of Prompt Sensitivity and Cross-Dataset Generalization**|Unconfirmed|[2606.21861](http://arxiv.org/abs/2606.21861)|null|
-|**2026-06-19**|**HPP: Hierarchical Programmatic Probing for Long Video Understanding by Decoupling Perception and Reasoning**|Unconfirmed|[2606.21734](http://arxiv.org/abs/2606.21734)|**[link](https://awaisrauf.com/HPP)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 44 / 133 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 44 / 133 页 · 显示 2151–2200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-43.html" rel="prev">上一页</a>

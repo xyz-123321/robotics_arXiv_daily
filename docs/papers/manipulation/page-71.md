@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 71 / 90 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 71 / 90 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-29**|**SRMP: Search-Based Robot Motion Planning Library**|Unconfirmed|[2509.25352](http://arxiv.org/abs/2509.25352)|null|
+|**2025-10-01**|**Curriculum Imitation Learning of Distributed Multi-Robot Policies**|Unconfirmed|[2509.25097](http://arxiv.org/abs/2509.25097)|null|
+|**2025-09-29**|**Annotation-Free One-Shot Imitation Learning for Multi-Step Manipulation Tasks**|Unconfirmed|[2509.24972](http://arxiv.org/abs/2509.24972)|null|
+|**2025-09-29**|**MSG: Multi-Stream Generative Policies for Sample-Efficient Robotic Manipulation**|Unconfirmed|[2509.24956](http://arxiv.org/abs/2509.24956)|null|
 |**2025-09-29**|**World-Env: Leveraging World Model as a Virtual Environment for VLA Post-Training**|Unconfirmed|[2509.24948](http://arxiv.org/abs/2509.24948)|**[link](https://github.com/amap-cvlab/world-env)**|
 |**2025-09-29**|**From Code to Action: Hierarchical Learning of Diffusion-VLM Policies**|Unconfirmed|[2509.24917](http://arxiv.org/abs/2509.24917)|null|
 |**2025-09-29**|**Quantifying Generalisation in Imitation Learning**|Unconfirmed|[2509.24784](http://arxiv.org/abs/2509.24784)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-23**|**From Space to Time: Enabling Adaptive Safety with Learned Value Functions via Disturbance Recasting**|Unconfirmed|[2509.19597](http://arxiv.org/abs/2509.19597)|null|
 |**2025-09-23**|**Agentic Scene Policies: Unifying Space, Semantics, and Affordances for Robot Action**|Unconfirmed|[2509.19571](http://arxiv.org/abs/2509.19571)|**[link](https://montrealrobotics.ca/agentic-scene-policies.github.io/)**|
 |**2025-09-23**|**Score the Steps, Not Just the Goal: VLM-Based Subgoal Evaluation for Robotic Manipulation**|Unconfirmed|[2509.19524](http://arxiv.org/abs/2509.19524)|null|
-|**2025-09-23**|**Self-evolved Imitation Learning in Simulated World**|Unconfirmed|[2509.19460](http://arxiv.org/abs/2509.19460)|**[link](https://github.com/Jasper-aaa/SEIL.git)**|
-|**2025-09-23**|**ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation**|Unconfirmed|[2509.19454](http://arxiv.org/abs/2509.19454)|null|
-|**2025-09-23**|**SOE: Sample-Efficient Robot Policy Self-Improvement via On-Manifold Exploration**|Unconfirmed|[2509.19292](http://arxiv.org/abs/2509.19292)|null|
-|**2025-09-23**|**Imitation-Guided Bimanual Planning for Stable Manipulation under Changing External Forces**|Unconfirmed|[2509.19261](http://arxiv.org/abs/2509.19261)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 71 / 90 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 71 / 90 页 · 显示 3501–3550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-70.html" rel="prev">上一页</a>

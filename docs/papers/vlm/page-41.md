@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 41 / 133 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 41 / 133 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-07**|**VendorBench-100: A Unified Cross-Paradigm Benchmark for Deepfake Image Detection**|Unconfirmed|[2607.06254](http://arxiv.org/abs/2607.06254)|**[link](https://github.com/sharayu-20/vendorbench-100)**|
+|**2026-07-07**|**Pluralis v0.1: Towards a Multicultural, Multimodal, Multilingual Benchmark for AI Risk and Reliability**|Unconfirmed|[2607.06196](http://arxiv.org/abs/2607.06196)|null|
+|**2026-07-07**|**Calf-Integrated Arms for Bimanual Quadruped Loco-Manipulation**|Unconfirmed|[2607.06186](http://arxiv.org/abs/2607.06186)|null|
 |**2026-07-07**|**Structured-Condensed Prompt Tuning in Vision-Language Models for Fine-grained Image Recognition**|Unconfirmed|[2607.06185](http://arxiv.org/abs/2607.06185)|null|
 |**2026-07-07**|**EAGOR: Embodied Reasoning in Omni-direction**|Unconfirmed|[2607.06165](http://arxiv.org/abs/2607.06165)|null|
 |**2026-07-07**|**DexTele: A Dual-Arm Dexterous Teleoperation System Based on Motion Retargeting and Adaptive Force Control**|Unconfirmed|[2607.05883](http://arxiv.org/abs/2607.05883)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-02**|**MedStreamBench: A Time-Aware Benchmark for Streaming and Proactive Medical Video Understanding**|Unconfirmed|[2607.01751](http://arxiv.org/abs/2607.01751)|null|
 |**2026-07-02**|**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**|Unconfirmed|[2607.01748](http://arxiv.org/abs/2607.01748)|null|
 |**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Unconfirmed|[2607.01721](http://arxiv.org/abs/2607.01721)|null|
-|**2026-07-01**|**Perceive-to-Reason: Decoupling Perception and Reasoning for Fine-Grained Visual Reasoning**|Unconfirmed|[2607.01191](http://arxiv.org/abs/2607.01191)|**[link](https://github.com/ZJU-REAL/Perceive-to-Reason)**|
-|**2026-07-01**|**Towards Developing a Multimodal Chat Assistant for University Stakeholders: RAG-based Approach**|Unconfirmed|[2607.01115](http://arxiv.org/abs/2607.01115)|null|
-|**2026-07-01**|**LongVQUBench: Benchmarking Long-Term Video Quality Understanding of Vision-Language Models**|Unconfirmed|[2607.01086](http://arxiv.org/abs/2607.01086)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 41 / 133 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 41 / 133 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 72 / 90 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 72 / 90 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-23**|**Self-evolved Imitation Learning in Simulated World**|Unconfirmed|[2509.19460](http://arxiv.org/abs/2509.19460)|**[link](https://github.com/Jasper-aaa/SEIL.git)**|
+|**2025-09-23**|**ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation**|Unconfirmed|[2509.19454](http://arxiv.org/abs/2509.19454)|null|
+|**2025-09-23**|**SOE: Sample-Efficient Robot Policy Self-Improvement via On-Manifold Exploration**|Unconfirmed|[2509.19292](http://arxiv.org/abs/2509.19292)|null|
+|**2025-09-23**|**Imitation-Guided Bimanual Planning for Stable Manipulation under Changing External Forces**|Unconfirmed|[2509.19261](http://arxiv.org/abs/2509.19261)|null|
 |**2025-09-23**|**FUNCanon: Learning Pose-Aware Action Primitives via Functional Object Canonicalization for Generalizable Robotic Manipulation**|Unconfirmed|[2509.19102](http://arxiv.org/abs/2509.19102)|**[link](https://sites.google.com/view/funcanon)**|
 |**2025-09-23**|**World4RL: Diffusion World Models for Policy Refinement with Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2509.19080](http://arxiv.org/abs/2509.19080)|null|
 |**2025-09-23**|**ManipForce: Force-Guided Policy Learning with Frequency-Aware Representation for Contact-Rich Manipulation**|Unconfirmed|[2509.19047](http://arxiv.org/abs/2509.19047)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-19**|**GP3: A 3D Geometry-Aware Policy with Multi-View Images for Robotic Manipulation**|Unconfirmed|[2509.15733](http://arxiv.org/abs/2509.15733)|null|
 |**2025-09-19**|**Imagination at Inference: Synthesizing In-Hand Views for Robust Visuomotor Policy Inference**|Unconfirmed|[2509.15717](http://arxiv.org/abs/2509.15717)|null|
 |**2025-09-18**|**Implicit Kinodynamic Motion Retargeting for Human-to-humanoid Imitation Learning**|Unconfirmed|[2509.15443](http://arxiv.org/abs/2509.15443)|**[link](https://cybercal.github.io/webpage.ikmr)**|
-|**2025-09-18**|**RynnVLA-001: Using Human Demonstrations to Improve Robot Manipulation**|Unconfirmed|[2509.15212](http://arxiv.org/abs/2509.15212)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-001)**|
-|**2025-09-18**|**Self-Improving Embodied Foundation Models**|Unconfirmed|[2509.15155](http://arxiv.org/abs/2509.15155)|null|
-|**2025-09-18**|**A Nonlinear Scaling-based Design of Control Lyapunov-barrier Function for Relative Degree 2 Case and its Application to Safe Feedback Linearization**|Unconfirmed|[2509.15071](http://arxiv.org/abs/2509.15071)|null|
-|**2025-09-18**|**Reinforcement Learning Agent for a 2D Shooter Game**|Unconfirmed|[2509.15042](http://arxiv.org/abs/2509.15042)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 72 / 90 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 72 / 90 页 · 显示 3551–3600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-71.html" rel="prev">上一页</a>

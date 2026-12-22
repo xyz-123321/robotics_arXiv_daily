@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 99 / 133 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 99 / 133 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-17**|**BiomedXPro: Prompt Optimization for Explainable Diagnosis with Biomedical Vision Language Models**|Unconfirmed|[2510.15866](http://arxiv.org/abs/2510.15866)|null|
+|**2025-10-17**|**Neuro-Symbolic Spatial Reasoning in Segmentation**|Unconfirmed|[2510.15841](http://arxiv.org/abs/2510.15841)|null|
+|**2025-10-17**|**Learning to Detect Unknown Jailbreak Attacks in Large Vision-Language Models**|Unconfirmed|[2510.15430](http://arxiv.org/abs/2510.15430)|null|
 |**2025-10-17**|**Fine-Tuning MedGemma for Clinical Captioning to Enhance Multimodal RAG over Malaysia CPGs**|Unconfirmed|[2510.15418](http://arxiv.org/abs/2510.15418)|null|
 |**2025-10-17**|**Infinity Parser: Layout Aware Reinforcement Learning for Scanned Document Parsing**|Unconfirmed|[2510.15349](http://arxiv.org/abs/2510.15349)|null|
 |**2025-10-16**|**From Pixels to Words -- Towards Native Vision-Language Primitives at Scale**|Unconfirmed|[2510.14979](http://arxiv.org/abs/2510.14979)|**[link](https://github.com/EvolvingLMMs-Lab/NEO)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-13**|**Learning Dynamics of VLM Finetuning**|Unconfirmed|[2510.11978](http://arxiv.org/abs/2510.11978)|null|
 |**2025-10-13**|**Evaluating Open-Source Vision-Language Models for Multimodal Sarcasm Detection**|Unconfirmed|[2510.11852](http://arxiv.org/abs/2510.11852)|**[link](https://icdmw25mmai.github.io/)**|
 |**2025-10-13**|**Data or Language Supervision: What Makes CLIP Better than DINO?**|Unconfirmed|[2510.11835](http://arxiv.org/abs/2510.11835)|null|
-|**2025-10-13**|**CodePlot-CoT: Mathematical Visual Reasoning by Thinking with Code-Driven Images**|Unconfirmed|[2510.11718](http://arxiv.org/abs/2510.11718)|**[link](https://github.com/HKU-MMLab/Math-VR-CodePlot-CoT)**|
-|**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|Unconfirmed|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
-|**2025-10-13**|**EvoCAD: Evolutionary CAD Code Generation with Vision Language Models**|Unconfirmed|[2510.11631](http://arxiv.org/abs/2510.11631)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 99 / 133 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 99 / 133 页 · 显示 4901–4950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-98.html" rel="prev">上一页</a>

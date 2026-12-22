@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 2 / 56 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 2 / 56 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Carnegie Mellon University<br>Bosch <small>[Source](https://arxiv.org/html/2612.24777)</small>|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
+|**2026-12-15**|**Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time**|The Hong Kong University of Science and Technology<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2612.24688)</small>|[2612.24688](https://arxiv.org/abs/2612.24688)|null|
 |**2026-12-15**|**WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?**|The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.24678)</small>|[2612.24678](https://arxiv.org/abs/2612.24678)|null|
 |**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Mitsubishi Electric Corporation<br>Mitsubishi Electric Research Laboratories <small>[Source](https://arxiv.org/abs/2612.24612)</small>|[2612.24612](https://arxiv.org/abs/2612.24612)|null|
 |**2026-12-15**|**PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation**|Fudan University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.24579)</small>|[2612.24579](https://arxiv.org/abs/2612.24579)|**[link](https://phase-policy.github.io/)**|
@@ -80,12 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-13**|**APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution**|Unconfirmed|[2612.20788](https://arxiv.org/abs/2612.20788)|**[link](https://github.com/RLinf/APXinf-robo)**|
 |**2026-12-13**|**&quot;Subtask Is All You Need&quot; (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench**|Unconfirmed|[2612.20742](https://arxiv.org/abs/2612.20742)|null|
 |**2026-12-13**|**Stage-Wise Deterministic Inference for Vision-Language-Action Models**|Beihang University<br>Nanjing University <small>[Source](https://arxiv.org/html/2612.20552)</small>|[2612.20552](https://arxiv.org/abs/2612.20552)|null|
-|**2026-12-13**|**MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation**|Unconfirmed|[2612.20459](https://arxiv.org/abs/2612.20459)|**[link](https://memorydp.github.io/)**|
-|**2026-12-12**|**PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data**|Unconfirmed|[2612.20216](https://arxiv.org/abs/2612.20216)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 2 / 56 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 2 / 56 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

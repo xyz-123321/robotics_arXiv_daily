@@ -11,7 +11,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -41,25 +41,25 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-18**|**T(R,O) Grasp++: Cross-Embodiment Dexterous Grasping in Cluttered Environments at Scale**|National University of Singapore<br>RoboScience <small>[Source](https://arxiv.org/html/2610.25410)</small>|[2610.25410](http://arxiv.org/abs/2610.25410)|null|
 |**2026-10-17**|**Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations**|University of Massachusetts Amherst<br>Yale University <small>[Source](https://arxiv.org/html/2610.24392)</small>|[2610.24392](http://arxiv.org/abs/2610.24392)|null|
 |**2026-10-23**|**No Eyes, No Problem: What Does Touch Contribute to Blind Baoding Ball Manipulation?**|University of Edinburgh <small>[Source](https://arxiv.org/html/2610.23438)</small>|[2610.23438](http://arxiv.org/abs/2610.23438)|null|
-|**2026-10-19**|**Has GPT-6-Astra Achieved Embodied Intelligence?**|Unconfirmed|[2610.22471](http://arxiv.org/abs/2610.22471)|**[link](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)**|
-|**2026-10-22**|**Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation**|Unconfirmed|[2610.22363](http://arxiv.org/abs/2610.22363)|null|
+|**2026-10-19**|**Has GPT-6-Astra Achieved Embodied Intelligence?**|Joint Research <small>[Source](https://arxiv.org/html/2610.22471)</small>|[2610.22471](http://arxiv.org/abs/2610.22471)|**[link](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)**|
+|**2026-10-22**|**Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation**|HKUST (GZ)<br>ETH Zurich <small>[Source](https://arxiv.org/html/2610.22363)</small>|[2610.22363](http://arxiv.org/abs/2610.22363)|null|
 |**2026-10-15**|**Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation**|Unconfirmed|[2610.22342](http://arxiv.org/abs/2610.22342)|**[link](https://xsparkai.com/Spark-0)**|
-|**2026-10-15**|**Dexterity from Supervised Play**|Unconfirmed|[2610.22340](http://arxiv.org/abs/2610.22340)|**[link](https://play-policy.github.io/)**|
-|**2026-10-15**|**Whole-Body Dexterity**|Unconfirmed|[2610.22184](http://arxiv.org/abs/2610.22184)|null|
-|**2026-10-15**|**Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation**|Unconfirmed|[2610.21180](http://arxiv.org/abs/2610.21180)|null|
-|**2026-10-14**|**EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos**|Unconfirmed|[2610.20904](http://arxiv.org/abs/2610.20904)|null|
-|**2026-10-14**|**KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation**|Unconfirmed|[2610.20552](http://arxiv.org/abs/2610.20552)|null|
+|**2026-10-15**|**Dexterity from Supervised Play**|Amazon<br>AI <small>[Source](https://arxiv.org/html/2610.22340)</small>|[2610.22340](http://arxiv.org/abs/2610.22340)|**[link](https://play-policy.github.io/)**|
+|**2026-10-15**|**Whole-Body Dexterity**|Amazon<br>University of California, San Diego <small>[Source](https://arxiv.org/html/2610.22184)</small>|[2610.22184](http://arxiv.org/abs/2610.22184)|null|
+|**2026-10-15**|**Evo-DexBench: Benchmarking Generalization across Related Tasks for Dexterous Manipulation**|AI<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.21180)</small>|[2610.21180](http://arxiv.org/abs/2610.21180)|null|
+|**2026-10-14**|**EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos**|Mohamed bin Zayed University of Artificial Intelligence<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.20904)</small>|[2610.20904](http://arxiv.org/abs/2610.20904)|null|
+|**2026-10-14**|**KinoGen: Customizable Humanoid Loco-Manipulation References via Kinematically Grounded Video Generation**|Cornell University<br>Multiply Labs <small>[Source](https://arxiv.org/html/2610.20552)</small>|[2610.20552](http://arxiv.org/abs/2610.20552)|null|
 |**2026-10-14**|**TacClaw-Infinity: A Large-Scale Vision-Tactile-Language-Action Dataset for Dexterous Manipulation**|Unconfirmed|[2610.20320](http://arxiv.org/abs/2610.20320)|**[link](https://github.com/tacclaw-infinity/TacClaw-Infinity)**|
-|**2026-10-14**|**Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation**|Unconfirmed|[2610.19753](http://arxiv.org/abs/2610.19753)|null|
-|**2026-10-14**|**HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning**|Unconfirmed|[2610.19518](http://arxiv.org/abs/2610.19518)|null|
-|**2026-10-13**|**FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity**|Unconfirmed|[2610.19155](http://arxiv.org/abs/2610.19155)|null|
-|**2026-10-15**|**DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation**|Unconfirmed|[2610.19089](http://arxiv.org/abs/2610.19089)|**[link](https://zhexiluo.github.io/DexMimic/)**|
-|**2026-10-13**|**EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos**|Unconfirmed|[2610.18822](http://arxiv.org/abs/2610.18822)|null|
-|**2026-10-13**|**DexStitch: Learning and Composing Dexterous Skills from Human Videos via Contact-Aware Robotic Inpainting**|Unconfirmed|[2610.17789](http://arxiv.org/abs/2610.17789)|null|
-|**2026-10-13**|**EgoCPT: Learning Dexterous Manipulation from a Single Ego-Centric Video with Contact-Aware Optimization**|Unconfirmed|[2610.17572](http://arxiv.org/abs/2610.17572)|null|
-|**2026-10-12**|**DexNinja: Learning Robust Dexterous Cutting Policy with a Real-to-Sim-to-Real Data Engine**|Unconfirmed|[2610.17208](http://arxiv.org/abs/2610.17208)|null|
-|**2026-10-12**|**Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation**|Unconfirmed|[2610.17161](http://arxiv.org/abs/2610.17161)|**[link](https://yingyuan0414.github.io/fomo-dex/)**|
-|**2026-10-11**|**Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics**|Unconfirmed|[2610.15769](http://arxiv.org/abs/2610.15769)|**[link](https://hand2robot.github.io/)**|
+|**2026-10-14**|**Coordi-pi: Coordination-Aware Dual-Hand Action Representation for Bimanual Dexterous Manipulation**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.19753)</small>|[2610.19753](http://arxiv.org/abs/2610.19753)|null|
+|**2026-10-14**|**HiFun: a Hierarchical Framework for Efficient Functional Dexterous Manipulation Learning**|HKUST (Guangzhou)<br>HKUST <small>[Source](https://arxiv.org/html/2610.19518)</small>|[2610.19518](http://arxiv.org/abs/2610.19518)|null|
+|**2026-10-13**|**FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity**|University of Michigan<br>Stanford University <small>[Source](https://arxiv.org/html/2610.19155)</small>|[2610.19155](http://arxiv.org/abs/2610.19155)|null|
+|**2026-10-15**|**DexMimic: A Generalist Dexterous Hand-Object Tracking Policy via Value-Guided Reset Allocation**|National University of Singapore<br>NUS <small>[Source](https://arxiv.org/html/2610.19089)</small>|[2610.19089](http://arxiv.org/abs/2610.19089)|**[link](https://zhexiluo.github.io/DexMimic/)**|
+|**2026-10-13**|**EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.18822)</small>|[2610.18822](http://arxiv.org/abs/2610.18822)|null|
+|**2026-10-13**|**DexStitch: Learning and Composing Dexterous Skills from Human Videos via Contact-Aware Robotic Inpainting**|Seoul National University<br>Robotics Lab <small>[Source](https://arxiv.org/html/2610.17789)</small>|[2610.17789](http://arxiv.org/abs/2610.17789)|null|
+|**2026-10-13**|**EgoCPT: Learning Dexterous Manipulation from a Single Ego-Centric Video with Contact-Aware Optimization**|University at Buffalo<br>Stanford University <small>[Source](https://arxiv.org/html/2610.17572)</small>|[2610.17572](http://arxiv.org/abs/2610.17572)|null|
+|**2026-10-12**|**DexNinja: Learning Robust Dexterous Cutting Policy with a Real-to-Sim-to-Real Data Engine**|College of AI<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.17208)</small>|[2610.17208](http://arxiv.org/abs/2610.17208)|null|
+|**2026-10-12**|**Force-Modulated Dexterity: Unified Compliance for Contact-Rich Manipulation**|Amazon FAR<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.17161)</small>|[2610.17161](http://arxiv.org/abs/2610.17161)|**[link](https://yingyuan0414.github.io/fomo-dex/)**|
+|**2026-10-11**|**Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics**|ShanghaiTech University<br>InstAdapt <small>[Source](https://arxiv.org/html/2610.15769)</small>|[2610.15769](http://arxiv.org/abs/2610.15769)|**[link](https://hand2robot.github.io/)**|
 |**2026-10-10**|**DexCast: Learning Real-World Dexterous Control from Human Videos**|Unconfirmed|[2610.14691](http://arxiv.org/abs/2610.14691)|null|
 |**2026-10-09**|**OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting**|Unconfirmed|[2610.14379](http://arxiv.org/abs/2610.14379)|**[link](https://multiplylabs.github.io/oath/)**|
 |**2026-10-12**|**AutoBio+: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories**|Unconfirmed|[2610.13643](http://arxiv.org/abs/2610.13643)|null|

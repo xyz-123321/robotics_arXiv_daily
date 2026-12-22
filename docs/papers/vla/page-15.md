@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 15 / 56 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 15 / 56 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution**|Center for Advanced Intelligence Project<br>RIKEN <small>[Source](https://arxiv.org/html/2611.11089)</small>|[2611.11089](http://arxiv.org/abs/2611.11089)|null|
+|**2026-11-07**|**Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G**|Unconfirmed|[2611.11023](http://arxiv.org/abs/2611.11023)|null|
 |**2026-11-07**|**Zero-Shot VLA Adaptation with Retrieved Guidance**|University of Pennsylvania <small>[Source](https://arxiv.org/html/2611.10894)</small>|[2611.10894](http://arxiv.org/abs/2611.10894)|null|
 |**2026-11-07**|**DreamVLA: From Generated Human Motions to Humanoid Vision-Language-Action Policies**|Princeton University<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.10872)</small>|[2611.10872](http://arxiv.org/abs/2611.10872)|null|
 |**2026-11-07**|**Look Ahead: Search-Driven Reasoning in Embodied AI**|Yildiz Technical University <small>[Source](https://arxiv.org/html/2611.10769)</small>|[2611.10769](http://arxiv.org/abs/2611.10769)|null|
@@ -75,7 +77,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs**|KAIST<br>RLWRLD <small>[Source](https://arxiv.org/html/2611.04391)</small>|[2611.04391](http://arxiv.org/abs/2611.04391)|**[link](https://junhyeong-park.me/h2rb/)**|
 |**2026-11-03**|**RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training**|Unconfirmed|[2611.04368](http://arxiv.org/abs/2611.04368)|null|
 |**2026-11-03**|**AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds**|Tencent<br>Jilin University <small>[Source](https://arxiv.org/html/2611.04241)</small>|[2611.04241](http://arxiv.org/abs/2611.04241)|null|
-|**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Beijing Institute of Technology<br>China Shenzhen MSU-BIT University <small>[Source](https://arxiv.org/html/2611.04226)</small>|[2611.04226](http://arxiv.org/abs/2611.04226)|null|
+|**2026-11-03**|**DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2611.04226)</small>|[2611.04226](http://arxiv.org/abs/2611.04226)|null|
 |**2026-11-03**|**Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs**|University of Southern California<br>University of Arizona <small>[Source](https://arxiv.org/html/2611.04166)</small>|[2611.04166](http://arxiv.org/abs/2611.04166)|null|
 |**2026-11-03**|**Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy**|AI<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.04096)</small>|[2611.04096](http://arxiv.org/abs/2611.04096)|null|
 |**2026-11-02**|**Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2611.04006)</small>|[2611.04006](http://arxiv.org/abs/2611.04006)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-02**|**Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks**|Imperial College London <small>[Source](https://arxiv.org/html/2611.03168)</small>|[2611.03168](http://arxiv.org/abs/2611.03168)|null|
 |**2026-11-02**|**VLALagBench: Understanding When and Why VLA Inference Latency Matters**|Unconfirmed|[2611.03103](http://arxiv.org/abs/2611.03103)|**[link](https://github.com/codestrongestx/VLALagBench)**|
 |**2026-11-02**|**Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies**|University of Chinese Academy of Sciences<br>AI <small>[Source](https://arxiv.org/html/2611.02777)</small>|[2611.02777](http://arxiv.org/abs/2611.02777)|null|
-|**2026-11-02**|**HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation**|Seoul National University <small>[Source](https://arxiv.org/html/2611.02660)</small>|[2611.02660](http://arxiv.org/abs/2611.02660)|**[link](https://kimspacehuni.github.io/HeLM/)**|
-|**2026-11-02**|**RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild**|Unconfirmed|[2611.02497](http://arxiv.org/abs/2611.02497)|**[link](https://robocolosseum.ai/)**|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 15 / 56 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 15 / 56 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

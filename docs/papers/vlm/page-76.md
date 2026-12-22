@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 76 / 133 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 76 / 133 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-05**|**Ethology of Latent Spaces**|Unconfirmed|[2602.05710](http://arxiv.org/abs/2602.05710)|**[link](https://paragraphe.univ-paris8.fr/IMG/pdf/programme_colloque_his9_campuscondorcet_v3.pdf)**|
+|**2026-02-05**|**LoGoSeg: Integrating Local and Global Features for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2602.05578](http://arxiv.org/abs/2602.05578)|null|
+|**2026-02-05**|**TangramSR: Can Vision-Language Models Reason in Continuous Geometric Space?**|Unconfirmed|[2602.05570](http://arxiv.org/abs/2602.05570)|null|
 |**2026-02-05**|**VLN-Pilot: Large Vision-Language Model as an Autonomous Indoor Drone Operator**|Unconfirmed|[2602.05552](http://arxiv.org/abs/2602.05552)|null|
 |**2026-02-05**|**Detecting Misbehaviors of Large Vision-Language Models by Evidential Uncertainty Quantification**|Unconfirmed|[2602.05535](http://arxiv.org/abs/2602.05535)|**[link](https://github.com/HT86159/EUQ)**|
 |**2026-02-05**|**Once Correct, Still Wrong: Counterfactual Hallucination in Multilingual Vision-Language Models**|Unconfirmed|[2602.05437](http://arxiv.org/abs/2602.05437)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-03**|**Enhancing Foundation VLM Robustness to Missing Modality: Scalable Diffusion for Bi-directional Feature Restoration**|Unconfirmed|[2602.03151](http://arxiv.org/abs/2602.03151)|null|
 |**2026-02-03**|**SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass**|Unconfirmed|[2602.03134](http://arxiv.org/abs/2602.03134)|**[link](https://github.com/qianchen214/SwiftVLM)**|
 |**2026-02-03**|**FinMTM: A Multi-Turn Multimodal Benchmark for Financial Reasoning and Agent Evaluation**|Unconfirmed|[2602.03130](http://arxiv.org/abs/2602.03130)|null|
-|**2026-02-03**|**Function-Space Empirical Bayes Regularisation with Large Vision-Language Model Priors**|Unconfirmed|[2602.03119](http://arxiv.org/abs/2602.03119)|null|
-|**2026-02-03**|**IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning**|Unconfirmed|[2602.03060](http://arxiv.org/abs/2602.03060)|**[link](https://github.com/FireRedTeam/IVC-Prune)**|
-|**2026-02-03**|**Bongards at the Boundary of Perception and Reasoning: Programs or Language?**|Unconfirmed|[2602.03038](http://arxiv.org/abs/2602.03038)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 76 / 133 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 76 / 133 页 · 显示 3751–3800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-75.html" rel="prev">上一页</a>

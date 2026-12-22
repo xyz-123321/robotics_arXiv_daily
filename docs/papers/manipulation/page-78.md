@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 78 / 90 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 78 / 90 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-23**|**ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents**|Unconfirmed|[2507.17462](http://arxiv.org/abs/2507.17462)|null|
+|**2025-07-23**|**Ctx2TrajGen: Traffic Context-Aware Microscale Vehicle Trajectories using Generative Adversarial Imitation Learning**|Unconfirmed|[2507.17418](http://arxiv.org/abs/2507.17418)|null|
+|**2025-07-23**|**Confounded Causal Imitation Learning with Instrumental Variables**|Unconfirmed|[2507.17309](http://arxiv.org/abs/2507.17309)|null|
+|**2025-07-23**|**Prolonging Tool Life: Learning Skillful Use of General-purpose Tools through Lifespan-guided Reinforcement Learning**|Unconfirmed|[2507.17275](http://arxiv.org/abs/2507.17275)|null|
 |**2025-07-23**|**Towards Human-level Intelligence via Human-like Whole-Body Manipulation**|Unconfirmed|[2507.17141](http://arxiv.org/abs/2507.17141)|null|
 |**2025-07-22**|**Evaluating Uncertainty and Quality of Visual Language Action-enabled Robots**|Unconfirmed|[2507.17049](http://arxiv.org/abs/2507.17049)|null|
 |**2025-07-19**|**Sensor-Space Based Robust Kinematic Control of Redundant Soft Manipulator by Learning**|Unconfirmed|[2507.16842](http://arxiv.org/abs/2507.16842)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-12**|**PRAG: Procedural Action Generator**|Unconfirmed|[2507.09167](http://arxiv.org/abs/2507.09167)|null|
 |**2025-07-12**|**Towards Human-level Dexterity via Robot Learning**|Unconfirmed|[2507.09117](http://arxiv.org/abs/2507.09117)|null|
 |**2025-07-11**|**Imitation Learning in Continuous Action Spaces: Mitigating Compounding Error without Interaction**|Unconfirmed|[2507.09061](http://arxiv.org/abs/2507.09061)|null|
-|**2025-07-11**|**Behavioral Exploration: Learning to Explore via In-Context Adaptation**|Unconfirmed|[2507.09041](http://arxiv.org/abs/2507.09041)|null|
-|**2025-07-11**|**Learning human-to-robot handovers through 3D scene reconstruction**|Unconfirmed|[2507.08726](http://arxiv.org/abs/2507.08726)|null|
-|**2025-07-11**|**Learning Robust Motion Skills via Critical Adversarial Attacks for Humanoid Robots**|Unconfirmed|[2507.08303](http://arxiv.org/abs/2507.08303)|null|
-|**2025-07-11**|**CL3R: 3D Reconstruction and Contrastive Learning for Enhanced Robotic Manipulation Representations**|Unconfirmed|[2507.08262](http://arxiv.org/abs/2507.08262)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 78 / 90 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 78 / 90 页 · 显示 3851–3900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-77.html" rel="prev">上一页</a>

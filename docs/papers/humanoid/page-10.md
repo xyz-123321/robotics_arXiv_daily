@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 10 / 22 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 10 / 22 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-10**|**PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving**|Unconfirmed|[2609.10372](http://arxiv.org/abs/2609.10372)|null|
+|**2026-09-13**|**SwingBot: Learning Whole-Body Brachiation for Humanoid Robots**|Unconfirmed|[2609.10283](http://arxiv.org/abs/2609.10283)|null|
+|**2026-09-08**|**TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model**|Unconfirmed|[2609.09158](http://arxiv.org/abs/2609.09158)|null|
 |**2026-09-09**|**PGMT: Perceptive General Motion Tracking for Humanoid Robots**|Unconfirmed|[2609.08511](http://arxiv.org/abs/2609.08511)|null|
 |**2026-09-07**|**SPOT: Spatial Perception-Oriented Long-Horizon Humanoid Teleoperation**|Unconfirmed|[2609.07933](http://arxiv.org/abs/2609.07933)|null|
 |**2026-09-07**|**Anti-Gravity Walking by a Flying Humanoid Robot via Thrust-Rate Input Whole-Body Model Predictive Control**|Unconfirmed|[2609.07544](http://arxiv.org/abs/2609.07544)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-22**|**ReferTrack: Referring Then Tracking for Embodied Visual Tracking**|Unconfirmed|[2607.20061](http://arxiv.org/abs/2607.20061)|**[link](https://github.com/MedlarTea/referTrack)**|
 |**2026-07-21**|**Motion Primitive Discovery in a Humanoid Robot via Self-Organising Maps for Phase Recognition**|Unconfirmed|[2607.18737](http://arxiv.org/abs/2607.18737)|null|
 |**2026-07-20**|**Optimization of sim-to-real transfer in the humanoid robot NICO**|Unconfirmed|[2607.18210](http://arxiv.org/abs/2607.18210)|null|
-|**2026-07-20**|**Imitation of Arm Gestures by the Semi-Humanoid Robot NICO**|Unconfirmed|[2607.18197](http://arxiv.org/abs/2607.18197)|null|
-|**2026-07-20**|**From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation**|Unconfirmed|[2607.17769](http://arxiv.org/abs/2607.17769)|null|
-|**2026-07-19**|**Articulated Humanoid Head for a Robot Receptionist Capable of Natural Human Interaction**|Unconfirmed|[2607.17042](http://arxiv.org/abs/2607.17042)|null|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 10 / 22 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 10 / 22 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

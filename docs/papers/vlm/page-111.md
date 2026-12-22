@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 111 / 133 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 111 / 133 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-110.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-14**|**From Diagnosis to Improvement: Probing Spatio-Physical Reasoning in Vision Language Models**|Unconfirmed|[2508.10770](http://arxiv.org/abs/2508.10770)|null|
+|**2025-08-14**|**IADGPT: Unified LVLM for Few-Shot Industrial Anomaly Detection, Localization, and Reasoning via In-Context Learning**|Unconfirmed|[2508.10681](http://arxiv.org/abs/2508.10681)|null|
+|**2025-08-14**|**AddressVLM: Cross-view Alignment Tuning for Image Address Localization using Large Vision-Language Models**|Unconfirmed|[2508.10667](http://arxiv.org/abs/2508.10667)|null|
 |**2025-08-14**|**SemPT: Semantic Prompt Tuning for Vision-Language Models**|Unconfirmed|[2508.10645](http://arxiv.org/abs/2508.10645)|null|
 |**2025-08-14**|**ChatENV: An Interactive Vision-Language Model for Sensor-Guided Environmental Monitoring and Scenario Simulation**|Unconfirmed|[2508.10635](http://arxiv.org/abs/2508.10635)|null|
 |**2025-08-14**|**Retrieval-Augmented Prompt for OOD Detection**|Unconfirmed|[2508.10556](http://arxiv.org/abs/2508.10556)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-11**|**Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents**|Unconfirmed|[2508.07642](http://arxiv.org/abs/2508.07642)|null|
 |**2025-08-11**|**InterChart: Benchmarking Visual Reasoning Across Decomposed and Distributed Chart Information**|Unconfirmed|[2508.07630](http://arxiv.org/abs/2508.07630)|null|
 |**2025-08-11**|**AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning**|Unconfirmed|[2508.07626](http://arxiv.org/abs/2508.07626)|null|
-|**2025-08-11**|**Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2508.07570](http://arxiv.org/abs/2508.07570)|null|
-|**2025-08-10**|**FormCoach: Lift Smarter, Not Harder**|Unconfirmed|[2508.07501](http://arxiv.org/abs/2508.07501)|null|
-|**2025-08-10**|**Freeze and Reveal: Exposing Modality Bias in Vision-Language Models**|Unconfirmed|[2508.07432](http://arxiv.org/abs/2508.07432)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 111 / 133 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 111 / 133 页 · 显示 5501–5550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-110.html" rel="prev">上一页</a>

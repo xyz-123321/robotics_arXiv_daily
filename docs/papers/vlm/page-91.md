@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 91 / 133 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 91 / 133 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-90.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-26**|**Video Generation Models Are Good Latent Reward Models**|Unconfirmed|[2511.21541](http://arxiv.org/abs/2511.21541)|null|
+|**2025-11-26**|**EoS-FM: Can an Ensemble of Specialist Models act as a Generalist Feature Extractor?**|Unconfirmed|[2511.21523](http://arxiv.org/abs/2511.21523)|**[link](https://github.com/pierreadorni/EoS-FM)**|
+|**2025-11-26**|**IntAttention: A Fully Integer Attention Pipeline for Efficient Edge Inference**|Unconfirmed|[2511.21513](http://arxiv.org/abs/2511.21513)|**[link](https://github.com/WanliZhong/IntAttention)**|
 |**2025-11-26**|**From Observation to Action: Latent Action-based Primitive Segmentation for VLA Pre-training in Industrial Settings**|Unconfirmed|[2511.21428](http://arxiv.org/abs/2511.21428)|null|
 |**2025-11-26**|**SAM Guided Semantic and Motion Changed Region Mining for Remote Sensing Change Captioning**|Unconfirmed|[2511.21420](http://arxiv.org/abs/2511.21420)|**[link](https://github.com/Event-AHU/SAM_ChangeCaptioning)**|
 |**2025-11-26**|**Do Reasoning Vision-Language Models Inversely Scale in Test-Time Compute? A Distractor-centric Empirical Analysis**|Unconfirmed|[2511.21397](http://arxiv.org/abs/2511.21397)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-24**|**MonoSR: Open-Vocabulary Spatial Reasoning from Monocular Images**|Unconfirmed|[2511.19119](http://arxiv.org/abs/2511.19119)|null|
 |**2025-11-24**|**DiffSeg30k: A Multi-Turn Diffusion Editing Benchmark for Localized AIGC Detection**|Unconfirmed|[2511.19111](http://arxiv.org/abs/2511.19111)|null|
 |**2025-11-24**|**LLMAID: Identifying AI Capabilities in Android Apps with LLMs**|Unconfirmed|[2511.19059](http://arxiv.org/abs/2511.19059)|null|
-|**2025-11-24**|**MedSAM3: Delving into Segment Anything with Medical Concepts**|Unconfirmed|[2511.19046](http://arxiv.org/abs/2511.19046)|**[link](https://github.com/Joey-S-Liu/MedSAM3)**|
-|**2025-11-24**|**Benchmarking Corruption Robustness of LVLMs: A Discriminative Benchmark and Robustness Alignment Metric**|Unconfirmed|[2511.19032](http://arxiv.org/abs/2511.19032)|**[link](https://github.com/xiangjieSui/Bench-C)**|
-|**2025-11-24**|**Rethinking Plant Disease Diagnosis: Bridging the Academic-Practical Gap with Vision Transformers and Zero-Shot Learning**|Unconfirmed|[2511.18989](http://arxiv.org/abs/2511.18989)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 91 / 133 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 91 / 133 页 · 显示 4501–4550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-90.html" rel="prev">上一页</a>

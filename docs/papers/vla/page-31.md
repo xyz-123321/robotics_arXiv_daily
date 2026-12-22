@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 31 / 56 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 31 / 56 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-10**|**Learning More from Less: Reinforcement Learning from Hindsight**|Unconfirmed|[2607.09042](http://arxiv.org/abs/2607.09042)|null|
+|**2026-07-09**|**CLAP: Direct VLM-to-VLA Adaptation via Language-Action Grounding**|Unconfirmed|[2607.08974](http://arxiv.org/abs/2607.08974)|**[link](https://omron-sinicx.github.io/clap/)**|
 |**2026-07-09**|**Prompt-Driven Exploration**|Unconfirmed|[2607.08837](http://arxiv.org/abs/2607.08837)|null|
 |**2026-07-10**|**FabriVLA: A Lightweight Vision-Language-Action Model for Precise Multi-Task Manipulation**|Unconfirmed|[2607.08575](http://arxiv.org/abs/2607.08575)|null|
 |**2026-07-14**|**Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents**|Unconfirmed|[2607.08448](http://arxiv.org/abs/2607.08448)|**[link](https://github.com/RLinf/RPent)**|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-01**|**Neuro-Symbolic Safety Guidance for Vision-Language-Action Models via Constrained Flow Matching**|Unconfirmed|[2607.01378](http://arxiv.org/abs/2607.01378)|null|
 |**2026-07-01**|**FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model**|Unconfirmed|[2607.01212](http://arxiv.org/abs/2607.01212)|**[link](https://dannymcy.github.io/furniturevla/)**|
 |**2026-07-01**|**Human-Centric Transferable Tactile Pre-Training for Dexterous Robotic Manipulation**|Unconfirmed|[2607.01067](http://arxiv.org/abs/2607.01067)|null|
-|**2026-07-01**|**Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts**|Unconfirmed|[2607.00666](http://arxiv.org/abs/2607.00666)|**[link](https://twkang43.github.io/projects/dart)**|
-|**2026-07-01**|**Unleashing More Actions via Action Compositional Training for VLA Models**|Unconfirmed|[2607.00351](http://arxiv.org/abs/2607.00351)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 31 / 56 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 31 / 56 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>

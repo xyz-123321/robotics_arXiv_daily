@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 6 / 90 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 6 / 90 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-03**|**Learning Visual Navigation Policies through Differentiable Motion Prediction**|Nanyang Technological University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.04842)</small>|[2612.04842](https://arxiv.org/abs/2612.04842)|null|
+|**2026-12-03**|**Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation**|MARS Lab<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.04832)</small>|[2612.04832](https://arxiv.org/abs/2612.04832)|**[link](https://yuxuan0607.github.io/0-Flow/)**|
+|**2026-12-03**|**Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2612.04817)</small>|[2612.04817](https://arxiv.org/abs/2612.04817)|null|
+|**2026-12-02**|**AnyH: One Action-Chunking Policy for Any Execution Horizon**|Unconfirmed|[2612.04360](https://arxiv.org/abs/2612.04360)|**[link](https://github.com/Enderfga/AnyH)**|
 |**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|NVIDIA<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.04354)</small>|[2612.04354](https://arxiv.org/abs/2612.04354)|**[link](https://research.nvidia.com/labs/sil/projects/rover/)**|
 |**2026-12-02**|**Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation**|Beihang University <small>[Source](https://arxiv.org/html/2612.04330)</small>|[2612.04330](https://arxiv.org/abs/2612.04330)|**[link](https://github.com/yy-yi/StageCraft)**|
 |**2026-12-02**|**DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**|NVIDIA <small>[Source](https://arxiv.org/html/2612.04162)</small>|[2612.04162](https://arxiv.org/abs/2612.04162)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Harbin Institute of Technology (hit.edu.cn)<br>The Hong Kong University of Science and Technology (ust.hk) <small>[Source](https://arxiv.org/html/2612.00997)</small>|[2612.00997](https://arxiv.org/abs/2612.00997)|null|
 |**2026-12-01**|**Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay**|Unconfirmed|[2612.00984](https://arxiv.org/abs/2612.00984)|null|
 |**2026-12-01**|**WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image**|University of British Columbia<br>Pennsylvania State University <small>[Source](https://arxiv.org/html/2612.00969)</small>|[2612.00969](https://arxiv.org/abs/2612.00969)|null|
-|**2026-12-01**|**RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.00957)</small>|[2612.00957](https://arxiv.org/abs/2612.00957)|**[link](https://robosimready.github.io)**|
-|**2026-12-01**|**TickTac: Long-Context Tactile Diffusion Policy**|Unconfirmed|[2612.00926](https://arxiv.org/abs/2612.00926)|null|
-|**2026-12-01**|**CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation**|Unconfirmed|[2612.00805](https://arxiv.org/abs/2612.00805)|null|
-|**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.00636)</small>|[2612.00636](https://arxiv.org/abs/2612.00636)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 6 / 90 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 6 / 90 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 60 / 90 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 60 / 90 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-09**|**Bridging Scale Discrepancies in Robotic Control via Language-Based Action Representations**|Unconfirmed|[2512.08548](http://arxiv.org/abs/2512.08548)|null|
+|**2025-12-09**|**Curriculum Guided Massive Multi Agent System Solving For Robust Long Horizon Tasks**|Unconfirmed|[2512.08545](http://arxiv.org/abs/2512.08545)|null|
+|**2025-12-09**|**Learning Robot Manipulation from Audio World Models**|Unconfirmed|[2512.08405](http://arxiv.org/abs/2512.08405)|null|
+|**2025-12-09**|**Embodied Tree of Thoughts: Deliberate Manipulation Planning with Embodied World Model**|Unconfirmed|[2512.08188](http://arxiv.org/abs/2512.08188)|**[link](https://embodied-tree-of-thoughts.github.io)**|
 |**2025-12-11**|**An Introduction to Deep Reinforcement and Imitation Learning**|Unconfirmed|[2512.08052](http://arxiv.org/abs/2512.08052)|null|
 |**2025-12-08**|**Delay-Aware Diffusion Policy: Bridging the Observation-Execution Gap in Dynamic Tasks**|Unconfirmed|[2512.07697](http://arxiv.org/abs/2512.07697)|null|
 |**2025-12-08**|**See Once, Then Act: Vision-Language-Action Model with Task Learning from One-Shot Video Demonstrations**|Unconfirmed|[2512.07582](http://arxiv.org/abs/2512.07582)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-03**|**ResponsibleRobotBench: Benchmarking Responsible Robot Manipulation using Multi-modal Large Language Models**|Unconfirmed|[2512.04308](http://arxiv.org/abs/2512.04308)|**[link](https://sites.google.com/view/responsible-robotbench)**|
 |**2025-12-03**|**SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL**|Unconfirmed|[2512.04069](http://arxiv.org/abs/2512.04069)|null|
 |**2025-12-03**|**When to Say "Hi" - Learn to Open a Conversation with an in-the-wild Dataset**|Unconfirmed|[2512.03991](http://arxiv.org/abs/2512.03991)|null|
-|**2025-12-03**|**Guided Flow Policy: Learning from High-Value Actions in Offline Reinforcement Learning**|Unconfirmed|[2512.03973](http://arxiv.org/abs/2512.03973)|null|
-|**2025-12-03**|**Classification of User Satisfaction in HRI with Social Signals in the Wild**|Unconfirmed|[2512.03945](http://arxiv.org/abs/2512.03945)|null|
-|**2025-12-03**|**Autonomous Reinforcement Learning Robot Control with Intel's Loihi 2 Neuromorphic Hardware**|Unconfirmed|[2512.03911](http://arxiv.org/abs/2512.03911)|null|
-|**2025-12-03**|**Comparison of neural network training strategies for the simulation of dynamical systems**|Unconfirmed|[2512.03851](http://arxiv.org/abs/2512.03851)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 60 / 90 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 60 / 90 页 · 显示 2951–3000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-59.html" rel="prev">上一页</a>

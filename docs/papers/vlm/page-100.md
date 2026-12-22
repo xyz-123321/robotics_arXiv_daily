@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 100 / 133 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 100 / 133 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-13**|**CodePlot-CoT: Mathematical Visual Reasoning by Thinking with Code-Driven Images**|Unconfirmed|[2510.11718](http://arxiv.org/abs/2510.11718)|**[link](https://github.com/HKU-MMLab/Math-VR-CodePlot-CoT)**|
+|**2025-10-13**|**Phys2Real: Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-to-Real Manipulation**|Unconfirmed|[2510.11689](http://arxiv.org/abs/2510.11689)|null|
+|**2025-10-13**|**EvoCAD: Evolutionary CAD Code Generation with Vision Language Models**|Unconfirmed|[2510.11631](http://arxiv.org/abs/2510.11631)|null|
 |**2025-10-13**|**mmWalk: Towards Multi-modal Multi-view Walking Assistance**|Unconfirmed|[2510.11520](http://arxiv.org/abs/2510.11520)|**[link](https://github.com/KediYing/mmWalk)**|
 |**2025-10-13**|**Coupled Degradation Modeling and Fusion: A VLM-Guided Degradation-Coupled Network for Degradation-Aware Infrared and Visible Image Fusion**|Unconfirmed|[2510.11456](http://arxiv.org/abs/2510.11456)|**[link](https://github.com/Lmmh058/VGDCFusion)**|
 |**2025-10-13**|**Template-Based Text-to-Image Alignment for Language Accessibility: A Study on Visualizing Text Simplifications**|Unconfirmed|[2510.11314](http://arxiv.org/abs/2510.11314)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-09**|**CIR-CoT: Towards Interpretable Composed Image Retrieval via End-to-End Chain-of-Thought Reasoning**|Unconfirmed|[2510.08003](http://arxiv.org/abs/2510.08003)|null|
 |**2025-10-09**|**Executable Analytic Concepts as the Missing Link Between VLM Insight and Precise Manipulation**|Unconfirmed|[2510.07975](http://arxiv.org/abs/2510.07975)|null|
 |**2025-10-09**|**Effective and Stealthy One-Shot Jailbreaks on Deployed Mobile Vision-Language Agents**|Unconfirmed|[2510.07809](http://arxiv.org/abs/2510.07809)|null|
-|**2025-10-09**|**GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models**|Unconfirmed|[2510.07791](http://arxiv.org/abs/2510.07791)|**[link](https://github.com/X-Luffy/GTR-Bench)**|
-|**2025-10-09**|**IntentionVLA: Generalizable and Efficient Embodied Intention Reasoning for Human-Robot Interaction**|Unconfirmed|[2510.07778](http://arxiv.org/abs/2510.07778)|null|
-|**2025-10-09**|**Multimodal Safety Evaluation in Generative Agent Social Simulations**|Unconfirmed|[2510.07709](http://arxiv.org/abs/2510.07709)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 100 / 133 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 100 / 133 页 · 显示 4951–5000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-99.html" rel="prev">上一页</a>

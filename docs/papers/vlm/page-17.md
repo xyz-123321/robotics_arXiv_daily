@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 17 / 133 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 17 / 133 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,10 +35,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-11**|**Have You Seen It Clearly? Uncertainty-Guided Belief Refinement for Zero-Shot Object Navigation**|Unconfirmed|[2610.15375](http://arxiv.org/abs/2610.15375)|null|
-|**2026-10-11**|**LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation**|Unconfirmed|[2610.15362](http://arxiv.org/abs/2610.15362)|null|
-|**2026-10-11**|**EvolvAttack: Backdooring self Evolving VLM Agents**|Unconfirmed|[2610.15244](http://arxiv.org/abs/2610.15244)|null|
-|**2026-10-10**|**Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation**|Unconfirmed|[2610.15227](http://arxiv.org/abs/2610.15227)|null|
+|**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|AI <small>[Source](https://arxiv.org/html/2610.15854)</small>|[2610.15854](http://arxiv.org/abs/2610.15854)|null|
+|**2026-10-11**|**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation**|The Hong Kong University of Science and Technology (Guangzhou) <small>[Source](https://arxiv.org/html/2610.15572)</small>|[2610.15572](http://arxiv.org/abs/2610.15572)|**[link](https://connerqiu.github.io/look-before-you-move/)**|
+|**2026-10-11**|**A Decade of PhotoMappers: A Longitudinal Study of Crowdsourced Disaster Photos Geolocalization with Vision-Language Models and Geospatial Reasoning**|Unconfirmed|[2610.15403](http://arxiv.org/abs/2610.15403)|**[link](https://github.com/bobleegogogo/PhotoMappers-VLM)**|
+|**2026-10-11**|**Have You Seen It Clearly? Uncertainty-Guided Belief Refinement for Zero-Shot Object Navigation**|Hong Kong Polytechnic University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.15375)</small>|[2610.15375](http://arxiv.org/abs/2610.15375)|null|
+|**2026-10-11**|**LERR-Nav: Learning to Coordinate Exploration, Recovery, and Reminiscing for Object Navigation**|Hong Kong Polytechnic University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.15362)</small>|[2610.15362](http://arxiv.org/abs/2610.15362)|null|
+|**2026-10-11**|**EvolvAttack: Backdooring self Evolving VLM Agents**|University of Pennsylvania<br>Brown University <small>[Source](https://arxiv.org/html/2610.15244)</small>|[2610.15244](http://arxiv.org/abs/2610.15244)|null|
+|**2026-10-10**|**Understanding Unified VLMs: From Attention Probing to Guidance Tuning for Multimodal Generation**|University of Michigan<br>The Ohio State University <small>[Source](https://arxiv.org/html/2610.15227)</small>|[2610.15227](http://arxiv.org/abs/2610.15227)|null|
 |**2026-10-10**|**TIDE: Trajectory-Informed Skill Distillation for Efficient Text-to-Video Prompt Optimization**|Unconfirmed|[2610.15098](http://arxiv.org/abs/2610.15098)|**[link](https://github.com/xiningin/TIDE_T2V)**|
 |**2026-10-10**|**Swarm Telepathy: Prefill-Free KV-Cache Transfer Across Families**|Unconfirmed|[2610.15095](http://arxiv.org/abs/2610.15095)|null|
 |**2026-10-10**|**Metric-Driven Reinforcement Learning for Object Hallucination Reduction in LVLM-Based Image Captioning**|Unconfirmed|[2610.14976](http://arxiv.org/abs/2610.14976)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction**|Unconfirmed|[2610.11818](http://arxiv.org/abs/2610.11818)|**[link](https://github.com/uddipan77/Analysis-of-Lightweight-Vision-Language-Models-for-Document-OCR-and-Structured-Output-Generation)**|
 |**2026-10-08**|**Seek-and-View Reasoning for Multi-View Spatial Understanding**|Unconfirmed|[2610.11810](http://arxiv.org/abs/2610.11810)|**[link](https://seekandview2026.github.io)**|
 |**2026-10-08**|**VESSI - VLM-Enhanced Support for Surveillance and Investigations**|Unconfirmed|[2610.11674](http://arxiv.org/abs/2610.11674)|null|
-|**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|Unconfirmed|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
-|**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|Unconfirmed|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
-|**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|Unconfirmed|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 17 / 133 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 17 / 133 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

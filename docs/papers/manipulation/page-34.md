@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 34 / 90 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 34 / 90 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-08**|**Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting**|Unconfirmed|[2607.07491](http://arxiv.org/abs/2607.07491)|null|
+|**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|Unconfirmed|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
+|**2026-07-08**|**Compositional Motion Generation from Demonstration with Object-Centric Neural Fields**|Unconfirmed|[2607.07129](http://arxiv.org/abs/2607.07129)|null|
+|**2026-07-08**|**GeoProp: Grounding Robot State in Vision for Generalist Manipulation**|Unconfirmed|[2607.07101](http://arxiv.org/abs/2607.07101)|**[link](https://alibaba-damo-academy.github.io/GeoProp/)**|
 |**2026-07-08**|**PriGo: Test-Time Primitive Guidance to Diffusion and Flow Policies for Adaptive Robotic Manipulation**|Unconfirmed|[2607.07076](http://arxiv.org/abs/2607.07076)|null|
 |**2026-07-08**|**A Closed-Loop Multi-Agent Framework for Robust Multi-Robot Manipulation**|Unconfirmed|[2607.06990](http://arxiv.org/abs/2607.06990)|null|
 |**2026-07-08**|**SPECTRA: Context-Conditioned Spectral Movement Primitives for Robot Skill Generalization**|Unconfirmed|[2607.06978](http://arxiv.org/abs/2607.06978)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-02**|**Influence of Radial Basis Activation Functions on Intelligent Controller for Robotic Manipulators**|Unconfirmed|[2607.02167](http://arxiv.org/abs/2607.02167)|**[link](https://eurodiname.sciencesconf.org/))**|
 |**2026-07-02**|**ComplexMimic: Human-Scene Interaction Imitation in Complex 3D Environments**|Unconfirmed|[2607.02034](http://arxiv.org/abs/2607.02034)|null|
 |**2026-07-02**|**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**|Unconfirmed|[2607.01804](http://arxiv.org/abs/2607.01804)|null|
-|**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Unconfirmed|[2607.01721](http://arxiv.org/abs/2607.01721)|null|
-|**2026-07-02**|**Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations**|Unconfirmed|[2607.01684](http://arxiv.org/abs/2607.01684)|**[link](https://tacimag.github.io/)**|
-|**2026-07-02**|**One Demonstration Is Enough for Real-World Robotic Reinforcement Learning**|Unconfirmed|[2607.01651](http://arxiv.org/abs/2607.01651)|null|
-|**2026-07-02**|**VLAFlow: A Unified Training Framework for Vision-Language-Action Models via Co-training and Future Latent Alignment**|Unconfirmed|[2607.01586](http://arxiv.org/abs/2607.01586)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 34 / 90 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 34 / 90 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

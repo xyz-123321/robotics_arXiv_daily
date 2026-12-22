@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 672 篇 · 第 11 / 14 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 11 / 14 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -34,6 +34,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-13**|**Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints**|Korea Institute of Science and Technology (KIST)<br>Yonsei University <small>[Source](https://arxiv.org/html/2611.18003)</small>|[2611.18003](https://arxiv.org/abs/2611.18003)|null|
+|**2026-11-13**|**When Cooperation Must Change: Semantic Strategy Unlearning in Multi-Agent Reinforcement Learning**|Wuhan University<br>University of Adelaide <small>[Source](https://arxiv.org/html/2611.17917)</small>|[2611.17917](https://arxiv.org/abs/2611.17917)|null|
+|**2026-11-12**|**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2611.17394)</small>|[2611.17394](https://arxiv.org/abs/2611.17394)|null|
 |**2026-11-12**|**UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight**|Beihang University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.17163)</small>|[2611.17163](https://arxiv.org/abs/2611.17163)|null|
 |**2026-11-12**|**SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models**|Unconfirmed|[2611.17110](https://arxiv.org/abs/2611.17110)|null|
 |**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Shanghai Jiao Tong University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.16423)</small>|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
@@ -81,13 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-06**|**Autonomous Particle Image Velocimetry Using Zero-Shot Sim-to-Real Reinforcement Learning**|Computational Engineering Lab<br>Swiss Federal Laboratories for Materials Science and Technology <small>[Source](https://arxiv.org/html/2611.09679)</small>|[2611.09679](https://arxiv.org/abs/2611.09679)|null|
 |**2026-11-06**|**DKWBC: Decoupling Motion Tracking and Balancing for Humanoid Whole-Body Control**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2611.09605)</small>|[2611.09605](https://arxiv.org/abs/2611.09605)|null|
 |**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.09266)</small>|[2611.09266](https://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
-|**2026-11-06**|**FASTFUNNELS: Agile Multi Robot Navigation in Narrow Spaces via Adaptive Dynamic Funnels**|Unconfirmed|[2611.09005](https://arxiv.org/abs/2611.09005)|null|
-|**2026-11-06**|**Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents**|Unconfirmed|[2611.08946](https://arxiv.org/abs/2611.08946)|**[link](https://flex-rsi.github.io)**|
-|**2026-11-06**|**Lodos: A Lightweight Simulator Designed for Contact-Rich Interactions with Detailed Meshes**|University of Tübingen<br>Max Planck Institute for Intelligent Systems <small>[Source](https://arxiv.org/html/2611.08872)</small>|[2611.08872](https://arxiv.org/abs/2611.08872)|**[link](https://github.com/martius-lab/lodos)**|
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 11 / 14 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 11 / 14 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

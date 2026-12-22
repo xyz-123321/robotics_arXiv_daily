@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 9 / 90 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 9 / 90 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-25**|**$\mathrm{M}^{2}$ -WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models**|Harbin Institute of Technology, Shenzhen<br>XPENG <small>[Source](https://arxiv.org/html/2611.33710)</small>|[2611.33710](https://arxiv.org/abs/2611.33710)|null|
+|**2026-11-24**|**Best-of- $N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models**|Virginia Tech<br>Mitsubishi Electric Research Laboratories <small>[Source](https://arxiv.org/html/2611.33398)</small>|[2611.33398](https://arxiv.org/abs/2611.33398)|null|
+|**2026-11-24**|**RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints**|Northwestern University<br>Microsoft <small>[Source](https://arxiv.org/html/2611.33390)</small>|[2611.33390](https://arxiv.org/abs/2611.33390)|null|
+|**2026-11-24**|**Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies**|Unconfirmed|[2611.33010](https://arxiv.org/abs/2611.33010)|**[link](https://github.com/iPPLab/robodojo-mirror)**|
 |**2026-11-24**|**HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction**|Yonsei University<br>University of Tübingen <small>[Source](https://arxiv.org/html/2611.32932)</small>|[2611.32932](https://arxiv.org/abs/2611.32932)|null|
 |**2026-11-24**|**MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.32803)</small>|[2611.32803](https://arxiv.org/abs/2611.32803)|**[link](https://showlab.github.io/MRBench/)**|
 |**2026-11-24**|**Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation**|Unconfirmed|[2611.32797](https://arxiv.org/abs/2611.32797)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**SOAR: temporal Structure-guided One-step Action generation for Robotic manipulation**|Unconfirmed|[2611.30363](https://arxiv.org/abs/2611.30363)|null|
 |**2026-11-23**|**ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models**|Xidian University<br>Beihang University <small>[Source](https://arxiv.org/html/2611.30308)</small>|[2611.30308](https://arxiv.org/abs/2611.30308)|null|
 |**2026-11-23**|**Beyond Which: Where, How, and When in Vision-Language-Action Models**|Xidian University <small>[Source](https://arxiv.org/html/2611.30291)</small>|[2611.30291](https://arxiv.org/abs/2611.30291)|null|
-|**2026-11-23**|**Innata-0: A Native Embodied World System with Model-Agent Co-Design**|Unconfirmed|[2611.30254](https://arxiv.org/abs/2611.30254)|**[link](https://baai-eai.github.io/innata-0/)**|
-|**2026-11-23**|**RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models**|Unconfirmed|[2611.30145](https://arxiv.org/abs/2611.30145)|**[link](https://github.com/Ideny42/RMR-VLA)**|
-|**2026-11-23**|**Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation**|Unconfirmed|[2611.30101](https://arxiv.org/abs/2611.30101)|null|
-|**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|University of Electronic Science and Technology of China<br>LuxiTech <small>[Source](https://arxiv.org/html/2611.30041)</small>|[2611.30041](https://arxiv.org/abs/2611.30041)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 9 / 90 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 9 / 90 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

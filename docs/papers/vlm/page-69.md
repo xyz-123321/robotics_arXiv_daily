@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 69 / 133 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 69 / 133 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-07**|**Physics-Guided VLM Priors for All-Cloud Removal**|Unconfirmed|[2603.07074](http://arxiv.org/abs/2603.07074)|null|
+|**2026-03-07**|**VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding**|Unconfirmed|[2603.07071](http://arxiv.org/abs/2603.07071)|null|
+|**2026-03-07**|**Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation**|Unconfirmed|[2603.07048](http://arxiv.org/abs/2603.07048)|null|
 |**2026-03-07**|**Self-Supervised Multi-Modal World Model with 4D Space-Time Embedding**|Unconfirmed|[2603.07039](http://arxiv.org/abs/2603.07039)|**[link](https://github.com/legel/deepearth)**|
 |**2026-03-07**|**OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation**|Unconfirmed|[2603.07022](http://arxiv.org/abs/2603.07022)|**[link](https://github.com/wleilei/OV-DEIM)**|
 |**2026-03-07**|**TrajPred: Trajectory-Conditioned Joint Embedding Prediction for Surgical Instrument-Tissue Interaction Recognition in Vision-Language Models**|Unconfirmed|[2603.06999](http://arxiv.org/abs/2603.06999)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-04**|**Lightweight Visual Reasoning for Socially-Aware Robots**|Unconfirmed|[2603.03942](http://arxiv.org/abs/2603.03942)|**[link](https://github.com/alessioGalatolo/VLM-Reasoning-for-Robotics)**|
 |**2026-03-04**|**DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models**|Unconfirmed|[2603.03857](http://arxiv.org/abs/2603.03857)|null|
 |**2026-03-03**|**Logit-Level Uncertainty Quantification in Vision-Language Models for Histopathology Image Analysis**|Unconfirmed|[2603.03527](http://arxiv.org/abs/2603.03527)|null|
-|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|Unconfirmed|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
-|**2026-03-03**|**Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping**|Unconfirmed|[2603.03278](http://arxiv.org/abs/2603.03278)|**[link](https://tether-research.github.io)**|
-|**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|Unconfirmed|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 69 / 133 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 69 / 133 页 · 显示 3401–3450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-68.html" rel="prev">上一页</a>

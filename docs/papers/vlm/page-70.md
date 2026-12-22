@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 70 / 133 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 70 / 133 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-03**|**Utonia: Toward One Encoder for All Point Clouds**|Unconfirmed|[2603.03283](http://arxiv.org/abs/2603.03283)|**[link](https://pointcept.github.io/Utonia)**|
+|**2026-03-03**|**Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping**|Unconfirmed|[2603.03278](http://arxiv.org/abs/2603.03278)|**[link](https://tether-research.github.io)**|
+|**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|Unconfirmed|[2603.03241](http://arxiv.org/abs/2603.03241)|null|
 |**2026-03-03**|**TagaVLM: Topology-Aware Global Action Reasoning for Vision-Language Navigation**|Unconfirmed|[2603.02972](http://arxiv.org/abs/2603.02972)|null|
 |**2026-03-03**|**Semi-Supervised Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2603.02959](http://arxiv.org/abs/2603.02959)|**[link](https://github.com/jusiro/SS-Text-U)**|
 |**2026-03-03**|**Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models**|Unconfirmed|[2603.02872](http://arxiv.org/abs/2603.02872)|**[link](https://github.com/EIT-NLP/StreamingLLM/tree/main/TaYS)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-27**|**Footprint-Guided Exemplar-Free Continual Histopathology Report Generation**|Unconfirmed|[2602.23817](http://arxiv.org/abs/2602.23817)|null|
 |**2026-02-27**|**See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent**|Unconfirmed|[2602.23806](http://arxiv.org/abs/2602.23806)|null|
 |**2026-02-27**|**Shape vs. Context: Examining Human--AI Gaps in Ambiguous Japanese Character Recognition**|Unconfirmed|[2602.23746](http://arxiv.org/abs/2602.23746)|null|
-|**2026-02-27**|**Suppressing Prior-Comparison Hallucinations in Radiology Report Generation via Semantically Decoupled Latent Steering**|Unconfirmed|[2602.23676](http://arxiv.org/abs/2602.23676)|null|
-|**2026-02-27**|**ProtoDCS: Towards Robust and Efficient Open-Set Test-Time Adaptation for Vision-Language Models**|Unconfirmed|[2602.23653](http://arxiv.org/abs/2602.23653)|**[link](https://github.com/O-YangF/ProtoDCS)**|
-|**2026-02-27**|**3D Modality-Aware Pre-training for Vision-Language Model in MRI Multi-organ Abnormality Detection**|Unconfirmed|[2602.23652](http://arxiv.org/abs/2602.23652)|**[link](https://github.com/RomantiDr/MedMAP)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 70 / 133 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 70 / 133 页 · 显示 3451–3500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-69.html" rel="prev">上一页</a>

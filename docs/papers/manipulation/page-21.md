@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 21 / 90 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 21 / 90 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-29**|**In-context Robot Learning Made Simple: A Democratized Recipe for Manipulation Tasks**|Unconfirmed|[2609.38173](http://arxiv.org/abs/2609.38173)|null|
+|**2026-09-29**|**Rho: A Foundation for Efficiently Adaptable VLA Models**|Unconfirmed|[2609.38164](http://arxiv.org/abs/2609.38164)|null|
+|**2026-09-29**|**FORM: Robot Manipulation through Direct Material Law Identification**|Unconfirmed|[2609.38105](http://arxiv.org/abs/2609.38105)|**[link](https://form-robots.github.io/)**|
+|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
 |**2026-09-29**|**WorldLine: Action-Driven Visual Simulation for Robotic Manipulation**|Unconfirmed|[2609.38059](http://arxiv.org/abs/2609.38059)|null|
 |**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
 |**2026-09-29**|**MVG-WAM: Multiple View Geometry-Aware World-Action Modeling for Robotic Manipulation**|Unconfirmed|[2609.37793](http://arxiv.org/abs/2609.37793)|**[link](https://bobc-123.github.io/MVG-WAM/)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-25**|**Towards VLA-Dreamer: Refining VLA Behavior Using World Models**|Unconfirmed|[2609.31313](http://arxiv.org/abs/2609.31313)|null|
 |**2026-09-25**|**Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling**|Unconfirmed|[2609.31207](http://arxiv.org/abs/2609.31207)|null|
 |**2026-09-25**|**DualManip: Agentic Dynamic Manipulation via Dual-Path Semantic Reasoning and Geometric Adaptation**|Unconfirmed|[2609.31112](http://arxiv.org/abs/2609.31112)|null|
-|**2026-09-25**|**AuthGuard-R: Safety-Compliant Mission Hijacking and Dual-Gate Defense for LLM-Controlled Robots**|Unconfirmed|[2609.31110](http://arxiv.org/abs/2609.31110)|null|
-|**2026-09-25**|**TACTIC: Understanding Tactile Encoders and Conditioning for Contact-rich Robot Manipulation Policies**|Unconfirmed|[2609.30969](http://arxiv.org/abs/2609.30969)|null|
-|**2026-09-25**|**FRAM: Trajectory-Guided Visual Feature Selection for Compact Language-Conditioned Robot Manipulation**|Unconfirmed|[2609.30965](http://arxiv.org/abs/2609.30965)|null|
-|**2026-09-25**|**PHASE: Compliance-Enabled Tactile Phase Retrieval for Few-Shot Insertion Learning**|Unconfirmed|[2609.30889](http://arxiv.org/abs/2609.30889)|**[link](https://omron-sinicx.github.io/phase/)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 21 / 90 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 21 / 90 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

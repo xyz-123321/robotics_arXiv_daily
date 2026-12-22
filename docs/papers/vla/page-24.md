@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 24 / 56 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 24 / 56 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-20**|**SCULPT-VLA: Learning Structured Control through Staged Action Grounding**|Unconfirmed|[2609.23275](http://arxiv.org/abs/2609.23275)|null|
+|**2026-09-19**|**AquaCap: A Training-Free Underwater Embodied Agent with Code-as-Policy**|Unconfirmed|[2609.23133](http://arxiv.org/abs/2609.23133)|null|
 |**2026-09-18**|**PRIME: Perception Feedback with Situational Memory Embeddings in VLA Models**|Unconfirmed|[2609.22040](http://arxiv.org/abs/2609.22040)|null|
 |**2026-09-18**|**GALA: Geometry-Aware Latent Action Modeling for Vision-Language-Action Model Pretraining across Embodiments**|Unconfirmed|[2609.21948](http://arxiv.org/abs/2609.21948)|null|
 |**2026-09-18**|**CommitFlow: Semantic Commitment Verification and Local Correction for Long-Horizon Robot Manipulation VLA Execution**|Unconfirmed|[2609.21908](http://arxiv.org/abs/2609.21908)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-15**|**Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement**|Unconfirmed|[2609.17115](http://arxiv.org/abs/2609.17115)|null|
 |**2026-09-15**|**SWIM: Vision-Language-Grounded Soft Whole-Body Interactive Manipulation**|Unconfirmed|[2609.17035](http://arxiv.org/abs/2609.17035)|null|
 |**2026-09-15**|**sensVLA: Spatially-Grounded Vision-Language-Action Model for Autonomous Wheel Loader**|Unconfirmed|[2609.17021](http://arxiv.org/abs/2609.17021)|null|
-|**2026-09-15**|**TEMPO: Learning Temporal Context for Dynamic Robot Manipulation**|Unconfirmed|[2609.16864](http://arxiv.org/abs/2609.16864)|**[link](https://tempo-robot.github.io/)**|
-|**2026-09-15**|**The Robot Data Factory**|Unconfirmed|[2609.16705](http://arxiv.org/abs/2609.16705)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 24 / 56 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 24 / 56 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>

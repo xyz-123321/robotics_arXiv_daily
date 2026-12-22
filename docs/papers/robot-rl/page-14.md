@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 672 篇 · 第 14 / 14 页 · 显示 651–672 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 14 / 14 页 · 显示 651–675 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -30,6 +30,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|Unconfirmed|[2610.37865](https://arxiv.org/abs/2610.37865)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|NVIDIA<br>KAIST <small>[Source](https://arxiv.org/html/2610.37666)</small>|[2610.37666](https://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
+|**2026-10-27**|**When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.37547)</small>|[2610.37547](https://arxiv.org/abs/2610.37547)|null|
 |**2026-10-27**|**Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation**|Delft University of Technology <small>[Source](https://arxiv.org/html/2610.37543)</small>|[2610.37543](https://arxiv.org/abs/2610.37543)|**[link](https://github.com/tudelft/rendering-free-event-nav)**|
 |**2026-10-27**|**Predict the Swing, Match the Speed: Robotic Pipe Stabbing With Learned Stereo Vision and Residual Reinforcement Learning**|Unconfirmed|[2610.37535](https://arxiv.org/abs/2610.37535)|null|
 |**2026-10-27**|**Autonomous fixed-wing interception using reinforcement learning**|Unconfirmed|[2610.37470](https://arxiv.org/abs/2610.37470)|null|
@@ -55,7 +58,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 14 / 14 页 · 显示 651–672 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 14 / 14 页 · 显示 651–675 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

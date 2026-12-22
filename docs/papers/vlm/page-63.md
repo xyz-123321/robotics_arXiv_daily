@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 63 / 133 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 63 / 133 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|Unconfirmed|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
+|**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|Unconfirmed|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
+|**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|Unconfirmed|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
 |**2026-03-25**|**ELITE: Experiential Learning and Intent-Aware Transfer for Self-improving Embodied Agents**|Unconfirmed|[2603.24018](http://arxiv.org/abs/2603.24018)|null|
 |**2026-03-25**|**Revealing Multi-View Hallucination in Large Vision-Language Models**|Unconfirmed|[2603.23934](http://arxiv.org/abs/2603.23934)|null|
 |**2026-03-25**|**DP^2-VL: Private Photo Dataset Protection by Data Poisoning for Vision-Language Models**|Unconfirmed|[2603.23925](http://arxiv.org/abs/2603.23925)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-23**|**Getting to the Point: Why Pointing Improves LVLMs**|Unconfirmed|[2603.21746](http://arxiv.org/abs/2603.21746)|null|
 |**2026-03-23**|**Rethinking Token Reduction for Large Vision-Language Models**|Unconfirmed|[2603.21701](http://arxiv.org/abs/2603.21701)|**[link](https://github.com/MArSha1147/MetaCompress)**|
 |**2026-03-23**|**Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection**|Unconfirmed|[2603.21511](http://arxiv.org/abs/2603.21511)|**[link](https://github.com/wistful-8029/BTP-3DAD}{https://github.com/wistful-8029/BTP-3DAD)**|
-|**2026-03-23**|**Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification**|Unconfirmed|[2603.21504](http://arxiv.org/abs/2603.21504)|**[link](https://github.com/Jayanie/HIPSS)**|
-|**2026-03-23**|**Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models**|Unconfirmed|[2603.21484](http://arxiv.org/abs/2603.21484)|null|
-|**2026-03-23**|**ALADIN:Attribute-Language Distillation Network for Person Re-Identification**|Unconfirmed|[2603.21482](http://arxiv.org/abs/2603.21482)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 63 / 133 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 63 / 133 页 · 显示 3101–3150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-62.html" rel="prev">上一页</a>

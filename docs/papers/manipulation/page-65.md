@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 65 / 90 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 65 / 90 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-17**|**Structured Imitation Learning of Interactive Policies through Inverse Games**|Unconfirmed|[2511.12848](http://arxiv.org/abs/2511.12848)|**[link](https://sites.google.com/view/gai-hri/)**|
+|**2025-11-17**|**Mapping fNIRS Signals to Agent Performance: Toward Reinforcement Learning from Neural Feedback**|Unconfirmed|[2511.12844](http://arxiv.org/abs/2511.12844)|null|
+|**2025-11-16**|**Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation**|Unconfirmed|[2511.12779](http://arxiv.org/abs/2511.12779)|null|
+|**2025-11-16**|**Task-Aware Morphology Optimization of Planar Manipulators via Reinforcement Learning**|Unconfirmed|[2511.12650](http://arxiv.org/abs/2511.12650)|null|
 |**2025-11-16**|**Botany Meets Robotics in Alpine Scree Monitoring**|Unconfirmed|[2511.12526](http://arxiv.org/abs/2511.12526)|null|
 |**2025-11-16**|**RoboAfford++: A Generative AI-Enhanced Dataset for Multimodal Affordance Learning in Robotic Manipulation and Navigation**|Unconfirmed|[2511.12436](http://arxiv.org/abs/2511.12436)|null|
 |**2025-11-14**|**Volumetric Ergodic Control**|Unconfirmed|[2511.11533](http://arxiv.org/abs/2511.11533)|**[link](https://murpheylab.github.io/vec/)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-10**|**Enabling Off-Policy Imitation Learning with Deep Actor Critic Stabilization**|Unconfirmed|[2511.07288](http://arxiv.org/abs/2511.07288)|null|
 |**2025-11-10**|**SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation**|Unconfirmed|[2511.06754](http://arxiv.org/abs/2511.06754)|null|
 |**2025-11-10**|**Physically-Grounded Goal Imagination: Physics-Informed Variational Autoencoder for Self-Supervised Reinforcement Learning**|Unconfirmed|[2511.06745](http://arxiv.org/abs/2511.06745)|null|
-|**2025-11-10**|**Rapidly Learning Soft Robot Control via Implicit Time-Stepping**|Unconfirmed|[2511.06667](http://arxiv.org/abs/2511.06667)|**[link](https://github.com/QuantuMope/dismech-rl)**|
-|**2025-11-09**|**Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation featuring a High-Fidelity Scalable Simulator**|Unconfirmed|[2511.06434](http://arxiv.org/abs/2511.06434)|null|
-|**2025-11-09**|**ExpReS-VLA: Specializing Vision-Language-Action Models Through Experience Replay and Retrieval**|Unconfirmed|[2511.06202](http://arxiv.org/abs/2511.06202)|null|
-|**2025-11-08**|**Exploring Category-level Articulated Object Pose Tracking on SE(3) Manifolds**|Unconfirmed|[2511.05996](http://arxiv.org/abs/2511.05996)|**[link](https://github.com/mengxh20/PPFTracker)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 65 / 90 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 65 / 90 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>

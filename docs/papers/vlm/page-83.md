@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 83 / 133 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 83 / 133 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-01-05**|**VerLM: Explaining Face Verification Using Natural Language**|Unconfirmed|[2601.01798](http://arxiv.org/abs/2601.01798)|null|
+|**2026-01-05**|**Crafting Adversarial Inputs for Large Vision-Language Models Using Black-Box Optimization**|Unconfirmed|[2601.01747](http://arxiv.org/abs/2601.01747)|null|
+|**2026-01-04**|**FastV-RAG: Towards Fast and Fine-Grained Video QA with Retrieval-Augmented Generation**|Unconfirmed|[2601.01513](http://arxiv.org/abs/2601.01513)|null|
 |**2026-01-04**|**Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization**|Unconfirmed|[2601.01483](http://arxiv.org/abs/2601.01483)|null|
 |**2026-01-04**|**AirSpatialBot: A Spatially-Aware Aerial Agent for Fine-Grained Vehicle Attribute Recognization and Retrieval**|Unconfirmed|[2601.01416](http://arxiv.org/abs/2601.01416)|**[link](https://github.com/VisionXLab/AirSpatialBot)**|
 |**2026-01-04**|**LinMU: Multimodal Understanding Made Linear**|Unconfirmed|[2601.01322](http://arxiv.org/abs/2601.01322)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-28**|**Toward Stable Semi-Supervised Remote Sensing Segmentation via Co-Guidance and Co-Fusion**|Unconfirmed|[2512.23035](http://arxiv.org/abs/2512.23035)|null|
 |**2025-12-28**|**An Architecture-Led Hybrid Report on Body Language Detection Project**|Unconfirmed|[2512.23028](http://arxiv.org/abs/2512.23028)|null|
 |**2025-12-28**|**Multimodal Fact-Checking: An Agent-based Approach**|Unconfirmed|[2512.22933](http://arxiv.org/abs/2512.22933)|**[link](https://github.com/xudanni0927/AgentFact)**|
-|**2025-12-26**|**See Less, See Right: Bi-directional Perceptual Shaping For Multimodal Reasoning**|Unconfirmed|[2512.22120](http://arxiv.org/abs/2512.22120)|null|
-|**2025-12-26**|**Look Closer! An Adversarial Parametric Editing Framework for Hallucination Mitigation in VLMs**|Unconfirmed|[2512.21999](http://arxiv.org/abs/2512.21999)|**[link](https://github.com/hujiayu1223/ALEAHallu)**|
-|**2025-12-26**|**LVLM-Aided Alignment of Task-Specific Vision Models**|Unconfirmed|[2512.21985](http://arxiv.org/abs/2512.21985)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 83 / 133 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 83 / 133 页 · 显示 4101–4150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-82.html" rel="prev">上一页</a>

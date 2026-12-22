@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 46 / 90 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 46 / 90 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-05**|**Adaptive Action Chunking at Inference-time for Vision-Language-Action Models**|Unconfirmed|[2604.04161](http://arxiv.org/abs/2604.04161)|null|
+|**2026-04-05**|**VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models**|Unconfirmed|[2604.03956](http://arxiv.org/abs/2604.03956)|null|
+|**2026-04-04**|**Build on Priors: Vision--Language--Guided Neuro-Symbolic Imitation Learning for Data-Efficient Real-World Robot Manipulation**|Unconfirmed|[2604.03759](http://arxiv.org/abs/2604.03759)|null|
+|**2026-04-04**|**A Multi-View 3D Telepresence System for XR Robot Teleoperation**|Unconfirmed|[2604.03730](http://arxiv.org/abs/2604.03730)|**[link](https://enesulasdincer.github.io/What-Should-the-Operator-See/)**|
 |**2026-04-04**|**Human-Robot Copilot for Data-Efficient Imitation Learning**|Unconfirmed|[2604.03613](http://arxiv.org/abs/2604.03613)|null|
 |**2026-04-04**|**CRAFT: Video Diffusion for Bimanual Robot Data Generation**|Unconfirmed|[2604.03552](http://arxiv.org/abs/2604.03552)|null|
 |**2026-04-04**|**Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control**|Unconfirmed|[2604.03540](http://arxiv.org/abs/2604.03540)|**[link](https://github.com/YuxuanGao0822/DBPO)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-30**|**Learning Multi-View Spatial Reasoning from Cross-View Relations**|Unconfirmed|[2603.27967](http://arxiv.org/abs/2603.27967)|null|
 |**2026-03-29**|**Which Reconstruction Model Should a Robot Use? Routing Image-to-3D Models for Cost-Aware Robotic Manipulation**|Unconfirmed|[2603.27797](http://arxiv.org/abs/2603.27797)|**[link](https://scout-model-routing.github.io)**|
 |**2026-03-29**|**Spectral Decomposition of Inverse Dynamics for Fast Exploration in Model-Based Manipulation**|Unconfirmed|[2603.27796](http://arxiv.org/abs/2603.27796)|null|
-|**2026-03-29**|**ProgressVLA: Progress-Guided Diffusion Policy for Vision-Language Robotic Manipulation**|Unconfirmed|[2603.27670](http://arxiv.org/abs/2603.27670)|null|
-|**2026-03-29**|**Learning Smooth and Robust Space Robotic Manipulation of Dynamic Target via Inter-frame Correlation**|Unconfirmed|[2603.27537](http://arxiv.org/abs/2603.27537)|null|
-|**2026-03-29**|**Robotic Dexterous Manipulation via Anisotropic Friction Modulation using Passive Rollers**|Unconfirmed|[2603.27452](http://arxiv.org/abs/2603.27452)|null|
-|**2026-03-28**|**Mind the Shape Gap: A Benchmark and Baseline for Deformation-Aware 6D Pose Estimation of Agricultural Produce**|Unconfirmed|[2603.27429](http://arxiv.org/abs/2603.27429)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 46 / 90 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 46 / 90 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

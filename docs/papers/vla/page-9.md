@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 9 / 56 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 9 / 56 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,8 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-30**|**WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations**|College of Information Sciences and Technology<br>Pennsylvania State University <small>[Source](https://arxiv.org/html/2611.40282)</small>|[2611.40282](https://arxiv.org/abs/2611.40282)|null|
+|**2026-11-30**|**QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation**|Unconfirmed|[2611.40244](https://arxiv.org/abs/2611.40244)|null|
 |**2026-11-29**|**Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation**|Wuhan University<br>Hong Kong Embodied AI Lab <small>[Source](https://arxiv.org/html/2611.39834)</small>|[2611.39834](https://arxiv.org/abs/2611.39834)|null|
-|**2026-11-29**|**Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models**|Tsinghua University<br>Beijing Institute of Technology <small>[Source](https://arxiv.org/html/2611.39685)</small>|[2611.39685](https://arxiv.org/abs/2611.39685)|null|
+|**2026-11-29**|**Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models**|Tsinghua University<br>Beijing Institute <small>[Source](https://arxiv.org/html/2611.39685)</small>|[2611.39685](https://arxiv.org/abs/2611.39685)|null|
 |**2026-11-29**|**SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining**|Frontier Robotics<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.39682)</small>|[2611.39682](https://arxiv.org/abs/2611.39682)|null|
 |**2026-11-29**|**AWAM-0: Agentic World Action Model for Embodied Intelligence**|Unconfirmed|[2611.39553](https://arxiv.org/abs/2611.39553)|null|
 |**2026-11-29**|**Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies**|The University of Hong Kong<br>HKU <small>[Source](https://arxiv.org/html/2611.39508)</small>|[2611.39508](https://arxiv.org/abs/2611.39508)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-26**|**Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN**|University of Waterloo<br>Alibaba Group <small>[Source](https://arxiv.org/html/2611.36423)</small>|[2611.36423](https://arxiv.org/abs/2611.36423)|null|
 |**2026-11-26**|**Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference**|University of Bristol <small>[Source](https://arxiv.org/html/2611.36267)</small>|[2611.36267](https://arxiv.org/abs/2611.36267)|null|
 |**2026-11-26**|**HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA**|Shanghai Jiao Tong University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.36260)</small>|[2611.36260](https://arxiv.org/abs/2611.36260)|null|
-|**2026-11-26**|**PACE-Bench: Physical-interaction Attribution and Capability Evaluation for Vision-Language-Action Policies**|Unconfirmed|[2611.36256](https://arxiv.org/abs/2611.36256)|null|
-|**2026-11-26**|**Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs**|KAIST <small>[Source](https://arxiv.org/html/2611.36143)</small>|[2611.36143](https://arxiv.org/abs/2611.36143)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 9 / 56 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 9 / 56 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

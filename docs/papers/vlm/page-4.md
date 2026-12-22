@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 4 / 133 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 4 / 133 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -34,6 +34,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-05**|**JEV-WAM: In-Context Learning from Human Ego Demonstrations**|Unconfirmed|[2612.09104](https://arxiv.org/abs/2612.09104)|null|
+|**2026-12-05**|**TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2612.08977)</small>|[2612.08977](https://arxiv.org/abs/2612.08977)|null|
+|**2026-12-05**|**LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation**|Nanjing University<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.08956)</small>|[2612.08956](https://arxiv.org/abs/2612.08956)|null|
 |**2026-12-05**|**DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?**|gSogang University<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2612.08887)</small>|[2612.08887](https://arxiv.org/abs/2612.08887)|**[link](https://demoshift.github.io/)**|
 |**2026-12-05**|**EgoLayout: Towards a Structured Human-Understandable Scene Representation from Egocentric Views**|Unconfirmed|[2612.08858](https://arxiv.org/abs/2612.08858)|null|
 |**2026-12-05**|**RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.08837)</small>|[2612.08837](https://arxiv.org/abs/2612.08837)|null|
@@ -81,13 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-02**|**OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements**|Unconfirmed|[2612.04581](https://arxiv.org/abs/2612.04581)|null|
 |**2026-12-02**|**CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation**|NVIDIA<br>University of California, San Diego <small>[Source](https://arxiv.org/html/2612.04466)</small>|[2612.04466](https://arxiv.org/abs/2612.04466)|null|
 |**2026-12-01**|**InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning**|UC Berkeley<br>UCSF <small>[Source](https://arxiv.org/html/2612.04415)</small>|[2612.04415](https://arxiv.org/abs/2612.04415)|**[link](https://InSync-robotics.github.io)**|
-|**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|\[6pt\] Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.04141)</small>|[2612.04141](https://arxiv.org/abs/2612.04141)|null|
-|**2026-12-02**|**Scorpis: Building an Embodied Vision-Language Model through Supervision and Capability Integration**|Southern University of Science and Technology<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2612.03702)</small>|[2612.03702](https://arxiv.org/abs/2612.03702)|null|
-|**2026-12-02**|**Robot Control Does Not Make Agents More Robust to Visual Attacks**|Beihang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/abs/2612.03452)</small>|[2612.03452](https://arxiv.org/abs/2612.03452)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 4 / 133 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 4 / 133 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

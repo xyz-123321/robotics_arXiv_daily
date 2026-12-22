@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 114 / 133 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 114 / 133 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-21**|**LaViPlan : Language-Guided Visual Path Planning with RLVR**|Unconfirmed|[2507.12911](http://arxiv.org/abs/2507.12911)|null|
+|**2025-07-17**|**City-VLM: Towards Multidomain Perception Scene Understanding via Multimodal Incomplete Learning**|Unconfirmed|[2507.12795](http://arxiv.org/abs/2507.12795)|null|
+|**2025-07-16**|**VLMgineer: Vision Language Models as Robotic Toolsmiths**|Unconfirmed|[2507.12644](http://arxiv.org/abs/2507.12644)|**[link](https://vlmgineer.github.io/release)**|
 |**2025-07-16**|**NLI4VolVis: Natural Language Interaction for Volume Visualization via LLM Multi-Agents and Editable 3D Gaussian Splatting**|Unconfirmed|[2507.12621](http://arxiv.org/abs/2507.12621)|**[link](https://nli4volvis.github.io/)**|
 |**2025-07-16**|**MindJourney: Test-Time Scaling with World Models for Spatial Reasoning**|Unconfirmed|[2507.12508](http://arxiv.org/abs/2507.12508)|**[link](https://umass-embodied-agi.github.io/MindJourney)**|
 |**2025-07-15**|**Spatially Grounded Explanations in Vision Language Models for Document Visual Question Answering**|Unconfirmed|[2507.12490](http://arxiv.org/abs/2507.12490)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-11**|**Making VLMs More Robot-Friendly: Self-Critical Distillation of Low-Level Procedural Reasoning**|Unconfirmed|[2507.08224](http://arxiv.org/abs/2507.08224)|**[link](https://github.com/chan0park/SelfReVision)**|
 |**2025-07-10**|**CLIP Won't Learn Object-Attribute Binding from Natural Data and Here is Why**|Unconfirmed|[2507.07985](http://arxiv.org/abs/2507.07985)|null|
 |**2025-07-10**|**Scaling RL to Long Videos**|Unconfirmed|[2507.07966](http://arxiv.org/abs/2507.07966)|**[link](https://github.com/NVlabs/Long-RL)**|
-|**2025-07-10**|**SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment**|Unconfirmed|[2507.07939](http://arxiv.org/abs/2507.07939)|**[link](https://github.com/amoreZgx1n/SAGE)**|
-|**2025-07-10**|**Energy-Guided Decoding for Object Hallucination Mitigation**|Unconfirmed|[2507.07731](http://arxiv.org/abs/2507.07731)|null|
-|**2025-07-10**|**One Object, Multiple Lies: A Benchmark for Cross-task Adversarial Attack on Unified Vision-Language Models**|Unconfirmed|[2507.07709](http://arxiv.org/abs/2507.07709)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 114 / 133 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 114 / 133 页 · 显示 5651–5700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-113.html" rel="prev">上一页</a>

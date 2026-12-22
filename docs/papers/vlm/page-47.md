@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 47 / 133 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 47 / 133 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-11**|**Multi-Label Test-Time Adaptation with Bayesian Conditional Priors**|Unconfirmed|[2606.12925](http://arxiv.org/abs/2606.12925)|null|
+|**2026-06-11**|**Bounding Boxes as Goals: Language-Conditioned Grasping via Neuro-Symbolic Planning**|Unconfirmed|[2606.12910](http://arxiv.org/abs/2606.12910)|**[link](https://allisonandreyev.github.io/grasp.github.io/)**|
+|**2026-06-11**|**Magnifying What Matters: Attention-Guided Adaptive Rendering for Visual Text Comprehension**|Unconfirmed|[2606.12898](http://arxiv.org/abs/2606.12898)|null|
 |**2026-06-11**|**Perceive, Interact, Reason: Building Tool-Augmented Visual Agents for Spatial Reasoning**|Unconfirmed|[2606.12830](http://arxiv.org/abs/2606.12830)|null|
 |**2026-06-11**|**Topical Phase Transitions in Artificial Intelligence Research: Large-Scale Evidence and an Early-Warning Signature for Emerging Topics**|Unconfirmed|[2606.12828](http://arxiv.org/abs/2606.12828)|**[link](https://github.com/KurbanIntelligenceLab/ai-phase-transitions)**|
 |**2026-06-11**|**Teach-and-Repeat: Accurately Extracting Operational Knowledge from Mobile Screen Demonstrations to Empower GUI Agents**|Unconfirmed|[2606.12817](http://arxiv.org/abs/2606.12817)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-08**|**MUDIDI: A Two-Stage Framework for Multilingual Dictionary Digitization with Language Models**|Unconfirmed|[2606.09435](http://arxiv.org/abs/2606.09435)|**[link](https://github.com/naarm-nlp/mudidi)**|
 |**2026-06-08**|**Guide Me Out: A Framework to Benchmark VLM Operators Communication in Crisis Scenarios**|Unconfirmed|[2606.09428](http://arxiv.org/abs/2606.09428)|null|
 |**2026-06-08**|**CapRL++: Unified Reinforcement Learning with Verifiable Rewards for Dense Image and Video Captioning**|Unconfirmed|[2606.09393](http://arxiv.org/abs/2606.09393)|**[link](https://github.com/InternLM/CapRL.)**|
-|**2026-06-08**|**ExDet: Open-Domain Open-Vocabulary Detection with Cross-modal Extrapolation and Rectification**|Unconfirmed|[2606.09360](http://arxiv.org/abs/2606.09360)|null|
-|**2026-06-08**|**MAGIS: Evidence-Based Multi-Agent Reasoning for Interpretable Strabismus Clinical Decision-Making**|Unconfirmed|[2606.09249](http://arxiv.org/abs/2606.09249)|null|
-|**2026-06-08**|**Explicit Representation Alignment for Multimodal Sentiment Analysis**|Unconfirmed|[2606.09148](http://arxiv.org/abs/2606.09148)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 47 / 133 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 47 / 133 页 · 显示 2301–2350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-46.html" rel="prev">上一页</a>

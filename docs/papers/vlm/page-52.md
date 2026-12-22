@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 52 / 133 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 52 / 133 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-04**|**Statistical Consistency and Generalization of Contrastive Representation Learning**|Unconfirmed|[2605.02116](http://arxiv.org/abs/2605.02116)|null|
+|**2026-05-03**|**A Multimodal Dataset for Visually Grounded Ambiguity in Machine Translation**|Unconfirmed|[2605.02035](http://arxiv.org/abs/2605.02035)|null|
+|**2026-05-03**|**CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models**|Unconfirmed|[2605.01925](http://arxiv.org/abs/2605.01925)|null|
 |**2026-05-03**|**SurgCheck: Do Vision-Language Models Really Look at Images in Surgical VQA?**|Unconfirmed|[2605.01911](http://arxiv.org/abs/2605.01911)|null|
 |**2026-05-03**|**Do Large Language Models Plan Answer Positions? Position Bias in Multiple-Choice Question Generation**|Unconfirmed|[2605.01846](http://arxiv.org/abs/2605.01846)|null|
 |**2026-05-03**|**MedScribe: Clinically Grounded CT Reporting through Agentic Workflows**|Unconfirmed|[2605.01779](http://arxiv.org/abs/2605.01779)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-29**|**Efficient, VRAM-Constrained xLM Inference on Clients**|Unconfirmed|[2604.26334](http://arxiv.org/abs/2604.26334)|**[link](https://github.com/deepshnv/pipeshard-mlsys26-ae)**|
 |**2026-04-29**|**CheXthought: A global multimodal dataset of clinical chain-of-thought reasoning and visual attention for chest X-ray interpretation**|Unconfirmed|[2604.26288](http://arxiv.org/abs/2604.26288)|null|
 |**2026-04-29**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|Unconfirmed|[2604.26261](http://arxiv.org/abs/2604.26261)|null|
-|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
-|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
-|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 52 / 133 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 52 / 133 页 · 显示 2551–2600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-51.html" rel="prev">上一页</a>

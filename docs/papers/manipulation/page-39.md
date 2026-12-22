@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 39 / 90 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 39 / 90 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-12**|**ReactVLA: Fast and Lightweight Reactive Robot Manipulation via Improved Mean Flow Action Generation**|Unconfirmed|[2606.14255](http://arxiv.org/abs/2606.14255)|null|
+|**2026-06-12**|**Environment-Aware Stable Neural Koopman Dynamics Learning for Input-Driven Systems under Environmental Constraints**|Unconfirmed|[2606.14136](http://arxiv.org/abs/2606.14136)|null|
+|**2026-06-12**|**Self-Improving VLA Policies: Selected Diffusion Noise for Spurious-Robust Action Smoothing**|Unconfirmed|[2606.14084](http://arxiv.org/abs/2606.14084)|null|
+|**2026-06-12**|**The N2D Haptic Glove: A Multi-Finger Glove for 2D Directional Force Feedback for Contact Rich Manipulation**|Unconfirmed|[2606.14083](http://arxiv.org/abs/2606.14083)|null|
 |**2026-06-11**|**An Attention-based Model for Robust Forecasting with Missing Modality**|Unconfirmed|[2606.13970](http://arxiv.org/abs/2606.13970)|null|
 |**2026-06-11**|**PhysVLA: Towards Physically-Grounded VLA for Embodied Robotic Manipulation**|Unconfirmed|[2606.13886](http://arxiv.org/abs/2606.13886)|null|
 |**2026-06-11**|**ContactWorld: What Matters in Vision-Tactile World Models for Contact-Rich Manipulation**|Unconfirmed|[2606.13877](http://arxiv.org/abs/2606.13877)|**[link](https://contact-world.github.io)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-09**|**SARM2: Multi-Task Stage Aware Reward Modeling for Self Improving Robotic Manipulation**|Unconfirmed|[2606.10305](http://arxiv.org/abs/2606.10305)|null|
 |**2026-06-09**|**What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents**|Unconfirmed|[2606.10267](http://arxiv.org/abs/2606.10267)|null|
 |**2026-06-08**|**FlexPath: Learned Semantic Path Priors for Image-Based Planning**|Unconfirmed|[2606.10167](http://arxiv.org/abs/2606.10167)|null|
-|**2026-06-08**|**GHOST: Hierarchical Sub-Goal Policies for Generalizing Robot Manipulation**|Unconfirmed|[2606.10025](http://arxiv.org/abs/2606.10025)|null|
-|**2026-06-08**|**MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models**|Unconfirmed|[2606.09827](http://arxiv.org/abs/2606.09827)|**[link](https://shihao1895.github.io/MemoryVLA-PP-Web)**|
-|**2026-06-08**|**AHA-WAM:Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing**|Unconfirmed|[2606.09811](http://arxiv.org/abs/2606.09811)|**[link](https://serene-sivy.github.io/aha-wam/)**|
-|**2026-06-08**|**AetheRock: An Arm-Worn Robot Teaching System for Force-Guided Vision-Tactile Learning**|Unconfirmed|[2606.09777](http://arxiv.org/abs/2606.09777)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 39 / 90 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 39 / 90 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

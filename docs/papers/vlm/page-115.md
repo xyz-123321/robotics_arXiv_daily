@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 115 / 133 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 115 / 133 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-10**|**SAGE: A Visual Language Model for Anomaly Detection via Fact Enhancement and Entropy-aware Alignment**|Unconfirmed|[2507.07939](http://arxiv.org/abs/2507.07939)|**[link](https://github.com/amoreZgx1n/SAGE)**|
+|**2025-07-10**|**Energy-Guided Decoding for Object Hallucination Mitigation**|Unconfirmed|[2507.07731](http://arxiv.org/abs/2507.07731)|null|
+|**2025-07-10**|**One Object, Multiple Lies: A Benchmark for Cross-task Adversarial Attack on Unified Vision-Language Models**|Unconfirmed|[2507.07709](http://arxiv.org/abs/2507.07709)|null|
 |**2025-07-10**|**Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought**|Unconfirmed|[2507.07685](http://arxiv.org/abs/2507.07685)|**[link](https://github.com/yshinya6/red/)**|
 |**2025-07-11**|**ViLU: Learning Vision-Language Uncertainties for Failure Prediction**|Unconfirmed|[2507.07620](http://arxiv.org/abs/2507.07620)|**[link](https://github.com/ykrmm/ViLU)**|
 |**2025-07-10**|**LOSC: LiDAR Open-voc Segmentation Consolidator**|Unconfirmed|[2507.07605](http://arxiv.org/abs/2507.07605)|**[link](https://github.com/valeoai/LOSC)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-07**|**Training-free Generation of Temporally Consistent Rewards from VLMs**|Unconfirmed|[2507.04789](http://arxiv.org/abs/2507.04789)|null|
 |**2025-07-07**|**Vision-Language Models Can't See the Obvious**|Unconfirmed|[2507.04741](http://arxiv.org/abs/2507.04741)|null|
 |**2025-07-07**|**An analysis of vision-language models for fabric retrieval**|Unconfirmed|[2507.04735](http://arxiv.org/abs/2507.04735)|null|
-|**2025-07-07**|**A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets**|Unconfirmed|[2507.04699](http://arxiv.org/abs/2507.04699)|null|
-|**2025-07-07**|**MOSU: Autonomous Long-range Robot Navigation with Multi-modal Scene Understanding**|Unconfirmed|[2507.04686](http://arxiv.org/abs/2507.04686)|null|
-|**2025-07-07**|**Identify, Isolate, and Purge: Mitigating Hallucinations in LVLMs via Self-Evolving Distillation**|Unconfirmed|[2507.04680](http://arxiv.org/abs/2507.04680)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 115 / 133 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 115 / 133 页 · 显示 5701–5750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-114.html" rel="prev">上一页</a>

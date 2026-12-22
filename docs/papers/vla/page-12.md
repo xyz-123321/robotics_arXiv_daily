@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 12 / 56 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 12 / 56 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|University of Science and Technology of China<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.29501)</small>|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
+|**2026-11-22**|**Representation Alignment Is Only as Good as the Teacher&#x27;s Behavioral Structure**|The University of Tokyo<br>University of the Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.29483)</small>|[2611.29483](https://arxiv.org/abs/2611.29483)|null|
 |**2026-11-22**|**Self-Refining VLA Sampling**|Unconfirmed|[2611.29383](https://arxiv.org/abs/2611.29383)|null|
 |**2026-11-22**|**Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation**|Unconfirmed|[2611.29377](https://arxiv.org/abs/2611.29377)|null|
 |**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Huazhong University of Science and Technology<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2611.29339)</small>|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
@@ -60,7 +62,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|College of Computer Science and Artificial Intelligence<br>Fudan University <small>[Source](https://arxiv.org/html/2611.27446)</small>|[2611.27446](https://arxiv.org/abs/2611.27446)|**[link](https://deng-zian.github.io/GenPA-website/)**|
 |**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Tongji University<br>Peking University <small>[Source](https://arxiv.org/html/2611.27187)</small>|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
 |**2026-11-20**|**Tripwire: Robot Agents that Program Their Own Interrupts under Human Disturbance**|University of Massachusetts at Amherst<br>University of Minnesota - Twin Cities <small>[Source](https://arxiv.org/html/2611.27182)</small>|[2611.27182](https://arxiv.org/abs/2611.27182)|null|
-|**2026-11-20**|**Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies**|Beijing Institute of Technology <small>[Source](https://arxiv.org/html/2611.27171)</small>|[2611.27171](https://arxiv.org/abs/2611.27171)|null|
+|**2026-11-20**|**Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2611.27171)</small>|[2611.27171](https://arxiv.org/abs/2611.27171)|null|
 |**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
 |**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
 |**2026-11-20**|**FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models**|Unconfirmed|[2611.27011](https://arxiv.org/abs/2611.27011)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**GraF-VTA: Neuro-Symbolic Trajectory Generation from Vision and Temporal Logic via Graph-Based Fusion**|Nankai University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.25589)</small>|[2611.25589](https://arxiv.org/abs/2611.25589)|null|
 |**2026-11-19**|**FlashX: Scaling Robotic Experience Reuse for Embodied Agents with CBA-Based NAND Flash**|Gwangju Institute of Science and Technology (GIST) <small>[Source](https://arxiv.org/html/2611.25580)</small>|[2611.25580](https://arxiv.org/abs/2611.25580)|null|
 |**2026-11-19**|**Trajectory-Calibrated Merging of Embodied Policies**|Unconfirmed|[2611.25575](https://arxiv.org/abs/2611.25575)|null|
-|**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
-|**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Beihang University <small>[Source](https://arxiv.org/html/2611.25461)</small>|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 12 / 56 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 12 / 56 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

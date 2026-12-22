@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 75 / 90 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 75 / 90 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-31**|**An Effective Trajectory Planning and an Optimized Path Planning for a 6-Degree-of-Freedom Robot Manipulator**|Unconfirmed|[2509.00828](http://arxiv.org/abs/2509.00828)|null|
+|**2025-08-31**|**Inverse Kinematics for a 6-Degree-of-Freedom Robot Manipulator Using Comprehensive Gröbner Systems**|Unconfirmed|[2509.00823](http://arxiv.org/abs/2509.00823)|null|
+|**2025-08-30**|**Learning Dolly-In Filming From Demonstration Using a Ground-Based Robot**|Unconfirmed|[2509.00574](http://arxiv.org/abs/2509.00574)|null|
+|**2025-08-30**|**NeuralSVCD for Efficient Swept Volume Collision Detection**|Unconfirmed|[2509.00499](http://arxiv.org/abs/2509.00499)|null|
 |**2025-08-29**|**Can a mobile robot learn from a pedestrian model to prevent the sidewalk salsa?**|Unconfirmed|[2508.21690](http://arxiv.org/abs/2508.21690)|null|
 |**2025-08-29**|**Robust Convex Model Predictive Control with collision avoidance guarantees for robot manipulators**|Unconfirmed|[2508.21677](http://arxiv.org/abs/2508.21677)|null|
 |**2025-08-29**|**Learning Agile Gate Traversal via Analytical Optimal Policy Gradient**|Unconfirmed|[2508.21592](http://arxiv.org/abs/2508.21592)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-21**|**UnPose: Uncertainty-Guided Diffusion Priors for Zero-Shot Pose Estimation**|Unconfirmed|[2508.15972](http://arxiv.org/abs/2508.15972)|**[link](https://frankzhaodong.github.io/UnPose)**|
 |**2025-08-21**|**Spatial Policy: Guiding Visuomotor Robotic Manipulation with Spatial-Aware Modeling and Reasoning**|Unconfirmed|[2508.15874](http://arxiv.org/abs/2508.15874)|null|
 |**2025-08-21**|**Search-Based Credit Assignment for Offline Preference-Based Reinforcement Learning**|Unconfirmed|[2508.15327](http://arxiv.org/abs/2508.15327)|null|
-|**2025-08-20**|**A Vision-Based Shared-Control Teleoperation Scheme for Controlling the Robotic Arm of a Four-Legged Robot**|Unconfirmed|[2508.14994](http://arxiv.org/abs/2508.14994)|null|
-|**2025-08-20**|**FBI: Learning Dexterous In-hand Manipulation with Dynamic Visuotactile Shortcut Policy**|Unconfirmed|[2508.14441](http://arxiv.org/abs/2508.14441)|null|
-|**2025-08-20**|**Offline Imitation Learning upon Arbitrary Demonstrations by Pre-Training Dynamics Representations**|Unconfirmed|[2508.14383](http://arxiv.org/abs/2508.14383)|null|
-|**2025-08-20**|**Action-Constrained Imitation Learning**|Unconfirmed|[2508.14379](http://arxiv.org/abs/2508.14379)|**[link](https://github.com/NYCU-RL-Bandits-Lab/ACRL-Baselines)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 75 / 90 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 75 / 90 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>

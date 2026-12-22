@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 22 / 56 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 22 / 56 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-29**|**EgoAlign: Bridging the Human-Humanoid Gap for Long-Range Loco-Manipulation**|Unconfirmed|[2609.38046](http://arxiv.org/abs/2609.38046)|null|
+|**2026-09-29**|**Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents**|Unconfirmed|[2609.37810](http://arxiv.org/abs/2609.37810)|null|
 |**2026-09-29**|**Urgent Actions Go First: Urgency-Aware Denoising for Real-Time VLA Control**|Unconfirmed|[2609.37772](http://arxiv.org/abs/2609.37772)|null|
 |**2026-09-29**|**Faster and Better? Benchmark Bugs and Design Limitations Distort the Evaluation of Vision-Language-Action Acceleration**|Unconfirmed|[2609.37771](http://arxiv.org/abs/2609.37771)|null|
 |**2026-09-29**|**RawVLA: Embodied Neural Image Signal Processor For Robotic Manipulation**|Unconfirmed|[2609.37530](http://arxiv.org/abs/2609.37530)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-25**|**VLaRL: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL**|Unconfirmed|[2609.30868](http://arxiv.org/abs/2609.30868)|null|
 |**2026-09-25**|**Fast Plans, Faithful Actions: Closing the Planning-Execution Gap in Hierarchical Vision-Language-Action Models**|Unconfirmed|[2609.30833](http://arxiv.org/abs/2609.30833)|null|
 |**2026-09-24**|**Self-Adaptive VLA for Robust Robot Deployment**|Unconfirmed|[2609.30092](http://arxiv.org/abs/2609.30092)|null|
-|**2026-09-24**|**Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation**|Unconfirmed|[2609.29389](http://arxiv.org/abs/2609.29389)|null|
-|**2026-09-24**|**Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs**|Unconfirmed|[2609.29382](http://arxiv.org/abs/2609.29382)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 22 / 56 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 22 / 56 页 · 显示 1051–1100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-21.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 3 / 22 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 3 / 22 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies**|University of Georgia<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.12375)</small>|[2612.12375](https://arxiv.org/abs/2612.12375)|null|
+|**2026-12-08**|**AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing**|University of Southern California <small>[Source](https://arxiv.org/html/2612.12289)</small>|[2612.12289](https://arxiv.org/abs/2612.12289)|null|
+|**2026-12-07**|**Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids**|Unconfirmed|[2612.12202](https://arxiv.org/abs/2612.12202)|**[link](https://listen-speak-move.github.io)**|
 |**2026-12-07**|**Scalable Simulation of Humanoid Walking on Sand with Learned Contact**|NVIDIA<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.12146)</small>|[2612.12146](https://arxiv.org/abs/2612.12146)|null|
 |**2026-12-07**|**Kinodynamic Motion Diffusion via Temporal-Difference Learning**|Meta<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.12040)</small>|[2612.12040](https://arxiv.org/abs/2612.12040)|null|
 |**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Unconfirmed|[2612.11989](https://arxiv.org/abs/2612.11989)|null|
@@ -74,19 +77,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-03**|**Autonomous Archery with a Humanoid Robot**|Unconfirmed|[2612.06032](https://arxiv.org/abs/2612.06032)|**[link](https://events.avisengine.com/conferences/summit26)**|
 |**2026-12-03**|**ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2612.05833)</small>|[2612.05833](https://arxiv.org/abs/2612.05833)|**[link](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)**|
 |**2026-12-03**|**Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors**|Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2612.05666)</small>|[2612.05666](https://arxiv.org/abs/2612.05666)|null|
-|**2026-12-03**|**Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control**|Humanoid Robotics (Shanghai) Co<br>Beijing Institute of Technology <small>[Source](https://arxiv.org/html/2612.05318)</small>|[2612.05318](https://arxiv.org/abs/2612.05318)|null|
+|**2026-12-03**|**Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control**|Humanoid Robotics (Shanghai) Co<br>Beijing Institute <small>[Source](https://arxiv.org/html/2612.05318)</small>|[2612.05318](https://arxiv.org/abs/2612.05318)|null|
 |**2026-12-03**|**Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers**|Unconfirmed|[2612.05294](https://arxiv.org/abs/2612.05294)|null|
 |**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|University of Chinese Academy of Sciences<br>Noetix Robotics <small>[Source](https://arxiv.org/html/2612.05191)</small>|[2612.05191](https://arxiv.org/abs/2612.05191)|null|
 |**2026-12-03**|**HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions**|UST (University of Science and Technology)<br>ETRI <small>[Source](https://arxiv.org/html/2612.05026)</small>|[2612.05026](https://arxiv.org/abs/2612.05026)|**[link](https://scholarchoi-yjchoi.github.io/HuGEM/)**|
 |**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|University of Michigan <small>[Source](https://arxiv.org/html/2612.04361)</small>|[2612.04361](https://arxiv.org/abs/2612.04361)|**[link](https://chloeqxq.github.io/egoco/)**|
 |**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Shanghang ZhangPeking University <small>[Source](https://arxiv.org/html/2612.04358)</small>|[2612.04358](https://arxiv.org/abs/2612.04358)|**[link](https://wang-yinxi.github.io/SomaWAM/)**|
-|**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Southeast University<br>Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2612.03948)</small>|[2612.03948](https://arxiv.org/abs/2612.03948)|null|
-|**2026-12-02**|**Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control**|Unconfirmed|[2612.03794](https://arxiv.org/abs/2612.03794)|null|
-|**2026-12-02**|**What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid**|Menlo Research <small>[Source](https://arxiv.org/html/2612.03747)</small>|[2612.03747](https://arxiv.org/abs/2612.03747)|**[link](https://github.com/menloresearch/cyclotron)**|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 3 / 22 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 3 / 22 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

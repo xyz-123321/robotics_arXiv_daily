@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 46 / 133 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 46 / 133 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-16**|**Surrogate Assisted Pedestrian Protection Design via a Foundation Model Orchestrated Workflow**|Unconfirmed|[2606.17577](http://arxiv.org/abs/2606.17577)|null|
+|**2026-06-16**|**Reinforcing Dual-Path Reasoning in Spatial Vision Language Models**|Unconfirmed|[2606.17539](http://arxiv.org/abs/2606.17539)|null|
+|**2026-06-16**|**SPHINX: First Explain, Then Explore**|Unconfirmed|[2606.17482](http://arxiv.org/abs/2606.17482)|null|
 |**2026-06-16**|**MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation**|Unconfirmed|[2606.17449](http://arxiv.org/abs/2606.17449)|null|
 |**2026-06-16**|**LADBench: A Benchmark for Logical Fault Detection in Images**|Unconfirmed|[2606.17433](http://arxiv.org/abs/2606.17433)|null|
 |**2026-06-16**|**Martingale Doppelgänger-Eval: An Identification Framework for Auditing Candlestick Understanding in Vision-Language Models**|Unconfirmed|[2606.17423](http://arxiv.org/abs/2606.17423)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-11**|**RoboProcessBench: Benchmarking Process-Aware Understanding in Vision-Language Robotic Manipulation**|Unconfirmed|[2606.13040](http://arxiv.org/abs/2606.13040)|null|
 |**2026-06-12**|**DeepJEB++: Foundation Model-Driven Large-Scale 3D Engineering Dataset via 2D Latent Space Augmentation**|Unconfirmed|[2606.12994](http://arxiv.org/abs/2606.12994)|null|
 |**2026-06-11**|**OpenMedQ: Broad Open Pretraining for Medical Vision-Language Models**|Unconfirmed|[2606.12953](http://arxiv.org/abs/2606.12953)|null|
-|**2026-06-11**|**Multi-Label Test-Time Adaptation with Bayesian Conditional Priors**|Unconfirmed|[2606.12925](http://arxiv.org/abs/2606.12925)|null|
-|**2026-06-11**|**Bounding Boxes as Goals: Language-Conditioned Grasping via Neuro-Symbolic Planning**|Unconfirmed|[2606.12910](http://arxiv.org/abs/2606.12910)|**[link](https://allisonandreyev.github.io/grasp.github.io/)**|
-|**2026-06-11**|**Magnifying What Matters: Attention-Guided Adaptive Rendering for Visual Text Comprehension**|Unconfirmed|[2606.12898](http://arxiv.org/abs/2606.12898)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 46 / 133 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 46 / 133 页 · 显示 2251–2300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-45.html" rel="prev">上一页</a>

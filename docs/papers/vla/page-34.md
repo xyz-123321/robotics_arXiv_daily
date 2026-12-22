@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 34 / 56 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 34 / 56 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-17**|**Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models**|Unconfirmed|[2606.17846](http://arxiv.org/abs/2606.17846)|null|
+|**2026-06-16**|**MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2606.17598](http://arxiv.org/abs/2606.17598)|**[link](https://github.com/microsoft/MuseVLA)**|
 |**2026-06-16**|**GeneralVLA-2: Geometry-Aware Reconstruction and Governed Memory for Robot Planning**|Unconfirmed|[2606.17480](http://arxiv.org/abs/2606.17480)|**[link](https://github.com/AIGeeksGroup/GeneralVLA-2)**|
 |**2026-06-16**|**WeaveLA: Event Driven Cross-Subtask Latent Memory Weaving for Repetitive Robot Manipulation**|Unconfirmed|[2606.17463](http://arxiv.org/abs/2606.17463)|null|
 |**2026-06-15**|**ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining**|Unconfirmed|[2606.17200](http://arxiv.org/abs/2606.17200)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-10**|**TacCoRL: Integrating Tactile Feedback into VLA via Simulation**|Unconfirmed|[2606.11743](http://arxiv.org/abs/2606.11743)|null|
 |**2026-06-10**|**Vision-Language-Action Models Meet World Models: Embodied Agentic AI for Low-Altitude Wireless Networks**|Unconfirmed|[2606.11618](http://arxiv.org/abs/2606.11618)|null|
 |**2026-06-09**|**Dynamic Execution Horizon Prediction for Chunk-based Robot Policies**|Unconfirmed|[2606.11408](http://arxiv.org/abs/2606.11408)|null|
-|**2026-06-09**|**LIBERO-Occ: Evaluating and Improving Vision-Language-Action Models under Scene-Induced Occlusion via Viewpoint Imagination**|Unconfirmed|[2606.10862](http://arxiv.org/abs/2606.10862)|**[link](https://github.com/litsh/Libero-Occ}{https://github.com/litsh/Libero-Occ)**|
-|**2026-06-09**|**VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models**|Unconfirmed|[2606.10568](http://arxiv.org/abs/2606.10568)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 34 / 56 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 34 / 56 页 · 显示 1651–1700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-33.html" rel="prev">上一页</a>

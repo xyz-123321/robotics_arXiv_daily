@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 105 / 133 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 105 / 133 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-21**|**CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner**|Unconfirmed|[2509.17065](http://arxiv.org/abs/2509.17065)|**[link](https://github.com/xmed-lab/CardiacCLIP)**|
+|**2025-09-21**|**AgriDoctor: A Multimodal Intelligent Assistant for Agriculture**|Unconfirmed|[2509.17044](http://arxiv.org/abs/2509.17044)|null|
+|**2025-09-21**|**When Color-Space Decoupling Meets Diffusion for Adverse-Weather Image Restoration**|Unconfirmed|[2509.17024](http://arxiv.org/abs/2509.17024)|**[link](https://github.com/fiwy0527/LCDiff)**|
 |**2025-09-19**|**Robust Vision-Language Models via Tensor Decomposition: A Defense Against Adversarial Attacks**|Unconfirmed|[2509.16163](http://arxiv.org/abs/2509.16163)|null|
 |**2025-09-19**|**Randomized Smoothing Meets Vision-Language Models**|Unconfirmed|[2509.16088](http://arxiv.org/abs/2509.16088)|null|
 |**2025-09-19**|**I-FailSense: Towards General Robotic Failure Detection with Vision-Language Models**|Unconfirmed|[2509.16072](http://arxiv.org/abs/2509.16072)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-16**|**3D Aware Region Prompted Vision Language Model**|Unconfirmed|[2509.13317](http://arxiv.org/abs/2509.13317)|**[link](https://www.anjiecheng.me/sr3d)**|
 |**2025-09-16**|**Image Realness Assessment and Localization with Multimodal Features**|Unconfirmed|[2509.13289](http://arxiv.org/abs/2509.13289)|null|
 |**2025-09-16**|**ChartGaze: Enhancing Chart Understanding in LVLMs with Eye-Tracking Guided Attention Refinement**|Unconfirmed|[2509.13282](http://arxiv.org/abs/2509.13282)|null|
-|**2025-09-16**|**RadGame: An AI-Powered Platform for Radiology Education**|Unconfirmed|[2509.13270](http://arxiv.org/abs/2509.13270)|null|
-|**2025-09-16**|**HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models**|Unconfirmed|[2509.13067](http://arxiv.org/abs/2509.13067)|null|
-|**2025-09-16**|**Perception Before Reasoning: Two-Stage Reinforcement Learning for Visual Reasoning in Vision-Language Models**|Unconfirmed|[2509.13031](http://arxiv.org/abs/2509.13031)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 105 / 133 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 105 / 133 页 · 显示 5201–5250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-104.html" rel="prev">上一页</a>

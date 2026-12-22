@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 102 / 133 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 102 / 133 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-101.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-03**|**Team Xiaomi EV-AD VLA: Caption-Guided Retrieval System for Cross-Modal Drone Navigation -- Technical Report for IROS 2025 RoboSense Challenge Track 4**|Unconfirmed|[2510.02728](http://arxiv.org/abs/2510.02728)|null|
+|**2025-10-03**|**ARMs: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks**|Unconfirmed|[2510.02677](http://arxiv.org/abs/2510.02677)|**[link](https://arms-redteaming-agent.github.io)**|
+|**2025-10-02**|**Exploring OCR-augmented Generation for Bilingual VQA**|Unconfirmed|[2510.02543](http://arxiv.org/abs/2510.02543)|**[link](https://github.com/JHLee0513/KLOCR)**|
 |**2025-10-02**|**Multimodal Function Vectors for Spatial Relations**|Unconfirmed|[2510.02528](http://arxiv.org/abs/2510.02528)|null|
 |**2025-10-02**|**From Behavioral Performance to Internal Competence: Interpreting Vision-Language Models with VLM-Lens**|Unconfirmed|[2510.02292](http://arxiv.org/abs/2510.02292)|**[link](https://github.com/compling-wat/vlm-lens)**|
 |**2025-10-02**|**microCLIP: Unsupervised CLIP Adaptation via Coarse-Fine Token Fusion for Fine-Grained Image Classification**|Unconfirmed|[2510.02270](http://arxiv.org/abs/2510.02270)|**[link](https://github.com/sathiiii/microCLIP)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-29**|**Training-Free Token Pruning via Zeroth-Order Gradient Estimation in Vision-Language Models**|Unconfirmed|[2509.24837](http://arxiv.org/abs/2509.24837)|null|
 |**2025-09-29**|**IA-VLA: Input Augmentation for Vision-Language-Action models in settings with semantically complex tasks**|Unconfirmed|[2509.24768](http://arxiv.org/abs/2509.24768)|null|
 |**2025-09-29**|**IWR-Bench: Can LVLMs reconstruct interactive webpage from a user interaction video?**|Unconfirmed|[2509.24709](http://arxiv.org/abs/2509.24709)|**[link](https://github.com/SIGMME/IWR-Bench)**|
-|**2025-09-29**|**Can you SPLICE it together? A Human Curated Benchmark for Probing Visual Reasoning in VLMs**|Unconfirmed|[2509.24640](http://arxiv.org/abs/2509.24640)|null|
-|**2025-09-30**|**Inducing Dyslexia in Vision Language Models**|Unconfirmed|[2509.24597](http://arxiv.org/abs/2509.24597)|null|
-|**2025-09-29**|**TokenSwap: Backdoor Attack on the Compositional Understanding of Large Vision-Language Models**|Unconfirmed|[2509.24566](http://arxiv.org/abs/2509.24566)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 102 / 133 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 102 / 133 页 · 显示 5051–5100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-101.html" rel="prev">上一页</a>

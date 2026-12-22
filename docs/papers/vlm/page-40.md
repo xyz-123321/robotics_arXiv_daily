@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 40 / 133 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 40 / 133 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
+|**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
+|**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
 |**2026-07-12**|**Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models**|Unconfirmed|[2607.10640](http://arxiv.org/abs/2607.10640)|**[link](https://github.com/Lzy-dot/SpecFlow)**|
 |**2026-07-10**|**Evolution of Accuracy and Visual-Cognitive Errors in a Decade of Vision-Language AI Models**|Unconfirmed|[2607.09654](http://arxiv.org/abs/2607.09654)|null|
 |**2026-07-10**|**TCLA: Training-Free Class-wise Logit Adaptation for Medical Vision-Language Models**|Unconfirmed|[2607.09562](http://arxiv.org/abs/2607.09562)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-07**|**UI2App: Benchmarking Visual Interaction Inference in Executable Web Application Generation**|Unconfirmed|[2607.06306](http://arxiv.org/abs/2607.06306)|null|
 |**2026-07-07**|**Exploring Image-Text Alignment for Radio Galaxy Morphologies**|Unconfirmed|[2607.06305](http://arxiv.org/abs/2607.06305)|null|
 |**2026-07-07**|**Diagnosing Semantic Handoff Failures in Agent-Orchestrated Vision-Language-Action Skill Composition**|Unconfirmed|[2607.06256](http://arxiv.org/abs/2607.06256)|null|
-|**2026-07-07**|**VendorBench-100: A Unified Cross-Paradigm Benchmark for Deepfake Image Detection**|Unconfirmed|[2607.06254](http://arxiv.org/abs/2607.06254)|**[link](https://github.com/sharayu-20/vendorbench-100)**|
-|**2026-07-07**|**Pluralis v0.1: Towards a Multicultural, Multimodal, Multilingual Benchmark for AI Risk and Reliability**|Unconfirmed|[2607.06196](http://arxiv.org/abs/2607.06196)|null|
-|**2026-07-07**|**Calf-Integrated Arms for Bimanual Quadruped Loco-Manipulation**|Unconfirmed|[2607.06186](http://arxiv.org/abs/2607.06186)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 40 / 133 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 40 / 133 页 · 显示 1951–2000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-39.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 17 / 56 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 17 / 56 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-26**|**Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies**|Unconfirmed|[2610.35626](http://arxiv.org/abs/2610.35626)|null|
+|**2026-10-26**|**JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies**|College of Computer Science and Technology<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.35010)</small>|[2610.35010](http://arxiv.org/abs/2610.35010)|**[link](https://github.com/ZJU4EmbodiedAI/JevVLA)**|
 |**2026-10-26**|**Beyond Behaviour: A Stimulus-Response Safety Evaluation of Vision-Language-Action Models**|Monash University <small>[Source](https://arxiv.org/html/2610.34837)</small>|[2610.34837](http://arxiv.org/abs/2610.34837)|null|
 |**2026-10-27**|**VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware**|National University of Singapore<br>G Labs <small>[Source](https://arxiv.org/html/2610.34717)</small>|[2610.34717](http://arxiv.org/abs/2610.34717)|null|
 |**2026-10-26**|**Benchmarking Obstacle-Conditioned Safety in Household Robot Navigation**|Seoul National University <small>[Source](https://arxiv.org/html/2610.34674)</small>|[2610.34674](http://arxiv.org/abs/2610.34674)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Reasoning as a Distribution: Generative Plan Latents for Vision-Language-Action Models**|Unconfirmed|[2610.28166](http://arxiv.org/abs/2610.28166)|null|
 |**2026-10-20**|**FIT-MAC: A Closed-Loop Multi-Agent Framework for Robust Vision-Language-Action Models**|Bin Hu Lanzhou University<br>Northwest Normal University <small>[Source](https://arxiv.org/html/2610.28109)</small>|[2610.28109](http://arxiv.org/abs/2610.28109)|null|
 |**2026-10-20**|**PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations**|The Hong Kong University of Science and Technology (Guangzhou)<br>One Robotics <small>[Source](https://arxiv.org/html/2610.28019)</small>|[2610.28019](http://arxiv.org/abs/2610.28019)|null|
-|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Renmin University of China<br>Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2610.27917)</small>|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
-|**2026-10-20**|**RoboCasa-Shift: Stage-Aware Robustness Evaluation of Vision-Language-Action Policies in Long-Horizon Household Manipulation**|Fudan University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2610.27861)</small>|[2610.27861](http://arxiv.org/abs/2610.27861)|**[link](https://github.com/HaochengWang23/RoboCasa-Shift)**|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 17 / 56 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 17 / 56 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

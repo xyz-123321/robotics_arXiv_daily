@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 33 / 133 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 33 / 133 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-10**|**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**|Unconfirmed|[2608.09435](http://arxiv.org/abs/2608.09435)|null|
+|**2026-08-10**|**Beyond Global Editing: Per-Instance Disentangled Subspaces for Training-Free Hallucination Mitigation in LVLMs**|Unconfirmed|[2608.09344](http://arxiv.org/abs/2608.09344)|null|
+|**2026-08-10**|**Bootstrapping Vision-Language Model for Hysteroscopic Surgical Scene Segmentation**|Unconfirmed|[2608.09302](http://arxiv.org/abs/2608.09302)|**[link](https://github.com/viscom-tongji/VLM-hyster)**|
 |**2026-08-10**|**SafeSceneReason: A Multimodal Reasoning Benchmark Connecting Industrial Hazards with Accident Knowledge**|Unconfirmed|[2608.09230](http://arxiv.org/abs/2608.09230)|null|
 |**2026-08-10**|**Not All Visual Tokens Are Equally Safe to Remove:Consequence-Sensitive Visual Token Compression**|Unconfirmed|[2608.09176](http://arxiv.org/abs/2608.09176)|null|
 |**2026-08-10**|**RefineAny3D: Depth Refinement as Semantic Alignment for Monocular 3D Detection**|Unconfirmed|[2608.09147](http://arxiv.org/abs/2608.09147)|**[link](https://github.com/alanzhangcs/RefineAny3D)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-05**|**World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation**|Unconfirmed|[2608.05369](http://arxiv.org/abs/2608.05369)|null|
 |**2026-08-05**|**OmniEdit-Bench: A Comprehensive Benchmark for Instruction-based Video Editing**|Unconfirmed|[2608.05049](http://arxiv.org/abs/2608.05049)|null|
 |**2026-08-05**|**BridgeVLA++: A Data-Efficient, Generalizable, and Memory-Augmented Vision-Language-Action Framework for 3D Manipulation**|Unconfirmed|[2608.05042](http://arxiv.org/abs/2608.05042)|null|
-|**2026-08-05**|**Unleashing the Potential of Vision-Language Models for Generalizable AI-Generated Image Detection**|Unconfirmed|[2608.04935](http://arxiv.org/abs/2608.04935)|null|
-|**2026-08-05**|**Evaluating the Diagnostic Robustness of Vision-Language Models Under Visual and Textual Perturbations**|Unconfirmed|[2608.04885](http://arxiv.org/abs/2608.04885)|null|
-|**2026-08-05**|**On the Effectiveness of Adaptation Strategies for VLM-Based Federated Learning in Remote Sensing**|Unconfirmed|[2608.04791](http://arxiv.org/abs/2608.04791)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 33 / 133 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 33 / 133 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>

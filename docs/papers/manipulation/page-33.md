@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 33 / 90 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 33 / 90 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-16**|**Active Real-World Factor-Based Evaluation for Generalist Robot Policies**|Unconfirmed|[2607.14439](http://arxiv.org/abs/2607.14439)|null|
+|**2026-07-15**|**ConFlow: Constraints-Guided Learning with Flow Matching for Motion Generation**|Unconfirmed|[2607.14424](http://arxiv.org/abs/2607.14424)|null|
+|**2026-07-15**|**An offline approach to fNIRS-guided reinforcement learning for robot behavior**|Unconfirmed|[2607.14393](http://arxiv.org/abs/2607.14393)|null|
+|**2026-07-15**|**DiMaS: Distribution Matching for Steering Vision-Language-Action Models**|Unconfirmed|[2607.14280](http://arxiv.org/abs/2607.14280)|**[link](https://github.com/pegah-kh/dimas)**|
 |**2026-07-15**|**Augmentations for Robust and Efficient Imitation Learning in Streamed Video Games**|Unconfirmed|[2607.14200](http://arxiv.org/abs/2607.14200)|null|
 |**2026-07-15**|**Open-AoE: An Open Egocentric Manipulation Dataset and Toolchain for Embodied Learning**|Unconfirmed|[2607.14183](http://arxiv.org/abs/2607.14183)|null|
 |**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|Unconfirmed|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-09**|**AnyDexRT: Calibration-Free Dexterous Hand Retargeting with Few-Shot Human Guidance**|Unconfirmed|[2607.08341](http://arxiv.org/abs/2607.08341)|null|
 |**2026-07-08**|**Feedback Manipulation Regularization: Enabling Offline Agent Alignment for Imitation Learning**|Unconfirmed|[2607.07859](http://arxiv.org/abs/2607.07859)|null|
 |**2026-07-08**|**Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2607.07608](http://arxiv.org/abs/2607.07608)|**[link](https://github.com/quhongyu/LaMem-VLA)**|
-|**2026-07-08**|**Smooth Operator: A Real-Time Sampling-Based Algorithm for Kinematic Hand Retargeting**|Unconfirmed|[2607.07491](http://arxiv.org/abs/2607.07491)|null|
-|**2026-07-08**|**Immersive Social Interaction with VR and LLM-Assisted Humanoids**|Unconfirmed|[2607.07430](http://arxiv.org/abs/2607.07430)|null|
-|**2026-07-08**|**Compositional Motion Generation from Demonstration with Object-Centric Neural Fields**|Unconfirmed|[2607.07129](http://arxiv.org/abs/2607.07129)|null|
-|**2026-07-08**|**GeoProp: Grounding Robot State in Vision for Generalist Manipulation**|Unconfirmed|[2607.07101](http://arxiv.org/abs/2607.07101)|**[link](https://alibaba-damo-academy.github.io/GeoProp/)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 33 / 90 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 33 / 90 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>

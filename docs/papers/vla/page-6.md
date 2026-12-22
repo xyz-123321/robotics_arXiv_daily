@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 6 / 56 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 6 / 56 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-05**|**TeamEgoWAM: A Joint World-Action Model for Egocentric Teams**|Peking University<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.08637)</small>|[2612.08637](https://arxiv.org/abs/2612.08637)|null|
+|**2026-12-05**|**System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes**|Unconfirmed|[2612.08624](https://arxiv.org/abs/2612.08624)|null|
 |**2026-12-05**|**DETOX: Runtime Defense for Vision-Language-Action Models under Attack**|Unconfirmed|[2612.08621](https://arxiv.org/abs/2612.08621)|null|
 |**2026-12-05**|**RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs**|Unconfirmed|[2612.08606](https://arxiv.org/abs/2612.08606)|null|
 |**2026-12-05**|**Mixed-Initiative Hierarchical Robot Control with Procedural Memory**|University of Michigan<br>Toyota <small>[Source](https://arxiv.org/html/2612.08595)</small>|[2612.08595](https://arxiv.org/abs/2612.08595)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-03**|**What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control**|Unconfirmed|[2612.05151](https://arxiv.org/abs/2612.05151)|**[link](https://github.com/VDIGPKU/PSM)**|
 |**2026-12-03**|**CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning**|EreJin<br>AI <small>[Source](https://arxiv.org/html/2612.05148)</small>|[2612.05148](https://arxiv.org/abs/2612.05148)|null|
 |**2026-12-03**|**RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution**|Shanghai Jiao Tong University<br>NovaCore <small>[Source](https://arxiv.org/html/2612.05133)</small>|[2612.05133](https://arxiv.org/abs/2612.05133)|null|
-|**2026-12-03**|**JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models**|Shandong University <small>[Source](https://arxiv.org/html/2612.05108)</small>|[2612.05108](https://arxiv.org/abs/2612.05108)|null|
-|**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Hokkaido University <small>[Source](https://arxiv.org/html/2612.05027)</small>|[2612.05027](https://arxiv.org/abs/2612.05027)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 6 / 56 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 6 / 56 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

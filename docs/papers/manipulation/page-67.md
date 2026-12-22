@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 67 / 90 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 67 / 90 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-31**|**An Impulse Control Approach to Market Making in a Hawkes LOB Market**|Unconfirmed|[2510.26438](http://arxiv.org/abs/2510.26438)|null|
+|**2025-10-30**|**Human-in-the-loop Online Rejection Sampling for Robotic Manipulation**|Unconfirmed|[2510.26406](http://arxiv.org/abs/2510.26406)|null|
+|**2025-10-30**|**Learning to Manage Investment Portfolios beyond Simple Utility Functions**|Unconfirmed|[2510.26165](http://arxiv.org/abs/2510.26165)|null|
+|**2025-10-28**|**A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation**|Unconfirmed|[2510.25725](http://arxiv.org/abs/2510.25725)|null|
 |**2025-10-29**|**Sim-to-Real Gentle Manipulation of Deformable and Fragile Objects with Stress-Guided Reinforcement Learning**|Unconfirmed|[2510.25405](http://arxiv.org/abs/2510.25405)|null|
 |**2025-10-29**|**SynHLMA:Synthesizing Hand Language Manipulation for Articulated Object with Discrete Human Object Interaction Representation**|Unconfirmed|[2510.25268](http://arxiv.org/abs/2510.25268)|null|
 |**2025-10-29**|**Time-Optimal Transport of Loosely Placed Liquid Filled Cups along Prescribed Paths**|Unconfirmed|[2510.25255](http://arxiv.org/abs/2510.25255)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-22**|**Seed3D 1.0: From Images to High-Fidelity Simulation-Ready 3D Assets**|Unconfirmed|[2510.19944](http://arxiv.org/abs/2510.19944)|**[link](https://seed.bytedance.com/seed3d)**|
 |**2025-10-25**|**Using Non-Expert Data to Robustify Imitation Learning via Offline Reinforcement Learning**|Unconfirmed|[2510.19495](http://arxiv.org/abs/2510.19495)|null|
 |**2025-10-22**|**Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes**|Unconfirmed|[2510.19400](http://arxiv.org/abs/2510.19400)|**[link](https://github.com/microsoft/MV-RoboBench)**|
-|**2025-10-22**|**Using Temperature Sampling to Effectively Train Robot Learning Policies on Imbalanced Datasets**|Unconfirmed|[2510.19373](http://arxiv.org/abs/2510.19373)|null|
-|**2025-10-22**|**Imitation Learning Policy based on Multi-Step Consistent Integration Shortcut Model**|Unconfirmed|[2510.19356](http://arxiv.org/abs/2510.19356)|null|
-|**2025-10-22**|**Unified Reinforcement and Imitation Learning for Vision-Language Models**|Unconfirmed|[2510.19307](http://arxiv.org/abs/2510.19307)|**[link](https://byungkwanlee.github.io/RIL-page)**|
-|**2025-10-22**|**TARMAC: A Taxonomy for Robot Manipulation in Chemistry**|Unconfirmed|[2510.19289](http://arxiv.org/abs/2510.19289)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 67 / 90 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 67 / 90 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 61 / 90 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 61 / 90 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-03**|**Guided Flow Policy: Learning from High-Value Actions in Offline Reinforcement Learning**|Unconfirmed|[2512.03973](http://arxiv.org/abs/2512.03973)|null|
+|**2025-12-03**|**Classification of User Satisfaction in HRI with Social Signals in the Wild**|Unconfirmed|[2512.03945](http://arxiv.org/abs/2512.03945)|null|
+|**2025-12-03**|**Autonomous Reinforcement Learning Robot Control with Intel's Loihi 2 Neuromorphic Hardware**|Unconfirmed|[2512.03911](http://arxiv.org/abs/2512.03911)|null|
+|**2025-12-03**|**Comparison of neural network training strategies for the simulation of dynamical systems**|Unconfirmed|[2512.03851](http://arxiv.org/abs/2512.03851)|null|
 |**2025-12-03**|**Cross-embodied Co-design for Dexterous Hands**|Unconfirmed|[2512.03743](http://arxiv.org/abs/2512.03743)|**[link](https://an-axolotl.github.io/HouseofDextra/)**|
 |**2025-12-03**|**Crossing the Sim2Real Gap Between Simulation and Ground Testing to Space Deployment of Autonomous Free-flyer Control**|Unconfirmed|[2512.03736](http://arxiv.org/abs/2512.03736)|null|
 |**2025-12-03**|**Autonomous Planning In-space Assembly Reinforcement-learning free-flYer (APIARY) International Space Station Astrobee Testing**|Unconfirmed|[2512.03729](http://arxiv.org/abs/2512.03729)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-01**|**Real-World Reinforcement Learning of Active Perception Behaviors**|Unconfirmed|[2512.01188](http://arxiv.org/abs/2512.01188)|null|
 |**2025-11-30**|**Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer**|Unconfirmed|[2512.01061](http://arxiv.org/abs/2512.01061)|**[link](https://doorman-humanoid.github.io/)**|
 |**2025-11-28**|**From CAD to POMDP: Probabilistic Planning for Robotic Disassembly of End-of-Life Products**|Unconfirmed|[2511.23407](http://arxiv.org/abs/2511.23407)|null|
-|**2025-11-28**|**SafeHumanoid: VLM-RAG-driven Control of Upper Body Impedance for Humanoid Robot**|Unconfirmed|[2511.23300](http://arxiv.org/abs/2511.23300)|null|
-|**2025-11-28**|**Synthetic Industrial Object Detection: GenAI vs. Feature-Based Methods**|Unconfirmed|[2511.23241](http://arxiv.org/abs/2511.23241)|null|
-|**2025-11-28**|**Obstruction reasoning for robotic grasping**|Unconfirmed|[2511.23186](http://arxiv.org/abs/2511.23186)|null|
-|**2025-11-28**|**LatBot: Distilling Universal Latent Actions for Vision-Language-Action Models**|Unconfirmed|[2511.23034](http://arxiv.org/abs/2511.23034)|**[link](https://mm-robot.github.io/distill_latent_action/)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 61 / 90 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 61 / 90 页 · 显示 3001–3050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-60.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 31 / 90 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 31 / 90 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|Unconfirmed|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
+|**2026-08-02**|**Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions**|Unconfirmed|[2608.01083](http://arxiv.org/abs/2608.01083)|null|
+|**2026-08-02**|**OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation**|Unconfirmed|[2608.01066](http://arxiv.org/abs/2608.01066)|null|
+|**2026-07-31**|**Diagnosing Compositional Generalization in Sequential Robot Tasks**|Unconfirmed|[2607.29687](http://arxiv.org/abs/2607.29687)|null|
 |**2026-07-31**|**RayViT: Ray-Conditioned Visual Representations for Viewpoint-Robust Imitation Learning**|Unconfirmed|[2607.29622](http://arxiv.org/abs/2607.29622)|null|
 |**2026-07-31**|**When Does On-Policy Interaction Help? Representational Tradeoffs in Value-Based Imitation Learning**|Unconfirmed|[2607.29617](http://arxiv.org/abs/2607.29617)|null|
 |**2026-07-31**|**WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning**|Unconfirmed|[2607.29613](http://arxiv.org/abs/2607.29613)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-26**|**A Few Words Go a Long Way: Language Guided Robot Policy Synthesis**|Unconfirmed|[2607.23784](http://arxiv.org/abs/2607.23784)|null|
 |**2026-07-26**|**$N_0$ -TWAM: Scaling Tactile-Native World-Action Model for Contact-Rich Manipulation**|Unconfirmed|[2607.23783](http://arxiv.org/abs/2607.23783)|null|
 |**2026-07-26**|**PRISM: Polynomial Representations for Interaction-Structured Motor Control**|Unconfirmed|[2607.23473](http://arxiv.org/abs/2607.23473)|null|
-|**2026-07-25**|**The Curse of Precision: A Data Scaling Law for High-Precision Robotic Manipulation**|Unconfirmed|[2607.23108](http://arxiv.org/abs/2607.23108)|null|
-|**2026-07-24**|**Robot-Factored World Models via Robot Rendering**|Unconfirmed|[2607.22535](http://arxiv.org/abs/2607.22535)|**[link](https://bjkim95.github.io/rofacto/)**|
-|**2026-07-24**|**ViTacWorld: Scaling Visuo-Tactile World Models for Contact-Rich Robot Manipulation**|Unconfirmed|[2607.22530](http://arxiv.org/abs/2607.22530)|**[link](https://vitacworld.github.io/)**|
-|**2026-07-24**|**Robot Learning to Communicate through Projected Visual Abstractions**|Unconfirmed|[2607.22434](http://arxiv.org/abs/2607.22434)|**[link](https://generalroboticslab.com/shadow)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 31 / 90 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 31 / 90 页 · 显示 1501–1550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-30.html" rel="prev">上一页</a>

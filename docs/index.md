@@ -4,7 +4,7 @@ layout: default
 
 <link rel="stylesheet" href="./assets/pagination.css">
 
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./README.html#usage)
 
 研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。
@@ -15,27 +15,27 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 各栏目每页 50 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 **Research topics**
 
-- [Agentic Robotics](#agentic-robotics) (448)
-- [VLA and Robot Policies](#vla) (2796)
+- [Agentic Robotics](#agentic-robotics) (450)
+- [VLA and Robot Policies](#vla) (2798)
 - [Robot-Free Data for Robot Learning](#robot-free-data) (101)
-- [Robot RL and Adaptation](#robot-rl) (672)
-- [Embodied Perception and Reasoning](#vlm) (6611)
+- [Robot RL and Adaptation](#robot-rl) (675)
+- [Embodied Perception and Reasoning](#vlm) (6614)
 
 **Task and embodiment tags**
 
-- [Manipulation](#manipulation) (4452)
-- [Humanoid](#humanoid) (1066)
+- [Manipulation](#manipulation) (4456)
+- [Humanoid](#humanoid) (1069)
 - [Dexterous](#dexterous) (847)
 
 <h2 id="agentic-robotics">Agentic Robotics</h2>
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-<p class="page-summary">共 448 篇 · 第 1 / 9 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 450 篇 · 第 1 / 9 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -51,6 +51,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
+|**2026-12-18**|**FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes**|Unconfirmed|[2612.31692](https://arxiv.org/abs/2612.31692)|null|
 |**2026-12-18**|**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**|Unconfirmed|[2612.31362](https://arxiv.org/abs/2612.31362)|**[link](https://spatial-agi.github.io)**|
 |**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.31359)</small>|[2612.31359](https://arxiv.org/abs/2612.31359)|null|
 |**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.31345)</small>|[2612.31345](https://arxiv.org/abs/2612.31345)|**[link](https://auro-rua.github.io/)**|
@@ -99,13 +101,11 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-15**|**Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.24607)</small>|[2612.24607](https://arxiv.org/abs/2612.24607)|null|
 |**2026-12-15**|**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.24235)</small>|[2612.24235](https://arxiv.org/abs/2612.24235)|null|
 |**2026-12-15**|**Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality**|IU International University of Applied Sciences <small>[Source](https://arxiv.org/html/2612.24210)</small>|[2612.24210](https://arxiv.org/abs/2612.24210)|null|
-|**2026-12-15**|**SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning**|Unconfirmed|[2612.23756](https://arxiv.org/abs/2612.23756)|null|
-|**2026-12-14**|**CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities**|Moscow Independent Research Institute of Artificial Intelligence<br>CogAI Lab <small>[Source](https://arxiv.org/html/2612.23203)</small>|[2612.23203](https://arxiv.org/abs/2612.23203)|**[link](https://github.com/CognitiveAISystems/CapabilityBench)**|
 
 
 </div>
 
-<p class="page-summary">共 448 篇 · 第 1 / 9 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 450 篇 · 第 1 / 9 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -121,7 +121,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-<p class="page-summary">共 2796 篇 · 第 1 / 56 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 1 / 56 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -137,6 +137,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation**|Mondragon University<br>Simula Research Laboratory <small>[Source](https://arxiv.org/html/2612.31680)</small>|[2612.31680](https://arxiv.org/abs/2612.31680)|null|
+|**2026-12-18**|**Scaling Embodiments for Robot Manipulation**|Stanford University<br>Princeton University <small>[Source](https://arxiv.org/html/2612.31577)</small>|[2612.31577](https://arxiv.org/abs/2612.31577)|null|
 |**2026-12-18**|**Refusal Does Not Reliably Generalize When Models Are Embodied**|University of Southern California<br>University of California, Irvine <small>[Source](https://arxiv.org/html/2612.31228)</small>|[2612.31228](https://arxiv.org/abs/2612.31228)|null|
 |**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2612.30686](https://arxiv.org/abs/2612.30686)|null|
 |**2026-12-18**|**The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success**|MIRMI<br>Technical University of Munich (TUM) <small>[Source](https://arxiv.org/html/2612.30564)</small>|[2612.30564](https://arxiv.org/abs/2612.30564)|null|
@@ -185,13 +187,11 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Horizon Robotics <small>[Source](https://arxiv.org/html/2612.24933)</small>|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
 |**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Lund University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2612.24864)</small>|[2612.24864](https://arxiv.org/abs/2612.24864)|null|
 |**2026-12-15**|**Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention**|Zhejiang University<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2612.24820)</small>|[2612.24820](https://arxiv.org/abs/2612.24820)|null|
-|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Carnegie Mellon University<br>Bosch <small>[Source](https://arxiv.org/html/2612.24777)</small>|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
-|**2026-12-15**|**Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time**|The Hong Kong University of Science and Technology<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2612.24688)</small>|[2612.24688](https://arxiv.org/abs/2612.24688)|null|
 
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 1 / 56 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 1 / 56 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -289,7 +289,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-<p class="page-summary">共 672 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -305,6 +305,9 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
+|**2026-12-18**|**Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning**|Harvard University<br>EPFL <small>[Source](https://arxiv.org/html/2612.31641)</small>|[2612.31641](https://arxiv.org/abs/2612.31641)|null|
+|**2026-12-18**|**What goals are ahead? Kerl: Kernel Mean Embedding to scale RL**|Unconfirmed|[2612.31531](https://arxiv.org/abs/2612.31531)|**[link](https://github.com/Simple-Robotics/kerl)**|
 |**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.31359)</small>|[2612.31359](https://arxiv.org/abs/2612.31359)|null|
 |**2026-12-18**|**Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning**|The George Washington University<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.30970)</small>|[2612.30970](https://arxiv.org/abs/2612.30970)|null|
 |**2026-12-18**|**ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.30834)</small>|[2612.30834](https://arxiv.org/abs/2612.30834)|null|
@@ -352,14 +355,11 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
 |**2026-12-16**|**Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda**|Unconfirmed|[2612.25789](https://arxiv.org/abs/2612.25789)|null|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Peking University<br>ByteDance <small>[Source](https://arxiv.org/html/2612.25745)</small>|[2612.25745](https://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
-|**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Unconfirmed|[2612.25728](https://arxiv.org/abs/2612.25728)|**[link](https://ru-arcl.github.io/ADAPT-M/)**|
-|**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Unconfirmed|[2612.25700](https://arxiv.org/abs/2612.25700)|null|
-|**2026-12-16**|**Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering**|Unconfirmed|[2612.25689](https://arxiv.org/abs/2612.25689)|null|
 
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -375,7 +375,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-<p class="page-summary">共 6611 篇 · 第 1 / 133 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 1 / 133 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -391,6 +391,9 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**MXI-RoboICL: Geometry-Aware Embodied In-Context Learning**|Unconfirmed|[2612.31854](https://arxiv.org/abs/2612.31854)|null|
+|**2026-12-18**|**FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes**|Unconfirmed|[2612.31692](https://arxiv.org/abs/2612.31692)|null|
+|**2026-12-19**|**AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies**|AI <small>[Source](https://arxiv.org/html/2612.31402)</small>|[2612.31402](https://arxiv.org/abs/2612.31402)|null|
 |**2026-12-18**|**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**|Unconfirmed|[2612.31362](https://arxiv.org/abs/2612.31362)|**[link](https://spatial-agi.github.io)**|
 |**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.31345)</small>|[2612.31345](https://arxiv.org/abs/2612.31345)|**[link](https://auro-rua.github.io/)**|
 |**2026-12-18**|**Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning**|The George Washington University<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.30970)</small>|[2612.30970](https://arxiv.org/abs/2612.30970)|null|
@@ -438,14 +441,11 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-15**|**SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability**|Autonomous Robots Lab<br>NTNU <small>[Source](https://arxiv.org/html/2612.24500)</small>|[2612.24500](https://arxiv.org/abs/2612.24500)|null|
 |**2026-12-15**|**Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video**|Georgia Institute of Technology<br>ETH Zurich <small>[Source](https://arxiv.org/html/2612.24470)</small>|[2612.24470](https://arxiv.org/abs/2612.24470)|**[link](https://pairlab.github.io/know-where-to-go)**|
 |**2026-12-15**|**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.24235)</small>|[2612.24235](https://arxiv.org/abs/2612.24235)|null|
-|**2026-12-15**|**Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action**|Nanyang Technological University<br>DAMO Academy <small>[Source](https://arxiv.org/html/2612.24106)</small>|[2612.24106](https://arxiv.org/abs/2612.24106)|null|
-|**2026-12-15**|**UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control**|Tongji University <small>[Source](https://arxiv.org/html/2612.23990)</small>|[2612.23990](https://arxiv.org/abs/2612.23990)|null|
-|**2026-12-15**|**Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering**|Boston University<br>Google <small>[Source](https://arxiv.org/html/2612.23627)</small>|[2612.23627](https://arxiv.org/abs/2612.23627)|null|
 
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 1 / 133 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 1 / 133 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -461,7 +461,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-<p class="page-summary">共 4452 篇 · 第 1 / 90 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 1 / 90 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -477,6 +477,10 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
+|**2026-12-18**|**Learning Action-Conditioned World Model through Point Trajectory Forecasting**|University of Texas at Arlington <small>[Source](https://arxiv.org/html/2612.31674)</small>|[2612.31674](https://arxiv.org/abs/2612.31674)|null|
+|**2026-12-18**|**Understanding Learnable Structure in Robot Learning with Epiplexity**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.31631)</small>|[2612.31631](https://arxiv.org/abs/2612.31631)|null|
+|**2026-12-18**|**Scaling Embodiments for Robot Manipulation**|Stanford University<br>Princeton University <small>[Source](https://arxiv.org/html/2612.31577)</small>|[2612.31577](https://arxiv.org/abs/2612.31577)|null|
 |**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.31345)</small>|[2612.31345](https://arxiv.org/abs/2612.31345)|**[link](https://auro-rua.github.io/)**|
 |**2026-12-18**|**GFC: Geometry-First Corruption for Generative Imitation Learning**|Eastern Institute of Technology<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.31145)</small>|[2612.31145](https://arxiv.org/abs/2612.31145)|null|
 |**2026-12-18**|**Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use**|Unconfirmed|[2612.30865](https://arxiv.org/abs/2612.30865)|null|
@@ -523,15 +527,11 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Unconfirmed|[2612.25986](https://arxiv.org/abs/2612.25986)|null|
 |**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
 |**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Unconfirmed|[2612.25728](https://arxiv.org/abs/2612.25728)|**[link](https://ru-arcl.github.io/ADAPT-M/)**|
-|**2026-12-15**|**SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation**|National University of Singapore<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25417)</small>|[2612.25417](https://arxiv.org/abs/2612.25417)|**[link](https://whiteeurya.github.io/SkillGEM/)**|
-|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|Unconfirmed|[2612.25287](https://arxiv.org/abs/2612.25287)|null|
-|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Horizon Robotics <small>[Source](https://arxiv.org/html/2612.24933)</small>|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
-|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Shanghai Jiao Tong University<br>DexGEM Lab <small>[Source](https://arxiv.org/html/2612.24835)</small>|[2612.24835](https://arxiv.org/abs/2612.24835)|**[link](https://anneal.dex-gem.com)**|
 
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 1 / 90 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 1 / 90 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -547,7 +547,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 人形机器人、全身控制与移动操作。
 
-<p class="page-summary">共 1066 篇 · 第 1 / 22 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 1 / 22 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -563,6 +563,9 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-19**|**When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies**|Unconfirmed|[2612.31783](https://arxiv.org/abs/2612.31783)|null|
+|**2026-12-18**|**Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation**|Mondragon University<br>Simula Research Laboratory <small>[Source](https://arxiv.org/html/2612.31680)</small>|[2612.31680](https://arxiv.org/abs/2612.31680)|null|
+|**2026-12-18**|**What goals are ahead? Kerl: Kernel Mean Embedding to scale RL**|Unconfirmed|[2612.31531](https://arxiv.org/abs/2612.31531)|**[link](https://github.com/Simple-Robotics/kerl)**|
 |**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.31359)</small>|[2612.31359](https://arxiv.org/abs/2612.31359)|null|
 |**2026-12-18**|**Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment**|Unconfirmed|[2612.30814](https://arxiv.org/abs/2612.30814)|null|
 |**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|BXI Robotics <small>[Source](https://arxiv.org/html/2612.30626)</small>|[2612.30626](https://arxiv.org/abs/2612.30626)|**[link](https://jkyovo.github.io/PhyRes)**|
@@ -599,25 +602,22 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 |**2026-12-15**|**Super Visual Mimic: Learning Perceptive Humanoid Control in Hours**|Yale University<br>CT <small>[Source](https://arxiv.org/html/2612.23596)</small>|[2612.23596](https://arxiv.org/abs/2612.23596)|**[link](https://supervisualmimic.github.io/)**|
 |**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23185)</small>|[2612.23185](https://arxiv.org/abs/2612.23185)|null|
 |**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Unconfirmed|[2612.22962](https://arxiv.org/abs/2612.22962)|null|
-|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Amazon FAR (Frontier AI &amp; Robotics) UIUC<br>UCSD <small>[Source](https://arxiv.org/html/2612.22832)</small>|[2612.22832](https://arxiv.org/abs/2612.22832)|**[link](https://matcha-humanoid.github.io/)**|
+|**2026-12-14**|**Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities**|Amazon FAR<br>AI <small>[Source](https://arxiv.org/html/2612.22832)</small>|[2612.22832](https://arxiv.org/abs/2612.22832)|**[link](https://matcha-humanoid.github.io/)**|
 |**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Khoury College of Computer Sciences<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.22772)</small>|[2612.22772](https://arxiv.org/abs/2612.22772)|**[link](https://neu-3dvi.github.io/DIRECT/)**|
 |**2026-12-14**|**LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution**|AGIBOT <small>[Source](https://arxiv.org/html/2612.22771)</small>|[2612.22771](https://arxiv.org/abs/2612.22771)|null|
 |**2026-12-14**|**DynaFlow+: Unifying Humanoid Motion Tracking and Generation via Dynamics-Embedded Flow Matching**|KAIST<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.22298)</small>|[2612.22298](https://arxiv.org/abs/2612.22298)|null|
 |**2026-12-14**|**SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection**|Centre for Artificial Intelligence (CAI)<br>ZHAW <small>[Source](https://arxiv.org/html/2612.21978)</small>|[2612.21978](https://arxiv.org/abs/2612.21978)|null|
 |**2026-12-14**|**PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs**|are the Robotics Program<br>KAIST <small>[Source](https://arxiv.org/html/2612.21807)</small>|[2612.21807](https://arxiv.org/abs/2612.21807)|null|
 |**2026-12-14**|**SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.21790)</small>|[2612.21790](https://arxiv.org/abs/2612.21790)|null|
-|**2026-12-14**|**STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds**|Beijing Institute of Technology<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2612.21739)</small>|[2612.21739](https://arxiv.org/abs/2612.21739)|**[link](https://tianyuzhang503.github.io/STREAM-Nav/)**|
+|**2026-12-14**|**STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2612.21739)</small>|[2612.21739](https://arxiv.org/abs/2612.21739)|**[link](https://tianyuzhang503.github.io/STREAM-Nav/)**|
 |**2026-12-14**|**WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them**|University of California, Berkeley<br>ShanghaiTech University <small>[Source](https://arxiv.org/abs/2612.21440)</small>|[2612.21440](https://arxiv.org/abs/2612.21440)|null|
 |**2026-12-14**|**Contact-Aware Neural Reduced Dynamics for Robot Policy Learning**|Unconfirmed|[2612.21354](https://arxiv.org/abs/2612.21354)|null|
 |**2026-12-13**|**AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control**|National University of Singapore <small>[Source](https://arxiv.org/html/2612.20951)</small>|[2612.20951](https://arxiv.org/abs/2612.20951)|null|
-|**2026-12-13**|**Learning Contact-Guided Blind Navigation for Humanoid Robots**|Unconfirmed|[2612.20769](https://arxiv.org/abs/2612.20769)|null|
-|**2026-12-13**|**SeeBFM: Behavior Foundation Model That Sees**|IAS<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.20633)</small>|[2612.20633](https://arxiv.org/abs/2612.20633)|null|
-|**2026-12-12**|**Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands**|Current Robotics Research Team: <small>[Source](https://arxiv.org/html/2612.19531)</small>|[2612.19531](https://arxiv.org/abs/2612.19531)|**[link](https://current-robotics.com/currentdojo)**|
 
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 1 / 22 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 1 / 22 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

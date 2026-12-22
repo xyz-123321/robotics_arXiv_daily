@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 66 / 133 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 66 / 133 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-17**|**FG-SGL: Fine-Grained Semantic Guidance Learning via Motion Process Decomposition for Micro-Gesture Recognition**|Unconfirmed|[2603.16269](http://arxiv.org/abs/2603.16269)|null|
+|**2026-03-17**|**Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning**|Unconfirmed|[2603.16189](http://arxiv.org/abs/2603.16189)|null|
+|**2026-03-17**|**PathGLS: Evaluating Pathology Vision-Language Models without Ground Truth through Multi-Dimensional Consistency**|Unconfirmed|[2603.16113](http://arxiv.org/abs/2603.16113)|**[link](https://github.com/My13ad/PathGLS)**|
 |**2026-03-17**|**LICA: Layered Image Composition Annotations for Graphic Design Research**|Unconfirmed|[2603.16098](http://arxiv.org/abs/2603.16098)|null|
 |**2026-03-17**|**Parallel In-context Learning for Large Vision Language Models**|Unconfirmed|[2603.16092](http://arxiv.org/abs/2603.16092)|**[link](https://github.com/yshinya6/parallel-icl)**|
 |**2026-03-17**|**Interact3D: Compositional 3D Generation of Interactive Objects**|Unconfirmed|[2603.16085](http://arxiv.org/abs/2603.16085)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-13**|**ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models**|Unconfirmed|[2603.13033](http://arxiv.org/abs/2603.13033)|null|
 |**2026-03-13**|**A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks**|Unconfirmed|[2603.12998](http://arxiv.org/abs/2603.12998)|null|
 |**2026-03-13**|**Test-Time Attention Purification for Backdoored Large Vision Language Models**|Unconfirmed|[2603.12989](http://arxiv.org/abs/2603.12989)|null|
-|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
-|**2026-03-13**|**MotionAnymesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins**|Unconfirmed|[2603.12936](http://arxiv.org/abs/2603.12936)|null|
-|**2026-03-13**|**Rethinking VLMs for Image Forgery Detection and Localization**|Unconfirmed|[2603.12930](http://arxiv.org/abs/2603.12930)|**[link](https://github.com/sha0fengGuo/IFDL-VLM)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 66 / 133 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 66 / 133 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>

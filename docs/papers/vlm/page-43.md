@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 43 / 133 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 43 / 133 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-29**|**Dynamo: Dynamic Skill-Tool Evolution for Vision-Language Agents**|Unconfirmed|[2606.30185](http://arxiv.org/abs/2606.30185)|null|
+|**2026-06-29**|**Be Faithful When Response: Returning Fluent and Grounded Answers for Vision-Language Models Reinforcement Learning**|Unconfirmed|[2606.29984](http://arxiv.org/abs/2606.29984)|null|
+|**2026-06-29**|**RiverONE: Generating Knowledge-Intensive VLM by Simulated Quantum Machines**|Unconfirmed|[2606.29966](http://arxiv.org/abs/2606.29966)|**[link](https://github.com/THeWakeSystems/RiverOne)**|
 |**2026-06-29**|**H-GRPO: Permutation-Invariant Reinforcement Learning for Grounded Visual Reasoning**|Unconfirmed|[2606.29915](http://arxiv.org/abs/2606.29915)|null|
 |**2026-06-29**|**StrucTab: A Structured Optimization Framework for Table Parsing**|Unconfirmed|[2606.29905](http://arxiv.org/abs/2606.29905)|**[link](https://github.com/VirtualLUOUCAS/StrucTab)**|
 |**2026-06-29**|**Same Concept, Different Directions: Cross-Modal Feature Heterogeneity in Sparse Autoencoders**|Unconfirmed|[2606.29888](http://arxiv.org/abs/2606.29888)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-24**|**KidRisk: Benchmark Dataset for Children Dangerous Action Recognition**|Unconfirmed|[2606.25298](http://arxiv.org/abs/2606.25298)|null|
 |**2026-06-24**|**Multilingual Hematology Visual Question Answering Dataset**|Unconfirmed|[2606.25246](http://arxiv.org/abs/2606.25246)|null|
 |**2026-06-23**|**RigPI: Dynamic Parameter Identification of Rigid Body via VLM-Seeded Differentiable Simulation**|Unconfirmed|[2606.25212](http://arxiv.org/abs/2606.25212)|null|
-|**2026-06-23**|**fARfetch: Enabling Collocated AR-HRC in Large Visually Diverse Environments with VLM-Driven AR Content Adaptation**|Unconfirmed|[2606.25162](http://arxiv.org/abs/2606.25162)|null|
-|**2026-06-23**|**Toward Low-Latency Vision-Language Models with Doubly-Correct Predictions in Egocentric Visual Understanding**|Unconfirmed|[2606.25160](http://arxiv.org/abs/2606.25160)|null|
-|**2026-06-23**|**Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control**|Unconfirmed|[2606.25136](http://arxiv.org/abs/2606.25136)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 43 / 133 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 43 / 133 页 · 显示 2101–2150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-42.html" rel="prev">上一页</a>

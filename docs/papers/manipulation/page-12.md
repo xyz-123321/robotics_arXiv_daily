@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 12 / 90 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 12 / 90 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-13**|**Beyond Prediction Gain: LASR as a Metric for Action-Grounded Latents in World Models**|Tsinghua University<br>Beijing Jiaotong University <small>[Source](https://arxiv.org/html/2611.17775)</small>|[2611.17775](https://arxiv.org/abs/2611.17775)|null|
+|**2026-11-13**|**Imitation Policies Learn a Proprioceptive Anchor: A Predictive Law for Perception Noise and Its Closed-Loop Cost**|Unconfirmed|[2611.17658](https://arxiv.org/abs/2611.17658)|**[link](https://github.com/cmalili/proprioceptive-anchor)**|
+|**2026-11-13**|**On the Utility of Pre-Trained Visual Representations for Policy Learning of Contact-Rich Insertion Tasks**|Unconfirmed|[2611.17631](https://arxiv.org/abs/2611.17631)|null|
+|**2026-11-12**|**Grounding Object-to-Object Hazard Reasoning into 3D Risk Fields for Task-Conditioned Safety**|McGill University <small>[Source](https://arxiv.org/html/2611.17566)</small>|[2611.17566](https://arxiv.org/abs/2611.17566)|null|
 |**2026-11-12**|**Inner Product Regularization for Imitation Learning**|Unconfirmed|[2611.17159](https://arxiv.org/abs/2611.17159)|null|
 |**2026-11-12**|**Support-Constrained Offline Policy Improvement for Pediatric ECMO from Limited Clinical Data**|University of Texas at Dallas<br>Technische Universität Darmstadt <small>[Source](https://arxiv.org/html/2611.17134)</small>|[2611.17134](http://arxiv.org/abs/2611.17134)|null|
 |**2026-11-12**|**Ropedia Xperience 2: A Gold Standard for Scaling Physical AI Environments and Behaviors**|Ropedia Research <small>[Source](https://arxiv.org/html/2611.17060)</small>|[2611.17060](https://arxiv.org/abs/2611.17060)|**[link](https://ropedia.com/xperience/2-research)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Flip Anything with Agentic Robotics Self-Learning**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.11941)</small>|[2611.11941](http://arxiv.org/abs/2611.11941)|**[link](https://berkeleyautomation.github.io/flipanything/)**|
 |**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Frankfurt Institute for Advanced Studies <small>[Source](https://arxiv.org/html/2611.11868)</small>|[2611.11868](http://arxiv.org/abs/2611.11868)|null|
 |**2026-11-09**|**PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation**|University of Virginia<br>Virginia Tech <small>[Source](https://arxiv.org/html/2611.11798)</small>|[2611.11798](http://arxiv.org/abs/2611.11798)|null|
-|**2026-11-08**|**Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary**|Purdue University Fort Wayne <small>[Source](https://arxiv.org/html/2611.11674)</small>|[2611.11674](http://arxiv.org/abs/2611.11674)|null|
-|**2026-11-08**|**ForeAct: Geometry-Guided Action Learning from World Representations**|The Hong Kong University of Science and Technology (Guangzhou)<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2611.11500)</small>|[2611.11500](http://arxiv.org/abs/2611.11500)|null|
-|**2026-11-08**|**HARP-Bench: Benchmarking Robot Manipulation Around Active Humans**|University of Massachusetts Amherst<br>University of Minnesota Twin Cities <small>[Source](https://arxiv.org/html/2611.11123)</small>|[2611.11123](http://arxiv.org/abs/2611.11123)|**[link](https://github.com/UMass-Embodied-AGI/harp)**|
-|**2026-11-08**|**Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution**|Center for Advanced Intelligence Project<br>RIKEN <small>[Source](https://arxiv.org/html/2611.11089)</small>|[2611.11089](http://arxiv.org/abs/2611.11089)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 12 / 90 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 12 / 90 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

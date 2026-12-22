@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 672 篇 · 第 9 / 14 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 9 / 14 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-23**|**Value function based Reward shaping for safety in quadrupeds**|Indian Institute of Technology<br>Center for Cyber-Physical Systems <small>[Source](https://arxiv.org/html/2611.30133)</small>|[2611.30133](https://arxiv.org/abs/2611.30133)|null|
+|**2026-11-23**|**Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation**|Unconfirmed|[2611.30101](https://arxiv.org/abs/2611.30101)|null|
+|**2026-11-23**|**HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration**|The Hong Kong University of Science and Technology (Guangzhou)<br>Huawei Technologies Co <small>[Source](https://arxiv.org/html/2611.30072)</small>|[2611.30072](https://arxiv.org/abs/2611.30072)|null|
 |**2026-11-23**|**CARE-3D: Reinforcement Learning for Evidence Grounded Agentic Reasoning in Situated 3D Scenes**|The University of Queensland <small>[Source](https://arxiv.org/html/2611.29969)</small>|[2611.29969](https://arxiv.org/abs/2611.29969)|**[link](https://github.com/xiaoqian-UQ/CARE-3D}{CARE-3D)**|
 |**2026-11-23**|**MoMa-NMP: Scene-Scale Neural Motion Planning for Mobile Manipulators**|Unconfirmed|[2611.29913](https://arxiv.org/abs/2611.29913)|**[link](https://adamhkan.com/moma-nmp/)**|
 |**2026-11-23**|**Particle Belief Representations for Reinforcement Learning under Partial Observability**|University of Colorado BoulderEmail:<br>University of Colorado Boulder <small>[Source](https://arxiv.org/html/2611.29884)</small>|[2611.29884](https://arxiv.org/abs/2611.29884)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|ETH Zurich<br>Apple <small>[Source](https://arxiv.org/html/2611.25215)</small>|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
 |**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.25199)</small>|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
 |**2026-11-18**|**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**|Institute of Automation, Chinese Academy of Sciences<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.24938)</small>|[2611.24938](https://arxiv.org/abs/2611.24938)|null|
-|**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|University of Freiburg<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.24836)</small>|[2611.24836](https://arxiv.org/abs/2611.24836)|null|
-|**2026-11-18**|**HINT-WAM: Hindsight-Informed Training for World Action Models**|Unconfirmed|[2611.24789](https://arxiv.org/abs/2611.24789)|null|
-|**2026-11-18**|**Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies**|University of Southern California<br>Meta <small>[Source](https://arxiv.org/html/2611.24512)</small>|[2611.24512](https://arxiv.org/abs/2611.24512)|null|
 
 </div>
 
-<p class="page-summary">共 672 篇 · 第 9 / 14 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 675 篇 · 第 9 / 14 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

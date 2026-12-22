@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 13 / 90 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 13 / 90 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-08**|**Brain-Aligned Latent Actions: Imposing Premotor Cortex Geometry on a Robot's Action Vocabulary**|Purdue University Fort Wayne <small>[Source](https://arxiv.org/html/2611.11674)</small>|[2611.11674](http://arxiv.org/abs/2611.11674)|null|
+|**2026-11-08**|**ForeAct: Geometry-Guided Action Learning from World Representations**|The Hong Kong University of Science and Technology (Guangzhou)<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2611.11500)</small>|[2611.11500](http://arxiv.org/abs/2611.11500)|null|
+|**2026-11-08**|**HARP-Bench: Benchmarking Robot Manipulation Around Active Humans**|University of Massachusetts Amherst<br>University of Minnesota Twin Cities <small>[Source](https://arxiv.org/html/2611.11123)</small>|[2611.11123](http://arxiv.org/abs/2611.11123)|**[link](https://github.com/UMass-Embodied-AGI/harp)**|
+|**2026-11-08**|**Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution**|Center for Advanced Intelligence Project<br>RIKEN <small>[Source](https://arxiv.org/html/2611.11089)</small>|[2611.11089](http://arxiv.org/abs/2611.11089)|null|
 |**2026-11-08**|**SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables**|Stanford University <small>[Source](https://arxiv.org/html/2611.11087)</small>|[2611.11087](http://arxiv.org/abs/2611.11087)|null|
 |**2026-11-08**|**ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset**|National University of Singapore<br>NUS Guangzhou Research Translation and Innovation Institute <small>[Source](https://arxiv.org/html/2611.11085)</small>|[2611.11085](http://arxiv.org/abs/2611.11085)|null|
 |**2026-11-06**|**On Agentic Manipulation Policies**|Apple <small>[Source](https://arxiv.org/html/2611.09892)</small>|[2611.09892](http://arxiv.org/abs/2611.09892)|**[link](https://apple-aiml-research.github.io/ml-amp/)**|
@@ -79,16 +83,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-03**|**Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots**|Southeast University<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.04522)</small>|[2611.04522](http://arxiv.org/abs/2611.04522)|null|
 |**2026-11-03**|**Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation**|The University of Hong Kong <small>[Source](https://arxiv.org/html/2611.04493)</small>|[2611.04493](http://arxiv.org/abs/2611.04493)|null|
 |**2026-11-03**|**All-For-One: Distilling Visual Foundation Models to a Fast, Memory-Efficient Visuomotor Policy**|KAIST<br>Holiday Robotics <small>[Source](https://arxiv.org/html/2611.04485)</small>|[2611.04485](http://arxiv.org/abs/2611.04485)|null|
-|**2026-11-03**|**Spectrally Routed Diffusion Policy for Multi-Task Robotic Manipulation**|Beijing Institute of Technology<br>LingYu Robotics <small>[Source](https://arxiv.org/html/2611.04477)</small>|[2611.04477](http://arxiv.org/abs/2611.04477)|null|
+|**2026-11-03**|**Spectrally Routed Diffusion Policy for Multi-Task Robotic Manipulation**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2611.04477)</small>|[2611.04477](http://arxiv.org/abs/2611.04477)|null|
 |**2026-11-03**|**Embodied AI for Scientific Discovery: From Physical Action to Scientific Evidence**|Unconfirmed|[2611.04371](http://arxiv.org/abs/2611.04371)|null|
-|**2026-11-02**|**MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning**|University of Toronto<br>ON <small>[Source](https://arxiv.org/html/2611.04083)</small>|[2611.04083](http://arxiv.org/abs/2611.04083)|**[link](https://robotmabel.github.io/website/)**|
-|**2026-11-02**|**Pixel: A Co-Designed Full-Stack Robot System for Learning General-Purpose Mobile Manipulation**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.03648)</small>|[2611.03648](http://arxiv.org/abs/2611.03648)|**[link](https://pixel-robot.com/pixel)**|
-|**2026-11-02**|**D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models**|University of Washington<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.03622)</small>|[2611.03622](http://arxiv.org/abs/2611.03622)|**[link](https://weirdlabuw.github.io/dna)**|
-|**2026-11-02**|**When Robots Outweigh Objects: How Inertia Mismatch Shapes Robot Policy Learning**|MIT <small>[Source](https://arxiv.org/html/2611.03501)</small>|[2611.03501](http://arxiv.org/abs/2611.03501)|**[link](https://younghyopark.me/inertia-mismatch/)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 13 / 90 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 13 / 90 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

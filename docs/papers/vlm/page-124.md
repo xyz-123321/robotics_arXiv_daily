@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 124 / 133 页 · 显示 6151–6200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 124 / 133 页 · 显示 6151–6200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-123.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-27**|**Interpreting Social Bias in LVLMs via Information Flow Analysis and Multi-Round Dialogue Evaluation**|Unconfirmed|[2505.21106](http://arxiv.org/abs/2505.21106)|null|
+|**2025-05-27**|**DisasterM3: A Remote Sensing Vision-Language Dataset for Disaster Damage Assessment and Response**|Unconfirmed|[2505.21089](http://arxiv.org/abs/2505.21089)|**[link](https://github.com/Junjue-Wang/DisasterM3)**|
+|**2025-05-27**|**LPOI: Listwise Preference Optimization for Vision Language Models**|Unconfirmed|[2505.21061](http://arxiv.org/abs/2505.21061)|**[link](https://github.com/fatemehpesaran310/lpoi)**|
 |**2025-05-27**|**RefAV: Towards Planning-Centric Scenario Mining**|Unconfirmed|[2505.20981](http://arxiv.org/abs/2505.20981)|**[link](https://github.com/CainanD/RefAV/)**|
 |**2025-05-27**|**On VLMs for Diverse Tasks in Multimodal Meme Classification**|Unconfirmed|[2505.20937](http://arxiv.org/abs/2505.20937)|null|
 |**2025-05-27**|**A Stereotype Content Analysis on Color-related Social Bias in Large Vision Language Models**|Unconfirmed|[2505.20901](http://arxiv.org/abs/2505.20901)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-23**|**Decoupled Visual Interpretation and Linguistic Reasoning for Math Problem Solving**|Unconfirmed|[2505.17609](http://arxiv.org/abs/2505.17609)|**[link](https://github.com/guozix/DVLR)**|
 |**2025-05-23**|**A Unified Multi-Scale Attention-Based Network for Automatic 3D Segmentation of Lung Parenchyma & Nodules In Thoracic CT Images**|Unconfirmed|[2505.17602](http://arxiv.org/abs/2505.17602)|**[link](https://github.com/EMeRALDsNRPU/Attention-Based-3D-ResUNet)**|
 |**2025-05-23**|**Multimodal Conversation Structure Understanding**|Unconfirmed|[2505.17536](http://arxiv.org/abs/2505.17536)|null|
-|**2025-05-23**|**Do You Keep an Eye on What I Ask? Mitigating Multimodal Hallucination via Attention-Guided Ensemble Decoding**|Unconfirmed|[2505.17529](http://arxiv.org/abs/2505.17529)|null|
-|**2025-05-22**|**Think or Not? Selective Reasoning via Reinforcement Learning for Vision-Language Models**|Unconfirmed|[2505.16854](http://arxiv.org/abs/2505.16854)|**[link](https://github.com/kokolerk/ton)**|
-|**2025-05-23**|**LaViDa: A Large Diffusion Language Model for Multimodal Understanding**|Unconfirmed|[2505.16839](http://arxiv.org/abs/2505.16839)|**[link](https://github.com/jacklishufan/lavida)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 124 / 133 页 · 显示 6151–6200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 124 / 133 页 · 显示 6151–6200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-123.html" rel="prev">上一页</a>

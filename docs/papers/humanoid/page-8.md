@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,21 +35,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-19**|**RoboMMT: Learning Stable Tracking of Modulated Expressive and Interactive Robot Motion**|Unconfirmed|[2610.26414](http://arxiv.org/abs/2610.26414)|null|
+|**2026-10-19**|**Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection**|Unconfirmed|[2610.26170](http://arxiv.org/abs/2610.26170)|null|
+|**2026-10-19**|**SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance**|Carnegie Mellon University<br>Amazon FAR <small>[Source](https://arxiv.org/html/2610.25711)</small>|[2610.25711](http://arxiv.org/abs/2610.25711)|**[link](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/)**|
 |**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Robotics Engineering Department<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2610.25701)</small>|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
 |**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.25628)</small>|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
 |**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|ETH Zürich <small>[Source](https://arxiv.org/html/2610.25288)</small>|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
 |**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|College of Computing<br>United Arab Emirates University <small>[Source](https://arxiv.org/html/2610.24559)</small>|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
 |**2026-10-16**|**Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.24312)</small>|[2610.24312](http://arxiv.org/abs/2610.24312)|null|
 |**2026-10-19**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Peking University<br>Renmin University of China <small>[Source](https://arxiv.org/html/2610.23288)</small>|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
-|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Unconfirmed|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
+|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Robotics Lab<br>Florida Institute for Human &amp; Machine Cognition <small>[Source](https://arxiv.org/html/2610.22176)</small>|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
 |**2026-10-15**|**Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation**|Unconfirmed|[2610.22119](http://arxiv.org/abs/2610.22119)|**[link](https://venki1899.github.io/c-gmt/)**|
-|**2026-10-15**|**TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion**|Unconfirmed|[2610.21515](http://arxiv.org/abs/2610.21515)|**[link](https://github.com/Multimodal-Perception-Action/TRACE)**|
-|**2026-10-14**|**Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE**|Unconfirmed|[2610.19635](http://arxiv.org/abs/2610.19635)|null|
+|**2026-10-15**|**TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion**|Zhejiang University<br>Westlake University <small>[Source](https://arxiv.org/html/2610.21515)</small>|[2610.21515](http://arxiv.org/abs/2610.21515)|**[link](https://github.com/Multimodal-Perception-Action/TRACE)**|
+|**2026-10-14**|**Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE**|Columbia University <small>[Source](https://arxiv.org/html/2610.19635)</small>|[2610.19635](http://arxiv.org/abs/2610.19635)|null|
 |**2026-10-14**|**Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control**|Unconfirmed|[2610.19393](http://arxiv.org/abs/2610.19393)|null|
 |**2026-10-12**|**LiDAR-based Humanoid Navigation in Dynamic, Non-Convex Environments via Spatio-Temporal Safe Corridors**|Unconfirmed|[2610.17232](http://arxiv.org/abs/2610.17232)|null|
-|**2026-10-12**|**Design and Analysis of a Nonlinear Parallel Mechanism Coupling for Dynamic Humanoid Legs**|Unconfirmed|[2610.16604](http://arxiv.org/abs/2610.16604)|null|
-|**2026-10-11**|**Embodiment-Aware Inference-Time Search for Human Reaction Selection in Humanoid Retargeting**|Unconfirmed|[2610.15274](http://arxiv.org/abs/2610.15274)|null|
-|**2026-10-10**|**Modeling and Control of a Rigid-soft Hybrid-link Humanoid Robot**|Unconfirmed|[2610.15073](http://arxiv.org/abs/2610.15073)|null|
+|**2026-10-12**|**Design and Analysis of a Nonlinear Parallel Mechanism Coupling for Dynamic Humanoid Legs**|DFKI<br>University of Bremen <small>[Source](https://arxiv.org/html/2610.16604)</small>|[2610.16604](http://arxiv.org/abs/2610.16604)|null|
+|**2026-10-11**|**Embodiment-Aware Inference-Time Search for Human Reaction Selection in Humanoid Retargeting**|The University of Tokyo <small>[Source](https://arxiv.org/html/2610.15274)</small>|[2610.15274](http://arxiv.org/abs/2610.15274)|null|
+|**2026-10-10**|**Modeling and Control of a Rigid-soft Hybrid-link Humanoid Robot**|The University of Tokyo <small>[Source](https://arxiv.org/html/2610.15073)</small>|[2610.15073](http://arxiv.org/abs/2610.15073)|null|
 |**2026-10-10**|**B-Human '26 - Scalable Team Play up to 11 vs. 11**|Unconfirmed|[2610.14733](http://arxiv.org/abs/2610.14733)|null|
 |**2026-10-09**|**ATHLETE: Learning Reactive Humanoid Tennis via Trajectory-Guided Motion Matching**|Unconfirmed|[2610.13572](http://arxiv.org/abs/2610.13572)|**[link](https://hazintihoa.github.io/athlete.github.io/#overview)**|
 |**2026-10-09**|**PATACON: GPU-Parallel Tangent-Bundle RRT-Connect for Constrained Motion Planning**|Unconfirmed|[2610.13195](http://arxiv.org/abs/2610.13195)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**StreamRig: Exploiting Intra-Rig Geometry for Streaming Multi-Camera Odometry**|Unconfirmed|[2609.40244](http://arxiv.org/abs/2609.40244)|**[link](https://github.com/WeiYuFei0217/StreamRig)**|
 |**2026-09-30**|**ECHO-G: Embodied Co-speech Humanoid mOtion Generation**|Unconfirmed|[2609.39575](http://arxiv.org/abs/2609.39575)|**[link](https://echo-g-project.github.io/)**|
 |**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|Unconfirmed|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
-|**2026-09-30**|**RoboAssist: Interactive Human-Humanoid Planning for Long-Horizon Surgical Assistance**|Unconfirmed|[2609.39384](http://arxiv.org/abs/2609.39384)|**[link](https://roboassist.github.io)**|
-|**2026-09-30**|**NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation**|Unconfirmed|[2609.39000](http://arxiv.org/abs/2609.39000)|null|
-|**2026-09-29**|**Dense Temporal Motion Retargeting for Legged Robots**|Unconfirmed|[2609.38617](http://arxiv.org/abs/2609.38617)|**[link](https://jaeryeongnicolekim.com/Dense-Temporal-Motion-Retargeting-For-Legged-Robots/)**|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 8 / 22 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

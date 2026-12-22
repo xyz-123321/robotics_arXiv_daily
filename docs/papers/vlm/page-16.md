@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 16 / 133 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 16 / 133 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|LIVIA<br>École de technologie supérieure <small>[Source](https://arxiv.org/html/2610.27944)</small>|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
+|**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|MADI <small>[Source](https://arxiv.org/html/2610.27943)</small>|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
+|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Renmin University of China<br>Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2610.27917)</small>|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
 |**2026-10-20**|**Gaze2HOI: Gaze-Aware Intention Disambiguation for Egocentric Hand-Object Interaction Forecasting**|Beijing University of Posts and Telecommunications<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.27877)</small>|[2610.27877](http://arxiv.org/abs/2610.27877)|**[link](https://gaze2hoi.github.io/)**|
 |**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|AI Research<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.27829)</small>|[2610.27829](http://arxiv.org/abs/2610.27829)|null|
 |**2026-10-20**|**Give the Model a Finger: Developmentally Aligned Evaluation of Counting in Vision-Language Models**|Unconfirmed|[2610.27756](http://arxiv.org/abs/2610.27756)|null|
@@ -52,43 +55,40 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-16**|**CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models**|Ewha Womans University <small>[Source](https://arxiv.org/html/2610.23324)</small>|[2610.23324](http://arxiv.org/abs/2610.23324)|**[link](https://github.com/pej0918/CatchUp)**|
 |**2026-10-16**|**Look, Reason, Draw a Region: Recursive Refinement for Spatial Context Prediction**|ETH Zürich<br>Pázmány Péter Catholic University <small>[Source](https://arxiv.org/html/2610.23302)</small>|[2610.23302](http://arxiv.org/abs/2610.23302)|null|
 |**2026-10-16**|**MLLM Frame Subset Ensembling for Audio-Visual Video QA and MLLM-based Reranking for Ad-hoc Video Search in TRECVID 2025**|Information Technologies Institute (ITI)<br>Centre of Research and Technology Hellas (CERTH) <small>[Source](https://arxiv.org/html/2610.23214)</small>|[2610.23214](http://arxiv.org/abs/2610.23214)|null|
-|**2026-10-16**|**Knowledge-Guided Distributional Prompt Learning with Visual Hierarchy for Zero-Shot Anomaly Detection**|Unconfirmed|[2610.23172](http://arxiv.org/abs/2610.23172)|null|
-|**2026-10-16**|**Domain-specific language alignment of multimodal embeddings towards explainable predictions**|Unconfirmed|[2610.23110](http://arxiv.org/abs/2610.23110)|null|
+|**2026-10-16**|**Knowledge-Guided Distributional Prompt Learning with Visual Hierarchy for Zero-Shot Anomaly Detection**|Korea University <small>[Source](https://arxiv.org/html/2610.23172)</small>|[2610.23172](http://arxiv.org/abs/2610.23172)|null|
+|**2026-10-16**|**Domain-specific language alignment of multimodal embeddings towards explainable predictions**|Wageningen University &amp; Research<br>University of Bonn <small>[Source](https://arxiv.org/html/2610.23110)</small>|[2610.23110](http://arxiv.org/abs/2610.23110)|null|
 |**2026-10-16**|**How Murky Before a VLM Knows It Cannot See? Accuracy, Confidence and Abstention on a Physical Visibility Axis**|Unconfirmed|[2610.22981](http://arxiv.org/abs/2610.22981)|null|
-|**2026-10-16**|**Query-adaptive Recurrent Tokenization**|Unconfirmed|[2610.22957](http://arxiv.org/abs/2610.22957)|null|
+|**2026-10-16**|**Query-adaptive Recurrent Tokenization**|Critical ML Lab<br>University of Waterloo <small>[Source](https://arxiv.org/html/2610.22957)</small>|[2610.22957](http://arxiv.org/abs/2610.22957)|null|
 |**2026-10-16**|**MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models**|Unconfirmed|[2610.22951](http://arxiv.org/abs/2610.22951)|**[link](https://github.com/giakhuyendihoc/MambaAct)**|
 |**2026-10-16**|**DICL-Qwen3VL: Decoupled Confidence Calibration for Interpretable Workwear Detection**|Unconfirmed|[2610.22929](http://arxiv.org/abs/2610.22929)|**[link](https://github.com/DaErwen1/WICWD)**|
-|**2026-10-13**|**Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?**|Unconfirmed|[2610.18836](http://arxiv.org/abs/2610.18836)|**[link](https://github.com/MinneFeng/Plan-Bench)**|
-|**2026-10-13**|**Game2Real-Bench: Do Toy Games Reveal and Transfer to Real-World Visual Reasoning?**|Unconfirmed|[2610.18834](http://arxiv.org/abs/2610.18834)|**[link](https://github.com/QingAnLiu/Game2Real-Bench)**|
+|**2026-10-13**|**Plan-Bench: Can Existing VLMs Go Well Beyond Perception to Reason and Plan in Embodied Worlds?**|Dalian University of Technology<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.18836)</small>|[2610.18836](http://arxiv.org/abs/2610.18836)|**[link](https://github.com/MinneFeng/Plan-Bench)**|
+|**2026-10-13**|**Game2Real-Bench: Do Toy Games Reveal and Transfer to Real-World Visual Reasoning?**|Dalian University of Technology<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.18834)</small>|[2610.18834](http://arxiv.org/abs/2610.18834)|**[link](https://github.com/QingAnLiu/Game2Real-Bench)**|
 |**2026-10-13**|**OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding**|Unconfirmed|[2610.18829](http://arxiv.org/abs/2610.18829)|**[link](https://omnicompass.netlify.app/)**|
-|**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|Unconfirmed|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
-|**2026-10-13**|**Segment Where You Look: Attention as the Interface Between Language Models and Segmenters**|Unconfirmed|[2610.18729](http://arxiv.org/abs/2610.18729)|null|
+|**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|National University of Singapore<br>Yale University <small>[Source](https://arxiv.org/html/2610.18735)</small>|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
+|**2026-10-13**|**Segment Where You Look: Attention as the Interface Between Language Models and Segmenters**|King Abdullah University of Science and Technology<br>KAUST <small>[Source](https://arxiv.org/html/2610.18729)</small>|[2610.18729](http://arxiv.org/abs/2610.18729)|null|
 |**2026-10-13**|**GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.18694](http://arxiv.org/abs/2610.18694)|**[link](https://iris0329.github.io/georeader-homepage/)**|
-|**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Unconfirmed|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
-|**2026-10-13**|**CREATE: Creativity Evaluation of VLMs using the Visual Remote Associates Test**|Unconfirmed|[2610.18569](http://arxiv.org/abs/2610.18569)|null|
+|**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Tongji University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2610.18609)</small>|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
+|**2026-10-13**|**CREATE: Creativity Evaluation of VLMs using the Visual Remote Associates Test**|Barnard College<br>Columbia University <small>[Source](https://arxiv.org/html/2610.18569)</small>|[2610.18569](http://arxiv.org/abs/2610.18569)|null|
 |**2026-10-13**|**Behavioural self-monitoring for autonomous earth observation agents: The attribute reliability monitor (ARM)**|Unconfirmed|[2610.18548](http://arxiv.org/abs/2610.18548)|**[link](https://agentic-eo.berlin/))**|
-|**2026-10-13**|**MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation**|Unconfirmed|[2610.18478](http://arxiv.org/abs/2610.18478)|null|
-|**2026-10-13**|**CoSMO: Conformal Semantic Mapping for Open-World Safe Robot Navigation**|Unconfirmed|[2610.18321](http://arxiv.org/abs/2610.18321)|null|
-|**2026-10-13**|**Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**|Unconfirmed|[2610.18238](http://arxiv.org/abs/2610.18238)|null|
-|**2026-10-13**|**MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses**|Unconfirmed|[2610.18123](http://arxiv.org/abs/2610.18123)|null|
-|**2026-10-13**|**Seeing Through the Forgery Is Not Enough: Regressive Sycophancy under Fabricated Evidence in Medical Vision-Language Models**|Unconfirmed|[2610.17989](http://arxiv.org/abs/2610.17989)|**[link](https://anonymous.4open.science/r/VLM_Sycophancy-D0BE/)**|
-|**2026-10-13**|**Exact power indices for plurality-voting ensembles**|Unconfirmed|[2610.17980](http://arxiv.org/abs/2610.17980)|null|
-|**2026-10-13**|**Seeing Depth but Choosing Cues in Vision-Language Models**|Unconfirmed|[2610.17976](http://arxiv.org/abs/2610.17976)|null|
-|**2026-10-13**|**Learning How to Remember: Memory Modality Selection for GUI Agents**|Unconfirmed|[2610.17928](http://arxiv.org/abs/2610.17928)|null|
+|**2026-10-13**|**MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2610.18478)</small>|[2610.18478](http://arxiv.org/abs/2610.18478)|null|
+|**2026-10-13**|**CoSMO: Conformal Semantic Mapping for Open-World Safe Robot Navigation**|Shanghai Jiao Tong University<br>Fudan University <small>[Source](https://arxiv.org/html/2610.18321)</small>|[2610.18321](http://arxiv.org/abs/2610.18321)|null|
+|**2026-10-13**|**Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory**|Alibaba Cloud Computing <small>[Source](https://arxiv.org/html/2610.18238)</small>|[2610.18238](http://arxiv.org/abs/2610.18238)|null|
+|**2026-10-13**|**MARTS: A Modular Agricultural Robot for Targeted Spraying of Diseased Tomato Plants in Greenhouses**|Mohamed bin Zayed University of Artificial Intelligence<br>UAE <small>[Source](https://arxiv.org/html/2610.18123)</small>|[2610.18123](http://arxiv.org/abs/2610.18123)|null|
+|**2026-10-13**|**Seeing Through the Forgery Is Not Enough: Regressive Sycophancy under Fabricated Evidence in Medical Vision-Language Models**|Bangladesh University of Engineering and Technology <small>[Source](https://arxiv.org/html/2610.17989)</small>|[2610.17989](http://arxiv.org/abs/2610.17989)|**[link](https://anonymous.4open.science/r/VLM_Sycophancy-D0BE/)**|
+|**2026-10-13**|**Exact power indices for plurality-voting ensembles**|KTH<br>of Technology <small>[Source](https://arxiv.org/html/2610.17980)</small>|[2610.17980](http://arxiv.org/abs/2610.17980)|null|
+|**2026-10-13**|**Seeing Depth but Choosing Cues in Vision-Language Models**|Aalto University <small>[Source](https://arxiv.org/html/2610.17976)</small>|[2610.17976](http://arxiv.org/abs/2610.17976)|null|
+|**2026-10-13**|**Learning How to Remember: Memory Modality Selection for GUI Agents**|Korea University<br>Myongji University <small>[Source](https://arxiv.org/html/2610.17928)</small>|[2610.17928](http://arxiv.org/abs/2610.17928)|null|
 |**2026-10-13**|**Text-Only vs. Image-Aware VLM Judges for Manga Translation Evaluation**|Unconfirmed|[2610.17908](http://arxiv.org/abs/2610.17908)|null|
-|**2026-10-13**|**Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP**|Unconfirmed|[2610.17902](http://arxiv.org/abs/2610.17902)|null|
-|**2026-10-12**|**Geometric Parrots: Rule Absence vs. Rule Fragility in Spatial and Physical Reasoning for Vision-Language Models**|Unconfirmed|[2610.16170](http://arxiv.org/abs/2610.16170)|null|
-|**2026-10-12**|**Unravel: Recovering an Interactive 3D Scene from a Single Image**|Unconfirmed|[2610.16146](http://arxiv.org/abs/2610.16146)|null|
-|**2026-10-12**|**Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding**|Unconfirmed|[2610.16118](http://arxiv.org/abs/2610.16118)|**[link](https://zeld0n.github.io/framepack-U/))**|
-|**2026-10-12**|**Meaningful Moments: A Corpus of VLM-Derived Temporal Importance Labels for Video Action Recognition**|Unconfirmed|[2610.16009](http://arxiv.org/abs/2610.16009)|null|
-|**2026-10-11**|**Attention Sinks in VLMs Are Borrowed, Not Seen**|Unconfirmed|[2610.15855](http://arxiv.org/abs/2610.15855)|null|
-|**2026-10-11**|**Sharper Frames, Worse Rooms: Viewpoint Coverage Dominates Image Quality in Feed-Forward 3D Reconstruction**|Unconfirmed|[2610.15854](http://arxiv.org/abs/2610.15854)|null|
-|**2026-10-11**|**Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation**|Unconfirmed|[2610.15572](http://arxiv.org/abs/2610.15572)|**[link](https://connerqiu.github.io/look-before-you-move/)**|
-|**2026-10-11**|**A Decade of PhotoMappers: A Longitudinal Study of Crowdsourced Disaster Photos Geolocalization with Vision-Language Models and Geospatial Reasoning**|Unconfirmed|[2610.15403](http://arxiv.org/abs/2610.15403)|**[link](https://github.com/bobleegogogo/PhotoMappers-VLM)**|
+|**2026-10-13**|**Visual Dependence Does Not Imply Answerability: A Systematic Analysis of Answerability Signals in Frozen InstructBLIP**|Changwon LimChung-Ang University <small>[Source](https://arxiv.org/html/2610.17902)</small>|[2610.17902](http://arxiv.org/abs/2610.17902)|null|
+|**2026-10-12**|**Geometric Parrots: Rule Absence vs. Rule Fragility in Spatial and Physical Reasoning for Vision-Language Models**|Simon Fraser University<br>Salim Habib University <small>[Source](https://arxiv.org/html/2610.16170)</small>|[2610.16170](http://arxiv.org/abs/2610.16170)|null|
+|**2026-10-12**|**Unravel: Recovering an Interactive 3D Scene from a Single Image**|Xiangru Huang Zhejiang University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2610.16146)</small>|[2610.16146](http://arxiv.org/abs/2610.16146)|null|
+|**2026-10-12**|**Elephant in the Fridge: Constant-Memory Frame Packing for Long Video Understanding**|Renmin University of China &amp;Chenhao Zheng<br>University of Washington &amp;Zhongzheng Ren <small>[Source](https://arxiv.org/html/2610.16118)</small>|[2610.16118](http://arxiv.org/abs/2610.16118)|**[link](https://zeld0n.github.io/framepack-U/))**|
+|**2026-10-12**|**Meaningful Moments: A Corpus of VLM-Derived Temporal Importance Labels for Video Action Recognition**|SEE Lab<br>Dartmouth College <small>[Source](https://arxiv.org/html/2610.16009)</small>|[2610.16009](http://arxiv.org/abs/2610.16009)|null|
+|**2026-10-11**|**Attention Sinks in VLMs Are Borrowed, Not Seen**|Johns Hopkins University<br>University of Pittsburgh <small>[Source](https://arxiv.org/html/2610.15855)</small>|[2610.15855](http://arxiv.org/abs/2610.15855)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 16 / 133 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 16 / 133 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

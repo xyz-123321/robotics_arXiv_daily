@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 37 / 90 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 37 / 90 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-22**|**KEMO: Event-Driven Keyframe Memory for Long-Horizon Robot Manipulation with VLA Policies**|Unconfirmed|[2606.23589](http://arxiv.org/abs/2606.23589)|null|
+|**2026-06-22**|**Flowing With Purpose: Latent Action Guided Flow Matching Policies For Robotic Manipulation**|Unconfirmed|[2606.23420](http://arxiv.org/abs/2606.23420)|null|
+|**2026-06-22**|**TSD: A Physics-Inspired Trajectory Saliency Detector for Efficient Imitation Learning**|Unconfirmed|[2606.23371](http://arxiv.org/abs/2606.23371)|null|
+|**2026-06-22**|**Flow6D: Discrete-to-Continuous Flow Matching for Efficient and Accurate Category-Level 6D Pose Estimation**|Unconfirmed|[2606.23293](http://arxiv.org/abs/2606.23293)|null|
 |**2026-06-22**|**Bridging Semantics and Kinematics: A Modular Framework for Zero-Shot Robotic Manipulation**|Unconfirmed|[2606.23157](http://arxiv.org/abs/2606.23157)|null|
 |**2026-06-22**|**Foresight: Failure Detection for Long-Horizon Robotic Manipulation with Action-Conditioned World Model Latents**|Unconfirmed|[2606.23085](http://arxiv.org/abs/2606.23085)|null|
 |**2026-06-22**|**AdaReP:Adaptive Re-Planning under Model Mismatch for Neural World-Model Predictive Control**|Unconfirmed|[2606.23079](http://arxiv.org/abs/2606.23079)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-17**|**HT-Bench: Benchmarking and Learning Dexterous Full-Hand Tactile Representations with Egocentric Vision**|Unconfirmed|[2606.19161](http://arxiv.org/abs/2606.19161)|null|
 |**2026-06-18**|**Mem-World: Memory-Augmented Action-Conditioned World Models for Persistent Robot Manipulation**|Unconfirmed|[2606.18960](http://arxiv.org/abs/2606.18960)|null|
 |**2026-06-17**|**TactSpace: Learning a Physics-enriched Shared Latent Space for Tactile Sim-to-Real Transfer**|Unconfirmed|[2606.18959](http://arxiv.org/abs/2606.18959)|null|
-|**2026-06-17**|**Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement**|Unconfirmed|[2606.18953](http://arxiv.org/abs/2606.18953)|null|
-|**2026-06-17**|**SC3-Eval: Evaluating Robot Foundation Models via Self-Consistent Video Generation**|Unconfirmed|[2606.18610](http://arxiv.org/abs/2606.18610)|null|
-|**2026-06-17**|**Benchmarking Action Spaces in Reinforcement Learning for Vision-based Robotic Manipulation**|Unconfirmed|[2606.18594](http://arxiv.org/abs/2606.18594)|null|
-|**2026-06-17**|**MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction**|Unconfirmed|[2606.18558](http://arxiv.org/abs/2606.18558)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 37 / 90 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 37 / 90 页 · 显示 1801–1850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-36.html" rel="prev">上一页</a>

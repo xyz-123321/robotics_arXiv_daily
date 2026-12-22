@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 3 / 90 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 3 / 90 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -33,6 +33,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-12**|**Future-Action-Aware Grasp Intent Reasoning for Multi-Step Service Robot Manipulation**|Unconfirmed|[2612.19756](https://arxiv.org/abs/2612.19756)|null|
+|**2026-12-11**|**Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics**|Unconfirmed|[2612.19325](https://arxiv.org/abs/2612.19325)|null|
+|**2026-12-10**|**Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models**|University of South Florida <small>[Source](https://arxiv.org/html/2612.19197)</small>|[2612.19197](https://arxiv.org/abs/2612.19197)|null|
+|**2026-12-11**|**Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation**|ByteDance Seed<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.19032)</small>|[2612.19032](https://arxiv.org/abs/2612.19032)|**[link](https://visual-thought-action-model.github.io/)**|
 |**2026-12-11**|**SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning**|University of Toronto <small>[Source](https://arxiv.org/html/2612.18798)</small>|[2612.18798](https://arxiv.org/abs/2612.18798)|null|
 |**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Unconfirmed|[2612.18550](https://arxiv.org/abs/2612.18550)|null|
 |**2026-12-11**|**WorldMemory: Unifying Recall and Prediction in World Action Models**|Anonymous Institution <small>[Source](https://arxiv.org/html/2612.18403)</small>|[2612.18403](https://arxiv.org/abs/2612.18403)|null|
@@ -79,14 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**Agentic Progress Estimation for Robotic Tasks**|KAIST<br>Ajou University <small>[Source](https://arxiv.org/html/2612.13848)</small>|[2612.13848](https://arxiv.org/abs/2612.13848)|null|
 |**2026-12-08**|**Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations**|Unconfirmed|[2612.13810](https://arxiv.org/abs/2612.13810)|null|
 |**2026-12-04**|**Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.13773)</small>|[2612.13773](https://arxiv.org/abs/2612.13773)|null|
-|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|University of Turku <small>[Source](https://arxiv.org/html/2612.13613)</small>|[2612.13613](https://arxiv.org/abs/2612.13613)|**[link](https://github.com/DufreWu/VLA_HIL)**|
-|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
-|**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Unconfirmed|[2612.13492](https://arxiv.org/abs/2612.13492)|**[link](https://github.com/ssj9596/MobileMambaV2)**|
-|**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 3 / 90 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 3 / 90 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 5 / 22 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 5 / 22 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-29**|**ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video**|Unconfirmed|[2611.39194](https://arxiv.org/abs/2611.39194)|**[link](https://atlas-humanoid.github.io)**|
+|**2026-11-28**|**InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving**|Unconfirmed|[2611.38824](https://arxiv.org/abs/2611.38824)|null|
+|**2026-11-28**|**ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment**|Unconfirmed|[2611.38651](https://arxiv.org/abs/2611.38651)|null|
 |**2026-11-28**|**FMP: Flow-Matching Motion Prior for Humanoid Control**|Unconfirmed|[2611.38630](https://arxiv.org/abs/2611.38630)|null|
 |**2026-11-28**|**GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding**|Unconfirmed|[2611.38624](https://arxiv.org/abs/2611.38624)|null|
 |**2026-11-28**|**Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids**|Unconfirmed|[2611.38538](https://arxiv.org/abs/2611.38538)|**[link](https://juunghyeon.github.io/hold-before-you-step/)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-20**|**S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals**|The Hong Kong University of Science and Technology (Guangzhou)<br>AGIBOT <small>[Source](https://arxiv.org/html/2611.27552)</small>|[2611.27552](https://arxiv.org/abs/2611.27552)|null|
 |**2026-11-20**|**NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation**|Singapore Management University<br>Renmin University of China <small>[Source](https://arxiv.org/html/2611.27499)</small>|[2611.27499](https://arxiv.org/abs/2611.27499)|null|
 |**2026-11-20**|**AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control**|Unconfirmed|[2611.27397](https://arxiv.org/abs/2611.27397)|null|
-|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.27338)</small>|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
-|**2026-11-20**|**HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots**|Xiamen University<br>Chery NEXTAI Research Institute <small>[Source](https://arxiv.org/html/2611.27181)</small>|[2611.27181](https://arxiv.org/abs/2611.27181)|null|
-|**2026-11-20**|**BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight**|Unconfirmed|[2611.27047](https://arxiv.org/abs/2611.27047)|null|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 5 / 22 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 5 / 22 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

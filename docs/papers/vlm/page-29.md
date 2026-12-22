@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|Unconfirmed|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
+|**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|Unconfirmed|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
+|**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|Unconfirmed|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
 |**2026-08-26**|**GGSS: Geodesic-Gated Spherical Steering for Inference-Time Debiasing of Generative Vision-Language Models**|Unconfirmed|[2608.25375](http://arxiv.org/abs/2608.25375)|**[link](https://github.com/dukesun99/GGSS)**|
 |**2026-08-26**|**Where to Look Matters: On-Policy Self-Distillation for Long-Video Understanding**|Unconfirmed|[2608.25356](http://arxiv.org/abs/2608.25356)|null|
 |**2026-08-26**|**Beyond Pairwise Feedback: Listwise Vision-Language Supervision for Preference-Based Reward Learning**|Unconfirmed|[2608.25350](http://arxiv.org/abs/2608.25350)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-24**|**SAVER: Selective Auditing of Verbal Evidence for Error Recovery in VLM Change Reasoning**|Unconfirmed|[2608.22857](http://arxiv.org/abs/2608.22857)|null|
 |**2026-08-21**|**VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences**|Unconfirmed|[2608.21357](http://arxiv.org/abs/2608.21357)|null|
 |**2026-08-21**|**ViTacPhys: Physical Property-Aware Grasping from Human Visual-Tactile Demonstrations**|Unconfirmed|[2608.21355](http://arxiv.org/abs/2608.21355)|**[link](https://vitacphys.github.io/ViTacPhys/)**|
-|**2026-08-21**|**Re $^3$ Cap: Retrieval-Guided Refinement for Image Captioning Enhancement via Reinforcement Learning**|Unconfirmed|[2608.21305](http://arxiv.org/abs/2608.21305)|null|
-|**2026-08-21**|**Just Noticeable Difference Modeling for Token Compression in Vision-Language-Action Models**|Unconfirmed|[2608.21247](http://arxiv.org/abs/2608.21247)|null|
-|**2026-08-21**|**A VLM Answer Is Not an Anomaly Score: Rank Compression in Training-Free Video Anomaly Detection**|Unconfirmed|[2608.21244](http://arxiv.org/abs/2608.21244)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>

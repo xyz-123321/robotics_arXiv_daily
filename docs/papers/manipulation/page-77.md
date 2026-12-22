@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 77 / 90 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 77 / 90 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-10**|**Multimodal Spiking Neural Network for Space Robotic Manipulation**|Unconfirmed|[2508.07287](http://arxiv.org/abs/2508.07287)|null|
+|**2025-08-09**|**DexFruit: Dexterous Manipulation and Gaussian Splatting Inspection of Fruit**|Unconfirmed|[2508.07118](http://arxiv.org/abs/2508.07118)|null|
+|**2025-08-09**|**Manipulator for people with limited abilities**|Unconfirmed|[2508.06969](http://arxiv.org/abs/2508.06969)|null|
+|**2025-08-09**|**Learning a Vision-Based Footstep Planner for Hierarchical Walking Control**|Unconfirmed|[2508.06779](http://arxiv.org/abs/2508.06779)|null|
 |**2025-08-08**|**Towards Balanced Behavior Cloning from Imbalanced Datasets**|Unconfirmed|[2508.06319](http://arxiv.org/abs/2508.06319)|null|
 |**2025-08-08**|**Surrogate-Enhanced Modeling and Adaptive Modular Control of All-Electric Heavy-Duty Robotic Manipulators**|Unconfirmed|[2508.06313](http://arxiv.org/abs/2508.06313)|null|
 |**2025-08-08**|**ADPro: a Test-time Adaptive Diffusion Policy for Robot Manipulation via Manifold and Initial Noise Constraints**|Unconfirmed|[2508.06266](http://arxiv.org/abs/2508.06266)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-28**|**Fluidically Innervated Lattices Make Versatile and Durable Tactile Sensors**|Unconfirmed|[2507.21225](http://arxiv.org/abs/2507.21225)|null|
 |**2025-07-28**|**FMimic: Foundation Models are Fine-grained Action Learners from Human Videos**|Unconfirmed|[2507.20622](http://arxiv.org/abs/2507.20622)|null|
 |**2025-07-28**|**Learning Physical Interaction Skills from Human Demonstrations**|Unconfirmed|[2507.20445](http://arxiv.org/abs/2507.20445)|null|
-|**2025-07-23**|**ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents**|Unconfirmed|[2507.17462](http://arxiv.org/abs/2507.17462)|null|
-|**2025-07-23**|**Ctx2TrajGen: Traffic Context-Aware Microscale Vehicle Trajectories using Generative Adversarial Imitation Learning**|Unconfirmed|[2507.17418](http://arxiv.org/abs/2507.17418)|null|
-|**2025-07-23**|**Confounded Causal Imitation Learning with Instrumental Variables**|Unconfirmed|[2507.17309](http://arxiv.org/abs/2507.17309)|null|
-|**2025-07-23**|**Prolonging Tool Life: Learning Skillful Use of General-purpose Tools through Lifespan-guided Reinforcement Learning**|Unconfirmed|[2507.17275](http://arxiv.org/abs/2507.17275)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 77 / 90 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 77 / 90 页 · 显示 3801–3850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-76.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 8 / 133 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 8 / 133 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Huazhong University of Science and Technology<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2611.29339)</small>|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
+|**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Tsinghua University<br>Tencent Hunyuan <small>[Source](https://arxiv.org/html/2611.29338)</small>|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
+|**2026-11-22**|**SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence**|Unconfirmed|[2611.29168](https://arxiv.org/abs/2611.29168)|null|
 |**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.29112)</small>|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
 |**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|Purdue University <small>[Source](https://arxiv.org/html/2611.28917)</small>|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
 |**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.28775)</small>|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|University of the Chinese Academy of Sciences<br>Institute of Information Engineering <small>[Source](https://arxiv.org/html/2611.25469)</small>|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
 |**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Beihang University <small>[Source](https://arxiv.org/html/2611.25461)</small>|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
 |**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|Unconfirmed|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
-|**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
-|**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Beijing Institute of Technology<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.25436)</small>|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
-|**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 8 / 133 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 8 / 133 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 73 / 133 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 73 / 133 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-18**|**Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing**|Unconfirmed|[2602.16455](http://arxiv.org/abs/2602.16455)|null|
+|**2026-02-18**|**Designing Production-Scale OCR for India: Multilingual and Domain-Specific Systems**|Unconfirmed|[2602.16430](http://arxiv.org/abs/2602.16430)|null|
+|**2026-02-18**|**Peeking Ahead of the Field Study: Exploring VLM Personas as Support Tools for Embodied Studies in HCI**|Unconfirmed|[2602.16157](http://arxiv.org/abs/2602.16157)|null|
 |**2026-02-18**|**Evaluating Demographic Misrepresentation in Image-to-Image Portrait Editing**|Unconfirmed|[2602.16149](http://arxiv.org/abs/2602.16149)|null|
 |**2026-02-18**|**IRIS: Intent Resolution via Inference-time Saccades for Open-Ended VQA in Large Vision-Language Models**|Unconfirmed|[2602.16138](http://arxiv.org/abs/2602.16138)|null|
 |**2026-02-18**|**OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis**|Unconfirmed|[2602.16110](http://arxiv.org/abs/2602.16110)|**[link](https://github.com/ZJU4HealthCare/OmniCT)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-13**|**Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control**|Unconfirmed|[2602.13193](http://arxiv.org/abs/2602.13193)|null|
 |**2026-02-13**|**Implicit-Scale 3D Reconstruction for Multi-Food Volume Estimation from Monocular Images**|Unconfirmed|[2602.13041](http://arxiv.org/abs/2602.13041)|**[link](https://www.kaggle.com/competitions/3d-reconstruction-from-monocular-multi-food-images/data)**|
 |**2026-02-13**|**Training-Free Acceleration for Document Parsing Vision-Language Model with Hierarchical Speculative Decoding**|Unconfirmed|[2602.12957](http://arxiv.org/abs/2602.12957)|**[link](https://github.com/whlscut/HSD)**|
-|**2026-02-13**|**HoRAMA: Holistic Reconstruction with Automated Material Assignment for Ray Tracing using NYURay**|Unconfirmed|[2602.12942](http://arxiv.org/abs/2602.12942)|null|
-|**2026-02-13**|**RoadscapesQA: A Multitask, Multimodal Dataset for Visual Question Answering on Indian Roads**|Unconfirmed|[2602.12877](http://arxiv.org/abs/2602.12877)|null|
-|**2026-02-13**|**Thinking Like a Radiologist: A Dataset for Anatomy-Guided Interleaved Vision Language Reasoning in Chest X-ray Interpretation**|Unconfirmed|[2602.12843](http://arxiv.org/abs/2602.12843)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 73 / 133 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 73 / 133 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 68 / 133 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 68 / 133 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-10**|**Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation**|Unconfirmed|[2603.10210](http://arxiv.org/abs/2603.10210)|null|
+|**2026-03-10**|**BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion**|Unconfirmed|[2603.09961](http://arxiv.org/abs/2603.09961)|**[link](https://xin-yu-gao.github.io/beacon)**|
+|**2026-03-10**|**MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems**|Unconfirmed|[2603.09909](http://arxiv.org/abs/2603.09909)|**[link](https://github.com/NUS-Project/MedMASLab/)**|
 |**2026-03-10**|**Stepping VLMs onto the Court: Benchmarking Spatial Intelligence in Sports**|Unconfirmed|[2603.09896](http://arxiv.org/abs/2603.09896)|null|
 |**2026-03-10**|**VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models**|Unconfirmed|[2603.09826](http://arxiv.org/abs/2603.09826)|**[link](https://github.com/MCG-NKU/nku-3d-vision}{repository)**|
 |**2026-03-11**|**Ego: Embedding-Guided Personalization of Vision-Language Models**|Unconfirmed|[2603.09771](http://arxiv.org/abs/2603.09771)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-07**|**Deep Expert Injection for Anchoring Retinal VLMs with Domain-Specific Knowledge**|Unconfirmed|[2603.07131](http://arxiv.org/abs/2603.07131)|null|
 |**2026-03-07**|**Vision Language Models Cannot Reason About Physical Transformation**|Unconfirmed|[2603.07109](http://arxiv.org/abs/2603.07109)|null|
 |**2026-03-07**|**VLN-Cache: Enabling Token Caching for VLN Models with Visual/Semantic Dynamics Awareness**|Unconfirmed|[2603.07080](http://arxiv.org/abs/2603.07080)|null|
-|**2026-03-07**|**Physics-Guided VLM Priors for All-Cloud Removal**|Unconfirmed|[2603.07074](http://arxiv.org/abs/2603.07074)|null|
-|**2026-03-07**|**VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding**|Unconfirmed|[2603.07071](http://arxiv.org/abs/2603.07071)|null|
-|**2026-03-07**|**Looking Back and Forth: Cross-Image Attention Calibration and Attentive Preference Learning for Multi-Image Hallucination Mitigation**|Unconfirmed|[2603.07048](http://arxiv.org/abs/2603.07048)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 68 / 133 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 68 / 133 页 · 显示 3351–3400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-67.html" rel="prev">上一页</a>

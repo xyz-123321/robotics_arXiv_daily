@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 108 / 133 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 108 / 133 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-04**|**Expedition & Expansion: Leveraging Semantic Representations for Goal-Directed Exploration in Continuous Cellular Automata**|Unconfirmed|[2509.03863](http://arxiv.org/abs/2509.03863)|null|
+|**2025-09-04**|**Measuring How (Not Just Whether) VLMs Build Common Ground**|Unconfirmed|[2509.03805](http://arxiv.org/abs/2509.03805)|null|
+|**2025-09-04**|**Causality-guided Prompt Learning for Vision-language Models via Visual Granulation**|Unconfirmed|[2509.03803](http://arxiv.org/abs/2509.03803)|null|
 |**2025-09-04**|**MedVista3D: Vision-Language Modeling for Reducing Diagnostic Errors in 3D CT Disease Detection, Understanding and Reporting**|Unconfirmed|[2509.03800](http://arxiv.org/abs/2509.03800)|null|
 |**2025-09-03**|**Singular Value Few-shot Adaptation of Vision-Language Models**|Unconfirmed|[2509.03740](http://arxiv.org/abs/2509.03740)|**[link](https://github.com/HealthX-Lab/CLIP-SVD)**|
 |**2025-09-03**|**E-ARMOR: Edge case Assessment and Review of Multilingual Optical Character Recognition**|Unconfirmed|[2509.03615](http://arxiv.org/abs/2509.03615)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-27**|**Self-Rewarding Vision-Language Model via Reasoning Decomposition**|Unconfirmed|[2508.19652](http://arxiv.org/abs/2508.19652)|null|
 |**2025-08-27**|**FakeSV-VLM: Taming VLM for Detecting Fake Short-Video News via Progressive Mixture-Of-Experts Adapter**|Unconfirmed|[2508.19639](http://arxiv.org/abs/2508.19639)|null|
 |**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|Unconfirmed|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
-|**2025-08-26**|**Fine-Tuning Vision-Language Models for Neutrino Event Analysis in High-Energy Physics Experiments**|Unconfirmed|[2508.19376](http://arxiv.org/abs/2508.19376)|null|
-|**2025-08-26**|**AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays**|Unconfirmed|[2508.19322](http://arxiv.org/abs/2508.19322)|**[link](https://github.com/XLIAaron/uncertainty-aware-cxr-agent)**|
-|**2025-10-01**|**Object Detection with Multimodal Large Vision-Language Models: An In-depth Review**|Unconfirmed|[2508.19294](http://arxiv.org/abs/2508.19294)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 108 / 133 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 108 / 133 页 · 显示 5351–5400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-107.html" rel="prev">上一页</a>

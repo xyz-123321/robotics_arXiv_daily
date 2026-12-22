@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 35 / 56 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 35 / 56 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-09**|**LIBERO-Occ: Evaluating and Improving Vision-Language-Action Models under Scene-Induced Occlusion via Viewpoint Imagination**|Unconfirmed|[2606.10862](http://arxiv.org/abs/2606.10862)|**[link](https://github.com/litsh/Libero-Occ}{https://github.com/litsh/Libero-Occ)**|
+|**2026-06-09**|**VeriSpace: Spatially Grounded Action Verification for Vision-Language-Action Models**|Unconfirmed|[2606.10568](http://arxiv.org/abs/2606.10568)|null|
 |**2026-06-09**|**Uncovering Vulnerability of Vision-Language-Action Models under Joint-Level Physical Faults**|Unconfirmed|[2606.10501](http://arxiv.org/abs/2606.10501)|null|
 |**2026-06-09**|**Act on What You See: Unlocking Safe Social Navigation in Vision-Language-Action Models**|Unconfirmed|[2606.10495](http://arxiv.org/abs/2606.10495)|null|
 |**2026-06-09**|**A Practical Recipe Towards Improving Sim-and-Real Correlation for VLA Evaluation**|Unconfirmed|[2606.10366](http://arxiv.org/abs/2606.10366)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-03**|**HapTile: A Haptic-Informed Vision-Tactile-Language-Action Dataset for Contact-Rich Imitation Learning**|Unconfirmed|[2606.04825](http://arxiv.org/abs/2606.04825)|null|
 |**2026-06-04**|**VISTA: Vision-Grounded and Physics-Validated Adaptation of UMI data for VLA Training**|Unconfirmed|[2606.04708](http://arxiv.org/abs/2606.04708)|null|
 |**2026-06-03**|**3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training**|Unconfirmed|[2606.04436](http://arxiv.org/abs/2606.04436)|null|
-|**2026-06-02**|**Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation**|Unconfirmed|[2606.04046](http://arxiv.org/abs/2606.04046)|null|
-|**2026-06-03**|**Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation**|Unconfirmed|[2606.03784](http://arxiv.org/abs/2606.03784)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 35 / 56 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 35 / 56 页 · 显示 1701–1750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-34.html" rel="prev">上一页</a>

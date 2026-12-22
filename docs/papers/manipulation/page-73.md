@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 73 / 90 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 73 / 90 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-18**|**RynnVLA-001: Using Human Demonstrations to Improve Robot Manipulation**|Unconfirmed|[2509.15212](http://arxiv.org/abs/2509.15212)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-001)**|
+|**2025-09-18**|**Self-Improving Embodied Foundation Models**|Unconfirmed|[2509.15155](http://arxiv.org/abs/2509.15155)|null|
+|**2025-09-18**|**A Nonlinear Scaling-based Design of Control Lyapunov-barrier Function for Relative Degree 2 Case and its Application to Safe Feedback Linearization**|Unconfirmed|[2509.15071](http://arxiv.org/abs/2509.15071)|null|
+|**2025-09-18**|**Reinforcement Learning Agent for a 2D Shooter Game**|Unconfirmed|[2509.15042](http://arxiv.org/abs/2509.15042)|null|
 |**2025-09-19**|**Affordance-Based Disambiguation of Surgical Instructions for Collaborative Robot-Assisted Surgery**|Unconfirmed|[2509.14967](http://arxiv.org/abs/2509.14967)|null|
 |**2025-09-18**|**Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale**|Unconfirmed|[2509.14932](http://arxiv.org/abs/2509.14932)|null|
 |**2025-09-18**|**exUMI: Extensible Robot Teaching System with Action-aware Task-agnostic Tactile Representation**|Unconfirmed|[2509.14688](http://arxiv.org/abs/2509.14688)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-11**|**SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning**|Unconfirmed|[2509.09674](http://arxiv.org/abs/2509.09674)|**[link](https://github.com/PRIME-RL/SimpleVLA-RL)**|
 |**2025-09-11**|**Dexplore: Scalable Neural Control for Dexterous Manipulation from Reference-Scoped Exploration**|Unconfirmed|[2509.09671](http://arxiv.org/abs/2509.09671)|null|
 |**2025-09-11**|**A Neuromorphic Incipient Slip Detection System using Papillae Morphology**|Unconfirmed|[2509.09546](http://arxiv.org/abs/2509.09546)|null|
-|**2025-09-11**|**KoopMotion: Learning Almost Divergence Free Koopman Flow Fields for Motion Planning**|Unconfirmed|[2509.09074](http://arxiv.org/abs/2509.09074)|null|
-|**2025-09-11**|**Joint Model-based Model-free Diffusion for Planning with Constraints**|Unconfirmed|[2509.08775](http://arxiv.org/abs/2509.08775)|null|
-|**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
-|**2025-09-10**|**PegasusFlow: Parallel Rolling-Denoising Score Sampling for Robot Diffusion Planner Flow Matching**|Unconfirmed|[2509.08435](http://arxiv.org/abs/2509.08435)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 73 / 90 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 73 / 90 页 · 显示 3601–3650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-72.html" rel="prev">上一页</a>

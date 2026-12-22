@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 104 / 133 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 104 / 133 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-24**|**InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On**|Unconfirmed|[2509.20524](http://arxiv.org/abs/2509.20524)|null|
+|**2025-09-24**|**A co-evolving agentic AI system for medical imaging analysis**|Unconfirmed|[2509.20279](http://arxiv.org/abs/2509.20279)|null|
+|**2025-09-24**|**EchoBench: Benchmarking Sycophancy in Medical Large Vision-Language Models**|Unconfirmed|[2509.20146](http://arxiv.org/abs/2509.20146)|null|
 |**2025-09-24**|**A Simple Data Augmentation Strategy for Text-in-Image Scientific VQA**|Unconfirmed|[2509.20119](http://arxiv.org/abs/2509.20119)|null|
 |**2025-09-24**|**Queryable 3D Scene Representation: A Multi-Modal Framework for Semantic Reasoning and Robotic Task Planning**|Unconfirmed|[2509.20077](http://arxiv.org/abs/2509.20077)|null|
 |**2025-09-24**|**Generalist Robot Manipulation beyond Action Labeled Data**|Unconfirmed|[2509.19958](http://arxiv.org/abs/2509.19958)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-22**|**OpenGVL - Benchmarking Visual Temporal Progress for Data Curation**|Unconfirmed|[2509.17321](http://arxiv.org/abs/2509.17321)|null|
 |**2025-09-21**|**FlagEval Findings Report: A Preliminary Evaluation of Large Reasoning Models on Automatically Verifiable Textual and Visual Questions**|Unconfirmed|[2509.17177](http://arxiv.org/abs/2509.17177)|**[link](https://flageval-baai.github.io/LRM-Eval/)**|
 |**2025-09-21**|**MoCLIP-Lite: Efficient Video Recognition by Fusing CLIP with Motion Vectors**|Unconfirmed|[2509.17084](http://arxiv.org/abs/2509.17084)|**[link](https://github.com/microa/MoCLIP-Lite)**|
-|**2025-09-21**|**CardiacCLIP: Video-based CLIP Adaptation for LVEF Prediction in a Few-shot Manner**|Unconfirmed|[2509.17065](http://arxiv.org/abs/2509.17065)|**[link](https://github.com/xmed-lab/CardiacCLIP)**|
-|**2025-09-21**|**AgriDoctor: A Multimodal Intelligent Assistant for Agriculture**|Unconfirmed|[2509.17044](http://arxiv.org/abs/2509.17044)|null|
-|**2025-09-21**|**When Color-Space Decoupling Meets Diffusion for Adverse-Weather Image Restoration**|Unconfirmed|[2509.17024](http://arxiv.org/abs/2509.17024)|**[link](https://github.com/fiwy0527/LCDiff)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 104 / 133 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 104 / 133 页 · 显示 5151–5200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-103.html" rel="prev">上一页</a>

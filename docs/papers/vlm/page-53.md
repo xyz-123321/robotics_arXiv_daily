@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 53 / 133 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 53 / 133 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-29**|**Beyond Shortcuts: Mitigating Visual Illusions in Frozen VLMs via Qualitative Reasoning**|Unconfirmed|[2604.26250](http://arxiv.org/abs/2604.26250)|null|
+|**2026-04-28**|**Beyond Screenshots: Evaluating VLMs' Understanding of UI Animations**|Unconfirmed|[2604.26148](http://arxiv.org/abs/2604.26148)|null|
+|**2026-04-28**|**QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding**|Unconfirmed|[2604.25884](http://arxiv.org/abs/2604.25884)|null|
 |**2026-04-28**|**Instruction-Evidence Contrastive Dual-Stream Decoding for Grounded Vision-Language Reasoning**|Unconfirmed|[2604.25809](http://arxiv.org/abs/2604.25809)|null|
 |**2026-04-28**|**Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.25642](http://arxiv.org/abs/2604.25642)|**[link](https://github.com/huaiyi66/PTI)**|
 |**2026-04-28**|**SnapGuard: Lightweight Prompt Injection Detection for Screenshot-Based Web Agents**|Unconfirmed|[2604.25562](http://arxiv.org/abs/2604.25562)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-23**|**Prototype-Based Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2604.21360](http://arxiv.org/abs/2604.21360)|null|
 |**2026-04-23**|**Symbolic Grounding Reveals Representational Bottlenecks in Abstract Visual Reasoning**|Unconfirmed|[2604.21346](http://arxiv.org/abs/2604.21346)|null|
 |**2026-04-23**|**Reasoning About Traversability: Language-Guided Off-Road 3D Trajectory Planning**|Unconfirmed|[2604.21249](http://arxiv.org/abs/2604.21249)|null|
-|**2026-04-23**|**Reinforcing 3D Understanding in Point-VLMs via Geometric Reward Credit Assignment**|Unconfirmed|[2604.21160](http://arxiv.org/abs/2604.21160)|null|
-|**2026-04-22**|**Beyond Pixels: Introspective and Interactive Grounding for Visualization Agents**|Unconfirmed|[2604.21134](http://arxiv.org/abs/2604.21134)|null|
-|**2026-04-22**|**Weighting What Matters: Boosting Sample Efficiency in Medical Report Generation via Token Reweighting**|Unconfirmed|[2604.21082](http://arxiv.org/abs/2604.21082)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 53 / 133 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 53 / 133 页 · 显示 2601–2650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-52.html" rel="prev">上一页</a>

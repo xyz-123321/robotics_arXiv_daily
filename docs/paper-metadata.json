@@ -91891,5 +91891,322 @@
         "Dexterous"
       ]
     }
+  },
+  "2612.31800": {
+    "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+    "abstract": "A robotic agent that continually learns new tasks from pixel-based inputs must maintain the plasticity of deep neural networks that process high-dimensional observations. We show that existing methods based on regularizing neural network parameters to mitigate loss of plasticity remain insufficient in continual visual-control settings. We show that changing the optimizer from AdamW to Skewon (Solonko et al., 2026) mitigates the loss of plasticity. The Skewon optimizer constrains the parameter matrices of the deep neural network to the Stiefel manifold, meaning their columns are orthonormal. Prior work in continual reinforcement learning encourages this property through regularization, whereas Skewon enforces it as a hard constraint. We demonstrate continual learning from images for up to 100 million frames on locomotion tasks using the proximal policy optimization algorithm and Skewon. We further demonstrate its efficacy in simulated manipulation tasks. We introduce a new optimizer, Gram-Skewon, which preserves pretrained weight Gram matrices. We apply Gram-Skewon to continual behavior cloning for real-world manipulation tasks using the SO-101 robotic arm and demonstrate that it outperforms AdamW. Gram-Skewon achieves a 62% success rate versus 37% for AdamW in the real-world task chain.",
+    "authors": [
+      "Saket Tiwari",
+      "Yao Qin"
+    ],
+    "published": "2026-12-19T00:49:32+00:00",
+    "updated": "2026-12-19T00:49:32+00:00",
+    "categories": [
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2612.31800",
+    "code_url": null,
+    "topics": [
+      "Agentic Robotics",
+      "Robot RL",
+      "Manipulation"
+    ],
+    "matched_terms": {
+      "Agentic Robotics": [
+        "robotic agent"
+      ],
+      "Robot RL": [
+        "reinforcement learning"
+      ],
+      "Manipulation": [
+        "Robot Learning"
+      ]
+    }
+  },
+  "2612.31692": {
+    "title": "FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes",
+    "abstract": "AI foundation models have significantly improved spatial reasoning over qualitative and quantitative relationships among physical objects, but many applications in robotics and sensing require reasoning about continuous spatial processes, such as temperature, gas, and radio propagation. These processes vary across space, are only partially observed through sparse measurements, and are shaped by physical structure and objects. To address this problem, we propose FLaME, which constructs a hierarchical spatial memory by combining scene context with spatial beliefs. By coupling this memory with large language models (LLMs), FLaME guides embodied decision-making and answers queries about partially observed spatial processes. To reason beyond current observations, FLaME couples this memory with a counterfactual model that predicts how the field changes under structured interventions. We also introduce FLaME-Sim, a simulator that generates diverse scenarios with ground-truth spatial fields and environment-specific Q&A pairs, and provides an embodied robotic interface for active sensing and perception measurements, reconstructing scene and spatial fields. We evaluate FLaME in both simulated and real-world experiments on static indoor WiFi fields across seven reasoning categories. In simulation, FLaME improves the overall reasoning score by 19.9 percentage points over the strongest baseline, demonstrating that grounding language in spatial memory enables embodied agents to sense, reason, and predict the effects of interventions on spatial processes.",
+    "authors": [
+      "Sai Krishna Ghanta",
+      "Ramvyas Parasuraman"
+    ],
+    "published": "2026-12-18T21:47:09+00:00",
+    "updated": "2026-12-18T21:47:09+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG",
+      "cs.NI"
+    ],
+    "url": "https://arxiv.org/abs/2612.31692",
+    "code_url": null,
+    "topics": [
+      "Agentic Robotics",
+      "VLM"
+    ],
+    "matched_terms": {
+      "Agentic Robotics": [
+        "embodied agent"
+      ],
+      "VLM": [
+        "spatial reasoning"
+      ]
+    }
+  },
+  "2612.31680": {
+    "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+    "abstract": "Vision-Language-Action (VLA) models aim to guide autonomous robots directly from RGB observations and natural-language instructions without requiring prebuilt maps. NVIDIA recently introduced Alpamayo 2 Edge for Robotics and reported strong results on indoor route-following and object-goal navigation benchmarks. However, independent closed-loop evaluations comparing foundation VLA navigation against conventional modular stacks in realistic robotic setups remain limited. To this end, this paper presents an empirical comparison of zero-shot Alpamayo, Alpamayo wrapped with a reactive LiDAR safety shield (Alpamayo + shield), and a modular ROS 2 Nav2 baseline across two legged robots (the Unitree G1 humanoid and the Unitree Go2 quadruped), two simulators (MuJoCo and NVIDIA IsaacSim), two reconstructed buildings, six routes, and five unmapped obstacle scenarios across 540 closed-loop simulations, including 360 default-camera runs and 180 G1 camera-configuration runs. Under default cameras and a 0.60m collision-free criterion, Nav2 achieved 76.7% success with zero falls, whereas Alpamayo reached 6.7% and collided in 70.8% of runs. Adding Nav2's reactive LiDAR shield worsened results, dropping success to 4.2% while increasing collisions and falls. Matching the G1 camera to Alpamayo's benchmark setup raised success from 8.3% to 43.3%, still below Nav2 (70.0%), and relaxing the arrival radius up to 5.0m showed the same conclusions. These results favor modular navigation for the mapped indoor routes evaluated and demonstrate how aggregate success rates can conceal regressions, physical collisions, and sensitivity to deployment configurations.",
+    "authors": [
+      "Pablo Valle",
+      "Paola Roggero",
+      "Julio Sebastian Zevallos",
+      "Miren Illarramendi",
+      "Shaukat Ali",
+      "Aitor Arrieta"
+    ],
+    "published": "2026-12-18T21:37:46+00:00",
+    "updated": "2026-12-18T21:37:46+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.SE"
+    ],
+    "url": "https://arxiv.org/abs/2612.31680",
+    "code_url": null,
+    "topics": [
+      "VLA",
+      "Humanoid"
+    ],
+    "matched_terms": {
+      "VLA": [
+        "Vision Language Action",
+        "Vision-Language-Action",
+        "VLA"
+      ],
+      "Humanoid": [
+        "Humanoid"
+      ]
+    }
+  },
+  "2612.31577": {
+    "title": "Scaling Embodiments for Robot Manipulation",
+    "abstract": "Robot foundation models underpin the vision of controlling any robot to perform any task, but existing robot datasets cover only a sparse set of embodiments, fundamentally limiting the breadth of cross-embodiment transfer. We introduce a training recipe that enables a single policy to control robots that differ in sensing, kinematics, dynamics, actuation, and control interfaces, seen or unseen during training. The core idea is to leverage simulation to generate demonstrations from many embodiment variations at scale, and to encode each embodiment as a token that conditions the policy, so that it learns control signals as an explicit function of the embodiment. Trained on public robot datasets and 1.4 million demonstrations across 86,000 generated embodiments from simulation, our policy, CORES, transfers zero-shot to embodiments absent from its training data, including two TidyBots with xArm and Kinova arms, respectively, and a static YAM. These results establish large-scale embodiment variation and explicit embodiment conditioning as a feasible route to generalist policies that broadly transfer across robot embodiments.",
+    "authors": [
+      "Bo Ai",
+      "Shresth Grover",
+      "Darin Djapri",
+      "Etienne Casanova",
+      "Marcel Torne",
+      "Yixuan Huang",
+      "Jiankai Sun",
+      "Tom Silver",
+      "Anirudha Majumdar",
+      "Dhruv Shah",
+      "Chelsea Finn"
+    ],
+    "published": "2026-12-18T20:00:25+00:00",
+    "updated": "2026-12-18T20:00:25+00:00",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2612.31577",
+    "code_url": null,
+    "topics": [
+      "VLA",
+      "Manipulation"
+    ],
+    "matched_terms": {
+      "VLA": [
+        "robot foundation model"
+      ],
+      "Manipulation": [
+        "Robot Manipulation"
+      ]
+    }
+  },
+  "2612.31641": {
+    "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
+    "abstract": "Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales, with a high-level policy periodically specifying goals and a low-level controller realizing them through primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework that combines reinforcement learning for strategic decision making with world model-based planning for closed-loop control. VALP learns a compact, value-aware latent space that preserves task-relevant information, in which a high-level policy specifies temporally extended abstract goals, while a model-predictive planner directly synthesizes primitive actions by planning through a learned latent world model toward these objectives. By coupling value-based representation learning and model-based planning, VALP separates learning task-relevant objectives for long-horizon decision making from their realization through short-horizon control. VALP significantly outperforms state-of-the-art HRL methods on long-horizon control tasks. Our findings highlight the importance of a task-relevant communication interface for hierarchical control and demonstrate how reinforcement learning for long-horizon decision making can be effectively combined with world model-based control for goal realization.",
+    "authors": [
+      "M. Okan Araz",
+      "Haldun Balim",
+      "Na Li"
+    ],
+    "published": "2026-12-18T20:57:01+00:00",
+    "updated": "2026-12-18T20:57:01+00:00",
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "url": "https://arxiv.org/abs/2612.31641",
+    "code_url": null,
+    "topics": [
+      "Robot RL"
+    ],
+    "matched_terms": {
+      "Robot RL": [
+        "reinforcement learning"
+      ]
+    }
+  },
+  "2612.31531": {
+    "title": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
+    "abstract": "Goal-conditioned reinforcement learning commonly uses hindsight relabeling to connect state-action pairs in a replay buffer with goals reached later in the same trajectory. By mixing experience from different commanded goals, this implicitly samples from a distribution over goals that is rarely made explicit. We formalize it as the posterior-averaged goal occupancy measure and introduce Kerl, an actor-critic method grounded in its kernel mean embedding. Kerl approximates this embedding in finite dimensions by regressing the critic onto random Fourier features of the relabeled goals. These approximations converge uniformly to their true counterparts and preserve the ranking of actions with high probability. Being explicit, the Kerl embedding can be decoded into the goals the critic expects to follow a single state-action pair, showing that deeper networks encode goals farther ahead, along the structure of the environment. This longer-range foresight yields up to $100\\times$ gains over shallow Kerl and unlocks new behaviors in deeper Kerl agents. Kerl outperforms scaled baselines on 7 of the 10 hardest JaxGCRL tasks and, unlike all baselines, successfully navigates humanoid-hardest-maze, where it keeps scaling with compute. Code at https://github.com/Simple-Robotics/kerl",
+    "authors": [
+      "Franki Nguimatsia Tiofack",
+      "Theotime Le Hellard",
+      "Fabian Schramm",
+      "Justin Carpentier"
+    ],
+    "published": "2026-12-18T19:22:59+00:00",
+    "updated": "2026-12-18T19:22:59+00:00",
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2612.31531",
+    "code_url": "https://github.com/Simple-Robotics/kerl",
+    "topics": [
+      "Robot RL",
+      "Humanoid"
+    ],
+    "matched_terms": {
+      "Robot RL": [
+        "reinforcement learning"
+      ],
+      "Humanoid": [
+        "Humanoid"
+      ]
+    }
+  },
+  "2612.31402": {
+    "title": "AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies",
+    "abstract": "Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\\times512$ policy context and optionally predicts frozen spatial features at 0.2 and 0.4 seconds. On LIBERO-10, three training seeds and 100 paired episodes per method and seed compare no-world, direct prediction, residual prediction, and a parameter-matched action-head control. Their mean success rates are 83.7%, 87.7%, 85.7%, and 83.7%, respectively. A retained seed-0 validation summary reports lower feature error than persistence for both predictors; the direct arm's descriptive lead over no-world has a paired hierarchical-bootstrap interval of $[-7.0, +16.7]$ percentage points. Residual prediction is not consistently better than direct prediction or the capacity control. Thus, in this backbone and benchmark, better feature prediction does not establish better closed-loop decisions. The 0.88--0.90B-parameter implementation provides a compact adapter contract. Cross-family policy benefit and a matched runtime advantage over the local WAM1 slim reference remain unverified.",
+    "authors": [
+      "Yafei Zhang",
+      "Nan Wu"
+    ],
+    "published": "2026-12-19T03:19:51+00:00",
+    "updated": "2026-12-19T03:19:51+00:00",
+    "categories": [
+      "cs.RO"
+    ],
+    "url": "https://arxiv.org/abs/2612.31402",
+    "code_url": null,
+    "topics": [
+      "VLM"
+    ],
+    "matched_terms": {
+      "VLM": [
+        "VLM"
+      ]
+    }
+  },
+  "2612.31854": {
+    "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning",
+    "abstract": "Learning manipulation from a single visual demonstration requires relating the demonstrated actions to the robot and camera configuration in a new scene. Changes in viewpoint and gripper pose make this correspondence difficult to infer from RGB images alone. We present MXI-RoboICL, an embodied in-context learning framework with a frozen vision-language model. Within a 24-transition budget, it allocates 18 slots to sampled demonstration transitions and up to six slots to interactions from the current episode. The policy pairs each wrist image with its capture-time camera pose and robot state, and overlays the grasp center and inner finger-pad edges on wrist views. It also receives the 3D grasp center, the projected pixel coordinates, and the pad separation. Across 34 core RoboDojo tasks, the core static specification has a median length of 7,018 characters, 64.7--84.5% shorter than the four baseline medians. With GPT-6 Astra, MXI-RoboICL scores 75.93 on these 34 one-shot tasks (597 scored layouts), the highest four-category mean among the eight systems compared. Including eight zero-shot Open tasks, the five-category mean is 75.37 across 42 tasks.",
+    "authors": [
+      "Yicheng Sun",
+      "Fangcheng Liu",
+      "Dejie Yang",
+      "Yihan Xu",
+      "Youyin Wang",
+      "Xibo Ding",
+      "Libo Long",
+      "Changxin He",
+      "Hongyi Yang",
+      "Rui Hu",
+      "Chenhao Wang",
+      "Yeqing Shen",
+      "Anda Cheng",
+      "Yehui Tang",
+      "Lin Ma",
+      "Chao Yang"
+    ],
+    "published": "2026-12-19T02:39:38+00:00",
+    "updated": "2026-12-19T02:39:38+00:00",
+    "categories": [
+      "cs.RO"
+    ],
+    "url": "https://arxiv.org/abs/2612.31854",
+    "code_url": null,
+    "topics": [
+      "VLM"
+    ],
+    "matched_terms": {
+      "VLM": [
+        "Vision Language Model",
+        "Vision-Language Model"
+      ]
+    }
+  },
+  "2612.31674": {
+    "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+    "abstract": "Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted cameras undergo continuous viewpoint changes during robotic manipulation, unlike fixed external cameras. Consequently, existing approaches often suffer from cross-view inconsistency, geometric drift, and blurry wrist-view predictions. To address these challenges, we propose an action-conditioned multi-view world model that jointly predicts future visual observations and 3D trajectories, explicitly modeling persistent 3D structure to enable geometrically and temporally consistent future state prediction. Specifically, we introduce a Mixture-of-Transformers (MoT) architecture that facilitates feature sharing and mutual information exchange between visual latent and 3D trajectory prediction. Furthermore, we integrate in-flight inference with diffusion forcing to enable efficient long-horizon autoregressive generation. Extensive experiments on the DROID dataset and our in-lab-collected dual-arm robotic manipulation dataset demonstrate that the proposed framework outperforms state-of-the-art world models by approximately 2.2 dB in PSNR and reduces 3D error by 38.9\\%, highlighting its effectiveness in generating high-fidelity and geometrically consistent future observations.",
+    "authors": [
+      "Yuanbin Man",
+      "Miao Yin"
+    ],
+    "published": "2026-12-18T21:28:51+00:00",
+    "updated": "2026-12-18T21:28:51+00:00",
+    "categories": [
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2612.31674",
+    "code_url": null,
+    "topics": [
+      "Manipulation"
+    ],
+    "matched_terms": {
+      "Manipulation": [
+        "Robotic Manipulation"
+      ]
+    }
+  },
+  "2612.31631": {
+    "title": "Understanding Learnable Structure in Robot Learning with Epiplexity",
+    "abstract": "We often want to measure the amount of useful structural information a model can capture or extract from data. Current methods like Shannon information or Kolmogorov complexity assume that the observer or model looking at the data has infinite time and compute. Classical theory also suggests that information cannot be increased by deterministic algorithms, order does not matter, and a model cannot learn more structure or complexity than the source of the data itself.   We study the recent paper \"From Entropy to Epiplexity: Rethinking Information for Computationally Bounded Intelligence\", which introduces a new metric: epiplexity. Epiplexity measures the amount of useful structural information a limited observer or model can capture and use. In contrast, time-bounded entropy is the random noise in the data that cannot be captured. For example, if we have a pseudorandom number generator, there is no epiplexity and high entropy. Epiplexity can be measured as the area under the loss curve, where the final loss point is the data's entropy, i.e., its true irreducible noise.   We are particularly interested in how this perspective relates to the fundamental hardness of learning, and in how computational constraints affect what can actually be learned from a dataset. We are also interested in how these ideas relate to learning from real-world robot data, which is noisy, expensive to collect, and highly structured. We therefore go through the paper's main theoretical ideas alongside related work on learning complexity and information theory, and then discuss their relevance to robot learning.   Finally, we test one of these predictions on robot data: how finely to tokenize continuous robot actions. We find that epiplexity is low for both very coarse and very fine action bins and peaks in between, and that the peak moves to finer bins as the model gets bigger or trains for longer.",
+    "authors": [
+      "Noel Elias"
+    ],
+    "published": "2026-12-18T20:42:07+00:00",
+    "updated": "2026-12-18T20:42:07+00:00",
+    "categories": [
+      "cs.RO"
+    ],
+    "url": "https://arxiv.org/abs/2612.31631",
+    "code_url": null,
+    "topics": [
+      "Manipulation"
+    ],
+    "matched_terms": {
+      "Manipulation": [
+        "Robot Learning"
+      ]
+    }
+  },
+  "2612.31783": {
+    "title": "When Does a Spare Arm Steady the Torso? Reach-Dependent Counterbalancing on a Full-Size Humanoid with Learned Locomotion Policies",
+    "abstract": "When a standing humanoid moves one arm along a prescribed path, the reaction tilts and turns its torso. We ask when the other arm, used as a counter arm, reduces this sway on a full-size humanoid with a fixed learned locomotion policy. Reducing the robot to a double inverted pendulum with a hip, we show that the counter arm's weight holds at most 15 N m against the 57-115 N m the soles allow, and that its momentum only redistributes the disturbance in time. For a policy that partly anticipates the arm motion and also responds to the counter arm, we derive sufficient conditions for the counter arm to reduce or increase sway, expressed in terms of two sway amplitudes. We tested a controller that drives the counter arm from the planned arm velocity and measured feedback on a Unitree H1-2 with two learned locomotion policies, FAME and ALMI, on 20 prescribed trajectories in 160 runs. During the prescribed motion, the counter arm reduced sway in 54 of 80 paired comparisons and on 12 of 20 trajectories (median change across trajectories $-0.078^\\circ$, exploratory $p = 0.114$). The benefit depended on both the trajectory and the policy. In 44 of the 54 comparisons with lower sway, peak torso angular rate increased during manipulation. These results highlight the need to consider both sway and rotation rate when deciding whether to engage the counter arm.",
+    "authors": [
+      "Yutong Zhang",
+      "Alessandro Roncone",
+      "Nikolaus Correll"
+    ],
+    "published": "2026-12-19T00:20:59+00:00",
+    "updated": "2026-12-19T00:20:59+00:00",
+    "categories": [
+      "cs.RO"
+    ],
+    "url": "https://arxiv.org/abs/2612.31783",
+    "code_url": null,
+    "topics": [
+      "Humanoid"
+    ],
+    "matched_terms": {
+      "Humanoid": [
+        "Humanoid"
+      ]
+    }
   }
 }

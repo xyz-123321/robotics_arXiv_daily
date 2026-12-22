@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 30 / 90 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 30 / 90 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-09**|**PEEL: Parallel Extraction for Long-Horizon Disassembly Planning via Scale-Invariant Sampling**|Unconfirmed|[2608.08773](http://arxiv.org/abs/2608.08773)|**[link](https://peel-disassembly.surge.sh/)**|
+|**2026-08-09**|**OnEvoMemory: Evolving Memory through Online Robot Rollouts for Pretrained Robot Policies**|Unconfirmed|[2608.08749](http://arxiv.org/abs/2608.08749)|null|
+|**2026-08-09**|**TrustRoboReward: Preference-Ordered Isotonic Score Editing for Multi-Paradigm Robot Reward Models**|Unconfirmed|[2608.08491](http://arxiv.org/abs/2608.08491)|null|
+|**2026-08-08**|**SAGE: SLO-Aware Adaptive Retrieval for Production RAG Systems**|Unconfirmed|[2608.08237](http://arxiv.org/abs/2608.08237)|null|
 |**2026-08-08**|**Multi-modal Interactive Control of Robotic Arm based on Offline Large Language Models**|Unconfirmed|[2608.08183](http://arxiv.org/abs/2608.08183)|null|
 |**2026-08-07**|**Hölder Signed Distance: A Differentiable, Signed, Parallelizable Metric for Robotics**|Unconfirmed|[2608.07707](http://arxiv.org/abs/2608.07707)|null|
 |**2026-08-07**|**GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning**|Unconfirmed|[2608.07619](http://arxiv.org/abs/2608.07619)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-03**|**TWINS: A Tactile Wearable Isomorphic Arm Networked System for Contact-Rich Manipulation Learning**|Unconfirmed|[2608.01733](http://arxiv.org/abs/2608.01733)|null|
 |**2026-08-03**|**AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation**|Unconfirmed|[2608.01603](http://arxiv.org/abs/2608.01603)|null|
 |**2026-08-03**|**Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models**|Unconfirmed|[2608.01573](http://arxiv.org/abs/2608.01573)|null|
-|**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|Unconfirmed|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
-|**2026-08-02**|**Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions**|Unconfirmed|[2608.01083](http://arxiv.org/abs/2608.01083)|null|
-|**2026-08-02**|**OC-VLA++: Monocular Geometry-Guided Cross-View Consistency for Viewpoint-Robust Robotic Manipulation**|Unconfirmed|[2608.01066](http://arxiv.org/abs/2608.01066)|null|
-|**2026-07-31**|**Diagnosing Compositional Generalization in Sequential Robot Tasks**|Unconfirmed|[2607.29687](http://arxiv.org/abs/2607.29687)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 30 / 90 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 30 / 90 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 57 / 133 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 57 / 133 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-13**|**CLAY: Conditional Visual Similarity Modulation in Vision-Language Embedding Space**|Unconfirmed|[2604.11539](http://arxiv.org/abs/2604.11539)|**[link](https://sohwi-lim.github.io/CLAY)**|
+|**2026-04-13**|**SVD-Prune: Training-Free Token Pruning For Efficient Vision-Language Models**|Unconfirmed|[2604.11530](http://arxiv.org/abs/2604.11530)|null|
+|**2026-04-13**|**Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference**|Unconfirmed|[2604.11496](http://arxiv.org/abs/2604.11496)|null|
 |**2026-04-13**|**Anthropogenic Regional Adaptation in Multimodal Vision-Language Model**|Unconfirmed|[2604.11490](http://arxiv.org/abs/2604.11490)|null|
 |**2026-04-13**|**Scene Change Detection with Vision-Language Representation Learning**|Unconfirmed|[2604.11402](http://arxiv.org/abs/2604.11402)|null|
 |**2026-04-13**|**What Do Vision-Language Models Encode for Personalized Image Aesthetics Assessment?**|Unconfirmed|[2604.11374](http://arxiv.org/abs/2604.11374)|**[link](https://github.com/ynklab/vlm-latent-piaa)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-10**|**Mosaic: Multimodal Jailbreak against Closed-Source VLMs via Multi-View Ensemble Optimization**|Unconfirmed|[2604.09253](http://arxiv.org/abs/2604.09253)|null|
 |**2026-04-10**|**MAG-3D: Multi-Agent Grounded Reasoning for 3D Understanding**|Unconfirmed|[2604.09167](http://arxiv.org/abs/2604.09167)|null|
 |**2026-04-10**|**CORA: Conformal Risk-Controlled Agents for Safeguarded Mobile GUI Automation**|Unconfirmed|[2604.09155](http://arxiv.org/abs/2604.09155)|null|
-|**2026-04-10**|**FIRE-CIR: Fine-grained Reasoning for Composed Fashion Image Retrieval**|Unconfirmed|[2604.09114](http://arxiv.org/abs/2604.09114)|null|
-|**2026-04-10**|**CLIP-Inspector: Model-Level Backdoor Detection for Prompt-Tuned CLIP via OOD Trigger Inversion**|Unconfirmed|[2604.09101](http://arxiv.org/abs/2604.09101)|null|
-|**2026-04-10**|**V-CAGE: Vision-Closed-Loop Agentic Generation Engine for Robotic Manipulation**|Unconfirmed|[2604.09036](http://arxiv.org/abs/2604.09036)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 57 / 133 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 57 / 133 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>

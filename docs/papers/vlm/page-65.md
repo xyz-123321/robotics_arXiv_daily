@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 65 / 133 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 65 / 133 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-19**|**GenVideoLens: Where LVLMs Fall Short in AI-Generated Video Detection?**|Unconfirmed|[2603.18625](http://arxiv.org/abs/2603.18625)|null|
+|**2026-03-19**|**Complementary Text-Guided Attention for Zero-Shot Adversarial Robustness**|Unconfirmed|[2603.18598](http://arxiv.org/abs/2603.18598)|null|
+|**2026-03-19**|**HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering**|Unconfirmed|[2603.18558](http://arxiv.org/abs/2603.18558)|**[link](https://danbenami.github.io/HiMu.io/)**|
 |**2026-03-19**|**CoDA: Exploring Chain-of-Distribution Attacks and Post-Hoc Token-Space Repair for Medical Vision-Language Models**|Unconfirmed|[2603.18545](http://arxiv.org/abs/2603.18545)|null|
 |**2026-03-19**|**Scaling Sim-to-Real Reinforcement Learning for Robot VLAs with Generative 3D Worlds**|Unconfirmed|[2603.18532](http://arxiv.org/abs/2603.18532)|**[link](https://horizonrobotics.github.io/gail/scale-vla-rl)**|
 |**2026-03-19**|**Counting Circuits: Mechanistic Interpretability of Visual Reasoning in Large Vision-Language Models**|Unconfirmed|[2603.18523](http://arxiv.org/abs/2603.18523)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-17**|**Segmentation-Based Attention Entropy: Detecting and Mitigating Object Hallucinations in Large Vision-Language Models**|Unconfirmed|[2603.16558](http://arxiv.org/abs/2603.16558)|null|
 |**2026-03-17**|**Visual Distraction Undermines Moral Reasoning in Vision-Language Models**|Unconfirmed|[2603.16445](http://arxiv.org/abs/2603.16445)|null|
 |**2026-03-17**|**Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation**|Unconfirmed|[2603.16284](http://arxiv.org/abs/2603.16284)|**[link](https://github.com/huttersadan/LTS-FS)**|
-|**2026-03-17**|**FG-SGL: Fine-Grained Semantic Guidance Learning via Motion Process Decomposition for Micro-Gesture Recognition**|Unconfirmed|[2603.16269](http://arxiv.org/abs/2603.16269)|null|
-|**2026-03-17**|**Reliable Reasoning in SVG-LLMs via Multi-Task Multi-Reward Reinforcement Learning**|Unconfirmed|[2603.16189](http://arxiv.org/abs/2603.16189)|null|
-|**2026-03-17**|**PathGLS: Evaluating Pathology Vision-Language Models without Ground Truth through Multi-Dimensional Consistency**|Unconfirmed|[2603.16113](http://arxiv.org/abs/2603.16113)|**[link](https://github.com/My13ad/PathGLS)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 65 / 133 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 65 / 133 页 · 显示 3201–3250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-64.html" rel="prev">上一页</a>

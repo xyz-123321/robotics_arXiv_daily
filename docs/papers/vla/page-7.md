@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 7 / 56 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 7 / 56 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-03**|**JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models**|Shandong University <small>[Source](https://arxiv.org/html/2612.05108)</small>|[2612.05108](https://arxiv.org/abs/2612.05108)|null|
+|**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Hokkaido University <small>[Source](https://arxiv.org/html/2612.05027)</small>|[2612.05027](https://arxiv.org/abs/2612.05027)|null|
 |**2026-12-03**|**Learning Reusable Actions from Demonstrations via Sparse Coding**|Unconfirmed|[2612.05023](https://arxiv.org/abs/2612.05023)|null|
 |**2026-12-03**|**Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents**|Hunan University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.05002)</small>|[2612.05002](https://arxiv.org/abs/2612.05002)|**[link](https://github.com/Harbara-Ai/ManipISA)**|
 |**2026-12-03**|**System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots**|University of Michigan<br>MI <small>[Source](https://arxiv.org/html/2612.04953)</small>|[2612.04953](https://arxiv.org/abs/2612.04953)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models**|CSE<br>POSTECH <small>[Source](https://arxiv.org/html/2612.01467)</small>|[2612.01467](https://arxiv.org/abs/2612.01467)|null|
 |**2026-12-01**|**LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions**|College of Biomedical Engineering and Instrument Science<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.01416)</small>|[2612.01416](https://arxiv.org/abs/2612.01416)|**[link](https://github.com/chelseaalex/LATCH-VLA)**|
 |**2026-12-01**|**CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation**|College of Biomedical Engineering and Instrument Science<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.01383)</small>|[2612.01383](https://arxiv.org/abs/2612.01383)|**[link](https://github.com/chelseaalex/CUEVLA)**|
-|**2026-12-01**|**Consecutive Action Chunks Generation for Vision-Language-Action Models**|Unconfirmed|[2612.01298](https://arxiv.org/abs/2612.01298)|null|
-|**2026-12-01**|**SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation**|Unconfirmed|[2612.01225](https://arxiv.org/abs/2612.01225)|null|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 7 / 56 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 7 / 56 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 62 / 133 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 62 / 133 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-29**|**RAGent: Physics-Aware Agentic Reasoning for Training-Free mmWave Human Activity Recognition**|Unconfirmed|[2603.27571](http://arxiv.org/abs/2603.27571)|null|
+|**2026-03-29**|**Hidden Ads: Behavior Triggered Semantic Backdoors for Advertisement Injection in Vision Language Models**|Unconfirmed|[2603.27522](http://arxiv.org/abs/2603.27522)|null|
+|**2026-03-29**|**Streamlined Open-Vocabulary Human-Object Interaction Detection**|Unconfirmed|[2603.27500](http://arxiv.org/abs/2603.27500)|**[link](https://github.com/MPI-Lab/SL-HOI)**|
 |**2026-03-29**|**Difference Feedback: Generating Multimodal Process-Level Supervision for VLM Reinforcement Learning**|Unconfirmed|[2603.27482](http://arxiv.org/abs/2603.27482)|null|
 |**2026-03-29**|**On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models**|Unconfirmed|[2603.27481](http://arxiv.org/abs/2603.27481)|null|
 |**2026-03-28**|**SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning**|Unconfirmed|[2603.27437](http://arxiv.org/abs/2603.27437)|**[link](https://spatial-stack.github.io/)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-25**|**Memory-Augmented Vision-Language Agents for Persistent and Semantically Consistent Object Captioning**|Unconfirmed|[2603.24257](http://arxiv.org/abs/2603.24257)|null|
 |**2026-03-25**|**RVLM: Recursive Vision-Language Models with Adaptive Depth**|Unconfirmed|[2603.24224](http://arxiv.org/abs/2603.24224)|**[link](https://github.com/nican2018/rvlm)**|
 |**2026-03-25**|**Unlocking Few-Shot Capabilities in LVLMs via Prompt Conditioning and Head Selection**|Unconfirmed|[2603.24181](http://arxiv.org/abs/2603.24181)|null|
-|**2026-03-25**|**CarePilot: A Multi-Agent Framework for Long-Horizon Computer Task Automation in Healthcare**|Unconfirmed|[2603.24157](http://arxiv.org/abs/2603.24157)|null|
-|**2026-03-25**|**Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification**|Unconfirmed|[2603.24058](http://arxiv.org/abs/2603.24058)|**[link](https://github.com/Ice-wave/AIR)**|
-|**2026-03-25**|**Beyond Semantic Priors: Mitigating Optimization Collapse for Generalizable Visual Forensics**|Unconfirmed|[2603.24057](http://arxiv.org/abs/2603.24057)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 62 / 133 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 62 / 133 页 · 显示 3051–3100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-61.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 1066 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -32,6 +32,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-19**|**DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories**|Unconfirmed|[2505.12705](http://arxiv.org/abs/2505.12705)|**[link](https://github.com/NVIDIA/GR00T-Dreams)**|
+|**2025-05-19**|**Dribble Master: Learning Agile Humanoid Dribbling Through Legged Locomotion**|Unconfirmed|[2505.12679](http://arxiv.org/abs/2505.12679)|null|
+|**2025-05-16**|**Bracing for Impact: Robust Humanoid Push Recovery and Locomotion with Reduced Order Models**|Unconfirmed|[2505.11495](http://arxiv.org/abs/2505.11495)|null|
 |**2025-05-16**|**X2C: A Dataset Featuring Nuanced Facial Expressions for Realistic Humanoid Imitation**|Unconfirmed|[2505.11146](http://arxiv.org/abs/2505.11146)|**[link](https://github.com/lipzh5/x2cnet)**|
 |**2025-05-15**|**NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance**|Unconfirmed|[2505.08712](http://arxiv.org/abs/2505.08712)|**[link](https://wzcai99.github.io/navigation-diffusion-policy.github.io/)**|
 |**2025-05-13**|**Rethink Repeatable Measures of Robot Performance with Statistical Query**|Unconfirmed|[2505.08216](http://arxiv.org/abs/2505.08216)|null|
@@ -79,13 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-03-13**|**NIL: No-data Imitation Learning by Leveraging Pre-trained Video Diffusion Models**|Unconfirmed|[2503.10626](http://arxiv.org/abs/2503.10626)|null|
 |**2025-03-13**|**NuExo: A Wearable Exoskeleton Covering all Upper Limb ROM for Outdoor Data Collection and Teleoperation of Humanoid Robots**|Unconfirmed|[2503.10554](http://arxiv.org/abs/2503.10554)|null|
 |**2025-03-12**|**Natural Humanoid Robot Locomotion with Generative Motion Prior**|Unconfirmed|[2503.09015](http://arxiv.org/abs/2503.09015)|null|
-|**2025-03-13**|**HumanoidPano: Hybrid Spherical Panoramic-LiDAR Cross-Modal Perception for Humanoid Robots**|Unconfirmed|[2503.09010](http://arxiv.org/abs/2503.09010)|null|
-|**2025-03-11**|**LiPS: Large-Scale Humanoid Robot Reinforcement Learning with Parallel-Series Structures**|Unconfirmed|[2503.08349](http://arxiv.org/abs/2503.08349)|null|
-|**2025-04-29**|**Learning Getting-Up Policies for Real-World Humanoid Robots**|Unconfirmed|[2502.12152](http://arxiv.org/abs/2502.12152)|**[link](https://humanoid-getup.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 1066 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1069 篇 · 第 21 / 22 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

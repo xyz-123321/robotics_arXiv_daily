@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 7 / 90 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 7 / 90 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-01**|**RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.00957)</small>|[2612.00957](https://arxiv.org/abs/2612.00957)|**[link](https://robosimready.github.io)**|
+|**2026-12-01**|**TickTac: Long-Context Tactile Diffusion Policy**|Unconfirmed|[2612.00926](https://arxiv.org/abs/2612.00926)|null|
+|**2026-12-01**|**CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation**|Unconfirmed|[2612.00805](https://arxiv.org/abs/2612.00805)|null|
+|**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.00636)</small>|[2612.00636](https://arxiv.org/abs/2612.00636)|null|
 |**2026-11-30**|**Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence**|Unconfirmed|[2612.00432](https://arxiv.org/abs/2612.00432)|null|
 |**2026-11-30**|**ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.00146)</small>|[2612.00146](https://arxiv.org/abs/2612.00146)|null|
 |**2026-11-30**|**SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors**|University of Washington <small>[Source](https://arxiv.org/html/2612.00125)</small>|[2612.00125](https://arxiv.org/abs/2612.00125)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-28**|**Vision Pretraining for Efficient Online Reinforcement Learning**|Stanford University <small>[Source](https://arxiv.org/html/2611.38518)</small>|[2611.38518](https://arxiv.org/abs/2611.38518)|null|
 |**2026-11-28**|**SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation**|Unconfirmed|[2611.38430](https://arxiv.org/abs/2611.38430)|null|
 |**2026-11-28**|**When Experience Helps or Hinders: Sharing and Policy Reuse in Robot Learning**|Northern Arizona University<br>AZ <small>[Source](https://arxiv.org/html/2611.38411)</small>|[2611.38411](https://arxiv.org/abs/2611.38411)|null|
-|**2026-11-27**|**TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks**|University of Oxford <small>[Source](https://arxiv.org/html/2611.37954)</small>|[2611.37954](https://arxiv.org/abs/2611.37954)|**[link](https://trackcast.jacob-lin.com/)**|
-|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Microsoft Research Asia<br>Peking University <small>[Source](https://arxiv.org/html/2611.37948)</small>|[2611.37948](https://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
-|**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Huawei Technologies Canada <small>[Source](https://arxiv.org/html/2611.37870)</small>|[2611.37870](https://arxiv.org/abs/2611.37870)|null|
-|**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Unconfirmed|[2611.37854](https://arxiv.org/abs/2611.37854)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 7 / 90 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 7 / 90 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 79 / 90 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 79 / 90 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-11**|**Behavioral Exploration: Learning to Explore via In-Context Adaptation**|Unconfirmed|[2507.09041](http://arxiv.org/abs/2507.09041)|null|
+|**2025-07-11**|**Learning human-to-robot handovers through 3D scene reconstruction**|Unconfirmed|[2507.08726](http://arxiv.org/abs/2507.08726)|null|
+|**2025-07-11**|**Learning Robust Motion Skills via Critical Adversarial Attacks for Humanoid Robots**|Unconfirmed|[2507.08303](http://arxiv.org/abs/2507.08303)|null|
+|**2025-07-11**|**CL3R: 3D Reconstruction and Contrastive Learning for Enhanced Robotic Manipulation Representations**|Unconfirmed|[2507.08262](http://arxiv.org/abs/2507.08262)|null|
 |**2025-07-10**|**Imitation Learning for Obstacle Avoidance Using End-to-End CNN-Based Sensor Fusion**|Unconfirmed|[2507.08112](http://arxiv.org/abs/2507.08112)|null|
 |**2025-07-15**|**EXPO: Stable Reinforcement Learning with Expressive Policies**|Unconfirmed|[2507.07986](http://arxiv.org/abs/2507.07986)|null|
 |**2025-07-15**|**Reinforcement Learning with Action Chunking**|Unconfirmed|[2507.07969](http://arxiv.org/abs/2507.07969)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-07-01**|**Imitation Learning for Satellite Attitude Control under Unknown Perturbations**|Unconfirmed|[2507.01161](http://arxiv.org/abs/2507.01161)|null|
 |**2025-07-01**|**SonoGym: High Performance Simulation for Challenging Surgical Tasks with Robotic Ultrasound**|Unconfirmed|[2507.01152](http://arxiv.org/abs/2507.01152)|null|
 |**2025-07-01**|**Geometry-aware 4D Video Generation for Robot Manipulation**|Unconfirmed|[2507.01099](http://arxiv.org/abs/2507.01099)|**[link](https://robot4dgen.github.io)**|
-|**2025-07-01**|**DexWrist: A Robotic Wrist for Constrained and Dynamic Manipulation**|Unconfirmed|[2507.01008](http://arxiv.org/abs/2507.01008)|**[link](https://martinpeticco.com/dexwrist)**|
-|**2025-07-04**|**Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**|Unconfirmed|[2507.00990](http://arxiv.org/abs/2507.00990)|**[link](https://rigvid-robot.github.io/)**|
-|**2025-07-01**|**HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning**|Unconfirmed|[2507.00833](http://arxiv.org/abs/2507.00833)|**[link](https://openhumanoidgen.github.io)**|
-|**2025-07-01**|**Learning Steerable Imitation Controllers from Unstructured Animal Motions**|Unconfirmed|[2507.00677](http://arxiv.org/abs/2507.00677)|**[link](https://youtu.be/DukyUGNYf5A)**|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 79 / 90 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 79 / 90 页 · 显示 3901–3950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-78.html" rel="prev">上一页</a>

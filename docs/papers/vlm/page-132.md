@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 132 / 133 页 · 显示 6551–6600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 132 / 133 页 · 显示 6551–6600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-131.html" rel="prev">上一页</a>
@@ -32,6 +32,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-08**|**A Lightweight Large Vision-language Model for Multimodal Medical Images**|Unconfirmed|[2504.05575](http://arxiv.org/abs/2504.05575)|null|
+|**2025-04-10**|**ChartQAPro: A More Diverse and Challenging Benchmark for Chart Question Answering**|Unconfirmed|[2504.05506](http://arxiv.org/abs/2504.05506)|**[link](https://github.com/vis-nlp/ChartQAPro)**|
+|**2025-04-07**|**Trust Through Transparency: Explainable Social Navigation for Autonomous Mobile Robots via Vision-Language Models**|Unconfirmed|[2504.05477](http://arxiv.org/abs/2504.05477)|null|
 |**2025-04-07**|**Taxonomy-Aware Evaluation of Vision-Language Models**|Unconfirmed|[2504.05457](http://arxiv.org/abs/2504.05457)|null|
 |**2025-04-07**|**Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly**|Unconfirmed|[2504.05445](http://arxiv.org/abs/2504.05445)|null|
 |**2025-04-07**|**InteractVLM: 3D Interaction Reasoning from 2D Foundational Models**|Unconfirmed|[2504.05303](http://arxiv.org/abs/2504.05303)|null|
@@ -79,13 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-02**|**Reasoning LLMs for User-Aware Multimodal Conversational Agents**|Unconfirmed|[2504.01700](http://arxiv.org/abs/2504.01700)|null|
 |**2025-04-02**|**CLIP-SLA: Parameter-Efficient CLIP Adaptation for Continuous Sign Language Recognition**|Unconfirmed|[2504.01666](http://arxiv.org/abs/2504.01666)|**[link](https://github.com/snalyami/CLIP-SLA)**|
 |**2025-04-02**|**BioAtt: Anatomical Prior Driven Low-Dose CT Denoising**|Unconfirmed|[2504.01662](http://arxiv.org/abs/2504.01662)|null|
-|**2025-04-02**|**Text Speaks Louder than Vision: ASCII Art Reveals Textual Biases in Vision-Language Models**|Unconfirmed|[2504.01589](http://arxiv.org/abs/2504.01589)|null|
-|**2025-03-25**|**Vision-R1: Evolving Human-Free Alignment in Large Vision-Language Models via Vision-Guided Reinforcement Learning**|Unconfirmed|[2503.18013](http://arxiv.org/abs/2503.18013)|**[link](https://github.com/jefferyZhan/Griffon/tree/master/Vision-R1)**|
-|**2024-12-02**|**VARCO-VISION: Expanding Frontiers in Korean Vision-Language Models**|Unconfirmed|[2411.19103](http://arxiv.org/abs/2411.19103)|**[link](https://huggingface.co/NCSOFT/VARCO-VISION-14B.)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 132 / 133 页 · 显示 6551–6600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 132 / 133 页 · 显示 6551–6600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-131.html" rel="prev">上一页</a>

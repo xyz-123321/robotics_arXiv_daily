@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 16 / 90 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 16 / 90 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-23**|**Predictive Long-Horizon Progress Modeling with Action-Aware Quantification**|Unconfirmed|[2610.32776](http://arxiv.org/abs/2610.32776)|null|
+|**2026-10-23**|**From Freehand Demonstrations to Autonomous Robotic Ultrasound: An Anatomy-Anchored Learning Framework**|Unconfirmed|[2610.32525](http://arxiv.org/abs/2610.32525)|null|
+|**2026-10-23**|**DynaSlots: Slot-Centric 3D Dynamics Pretraining for Robot Manipulation**|Unconfirmed|[2610.32330](http://arxiv.org/abs/2610.32330)|null|
+|**2026-10-23**|**MAST-VLA: Skill-Conditioned Adaptation with Trajectory-Affordance Priors for Multi-Skill Robot Manipulation**|Shanghai Innovation Institute<br>Tianjin University <small>[Source](https://arxiv.org/html/2610.32312)</small>|[2610.32312](http://arxiv.org/abs/2610.32312)|null|
 |**2026-10-23**|**RoboCode: Learning Reusable Action Primitives for Robot Manipulation**|Unconfirmed|[2610.32225](http://arxiv.org/abs/2610.32225)|null|
 |**2026-10-23**|**Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies**|University of Chinese Academy of Sciences<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.32102)</small>|[2610.32102](http://arxiv.org/abs/2610.32102)|null|
 |**2026-10-23**|**DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning**|KAIST<br>Holiday Robotics <small>[Source](https://arxiv.org/html/2610.32093)</small>|[2610.32093](http://arxiv.org/abs/2610.32093)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**Multi-View Latent Action Pretraining for Cross-Embodiment Robot Learning from Videos**|Unconfirmed|[2610.27794](http://arxiv.org/abs/2610.27794)|**[link](https://learnsyslab.github.io/multiview_latent_action_pretraining/)**|
 |**2026-10-20**|**AWLS: Advantage-Weighted Latent Steering for One-Step Generative Robotic Manipulation Policies**|Nanyang Technological University<br>Singapore Institute of Manufacturing Technology (SIMTech)Agency for Science <small>[Source](https://arxiv.org/html/2610.27736)</small>|[2610.27736](http://arxiv.org/abs/2610.27736)|null|
 |**2026-10-20**|**PLaCA: Learning Patch-Level Future Latent Change for Action Generation**|Robotics<br>Nanjing University <small>[Source](https://arxiv.org/html/2610.27657)</small>|[2610.27657](http://arxiv.org/abs/2610.27657)|null|
-|**2026-10-20**|**HATCH: Hardware-Attested Task Chains for Verifiable Manipulation**|Unconfirmed|[2610.27485](http://arxiv.org/abs/2610.27485)|**[link](https://github.com/shizacharania/hatch-benchmark)**|
-|**2026-10-19**|**Learning to Be Different: Component Specialization for Compositional Diffusion Policies**|Harvard University <small>[Source](https://arxiv.org/html/2610.27194)</small>|[2610.27194](http://arxiv.org/abs/2610.27194)|null|
-|**2026-10-19**|**ACE-Brain-0.6: Scaling Spatial Grounding for Physical Foundation Models**|Unconfirmed|[2610.27040](http://arxiv.org/abs/2610.27040)|null|
-|**2026-10-20**|**Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation**|NVIDIA<br>Peking University <small>[Source](https://arxiv.org/html/2610.26854)</small>|[2610.26854](http://arxiv.org/abs/2610.26854)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 16 / 90 页 · 显示 751–800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 16 / 90 页 · 显示 751–800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-15.html" rel="prev">上一页</a>

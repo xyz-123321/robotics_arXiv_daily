@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 10 / 133 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 10 / 133 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-16**|**UNITE: Consolidating Embodied VLM Specialists via Shared-Anchor One-Bit Factorization**|Unconfirmed|[2611.20767](https://arxiv.org/abs/2611.20767)|null|
+|**2026-11-16**|**ACiT: Proprioceptive-Prior Action Chunking with Inverted Transformers**|Unconfirmed|[2611.20719](https://arxiv.org/abs/2611.20719)|null|
+|**2026-11-16**|**VoxSAOR: Semantic-Aware Occupancy Robustification via Aleatoric Uncertainty Modeling**|Unconfirmed|[2611.20507](https://arxiv.org/abs/2611.20507)|**[link](https://github.com/MengfeiD/VoxSAOR)**|
 |**2026-11-15**|**The Flip Test: Video World Models Fail to Learn the World State**|Google<br>DeepMind <small>[Source](https://arxiv.org/html/2611.19822)</small>|[2611.19822](https://arxiv.org/abs/2611.19822)|**[link](https://flip-test.github.io/)**|
 |**2026-11-15**|**Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning**|XMU<br>CUMT <small>[Source](https://arxiv.org/html/2611.19803)</small>|[2611.19803](https://arxiv.org/abs/2611.19803)|**[link](https://pros4d.github.io/)**|
 |**2026-11-13**|**Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging**|Sorbonne Université<br>CNRS <small>[Source](https://arxiv.org/html/2611.18891)</small>|[2611.18891](https://arxiv.org/abs/2611.18891)|null|
@@ -73,7 +76,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**From Show Programs to Linked Data**|Unconfirmed|[2611.14037](http://arxiv.org/abs/2611.14037)|null|
 |**2026-11-10**|**Specify Privacy Yourself: Assessing Inference-Time Personalized Privacy Preservation Ability of Large Vision-Language Models**|Tsinghua University<br>Microsoft Research Asia <small>[Source](https://arxiv.org/html/2611.13997)</small>|[2611.13997](http://arxiv.org/abs/2611.13997)|**[link](https://github.com/achernarwang/specify-privacy-yourself)**|
 |**2026-11-10**|**EVAThink: Evidence Sufficiency-Guided Training for Adaptive Thinking in Video Understanding**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.13907)</small>|[2611.13907](http://arxiv.org/abs/2611.13907)|**[link](https://github.com/ChangtiWu/EVAThink}{EVAThink)**|
-|**2026-11-10**|**Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs**|University of Science<br>NTNU <small>[Source](https://arxiv.org/html/2611.13903)</small>|[2611.13903](http://arxiv.org/abs/2611.13903)|**[link](https://kimachristensen.github.io/maritime_3dsg)**|
+|**2026-11-10**|**Persistent Metric-Semantic Maritime Scene Memory from Open-Vocabulary 3D Scene Graphs**|University of Science and Technology<br>NTNU <small>[Source](https://arxiv.org/html/2611.13903)</small>|[2611.13903](http://arxiv.org/abs/2611.13903)|**[link](https://kimachristensen.github.io/maritime_3dsg)**|
 |**2026-11-10**|**Towards Text-Only Remote Sensing Scene Classification via Semantic Proxy**|Unconfirmed|[2611.13851](http://arxiv.org/abs/2611.13851)|**[link](https://github.com/sstary/SSRS)**|
 |**2026-11-10**|**CASCADE: Constraint-Aware SCAffolded DEcomposition for Logical Anomaly Detection**|Unconfirmed|[2611.13820](http://arxiv.org/abs/2611.13820)|null|
 |**2026-11-10**|**DisasterAgent: An Evidence-Driven Agent for Verifiable Disaster Report Generation From Remote Sensing Imagery**|Unconfirmed|[2611.13776](http://arxiv.org/abs/2611.13776)|**[link](https://github.com/ZhijianLi2003/DisasterAgent)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**How Hyperbolic Are Hyperbolic Vision-Language Models?**|University of Amsterdam<br>WAIR <small>[Source](https://arxiv.org/html/2611.13384)</small>|[2611.13384](http://arxiv.org/abs/2611.13384)|**[link](https://github.com/fbyrman/hyperbolic-vlms)**|
 |**2026-11-09**|**Disentangling Multimodal Rotary Positional Embedding in Vision-Language Models**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2611.13334)</small>|[2611.13334](http://arxiv.org/abs/2611.13334)|null|
 |**2026-11-09**|**STAR: Semantic-Criticality Tiered Allocation of Radio Resources via Zero-Shot Learning**|Unconfirmed|[2611.13238](http://arxiv.org/abs/2611.13238)|null|
-|**2026-11-09**|**Before Words, Beyond Speech: Evaluating Nonverbal Social Reasoning in Early Childhood**|Stanford University <small>[Source](https://arxiv.org/html/2611.13213)</small>|[2611.13213](http://arxiv.org/abs/2611.13213)|**[link](https://laubravo.github.io/nest_website/}{this)**|
-|**2026-11-09**|**Image Quality and the Reliability of Fabric-Density Measurement: Counting Threads from Smartphone Photos Through a Pick Glass**|Indian Institute of Technology Madras <small>[Source](https://arxiv.org/html/2611.13200)</small>|[2611.13200](http://arxiv.org/abs/2611.13200)|null|
-|**2026-11-09**|**Multimodal Road Closure Mapping via Cross-Modal Graph Attention**|Amazon <small>[Source](https://arxiv.org/html/2611.13192)</small>|[2611.13192](http://arxiv.org/abs/2611.13192)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 10 / 133 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 10 / 133 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

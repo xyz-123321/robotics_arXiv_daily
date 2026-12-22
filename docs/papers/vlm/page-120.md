@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 120 / 133 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 120 / 133 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-13**|**Rethinking Multilingual Vision-Language Translation: Dataset, Evaluation, and Adaptation**|Unconfirmed|[2506.11820](http://arxiv.org/abs/2506.11820)|null|
+|**2025-06-13**|**MTabVQA: Evaluating Multi-Tabular Reasoning of Language Models in Visual Space**|Unconfirmed|[2506.11684](http://arxiv.org/abs/2506.11684)|null|
+|**2025-06-13**|**VLM@school -- Evaluation of AI image understanding on German middle school knowledge**|Unconfirmed|[2506.11604](http://arxiv.org/abs/2506.11604)|null|
 |**2025-06-16**|**EasyARC: Evaluating Vision Language Models on True Visual Reasoning**|Unconfirmed|[2506.11595](http://arxiv.org/abs/2506.11595)|null|
 |**2025-06-13**|**Manager: Aggregating Insights from Unimodal Experts in Two-Tower VLMs and MLLMs**|Unconfirmed|[2506.11515](http://arxiv.org/abs/2506.11515)|**[link](https://github.com/LooperXX/ManagerTower)**|
 |**2025-06-13**|**Taming Stable Diffusion for Computed Tomography Blind Super-Resolution**|Unconfirmed|[2506.11496](http://arxiv.org/abs/2506.11496)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-09**|**A Good CREPE needs more than just Sugar: Investigating Biases in Compositional Vision-Language Benchmarks**|Unconfirmed|[2506.08227](http://arxiv.org/abs/2506.08227)|null|
 |**2025-06-11**|**GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra**|Unconfirmed|[2506.08194](http://arxiv.org/abs/2506.08194)|null|
 |**2025-06-09**|**Open World Scene Graph Generation using Vision Language Models**|Unconfirmed|[2506.08189](http://arxiv.org/abs/2506.08189)|null|
-|**2025-06-09**|**CuRe: Cultural Gaps in the Long Tail of Text-to-Image Systems**|Unconfirmed|[2506.08071](http://arxiv.org/abs/2506.08071)|null|
-|**2025-06-10**|**Vision Transformers Don't Need Trained Registers**|Unconfirmed|[2506.08010](http://arxiv.org/abs/2506.08010)|**[link](https://avdravid.github.io/test-time-registers)**|
-|**2025-06-09**|**Hidden in plain sight: VLMs overlook their visual representations**|Unconfirmed|[2506.08008](http://arxiv.org/abs/2506.08008)|**[link](https://hidden-plain-sight.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 120 / 133 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 120 / 133 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>

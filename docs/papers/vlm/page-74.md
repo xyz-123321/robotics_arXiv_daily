@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 74 / 133 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 74 / 133 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-73.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-13**|**HoRAMA: Holistic Reconstruction with Automated Material Assignment for Ray Tracing using NYURay**|Unconfirmed|[2602.12942](http://arxiv.org/abs/2602.12942)|null|
+|**2026-02-13**|**RoadscapesQA: A Multitask, Multimodal Dataset for Visual Question Answering on Indian Roads**|Unconfirmed|[2602.12877](http://arxiv.org/abs/2602.12877)|null|
+|**2026-02-13**|**Thinking Like a Radiologist: A Dataset for Anatomy-Guided Interleaved Vision Language Reasoning in Chest X-ray Interpretation**|Unconfirmed|[2602.12843](http://arxiv.org/abs/2602.12843)|null|
 |**2026-02-13**|**X-SYS: A Reference Architecture for Interactive Explanation Systems**|Unconfirmed|[2602.12748](http://arxiv.org/abs/2602.12748)|null|
 |**2026-02-13**|**SignScene: Visual Sign Grounding for Mapless Navigation**|Unconfirmed|[2602.12686](http://arxiv.org/abs/2602.12686)|null|
 |**2026-02-13**|**IndicFairFace: Balanced Indian Face Dataset for Auditing and Mitigating Geographical Bias in Vision-Language Models**|Unconfirmed|[2602.12659](http://arxiv.org/abs/2602.12659)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-11**|**Fake-HR1: Rethinking Reasoning of Vision Language Model for Synthetic Image Detection**|Unconfirmed|[2602.10042](http://arxiv.org/abs/2602.10042)|null|
 |**2026-02-10**|**RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation**|Unconfirmed|[2602.09973](http://arxiv.org/abs/2602.09973)|null|
 |**2026-02-10**|**Hydra-Nav: Object Navigation via Adaptive Dual-Process Reasoning**|Unconfirmed|[2602.09972](http://arxiv.org/abs/2602.09972)|null|
-|**2026-02-10**|**Kelix Technique Report**|Unconfirmed|[2602.09843](http://arxiv.org/abs/2602.09843)|null|
-|**2026-02-10**|**SAKED: Mitigating Hallucination in Large Vision-Language Models via Stability-Aware Knowledge Enhanced Decoding**|Unconfirmed|[2602.09825](http://arxiv.org/abs/2602.09825)|null|
-|**2026-02-10**|**GenSeg-R1: RL-Driven Vision-Language Grounding for Fine-Grained Referring Segmentation**|Unconfirmed|[2602.09701](http://arxiv.org/abs/2602.09701)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 74 / 133 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 74 / 133 页 · 显示 3651–3700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-73.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 2796 篇 · 第 33 / 56 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 33 / 56 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>
@@ -35,6 +35,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-23**|**Supervise What Survives: Geometry-Guided VLA Adaptation from Synthetic Robot Videos**|Unconfirmed|[2606.24448](http://arxiv.org/abs/2606.24448)|null|
+|**2026-06-22**|**Verifiable Foundation Models for Robot Safety**|Unconfirmed|[2606.23754](http://arxiv.org/abs/2606.23754)|null|
 |**2026-06-22**|**LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models**|Unconfirmed|[2606.23686](http://arxiv.org/abs/2606.23686)|**[link](https://libero-safety.github.io/)**|
 |**2026-06-22**|**Flatness Preserves Instruction Following in Vision-Language-Action Models**|Unconfirmed|[2606.23641](http://arxiv.org/abs/2606.23641)|null|
 |**2026-06-22**|**dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models**|Unconfirmed|[2606.23623](http://arxiv.org/abs/2606.23623)|null|
@@ -83,12 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-16**|**Uncertainty Quantification for Flow-Based Vision-Language-Action Models**|Unconfirmed|[2606.18043](http://arxiv.org/abs/2606.18043)|null|
 |**2026-06-16**|**ThinkingVLA: Interleaved Vision and Language Reasoning for Robotic Manipulation**|Unconfirmed|[2606.17937](http://arxiv.org/abs/2606.17937)|null|
 |**2026-06-16**|**PearlVLA: Progressive Embodied Action-Plan Refinement in Latent Space**|Unconfirmed|[2606.17924](http://arxiv.org/abs/2606.17924)|null|
-|**2026-06-17**|**Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models**|Unconfirmed|[2606.17846](http://arxiv.org/abs/2606.17846)|null|
-|**2026-06-16**|**MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2606.17598](http://arxiv.org/abs/2606.17598)|**[link](https://github.com/microsoft/MuseVLA)**|
 
 </div>
 
-<p class="page-summary">共 2796 篇 · 第 33 / 56 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2798 篇 · 第 33 / 56 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 26 / 133 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 26 / 133 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-07**|**FreqDoor: A Hidden Trojan in the Frequency Domain for Backdoor Attacks on Vision-Language Models**|Unconfirmed|[2609.07048](http://arxiv.org/abs/2609.07048)|null|
+|**2026-09-07**|**Re-calibrated Contrastive Loss for Transformation-Aware Prompt Conditioning in Vision-Language Models**|Unconfirmed|[2609.06967](http://arxiv.org/abs/2609.06967)|**[link](https://github.com/SoongE/ReCalCon)**|
+|**2026-09-07**|**CARDEA: Auditable Reasoning Grounded in Spatial Evidence for End-to-End Coronary Angiography Interpretation**|Unconfirmed|[2609.06931](http://arxiv.org/abs/2609.06931)|**[link](https://huggingface.co/benbayibaurba/cardea-v0.)**|
 |**2026-09-07**|**BEFORE THE FLIP: Measuring Hidden Score Shifts In Quantized Vision Language Models Before The Answer Changes for Visual Question Answering**|Unconfirmed|[2609.06922](http://arxiv.org/abs/2609.06922)|null|
 |**2026-09-07**|**Contextual Observer Grounding: Evaluating Situated Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2609.06880](http://arxiv.org/abs/2609.06880)|null|
 |**2026-09-04**|**Same Trajectory, Contradictory Rewards (ROBORMBENCH): Paraphrase Fragility in Vision Language Reward Models**|Unconfirmed|[2609.05401](http://arxiv.org/abs/2609.05401)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-02**|**Lightweight Adaptation of General-Purpose VLMs for Multispectral and SAR Image Understanding**|Unconfirmed|[2609.02187](http://arxiv.org/abs/2609.02187)|null|
 |**2026-09-02**|**Federated LoRA Adaptation of BiomedCLIP Across Four International Chest X-Ray Cohorts**|Unconfirmed|[2609.02101](http://arxiv.org/abs/2609.02101)|null|
 |**2026-09-02**|**Test-Time Logit Prompting for Source-Free Missing Modality Adaptation**|Unconfirmed|[2609.02039](http://arxiv.org/abs/2609.02039)|null|
-|**2026-09-02**|**Detecting Object Hallucinations in Large Vision-Language Models via Cross-Modal Attention Drifts and Mask-Based Verification**|Unconfirmed|[2609.02028](http://arxiv.org/abs/2609.02028)|null|
-|**2026-09-02**|**Who Drives the Probability Game of VLMs? A Temporal Causal Drive Evaluation Framework**|Unconfirmed|[2609.02000](http://arxiv.org/abs/2609.02000)|null|
-|**2026-09-01**|**MERGED: Multimodal Entity Resolution via Generated Expert Reasoning Distillation**|Unconfirmed|[2609.01913](http://arxiv.org/abs/2609.01913)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 26 / 133 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 26 / 133 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>

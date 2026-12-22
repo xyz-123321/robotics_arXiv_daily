@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 67 / 133 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 67 / 133 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
+|**2026-03-13**|**MotionAnymesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins**|Unconfirmed|[2603.12936](http://arxiv.org/abs/2603.12936)|null|
+|**2026-03-13**|**Rethinking VLMs for Image Forgery Detection and Localization**|Unconfirmed|[2603.12930](http://arxiv.org/abs/2603.12930)|**[link](https://github.com/sha0fengGuo/IFDL-VLM)**|
 |**2026-03-13**|**Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models**|Unconfirmed|[2603.12893](http://arxiv.org/abs/2603.12893)|**[link](https://github.com/NVlabs/finite-difference-flow-optimization)**|
 |**2026-03-13**|**NanoVDR: Distilling a 2B Vision-Language Retriever into a 70M Text-Only Encoder for Visual Document Retrieval**|Unconfirmed|[2603.12824](http://arxiv.org/abs/2603.12824)|null|
 |**2026-03-13**|**Adaptive Vision-Language Model Routing for Computer Use Agents**|Unconfirmed|[2603.12823](http://arxiv.org/abs/2603.12823)|**[link](https://github.com/vllm-project/semantic-router)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-11**|**COHORT: Hybrid RL for Collaborative Large DNN Inference on Multi-Robot Systems Under Real-Time Constraints**|Unconfirmed|[2603.10436](http://arxiv.org/abs/2603.10436)|null|
 |**2026-03-11**|**From Imitation to Intuition: Intrinsic Reasoning for Open-Instance Video Classification**|Unconfirmed|[2603.10300](http://arxiv.org/abs/2603.10300)|null|
 |**2026-03-11**|**Hybrid Self-evolving Structured Memory for GUI Agents**|Unconfirmed|[2603.10291](http://arxiv.org/abs/2603.10291)|null|
-|**2026-03-10**|**Delta-K: Boosting Multi-Instance Generation via Cross-Attention Augmentation**|Unconfirmed|[2603.10210](http://arxiv.org/abs/2603.10210)|null|
-|**2026-03-10**|**BEACON: Language-Conditioned Navigation Affordance Prediction under Occlusion**|Unconfirmed|[2603.09961](http://arxiv.org/abs/2603.09961)|**[link](https://xin-yu-gao.github.io/beacon)**|
-|**2026-03-10**|**MedMASLab: A Unified Orchestration Framework for Benchmarking Multimodal Medical Multi-Agent Systems**|Unconfirmed|[2603.09909](http://arxiv.org/abs/2603.09909)|**[link](https://github.com/NUS-Project/MedMASLab/)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 67 / 133 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 67 / 133 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

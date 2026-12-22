@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 112 / 133 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 112 / 133 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-11**|**Adaptive Cache Enhancement for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2508.07570](http://arxiv.org/abs/2508.07570)|null|
+|**2025-08-10**|**FormCoach: Lift Smarter, Not Harder**|Unconfirmed|[2508.07501](http://arxiv.org/abs/2508.07501)|null|
+|**2025-08-10**|**Freeze and Reveal: Exposing Modality Bias in Vision-Language Models**|Unconfirmed|[2508.07432](http://arxiv.org/abs/2508.07432)|null|
 |**2025-08-10**|**AgriVLN: Vision-and-Language Navigation for Agricultural Robots**|Unconfirmed|[2508.07406](http://arxiv.org/abs/2508.07406)|**[link](https://github.com/AlexTraveling/AgriVLN)**|
 |**2025-08-10**|**Small-Large Collaboration: Training-efficient Concept Personalization for Large VLM using a Meta Personalized Small VLM**|Unconfirmed|[2508.07260](http://arxiv.org/abs/2508.07260)|**[link](https://github.com/Hhankyangg/SLC)**|
 |**2025-08-08**|**Uncertainty-quantified Rollout Policy Adaptation for Unlabelled Cross-domain Temporal Grounding**|Unconfirmed|[2508.06317](http://arxiv.org/abs/2508.06317)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-01**|**Decouple before Align: Visual Disentanglement Enhances Prompt Tuning**|Unconfirmed|[2508.00395](http://arxiv.org/abs/2508.00395)|**[link](https://github.com/Ferenas/DAPT)**|
 |**2025-08-01**|**SA-GCS: Semantic-Aware Gaussian Curriculum Scheduling for UAV Vision-Language Navigation**|Unconfirmed|[2508.00390](http://arxiv.org/abs/2508.00390)|null|
 |**2025-08-01**|**CoRGI: Verified Chain-of-Thought Reasoning with Visual Grounding**|Unconfirmed|[2508.00378](http://arxiv.org/abs/2508.00378)|null|
-|**2025-08-01**|**Analyze-Prompt-Reason: A Collaborative Agent-Based Framework for Multi-Image Vision-Language Reasoning**|Unconfirmed|[2508.00356](http://arxiv.org/abs/2508.00356)|null|
-|**2025-08-01**|**Evaluating the Efficacy of Large Language Models for Generating Fine-Grained Visual Privacy Policies in Homes**|Unconfirmed|[2508.00321](http://arxiv.org/abs/2508.00321)|null|
-|**2025-08-01**|**DocTron-Formula: Generalized Formula Recognition in Complex and Structured Scenarios**|Unconfirmed|[2508.00311](http://arxiv.org/abs/2508.00311)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 112 / 133 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 112 / 133 页 · 显示 5551–5600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-111.html" rel="prev">上一页</a>

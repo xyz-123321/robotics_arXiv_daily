@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 36 / 133 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 36 / 133 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-30**|**Beyond Visual Ambiguity: Guiding Robust Monocular Depth Estimation in Challenging Scenarios via Detailed Long Captions**|Unconfirmed|[2607.28285](http://arxiv.org/abs/2607.28285)|null|
+|**2026-07-30**|**Theia: Large-Scale Multimodal Captioning and Automated Validation of the Incidents1M Dataset for Data-Free Distillation**|Unconfirmed|[2607.28269](http://arxiv.org/abs/2607.28269)|null|
+|**2026-07-30**|**FaithEyes: Towards Faithful Tool Use via Multi-Agent Process-Image Verification**|Unconfirmed|[2607.28225](http://arxiv.org/abs/2607.28225)|**[link](https://github.com/Mosi-AI/FaithEyes)**|
 |**2026-07-30**|**Scaling Vision-Language Models Is Not Enough to Mitigate Bias**|Unconfirmed|[2607.28211](http://arxiv.org/abs/2607.28211)|null|
 |**2026-07-30**|**One Anchor for All: Unified Multilingual and Multimodal Safety Alignment for LVLMs**|Unconfirmed|[2607.27917](http://arxiv.org/abs/2607.27917)|null|
 |**2026-07-30**|**A Cross-Architecture Audit of Direction-Based Inference-Time Defences in Vision-Language Models**|Unconfirmed|[2607.27910](http://arxiv.org/abs/2607.27910)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-27**|**Test-Time Adaptation via Dual Distillation for Videos Under Severe Distribution Shifts**|Unconfirmed|[2607.24611](http://arxiv.org/abs/2607.24611)|null|
 |**2026-07-27**|**CADER: Confidence-Aware Dynamic Evidence Reasoning for Long-Video Understanding**|Unconfirmed|[2607.24582](http://arxiv.org/abs/2607.24582)|null|
 |**2026-07-27**|**DeCoRAG: Cognitive Decoupling and Semantic-Aware Cropping for Complex Document Understanding**|Unconfirmed|[2607.24554](http://arxiv.org/abs/2607.24554)|null|
-|**2026-07-27**|**DecoupleMix: Decoupled Ratio Search and Convex Allocation for Scalable VLM Data Recipes**|Unconfirmed|[2607.24516](http://arxiv.org/abs/2607.24516)|null|
-|**2026-07-27**|**Bigger or Cheaper? Scale and Quantization Effects on Uncertainty Signals in Vision-Language Models Under Image Degradation**|Unconfirmed|[2607.24440](http://arxiv.org/abs/2607.24440)|**[link](https://github.com/Asif-Ferdous/vlm-scale-quant)**|
-|**2026-07-27**|**MAViE: A Multi-scale Adaptive Vision Encoder for Fine-grained Visual Perception and Efficient Multimodal Reasoning**|Unconfirmed|[2607.24424](http://arxiv.org/abs/2607.24424)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 36 / 133 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 36 / 133 页 · 显示 1751–1800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-35.html" rel="prev">上一页</a>

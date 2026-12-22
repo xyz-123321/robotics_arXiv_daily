@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 75 / 133 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 75 / 133 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-02-10**|**Kelix Technique Report**|Unconfirmed|[2602.09843](http://arxiv.org/abs/2602.09843)|null|
+|**2026-02-10**|**SAKED: Mitigating Hallucination in Large Vision-Language Models via Stability-Aware Knowledge Enhanced Decoding**|Unconfirmed|[2602.09825](http://arxiv.org/abs/2602.09825)|null|
+|**2026-02-10**|**GenSeg-R1: RL-Driven Vision-Language Grounding for Fine-Grained Referring Segmentation**|Unconfirmed|[2602.09701](http://arxiv.org/abs/2602.09701)|null|
 |**2026-02-10**|**AGMark: Attention-Guided Dynamic Watermarking for Large Vision-Language Models**|Unconfirmed|[2602.09611](http://arxiv.org/abs/2602.09611)|null|
 |**2026-02-10**|**Delving into Spectral Clustering with Vision-Language Representations**|Unconfirmed|[2602.09586](http://arxiv.org/abs/2602.09586)|null|
 |**2026-02-10**|**Scalpel: Fine-Grained Alignment of Attention Activation Manifolds via Mixture Gaussian Bridges to Mitigate Multimodal Hallucination**|Unconfirmed|[2602.09541](http://arxiv.org/abs/2602.09541)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-05**|**GenArena: How Can We Achieve Human-Aligned Evaluation for Visual Generation Tasks?**|Unconfirmed|[2602.06013](http://arxiv.org/abs/2602.06013)|**[link](https://genarena.github.io/)**|
 |**2026-02-05**|**Focus-Scan-Refine: From Human Visual Perception to Efficient Visual Token Pruning**|Unconfirmed|[2602.05809](http://arxiv.org/abs/2602.05809)|**[link](https://github.com/ILOT-code/FSR)**|
 |**2026-02-05**|**Allocentric Perceiver: Disentangling Allocentric Reasoning from Egocentric Visual Priors via Frame Instantiation**|Unconfirmed|[2602.05789](http://arxiv.org/abs/2602.05789)|null|
-|**2026-02-05**|**Ethology of Latent Spaces**|Unconfirmed|[2602.05710](http://arxiv.org/abs/2602.05710)|**[link](https://paragraphe.univ-paris8.fr/IMG/pdf/programme_colloque_his9_campuscondorcet_v3.pdf)**|
-|**2026-02-05**|**LoGoSeg: Integrating Local and Global Features for Open-Vocabulary Semantic Segmentation**|Unconfirmed|[2602.05578](http://arxiv.org/abs/2602.05578)|null|
-|**2026-02-05**|**TangramSR: Can Vision-Language Models Reason in Continuous Geometric Space?**|Unconfirmed|[2602.05570](http://arxiv.org/abs/2602.05570)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 75 / 133 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 75 / 133 页 · 显示 3701–3750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-74.html" rel="prev">上一页</a>

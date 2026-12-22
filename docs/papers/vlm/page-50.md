@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 50 / 133 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 50 / 133 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-12**|**Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning**|Unconfirmed|[2605.11659](http://arxiv.org/abs/2605.11659)|null|
+|**2026-05-12**|**Unlocking UML Class Diagram Understanding in Vision Language Models**|Unconfirmed|[2605.11634](http://arxiv.org/abs/2605.11634)|null|
+|**2026-05-12**|**SpatialForge: Bootstrapping 3D-Aware Spatial Reasoning from Open-World 2D Images**|Unconfirmed|[2605.11462](http://arxiv.org/abs/2605.11462)|null|
 |**2026-05-12**|**20/20 Vision Language Models: A Prescription for Better VLMs through Data Curation Alone**|Unconfirmed|[2605.11405](http://arxiv.org/abs/2605.11405)|**[link](https://www.datologyai.com/)**|
 |**2026-05-11**|**Vision2Code: A Multi-Domain Benchmark for Evaluating Image-to-Code Generation**|Unconfirmed|[2605.11307](http://arxiv.org/abs/2605.11307)|**[link](https://image2code.github.io/vision2code/)**|
 |**2026-05-11**|**RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark**|Unconfirmed|[2605.10921](http://arxiv.org/abs/2605.10921)|**[link](https://robomemarena.github.io)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-07**|**Uncovering Entity Identity Confusion in Multimodal Knowledge Editing**|Unconfirmed|[2605.06096](http://arxiv.org/abs/2605.06096)|null|
 |**2026-05-07**|**Towards Self-Explainable Document Visual Question Answering with Chain-of-Explanation Predictions**|Unconfirmed|[2605.06058](http://arxiv.org/abs/2605.06058)|null|
 |**2026-05-07**|**Fusion in Your Way: Aligning Image Fusion with Heterogeneous Demands via Direct Preference Optimization**|Unconfirmed|[2605.06049](http://arxiv.org/abs/2605.06049)|null|
-|**2026-05-07**|**PlotPick: AI-powered batch extraction of numerical data from scientific figures**|Unconfirmed|[2605.06021](http://arxiv.org/abs/2605.06021)|**[link](https://plotpick.streamlit.app)**|
-|**2026-05-07**|**4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding**|Unconfirmed|[2605.05997](http://arxiv.org/abs/2605.05997)|**[link](https://github.com/zhangquanchen/4DThinker)**|
-|**2026-05-07**|**Plug-and-play Class-aware Knowledge Injection for Prompt Learning with Visual-Language Model**|Unconfirmed|[2605.05910](http://arxiv.org/abs/2605.05910)|**[link](https://github.com/yjh576/CAKI}{this)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 50 / 133 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 50 / 133 页 · 显示 2451–2500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-49.html" rel="prev">上一页</a>

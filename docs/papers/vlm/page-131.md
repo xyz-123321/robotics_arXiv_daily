@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 131 / 133 页 · 显示 6501–6550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 131 / 133 页 · 显示 6501–6550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-130.html" rel="prev">上一页</a>
@@ -33,6 +33,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-17**|**UI-E2I-Synth: Advancing GUI Grounding with Large-Scale Instruction Synthesis**|Unconfirmed|[2504.11257](http://arxiv.org/abs/2504.11257)|null|
+|**2025-04-15**|**R-TPT: Improving Adversarial Robustness of Vision-Language Models through Test-Time Prompt Tuning**|Unconfirmed|[2504.11195](http://arxiv.org/abs/2504.11195)|**[link](https://github.com/TomSheng21/R-TPT)**|
+|**2025-06-30**|**Benchmarking Vision Language Models on German Factual Data**|Unconfirmed|[2504.11108](http://arxiv.org/abs/2504.11108)|null|
 |**2025-04-16**|**Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR**|Unconfirmed|[2504.11101](http://arxiv.org/abs/2504.11101)|**[link](https://github.com/Aslan-yulong/consensus-entropy)**|
 |**2025-04-15**|**QAVA: Query-Agnostic Visual Attack to Large Vision-Language Models**|Unconfirmed|[2504.11038](http://arxiv.org/abs/2504.11038)|**[link](https://github.com/btzyd/qava)**|
 |**2025-04-15**|**LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation**|Unconfirmed|[2504.10854](http://arxiv.org/abs/2504.10854)|null|
@@ -80,13 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-08**|**OmniSVG: A Unified Scalable Vector Graphics Generation Model**|Unconfirmed|[2504.06263](http://arxiv.org/abs/2504.06263)|**[link](https://omnisvg.github.io/)**|
 |**2025-04-08**|**Latent Multimodal Reconstruction for Misinformation Detection**|Unconfirmed|[2504.06010](http://arxiv.org/abs/2504.06010)|**[link](https://github.com/stevejpapad/miscaptioned-image-reconstruction)**|
 |**2025-04-08**|**Measuring Déjà vu Memorization Efficiently**|Unconfirmed|[2504.05651](http://arxiv.org/abs/2504.05651)|null|
-|**2025-04-08**|**A Lightweight Large Vision-language Model for Multimodal Medical Images**|Unconfirmed|[2504.05575](http://arxiv.org/abs/2504.05575)|null|
-|**2025-04-10**|**ChartQAPro: A More Diverse and Challenging Benchmark for Chart Question Answering**|Unconfirmed|[2504.05506](http://arxiv.org/abs/2504.05506)|**[link](https://github.com/vis-nlp/ChartQAPro)**|
-|**2025-04-07**|**Trust Through Transparency: Explainable Social Navigation for Autonomous Mobile Robots via Vision-Language Models**|Unconfirmed|[2504.05477](http://arxiv.org/abs/2504.05477)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 131 / 133 页 · 显示 6501–6550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 131 / 133 页 · 显示 6501–6550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-130.html" rel="prev">上一页</a>

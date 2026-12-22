@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 96 / 133 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 96 / 133 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-31**|**Spatial-SSRL: Enhancing Spatial Understanding via Self-Supervised Reinforcement Learning**|Unconfirmed|[2510.27606](http://arxiv.org/abs/2510.27606)|null|
+|**2025-10-31**|**From Pixels to Paths: A Multi-Agent Framework for Editable Scientific Illustration**|Unconfirmed|[2510.27452](http://arxiv.org/abs/2510.27452)|null|
+|**2025-10-31**|**Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds**|Unconfirmed|[2510.27391](http://arxiv.org/abs/2510.27391)|null|
 |**2025-10-31**|**FOCUS: Efficient Keyframe Selection for Long Video Understanding**|Unconfirmed|[2510.27280](http://arxiv.org/abs/2510.27280)|**[link](https://github.com/NUS-HPC-AI-Lab/FOCUS)**|
 |**2025-10-31**|**T3: Test-Time Model Merging in VLMs for Zero-Shot Medical Imaging Analysis**|Unconfirmed|[2510.27265](http://arxiv.org/abs/2510.27265)|**[link](https://github.com/Razaimam45/TCube)**|
 |**2025-10-31**|**ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models**|Unconfirmed|[2510.27256](http://arxiv.org/abs/2510.27256)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-28**|**HistoLens: An Interactive XAI Toolkit for Verifying and Mitigating Flaws in Vision-Language Models for Histopathology**|Unconfirmed|[2510.24115](http://arxiv.org/abs/2510.24115)|null|
 |**2025-10-28**|**PFEA: An LLM-based High-Level Natural Language Planning and Feedback Embodied Agent for Human-Centered AI**|Unconfirmed|[2510.24109](http://arxiv.org/abs/2510.24109)|null|
 |**2025-10-28**|**Enhancing CLIP Robustness via Cross-Modality Alignment**|Unconfirmed|[2510.24038](http://arxiv.org/abs/2510.24038)|null|
-|**2025-10-28**|**Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks**|Unconfirmed|[2510.24010](http://arxiv.org/abs/2510.24010)|null|
-|**2025-10-28**|**Reasoning Visual Language Model for Chest X-Ray Analysis**|Unconfirmed|[2510.23968](http://arxiv.org/abs/2510.23968)|null|
-|**2025-10-27**|**Latent Chain-of-Thought for Visual Reasoning**|Unconfirmed|[2510.23925](http://arxiv.org/abs/2510.23925)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 96 / 133 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 96 / 133 页 · 显示 4751–4800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-95.html" rel="prev">上一页</a>

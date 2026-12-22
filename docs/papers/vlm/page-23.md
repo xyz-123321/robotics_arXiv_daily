@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 23 / 133 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 23 / 133 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-18**|**ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction**|Unconfirmed|[2609.21755](http://arxiv.org/abs/2609.21755)|null|
+|**2026-09-18**|**Configurable Multi-Stage Vision Pipeline for Crop Disease and Pest Diagnosis**|Unconfirmed|[2609.21651](http://arxiv.org/abs/2609.21651)|null|
+|**2026-09-18**|**From Retrieval to Recognition:How Vision--Language Models Become OCR Specialists**|Unconfirmed|[2609.21543](http://arxiv.org/abs/2609.21543)|null|
 |**2026-09-18**|**FORTE: Task-Adaptive Force Capability Optimization for Mobile Manipulators**|Unconfirmed|[2609.21497](http://arxiv.org/abs/2609.21497)|**[link](https://github.com/yeying256/FORTE)**|
 |**2026-09-18**|**A Scene Language Model for Open-Vocabulary Scene Mapping**|Unconfirmed|[2609.21400](http://arxiv.org/abs/2609.21400)|null|
 |**2026-09-18**|**ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation**|Unconfirmed|[2609.21369](http://arxiv.org/abs/2609.21369)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|Unconfirmed|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
 |**2026-09-16**|**Understanding Dynamic Scenes at Gigapixel Scale: Wide-Area Spatio-Temporal Perception from UAVs**|Unconfirmed|[2609.18210](http://arxiv.org/abs/2609.18210)|null|
 |**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|Unconfirmed|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
-|**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|Unconfirmed|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
-|**2026-09-15**|**Tables Decoded: DELTA for Structure, TARQA for Understanding**|Unconfirmed|[2609.17458](http://arxiv.org/abs/2609.17458)|**[link](https://github.com/Tihiitborg/Tables-Decoded)**|
-|**2026-09-15**|**BrainFocus: EEG-Guided ROI Selection for Efficient Vision-Language Models**|Unconfirmed|[2609.17443](http://arxiv.org/abs/2609.17443)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 23 / 133 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 23 / 133 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

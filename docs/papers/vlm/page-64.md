@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 64 / 133 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 64 / 133 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-23**|**Parameter-efficient Prompt Tuning and Hierarchical Textual Guidance for Few-shot Whole Slide Image Classification**|Unconfirmed|[2603.21504](http://arxiv.org/abs/2603.21504)|**[link](https://github.com/Jayanie/HIPSS)**|
+|**2026-03-23**|**Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models**|Unconfirmed|[2603.21484](http://arxiv.org/abs/2603.21484)|null|
+|**2026-03-23**|**ALADIN:Attribute-Language Distillation Network for Person Re-Identification**|Unconfirmed|[2603.21482](http://arxiv.org/abs/2603.21482)|null|
 |**2026-03-22**|**ResPrune: Text-Conditioned Subspace Reconstruction for Visual Token Pruning in Large Vision-Language Models**|Unconfirmed|[2603.21105](http://arxiv.org/abs/2603.21105)|null|
 |**2026-03-22**|**NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection**|Unconfirmed|[2603.21069](http://arxiv.org/abs/2603.21069)|null|
 |**2026-03-22**|**When Minor Edits Matter: LLM-Driven Prompt Attack for Medical VLM Robustness in Ultrasound**|Unconfirmed|[2603.21047](http://arxiv.org/abs/2603.21047)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-19**|**Perceptio: Perception Enhanced Vision Language Models via Spatial Token Generation**|Unconfirmed|[2603.18795](http://arxiv.org/abs/2603.18795)|null|
 |**2026-03-19**|**Balanced Thinking: Improving Chain of Thought Training in Vision Language Models**|Unconfirmed|[2603.18656](http://arxiv.org/abs/2603.18656)|null|
 |**2026-03-19**|**Agentic Flow Steering and Parallel Rollout Search for Spatially Grounded Text-to-Image Generation**|Unconfirmed|[2603.18627](http://arxiv.org/abs/2603.18627)|null|
-|**2026-03-19**|**GenVideoLens: Where LVLMs Fall Short in AI-Generated Video Detection?**|Unconfirmed|[2603.18625](http://arxiv.org/abs/2603.18625)|null|
-|**2026-03-19**|**Complementary Text-Guided Attention for Zero-Shot Adversarial Robustness**|Unconfirmed|[2603.18598](http://arxiv.org/abs/2603.18598)|null|
-|**2026-03-19**|**HiMu: Hierarchical Multimodal Frame Selection for Long Video Question Answering**|Unconfirmed|[2603.18558](http://arxiv.org/abs/2603.18558)|**[link](https://danbenami.github.io/HiMu.io/)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 64 / 133 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 64 / 133 页 · 显示 3151–3200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-63.html" rel="prev">上一页</a>

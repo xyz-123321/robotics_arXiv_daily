@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 84 / 90 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 84 / 90 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-26**|**URPlanner: A Universal Paradigm For Collision-Free Robotic Motion Planning Based on Deep Reinforcement Learning**|Unconfirmed|[2505.20175](http://arxiv.org/abs/2505.20175)|null|
+|**2025-05-27**|**MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents**|Unconfirmed|[2505.20148](http://arxiv.org/abs/2505.20148)|**[link](https://github.com/mineanybuild/mineanybuild)**|
+|**2025-05-26**|**Inverse Q-Learning Done Right: Offline Imitation Learning in $Q^π$ -Realizable MDPs**|Unconfirmed|[2505.19946](http://arxiv.org/abs/2505.19946)|null|
+|**2025-05-26**|**TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning**|Unconfirmed|[2505.19769](http://arxiv.org/abs/2505.19769)|null|
 |**2025-05-26**|**Extremum Flow Matching for Offline Goal Conditioned Reinforcement Learning**|Unconfirmed|[2505.19717](http://arxiv.org/abs/2505.19717)|null|
 |**2025-05-25**|**Structured Reinforcement Learning for Combinatorial Decision-Making**|Unconfirmed|[2505.19053](http://arxiv.org/abs/2505.19053)|**[link](https://github.com/tumbais/structured-rl)**|
 |**2025-05-25**|**WorldEval: World Model as Real-World Robot Policies Evaluator**|Unconfirmed|[2505.19017](http://arxiv.org/abs/2505.19017)|**[link](https://worldeval.github.io)**|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-20**|**RLVR-World: Training World Models with Reinforcement Learning**|Unconfirmed|[2505.13934](http://arxiv.org/abs/2505.13934)|**[link](https://github.com/thuml/RLVR-World)**|
 |**2025-05-20**|**Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning**|Unconfirmed|[2505.13925](http://arxiv.org/abs/2505.13925)|null|
 |**2025-05-20**|**Learning to Insert for Constructive Neural Vehicle Routing Solver**|Unconfirmed|[2505.13904](http://arxiv.org/abs/2505.13904)|null|
-|**2025-05-20**|**Structured Agent Distillation for Large Language Model**|Unconfirmed|[2505.13820](http://arxiv.org/abs/2505.13820)|null|
-|**2025-05-21**|**Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation**|Unconfirmed|[2505.13667](http://arxiv.org/abs/2505.13667)|null|
-|**2025-05-19**|**TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion**|Unconfirmed|[2505.13549](http://arxiv.org/abs/2505.13549)|null|
-|**2025-05-19**|**GraspMolmo: Generalizable Task-Oriented Grasping via Large-Scale Synthetic Data Generation**|Unconfirmed|[2505.13441](http://arxiv.org/abs/2505.13441)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 84 / 90 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 84 / 90 页 · 显示 4151–4200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-83.html" rel="prev">上一页</a>

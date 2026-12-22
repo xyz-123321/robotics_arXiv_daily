@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 90 / 133 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 90 / 133 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-02**|**Reasoning-Aware Multimodal Fusion for Hateful Video Detection**|Unconfirmed|[2512.02743](http://arxiv.org/abs/2512.02743)|**[link](https://github.com/Multimodal-Intelligence-Lab-MIL/RAMF)**|
+|**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
+|**2025-12-02**|**Emergent Bayesian Behaviour and Optimal Cue Combination in LLMs**|Unconfirmed|[2512.02719](http://arxiv.org/abs/2512.02719)|null|
 |**2025-12-02**|**GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding**|Unconfirmed|[2512.02715](http://arxiv.org/abs/2512.02715)|null|
 |**2025-12-02**|**VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm**|Unconfirmed|[2512.02700](http://arxiv.org/abs/2512.02700)|**[link](https://github.com/Casey-bit/VLMPruner)**|
 |**2025-12-02**|**GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization**|Unconfirmed|[2512.02697](http://arxiv.org/abs/2512.02697)|**[link](https://github.com/MiliLab/GeoBridge)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-26**|**Automated Protein Motif Localization using Concept Activation Vectors in Protein Language Model Embedding Space**|Unconfirmed|[2511.21614](http://arxiv.org/abs/2511.21614)|null|
 |**2025-11-26**|**VacuumVLA: Boosting VLA Capabilities via a Unified Suction and Gripping Tool for Complex Robotic Manipulation**|Unconfirmed|[2511.21557](http://arxiv.org/abs/2511.21557)|null|
 |**2025-11-26**|**$\mathcal{E}_0$ : Enhancing Generalization and Fine-Grained Control in VLA Models via Continuized Discrete Diffusion**|Unconfirmed|[2511.21542](http://arxiv.org/abs/2511.21542)|null|
-|**2025-11-26**|**Video Generation Models Are Good Latent Reward Models**|Unconfirmed|[2511.21541](http://arxiv.org/abs/2511.21541)|null|
-|**2025-11-26**|**EoS-FM: Can an Ensemble of Specialist Models act as a Generalist Feature Extractor?**|Unconfirmed|[2511.21523](http://arxiv.org/abs/2511.21523)|**[link](https://github.com/pierreadorni/EoS-FM)**|
-|**2025-11-26**|**IntAttention: A Fully Integer Attention Pipeline for Efficient Edge Inference**|Unconfirmed|[2511.21513](http://arxiv.org/abs/2511.21513)|**[link](https://github.com/WanliZhong/IntAttention)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 90 / 133 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 90 / 133 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>

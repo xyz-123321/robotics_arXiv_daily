@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 14 / 133 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 14 / 133 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|Korea University<br>Amazon <small>[Source](https://arxiv.org/html/2610.37019)</small>|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
+|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|Li Auto Inc <small>[Source](https://arxiv.org/html/2610.36986)</small>|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
+|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|University of California, Los Angeles<br>Transtreams Technologies <small>[Source](https://arxiv.org/html/2610.36978)</small>|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
 |**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|HKUST<br>National University of Singapore <small>[Source](https://arxiv.org/html/2610.36925)</small>|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
 |**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|Shanghai Jiao Tong University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.36877)</small>|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
 |**2026-10-27**|**Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs**|KAIST<br>AITRICS <small>[Source](https://arxiv.org/html/2610.36671)</small>|[2610.36671](http://arxiv.org/abs/2610.36671)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Unconfirmed|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
 |**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|Temple University <small>[Source](https://arxiv.org/html/2610.32220)</small>|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
 |**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
-|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Virginia Tech <small>[Source](https://arxiv.org/html/2610.32182)</small>|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
-|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Beijing Institute of Technology<br>Shenzhen MSU-BIT University <small>[Source](https://arxiv.org/html/2610.32146)</small>|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
-|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Rice University<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.31670)</small>|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 14 / 133 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 14 / 133 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

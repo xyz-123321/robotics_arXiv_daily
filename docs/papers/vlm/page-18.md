@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 18 / 133 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 18 / 133 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-08**|**Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation**|Unconfirmed|[2610.11622](http://arxiv.org/abs/2610.11622)|null|
+|**2026-10-08**|**EVIE: Evidence-Vector-Informed Embeddings for Visual Document Retrieval**|Unconfirmed|[2610.11553](http://arxiv.org/abs/2610.11553)|null|
+|**2026-10-08**|**SAGE: Sink-Aware Guided Emphasis for Visual Grounding in Vision-Language Decoders**|Unconfirmed|[2610.11469](http://arxiv.org/abs/2610.11469)|null|
 |**2026-10-08**|**Rewiring Semantics, Dynamics, and Control: A Simple yet Effective Action-Centric Tri-Stream Transformer**|Unconfirmed|[2610.11416](http://arxiv.org/abs/2610.11416)|null|
 |**2026-10-08**|**Rethinking Contrastive Loss in CLIP Post-training: A Complementary Framework with Frozen Text Encoder**|Unconfirmed|[2610.11374](http://arxiv.org/abs/2610.11374)|**[link](https://github.com/showstarpro/ComCLIP.git)**|
 |**2026-10-07**|**Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models**|Unconfirmed|[2610.10526](http://arxiv.org/abs/2610.10526)|**[link](https://sttawm.github.io/rephrase-before-you-act)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Readout Blindness: VLM Scores Miss the Spatial Direction Their Frozen Encoders Retain**|Unconfirmed|[2610.06324](http://arxiv.org/abs/2610.06324)|null|
 |**2026-10-05**|**Future Anchored Verification and Online Recovery for World Action Models**|Unconfirmed|[2610.06280](http://arxiv.org/abs/2610.06280)|null|
 |**2026-10-05**|**EORestore-Agent: Fidelity-Guided Agentic Restoration of Remote Sensing Images with Composite Degradations**|Unconfirmed|[2610.06196](http://arxiv.org/abs/2610.06196)|null|
-|**2026-10-05**|**Efficient Test-time Adaptation through Candidate Verification and Divergence Shifts**|Unconfirmed|[2610.06147](http://arxiv.org/abs/2610.06147)|null|
-|**2026-10-05**|**Benchmarking Jailbreak Guardrails for Embodied Agents**|Unconfirmed|[2610.06122](http://arxiv.org/abs/2610.06122)|null|
-|**2026-10-05**|**ROT: Rotating Hidden States towards Contextual Vectors for Hallucination Mitigation in LVLMs**|Unconfirmed|[2610.06056](http://arxiv.org/abs/2610.06056)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 18 / 133 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 18 / 133 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

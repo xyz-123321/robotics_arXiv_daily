@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 49 / 133 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 49 / 133 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-14**|**Chain-of-Procedure: Hierarchical Visual-Language Reasoning for Procedural QA**|Unconfirmed|[2605.14928](http://arxiv.org/abs/2605.14928)|null|
+|**2026-05-14**|**SteerSeg: Attention Steering for Reasoning Video Segmentation**|Unconfirmed|[2605.14908](http://arxiv.org/abs/2605.14908)|**[link](https://steerseg.github.io)**|
+|**2026-05-14**|**MemLens: Benchmarking Multimodal Long-Term Memory in Large Vision-Language Models**|Unconfirmed|[2605.14906](http://arxiv.org/abs/2605.14906)|**[link](https://github.com/xrenaf/MEMLENS)**|
 |**2026-05-14**|**Your CLIP has 164 dimensions of noise: Exploring the embeddings covariance eigenspectrum of contrastively pretrained vision-language transformers**|Unconfirmed|[2605.14893](http://arxiv.org/abs/2605.14893)|null|
 |**2026-05-14**|**Exploring Vision-Language Models for Online Signature Verification: A Zero-Shot Capability Study**|Unconfirmed|[2605.14845](http://arxiv.org/abs/2605.14845)|null|
 |**2026-05-14**|**Exploring Bottlenecks in VLM-LLM Navigation: How 3D Scene Understanding Capability Impacts Zero-Shot VLN**|Unconfirmed|[2605.14801](http://arxiv.org/abs/2605.14801)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-12**|**Urban Risk-Aware Navigation via VQA-Based Event Maps for People with Low Vision**|Unconfirmed|[2605.11782](http://arxiv.org/abs/2605.11782)|null|
 |**2026-05-12**|**Allegory of the Cave: Measurement-Grounded Vision-Language Learning**|Unconfirmed|[2605.11727](http://arxiv.org/abs/2605.11727)|null|
 |**2026-05-12**|**CaC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating**|Unconfirmed|[2605.11723](http://arxiv.org/abs/2605.11723)|null|
-|**2026-05-12**|**Reviving In-domain Fine-tuning Methods for Source-Free Cross-domain Few-shot Learning**|Unconfirmed|[2605.11659](http://arxiv.org/abs/2605.11659)|null|
-|**2026-05-12**|**Unlocking UML Class Diagram Understanding in Vision Language Models**|Unconfirmed|[2605.11634](http://arxiv.org/abs/2605.11634)|null|
-|**2026-05-12**|**SpatialForge: Bootstrapping 3D-Aware Spatial Reasoning from Open-World 2D Images**|Unconfirmed|[2605.11462](http://arxiv.org/abs/2605.11462)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 49 / 133 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 49 / 133 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>

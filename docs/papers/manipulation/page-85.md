@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 85 / 90 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 85 / 90 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -35,6 +35,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-20**|**Structured Agent Distillation for Large Language Model**|Unconfirmed|[2505.13820](http://arxiv.org/abs/2505.13820)|null|
+|**2025-05-21**|**Adaptive Diffusion Constrained Sampling for Bimanual Robot Manipulation**|Unconfirmed|[2505.13667](http://arxiv.org/abs/2505.13667)|null|
+|**2025-05-19**|**TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion**|Unconfirmed|[2505.13549](http://arxiv.org/abs/2505.13549)|null|
+|**2025-05-19**|**GraspMolmo: Generalizable Task-Oriented Grasping via Large-Scale Synthetic Data Generation**|Unconfirmed|[2505.13441](http://arxiv.org/abs/2505.13441)|null|
 |**2025-05-19**|**KinTwin: Imitation Learning with Torque and Muscle Driven Biomechanical Models Enables Precise Replication of Able-Bodied and Impaired Movement from Markerless Motion Capture**|Unconfirmed|[2505.13436](http://arxiv.org/abs/2505.13436)|null|
 |**2025-05-19**|**TeleOpBench: A Simulator-Centric Benchmark for Dual-Arm Dexterous Teleoperation**|Unconfirmed|[2505.12748](http://arxiv.org/abs/2505.12748)|**[link](https://github.com/cyjdlhy/TeleOpBench)**|
 |**2025-05-19**|**Incentivizing Multimodal Reasoning in Large Models for Direct Robot Manipulation**|Unconfirmed|[2505.12744](http://arxiv.org/abs/2505.12744)|null|
@@ -81,14 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-14**|**Distilling Realizable Students from Unrealizable Teachers**|Unconfirmed|[2505.09546](http://arxiv.org/abs/2505.09546)|null|
 |**2025-05-14**|**Exploring Pose-Guided Imitation Learning for Robotic Precise Insertion**|Unconfirmed|[2505.09424](http://arxiv.org/abs/2505.09424)|**[link](https://github.com/sunhan1997/PoseInsert)**|
 |**2025-05-14**|**Neural Multivariate Regression: Qualitative Insights from the Unconstrained Feature Model**|Unconfirmed|[2505.09308](http://arxiv.org/abs/2505.09308)|null|
-|**2025-05-14**|**Latent Theory of Mind: A Decentralized Diffusion Architecture for Cooperative Manipulation**|Unconfirmed|[2505.09144](http://arxiv.org/abs/2505.09144)|null|
-|**2025-05-14**|**FoldNet: Learning Generalizable Closed-Loop Policy for Garment Folding via Keypoint-Driven Asset and Demonstration Synthesis**|Unconfirmed|[2505.09109](http://arxiv.org/abs/2505.09109)|**[link](https://pku-epic.github.io/FoldNet/)**|
-|**2025-05-14**|**Imitation Learning for Adaptive Control of a Virtual Soft Exoglove**|Unconfirmed|[2505.09099](http://arxiv.org/abs/2505.09099)|null|
-|**2025-05-13**|**ChicGrasp: Imitation-Learning based Customized Dual-Jaw Gripper Control for Delicate, Irregular Bio-products Manipulation**|Unconfirmed|[2505.08986](http://arxiv.org/abs/2505.08986)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 85 / 90 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 85 / 90 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

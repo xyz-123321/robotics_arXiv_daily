@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 109 / 133 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 109 / 133 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-26**|**Fine-Tuning Vision-Language Models for Neutrino Event Analysis in High-Energy Physics Experiments**|Unconfirmed|[2508.19376](http://arxiv.org/abs/2508.19376)|null|
+|**2025-08-26**|**AT-CXR: Uncertainty-Aware Agentic Triage for Chest X-rays**|Unconfirmed|[2508.19322](http://arxiv.org/abs/2508.19322)|**[link](https://github.com/XLIAaron/uncertainty-aware-cxr-agent)**|
+|**2025-10-01**|**Object Detection with Multimodal Large Vision-Language Models: An In-depth Review**|Unconfirmed|[2508.19294](http://arxiv.org/abs/2508.19294)|null|
 |**2025-08-26**|**Do LVLMs Know What They Know? A Systematic Study of Knowledge Boundary Perception in LVLMs**|Unconfirmed|[2508.19111](http://arxiv.org/abs/2508.19111)|null|
 |**2025-08-26**|**ProPy: Building Interactive Prompt Pyramids upon CLIP for Partially Relevant Video Retrieval**|Unconfirmed|[2508.19024](http://arxiv.org/abs/2508.19024)|**[link](https://github.com/BUAAPY/ProPy)**|
 |**2025-08-26**|**Ask Me Again Differently: GRAS for Measuring Bias in Vision Language Models on Gender, Race, Age, and Skin Tone**|Unconfirmed|[2508.18989](http://arxiv.org/abs/2508.18989)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-21**|**Pathology-Informed Latent Diffusion Model for Anomaly Detection in Lymph Node Metastasis**|Unconfirmed|[2508.15236](http://arxiv.org/abs/2508.15236)|**[link](https://github.com/QuIIL/AnoPILaD)**|
 |**2025-08-21**|**See it. Say it. Sorted: Agentic System for Compositional Diagram Generation**|Unconfirmed|[2508.15222](http://arxiv.org/abs/2508.15222)|**[link](https://github.com/hantaoZhangrichard/see_it_say_it_sorted.git)**|
 |**2025-08-21**|**ContextualLVLM-Agent: A Holistic Framework for Multi-Turn Visually-Grounded Dialogue and Complex Instruction Following**|Unconfirmed|[2508.15164](http://arxiv.org/abs/2508.15164)|null|
-|**2025-08-20**|**MoEcho: Exploiting Side-Channel Attacks to Compromise User Privacy in Mixture-of-Experts LLMs**|Unconfirmed|[2508.15036](http://arxiv.org/abs/2508.15036)|null|
-|**2025-08-20**|**WISE-FUSE: Efficient Whole Slide Image Encoding via Coarse-to-Fine Patch Selection with VLM and LLM Knowledge Fusion**|Unconfirmed|[2508.14537](http://arxiv.org/abs/2508.14537)|null|
-|**2025-08-19**|**Multi-Rationale Explainable Object Recognition via Contrastive Conditional Inference**|Unconfirmed|[2508.14280](http://arxiv.org/abs/2508.14280)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 109 / 133 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 109 / 133 页 · 显示 5401–5450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-108.html" rel="prev">上一页</a>

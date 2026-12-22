@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 39 / 133 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 39 / 133 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-16**|**An Intelligent-Cloud Edge Multimodal Interaction System for Robots**|Unconfirmed|[2607.14675](http://arxiv.org/abs/2607.14675)|null|
+|**2026-07-16**|**Knowing You at First Glance: Inferring Apparent Personality from Faces**|Unconfirmed|[2607.14631](http://arxiv.org/abs/2607.14631)|**[link](https://github.com/MrHuan3/GlanceFace)**|
+|**2026-07-16**|**SportD: Can VLMs Physically Strategize?**|Unconfirmed|[2607.14616](http://arxiv.org/abs/2607.14616)|null|
 |**2026-07-16**|**SoftNav: Injecting 3D Scene Tokens into VLMs for Embodied Navigation**|Unconfirmed|[2607.14586](http://arxiv.org/abs/2607.14586)|null|
 |**2026-07-16**|**Multi-LLM Collaborative MRI Report Generation for Visual Instruction Tuning in Brain Oncology**|Unconfirmed|[2607.14581](http://arxiv.org/abs/2607.14581)|null|
 |**2026-07-16**|**SafeRelBench: A Spatial-Relation-Aware Benchmark for Process-Level Safety in VLM-Driven Embodied Agents**|Unconfirmed|[2607.14543](http://arxiv.org/abs/2607.14543)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-12**|**3D-DefectBench: A Controlled Factorial Study of Vision-Language Model Evaluation Pipelines for Fine-Grained 3D Generation Defects**|Unconfirmed|[2607.10826](http://arxiv.org/abs/2607.10826)|null|
 |**2026-07-12**|**Compositional Context Fine-Tuning Vision-Language Model for Complex Assembly Action Understanding from Videos**|Unconfirmed|[2607.10797](http://arxiv.org/abs/2607.10797)|null|
 |**2026-07-12**|**Mixture of Cognitive Experts in Large Vision-Language Models**|Unconfirmed|[2607.10796](http://arxiv.org/abs/2607.10796)|null|
-|**2026-07-12**|**Detecting AI-Generated Video: A Vision-Language Dual-View Survey**|Unconfirmed|[2607.10787](http://arxiv.org/abs/2607.10787)|null|
-|**2026-07-12**|**Traj-VLN: Learning Pixel-Space Interaction via Autoregressive Trajectory Generation**|Unconfirmed|[2607.10744](http://arxiv.org/abs/2607.10744)|null|
-|**2026-07-12**|**Answer-Conditioned Chain-of-Thought Distillation for Few-Shot Industrial Vision with Small VLMs**|Unconfirmed|[2607.10666](http://arxiv.org/abs/2607.10666)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 39 / 133 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 39 / 133 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

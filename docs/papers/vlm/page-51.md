@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 51 / 133 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 51 / 133 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-07**|**PlotPick: AI-powered batch extraction of numerical data from scientific figures**|Unconfirmed|[2605.06021](http://arxiv.org/abs/2605.06021)|**[link](https://plotpick.streamlit.app)**|
+|**2026-05-07**|**4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding**|Unconfirmed|[2605.05997](http://arxiv.org/abs/2605.05997)|**[link](https://github.com/zhangquanchen/4DThinker)**|
+|**2026-05-07**|**Plug-and-play Class-aware Knowledge Injection for Prompt Learning with Visual-Language Model**|Unconfirmed|[2605.05910](http://arxiv.org/abs/2605.05910)|**[link](https://github.com/yjh576/CAKI}{this)**|
 |**2026-05-07**|**Unifying Scientific Communication: Fine-Grained Correspondence Across Scientific Media**|Unconfirmed|[2605.05831](http://arxiv.org/abs/2605.05831)|**[link](https://github.com/meghamariamkm2002/MCD)**|
 |**2026-05-07**|**ChartZero: Synthetic Priors Enable Zero Shot Chart Data Extraction**|Unconfirmed|[2605.05820](http://arxiv.org/abs/2605.05820)|null|
 |**2026-05-07**|**CXR-ContraBench: Benchmarking Negated-Option Attraction in Medical VLMs**|Unconfirmed|[2605.05810](http://arxiv.org/abs/2605.05810)|**[link](https://github.com/fangzr/cxr-contrabench-code)**|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-04**|**CoVSpec: Efficient Device-Edge Co-Inference for Vision-Language Models via Speculative Decoding**|Unconfirmed|[2605.02218](http://arxiv.org/abs/2605.02218)|null|
 |**2026-05-04**|**Metric Unreliability in Multimodal Machine Unlearning: A Systematic Analysis and Principled Unified Score**|Unconfirmed|[2605.02206](http://arxiv.org/abs/2605.02206)|**[link](https://github.com/neurips26/UnifiedUnl)**|
 |**2026-05-04**|**CBV: Clean-label Backdoor Attacks on Vision Language Models via Diffusion Models**|Unconfirmed|[2605.02202](http://arxiv.org/abs/2605.02202)|null|
-|**2026-05-04**|**Statistical Consistency and Generalization of Contrastive Representation Learning**|Unconfirmed|[2605.02116](http://arxiv.org/abs/2605.02116)|null|
-|**2026-05-03**|**A Multimodal Dataset for Visually Grounded Ambiguity in Machine Translation**|Unconfirmed|[2605.02035](http://arxiv.org/abs/2605.02035)|null|
-|**2026-05-03**|**CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models**|Unconfirmed|[2605.01925](http://arxiv.org/abs/2605.01925)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 51 / 133 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 51 / 133 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>

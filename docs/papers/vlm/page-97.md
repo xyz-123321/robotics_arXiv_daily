@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 97 / 133 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 97 / 133 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-28**|**Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks**|Unconfirmed|[2510.24010](http://arxiv.org/abs/2510.24010)|null|
+|**2025-10-28**|**Reasoning Visual Language Model for Chest X-Ray Analysis**|Unconfirmed|[2510.23968](http://arxiv.org/abs/2510.23968)|null|
+|**2025-10-27**|**Latent Chain-of-Thought for Visual Reasoning**|Unconfirmed|[2510.23925](http://arxiv.org/abs/2510.23925)|null|
 |**2025-10-27**|**Explainable Detection of AI-Generated Images with Artifact Localization Using Faster-Than-Lies and Vision-Language Models for Edge Devices**|Unconfirmed|[2510.23775](http://arxiv.org/abs/2510.23775)|null|
 |**2025-10-27**|**RobotArena $\infty$ : Scalable Robot Benchmarking via Real-to-Sim Translation**|Unconfirmed|[2510.23571](http://arxiv.org/abs/2510.23571)|**[link](https://robotarenainf.github.io)**|
 |**2025-10-28**|**VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation**|Unconfirmed|[2510.23497](http://arxiv.org/abs/2510.23497)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-24**|**Surfer 2: The Next Generation of Cross-Platform Computer Use Agents**|Unconfirmed|[2510.19949](http://arxiv.org/abs/2510.19949)|null|
 |**2025-10-22**|**Semantic World Models**|Unconfirmed|[2510.19818](http://arxiv.org/abs/2510.19818)|null|
 |**2025-10-22**|**olmOCR 2: Unit Test Rewards for Document OCR**|Unconfirmed|[2510.19817](http://arxiv.org/abs/2510.19817)|**[link](https://olmocr.allen.ai/)**|
-|**2025-10-22**|**Class-Aware Prototype Learning with Negative Contrast for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2510.19802](http://arxiv.org/abs/2510.19802)|null|
-|**2025-10-22**|**MedReason-R1: Learning to Reason for CT Diagnosis with Reinforcement Learning and Local Zoom**|Unconfirmed|[2510.19626](http://arxiv.org/abs/2510.19626)|**[link](https://github.com/Leevan001/MedReason-R1)**|
-|**2025-10-22**|**XBench: A Comprehensive Benchmark for Visual-Language Explanations in Chest Radiography**|Unconfirmed|[2510.19599](http://arxiv.org/abs/2510.19599)|**[link](https://github.com/Roypic/Benchmarkingattention)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 97 / 133 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 97 / 133 页 · 显示 4801–4850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-96.html" rel="prev">上一页</a>

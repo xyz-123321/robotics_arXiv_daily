@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 106 / 133 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 106 / 133 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-09-16**|**RadGame: An AI-Powered Platform for Radiology Education**|Unconfirmed|[2509.13270](http://arxiv.org/abs/2509.13270)|null|
+|**2025-09-16**|**HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models**|Unconfirmed|[2509.13067](http://arxiv.org/abs/2509.13067)|null|
+|**2025-09-16**|**Perception Before Reasoning: Two-Stage Reinforcement Learning for Visual Reasoning in Vision-Language Models**|Unconfirmed|[2509.13031](http://arxiv.org/abs/2509.13031)|null|
 |**2025-09-16**|**Cross-Layer Vision Smoothing: Enhancing Visual Understanding via Sustained Focus on Key Objects in Large Vision-Language Models**|Unconfirmed|[2509.12897](http://arxiv.org/abs/2509.12897)|null|
 |**2025-09-16**|**Benchmarking and Improving LVLMs on Event Extraction from Multimedia Documents**|Unconfirmed|[2509.12876](http://arxiv.org/abs/2509.12876)|null|
 |**2025-09-16**|**Defense-to-Attack: Bypassing Weak Defenses Enables Stronger Jailbreaks in Vision-Language Models**|Unconfirmed|[2509.12724](http://arxiv.org/abs/2509.12724)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-10**|**Can Vision-Language Models Solve Visual Math Equations?**|Unconfirmed|[2509.09013](http://arxiv.org/abs/2509.09013)|null|
 |**2025-09-10**|**Generalized User-Oriented Image Semantic Coding Empowered by Large Vision-Language Model**|Unconfirmed|[2509.08913](http://arxiv.org/abs/2509.08913)|null|
 |**2025-09-10**|**Recurrence Meets Transformers for Universal Multimodal Retrieval**|Unconfirmed|[2509.08897](http://arxiv.org/abs/2509.08897)|**[link](https://github.com/aimagelab/ReT-2)**|
-|**2025-09-10**|**RewardDance: Reward Scaling in Visual Generation**|Unconfirmed|[2509.08826](http://arxiv.org/abs/2509.08826)|null|
-|**2025-09-10**|**RoboChemist: Long-Horizon and Safety-Compliant Robotic Chemical Experimentation**|Unconfirmed|[2509.08820](http://arxiv.org/abs/2509.08820)|**[link](https://zzongzheng0918.github.io/RoboChemist.github.io/)**|
-|**2025-09-10**|**SocialNav-SUB: Benchmarking VLMs for Scene Understanding in Social Robot Navigation**|Unconfirmed|[2509.08757](http://arxiv.org/abs/2509.08757)|**[link](https://larg.github.io/socialnav-sub)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 106 / 133 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 106 / 133 页 · 显示 5251–5300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-105.html" rel="prev">上一页</a>

@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 98 / 133 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 98 / 133 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-22**|**Class-Aware Prototype Learning with Negative Contrast for Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2510.19802](http://arxiv.org/abs/2510.19802)|null|
+|**2025-10-22**|**MedReason-R1: Learning to Reason for CT Diagnosis with Reinforcement Learning and Local Zoom**|Unconfirmed|[2510.19626](http://arxiv.org/abs/2510.19626)|**[link](https://github.com/Leevan001/MedReason-R1)**|
+|**2025-10-22**|**XBench: A Comprehensive Benchmark for Visual-Language Explanations in Chest Radiography**|Unconfirmed|[2510.19599](http://arxiv.org/abs/2510.19599)|**[link](https://github.com/Roypic/Benchmarkingattention)**|
 |**2025-10-22**|**Can You Trust What You See? Alpha Channel No-Box Attacks on Video Object Detection**|Unconfirmed|[2510.19574](http://arxiv.org/abs/2510.19574)|null|
 |**2025-10-22**|**A Matter of Time: Revealing the Structure of Time in Vision-Language Models**|Unconfirmed|[2510.19559](http://arxiv.org/abs/2510.19559)|null|
 |**2025-10-22**|**[De&#124;Re]constructing VLMs' Reasoning in Counting**|Unconfirmed|[2510.19555](http://arxiv.org/abs/2510.19555)|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-19**|**Uncovering Brain-Like Hierarchical Patterns in Vision-Language Models through fMRI-Based Neural Encoding**|Unconfirmed|[2510.16870](http://arxiv.org/abs/2510.16870)|null|
 |**2025-10-19**|**Region in Context: Text-condition Image editing with Human-like semantic reasoning**|Unconfirmed|[2510.16772](http://arxiv.org/abs/2510.16772)|**[link](https://github.com/thuyvuphuong/Region-in-Context.git)**|
 |**2025-10-19**|**See or Say Graphs: Agent-Driven Scalable Graph Understanding with Vision-Language Models**|Unconfirmed|[2510.16769](http://arxiv.org/abs/2510.16769)|null|
-|**2025-10-17**|**BiomedXPro: Prompt Optimization for Explainable Diagnosis with Biomedical Vision Language Models**|Unconfirmed|[2510.15866](http://arxiv.org/abs/2510.15866)|null|
-|**2025-10-17**|**Neuro-Symbolic Spatial Reasoning in Segmentation**|Unconfirmed|[2510.15841](http://arxiv.org/abs/2510.15841)|null|
-|**2025-10-17**|**Learning to Detect Unknown Jailbreak Attacks in Large Vision-Language Models**|Unconfirmed|[2510.15430](http://arxiv.org/abs/2510.15430)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 98 / 133 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 98 / 133 页 · 显示 4851–4900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-97.html" rel="prev">上一页</a>

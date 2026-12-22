@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 117 / 133 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 117 / 133 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-29**|**Decoding Memes: Benchmarking Narrative Role Classification across Multilingual and Multimodal Models**|Unconfirmed|[2506.23122](http://arxiv.org/abs/2506.23122)|null|
+|**2025-06-29**|**MoCa: Modality-aware Continual Pre-training Makes Better Bidirectional Multimodal Embeddings**|Unconfirmed|[2506.23115](http://arxiv.org/abs/2506.23115)|**[link](https://haon-chen.github.io/MoCa/)**|
+|**2025-06-29**|**Empowering Small VLMs to Think with Dynamic Memorization and Exploration**|Unconfirmed|[2506.23061](http://arxiv.org/abs/2506.23061)|**[link](https://github.com/HKUST-LongGroup/DyME)**|
 |**2025-06-29**|**SoMi-ToM: Evaluating Multi-Perspective Theory of Mind in Embodied Social Interactions**|Unconfirmed|[2506.23046](http://arxiv.org/abs/2506.23046)|null|
 |**2025-06-28**|**Revisiting CroPA: A Reproducibility Study and Enhancements for Cross-Prompt Adversarial Transferability in Vision-Language Models**|Unconfirmed|[2506.22982](http://arxiv.org/abs/2506.22982)|null|
 |**2025-06-27**|**MiCo: Multi-image Contrast for Reinforcement Visual Reasoning**|Unconfirmed|[2506.22434](http://arxiv.org/abs/2506.22434)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-24**|**UltraAD: Fine-Grained Ultrasound Anomaly Classification via Few-Shot CLIP Adaptation**|Unconfirmed|[2506.19694](http://arxiv.org/abs/2506.19694)|null|
 |**2025-06-24**|**PEVLM: Parallel Encoding for Vision-Language Models**|Unconfirmed|[2506.19651](http://arxiv.org/abs/2506.19651)|null|
 |**2025-06-24**|**V2T-CoT: From Vision to Text Chain-of-Thought for Medical Reasoning and Diagnosis**|Unconfirmed|[2506.19610](http://arxiv.org/abs/2506.19610)|null|
-|**2025-06-24**|**ChordPrompt: Orchestrating Cross-Modal Prompt Synergy for Multi-Domain Incremental Learning in CLIP**|Unconfirmed|[2506.19608](http://arxiv.org/abs/2506.19608)|null|
-|**2025-06-24**|**Fake or Real, Can Robots Tell? Evaluating Embodied Vision-Language Models on Real and 3D-Printed Objects**|Unconfirmed|[2506.19579](http://arxiv.org/abs/2506.19579)|null|
-|**2025-06-24**|**Visual hallucination detection in large vision-language models via evidential conflict**|Unconfirmed|[2506.19513](http://arxiv.org/abs/2506.19513)|**[link](https://github.com/HT86159/Evidential-Conflict)**|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 117 / 133 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 117 / 133 页 · 显示 5801–5850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-116.html" rel="prev">上一页</a>

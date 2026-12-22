@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 4452 篇 · 第 89 / 90 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 89 / 90 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>
@@ -32,6 +32,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-08**|**Learning-enhanced electronic skin for tactile sensing on deformable surface based on electrical impedance tomography**|Unconfirmed|[2504.05987](http://arxiv.org/abs/2504.05987)|null|
+|**2025-04-08**|**Stratified Expert Cloning with Adaptive Selection for User Retention in Large-Scale Recommender Systems**|Unconfirmed|[2504.05628](http://arxiv.org/abs/2504.05628)|null|
+|**2025-04-08**|**TW-CRL: Time-Weighted Contrastive Reward Learning for Efficient Inverse Reinforcement Learning**|Unconfirmed|[2504.05585](http://arxiv.org/abs/2504.05585)|null|
+|**2025-04-07**|**SPARK-Remote: A Cost-Effective System for Remote Bimanual Robot Teleoperation**|Unconfirmed|[2504.05488](http://arxiv.org/abs/2504.05488)|null|
 |**2025-04-07**|**RobustDexGrasp: Robust Dexterous Grasping of General Objects from Single-view Perception**|Unconfirmed|[2504.05287](http://arxiv.org/abs/2504.05287)|**[link](https://zdchan.github.io/Robust_DexGrasp/)**|
 |**2025-04-07**|**Vision-Language Model Predictive Control for Manipulation Planning and Trajectory Generation**|Unconfirmed|[2504.05225](http://arxiv.org/abs/2504.05225)|**[link](https://github.com/ppjmchen/vlmpc)**|
 |**2025-04-07**|**Wavelet Policy: Imitation Policy Learning in Frequency Domain with Wavelet Transforms**|Unconfirmed|[2504.04991](http://arxiv.org/abs/2504.04991)|null|
@@ -78,14 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2022-11-21**|**R3M: A Universal Visual Representation for Robot Manipulation**|Unconfirmed|[2203.12601](http://arxiv.org/abs/2203.12601)|null|
 |**2022-02-07**|**BC-Z: Zero-Shot Task Generalization with Robotic Imitation Learning**|Unconfirmed|[2202.02005](http://arxiv.org/abs/2202.02005)|null|
 |**2021-11-02**|**Learning Language-Conditioned Robot Behavior from Offline Data and Crowd-Sourced Annotation**|Unconfirmed|[2109.01115](http://arxiv.org/abs/2109.01115)|null|
-|**2021-06-11**|**Coarse-to-Fine Imitation Learning: Robot Manipulation from a Single Demonstration**|Unconfirmed|[2105.06411](http://arxiv.org/abs/2105.06411)|**[link](https://www.robot-learning.uk/coarse-to-fine-imitation-learning)**|
-|**2022-03-09**|**Interactive Imitation Learning in State-Space**|Unconfirmed|[2008.00524](http://arxiv.org/abs/2008.00524)|null|
-|**2020-05-19**|**On-Policy Robot Imitation Learning from a Converging Supervisor**|Unconfirmed|[1907.03423](http://arxiv.org/abs/1907.03423)|null|
-|**2018-11-08**|**RoboTurk: A Crowdsourcing Platform for Robotic Skill Learning through Imitation**|Unconfirmed|[1811.02790](http://arxiv.org/abs/1811.02790)|null|
 
 </div>
 
-<p class="page-summary">共 4452 篇 · 第 89 / 90 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4456 篇 · 第 89 / 90 页 · 显示 4401–4450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-88.html" rel="prev">上一页</a>

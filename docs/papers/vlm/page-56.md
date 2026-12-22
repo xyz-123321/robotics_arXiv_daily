@@ -11,11 +11,11 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-21 13:28（北京时间）。
+最近成功抓取：2026-12-22 10:06（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<p class="page-summary">共 6611 篇 · 第 56 / 133 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 56 / 133 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
@@ -35,6 +35,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-16**|**Knowing When Not to Answer: Evaluating Abstention in Multimodal Reasoning Systems**|Unconfirmed|[2604.14799](http://arxiv.org/abs/2604.14799)|null|
+|**2026-04-16**|**AIM: Asymmetric Information Masking for Visual Question Answering Continual Learning**|Unconfirmed|[2604.14779](http://arxiv.org/abs/2604.14779)|null|
+|**2026-04-16**|**Rethinking Patient Education as Multi-turn Multi-modal Interaction**|Unconfirmed|[2604.14656](http://arxiv.org/abs/2604.14656)|null|
 |**2026-04-16**|**Targeted Exploration via Unified Entropy Control for Reinforcement Learning**|Unconfirmed|[2604.14646](http://arxiv.org/abs/2604.14646)|**[link](https://github.com/597358816/UEC-RL)**|
 |**2026-04-16**|**Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models**|Unconfirmed|[2604.14629](http://arxiv.org/abs/2604.14629)|null|
 |**2026-04-16**|**H2VLR: Heterogeneous Hypergraph Vision-Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2604.14507](http://arxiv.org/abs/2604.14507)|null|
@@ -82,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-13**|**VLMaterial: Vision-Language Model-Based Camera-Radar Fusion for Physics-Grounded Material Identification**|Unconfirmed|[2604.11671](http://arxiv.org/abs/2604.11671)|null|
 |**2026-04-13**|**CArtBench: Evaluating Vision-Language Models on Chinese Art Understanding, Interpretation, and Authenticity**|Unconfirmed|[2604.11632](http://arxiv.org/abs/2604.11632)|null|
 |**2026-04-13**|**Finetune Like You Pretrain: Boosting Zero-shot Adversarial Robustness in Vision-language Models**|Unconfirmed|[2604.11576](http://arxiv.org/abs/2604.11576)|**[link](https://github.com/Sxing2/AdvFLYP)**|
-|**2026-04-13**|**CLAY: Conditional Visual Similarity Modulation in Vision-Language Embedding Space**|Unconfirmed|[2604.11539](http://arxiv.org/abs/2604.11539)|**[link](https://sohwi-lim.github.io/CLAY)**|
-|**2026-04-13**|**SVD-Prune: Training-Free Token Pruning For Efficient Vision-Language Models**|Unconfirmed|[2604.11530](http://arxiv.org/abs/2604.11530)|null|
-|**2026-04-13**|**Revisiting Compositionality in Dual-Encoder Vision-Language Models: The Role of Inference**|Unconfirmed|[2604.11496](http://arxiv.org/abs/2604.11496)|null|
 
 </div>
 
-<p class="page-summary">共 6611 篇 · 第 56 / 133 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6614 篇 · 第 56 / 133 页 · 显示 2751–2800 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-55.html" rel="prev">上一页</a>
