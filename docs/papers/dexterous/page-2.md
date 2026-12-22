@@ -4,6 +4,7 @@ generated_by: robotics-arxiv-pagination
 ---
 
 <link rel="stylesheet" href="../../assets/pagination.css">
+<script defer src="../../assets/reading.js"></script>
 
 [返回首页栏目](../../index.html#dexterous) · [使用说明](../../README.html#usage)
 
@@ -11,9 +12,11 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-22 10:06（北京时间）。
+最近成功抓取：2026-12-22 10:38（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.16579 2612.02556 2611.32101 2611.10410 2610.26854 2610.04363 2609.17404 2608.01834 2606.20193 2605.21811 2603.22273 2602.14104 2512.01801 2510.09209 2507.00833 2504.15472 1603.06348" hidden></section>
 
 <p class="page-summary">共 847 篇 · 第 2 / 17 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
@@ -28,7 +31,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-3.html" rel="next">下一页</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="dexterous" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|

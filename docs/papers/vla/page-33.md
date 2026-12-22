@@ -4,6 +4,7 @@ generated_by: robotics-arxiv-pagination
 ---
 
 <link rel="stylesheet" href="../../assets/pagination.css">
+<script defer src="../../assets/reading.js"></script>
 
 [返回首页栏目](../../index.html#vla) · [使用说明](../../README.html#usage)
 
@@ -11,9 +12,11 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-22 10:06（北京时间）。
+最近成功抓取：2026-12-22 10:38（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.24820 2612.20552 2612.14607 2612.12116 2612.08651 2612.05133 2612.01383 2611.40310 2611.36260 2611.32858 2611.29553 2611.25575 2611.20314 2611.11098 2611.02777 2610.35832 2610.28019 2610.17540 2610.10912 2610.03498 2609.38078 2609.30092 2609.23418 2609.17021 2609.04355 2608.24101 2608.15009 2608.03682 2607.23784 2607.09590 2607.01067 2606.24472 2606.17924 2606.11408 2606.04436 2605.09005 2604.23272 2604.07430 2603.22846 2603.13825 2603.05487 2602.20200 2602.09722 2601.22467 2601.01618 2512.07582 2511.23031 2511.16166 2511.04357 2510.13626 2509.25032 2509.06819 2508.02062 2506.09930 2505.11917 1704.07129" hidden></section>
 
 <p class="page-summary">共 2798 篇 · 第 33 / 56 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
@@ -31,7 +34,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-34.html" rel="next">下一页</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="vla" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|

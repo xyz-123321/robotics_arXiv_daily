@@ -3,6 +3,7 @@ layout: default
 ---
 
 <link rel="stylesheet" href="./assets/pagination.css">
+<script defer src="./assets/reading.js"></script>
 
 ## Updated on 2026.12.22
 > Usage instructions: [here](./README.html#usage)
@@ -15,7 +16,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 各栏目每页 50 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。
 
-最近成功抓取：2026-12-22 10:06（北京时间）。
+最近成功抓取：2026-12-22 10:38（北京时间）。
 
 **Research topics**
 
@@ -35,6 +36,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.24210 2612.17324 2612.10228 2612.04162 2611.39816 2611.32152 2611.19952 2611.06863 2610.34649" hidden></section>
+
 <p class="page-summary">共 450 篇 · 第 1 / 9 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -47,7 +50,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/agentic-robotics/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="agentic-robotics" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -121,6 +124,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.24820 2612.20552 2612.14607 2612.12116 2612.08651 2612.05133 2612.01383 2611.40310 2611.36260 2611.32858 2611.29553 2611.25575 2611.20314 2611.11098 2611.02777 2610.35832 2610.28019 2610.17540 2610.10912 2610.03498 2609.38078 2609.30092 2609.23418 2609.17021 2609.04355 2608.24101 2608.15009 2608.03682 2607.23784 2607.09590 2607.01067 2606.24472 2606.17924 2606.11408 2606.04436 2605.09005 2604.23272 2604.07430 2603.22846 2603.13825 2603.05487 2602.20200 2602.09722 2601.22467 2601.01618 2512.07582 2511.23031 2511.16166 2511.04357 2510.13626 2509.25032 2509.06819 2508.02062 2506.09930 2505.11917 1704.07129" hidden></section>
+
 <p class="page-summary">共 2798 篇 · 第 1 / 56 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -133,7 +138,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/vla/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="vla" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -207,6 +212,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
+<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.28873 2504.06156 2503.01789" hidden></section>
+
 <p class="page-summary">共 101 篇 · 第 1 / 3 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -217,7 +224,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/robot-free-data/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="robot-free-data" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -289,6 +296,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
+<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.25745 2612.19403 2612.13580 2612.08572 2612.03212 2611.40568 2611.35981 2611.30178 2611.24938 2611.18026 2611.09266 2611.03138 2610.37926 2610.34649" hidden></section>
+
 <p class="page-summary">共 675 篇 · 第 1 / 14 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -301,7 +310,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/robot-rl/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="robot-rl" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -375,6 +384,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.24235 2612.15907 2612.09356 2612.04415 2611.41017 2611.34862 2611.29377 2611.25458 2611.20779 2611.13238 2611.07329 2611.02661 2610.37093 2610.32216 2610.27954 2610.15855 2610.11674 2610.06196 2609.39142 2609.34652 2609.27395 2609.21763 2609.18119 2609.11315 2609.07064 2609.02039 2608.29996 2608.25452 2608.21355 2608.17514 2608.13226 2608.09493 2608.05042 2608.02137 2607.28442 2607.24554 2607.19261 2607.14756 2607.10796 2607.06256 2607.01721 2606.30201 2606.25212 2606.21968 2606.17627 2606.12953 2606.09393 2605.14966 2605.11723 2605.06049 2605.02202 2604.26261 2604.21249 2604.17888 2604.14846 2604.11576 2604.09155 2604.06036 2604.03553 2604.00820 2603.27645 2603.24181 2603.21511 2603.18627 2603.16284 2603.12989 2603.10291 2603.07080 2603.03527 2602.23746 2602.21015 2602.16502 2602.12957 2602.09972 2602.05789 2602.03130 2601.21794 2601.18340 2601.14227 2601.09449 2601.05529 2601.01870 2512.22933 2512.19663 2512.16164 2512.12492 2512.08294 2512.05107 2512.02787 2511.21542 2511.19059 2511.15613 2511.13269 2511.06619 2510.27680 2510.24038 2510.19817 2510.16769 2510.11835 2510.07809 2510.02750 2509.24709 2509.20628 2509.17084 2509.13282 2509.08897 2509.03893 2508.19391 2508.15164 2508.10771 2508.07626 2508.00378 2507.13061 2507.07966 2507.04735 2506.23309 2506.19610 2506.16012 2506.11976 2506.08189 2506.04129 2505.24173 2505.21279 2505.17536 2505.14227 2505.09577 2505.05040 2504.21831 2504.16072 2504.11368 2504.05651 2504.01662 2109.01134" hidden></section>
+
 <p class="page-summary">共 6614 篇 · 第 1 / 133 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -387,7 +398,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/vlm/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="vlm" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -461,6 +472,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.25728 2612.19798 2612.13773 2612.09399 2612.04886 2612.00969 2611.38411 2611.33733 2611.30291 2611.24938 2611.18298 2611.11798 2611.04371 2610.39451 2610.32941 2610.27657 2610.17667 2610.11401 2610.05882 2609.38743 2609.31112 2609.25841 2609.21448 2609.16644 2609.09808 2609.00845 2608.23994 2608.16978 2608.08839 2608.01573 2607.23473 2607.14609 2607.07608 2607.01804 2606.28899 2606.23617 2606.18959 2606.14267 2606.10167 2606.05152 2605.11564 2605.02037 2604.21017 2604.12343 2604.04196 2603.27796 2603.19231 2603.13944 2603.09415 2603.05268 2603.00892 2602.18856 2602.12065 2602.06512 2601.21926 2601.12918 2601.01618 2512.18368 2512.09101 2512.03991 2511.23407 2511.19955 2511.16203 2511.12878 2511.06745 2510.26670 2510.19400 2510.12509 2510.05213 2509.25358 2509.19524 2509.15443 2509.09546 2509.00836 2508.15327 2508.07323 2507.20445 2507.09061 2507.01099 2506.16685 2506.09990 2506.02577 2505.20290 2505.13904 2505.09308 2505.02744 2504.15561 2504.06084 2109.01115 1709.02833" hidden></section>
+
 <p class="page-summary">共 4456 篇 · 第 1 / 90 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -473,7 +486,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/manipulation/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="manipulation" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -547,6 +560,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 人形机器人、全身控制与移动操作。
 
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.20951 2612.12429 2612.04358 2611.39356 2611.27397 2611.13929 2610.26584 2609.39403 2609.12347 2607.18210 2606.18772 2605.04185 2603.21723 2602.13850 2601.03607 2511.15200 2510.05001 2508.20661 2506.23152 2505.13549 2503.09015 1411.3525" hidden></section>
+
 <p class="page-summary">共 1069 篇 · 第 1 / 22 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -559,7 +574,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/humanoid/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="humanoid" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
@@ -633,6 +648,8 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 灵巧手、接触密集操作与触觉辅助控制。
 
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.16579 2612.02556 2611.32101 2611.10410 2610.26854 2610.04363 2609.17404 2608.01834 2606.20193 2605.21811 2603.22273 2602.14104 2512.01801 2510.09209 2507.00833 2504.15472 1603.06348" hidden></section>
+
 <p class="page-summary">共 847 篇 · 第 1 / 17 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
@@ -645,7 +662,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 <a href="./papers/dexterous/page-1.html">进入栏目</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="dexterous" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|

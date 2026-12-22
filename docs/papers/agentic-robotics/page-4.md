@@ -4,6 +4,7 @@ generated_by: robotics-arxiv-pagination
 ---
 
 <link rel="stylesheet" href="../../assets/pagination.css">
+<script defer src="../../assets/reading.js"></script>
 
 [返回首页栏目](../../index.html#agentic-robotics) · [使用说明](../../README.html#usage)
 
@@ -11,9 +12,11 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-22 10:06（北京时间）。
+最近成功抓取：2026-12-22 10:38（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.24210 2612.17324 2612.10228 2612.04162 2611.39816 2611.32152 2611.19952 2611.06863 2610.34649" hidden></section>
 
 <p class="page-summary">共 450 篇 · 第 4 / 9 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
@@ -30,7 +33,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-5.html" rel="next">下一页</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="agentic-robotics" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|

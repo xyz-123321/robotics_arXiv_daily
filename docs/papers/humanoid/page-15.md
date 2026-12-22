@@ -4,6 +4,7 @@ generated_by: robotics-arxiv-pagination
 ---
 
 <link rel="stylesheet" href="../../assets/pagination.css">
+<script defer src="../../assets/reading.js"></script>
 
 [返回首页栏目](../../index.html#humanoid) · [使用说明](../../README.html#usage)
 
@@ -11,9 +12,11 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-22 10:06（北京时间）。
+最近成功抓取：2026-12-22 10:38（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
+
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.20951 2612.12429 2612.04358 2611.39356 2611.27397 2611.13929 2610.26584 2609.39403 2609.12347 2607.18210 2606.18772 2605.04185 2603.21723 2602.13850 2601.03607 2511.15200 2510.05001 2508.20661 2506.23152 2505.13549 2503.09015 1411.3525" hidden></section>
 
 <p class="page-summary">共 1069 篇 · 第 15 / 22 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
@@ -31,7 +34,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-16.html" rel="next">下一页</a>
 </nav>
 
-<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">
+<div class="paper-table" data-topic="humanoid" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
