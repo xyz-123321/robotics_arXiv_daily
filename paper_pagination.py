@@ -6,7 +6,6 @@ from pathlib import Path
 
 
 GENERATED_HEADER = '---\nlayout: default\ngenerated_by: robotics-arxiv-pagination\n---\n\n'
-TABLE_START = '<div class="paper-table" role="region" aria-label="论文列表" tabindex="0" markdown="1">\n\n'
 TABLE_END = '\n</div>\n\n'
 TABLE_HEADER = '| Publish Date | Title | Institutions | PDF | Code |\n|:---|:---|:---|:---|:---|\n'
 
@@ -16,8 +15,25 @@ def validate_page_size(page_size):
         raise ValueError('web_page_size must be a positive integer')
 
 
-def stylesheet(prefix='./'):
-    return f'<link rel="stylesheet" href="{prefix}assets/pagination.css">\n\n'
+def web_assets(prefix='./'):
+    return (f'<link rel="stylesheet" href="{prefix}assets/pagination.css">\n'
+            f'<script defer src="{prefix}assets/reading.js"></script>\n\n')
+
+
+def table_start(slug):
+    return (f'<div class="paper-table" data-topic="{html.escape(slug)}" '
+            'role="region" aria-label="论文列表" tabindex="0" markdown="1">\n\n')
+
+
+def reading_box(slug, label, ordered_ids, page_size):
+    """One boundary per page lets the browser locate a saved ID after new arrivals."""
+    validate_page_size(page_size)
+    ids = list(ordered_ids)  # Same descending arXiv ID order as the rendered rows.
+    ends = [ids[min(start + page_size, len(ids)) - 1]
+            for start in range(0, len(ids), page_size)]
+    return (f'<section class="reading-box" data-topic="{html.escape(slug)}" '
+            f'aria-label="{html.escape(label)} 阅读记录" '
+            f'data-page-ends="{html.escape(" ".join(ends))}" hidden></section>\n\n')
 
 
 def navigation(slug, page, count, page_size, *, from_home=False):
@@ -58,7 +74,7 @@ def navigation(slug, page, count, page_size, *, from_home=False):
     )
 
 
-def write_topic_pages(root, slug, label, description, rows, page_size, updated):
+def write_topic_pages(root, slug, label, description, rows, page_size, updated, *, reading):
     """Return owned output paths. Input rows are already escaped Markdown."""
     validate_page_size(page_size)
     # Validate before using the slug as a directory component.
@@ -74,17 +90,17 @@ def write_topic_pages(root, slug, label, description, rows, page_size, updated):
         if path.is_symlink() or (path.exists() and not path.read_text(encoding='utf-8').startswith(GENERATED_HEADER)):
             raise ValueError(f'Refusing to overwrite a non-generated page: {path}')
         nav = navigation(slug, page, len(rows), page_size)
-        content = GENERATED_HEADER + stylesheet('../../')
+        content = GENERATED_HEADER + web_assets('../../')
         content += f'[返回首页栏目](../../index.html#{slug}) · [使用说明](../../README.html#usage)\n\n'
         content += f'<h1>{html.escape(label)}</h1>\n\n'
         if description:
             content += description + '\n\n'
         content += updated + '\n\n'
         content += 'Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".\n\n'
-        content += nav
+        content += reading + nav
         chunk = rows[(page - 1) * page_size:page * page_size]
         if chunk:
-            content += TABLE_START + TABLE_HEADER + ''.join(chunk) + TABLE_END
+            content += table_start(slug) + TABLE_HEADER + ''.join(chunk) + TABLE_END
         else:
             content += '当前抓取范围内暂无匹配论文。\n\n'
         content += nav

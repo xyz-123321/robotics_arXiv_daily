@@ -435,7 +435,7 @@ def json_to_md(filename,md_filename,
         if (use_title == True) and (to_web == True):
             f.write("---\n" + "layout: default\n" + "---\n\n")
         if to_web:
-            f.write(pagination.stylesheet())
+            f.write(pagination.web_assets())
         
         if show_badge == True:
             f.write(f"[![Contributors][contributors-shield]][contributors-url]\n")
@@ -479,16 +479,21 @@ def json_to_md(filename,md_filename,
             f.write(f'<h2 id="{topic_slug(keyword)}">{label}</h2>\n\n')
             if definition.get('description'):
                 f.write(definition['description'] + '\n\n')
+            ordered = sort_papers(day_content)
+            if to_web:
+                reading = pagination.reading_box(topic_slug(keyword), definition.get('label', keyword),
+                                                ordered, page_size)
+                f.write(reading)
             if not day_content:
                 f.write('当前抓取范围内暂无匹配论文。\n\n')
                 continue
 
             rows = [pretty_math(institution_row(value, paper_id, affiliations)).rstrip('\n') + '\n'
-                    for paper_id, value in sort_papers(day_content).items()]
+                    for paper_id, value in ordered.items()]
             if to_web:
                 nav = pagination.navigation(topic_slug(keyword), 1, len(rows), page_size, from_home=True)
                 f.write(nav)
-                f.write(pagination.TABLE_START)
+                f.write(pagination.table_start(topic_slug(keyword)))
 
             if use_title == True :
                 if to_web == False:
@@ -508,7 +513,7 @@ def json_to_md(filename,md_filename,
                            if timestamp else '最近成功抓取时间尚未记录。')
                 generated_pages.update(pagination.write_topic_pages(
                     page_root, topic_slug(keyword), definition.get('label', keyword),
-                    definition.get('description', ''), rows, page_size, updated,
+                    definition.get('description', ''), rows, page_size, updated, reading=reading,
                 ))
             
             #Add: back to top

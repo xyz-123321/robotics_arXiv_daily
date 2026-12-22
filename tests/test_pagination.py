@@ -22,6 +22,36 @@ def paper_ids(text):
 
 
 class PaginationTests(unittest.TestCase):
+    def test_reading_boxes_match_every_topic_and_share_current_page_boundaries(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source, home = root / 'archive.json', root / 'index.md'
+            archive = {'VLA': rows(5), 'Robot RL': rows(2)}
+            source.write_text(json.dumps(archive))
+            topics = {'VLA': {}, 'Robot RL': {}, 'Empty': {}}
+            daily_arxiv.json_to_md(source, home, to_web=True, topics=topics, page_size=2)
+            soup = BeautifulSoup(home.read_text(), 'html.parser')
+            self.assertEqual(len(soup.select('script[defer][src="./assets/reading.js"]')), 1)
+            boxes = {box['data-topic']: box['data-page-ends'] for box in soup.select('.reading-box')}
+            self.assertEqual(boxes, {'vla': '2611.00004 2611.00002 2611.00001',
+                                     'robot-rl': '2611.00001', 'empty': ''})
+            for path in root.glob('papers/*/page-*.md'):
+                page = BeautifulSoup(path.read_text(), 'html.parser')
+                self.assertTrue(page.select_one('script[defer][src="../../assets/reading.js"]'))
+                self.assertEqual(len(page.select('.reading-box')), 1)
+                self.assertEqual(page.select_one('.paper-table')['data-topic'], path.parent.name)
+                box = page.select_one('.reading-box')
+                self.assertEqual(box['data-topic'], path.parent.name)
+                self.assertEqual(box['data-page-ends'], boxes[path.parent.name])
+            # New arrivals move the old second row from page 1 to page 2.
+            archive['VLA'] = rows(6)
+            source.write_text(json.dumps(archive))
+            daily_arxiv.json_to_md(source, home, to_web=True, topics=topics, page_size=2)
+            updated = BeautifulSoup(home.read_text(), 'html.parser')
+            self.assertEqual(updated.select_one('.reading-box')['data-page-ends'],
+                             '2611.00005 2611.00003 2611.00001')
+            self.assertIn('2611.00004', paper_ids((root / 'papers/vla/page-2.md').read_text()))
+
     def render(self, root, data, page_size=50, **kwargs):
         source, target = root / 'papers.json', root / 'index.md'
         source.write_text(json.dumps(data), encoding='utf-8')
