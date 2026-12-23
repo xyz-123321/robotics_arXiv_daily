@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.24235 2612.15907 2612.09356 2612.04415 2611.41017 2611.34862 2611.29377 2611.25458 2611.20779 2611.13238 2611.07329 2611.02661 2610.37093 2610.32216 2610.27954 2610.15855 2610.11674 2610.06196 2609.39142 2609.34652 2609.27395 2609.21763 2609.18119 2609.11315 2609.07064 2609.02039 2608.29996 2608.25452 2608.21355 2608.17514 2608.13226 2608.09493 2608.05042 2608.02137 2607.28442 2607.24554 2607.19261 2607.14756 2607.10796 2607.06256 2607.01721 2606.30201 2606.25212 2606.21968 2606.17627 2606.12953 2606.09393 2605.14966 2605.11723 2605.06049 2605.02202 2604.26261 2604.21249 2604.17888 2604.14846 2604.11576 2604.09155 2604.06036 2604.03553 2604.00820 2603.27645 2603.24181 2603.21511 2603.18627 2603.16284 2603.12989 2603.10291 2603.07080 2603.03527 2602.23746 2602.21015 2602.16502 2602.12957 2602.09972 2602.05789 2602.03130 2601.21794 2601.18340 2601.14227 2601.09449 2601.05529 2601.01870 2512.22933 2512.19663 2512.16164 2512.12492 2512.08294 2512.05107 2512.02787 2511.21542 2511.19059 2511.15613 2511.13269 2511.06619 2510.27680 2510.24038 2510.19817 2510.16769 2510.11835 2510.07809 2510.02750 2509.24709 2509.20628 2509.17084 2509.13282 2509.08897 2509.03893 2508.19391 2508.15164 2508.10771 2508.07626 2508.00378 2507.13061 2507.07966 2507.04735 2506.23309 2506.19610 2506.16012 2506.11976 2506.08189 2506.04129 2505.24173 2505.21279 2505.17536 2505.14227 2505.09577 2505.05040 2504.21831 2504.16072 2504.11368 2504.05651 2504.01662 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
 
-<p class="page-summary">共 6614 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6653 篇 · 第 29 / 134 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-133.html">133</a>
+<a href="./page-134.html">134</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,45 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-28**|**Dynamic Alignment Compensation for Hallucination Mitigation in Large Vision-Language Models**|Unconfirmed|[2608.28058](http://arxiv.org/abs/2608.28058)|null|
+|**2026-08-28**|**Training-Free Temporal Abstraction for General Video Understanding**|Unconfirmed|[2608.27929](http://arxiv.org/abs/2608.27929)|null|
+|**2026-08-28**|**CommerceVibe: Learning to Design E-Commerce Creatives as Executable Visual Code via Dual-Feedback Reinforcement Learning**|Unconfirmed|[2608.27893](http://arxiv.org/abs/2608.27893)|null|
+|**2026-08-28**|**StreamEMS: Streaming Video Understanding with Self-Evolving Memory Scheme for Vision-Language Models**|Unconfirmed|[2608.27881](http://arxiv.org/abs/2608.27881)|null|
+|**2026-08-28**|**CAVE-NAV: VLM-Based Autonomous 3D Navigation in Underwater Cave Environments**|Unconfirmed|[2608.27793](http://arxiv.org/abs/2608.27793)|null|
+|**2026-08-27**|**What Can Low Resource Languages Learn From Each Other?**|Unconfirmed|[2608.27753](http://arxiv.org/abs/2608.27753)|null|
+|**2026-08-27**|**Report Supervision**|Unconfirmed|[2608.27668](http://arxiv.org/abs/2608.27668)|null|
+|**2026-08-27**|**Code as Worlds: Agentic Discovery of Executable World Representations for Physical Reasoning**|Unconfirmed|[2608.27549](http://arxiv.org/abs/2608.27549)|**[link](https://mirros-lab.github.io/code-as-world)**|
+|**2026-08-27**|**Fully Unleashing the Multimodal Attacker: Meta-Adaptive Jailbreaking of Vision-Language Models**|Unconfirmed|[2608.27531](http://arxiv.org/abs/2608.27531)|**[link](https://github.com/Alibaba-VELLDEPTH/MetaJailbreak-VLM)**|
+|**2026-08-27**|**Retrieval Heads Meet Vision: Uncovering How VLMs Locate and Extract Visual Information**|Unconfirmed|[2608.27417](http://arxiv.org/abs/2608.27417)|null|
+|**2026-08-27**|**Embodied Scene Rearrangement Planning**|Unconfirmed|[2608.27371](http://arxiv.org/abs/2608.27371)|**[link](https://bit-pie.github.io/ESRP/)**|
+|**2026-08-27**|**PACE: A Unified Condense-and-Extract Paradigm for Fast VLM Inference**|Unconfirmed|[2608.27206](http://arxiv.org/abs/2608.27206)|**[link](https://github.com/jjL357/PACE)**|
+|**2026-08-27**|**Ancient-Bench: A Comprehensive Multi-millennial, Multi-medium, and Multi-script Benchmark for Ancient Chinese Artifact Text Recognition**|Unconfirmed|[2608.27169](http://arxiv.org/abs/2608.27169)|**[link](https://github.com/SCUT-DLVCLab/Ancient_Bench)**|
+|**2026-08-27**|**ReViCo: Unveiling the Limitations of VLMs in Visual Text Understanding via Error Correction**|Unconfirmed|[2608.27154](http://arxiv.org/abs/2608.27154)|null|
+|**2026-08-27**|**MVC-Bench: Benchmarking Calibration of Medical Vision-Language Models**|Unconfirmed|[2608.27004](http://arxiv.org/abs/2608.27004)|null|
+|**2026-08-27**|**4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation**|Unconfirmed|[2608.26947](http://arxiv.org/abs/2608.26947)|null|
+|**2026-08-27**|**Order Matters: A Chinese Multi-Panel Meme Benchmark for Vision-Language Reasoning**|Unconfirmed|[2608.26866](http://arxiv.org/abs/2608.26866)|null|
+|**2026-08-27**|**MedFG-VQA: Low-Frequency Memory and Graph Attention for Lightweight Medical VQA**|Unconfirmed|[2608.26848](http://arxiv.org/abs/2608.26848)|null|
+|**2026-08-27**|**Thinking on Shots: Consistent Multi-Shot Video Editing with Agentic Reasoning**|Unconfirmed|[2608.26809](http://arxiv.org/abs/2608.26809)|**[link](https://wucy0519.github.io/MMLVE/)**|
+|**2026-08-27**|**Multi-Image Visual Token Pruning in Large Visual Language Models**|Unconfirmed|[2608.26806](http://arxiv.org/abs/2608.26806)|**[link](https://github.com/zry13/AVTP}{this)**|
+|**2026-08-27**|**Decoupling Planning and Control for Instructable Agents**|Unconfirmed|[2608.26788](http://arxiv.org/abs/2608.26788)|**[link](https://zinengtang.github.io/instruct-to-act/)**|
+|**2026-08-27**|**Self-Reflective Multi-modal Reasoning for Short-Video Fake News Detection**|Unconfirmed|[2608.26787](http://arxiv.org/abs/2608.26787)|null|
+|**2026-08-27**|**G2D: Generative-to-Discriminative Collaborative Inference for Zero-Shot Image Classification**|Unconfirmed|[2608.26744](http://arxiv.org/abs/2608.26744)|**[link](https://github.com/Harzva/G2D)**|
+|**2026-08-27**|**Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models**|Unconfirmed|[2608.26716](http://arxiv.org/abs/2608.26716)|null|
+|**2026-08-27**|**Who Remains, What Changes: Identity Anchored Composed Gait Retrieval**|Unconfirmed|[2608.26632](http://arxiv.org/abs/2608.26632)|null|
+|**2026-08-27**|**Chart2SVG: Editable SVG Generation from Raster Chart Images**|Unconfirmed|[2608.26544](http://arxiv.org/abs/2608.26544)|null|
+|**2026-08-26**|**VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology**|Unconfirmed|[2608.26382](http://arxiv.org/abs/2608.26382)|**[link](https://github.com/mahmoodlab/viper)**|
+|**2026-08-26**|**TAU-Agent: An Agentic Retrieval-Augmented Framework for Traffic Anomaly Understanding**|Unconfirmed|[2608.25935](http://arxiv.org/abs/2608.25935)|**[link](https://github.com/siri-rouser/TAU-Agent)**|
+|**2026-08-26**|**Do Vision-Language Models Agree on the Affective Qualities of Shape? A Cross-Model Audit for Generative Design Interfaces**|Unconfirmed|[2608.25876](http://arxiv.org/abs/2608.25876)|null|
+|**2026-08-26**|**LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation**|Unconfirmed|[2608.25866](http://arxiv.org/abs/2608.25866)|**[link](https://github.com/carlosh93/TiSage)**|
+|**2026-08-26**|**Label-Free Foundational Model Selection for Medical Image Classification under Distribution Shift via Pseudo Label Discrepancy**|Unconfirmed|[2608.25810](http://arxiv.org/abs/2608.25810)|null|
+|**2026-08-26**|**Fairness-Aware Test-Time Prompt Tuning**|Unconfirmed|[2608.25707](http://arxiv.org/abs/2608.25707)|null|
+|**2026-08-26**|**Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models**|Unconfirmed|[2608.25662](http://arxiv.org/abs/2608.25662)|null|
+|**2026-08-26**|**Towards Purified Multi-Label Test-Time Adaptation of Vision-Language Models**|Unconfirmed|[2608.25653](http://arxiv.org/abs/2608.25653)|null|
+|**2026-08-26**|**Leveraging Inter-object Affordances for Efficient Planning in Contact-rich Tasks**|Unconfirmed|[2608.25641](http://arxiv.org/abs/2608.25641)|null|
+|**2026-08-26**|**V-Rubrics: Visual Faithfulness via Rubric-Based Reinforcement Learning**|Unconfirmed|[2608.25580](http://arxiv.org/abs/2608.25580)|**[link](https://shulin16.github.io/v-rubrics/)**|
+|**2026-08-26**|**MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations**|Unconfirmed|[2608.25575](http://arxiv.org/abs/2608.25575)|null|
+|**2026-08-26**|**Semi-Supervised Adaptation of Vision-Language Models for Image Classification**|Unconfirmed|[2608.25485](http://arxiv.org/abs/2608.25485)|null|
+|**2026-08-26**|**VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality**|Unconfirmed|[2608.25452](http://arxiv.org/abs/2608.25452)|null|
 |**2026-08-26**|**DocPC: Document-Level Visual Retrieval via Representative Page Composition**|Unconfirmed|[2608.25434](http://arxiv.org/abs/2608.25434)|null|
 |**2026-08-26**|**RotDroid: Cross-Orientation State Equivalence Testing for Detecting GUI Rotation Bugs in Android Apps**|Unconfirmed|[2608.25425](http://arxiv.org/abs/2608.25425)|null|
 |**2026-08-26**|**Towards Faithful and Efficient Semantic Communication: An Ontological Approach**|Unconfirmed|[2608.25422](http://arxiv.org/abs/2608.25422)|null|
@@ -49,49 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-25**|**X-MULTI: VLM-based Imaging Factor Disentanglement for Factor-Aware Image Synthesis**|Unconfirmed|[2608.24563](http://arxiv.org/abs/2608.24563)|null|
 |**2026-08-25**|**DoublesEval: Diagnosing Multi-Agent Tactical Reasoning in Vision-Language Models via Professional Doubles Badminton**|Unconfirmed|[2608.24439](http://arxiv.org/abs/2608.24439)|**[link](https://github.com/Chengjt1999/DoublesEval}{)**|
 |**2026-08-25**|**Vision Language Model Fusion for Explainable Face Recognition**|Unconfirmed|[2608.24430](http://arxiv.org/abs/2608.24430)|null|
-|**2026-08-25**|**VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models**|Unconfirmed|[2608.24302](http://arxiv.org/abs/2608.24302)|null|
-|**2026-08-25**|**Real-World Knowledge-Guided Change Data Synthesis for Remote Sensing**|Unconfirmed|[2608.24263](http://arxiv.org/abs/2608.24263)|null|
-|**2026-08-25**|**Beyond Accuracy: A Dual-Judge Evaluation Protocol for Vision-Language Models in Legally Grounded Tasks**|Unconfirmed|[2608.24258](http://arxiv.org/abs/2608.24258)|null|
-|**2026-08-25**|**What Does Prompt Learning Change? -A Natural-Language Concept Analysis of Vision-Language Models**|Unconfirmed|[2608.24142](http://arxiv.org/abs/2608.24142)|null|
-|**2026-08-25**|**Rubrics as Visual-Repair Context for Self-Evolving UI-to-Code Generation**|Unconfirmed|[2608.24138](http://arxiv.org/abs/2608.24138)|null|
-|**2026-08-25**|**PlaceSeek: Human-Centered Geospatial Retrieval of Urban Outdoor Places via Semantic Grounding and Affective Alignment**|Unconfirmed|[2608.24133](http://arxiv.org/abs/2608.24133)|null|
-|**2026-08-25**|**MC-CXR: A Multi-Context Chest X-ray Benchmark for Context-Induced Disruption in Vision-Language Models**|Unconfirmed|[2608.24118](http://arxiv.org/abs/2608.24118)|null|
-|**2026-08-25**|**SIREN-Bench: Behavior-Driven Generation and Evaluation of Emergency-Vehicle Interactions**|Unconfirmed|[2608.24094](http://arxiv.org/abs/2608.24094)|null|
-|**2026-08-25**|**ConsensusTAS: Self-Supervised Temporal Action Segmentation for Long-Horizon Construction Videos**|Unconfirmed|[2608.24043](http://arxiv.org/abs/2608.24043)|null|
-|**2026-08-25**|**PinSieve: Production Selective VLM Serving and a Governed Memory Flywheel for Enterprise Content-Quality Triage**|Unconfirmed|[2608.24040](http://arxiv.org/abs/2608.24040)|null|
-|**2026-08-25**|**SAGE: From Direct Answering to Evidence-Grounded Inference for Chinese Ancient Document Understanding**|Unconfirmed|[2608.24011](http://arxiv.org/abs/2608.24011)|null|
-|**2026-08-25**|**When Seeing Is Not Enough: Benchmarking Interactive Visual Grounding in LVLMs**|Unconfirmed|[2608.23978](http://arxiv.org/abs/2608.23978)|null|
-|**2026-08-25**|**RefineRank: Joint Box Refinement and Ranking for Surgical Spatio-Temporal Grounding**|Unconfirmed|[2608.23928](http://arxiv.org/abs/2608.23928)|**[link](https://github.com/linzhe001/RefineRank](https://github.com/linzhe001/RefineRank)**|
-|**2026-08-24**|**HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment**|Unconfirmed|[2608.23921](http://arxiv.org/abs/2608.23921)|**[link](https://github.com/baokou-fw2/HAP)**|
-|**2026-08-24**|**LG-GER: Language-Guided Group Emotion Recognition via Multimodal Evidence Distillation**|Unconfirmed|[2608.23880](http://arxiv.org/abs/2608.23880)|null|
-|**2026-08-24**|**Gen2Physics: Grounding Generated 3D Meshes in Physics via Multi-View Material Decomposition**|Unconfirmed|[2608.23869](http://arxiv.org/abs/2608.23869)|null|
-|**2026-08-24**|**LUX: A Lesion-Aware Graph-Conditioned Visual - Language Architecture for Explainable Endoscopic Captioning**|Unconfirmed|[2608.23853](http://arxiv.org/abs/2608.23853)|null|
-|**2026-08-24**|**EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings**|Unconfirmed|[2608.23563](http://arxiv.org/abs/2608.23563)|null|
-|**2026-08-24**|**Investigating Relational Reasoning in VLMs**|Unconfirmed|[2608.23518](http://arxiv.org/abs/2608.23518)|null|
-|**2026-08-24**|**Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search**|Unconfirmed|[2608.23503](http://arxiv.org/abs/2608.23503)|null|
-|**2026-08-24**|**What's the Catch? Evaluating Temporal Consistency in Vision-Language Models**|Unconfirmed|[2608.23474](http://arxiv.org/abs/2608.23474)|null|
-|**2026-08-24**|**OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation**|Unconfirmed|[2608.23354](http://arxiv.org/abs/2608.23354)|**[link](https://github.com/avanalperen/OptiSight-Python-Multimodal-CoT-for-Visual-Reasoning)**|
-|**2026-08-24**|**EviSafe: Evidence-Grounded Safety Evaluation for Vision-Language Models**|Unconfirmed|[2608.23313](http://arxiv.org/abs/2608.23313)|null|
-|**2026-08-24**|**Grounding Free-Form Instructions for Fashion Complementary Image Generation**|Unconfirmed|[2608.23302](http://arxiv.org/abs/2608.23302)|null|
-|**2026-08-24**|**E2S-Pruner: Progressive Two-Stage Evidence Fusion for Visual Token Pruning in Vision-Language Models**|Unconfirmed|[2608.23253](http://arxiv.org/abs/2608.23253)|**[link](https://github.com/taoyu-qian/E2S-Pruner.git)**|
-|**2026-08-24**|**Evaluating Modern RAG: Textual, Multimodal, Dense, and Late Interaction Pipelines**|Unconfirmed|[2608.23176](http://arxiv.org/abs/2608.23176)|null|
-|**2026-08-24**|**CaRGo-T: Causal Reasoning Graph-of-Thought improves Multimodal Humor Comprehension**|Unconfirmed|[2608.23172](http://arxiv.org/abs/2608.23172)|**[link](https://github.com/abhi1nandy2/CaRGo-T)**|
-|**2026-08-24**|**An end-to-end-trained vision-language model for native-language prostate pathology report generation**|Unconfirmed|[2608.23143](http://arxiv.org/abs/2608.23143)|null|
-|**2026-08-24**|**Grounding Isn't Knowing: Do VLMs Need Object Localization for Spatial Reasoning?**|Unconfirmed|[2608.23074](http://arxiv.org/abs/2608.23074)|null|
-|**2026-08-24**|**Cultural Moment Benchmark: Evaluating Video Cultural Reasoning and Grounding in Southeast Asia**|Unconfirmed|[2608.23065](http://arxiv.org/abs/2608.23065)|**[link](https://culturalmoment-benchmark.github.io/)**|
-|**2026-08-24**|**ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision--Language Understanding**|Unconfirmed|[2608.22996](http://arxiv.org/abs/2608.22996)|**[link](https://github.com/baokou-fw2/ENCORE)**|
-|**2026-08-24**|**WADE: A Reasoning-Annotated Benchmark for Multi-Instance Floating-Waste Grounding with Compact Vision-Language Models**|Unconfirmed|[2608.22950](http://arxiv.org/abs/2608.22950)|null|
-|**2026-08-24**|**Knowing Isn't Always Saying: When Do Spatial Encodings Reach Answers in Vision-Language Models?**|Unconfirmed|[2608.22916](http://arxiv.org/abs/2608.22916)|null|
-|**2026-08-24**|**SuperMap: A Spatio-Temporal SLAM System for Visual-Language Navigation**|Unconfirmed|[2608.22896](http://arxiv.org/abs/2608.22896)|null|
-|**2026-08-24**|**FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding**|Unconfirmed|[2608.22883](http://arxiv.org/abs/2608.22883)|null|
-|**2026-08-24**|**UniMem: Unifying Multimodal Memory and Control for Vision-Language-Action Models**|Unconfirmed|[2608.22869](http://arxiv.org/abs/2608.22869)|null|
-|**2026-08-24**|**SAVER: Selective Auditing of Verbal Evidence for Error Recovery in VLM Change Reasoning**|Unconfirmed|[2608.22857](http://arxiv.org/abs/2608.22857)|null|
-|**2026-08-21**|**VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences**|Unconfirmed|[2608.21357](http://arxiv.org/abs/2608.21357)|null|
-|**2026-08-21**|**ViTacPhys: Physical Property-Aware Grasping from Human Visual-Tactile Demonstrations**|Unconfirmed|[2608.21355](http://arxiv.org/abs/2608.21355)|**[link](https://vitacphys.github.io/ViTacPhys/)**|
 
 </div>
 
-<p class="page-summary">共 6614 篇 · 第 29 / 133 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6653 篇 · 第 29 / 134 页 · 显示 1401–1450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-28.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-30.html">30</a>
 <a href="./page-31.html">31</a>
 <span class="page-gap">…</span>
-<a href="./page-133.html">133</a>
+<a href="./page-134.html">134</a>
 <a href="./page-30.html" rel="next">下一页</a>
 </nav>
 

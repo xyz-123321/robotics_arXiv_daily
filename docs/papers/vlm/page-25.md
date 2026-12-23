@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.24235 2612.15907 2612.09356 2612.04415 2611.41017 2611.34862 2611.29377 2611.25458 2611.20779 2611.13238 2611.07329 2611.02661 2610.37093 2610.32216 2610.27954 2610.15855 2610.11674 2610.06196 2609.39142 2609.34652 2609.27395 2609.21763 2609.18119 2609.11315 2609.07064 2609.02039 2608.29996 2608.25452 2608.21355 2608.17514 2608.13226 2608.09493 2608.05042 2608.02137 2607.28442 2607.24554 2607.19261 2607.14756 2607.10796 2607.06256 2607.01721 2606.30201 2606.25212 2606.21968 2606.17627 2606.12953 2606.09393 2605.14966 2605.11723 2605.06049 2605.02202 2604.26261 2604.21249 2604.17888 2604.14846 2604.11576 2604.09155 2604.06036 2604.03553 2604.00820 2603.27645 2603.24181 2603.21511 2603.18627 2603.16284 2603.12989 2603.10291 2603.07080 2603.03527 2602.23746 2602.21015 2602.16502 2602.12957 2602.09972 2602.05789 2602.03130 2601.21794 2601.18340 2601.14227 2601.09449 2601.05529 2601.01870 2512.22933 2512.19663 2512.16164 2512.12492 2512.08294 2512.05107 2512.02787 2511.21542 2511.19059 2511.15613 2511.13269 2511.06619 2510.27680 2510.24038 2510.19817 2510.16769 2510.11835 2510.07809 2510.02750 2509.24709 2509.20628 2509.17084 2509.13282 2509.08897 2509.03893 2508.19391 2508.15164 2508.10771 2508.07626 2508.00378 2507.13061 2507.07966 2507.04735 2506.23309 2506.19610 2506.16012 2506.11976 2506.08189 2506.04129 2505.24173 2505.21279 2505.17536 2505.14227 2505.09577 2505.05040 2504.21831 2504.16072 2504.11368 2504.05651 2504.01662 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
 
-<p class="page-summary">共 6614 篇 · 第 25 / 133 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6653 篇 · 第 25 / 134 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-26.html">26</a>
 <a href="./page-27.html">27</a>
 <span class="page-gap">…</span>
-<a href="./page-133.html">133</a>
+<a href="./page-134.html">134</a>
 <a href="./page-26.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,45 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-15**|**StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection**|Unconfirmed|[2609.16841](http://arxiv.org/abs/2609.16841)|null|
+|**2026-09-15**|**Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models**|Unconfirmed|[2609.16689](http://arxiv.org/abs/2609.16689)|null|
+|**2026-09-15**|**Bridging the Perceptual Gap: Residual-Enhanced Downscaling and Manifold-Aware Perception Alignment Adaptation for NR-IQA**|Unconfirmed|[2609.16664](http://arxiv.org/abs/2609.16664)|null|
+|**2026-09-15**|**Mechanism-Level Evaluation for Vision-Language Models: Controlled Activation-Replacement Diagnosis of Gender Bias**|Unconfirmed|[2609.16651](http://arxiv.org/abs/2609.16651)|**[link](https://github.com/zhaozhipeng1997/CARD-GenderBias)**|
+|**2026-09-15**|**ViD: Vision-Dominant Gender Bias Mitigation for Large Vision-Language Models**|Unconfirmed|[2609.16647](http://arxiv.org/abs/2609.16647)|null|
+|**2026-09-15**|**What Do Hallucinations Reveal About Multimodal Reasoning? Diagnosing Visual Grounding Failures via Contrastive Decoding Probes**|Unconfirmed|[2609.16646](http://arxiv.org/abs/2609.16646)|**[link](https://github.com/zhaozhipeng1997/SAFE_public)**|
+|**2026-09-15**|**EgoPathBench: Evaluating Zero-Shot Egocentric Waypoint Decision-Making in Vision-Language Models**|Unconfirmed|[2609.16610](http://arxiv.org/abs/2609.16610)|null|
+|**2026-09-15**|**VPRef: A Cross-Domain Benchmark for Referring Remote Sensing Image Segmentation**|Unconfirmed|[2609.16486](http://arxiv.org/abs/2609.16486)|**[link](https://github.com/quanweiliu/VPRef)**|
+|**2026-09-14**|**UDAV: Uncertainty-Driven Adaptive VLM Waypoint Planner**|Unconfirmed|[2609.16368](http://arxiv.org/abs/2609.16368)|null|
+|**2026-09-14**|**ProtoLIP: From Sentence-Level to Object-Level Evidence Disentanglement**|Unconfirmed|[2609.16284](http://arxiv.org/abs/2609.16284)|null|
+|**2026-09-14**|**Beyond Accuracy: Robustness, Cost, and Governance Trade-offs for Vision-Language Models in Templated Document Extraction**|Unconfirmed|[2609.15706](http://arxiv.org/abs/2609.15706)|null|
+|**2026-09-14**|**NoteVQA: Benchmarking VLMs on Real-Life Questions from Human Communities**|Unconfirmed|[2609.15695](http://arxiv.org/abs/2609.15695)|null|
+|**2026-09-14**|**Don't Send What You Don't Need: Question-Guided Token Pruning as a Privacy Defense for Vision-Language Models**|Unconfirmed|[2609.15671](http://arxiv.org/abs/2609.15671)|null|
+|**2026-09-14**|**From Model Patterns to Abstract Semantics in Compositional Zero-Shot Learning**|Unconfirmed|[2609.15649](http://arxiv.org/abs/2609.15649)|**[link](https://github.com/buptLwz/CLEAR)**|
+|**2026-09-14**|**Human-Grounded Calibration for Long-Text Image-Text Congruence in Vision-Language Models**|Unconfirmed|[2609.15640](http://arxiv.org/abs/2609.15640)|null|
+|**2026-09-14**|**ModaLens: Measuring Image Sensitivity in Report-Conditioned Medical VLMs**|Unconfirmed|[2609.15635](http://arxiv.org/abs/2609.15635)|**[link](https://github.com/criticaldata/MODALENS)**|
+|**2026-09-14**|**A Unified Vision-Language Model for PSMA PET/CT Report Generation, Visual Question Answering, and Lesion Segmentation**|Unconfirmed|[2609.15603](http://arxiv.org/abs/2609.15603)|null|
+|**2026-09-14**|**AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation**|Unconfirmed|[2609.15457](http://arxiv.org/abs/2609.15457)|null|
+|**2026-09-14**|**A Conservative OCR-Enabled Workflow for R214 Sodium Screening of South African Packaged Foods**|Unconfirmed|[2609.15427](http://arxiv.org/abs/2609.15427)|null|
+|**2026-09-14**|**Pre-PEFT Probing: Weight Statistics and Perturbation Robustness for Layer Selection in VLM Vision Encoders**|Unconfirmed|[2609.15229](http://arxiv.org/abs/2609.15229)|null|
+|**2026-09-14**|**Rethinking Correctness for Uncertainty Estimation in Clinical Prediction with Vision-Language Models**|Unconfirmed|[2609.15180](http://arxiv.org/abs/2609.15180)|null|
+|**2026-09-14**|**C $^2$ Nav: Compare Before You Commit for Zero-Shot Vision-and-Language Navigation**|Unconfirmed|[2609.15142](http://arxiv.org/abs/2609.15142)|null|
+|**2026-09-14**|**PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models**|Unconfirmed|[2609.14973](http://arxiv.org/abs/2609.14973)|**[link](https://deepcybo-physai.github.io/PhysBrain-1.5/)**|
+|**2026-09-13**|**ViTeGate: Visual-Textual Triggered Knowledge Poisoning for Vision-Language Retrieval-Augmented Generation**|Unconfirmed|[2609.14685](http://arxiv.org/abs/2609.14685)|null|
+|**2026-09-13**|**Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing**|Unconfirmed|[2609.14657](http://arxiv.org/abs/2609.14657)|null|
+|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Unconfirmed|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
+|**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|Unconfirmed|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
+|**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|Unconfirmed|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
+|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|Unconfirmed|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
+|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|Unconfirmed|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
+|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|Unconfirmed|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
+|**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|Unconfirmed|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
+|**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|Unconfirmed|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
+|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|Unconfirmed|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
+|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|Unconfirmed|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
+|**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Unconfirmed|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
+|**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|Unconfirmed|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
+|**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|Unconfirmed|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
+|**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|Unconfirmed|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
 |**2026-09-10**|**Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2609.11310](http://arxiv.org/abs/2609.11310)|null|
 |**2026-09-10**|**Beyond Benchmarks: Using VLMs to Reveal Systematic Classification Failures Under Real World Conditions**|Unconfirmed|[2609.11126](http://arxiv.org/abs/2609.11126)|null|
 |**2026-09-10**|**New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models**|Unconfirmed|[2609.11022](http://arxiv.org/abs/2609.11022)|null|
@@ -49,49 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-09**|**Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs**|Unconfirmed|[2609.10333](http://arxiv.org/abs/2609.10333)|null|
 |**2026-09-09**|**On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data**|Unconfirmed|[2609.10321](http://arxiv.org/abs/2609.10321)|null|
 |**2026-09-09**|**UOT-Gap: A Variational Principle for the Modality Gap in Vision-Language Models via Unbalanced Optimal Transport**|Unconfirmed|[2609.10224](http://arxiv.org/abs/2609.10224)|null|
-|**2026-09-09**|**Cost-Aware Vision--Language Model Arbitration for Fabric Structure Recognition A Deployable Multi-Agent System**|Unconfirmed|[2609.10065](http://arxiv.org/abs/2609.10065)|null|
-|**2026-09-09**|**From Pixels to Hierarchical Sequences: Quadtree Mask Encoding for Vision-Language Binary Change Detection**|Unconfirmed|[2609.09876](http://arxiv.org/abs/2609.09876)|null|
-|**2026-09-09**|**LogiScope-VQA: Benchmarking Vision-Language Models for Logistics Hazard Identification in Industrial Scenarios**|Unconfirmed|[2609.09790](http://arxiv.org/abs/2609.09790)|null|
-|**2026-09-08**|**Low-Rank Prompt Learning for Vision-Language Models with Fixed-Token Bases**|Unconfirmed|[2609.09462](http://arxiv.org/abs/2609.09462)|null|
-|**2026-09-08**|**Vision-language models know more about agriculture than they show and rubric-grounded verifications close the gap**|Unconfirmed|[2609.09417](http://arxiv.org/abs/2609.09417)|null|
-|**2026-09-08**|**VANTAGE-Bench: Evaluating the Infrastructure AI Gap in Vision-Language Models**|Unconfirmed|[2609.09396](http://arxiv.org/abs/2609.09396)|**[link](https://vantage-bench.org/)**|
-|**2026-09-08**|**Agentic Web Accessibility Auditing: Authoring and Evaluating Per-Criterion Worker Agents for WCAG**|Unconfirmed|[2609.09379](http://arxiv.org/abs/2609.09379)|null|
-|**2026-09-08**|**Canonical Color as a Lens into Concept Decodability in Vision Encoders and VLMs**|Unconfirmed|[2609.09124](http://arxiv.org/abs/2609.09124)|null|
-|**2026-09-08**|**GoDeep: Annotation-Free Open-Vocabulary 3D Scene Understanding via Language-Space Lifting**|Unconfirmed|[2609.09082](http://arxiv.org/abs/2609.09082)|null|
-|**2026-09-08**|**CASD: Chunk-Aligned Semantic Distillation for Multi-StageRobot Manipulation**|Unconfirmed|[2609.08638](http://arxiv.org/abs/2609.08638)|null|
-|**2026-09-08**|**CLAMP: Constrained Decoding for Vision-Language Embodied Planning**|Unconfirmed|[2609.08602](http://arxiv.org/abs/2609.08602)|null|
-|**2026-09-08**|**Estimating Semantic Ambiguity via Gaussian Context Distributions for VLM-Driven Traversability Analysis**|Unconfirmed|[2609.08583](http://arxiv.org/abs/2609.08583)|null|
-|**2026-09-08**|**STSG-VQA: Evidence-Grounded Temporal Question Answering from Surgical Spatio-Temporal Scene Graphs**|Unconfirmed|[2609.08543](http://arxiv.org/abs/2609.08543)|null|
-|**2026-09-08**|**Safe Task Planning with Long-Term Graph Memory for Embodied Agents**|Unconfirmed|[2609.08444](http://arxiv.org/abs/2609.08444)|null|
-|**2026-09-08**|**Towards Embodied Air-Ground Cooperative Object Search: Benchmark, Dataset and Agentic Method**|Unconfirmed|[2609.08402](http://arxiv.org/abs/2609.08402)|**[link](https://github.com/Yomier/AGOS-Bench)**|
-|**2026-09-08**|**To Adapt or Not to Adapt? Selective Adaptation for Vision-Language Models**|Unconfirmed|[2609.08367](http://arxiv.org/abs/2609.08367)|**[link](https://github.com/sirujiang/selective-adaptation)**|
-|**2026-09-08**|**CS-CLIP: Compositional Scene Graph-guided CLIP for Robust Compositional Reasoning**|Unconfirmed|[2609.08242](http://arxiv.org/abs/2609.08242)|**[link](https://github.com/statjuns2/CS-CLIP)**|
-|**2026-09-08**|**3DWay: Generalizing Robot Manipulation via 3D Consistent Waypoints**|Unconfirmed|[2609.08224](http://arxiv.org/abs/2609.08224)|**[link](https://github.com/ziqin-h/3DWay)**|
-|**2026-09-08**|**Bridging the Semantic-Utility Gap in Multimodal RAG via Generator-in-the-Loop Alignment**|Unconfirmed|[2609.08188](http://arxiv.org/abs/2609.08188)|null|
-|**2026-09-08**|**Dual-Layer Semantic-Spatial Belief Mapping for Aerial Object Goal Navigation**|Unconfirmed|[2609.08164](http://arxiv.org/abs/2609.08164)|null|
-|**2026-09-08**|**Observe Before You Alert: Adaptive Driver Alerting with Vision-Language Models**|Unconfirmed|[2609.08130](http://arxiv.org/abs/2609.08130)|null|
-|**2026-09-08**|**DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning**|Unconfirmed|[2609.08123](http://arxiv.org/abs/2609.08123)|null|
-|**2026-09-07**|**BanglaMemeX: Advancing Cultural Metaphoric Image Interpretation in Bangla with a Multimodal Explainable Dataset**|Unconfirmed|[2609.08029](http://arxiv.org/abs/2609.08029)|null|
-|**2026-09-07**|**TDDN: Text-aligned Diffused DINO Network for Puzzle Understanding**|Unconfirmed|[2609.07937](http://arxiv.org/abs/2609.07937)|**[link](https://github.com/adityaSomak/TDDN)**|
-|**2026-09-07**|**VoT: Vision-of-Thought for Unified Multimodal Representation Alignment**|Unconfirmed|[2609.07815](http://arxiv.org/abs/2609.07815)|null|
-|**2026-09-07**|**DroneGround: Open-Vocabulary Drone Payload Characterization Using Synthetic Data and Grounded Vision-Language Models**|Unconfirmed|[2609.07780](http://arxiv.org/abs/2609.07780)|null|
-|**2026-09-07**|**I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models**|Unconfirmed|[2609.07596](http://arxiv.org/abs/2609.07596)|null|
-|**2026-09-07**|**CrACK: Adversarial Attacks on Cross-Model Consistency in Collaborative Vision Foundation Models**|Unconfirmed|[2609.07499](http://arxiv.org/abs/2609.07499)|null|
-|**2026-09-07**|**Where Should Language Sit in a Multimodal Model? Lessons from What Language Does to Human Perception and Cognition**|Unconfirmed|[2609.07474](http://arxiv.org/abs/2609.07474)|null|
-|**2026-09-07**|**Parser-Free VLM Verification for Federated Weakly Supervised Video Anomaly Detection**|Unconfirmed|[2609.07455](http://arxiv.org/abs/2609.07455)|null|
-|**2026-09-07**|**Federated Binary Gating with Server-Side Vision-Language Inference for Surveillance Anomaly Classification**|Unconfirmed|[2609.07403](http://arxiv.org/abs/2609.07403)|null|
-|**2026-09-07**|**Social Intuition vs. Machine Reasoning: Anticipating Human-Robot Interaction from multiple modalities**|Unconfirmed|[2609.07394](http://arxiv.org/abs/2609.07394)|null|
-|**2026-09-07**|**Can Agents Win the Video Browser Showdown?**|Unconfirmed|[2609.07311](http://arxiv.org/abs/2609.07311)|null|
-|**2026-09-07**|**Proximity-CLIP: Text-Guided Semantic Proximity Learning for Zero-Shot Anomaly Detection**|Unconfirmed|[2609.07229](http://arxiv.org/abs/2609.07229)|null|
-|**2026-09-07**|**Phase-and-First-Arrival VLM Feedback for Sparse-Reward Reinforcement Learning in Surgical Manipulation**|Unconfirmed|[2609.07211](http://arxiv.org/abs/2609.07211)|**[link](https://surgphase.verloge.space)**|
-|**2026-09-07**|**PhysMAS: Physics-Grounded Multi-Agent Synthesis of Compositional 4D Gaussians**|Unconfirmed|[2609.07174](http://arxiv.org/abs/2609.07174)|null|
-|**2026-09-07**|**Ambient @ EgoLongQA 2026: Distilling Long-Video perception into a Sub-2B Model**|Unconfirmed|[2609.07154](http://arxiv.org/abs/2609.07154)|null|
-|**2026-09-07**|**NutriBench-Kitchen: Benchmarking Embodied AI for Nutrition Management**|Unconfirmed|[2609.07135](http://arxiv.org/abs/2609.07135)|**[link](https://github.com/V1ol1n/NutriBench-Kitchen)**|
-|**2026-09-07**|**SpatialBlock: Enhancing Spatial Intelligence in LVLMs via Synthetic Block-Stacking Problem**|Unconfirmed|[2609.07064](http://arxiv.org/abs/2609.07064)|**[link](https://github.com/rsoohyun/SpatialBlock)**|
 
 </div>
 
-<p class="page-summary">共 6614 篇 · 第 25 / 133 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6653 篇 · 第 25 / 134 页 · 显示 1201–1250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-24.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-26.html">26</a>
 <a href="./page-27.html">27</a>
 <span class="page-gap">…</span>
-<a href="./page-133.html">133</a>
+<a href="./page-134.html">134</a>
 <a href="./page-26.html" rel="next">下一页</a>
 </nav>
 

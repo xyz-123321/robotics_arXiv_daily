@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.16579 2612.02556 2611.32101 2611.10410 2610.26854 2610.04363 2609.17404 2608.01834 2606.20193 2605.21811 2603.22273 2602.14104 2512.01801 2510.09209 2507.00833 2504.15472 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.20951 2612.07741 2611.36535 2611.16423 2610.33446 2610.11194 2609.25785 2608.18618 2606.30749 2606.06033 2604.09294 2603.00913 2512.21233 2510.27666 2508.07118 2505.11420 2502.00396 1603.06348" hidden></section>
 
-<p class="page-summary">共 847 篇 · 第 11 / 17 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 862 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-17.html">17</a>
+<a href="./page-18.html">18</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-03**|**MoDex: A Diffusion Policy for Sequential Multi-Object Dexterous Grasping**|Unconfirmed|[2606.05407](http://arxiv.org/abs/2606.05407)|null|
+|**2026-06-02**|**Unified Video-Action Joint Denoising for Dexterous Action and Data Generation**|Unconfirmed|[2606.03868](http://arxiv.org/abs/2606.03868)|null|
+|**2026-06-02**|**EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations**|Unconfirmed|[2606.03268](http://arxiv.org/abs/2606.03268)|null|
+|**2026-06-02**|**ConTrack: Constrained Hand Motion Tracking with Adaptive Trade-off Control**|Unconfirmed|[2606.03177](http://arxiv.org/abs/2606.03177)|null|
+|**2026-06-01**|**Coherent Off-Policy Improvement of Large Behavior Models with Learned Rewards**|Unconfirmed|[2606.02194](http://arxiv.org/abs/2606.02194)|null|
+|**2026-05-31**|**Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies**|Unconfirmed|[2606.01151](http://arxiv.org/abs/2606.01151)|null|
+|**2026-05-29**|**Surface Constraint Policy for Learning Surface-Constrained and Dynamically Feasible Robot Skills**|Unconfirmed|[2605.31321](http://arxiv.org/abs/2605.31321)|null|
+|**2026-06-06**|**BORA: Bridging Offline Reinforcement Learning and Online Residual Adaptation for Real-World Dexterous VLA Models**|Unconfirmed|[2605.30226](http://arxiv.org/abs/2605.30226)|null|
+|**2026-05-27**|**Beyond Binary: Sim-to-Real Dexterous Manipulation with Physics-Grounded Contact Representation**|Unconfirmed|[2605.28812](http://arxiv.org/abs/2605.28812)|**[link](https://mpan31415.github.io/tactile_rep/)**|
+|**2026-05-28**|**VR-DAgger: Immersive VR for Dexterous Data Collection and Uncertainty-Guided On-Policy Correction**|Unconfirmed|[2605.27114](http://arxiv.org/abs/2605.27114)|null|
+|**2026-05-26**|**Efficient On-policy Visual-RL via Stochastic Decoupled Policy Gradient**|Unconfirmed|[2605.26478](http://arxiv.org/abs/2605.26478)|null|
+|**2026-05-24**|**X-DiffVLA: X-Embodied Diffusion Action Heads for Vision-Language-Action Models**|Unconfirmed|[2605.25044](http://arxiv.org/abs/2605.25044)|null|
+|**2026-05-23**|**DexSIM: Real-time Dexterous Simulation with Unified Causal Video Diffusion**|Unconfirmed|[2605.24630](http://arxiv.org/abs/2605.24630)|null|
+|**2026-05-23**|**IsaacIPC: Coupling High-Fidelity Simulation and Realistic Rendering for Contact-Rich Robotic Systems**|Unconfirmed|[2605.24339](http://arxiv.org/abs/2605.24339)|null|
+|**2026-05-20**|**Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation**|Unconfirmed|[2605.21811](http://arxiv.org/abs/2605.21811)|**[link](https://tml.stanford.edu/safe-pbds)**|
 |**2026-05-20**|**Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer**|Unconfirmed|[2605.21330](http://arxiv.org/abs/2605.21330)|null|
 |**2026-05-18**|**Neural Operators for Design-Space Surrogate Modeling of Tendon-Actuated Continuum Robots**|Unconfirmed|[2605.19104](http://arxiv.org/abs/2605.19104)|null|
 |**2026-05-18**|**DexHoldem: Playing Texas Hold'em with Dexterous Embodied System**|Unconfirmed|[2605.18727](http://arxiv.org/abs/2605.18727)|null|
@@ -73,25 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-13**|**Micro-Dexterity in Biological Micromanipulation: Embodiment, Perception, and Control**|Unconfirmed|[2604.11640](http://arxiv.org/abs/2604.11640)|null|
 |**2026-04-13**|**ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation**|Unconfirmed|[2604.11138](http://arxiv.org/abs/2604.11138)|null|
 |**2026-04-10**|**A Benchmark of Dexterity for Anthropomorphic Robotic Hands**|Unconfirmed|[2604.09294](http://arxiv.org/abs/2604.09294)|null|
-|**2026-04-09**|**One Interface, Many Robots: Unified Real-Time Low-Level Motion Planning for Collaborative Arms**|Unconfirmed|[2604.08787](http://arxiv.org/abs/2604.08787)|null|
-|**2026-04-14**|**BLaDA: Bridging Language to Functional Dexterous Actions within 3DGS Fields**|Unconfirmed|[2604.08410](http://arxiv.org/abs/2604.08410)|**[link](https://github.com/PopeyePxx/BLaDA)**|
-|**2026-04-13**|**GraspSense: Physically Grounded Grasp and Grip Planning for a Dexterous Robotic Hand via Language-Guided Perception and Force Maps**|Unconfirmed|[2604.05697](http://arxiv.org/abs/2604.05697)|null|
-|**2026-04-06**|**FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control**|Unconfirmed|[2604.04539](http://arxiv.org/abs/2604.04539)|null|
-|**2026-04-06**|**Veo-Act: How Far Can Frontier Video Models Advance Generalizable Robot Manipulation?**|Unconfirmed|[2604.04502](http://arxiv.org/abs/2604.04502)|null|
-|**2026-04-05**|**Learning Dexterous Grasping from Sparse Taxonomy Guidance**|Unconfirmed|[2604.04138](http://arxiv.org/abs/2604.04138)|null|
-|**2026-03-31**|**Kilohertz-Safe: A Scalable Framework for Constrained Dexterous Retargeting**|Unconfirmed|[2603.29213](http://arxiv.org/abs/2603.29213)|null|
-|**2026-03-30**|**FocusVLA: Focused Visual Utilization for Vision-Language-Action Models**|Unconfirmed|[2603.28740](http://arxiv.org/abs/2603.28740)|null|
-|**2026-03-30**|**Feel Robot Feels: Tactile Feedback Array Glove for Dexterous Manipulation**|Unconfirmed|[2603.28542](http://arxiv.org/abs/2603.28542)|null|
-|**2026-03-30**|**Tele-Catch: Adaptive Teleoperation for Dexterous Dynamic 3D Object Catching**|Unconfirmed|[2603.28427](http://arxiv.org/abs/2603.28427)|null|
-|**2026-03-29**|**Which Reconstruction Model Should a Robot Use? Routing Image-to-3D Models for Cost-Aware Robotic Manipulation**|Unconfirmed|[2603.27797](http://arxiv.org/abs/2603.27797)|**[link](https://scout-model-routing.github.io)**|
-|**2026-03-29**|**Robotic Dexterous Manipulation via Anisotropic Friction Modulation using Passive Rollers**|Unconfirmed|[2603.27452](http://arxiv.org/abs/2603.27452)|null|
-|**2026-03-30**|**Ruka-v2: Tendon Driven Open-Source Dexterous Hand with Wrist and Abduction for Robot Learning**|Unconfirmed|[2603.26660](http://arxiv.org/abs/2603.26660)|null|
-|**2026-03-24**|**Grounding Sim-to-Real Generalization in Dexterous Manipulation: An Empirical Study with Vision-Language-Action Models**|Unconfirmed|[2603.22876](http://arxiv.org/abs/2603.22876)|null|
-|**2026-03-30**|**Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration**|Unconfirmed|[2603.22273](http://arxiv.org/abs/2603.22273)|null|
 
 </div>
 
-<p class="page-summary">共 847 篇 · 第 11 / 17 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 862 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-12.html">12</a>
 <a href="./page-13.html">13</a>
 <span class="page-gap">…</span>
-<a href="./page-17.html">17</a>
+<a href="./page-18.html">18</a>
 <a href="./page-12.html" rel="next">下一页</a>
 </nav>
 

@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.20951 2612.12429 2612.04358 2611.39356 2611.27397 2611.13929 2610.26584 2609.39403 2609.12347 2607.18210 2606.18772 2605.04185 2603.21723 2602.13850 2601.03607 2511.15200 2510.05001 2508.20661 2506.23152 2505.13549 2503.09015 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.29497 2612.18229 2612.10561 2612.01743 2611.36812 2611.24279 2611.06908 2610.19393 2609.31840 2608.29769 2607.11638 2606.10340 2604.21351 2603.13228 2602.05855 2512.12437 2511.04131 2509.24530 2508.11129 2506.12314 2505.04769 1809.11051 1411.3525" hidden></section>
 
-<p class="page-summary">共 1069 篇 · 第 13 / 22 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1105 篇 · 第 13 / 23 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-22.html">22</a>
+<a href="./page-23.html">23</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,42 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-09**|**MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds**|Unconfirmed|[2606.10288](http://arxiv.org/abs/2606.10288)|null|
+|**2026-06-08**|**VAIC: Vision-Guided Humanoid Agile Object Interaction Control via Decoupled Commands**|Unconfirmed|[2606.09286](http://arxiv.org/abs/2606.09286)|**[link](https://vaic-humanoid.github.io/)**|
+|**2026-06-08**|**PTDL:Multi-Terrain Fall Recovery via Phase-Terrain Decoupled Learning**|Unconfirmed|[2606.08922](http://arxiv.org/abs/2606.08922)|null|
+|**2026-06-07**|**OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation**|Unconfirmed|[2606.08548](http://arxiv.org/abs/2606.08548)|**[link](https://oasis-humanoid.github.io/)**|
+|**2026-06-07**|**EgoPriMo: Egocentric Motion Generation for Interactive Humanoid Control**|Unconfirmed|[2606.08495](http://arxiv.org/abs/2606.08495)|null|
+|**2026-06-06**|**SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation**|Unconfirmed|[2606.08278](http://arxiv.org/abs/2606.08278)|null|
+|**2026-06-06**|**Mind Your Steps: A General Learning Framework for Accurate Humanoid Foothold Tracking**|Unconfirmed|[2606.08253](http://arxiv.org/abs/2606.08253)|null|
+|**2026-06-06**|**Vision-Guided Dual-Arm Humanoid Robotic Disassembly of End-of-Life 18650 Lithium-ion Battery Packs**|Unconfirmed|[2606.08152](http://arxiv.org/abs/2606.08152)|null|
+|**2026-06-06**|**Cooperative Long Rope Skipping via Multi-Agent Reinforcement Learning**|Unconfirmed|[2606.08064](http://arxiv.org/abs/2606.08064)|null|
+|**2026-06-06**|**IntentNav: Learning Spatial-Visual Object Navigation from Human Demonstrations**|Unconfirmed|[2606.08029](http://arxiv.org/abs/2606.08029)|null|
+|**2026-06-09**|**HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers**|Unconfirmed|[2606.06493](http://arxiv.org/abs/2606.06493)|**[link](https://lzyang2000.github.io/HANDOFF/)**|
+|**2026-06-04**|**MotionDisco: Motion Discovery for Extreme Humanoid Loco-Manipulation**|Unconfirmed|[2606.06139](http://arxiv.org/abs/2606.06139)|null|
+|**2026-06-04**|**LadderMan: Learning Humanoid Perceptive Ladder Climbing**|Unconfirmed|[2606.05873](http://arxiv.org/abs/2606.05873)|null|
+|**2026-06-03**|**Flash-WAM: Modality-Aware Distillation for World Action Models**|Unconfirmed|[2606.05254](http://arxiv.org/abs/2606.05254)|**[link](https://flashwam.github.io)**|
+|**2026-06-03**|**GRAIL: Generating Humanoid Loco-Manipulation from 3D Assets and Video Priors**|Unconfirmed|[2606.05160](http://arxiv.org/abs/2606.05160)|**[link](https://research.nvidia.com/labs/dair/grail/)**|
+|**2026-06-03**|**M3imic: Learning a Versatile Whole-Body Controller for Multimodal Motion Mimicking**|Unconfirmed|[2606.04829](http://arxiv.org/abs/2606.04829)|**[link](https://github.com/Renforce-Dynamics/MultiModalWBC)**|
+|**2026-06-03**|**CoRe-MoE: Contrastive Reweighted Mixture of Experts for Multi-Terrain Humanoid Locomotion with Gait Adaptation**|Unconfirmed|[2606.04718](http://arxiv.org/abs/2606.04718)|null|
+|**2026-06-02**|**Let the Dynamics Flow: Stable Flow Matching Dynamical Systems**|Unconfirmed|[2606.03834](http://arxiv.org/abs/2606.03834)|null|
+|**2026-06-02**|**Bionic Human-Motion Style Transfer for Physically Executable Whole-Body Control of Humanoid Robots**|Unconfirmed|[2606.03536](http://arxiv.org/abs/2606.03536)|**[link](https://huangtc233.github.io/bionic-style-transfer/)**|
+|**2026-06-02**|**Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots**|Unconfirmed|[2606.03476](http://arxiv.org/abs/2606.03476)|**[link](https://huangtc233.github.io/human2humanoid_website/)**|
+|**2026-06-02**|**PHASOR: Phase-Anchored Universal Action Representations for Humanoid Embodiments**|Unconfirmed|[2606.01851](http://arxiv.org/abs/2606.01851)|null|
+|**2026-05-31**|**LEGS: Fine-Tuning Teleop-Free VLAs for Humanoid Loco-manipulation in an Embodied Gaussian Splatting World**|Unconfirmed|[2606.01458](http://arxiv.org/abs/2606.01458)|**[link](https://legsvla.github.io/)**|
+|**2026-05-30**|**Global-Local Attention Decomposition for Terrain Encoding in Humanoid Perceptive Locomotion**|Unconfirmed|[2606.00637](http://arxiv.org/abs/2606.00637)|null|
+|**2026-05-29**|**Constrained Whole-Body Tracking for Humanoid Robots**|Unconfirmed|[2606.00374](http://arxiv.org/abs/2606.00374)|null|
+|**2026-05-29**|**HOIST: Humanoid Optimization with Imitation and Sample-efficient Tuning for Manipulating Suspended Loads**|Unconfirmed|[2606.00252](http://arxiv.org/abs/2606.00252)|null|
+|**2026-05-27**|**EIT-Pneumatic Hybrid Robotic Skin for Practical and Accurate Force Map Reconstruction**|Unconfirmed|[2605.28468](http://arxiv.org/abs/2605.28468)|null|
+|**2026-05-26**|**HumanoidMimicGen: Data Generation for Loco-Manipulation via Whole-Body Planning**|Unconfirmed|[2605.27724](http://arxiv.org/abs/2605.27724)|**[link](https://humanoidmimicgen.github.io/)**|
+|**2026-05-26**|**Uni-LaViRA: Language-Vision-Robot Actions Translation for Unified Embodied Navigation**|Unconfirmed|[2605.27582](http://arxiv.org/abs/2605.27582)|**[link](https://xetroubadour.github.io/Uni-LaViRA/)**|
+|**2026-05-26**|**Towards Shared Embodied Intelligence in Humanoid Robots through Optimization Development and Testing of the Human Aware ergoCub Robot**|Unconfirmed|[2605.26991](http://arxiv.org/abs/2605.26991)|null|
+|**2026-05-26**|**ParkourFormer: Integrating Predictive Supervision and Sequence Modeling into Parkour Locomotion**|Unconfirmed|[2605.25782](http://arxiv.org/abs/2605.25782)|**[link](https://mronaldo-gif.github.io/parkourformer.github.io/)**|
+|**2026-05-14**|**Before the Body Moves: Learning Anticipatory Joint Intent for Language-Conditioned Humanoid Control**|Unconfirmed|[2605.14417](http://arxiv.org/abs/2605.14417)|null|
+|**2026-05-12**|**Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation**|Unconfirmed|[2605.12347](http://arxiv.org/abs/2605.12347)|null|
+|**2026-05-12**|**Cooperative Robotics Reinforced by Collective Perception for Traffic Moderation**|Unconfirmed|[2605.11972](http://arxiv.org/abs/2605.11972)|null|
+|**2026-05-12**|**Mapping Embodied Affective Touch Strategies on a Humanoid Robot**|Unconfirmed|[2605.11825](http://arxiv.org/abs/2605.11825)|null|
+|**2026-05-07**|**Multi-Robot Coordination in V2X Environments**|Unconfirmed|[2605.06662](http://arxiv.org/abs/2605.06662)|null|
+|**2026-05-05**|**Constraint-Enhanced Reinforcement Learning Based on Dynamic Decoupled Spherical Radial Squashing**|Unconfirmed|[2605.04185](http://arxiv.org/abs/2605.04185)|null|
 |**2026-05-05**|**BifrostUMI: Bridging Robot-Free Demonstrations and Humanoid Whole-Body Manipulation**|Unconfirmed|[2605.03452](http://arxiv.org/abs/2605.03452)|null|
 |**2026-05-06**|**RLDX-1 Technical Report**|Unconfirmed|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
 |**2026-05-04**|**Natural Gradient Bayesian Filtering: Geometry-Aware Filter for Dynamical Systems**|Unconfirmed|[2605.02306](http://arxiv.org/abs/2605.02306)|null|
@@ -52,46 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-23**|**A Replicable Robotics Awareness Method Using LLM-Enabled Robotics Interaction: Evidence from a Corporate Challenge**|Unconfirmed|[2604.21377](http://arxiv.org/abs/2604.21377)|null|
 |**2026-04-23**|**RPG: Robust Policy Gating for Smooth Multi-Skill Transitions in Humanoid Fighting**|Unconfirmed|[2604.21355](http://arxiv.org/abs/2604.21355)|null|
 |**2026-04-23**|**Learn Weightlessness: Imitate Non-Self-Stabilizing Motions on Humanoid Robot**|Unconfirmed|[2604.21351](http://arxiv.org/abs/2604.21351)|null|
-|**2026-04-21**|**Assessing VLM-Driven Semantic-Affordance Inference for Non-Humanoid Robot Morphologies**|Unconfirmed|[2604.19509](http://arxiv.org/abs/2604.19509)|null|
-|**2026-04-21**|**Multi-Gait Learning for Humanoid Robots Using Reinforcement Learning with Selective Adversarial Motion Prior**|Unconfirmed|[2604.19102](http://arxiv.org/abs/2604.19102)|null|
-|**2026-04-19**|**Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking**|Unconfirmed|[2604.17335](http://arxiv.org/abs/2604.17335)|null|
-|**2026-04-19**|**A Rapid Deployment Pipeline for Autonomous Humanoid Grasping Based on Foundation Models**|Unconfirmed|[2604.17258](http://arxiv.org/abs/2604.17258)|null|
-|**2026-04-18**|**Towards Universal Skeleton-Based Action Recognition**|Unconfirmed|[2604.17013](http://arxiv.org/abs/2604.17013)|**[link](https://github.com/jidongkuang/Universal-Skeleton)**|
-|**2026-04-18**|**Leveraging VR Robot Games to Facilitate Data Collection for Embodied Intelligence Tasks**|Unconfirmed|[2604.16903](http://arxiv.org/abs/2604.16903)|null|
-|**2026-04-16**|**Switch: Learning Agile Skills Switching for Humanoid Robots**|Unconfirmed|[2604.14834](http://arxiv.org/abs/2604.14834)|null|
-|**2026-04-14**|**Vectorizing Projection in Manifold-Constrained Motion Planning for Real-Time Whole-Body Control**|Unconfirmed|[2604.13323](http://arxiv.org/abs/2604.13323)|null|
-|**2026-04-27**|**Learning Versatile Humanoid Manipulation with Touch Dreaming**|Unconfirmed|[2604.13015](http://arxiv.org/abs/2604.13015)|null|
-|**2026-04-14**|**Tree Learning: A Multi-Skill Continual Learning Framework for Humanoid Robots**|Unconfirmed|[2604.12909](http://arxiv.org/abs/2604.12909)|null|
-|**2026-04-13**|**Safe Human-to-Humanoid Motion Imitation Using Control Barrier Functions**|Unconfirmed|[2604.11447](http://arxiv.org/abs/2604.11447)|null|
-|**2026-04-17**|**CLAW: Composable Language-Annotated Whole-body Motion Generation**|Unconfirmed|[2604.11251](http://arxiv.org/abs/2604.11251)|**[link](https://github.com/JianuoCao/CLAW)**|
-|**2026-04-10**|**Physically Grounded 3D Generative Reconstruction under Hand Occlusion using Proprioception and Multi-Contact Touch**|Unconfirmed|[2604.09100](http://arxiv.org/abs/2604.09100)|null|
-|**2026-04-09**|**HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation**|Unconfirmed|[2604.07993](http://arxiv.org/abs/2604.07993)|**[link](https://hex-humanoid.github.io/)**|
-|**2026-04-07**|**Beyond Tools and Persons: Who Are They? Classifying Robots and AI Agents for Proportional Governance**|Unconfirmed|[2604.05568](http://arxiv.org/abs/2604.05568)|null|
-|**2026-04-05**|**Dynamic Whole-Body Dancing with Humanoid Robots -- A Model-Based Control Approach**|Unconfirmed|[2604.03999](http://arxiv.org/abs/2604.03999)|null|
-|**2026-04-03**|**A Rapid Instrument Exchange System for Humanoid Robots in Minimally Invasive Surgery**|Unconfirmed|[2604.02707](http://arxiv.org/abs/2604.02707)|null|
-|**2026-04-08**|**A Dynamic Toolkit for Transmission Characteristics of Precision Reducers with Explicit Contact Geometry**|Unconfirmed|[2604.02387](http://arxiv.org/abs/2604.02387)|null|
-|**2026-04-02**|**Realistic Lip Motion Generation Based on 3D Dynamic Viseme and Coarticulation Modeling for Human-Robot Interaction**|Unconfirmed|[2604.01756](http://arxiv.org/abs/2604.01756)|**[link](https://github.com/yuesheng21/Phoneme-to-Lip-14DOF)**|
-|**2026-04-01**|**BAT: Balancing Agility and Stability via Online Policy Switching for Long-Horizon Whole-Body Humanoid Control**|Unconfirmed|[2604.01064](http://arxiv.org/abs/2604.01064)|null|
-|**2026-04-01**|**Learning Humanoid Navigation from Human Data**|Unconfirmed|[2604.00416](http://arxiv.org/abs/2604.00416)|null|
-|**2026-03-31**|**DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors**|Unconfirmed|[2604.00202](http://arxiv.org/abs/2604.00202)|null|
-|**2026-03-31**|**Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey**|Unconfirmed|[2604.00061](http://arxiv.org/abs/2604.00061)|null|
-|**2026-03-31**|**DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA**|Unconfirmed|[2603.29844](http://arxiv.org/abs/2603.29844)|**[link](https://xpeng-robotics.github.io/dial)**|
-|**2026-03-30**|**DRIVE-Nav: Directional Reasoning, Inspection, and Verification for Efficient Open-Vocabulary Navigation**|Unconfirmed|[2603.28691](http://arxiv.org/abs/2603.28691)|**[link](https://coolmaoguo.github.io/drive-nav-page/)**|
-|**2026-03-30**|**Active Stereo-Camera Outperforms Multi-Sensor Setup in ACT Imitation Learning for Humanoid Manipulation**|Unconfirmed|[2603.28422](http://arxiv.org/abs/2603.28422)|null|
-|**2026-03-26**|**Chasing Autonomy: Dynamic Retargeting and Control Guided RL for Performant and Controllable Humanoid Running**|Unconfirmed|[2603.25902](http://arxiv.org/abs/2603.25902)|null|
-|**2026-03-26**|**A Mentalistic Interface for Probing Folk-Psychological Attribution to Non-Humanoid Robots**|Unconfirmed|[2603.25646](http://arxiv.org/abs/2603.25646)|null|
-|**2026-03-26**|**SafeGuard ASF: SR Agentic Humanoid Robot System for Autonomous Industrial Safety**|Unconfirmed|[2603.25353](http://arxiv.org/abs/2603.25353)|null|
-|**2026-03-25**|**PCHC: Enabling Preference Conditioned Humanoid Control via Multi-Objective Reinforcement Learning**|Unconfirmed|[2603.24047](http://arxiv.org/abs/2603.24047)|null|
-|**2026-03-25**|**MIRROR: Visual Motion Imitation via Real-time Retargeting and Teleoperation with Parallel Differential Inverse Kinematics**|Unconfirmed|[2603.23995](http://arxiv.org/abs/2603.23995)|null|
-|**2026-03-24**|**A Multimodal Framework for Human-Multi-Agent Interaction**|Unconfirmed|[2603.23271](http://arxiv.org/abs/2603.23271)|null|
-|**2026-03-24**|**Human vs. NAO: A Computational-Behavioral Framework for Quantifying Social Orienting in Autism and Typical Development**|Unconfirmed|[2603.22759](http://arxiv.org/abs/2603.22759)|null|
-|**2026-03-24**|**Learning Safe-Stoppability Monitors for Humanoid Robots**|Unconfirmed|[2603.22703](http://arxiv.org/abs/2603.22703)|null|
-|**2026-03-23**|**Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control**|Unconfirmed|[2603.22201](http://arxiv.org/abs/2603.22201)|**[link](https://nju3dv-humanoidgroup.github.io/nmr.github.io)**|
-|**2026-03-27**|**Can a Robot Walk the Robotic Dog: Triple-Zero Collaborative Navigation for Heterogeneous Multi-Agent Systems**|Unconfirmed|[2603.21723](http://arxiv.org/abs/2603.21723)|**[link](https://github.com/triple-zeropp/Triple-zero-robot-agent)**|
 
 </div>
 
-<p class="page-summary">共 1069 篇 · 第 13 / 22 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1105 篇 · 第 13 / 23 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-14.html">14</a>
 <a href="./page-15.html">15</a>
 <span class="page-gap">…</span>
-<a href="./page-22.html">22</a>
+<a href="./page-23.html">23</a>
 <a href="./page-14.html" rel="next">下一页</a>
 </nav>
 

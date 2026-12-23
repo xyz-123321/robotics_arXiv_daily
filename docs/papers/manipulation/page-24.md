@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.25728 2612.19798 2612.13773 2612.09399 2612.04886 2612.00969 2611.38411 2611.33733 2611.30291 2611.24938 2611.18298 2611.11798 2611.04371 2610.39451 2610.32941 2610.27657 2610.17667 2610.11401 2610.05882 2609.38743 2609.31112 2609.25841 2609.21448 2609.16644 2609.09808 2609.00845 2608.23994 2608.16978 2608.08839 2608.01573 2607.23473 2607.14609 2607.07608 2607.01804 2606.28899 2606.23617 2606.18959 2606.14267 2606.10167 2606.05152 2605.11564 2605.02037 2604.21017 2604.12343 2604.04196 2603.27796 2603.19231 2603.13944 2603.09415 2603.05268 2603.00892 2602.18856 2602.12065 2602.06512 2601.21926 2601.12918 2601.01618 2512.18368 2512.09101 2512.03991 2511.23407 2511.19955 2511.16203 2511.12878 2511.06745 2510.26670 2510.19400 2510.12509 2510.05213 2509.25358 2509.19524 2509.15443 2509.09546 2509.00836 2508.15327 2508.07323 2507.20445 2507.09061 2507.01099 2506.16685 2506.09990 2506.02577 2505.20290 2505.13904 2505.09308 2505.02744 2504.15561 2504.06084 2109.01115 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.32280 2612.26675 2612.20742 2612.14423 2612.09814 2612.05151 2612.01180 2611.38725 2611.34117 2611.30597 2611.26105 2611.19815 2611.12251 2611.05080 2610.40356 2610.33866 2610.28259 2610.17977 2610.12073 2610.06643 2609.39178 2609.33982 2609.26868 2609.21761 2609.17115 2609.10905 2609.03199 2608.24714 2608.17347 2608.09771 2608.02497 2607.24481 2607.15483 2607.08948 2607.02845 2606.29517 2606.24078 2606.19451 2606.14561 2606.10568 2606.05660 2605.11817 2605.03065 2604.22551 2604.13731 2604.05226 2603.28422 2603.22126 2603.14811 2603.10126 2603.05670 2603.01302 2602.19400 2602.12674 2602.07326 2601.22356 2601.13979 2601.03200 2512.19269 2512.09851 2512.04463 2512.01383 2511.20394 2511.16406 2511.13260 2511.09558 2511.00555 2510.20406 2510.13237 2510.06127 2509.25822 2509.19853 2509.16053 2509.10952 2509.01819 2508.17452 2508.08706 2507.21796 2507.09540 2507.01857 2506.18088 2506.10966 2506.04120 2505.20829 2505.14820 2505.09603 2505.03725 2504.17006 2504.06961 2211.09006 1709.02833" hidden></section>
 
-<p class="page-summary">共 4456 篇 · 第 24 / 90 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4512 篇 · 第 24 / 91 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-25.html">25</a>
 <a href="./page-26.html">26</a>
 <span class="page-gap">…</span>
-<a href="./page-90.html">90</a>
+<a href="./page-91.html">91</a>
 <a href="./page-25.html" rel="next">下一页</a>
 </nav>
 
@@ -38,60 +38,60 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-18**|**ProTracer: Proprioception-Guided Failure Diagnosis in Robot Manipulation**|Unconfirmed|[2609.21369](http://arxiv.org/abs/2609.21369)|null|
-|**2026-09-18**|**MicroHookACT: Monocular Microscopic Vision Guided Visuomotor Policy for Flexible Microelectrode Hooking**|Unconfirmed|[2609.21365](http://arxiv.org/abs/2609.21365)|null|
-|**2026-09-18**|**FAN: Foresight Action Normalization for Continual Adaptation of Vision-Language-Action Models**|Unconfirmed|[2609.21358](http://arxiv.org/abs/2609.21358)|null|
-|**2026-09-17**|**Coding Agents with an Obstacle-Aware Harness for Safe Robot Manipulation**|Unconfirmed|[2609.20822](http://arxiv.org/abs/2609.20822)|null|
-|**2026-09-17**|**Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision**|Unconfirmed|[2609.20820](http://arxiv.org/abs/2609.20820)|null|
-|**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Unconfirmed|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
-|**2026-09-17**|**DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation**|Unconfirmed|[2609.20649](http://arxiv.org/abs/2609.20649)|null|
-|**2026-09-17**|**SkipVLA: Skipping VLA Steps with Classical Planning for Fast Robot Manipulation**|Unconfirmed|[2609.20648](http://arxiv.org/abs/2609.20648)|null|
-|**2026-09-17**|**TouchSight: Bare-Handed Tactile Prediction from Egocentric Video via Generative Visual Augmentation**|Unconfirmed|[2609.20414](http://arxiv.org/abs/2609.20414)|null|
-|**2026-09-17**|**MAGMA-GEN: Validated Recovery Supervision from Ambiguous Failures via Counterfactual Re-Execution**|Unconfirmed|[2609.20056](http://arxiv.org/abs/2609.20056)|null|
-|**2026-09-17**|**MaskHarness-WAM: Instance-Grounded Harnessing for Long-Horizon Robot Manipulation**|Unconfirmed|[2609.19974](http://arxiv.org/abs/2609.19974)|null|
-|**2026-09-17**|**Co-VLA: Consensus-based Federated Training for Vision-Language-Action Models**|Unconfirmed|[2609.19923](http://arxiv.org/abs/2609.19923)|null|
-|**2026-09-17**|**Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning**|Unconfirmed|[2609.19878](http://arxiv.org/abs/2609.19878)|null|
-|**2026-09-17**|**LIFD: Anchored Diffusion for 3D-Aware Scene Memory in Robotic Manipulation**|Unconfirmed|[2609.19796](http://arxiv.org/abs/2609.19796)|null|
-|**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Unconfirmed|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
-|**2026-09-17**|**ReShoot: Generative Visual Domain Randomization of Recorded Robot Demonstrations for Visuomotor Policy Learning**|Unconfirmed|[2609.19661](http://arxiv.org/abs/2609.19661)|null|
-|**2026-09-17**|**WorldContact: A Contact-Centric World Model for Scalable Robot Learning**|Unconfirmed|[2609.19600](http://arxiv.org/abs/2609.19600)|null|
-|**2026-09-17**|**Selective Cotton Boll Localization for Robotic Harvesting: Evaluation of Deep Learning Vision Models Under Field Conditions**|Unconfirmed|[2609.19592](http://arxiv.org/abs/2609.19592)|null|
-|**2026-09-16**|**ParticleSplat: Self-supervised Object-centric Latent Particle Splatting**|Unconfirmed|[2609.19463](http://arxiv.org/abs/2609.19463)|**[link](https://lyuxinghe.github.io/ParticleSplat-website/)**|
-|**2026-09-16**|**From Rollout to Reset: A Graph-Based Harness for Autonomous Long-Horizon Manipulation Evaluation**|Unconfirmed|[2609.19413](http://arxiv.org/abs/2609.19413)|null|
-|**2026-09-16**|**PointZero: 3D Point Track Completion for Learning Transferable 3D Dynamics**|Unconfirmed|[2609.19142](http://arxiv.org/abs/2609.19142)|**[link](https://pointzero-wm.github.io/)**|
-|**2026-09-16**|**In-Context Robot Learning with VLM Agents**|Unconfirmed|[2609.19138](http://arxiv.org/abs/2609.19138)|**[link](https://cheng-haha.github.io/GPT-Policy)**|
-|**2026-09-17**|**Dreaming the Sound of Contact: Leveraging Video and Audio Generation for Zero-Shot Force-Aware Manipulation and Data Generation**|Unconfirmed|[2609.19137](http://arxiv.org/abs/2609.19137)|null|
-|**2026-09-16**|**Track, Articulate, Act: Generating Articulation from Casual Human Videos**|Unconfirmed|[2609.19119](http://arxiv.org/abs/2609.19119)|null|
-|**2026-09-16**|**Asymptotically Optimal Multi-Robot Task and Motion Planning**|Unconfirmed|[2609.18813](http://arxiv.org/abs/2609.18813)|null|
-|**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|Unconfirmed|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
-|**2026-09-16**|**DeformSmith: Physics Harness-Guided Hierarchical Generation of Deformable Assets for Robot Manipulation**|Unconfirmed|[2609.18620](http://arxiv.org/abs/2609.18620)|**[link](https://can-lee.github.io/deformsmith-web/)**|
-|**2026-09-16**|**Nonlinear parameter-varying embeddings for nonlinear state estimation with application to a two-link robot manipulator**|Unconfirmed|[2609.18603](http://arxiv.org/abs/2609.18603)|null|
-|**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|Unconfirmed|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
-|**2026-09-16**|**InterMASH: A Unified Geometric Representation for Grasp Synthesis**|Unconfirmed|[2609.18504](http://arxiv.org/abs/2609.18504)|**[link](https://inter-mash.github.io/)**|
-|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|Unconfirmed|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
-|**2026-09-16**|**ForwardDLO: Model-Based Bimanual Shape Matching of Unconstrained Deformable Linear Objects**|Unconfirmed|[2609.18455](http://arxiv.org/abs/2609.18455)|null|
-|**2026-09-16**|**DetAug: Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance**|Unconfirmed|[2609.18395](http://arxiv.org/abs/2609.18395)|null|
-|**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Unconfirmed|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
-|**2026-09-16**|**GraphPoint: Semantic Entity Graphs and Point Trajectories for Compositional Robot Manipulation**|Unconfirmed|[2609.18358](http://arxiv.org/abs/2609.18358)|null|
-|**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|Unconfirmed|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
-|**2026-09-16**|**Function-Preserving Data Generation for Zero-Shot Real-to-Sim-to-Real Manipulation**|Unconfirmed|[2609.18293](http://arxiv.org/abs/2609.18293)|**[link](https://fpsa-r2s2r.github.io/)**|
-|**2026-09-16**|**Acting in Meters: Learning Metric Interactions for Precise Robotic Manipulation**|Unconfirmed|[2609.18243](http://arxiv.org/abs/2609.18243)|null|
-|**2026-09-16**|**UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data**|Unconfirmed|[2609.18232](http://arxiv.org/abs/2609.18232)|**[link](https://umi-bridge.github.io/)**|
-|**2026-09-16**|**Reinforcement Learning for Real-Time Vision-Language-Action Policies**|Unconfirmed|[2609.18207](http://arxiv.org/abs/2609.18207)|null|
-|**2026-09-16**|**Energy-Regularized Imitation Learning for Force- and Work-Aware Robotic Manipulation**|Unconfirmed|[2609.18164](http://arxiv.org/abs/2609.18164)|null|
-|**2026-09-15**|**Dissecting Motion-Prior Regularization for Data-Scarce Robotic Insertion**|Unconfirmed|[2609.17484](http://arxiv.org/abs/2609.17484)|null|
-|**2026-09-15**|**CAD-Based Relation Learning and Geometric-Symbolic Planning for Robotic Assembly**|Unconfirmed|[2609.17263](http://arxiv.org/abs/2609.17263)|null|
-|**2026-09-15**|**Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement**|Unconfirmed|[2609.17115](http://arxiv.org/abs/2609.17115)|null|
-|**2026-09-15**|**GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos**|Unconfirmed|[2609.17099](http://arxiv.org/abs/2609.17099)|null|
-|**2026-09-15**|**Artificial Intelligence-Enabled Space Robot Operations: Technologies, Challenges and Prospects**|Unconfirmed|[2609.16880](http://arxiv.org/abs/2609.16880)|null|
-|**2026-09-15**|**TEMPO: Learning Temporal Context for Dynamic Robot Manipulation**|Unconfirmed|[2609.16864](http://arxiv.org/abs/2609.16864)|**[link](https://tempo-robot.github.io/)**|
-|**2026-09-15**|**The Latent That Never Was: A Forensic Re-run of the CVAE Ablation in Action Chunking Transformer**|Unconfirmed|[2609.16745](http://arxiv.org/abs/2609.16745)|null|
-|**2026-09-15**|**IL-ACT: Imitation Learning with Adaptive Cartesian Tracking Control for a 30-ton Excavator**|Unconfirmed|[2609.16696](http://arxiv.org/abs/2609.16696)|null|
-|**2026-09-15**|**WholeBodyWAM: Generalizing Pre-trained World-Action Priors to Humanoid Loco-Manipulation via WBC-Grounded Coordination**|Unconfirmed|[2609.16644](http://arxiv.org/abs/2609.16644)|null|
+|**2026-09-22**|**Imperfection for Precision: Upcycling Imperfect Data for High-Precision Robotic Manipulation**|Unconfirmed|[2609.26672](http://arxiv.org/abs/2609.26672)|null|
+|**2026-09-22**|**MATE: Multi-Agent Virtual Teleoperation Platform for Humanoid Collaboration Data Collection**|Unconfirmed|[2609.26520](http://arxiv.org/abs/2609.26520)|null|
+|**2026-09-22**|**RouteRLT: Learning When and Which RL Specialist Should Control a Vision-Language-Action Policy**|Unconfirmed|[2609.26467](http://arxiv.org/abs/2609.26467)|null|
+|**2026-09-22**|**RoboTwin-Phys: Do WAMs and VLAs Understand the Physical World?**|Unconfirmed|[2609.26292](http://arxiv.org/abs/2609.26292)|null|
+|**2026-09-22**|**What is the Better Curriculum: Controller-Shaped Grasping Behavior for Contact Force-Sensitive Manipulation**|Unconfirmed|[2609.25887](http://arxiv.org/abs/2609.25887)|**[link](https://shayfeng.github.io/better-curriculum/)**|
+|**2026-09-22**|**Metric-Bench: Exploring In-context Spatial Metric Reasoning in VLMs for Indoor Scenes**|Unconfirmed|[2609.25841](http://arxiv.org/abs/2609.25841)|null|
+|**2026-09-22**|**VisForce: Visual Grounding of Current and Desired Forces for Goal-Conditioned Dexterous Manipulation**|Unconfirmed|[2609.25785](http://arxiv.org/abs/2609.25785)|null|
+|**2026-09-22**|**MedVLA: A Hierarchical Vision-Language-Action Framework for Closed-Loop Precision Medical Robot Manipulation**|Unconfirmed|[2609.25756](http://arxiv.org/abs/2609.25756)|null|
+|**2026-09-22**|**The Cartesian Hand: In-Hand Manipulation with All-Linear Fingers**|Unconfirmed|[2609.25696](http://arxiv.org/abs/2609.25696)|null|
+|**2026-09-22**|**PhyVisGen: Physically and Visually High-Fidelity Robotic Manipulation Data Generation**|Unconfirmed|[2609.25653](http://arxiv.org/abs/2609.25653)|null|
+|**2026-09-22**|**PAKT: Physically-Aligned Kinesthetic Teaching for Reinforcement Learning**|Unconfirmed|[2609.25630](http://arxiv.org/abs/2609.25630)|null|
+|**2026-09-22**|**MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence**|Unconfirmed|[2609.25627](http://arxiv.org/abs/2609.25627)|**[link](https://machembodied.com/ME-U/ME-U0.html.)**|
+|**2026-09-22**|**From Instrument-Mounted Demonstrations to In-Vivo Execution: Learning Bimanual Laparoscopic Appendectomy Without Robot-Collected Demonstrations**|Unconfirmed|[2609.25625](http://arxiv.org/abs/2609.25625)|**[link](https://rosota-research.github.io/instrument-mounted-demonstrations-in-vivo/)**|
+|**2026-09-22**|**Recording Hand-Held Laparoscopic Instrument Motion in the Operating Room: Magnetometer-Free Fusion of Inertial, Range and Visual Sensing**|Unconfirmed|[2609.25577](http://arxiv.org/abs/2609.25577)|null|
+|**2026-09-22**|**Formal verification of tilt estimation using the Rocq prover**|Unconfirmed|[2609.25561](http://arxiv.org/abs/2609.25561)|null|
+|**2026-09-22**|**RoboMP-DINOv2: Prompts, Not Filters for Robust Robot Manipulation**|Unconfirmed|[2609.25506](http://arxiv.org/abs/2609.25506)|**[link](https://github.com/han20192019/RoboMP_DINOv2)**|
+|**2026-09-21**|**GINIO: A Geometric SO(3)-Equivariant Interface for Neural Inertial Odometry**|Unconfirmed|[2609.25338](http://arxiv.org/abs/2609.25338)|null|
+|**2026-09-21**|**Learning Beyond What Humans Can Demonstrate**|Unconfirmed|[2609.24996](http://arxiv.org/abs/2609.24996)|**[link](http://guardrail-policy.github.io/)**|
+|**2026-09-21**|**H2RBench: A Real-to-Sim Benchmark for Evaluating Human-to-Robot Transfer**|Unconfirmed|[2609.24778](http://arxiv.org/abs/2609.24778)|null|
+|**2026-09-21**|**Feasibility Distance Fields for Heterogeneous Constraints in Robot Configuration Space**|Unconfirmed|[2609.24632](http://arxiv.org/abs/2609.24632)|null|
+|**2026-09-21**|**Learning tactile perception from high-bandwidth single-point sensing**|Unconfirmed|[2609.24621](http://arxiv.org/abs/2609.24621)|**[link](https://spectrobot-project.github.io/)**|
+|**2026-09-21**|**Bridge3D: Enabling Vision-Language-Action Models to See and Act in 3D**|Unconfirmed|[2609.24525](http://arxiv.org/abs/2609.24525)|null|
+|**2026-09-21**|**Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation**|Unconfirmed|[2609.24411](http://arxiv.org/abs/2609.24411)|null|
+|**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|Unconfirmed|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
+|**2026-09-21**|**Zero-Knowledge Remote Adversarial Attack against Wi-Fi-based Human Activity Recognition for Privacy Protection**|Unconfirmed|[2609.24173](http://arxiv.org/abs/2609.24173)|null|
+|**2026-09-21**|**An Unexpected Robot Policy: Early Evaluations of GPT-6 Astra on RoboDojo and Beyond**|Unconfirmed|[2609.24170](http://arxiv.org/abs/2609.24170)|**[link](https://github.com/RoboProbe/RoboProbe)**|
+|**2026-09-21**|**Object-Centric Conditioning for Visuomotor Flow Matching**|Unconfirmed|[2609.24155](http://arxiv.org/abs/2609.24155)|null|
+|**2026-09-21**|**ActiveArena: Benchmarking and Understanding Active Perception in Robotic Manipulation**|Unconfirmed|[2609.24124](http://arxiv.org/abs/2609.24124)|**[link](https://leeibo.github.io/ActiveArena)**|
+|**2026-09-21**|**CARE: Experience-Guided Atomic Corrective Execution for Vision-Language-Action Policies**|Unconfirmed|[2609.24118](http://arxiv.org/abs/2609.24118)|**[link](https://github.com/xiaojunlan/care)**|
+|**2026-09-21**|**Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning**|Unconfirmed|[2609.24093](http://arxiv.org/abs/2609.24093)|**[link](https://github.com/DexGEM-Lab/real2sim2real)**|
+|**2026-09-20**|**FinsSim: A Reality-Aligned Integrated Simulation Platform for Underwater Robot Learning**|Unconfirmed|[2609.23943](http://arxiv.org/abs/2609.23943)|null|
+|**2026-09-20**|**BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control**|Unconfirmed|[2609.23896](http://arxiv.org/abs/2609.23896)|null|
+|**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|Unconfirmed|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
+|**2026-09-20**|**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**|Unconfirmed|[2609.23614](http://arxiv.org/abs/2609.23614)|null|
+|**2026-09-20**|**AR-WAM: A Visual-Conditioned Agent-Ready World Action Model for Robotic Manipulation**|Unconfirmed|[2609.23578](http://arxiv.org/abs/2609.23578)|null|
+|**2026-09-20**|**G6D: Geometric Learning-Free RGB-D 6D Pose Solver for Robotic Manipulation**|Unconfirmed|[2609.23566](http://arxiv.org/abs/2609.23566)|**[link](https://ai4control.github.io/G6D-Project-Page)**|
+|**2026-09-20**|**Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations**|Unconfirmed|[2609.23486](http://arxiv.org/abs/2609.23486)|null|
+|**2026-09-20**|**BiRoAD: Learning Shared and Role-Adaptive Representations for Bimanual Manipulation**|Unconfirmed|[2609.23445](http://arxiv.org/abs/2609.23445)|null|
+|**2026-09-20**|**HEARTH: An Object-Centric RGB-Thermal-3D Dataset for Temperature-Aware Robot Manipulation**|Unconfirmed|[2609.23418](http://arxiv.org/abs/2609.23418)|null|
+|**2026-09-19**|**Robot World Models Are Not Invariant to How the Actions Are Written**|Unconfirmed|[2609.23252](http://arxiv.org/abs/2609.23252)|null|
+|**2026-09-18**|**SeeQ: Training Generalist Value Functions for Long-Horizon Robotic Manipulation**|Unconfirmed|[2609.22085](http://arxiv.org/abs/2609.22085)|**[link](https://saksham002.github.io/seeq/)**|
+|**2026-09-18**|**Gripper-Aware Automatic Dense Packing of Irregular Objects**|Unconfirmed|[2609.22062](http://arxiv.org/abs/2609.22062)|null|
+|**2026-09-18**|**Benchmarking World Models for Continual Learning on Compositional Tasks**|Unconfirmed|[2609.22055](http://arxiv.org/abs/2609.22055)|null|
+|**2026-09-18**|**SkelWAM: A Skeleton-Guided World-Action Model for Zero-Shot Cross-Embodiment Manipulation**|Unconfirmed|[2609.21983](http://arxiv.org/abs/2609.21983)|null|
+|**2026-09-18**|**MAAP: Multi-Agent Active Perception for Collaborative Manipulation**|Unconfirmed|[2609.21929](http://arxiv.org/abs/2609.21929)|**[link](https://nybchen.github.io/MAAP)**|
+|**2026-09-18**|**Beyond Kinematics: Benchmarking Simulation Fidelity for Muscle-Driven Imitation Learning**|Unconfirmed|[2609.21909](http://arxiv.org/abs/2609.21909)|null|
+|**2026-09-18**|**CommitFlow: Semantic Commitment Verification and Local Correction for Long-Horizon Robot Manipulation VLA Execution**|Unconfirmed|[2609.21908](http://arxiv.org/abs/2609.21908)|null|
+|**2026-09-18**|**Contact-Rich Motion Planning via GPU-Parallel Mode Evaluation**|Unconfirmed|[2609.21803](http://arxiv.org/abs/2609.21803)|null|
+|**2026-09-18**|**Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation**|Unconfirmed|[2609.21767](http://arxiv.org/abs/2609.21767)|**[link](https://github.com/rapid-vlm/rapid-vlm-rl)**|
+|**2026-09-18**|**CRISP: Contact-Rich Robotic Simulation Platform with Extensive Geometries and Contact Solvers**|Unconfirmed|[2609.21761](http://arxiv.org/abs/2609.21761)|**[link](https://inrol.github.io/crisp/)**|
 
 </div>
 
-<p class="page-summary">共 4456 篇 · 第 24 / 90 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4512 篇 · 第 24 / 91 页 · 显示 1151–1200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-23.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-25.html">25</a>
 <a href="./page-26.html">26</a>
 <span class="page-gap">…</span>
-<a href="./page-90.html">90</a>
+<a href="./page-91.html">91</a>
 <a href="./page-25.html" rel="next">下一页</a>
 </nav>
 

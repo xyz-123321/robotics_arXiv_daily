@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-22 10:38（北京时间）。
+最近成功抓取：2026-12-23 19:47（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.25745 2612.19403 2612.13580 2612.08572 2612.03212 2611.40568 2611.35981 2611.30178 2611.24938 2611.18026 2611.09266 2611.03138 2610.37926 2610.34649" hidden></section>
+<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.32725 2612.26116 2612.20144 2612.14355 2612.08611 2612.03325 2611.40898 2611.36330 2611.30477 2611.25251 2611.18562 2611.10410 2611.03646 2610.38357 2610.34649" hidden></section>
 
-<p class="page-summary">共 675 篇 · 第 3 / 14 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 729 篇 · 第 3 / 15 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -28,7 +28,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-14.html">14</a>
+<a href="./page-15.html">15</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
@@ -36,60 +36,60 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-12-11**|**MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces**|George Mason University <small>[Source](https://arxiv.org/html/2612.19352)</small>|[2612.19352](https://arxiv.org/abs/2612.19352)|null|
-|**2026-12-11**|**Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy**|Amazon<br>Iowa State University <small>[Source](https://arxiv.org/html/2612.19314)</small>|[2612.19314](https://arxiv.org/abs/2612.19314)|**[link](https://huggingface.co/pkulium/RoboReward-R1)**|
-|**2026-12-11**|**Online RL Must Earn Control of the Robot**|Unconfirmed|[2612.19296](https://arxiv.org/abs/2612.19296)|**[link](https://github.com/ShayManor/EARN)**|
-|**2026-12-11**|**Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems**|University of Denver <small>[Source](https://arxiv.org/html/2612.18815)</small>|[2612.18815](https://arxiv.org/abs/2612.18815)|null|
-|**2026-12-11**|**SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning**|University of Toronto <small>[Source](https://arxiv.org/html/2612.18798)</small>|[2612.18798](https://arxiv.org/abs/2612.18798)|null|
-|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|**[link](https://thinkercosmos.ubtrobot.com/thinker-rsi/)**|
-|**2026-12-11**|**Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization**|Unconfirmed|[2612.18632](https://arxiv.org/abs/2612.18632)|null|
-|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Unconfirmed|[2612.18550](https://arxiv.org/abs/2612.18550)|null|
-|**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|The Chinese University of Hong Kong, Shenzhen<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.18506)</small>|[2612.18506](https://arxiv.org/abs/2612.18506)|null|
-|**2026-12-11**|**CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks**|AI<br>PKU <small>[Source](https://arxiv.org/html/2612.18192)</small>|[2612.18192](https://arxiv.org/abs/2612.18192)|**[link](https://github.com/PKU-VaLuE-Lab/CoGrow)**|
-|**2026-12-11**|**Active Listening: Learning to Move for Embodied Target Speech Extraction**|Wuhan University <small>[Source](https://arxiv.org/html/2612.18140)</small>|[2612.18140](https://arxiv.org/abs/2612.18140)|null|
-|**2026-12-11**|**EgoReal2Sim: Generating Physically Grounded Egocentric Interactions via Self-Improving Agentic Simulation**|Southeast University<br>Bosch <small>[Source](https://arxiv.org/html/2612.18100)</small>|[2612.18100](https://arxiv.org/abs/2612.18100)|null|
-|**2026-12-11**|**DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training**|Unconfirmed|[2612.18062](https://arxiv.org/abs/2612.18062)|**[link](https://github.com/wmtlab/DexGS)**|
-|**2026-12-11**|**Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice**|University of Connecticut<br>University of California, Irvine <small>[Source](https://arxiv.org/html/2612.18043)</small>|[2612.18043](https://arxiv.org/abs/2612.18043)|**[link](https://repract.github.io/)**|
-|**2026-12-11**|**HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation**|Southern University of Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2612.18017)</small>|[2612.18017](https://arxiv.org/abs/2612.18017)|null|
-|**2026-12-11**|**Sim-to-Real Policy Repair using Weight-Space Programming**|Aalto University <small>[Source](https://arxiv.org/html/2612.17806)</small>|[2612.17806](https://arxiv.org/abs/2612.17806)|null|
-|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.17766)</small>|[2612.17766](https://arxiv.org/abs/2612.17766)|**[link](https://zeeshank95.github.io/pacegrpo/)**|
-|**2026-12-10**|**Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning**|Unconfirmed|[2612.17761](https://arxiv.org/abs/2612.17761)|**[link](https://github.com/mylad13/MACMAT](https://github.com/mylad13/MACMAT)**|
-|**2026-12-10**|**How To Integrate Control Barrier Functions into Reinforcement Learning for Safe Robot Navigation: A Comparative Study**|Unconfirmed|[2612.17736](https://arxiv.org/abs/2612.17736)|null|
-|**2026-12-10**|**Model-Based Reinforcement Learning Through Hybrid Transitions**|Texas Tech University<br>University of Hertfordshire <small>[Source](https://arxiv.org/html/2612.17195)</small>|[2612.17195](https://arxiv.org/abs/2612.17195)|null|
-|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Unconfirmed|[2612.17172](https://arxiv.org/abs/2612.17172)|**[link](https://dagroup-pku.github.io/PyRUA-Lean/coder/)**|
-|**2026-12-10**|**TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events**|Unconfirmed|[2612.17163](https://arxiv.org/abs/2612.17163)|**[link](https://zijian-wu.github.io/TouchMeter/)**|
-|**2026-12-10**|**L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning**|Unconfirmed|[2612.17077](https://arxiv.org/abs/2612.17077)|null|
-|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Unconfirmed|[2612.17024](https://arxiv.org/abs/2612.17024)|null|
-|**2026-12-10**|**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**|The University of Sydney Project and code website: <small>[Source](https://arxiv.org/html/2612.16912)</small>|[2612.16912](https://arxiv.org/abs/2612.16912)|**[link](https://aus.bot/research/CodeScaff/)**|
-|**2026-12-10**|**Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance**|Bioengineering Laboratory<br>Scientific Institute IRCCS “E. Medea” <small>[Source](https://arxiv.org/html/2612.16841)</small>|[2612.16841](https://arxiv.org/abs/2612.16841)|null|
-|**2026-12-10**|**LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints**|Tianjin University<br>LoopMaster <small>[Source](https://arxiv.org/html/2612.16642)</small>|[2612.16642](https://arxiv.org/abs/2612.16642)|**[link](https://loopmaster.ai/loopros/?lang=en)**|
-|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2612.16579)</small>|[2612.16579](https://arxiv.org/abs/2612.16579)|null|
-|**2026-12-10**|**Flow Model Post-Training as Representation Distribution Matching**|EPFL<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.16508)</small>|[2612.16508](https://arxiv.org/abs/2612.16508)|**[link](https://alan-lanfeng.github.io/FlowRDM-website/)**|
-|**2026-12-10**|**STARFlow Policy: Learning Robot Actions with Normalizing Flows**|University of Pennsylvania<br>Australian National University <small>[Source](https://arxiv.org/html/2612.16334)</small>|[2612.16334](https://arxiv.org/abs/2612.16334)|null|
-|**2026-12-10**|**Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video**|Unconfirmed|[2612.16265](https://arxiv.org/abs/2612.16265)|null|
-|**2026-12-10**|**Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation**|Zhejiang University <small>[Source](https://arxiv.org/html/2612.16207)</small>|[2612.16207](https://arxiv.org/abs/2612.16207)|**[link](https://nangongyeee.github.io/Emelia/)**|
-|**2026-12-10**|**Live Imitation: Robot Learning in Minutes**|Stanford University <small>[Source](https://arxiv.org/html/2612.16126)</small>|[2612.16126](https://arxiv.org/abs/2612.16126)|**[link](https://aneeshers.github.io/live-imitation/)**|
-|**2026-12-09**|**Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicato**|Unconfirmed|[2612.15903](https://arxiv.org/abs/2612.15903)|null|
-|**2026-12-09**|**Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models**|University of British Columbia Okanagan<br>BC <small>[Source](https://arxiv.org/html/2612.15873)</small>|[2612.15873](https://arxiv.org/abs/2612.15873)|**[link](https://anonymous.4open.science/r/vla-gia-artifact-E4CF/)**|
-|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
-|**2026-12-09**|**Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work**|Alibaba Token Foundry<br>Tencent <small>[Source](https://arxiv.org/html/2612.15352)</small>|[2612.15352](https://arxiv.org/abs/2612.15352)|null|
-|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|University of Michigan<br>Ann Arbor Samsung Research America <small>[Source](https://arxiv.org/html/2612.15351)</small>|[2612.15351](https://arxiv.org/abs/2612.15351)|null|
-|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Unconfirmed|[2612.15208](https://arxiv.org/abs/2612.15208)|null|
-|**2026-12-09**|**Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models**|Shanghai Artificial Intelligence Laboratory<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15069)</small>|[2612.15069](https://arxiv.org/abs/2612.15069)|**[link](https://kevin2000a.github.io/lend_me_your_hands/)**|
-|**2026-12-09**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Northwestern Polytechnical University <small>[Source](https://arxiv.org/html/2612.14607)</small>|[2612.14607](https://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
-|**2026-12-09**|**Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds**|NAVER LABS Europe<br>Seoul National University <small>[Source](https://arxiv.org/html/2612.14572)</small>|[2612.14572](https://arxiv.org/abs/2612.14572)|null|
-|**2026-12-09**|**PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning**|Unconfirmed|[2612.14455](https://arxiv.org/abs/2612.14455)|null|
-|**2026-12-09**|**Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers**|NVIDIA <small>[Source](https://arxiv.org/html/2612.14407)</small>|[2612.14407](https://arxiv.org/abs/2612.14407)|null|
-|**2026-12-09**|**Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning**|AI<br>Korea Advanced Institute of Science and Technology <small>[Source](https://arxiv.org/html/2612.14359)</small>|[2612.14359](https://arxiv.org/abs/2612.14359)|null|
-|**2026-12-09**|**Bind-and-Reconstruct Post-Training for VLA In-Context Learning**|Seoul National University<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.14355)</small>|[2612.14355](https://arxiv.org/abs/2612.14355)|**[link](https://twkang43.github.io/projects/bridge)**|
-|**2026-12-09**|**Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer**|Hong Kong Embodied AI Lab<br>QYRO <small>[Source](https://arxiv.org/html/2612.14348)</small>|[2612.14348](https://arxiv.org/abs/2612.14348)|null|
-|**2026-12-09**|**From a Rider&#x27;s Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel**|Unconfirmed|[2612.14151](https://arxiv.org/abs/2612.14151)|**[link](https://aliarb.github.io/humanoid-ride/)**|
-|**2026-12-08**|**Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies**|University of Waterloo<br>Optimization and Biomechanics for Human-Centred Robotics <small>[Source](https://arxiv.org/html/2612.13867)</small>|[2612.13867](https://arxiv.org/abs/2612.13867)|null|
-|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
+|**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
+|**2026-12-16**|**Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda**|Unconfirmed|[2612.25789](https://arxiv.org/abs/2612.25789)|null|
+|**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Peking University<br>ByteDance <small>[Source](https://arxiv.org/html/2612.25745)</small>|[2612.25745](https://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
+|**2026-12-16**|**ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation**|Unconfirmed|[2612.25728](https://arxiv.org/abs/2612.25728)|**[link](https://ru-arcl.github.io/ADAPT-M/)**|
+|**2026-12-16**|**World-Model-Based System Identification and Adaptive Humanoid Control**|Unconfirmed|[2612.25700](https://arxiv.org/abs/2612.25700)|null|
+|**2026-12-16**|**Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering**|Unconfirmed|[2612.25689](https://arxiv.org/abs/2612.25689)|null|
+|**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Shanghai Jiao Tong University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.25122)</small>|[2612.25122](https://arxiv.org/abs/2612.25122)|null|
+|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.24999)</small>|[2612.24999](https://arxiv.org/abs/2612.24999)|**[link](https://sage-physicalai.github.io/dexmanip_survey.github.io/)**|
+|**2026-12-15**|**Weight-Space In-Context Reinforcement Learning**|The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2612.24990)</small>|[2612.24990](https://arxiv.org/abs/2612.24990)|null|
+|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Horizon Robotics <small>[Source](https://arxiv.org/html/2612.24933)</small>|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
+|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Carnegie Mellon University<br>Bosch <small>[Source](https://arxiv.org/html/2612.24777)</small>|[2612.24777](https://arxiv.org/abs/2612.24777)|null|
+|**2026-12-15**|**Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation**|KTH<br>of Technology <small>[Source](https://arxiv.org/html/2612.24711)</small>|[2612.24711](https://arxiv.org/abs/2612.24711)|null|
+|**2026-12-15**|**Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning**|Unconfirmed|[2612.24602](https://arxiv.org/abs/2612.24602)|null|
+|**2026-12-15**|**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.24235)</small>|[2612.24235](https://arxiv.org/abs/2612.24235)|null|
+|**2026-12-15**|**Learning to Understand Specified 3D Coordinate Systems for Spatial Reasoning and Action**|Nanyang Technological University<br>DAMO Academy <small>[Source](https://arxiv.org/html/2612.24106)</small>|[2612.24106](https://arxiv.org/abs/2612.24106)|null|
+|**2026-12-15**|**Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space**|Unconfirmed|[2612.23913](https://arxiv.org/abs/2612.23913)|**[link](https://zyshan0929.github.io/Cosmos-Latent-Policy/)**|
+|**2026-12-15**|**Control First, Robustness Next: Decoupled Representation Learning for Visual RL Generalization**|Unconfirmed|[2612.23883](https://arxiv.org/abs/2612.23883)|null|
+|**2026-12-15**|**SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning**|Unconfirmed|[2612.23756](https://arxiv.org/abs/2612.23756)|null|
+|**2026-12-15**|**TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion**|Unconfirmed|[2612.23745](https://arxiv.org/abs/2612.23745)|null|
+|**2026-12-15**|**Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control**|Unconfirmed|[2612.23741](https://arxiv.org/abs/2612.23741)|null|
+|**2026-12-15**|**R2DL: Feedforward Motion Compensation for Tendon-Driven Continuum Manipulators under Load Using RL-Guided Calibration**|Unconfirmed|[2612.23736](https://arxiv.org/abs/2612.23736)|null|
+|**2026-12-15**|**EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry**|Zhejiang University<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.23722)</small>|[2612.23722](https://arxiv.org/abs/2612.23722)|**[link](https://envdex.github.io)**|
+|**2026-12-15**|**$Σ_0$ : From Human Interaction and Motion to Humanoid Loco-Manipulation**|Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2612.23701)</small>|[2612.23701](https://arxiv.org/abs/2612.23701)|null|
+|**2026-12-15**|**CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation**|Unconfirmed|[2612.23656](https://arxiv.org/abs/2612.23656)|null|
+|**2026-12-15**|**See2Push: Distilling Privileged Policies into Point-Cloud Policies for Non-Prehensile Loco-Manipulation**|University of Minnesota <small>[Source](https://arxiv.org/html/2612.23528)</small>|[2612.23528](https://arxiv.org/abs/2612.23528)|**[link](https://rpm-lab-umn.github.io/see2push/)**|
+|**2026-12-15**|**GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance**|University of Arkansas<br>University of Liverpool <small>[Source](https://arxiv.org/html/2612.23479)</small>|[2612.23479](https://arxiv.org/abs/2612.23479)|null|
+|**2026-12-14**|**Semi-Privileged Critics for Real-World RL**|Unconfirmed|[2612.23433](https://arxiv.org/abs/2612.23433)|null|
+|**2026-12-14**|**CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities**|Moscow Independent Research Institute of Artificial Intelligence<br>CogAI Lab <small>[Source](https://arxiv.org/html/2612.23203)</small>|[2612.23203](https://arxiv.org/abs/2612.23203)|**[link](https://github.com/CognitiveAISystems/CapabilityBench)**|
+|**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Unconfirmed|[2612.22962](https://arxiv.org/abs/2612.22962)|null|
+|**2026-12-14**|**Scaling Native Robot Use in Foundation Models from Pre-Training to Real-Time Deployment**|Unconfirmed|[2612.22941](https://arxiv.org/abs/2612.22941)|**[link](https://github.com/manyuan97/spar)**|
+|**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Carnegie Mellon University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.22931)</small>|[2612.22931](https://arxiv.org/abs/2612.22931)|null|
+|**2026-12-14**|**Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents**|The Hong Kong University of Science and Technology (Guangzhou)<br>IDEA Research <small>[Source](https://arxiv.org/html/2612.22791)</small>|[2612.22791](https://arxiv.org/abs/2612.22791)|**[link](https://github.com/DataArcTech/Bayesian-RUA)**|
+|**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Khoury College of Computer Sciences<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.22772)</small>|[2612.22772](https://arxiv.org/abs/2612.22772)|**[link](https://neu-3dvi.github.io/DIRECT/)**|
+|**2026-12-14**|**ScaleMore: Scaling Object Motion Representations for Robotic Manipulation**|The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.22658)</small>|[2612.22658](https://arxiv.org/abs/2612.22658)|**[link](https://vlar-group.github.io/ScaleMore.html)**|
+|**2026-12-14**|**WindowWorld0: The Interface Between Video Prediction and Robot Control**|Unconfirmed|[2612.22650](https://arxiv.org/abs/2612.22650)|null|
+|**2026-12-14**|**MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection**|Unconfirmed|[2612.22378](https://arxiv.org/abs/2612.22378)|**[link](https://mras-wm.github.io/)**|
+|**2026-12-14**|**More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula**|Unconfirmed|[2612.22333](https://arxiv.org/abs/2612.22333)|**[link](https://github.com/chao142857/GIST)**|
+|**2026-12-14**|**Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training**|Unconfirmed|[2612.22083](https://arxiv.org/abs/2612.22083)|**[link](https://github.com/lzrbit/opal-vla-study)**|
+|**2026-12-14**|**FunFrame: Function-Centric Role Frames for Embodied Interaction**|ACCESS – AI Chip Center for Emerging Smart Systems<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.21997)</small>|[2612.21997](https://arxiv.org/abs/2612.21997)|null|
+|**2026-12-14**|**Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents**|Shanghai Jiao Tong University<br>Nanjing University <small>[Source](https://arxiv.org/html/2612.21840)</small>|[2612.21840](https://arxiv.org/abs/2612.21840)|null|
+|**2026-12-14**|**STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2612.21739)</small>|[2612.21739](https://arxiv.org/abs/2612.21739)|**[link](https://tianyuzhang503.github.io/STREAM-Nav/)**|
+|**2026-12-14**|**Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains**|Central South University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.21441)</small>|[2612.21441](https://arxiv.org/abs/2612.21441)|null|
+|**2026-12-14**|**TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning**|The University of Hong Kong<br>INFIFORCE <small>[Source](https://arxiv.org/html/2612.21340)</small>|[2612.21340](https://arxiv.org/abs/2612.21340)|**[link](https://github.com/Agentic-Intelligence-Lab/TATE)**|
+|**2026-12-13**|**I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens**|Unconfirmed|[2612.21000](https://arxiv.org/abs/2612.21000)|null|
+|**2026-12-13**|**Learning Contact-Guided Blind Navigation for Humanoid Robots**|Unconfirmed|[2612.20769](https://arxiv.org/abs/2612.20769)|null|
+|**2026-12-13**|**Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents**|Unconfirmed|[2612.20734](https://arxiv.org/abs/2612.20734)|null|
+|**2026-12-13**|**PolicyKF: Learning to Control a Kalman Filter**|Unconfirmed|[2612.20605](https://arxiv.org/abs/2612.20605)|**[link](https://github.com/yangtaihong59/policykf)**|
+|**2026-12-13**|**The Statistical Value of Lyapunov Stability in Reinforcement Learning**|David A. Duffield College of Engineering<br>Cornell University <small>[Source](https://arxiv.org/html/2612.20418)</small>|[2612.20418](https://arxiv.org/abs/2612.20418)|null|
+|**2026-12-12**|**Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation**|University of Massachusetts Amherst<br>Dexterous AI Group <small>[Source](https://arxiv.org/html/2612.20185)</small>|[2612.20185](https://arxiv.org/abs/2612.20185)|**[link](https://hanyangclarence.github.io/said/)**|
+|**2026-12-12**|**ORTHOBASE: Learning Base-Pose Sequences for Multi-Object Mobile Manipulation from Top-Down Orthographic Scene Projections**|Unconfirmed|[2612.20144](https://arxiv.org/abs/2612.20144)|null|
 
 </div>
 
-<p class="page-summary">共 675 篇 · 第 3 / 14 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 729 篇 · 第 3 / 15 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -99,7 +99,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-14.html">14</a>
+<a href="./page-15.html">15</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
