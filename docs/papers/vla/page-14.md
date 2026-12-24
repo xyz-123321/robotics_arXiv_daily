@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33253 2612.25949 2612.21448 2612.15903 2612.12911 2612.09185 2612.05650 2612.02290 2611.40852 2611.37013 2611.33769 2611.30291 2611.26420 2611.22356 2611.12286 2611.04391 2610.37666 2610.29866 2610.18843 2610.12090 2610.05719 2609.39526 2609.34384 2609.23968 2609.18243 2609.06221 2608.25864 2608.15875 2608.05042 2607.25912 2607.12287 2607.02417 2606.26095 2606.19297 2606.12403 2606.06155 2605.10903 2604.26848 2604.10432 2603.24941 2603.15186 2603.07892 2602.21531 2602.10698 2602.01100 2601.05241 2512.11362 2512.00846 2511.17502 2511.06619 2510.16617 2510.01068 2509.11480 2508.06553 2506.14009 2505.16640 2503.03480 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
 
-<p class="page-summary">共 2858 篇 · 第 14 / 58 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 14 / 58 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-19**|**PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation**|Oxford Robotics Institute<br>University of Oxford <small>[Source](https://arxiv.org/html/2611.26596)</small>|[2611.26596](https://arxiv.org/abs/2611.26596)|null|
+|**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|University of Arkansas<br>University of Stuttgart <small>[Source](https://arxiv.org/html/2611.26565)</small>|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
+|**2026-11-19**|**Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation**|THU<br>CMU <small>[Source](https://arxiv.org/html/2611.26444)</small>|[2611.26444](https://arxiv.org/abs/2611.26444)|null|
+|**2026-11-19**|**Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models**|Tulane University<br>University of Turku <small>[Source](https://arxiv.org/html/2611.26438)</small>|[2611.26438](https://arxiv.org/abs/2611.26438)|null|
+|**2026-11-19**|**Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience**|Unconfirmed|[2611.26420](https://arxiv.org/abs/2611.26420)|**[link](https://engineai-robotics.github.io/Awaken-HI)**|
 |**2026-11-19**|**TacInno: Teaching Vision-Language-Action Models the Contact Dynamics Beyond Vision and Action**|ShanghaiTech University<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.26405)</small>|[2611.26405](https://arxiv.org/abs/2611.26405)|**[link](https://tacinno.github.io)**|
 |**2026-11-19**|**Beyond the Sink Interpretation: Radial Attention in Flow-Based VLA Policies**|Duke University <small>[Source](https://arxiv.org/html/2611.26385)</small>|[2611.26385](https://arxiv.org/abs/2611.26385)|null|
 |**2026-11-19**|**Teaching Vision-Language-Action Models to Stop Safely**|University of Notre Dame<br>Georgia Tech <small>[Source](https://arxiv.org/html/2611.26239)</small>|[2611.26239](https://arxiv.org/abs/2611.26239)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-17**|**BiCAT: Bimanual Coordination Action Tokenization**|Unconfirmed|[2611.23499](https://arxiv.org/abs/2611.23499)|null|
 |**2026-11-17**|**PAIR: Bringing Household Robots into the Smart Home**|Seoul National University <small>[Source](https://arxiv.org/html/2611.23070)</small>|[2611.23070](https://arxiv.org/abs/2611.23070)|null|
 |**2026-11-17**|**Body Schema Policy: Body as the Vision-Action Interface for Efficient Robot Loco-Manipulation**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.22713)</small>|[2611.22713](https://arxiv.org/abs/2611.22713)|null|
-|**2026-11-17**|**VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models**|KAIST<br>VGG <small>[Source](https://arxiv.org/html/2611.22666)</small>|[2611.22666](https://arxiv.org/abs/2611.22666)|null|
-|**2026-11-17**|**InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation**|MOE<br>Renmin University of China <small>[Source](https://arxiv.org/html/2611.22584)</small>|[2611.22584](https://arxiv.org/abs/2611.22584)|null|
-|**2026-11-17**|**VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models**|Mondragon University<br>Simula Research Laboratory <small>[Source](https://arxiv.org/html/2611.22453)</small>|[2611.22453](https://arxiv.org/abs/2611.22453)|null|
-|**2026-11-17**|**CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation**|University of California San Diego<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.22395)</small>|[2611.22395](https://arxiv.org/abs/2611.22395)|null|
-|**2026-11-17**|**SR-VLA: Stall-Reduced VLA Execution via Predicted-Input Lookahead and Selective KV Cache Repair**|Peking University<br>Peking University Beijing Advanced Innovation Center for Integrated Circuits <small>[Source](https://arxiv.org/html/2611.22356)</small>|[2611.22356](https://arxiv.org/abs/2611.22356)|null|
 
 </div>
 
-<p class="page-summary">共 2858 篇 · 第 14 / 58 页 · 显示 651–700 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 14 / 58 页 · 显示 651–700 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-13.html" rel="prev">上一页</a>

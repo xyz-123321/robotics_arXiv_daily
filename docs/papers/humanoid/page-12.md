@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.29497 2612.18229 2612.10561 2612.01743 2611.36812 2611.24279 2611.06908 2610.19393 2609.31840 2608.29769 2607.11638 2606.10340 2604.21351 2603.13228 2602.05855 2512.12437 2511.04131 2509.24530 2508.11129 2506.12314 2505.04769 1809.11051 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.30529 2612.19352 2612.11989 2612.03153 2611.38538 2611.26420 2611.09266 2610.25288 2609.36602 2609.07544 2607.15579 2606.15918 2605.01427 2603.16180 2602.10943 2512.23650 2511.09241 2510.02129 2508.12586 2506.16012 2505.08216 2211.13503 1411.3525" hidden></section>
 
-<p class="page-summary">共 1105 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -38,6 +38,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-16**|**Scaling Behavior Foundation Model for Humanoid Robots**|Unconfirmed|[2607.15163](http://arxiv.org/abs/2607.15163)|null|
+|**2026-07-16**|**An LLM-Based Automatic Sportscast Solution for Robot Soccer Matches**|Unconfirmed|[2607.14809](http://arxiv.org/abs/2607.14809)|null|
+|**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|Unconfirmed|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
+|**2026-07-15**|**EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal**|Unconfirmed|[2607.13472](http://arxiv.org/abs/2607.13472)|**[link](https://egohtr.github.io)**|
+|**2026-07-07**|**A Bayesian framework for the uncanny valley in humanoid robot design**|Unconfirmed|[2607.13060](http://arxiv.org/abs/2607.13060)|null|
+|**2026-07-14**|**Vision-Based Dribbling for Humanoid Soccer via Privileged Representation Learning**|Unconfirmed|[2607.12702](http://arxiv.org/abs/2607.12702)|null|
+|**2026-07-13**|**Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human-Robot Interaction**|Unconfirmed|[2607.11690](http://arxiv.org/abs/2607.11690)|null|
+|**2026-07-14**|**DA-Nav: Direction-Aware City-Scale Vision-Language Navigation**|Unconfirmed|[2607.11638](http://arxiv.org/abs/2607.11638)|null|
 |**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|Unconfirmed|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
 |**2026-07-13**|**WarpMPC: Large-Batch MPC on GPU via ADMM with Unrolled $LDL^\top$ Factorization**|Unconfirmed|[2607.11603](http://arxiv.org/abs/2607.11603)|null|
 |**2026-07-12**|**Learning Roller-Skating Motions of Humanoid Robots Based on Adversarial Motion Priors**|Unconfirmed|[2607.10815](http://arxiv.org/abs/2607.10815)|null|
@@ -80,18 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-15**|**WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots**|Unconfirmed|[2606.16600](http://arxiv.org/abs/2606.16600)|**[link](https://github.com/pairs-lab/WaveSync}{WaveSync)**|
 |**2026-06-14**|**$λ$ -Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety**|Unconfirmed|[2606.16022](http://arxiv.org/abs/2606.16022)|null|
 |**2026-06-14**|**Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models**|Unconfirmed|[2606.15918](http://arxiv.org/abs/2606.15918)|null|
-|**2026-06-14**|**Identification of a Physics-Based Electrical Power Consumption Model for the Unitree G1 Humanoid Arm**|Unconfirmed|[2606.15915](http://arxiv.org/abs/2606.15915)|null|
-|**2026-06-11**|**Proprioceptive-visual correspondence enables self-other distinction in humanoid robots**|Unconfirmed|[2606.13222](http://arxiv.org/abs/2606.13222)|null|
-|**2026-06-11**|**GenHOI: Contact-Aware Humanoid-Object Interaction by Imitating Generated Videos without Task-Specific Training**|Unconfirmed|[2606.12995](http://arxiv.org/abs/2606.12995)|null|
-|**2026-06-10**|**Critic Architecture Matters: Dual vs. Unified Critics for Humanoid Loco-Manipulation**|Unconfirmed|[2606.11891](http://arxiv.org/abs/2606.11891)|**[link](https://mturan33.github.io/critic-architecture-matters/)**|
-|**2026-06-09**|**EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots**|Unconfirmed|[2606.11109](http://arxiv.org/abs/2606.11109)|null|
-|**2026-06-09**|**A Spiking Neural Architecture for Coordinating Arm and Locomotor Control**|Unconfirmed|[2606.11034](http://arxiv.org/abs/2606.11034)|null|
-|**2026-06-13**|**GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains**|Unconfirmed|[2606.10449](http://arxiv.org/abs/2606.10449)|null|
-|**2026-06-09**|**OMG: Omni-Modal Motion Generation for Generalist Humanoid Control**|Unconfirmed|[2606.10340](http://arxiv.org/abs/2606.10340)|**[link](https://tsinghua-mars-lab.github.io/OMG/)**|
 
 </div>
 
-<p class="page-summary">共 1105 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

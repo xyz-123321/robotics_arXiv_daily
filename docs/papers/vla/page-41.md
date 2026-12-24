@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33253 2612.25949 2612.21448 2612.15903 2612.12911 2612.09185 2612.05650 2612.02290 2611.40852 2611.37013 2611.33769 2611.30291 2611.26420 2611.22356 2611.12286 2611.04391 2610.37666 2610.29866 2610.18843 2610.12090 2610.05719 2609.39526 2609.34384 2609.23968 2609.18243 2609.06221 2608.25864 2608.15875 2608.05042 2607.25912 2607.12287 2607.02417 2606.26095 2606.19297 2606.12403 2606.06155 2605.10903 2604.26848 2604.10432 2603.24941 2603.15186 2603.07892 2602.21531 2602.10698 2602.01100 2601.05241 2512.11362 2512.00846 2511.17502 2511.06619 2510.16617 2510.01068 2509.11480 2508.06553 2506.14009 2505.16640 2503.03480 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
 
-<p class="page-summary">共 2858 篇 · 第 41 / 58 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 41 / 58 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-27**|**MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation**|Unconfirmed|[2603.25406](http://arxiv.org/abs/2603.25406)|null|
+|**2026-03-26**|**LaMP: Learning Vision-Language-Action Policies with 3D Scene Flow as Latent Motion Prior**|Unconfirmed|[2603.25399](http://arxiv.org/abs/2603.25399)|null|
+|**2026-03-30**|**ThermoAct:Thermal-Aware Vision-Language-Action Models for Robotic Perception and Decision-Making**|Unconfirmed|[2603.25044](http://arxiv.org/abs/2603.25044)|null|
+|**2026-03-26**|**$π$ , But Make It Fly: Physics-Guided Transfer of VLA Models to Aerial Manipulation**|Unconfirmed|[2603.25038](http://arxiv.org/abs/2603.25038)|null|
+|**2026-03-26**|**Beyond Attention Magnitude: Leveraging Inter-layer Rank Consistency for Efficient Vision-Language-Action Models**|Unconfirmed|[2603.24941](http://arxiv.org/abs/2603.24941)|null|
 |**2026-03-26**|**SABER: A Stealthy Agentic Black-Box Attack Framework for Vision-Language-Action Models**|Unconfirmed|[2603.24935](http://arxiv.org/abs/2603.24935)|**[link](https://github.com/wuxiyang1996/SABER)**|
 |**2026-03-25**|**TAG: Target-Agnostic Guidance for Stable Object-Centric Inference in Vision-Language-Action Models**|Unconfirmed|[2603.24584](http://arxiv.org/abs/2603.24584)|null|
 |**2026-03-25**|**3D-Mix for VLA: A Plug-and-Play Module for Integrating VGGT-based 3D Information into Vision-Language-Action Models**|Unconfirmed|[2603.24393](http://arxiv.org/abs/2603.24393)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-17**|**Enabling Dynamic Tracking in Vision-Language-Action Models via Time-Discrete and Time-Continuous Velocity Feedforward**|Unconfirmed|[2603.16218](http://arxiv.org/abs/2603.16218)|null|
 |**2026-03-17**|**Towards the Vision-Sound-Language-Action Paradigm: The HEAR Framework for Sound-Centric Manipulation**|Unconfirmed|[2603.16086](http://arxiv.org/abs/2603.16086)|**[link](https://hear.irmv.top)**|
 |**2026-03-17**|**Enhancing Linguistic Generalization of VLA: Fine-Tuning OpenVLA via Synthetic Instruction Augmentation**|Unconfirmed|[2603.16044](http://arxiv.org/abs/2603.16044)|null|
-|**2026-03-16**|**Towards Generalizable Robotic Manipulation in Dynamic Environments**|Unconfirmed|[2603.15620](http://arxiv.org/abs/2603.15620)|**[link](https://github.com/H-EmbodVis/DOMINO)**|
-|**2026-03-17**|**Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models**|Unconfirmed|[2603.15618](http://arxiv.org/abs/2603.15618)|null|
-|**2026-03-16**|**MA-VLCM: A Vision Language Critic Model for Value Estimation of Policies in Multi-Agent Team Settings**|Unconfirmed|[2603.15418](http://arxiv.org/abs/2603.15418)|null|
-|**2026-03-16**|**HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing**|Unconfirmed|[2603.15257](http://arxiv.org/abs/2603.15257)|null|
-|**2026-03-16**|**NavGSim: High-Fidelity Gaussian Splatting Simulator for Large-Scale Navigation**|Unconfirmed|[2603.15186](http://arxiv.org/abs/2603.15186)|null|
 
 </div>
 
-<p class="page-summary">共 2858 篇 · 第 41 / 58 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 41 / 58 页 · 显示 2001–2050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-40.html" rel="prev">上一页</a>

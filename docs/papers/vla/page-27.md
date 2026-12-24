@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33253 2612.25949 2612.21448 2612.15903 2612.12911 2612.09185 2612.05650 2612.02290 2611.40852 2611.37013 2611.33769 2611.30291 2611.26420 2611.22356 2611.12286 2611.04391 2610.37666 2610.29866 2610.18843 2610.12090 2610.05719 2609.39526 2609.34384 2609.23968 2609.18243 2609.06221 2608.25864 2608.15875 2608.05042 2607.25912 2607.12287 2607.02417 2606.26095 2606.19297 2606.12403 2606.06155 2605.10903 2604.26848 2604.10432 2603.24941 2603.15186 2603.07892 2602.21531 2602.10698 2602.01100 2601.05241 2512.11362 2512.00846 2511.17502 2511.06619 2510.16617 2510.01068 2509.11480 2508.06553 2506.14009 2505.16640 2503.03480 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
 
-<p class="page-summary">共 2858 篇 · 第 27 / 58 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 27 / 58 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-06**|**Learning to Use Imagination: Progress-Conditioned Future Utilization for World Action Models**|Unconfirmed|[2609.06578](http://arxiv.org/abs/2609.06578)|**[link](https://github.com/JiuTian-VL/ProWAM)**|
+|**2026-09-06**|**VLA-Corrector: Stage-Aware Observable State Understanding for Prompt-Based Closed-Loop Recovery of Vision-Language-Action Policies**|Unconfirmed|[2609.06508](http://arxiv.org/abs/2609.06508)|null|
+|**2026-09-05**|**GloVLA: Let Geometry Move and Local VLA Interact for Robust Object-Centric Manipulation in Unstructured Environments**|Unconfirmed|[2609.06256](http://arxiv.org/abs/2609.06256)|null|
+|**2026-09-05**|**MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control**|Unconfirmed|[2609.06251](http://arxiv.org/abs/2609.06251)|**[link](https://github.com/AIGeeksGroup/MobileVLA-R1-2.0.)**|
+|**2026-09-05**|**RefGuard: Identity-Aware Language-Guided Robot Manipulation via Joint Target-Anchor-Frame Grounding**|Unconfirmed|[2609.06221](http://arxiv.org/abs/2609.06221)|null|
 |**2026-09-05**|**Where Success Breaks: Failure-Boundary Learning for Robust Vision-Language-Action Models**|Unconfirmed|[2609.06114](http://arxiv.org/abs/2609.06114)|null|
 |**2026-09-05**|**LayerRoute: Action-Conditioned Mixture-of-Layers Routing for Vision-Language-Action Policies**|Unconfirmed|[2609.06079](http://arxiv.org/abs/2609.06079)|null|
 |**2026-09-05**|**A Brain-inspired Hierarchical Framework for Zero-Shot Robot Task Reasoning and Execution**|Unconfirmed|[2609.05985](http://arxiv.org/abs/2609.05985)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-27**|**TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation**|Unconfirmed|[2608.26821](http://arxiv.org/abs/2608.26821)|null|
 |**2026-08-27**|**Decoupling Planning and Control for Instructable Agents**|Unconfirmed|[2608.26788](http://arxiv.org/abs/2608.26788)|**[link](https://zinengtang.github.io/instruct-to-act/)**|
 |**2026-08-27**|**PredVLA: A Sub-Million-Parameter Predictive-Coding Policy for Robot Manipulation**|Unconfirmed|[2608.26673](http://arxiv.org/abs/2608.26673)|null|
-|**2026-08-27**|**FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation**|Unconfirmed|[2608.26645](http://arxiv.org/abs/2608.26645)|null|
-|**2026-08-27**|**TrapVLA: Trapping Vision-Language-Action Models in Configured Failure Modes**|Unconfirmed|[2608.26578](http://arxiv.org/abs/2608.26578)|null|
-|**2026-08-26**|**StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models**|Unconfirmed|[2608.26067](http://arxiv.org/abs/2608.26067)|null|
-|**2026-08-26**|**One Policy, Many Embodiments: Unified Camera-Centric Action Geometry Pre-training for Heterogeneous Embodied Manipulation**|Unconfirmed|[2608.26058](http://arxiv.org/abs/2608.26058)|**[link](https://public-bots.github.io/UCAG-P)**|
-|**2026-08-26**|**MA-VLA: Multi-Arm Vision-Language-Action Model for Collaboration and Compositional Generalization**|Unconfirmed|[2608.25864](http://arxiv.org/abs/2608.25864)|**[link](https://github.com/zhangzaibin/future-robots)**|
 
 </div>
 
-<p class="page-summary">共 2858 篇 · 第 27 / 58 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 27 / 58 页 · 显示 1301–1350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-26.html" rel="prev">上一页</a>

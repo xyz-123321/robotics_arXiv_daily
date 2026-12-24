@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33253 2612.25949 2612.21448 2612.15903 2612.12911 2612.09185 2612.05650 2612.02290 2611.40852 2611.37013 2611.33769 2611.30291 2611.26420 2611.22356 2611.12286 2611.04391 2610.37666 2610.29866 2610.18843 2610.12090 2610.05719 2609.39526 2609.34384 2609.23968 2609.18243 2609.06221 2608.25864 2608.15875 2608.05042 2607.25912 2607.12287 2607.02417 2606.26095 2606.19297 2606.12403 2606.06155 2605.10903 2604.26848 2604.10432 2603.24941 2603.15186 2603.07892 2602.21531 2602.10698 2602.01100 2601.05241 2512.11362 2512.00846 2511.17502 2511.06619 2510.16617 2510.01068 2509.11480 2508.06553 2506.14009 2505.16640 2503.03480 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
 
-<p class="page-summary">共 2858 篇 · 第 18 / 58 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 18 / 58 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-28**|**SaiVLA-JEPA: Evaluating Future Latent Prediction in JEPA-Conditioned VLA Control**|Unconfirmed|[2610.38508](http://arxiv.org/abs/2610.38508)|null|
+|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|New York University<br>L-Università ta&#x27; Malta <small>[Source](https://arxiv.org/html/2610.38199)</small>|[2610.38199](http://arxiv.org/abs/2610.38199)|**[link](https://lair-research-nyu.github.io/Embodied-at-Sea/)**|
+|**2026-10-27**|**Self-Labeled Preference Transfer for Steerable Robot Manipulation**|University of Illinois Urbana-Champaign<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.38000)</small>|[2610.38000](http://arxiv.org/abs/2610.38000)|null|
+|**2026-10-27**|**What Actually Matters? A Paired Evaluation of Inference Settings for $π_{0.5}$ on BEHAVIOR-1K**|Kiel University<br>George Mason University <small>[Source](https://arxiv.org/html/2610.37917)</small>|[2610.37917](http://arxiv.org/abs/2610.37917)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|NVIDIA<br>KAIST <small>[Source](https://arxiv.org/html/2610.37666)</small>|[2610.37666](http://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
 |**2026-10-27**|**World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer**|Unconfirmed|[2610.37518](http://arxiv.org/abs/2610.37518)|null|
 |**2026-10-27**|**PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations**|Peking University<br>JD <small>[Source](https://arxiv.org/html/2610.37381)</small>|[2610.37381](http://arxiv.org/abs/2610.37381)|null|
 |**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|University of Science and Technology of China<br>USTC <small>[Source](https://arxiv.org/html/2610.37378)</small>|[2610.37378](http://arxiv.org/abs/2610.37378)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-22**|**Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation**|Mohamed bin Zayed University of Artificial Intelligence<br>MBZUAI <small>[Source](https://arxiv.org/html/2610.31166)</small>|[2610.31166](http://arxiv.org/abs/2610.31166)|**[link](https://memory-before-goal.github.io)**|
 |**2026-10-22**|**DRILL: Training World Models to Improve Policies, Not Predict Pixels**|Tencent<br>Peking University <small>[Source](https://arxiv.org/html/2610.30814)</small>|[2610.30814](http://arxiv.org/abs/2610.30814)|null|
 |**2026-10-22**|**When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies**|Araya Inc <small>[Source](https://arxiv.org/html/2610.30735)</small>|[2610.30735](http://arxiv.org/abs/2610.30735)|null|
-|**2026-10-22**|**SmolVLA-MoE: Sparse Mixture-of-Experts for Efficient Multi-Task Robotic Manipulation**|College of Informatics<br>Huazhong Agricultural University <small>[Source](https://arxiv.org/html/2610.30732)</small>|[2610.30732](http://arxiv.org/abs/2610.30732)|**[link](https://github.com/dudu435/smolvla-moe)**|
-|**2026-10-21**|**Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2610.30438)</small>|[2610.30438](http://arxiv.org/abs/2610.30438)|**[link](https://www.annualreviews.org)**|
-|**2026-10-21**|**AtomicRL: Atomic Reinforcement Learning for Long-Horizon Robotic Manipulation**|Sun Yat-sen University<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2610.30097)</small>|[2610.30097](http://arxiv.org/abs/2610.30097)|null|
-|**2026-10-21**|**SP-HLM: Sparse-Pose-Driven Motion Generation and Whole-Body Control for Humanoid Loco-Manipulation**|Shanghai Jiao Tong University<br>Moore Threads The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.30044)</small>|[2610.30044](http://arxiv.org/abs/2610.30044)|null|
-|**2026-10-21**|**GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models**|Unconfirmed|[2610.29866](http://arxiv.org/abs/2610.29866)|null|
 
 </div>
 
-<p class="page-summary">共 2858 篇 · 第 18 / 58 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2863 篇 · 第 18 / 58 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

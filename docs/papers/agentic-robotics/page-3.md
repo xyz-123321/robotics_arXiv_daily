@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.32773 2612.24820 2612.18131 2612.10332 2612.04935 2611.40424 2611.32245 2611.21485 2611.08209 2610.35066 2610.34649" hidden></section>
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.33998 2612.25795 2612.19032 2612.11103 2612.05579 2611.41502 2611.33739 2611.25249 2611.11023 2610.38388 2610.34649" hidden></section>
 
-<p class="page-summary">共 503 篇 · 第 3 / 11 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 512 篇 · 第 3 / 11 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -36,6 +36,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-16**|**DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design**|Unconfirmed|[2612.25718](https://arxiv.org/abs/2612.25718)|**[link](https://ru-arcl.github.io/DesignAgent/)**|
+|**2026-12-16**|**RoboQuiz 1.0: Towards General Physical Agents**|Unconfirmed|[2612.25717](https://arxiv.org/abs/2612.25717)|null|
+|**2026-12-15**|**SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation**|National University of Singapore<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25417)</small>|[2612.25417](https://arxiv.org/abs/2612.25417)|**[link](https://whiteeurya.github.io/SkillGEM/)**|
+|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|Unconfirmed|[2612.25287](https://arxiv.org/abs/2612.25287)|null|
+|**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Unconfirmed|[2612.25144](https://arxiv.org/abs/2612.25144)|**[link](https://github.com/curryabalone/PokeBot-Code)**|
+|**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Shanghai Jiao Tong University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.25122)</small>|[2612.25122](https://arxiv.org/abs/2612.25122)|null|
+|**2026-12-15**|**RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation**|Northwestern University <small>[Source](https://arxiv.org/html/2612.24939)</small>|[2612.24939](https://arxiv.org/abs/2612.24939)|null|
+|**2026-12-15**|**Mind the Cache: Agentic KV Memory Control for World Action Models**|Unconfirmed|[2612.24836](https://arxiv.org/abs/2612.24836)|**[link](https://artificer-ai-lab.github.io/AMiND/)**|
+|**2026-12-15**|**Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention**|Zhejiang University<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2612.24820)</small>|[2612.24820](https://arxiv.org/abs/2612.24820)|null|
 |**2026-12-15**|**Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.24607)</small>|[2612.24607](https://arxiv.org/abs/2612.24607)|null|
 |**2026-12-15**|**ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree**|Fudan University<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.24235)</small>|[2612.24235](https://arxiv.org/abs/2612.24235)|null|
 |**2026-12-15**|**Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality**|IU International University of Applied Sciences <small>[Source](https://arxiv.org/html/2612.24210)</small>|[2612.24210](https://arxiv.org/abs/2612.24210)|null|
@@ -77,19 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-12**|**DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills**|National University of Singapore <small>[Source](https://arxiv.org/html/2612.19550)</small>|[2612.19550](https://arxiv.org/abs/2612.19550)|null|
 |**2026-12-11**|**PLAMI: Efficient Robot Agents for Long-Horizon Manipulation**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2612.19034)</small>|[2612.19034](https://arxiv.org/abs/2612.19034)|**[link](https://www.di.ens.fr/willow/research/plami/)**|
 |**2026-12-11**|**Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation**|ByteDance Seed<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.19032)</small>|[2612.19032](https://arxiv.org/abs/2612.19032)|**[link](https://visual-thought-action-model.github.io/)**|
-|**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|**[link](https://thinkercosmos.ubtrobot.com/thinker-rsi/)**|
-|**2026-12-11**|**Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces**|Unconfirmed|[2612.18627](https://arxiv.org/abs/2612.18627)|null|
-|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Unconfirmed|[2612.18550](https://arxiv.org/abs/2612.18550)|null|
-|**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Unconfirmed|[2612.18343](https://arxiv.org/abs/2612.18343)|**[link](https://mlpchenxl.github.io/risc-3d/)**|
-|**2026-12-11**|**TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation**|National University of Defense Technology<br>AGIBOT Innovation (Shanghai) Technology Co <small>[Source](https://arxiv.org/html/2612.18284)</small>|[2612.18284](https://arxiv.org/abs/2612.18284)|**[link](https://genie-universal-algorithm.github.io/TERN/)**|
-|**2026-12-11**|**One More Look and It&#x27;ll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again**|Unconfirmed|[2612.18240](https://arxiv.org/abs/2612.18240)|**[link](https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode)**|
-|**2026-12-11**|**ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes**|Unconfirmed|[2612.18211](https://arxiv.org/abs/2612.18211)|null|
-|**2026-12-11**|**CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks**|AI<br>PKU <small>[Source](https://arxiv.org/html/2612.18192)</small>|[2612.18192](https://arxiv.org/abs/2612.18192)|**[link](https://github.com/PKU-VaLuE-Lab/CoGrow)**|
-|**2026-12-11**|**VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory**|Unconfirmed|[2612.18131](https://arxiv.org/abs/2612.18131)|null|
 
 </div>
 
-<p class="page-summary">共 503 篇 · 第 3 / 11 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 512 篇 · 第 3 / 11 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

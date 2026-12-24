@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.32280 2612.26675 2612.20742 2612.14423 2612.09814 2612.05151 2612.01180 2611.38725 2611.34117 2611.30597 2611.26105 2611.19815 2611.12251 2611.05080 2610.40356 2610.33866 2610.28259 2610.17977 2610.12073 2610.06643 2609.39178 2609.33982 2609.26868 2609.21761 2609.17115 2609.10905 2609.03199 2608.24714 2608.17347 2608.09771 2608.02497 2607.24481 2607.15483 2607.08948 2607.02845 2606.29517 2606.24078 2606.19451 2606.14561 2606.10568 2606.05660 2605.11817 2605.03065 2604.22551 2604.13731 2604.05226 2603.28422 2603.22126 2603.14811 2603.10126 2603.05670 2603.01302 2602.19400 2602.12674 2602.07326 2601.22356 2601.13979 2601.03200 2512.19269 2512.09851 2512.04463 2512.01383 2511.20394 2511.16406 2511.13260 2511.09558 2511.00555 2510.20406 2510.13237 2510.06127 2509.25822 2509.19853 2509.16053 2509.10952 2509.01819 2508.17452 2508.08706 2507.21796 2507.09540 2507.01857 2506.18088 2506.10966 2506.04120 2505.20829 2505.14820 2505.09603 2505.03725 2504.17006 2504.06961 2211.09006 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.33465 2612.28200 2612.21728 2612.16040 2612.10473 2612.06124 2612.02229 2611.39803 2611.35306 2611.31535 2611.26969 2611.21309 2611.13685 2611.06196 2610.41702 2610.36624 2610.29677 2610.22337 2610.12914 2610.08110 2610.00575 2609.34674 2609.28818 2609.23486 2609.18497 2609.12245 2609.05401 2608.26009 2608.18948 2608.12122 2608.04404 2607.26424 2607.17257 2607.10706 2607.04265 2606.30923 2606.25754 2606.20562 2606.16370 2606.11901 2606.06660 2605.13230 2605.06481 2604.24681 2604.15938 2604.07105 2603.30042 2603.23227 2603.15757 2603.11400 2603.07165 2603.02881 2602.21450 2602.13865 2602.09638 2602.01662 2601.17251 2601.05491 2512.21235 2512.13080 2512.05240 2512.02013 2511.21083 2511.17366 2511.14427 2511.10087 2511.03078 2510.22113 2510.14851 2510.08558 2510.01519 2509.22023 2509.17450 2509.11880 2509.04063 2508.19152 2508.10259 2508.00697 2507.11211 2507.04661 2506.19408 2506.13428 2506.05985 2505.22404 2505.16167 2505.10359 2505.06092 2504.18471 2504.10647 2503.24361 1709.02833" hidden></section>
 
-<p class="page-summary">共 4512 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -38,6 +38,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-18**|**Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning**|Unconfirmed|[2511.14396](http://arxiv.org/abs/2511.14396)|**[link](https://qhemu.github.io/CCoL/)**|
+|**2025-11-18**|**MA-SLAM: Active SLAM in Large-Scale Unknown Environment using Map Aware Deep Reinforcement Learning**|Unconfirmed|[2511.14330](http://arxiv.org/abs/2511.14330)|null|
+|**2025-11-18**|**NeuralBoneReg: A Novel Self-Supervised Method for Robust and Accurate Multi-Modal Bone Surface Registration**|Unconfirmed|[2511.14286](http://arxiv.org/abs/2511.14286)|null|
+|**2025-11-18**|**Towards Deploying VLA without Fine-Tuning: Plug-and-Play Inference-Time VLA Policy Steering via Embodied Evolutionary Diffusion**|Unconfirmed|[2511.14178](http://arxiv.org/abs/2511.14178)|null|
+|**2025-11-18**|**RoboTidy : A 3D Gaussian Splatting Household Tidying Benchmark for Embodied Navigation and Action**|Unconfirmed|[2511.14161](http://arxiv.org/abs/2511.14161)|null|
+|**2025-11-18**|**AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models**|Unconfirmed|[2511.14148](http://arxiv.org/abs/2511.14148)|**[link](https://github.com/YuhuaJiang2002/AsyncVLA)**|
+|**2025-11-17**|**From Power to Precision: Learning Fine-grained Dexterity for Multi-fingered Robotic Hands**|Unconfirmed|[2511.13710](http://arxiv.org/abs/2511.13710)|**[link](https://jianglongye.com/power-to-precision)**|
+|**2025-11-17**|**OpenRoboCare: A Multimodal Multi-Task Expert Demonstration Dataset for Robot Caregiving**|Unconfirmed|[2511.13707](http://arxiv.org/abs/2511.13707)|null|
+|**2025-11-17**|**PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image**|Unconfirmed|[2511.13648](http://arxiv.org/abs/2511.13648)|**[link](https://physx-anything.github.io/)**|
+|**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|Unconfirmed|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
+|**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|Unconfirmed|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
+|**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|Unconfirmed|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
+|**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|Unconfirmed|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
 |**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|Unconfirmed|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
 |**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|Unconfirmed|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
 |**2025-11-17**|**Learning Branching Policies for MILPs with Proximal Policy Optimization**|Unconfirmed|[2511.12986](http://arxiv.org/abs/2511.12986)|null|
@@ -75,23 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-13**|**RoboBenchMart: Benchmarking Robots in Retail Environment**|Unconfirmed|[2511.10276](http://arxiv.org/abs/2511.10276)|null|
 |**2025-11-13**|**Learning a Thousand Tasks in a Day**|Unconfirmed|[2511.10110](http://arxiv.org/abs/2511.10110)|**[link](https://www.science.org/doi/10.1126/scirobotics.adv7594.)**|
 |**2025-11-13**|**Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning**|Unconfirmed|[2511.10087](http://arxiv.org/abs/2511.10087)|null|
-|**2025-11-13**|**Physics-informed Machine Learning for Static Friction Modeling in Robotic Manipulators Based on Kolmogorov-Arnold Networks**|Unconfirmed|[2511.10079](http://arxiv.org/abs/2511.10079)|null|
-|**2025-11-13**|**Efficient Verification and Falsification of ReLU Neural Barrier Certificates**|Unconfirmed|[2511.10015](http://arxiv.org/abs/2511.10015)|null|
-|**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
-|**2025-11-13**|**A Study on Enhancing the Generalization Ability of Visuomotor Policies via Data Augmentation**|Unconfirmed|[2511.09932](http://arxiv.org/abs/2511.09932)|null|
-|**2025-11-13**|**Harnessing Bounded-Support Evolution Strategies for Policy Refinement**|Unconfirmed|[2511.09923](http://arxiv.org/abs/2511.09923)|null|
-|**2025-11-13**|**Evolving Rules: Imitation and Best Response Learning in Cournot Oligopoly**|Unconfirmed|[2511.09839](http://arxiv.org/abs/2511.09839)|null|
-|**2025-11-13**|**Provably Safe Stein Variational Clarity-Aware Informative Planning**|Unconfirmed|[2511.09836](http://arxiv.org/abs/2511.09836)|**[link](https://usahai18.github.io/stein_clarity/))**|
-|**2025-11-12**|**A Robust Task-Level Control Architecture for Learned Dynamical Systems**|Unconfirmed|[2511.09790](http://arxiv.org/abs/2511.09790)|null|
-|**2025-11-12**|**Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy**|Unconfirmed|[2511.09737](http://arxiv.org/abs/2511.09737)|**[link](https://github.com/bramgrooten/sparc)**|
-|**2025-11-12**|**Baby Sophia: A Developmental Approach to Self-Exploration through Self-Touch and Hand Regard**|Unconfirmed|[2511.09727](http://arxiv.org/abs/2511.09727)|null|
-|**2025-11-12**|**SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning**|Unconfirmed|[2511.09681](http://arxiv.org/abs/2511.09681)|**[link](https://github.com/tairanhuang/seba)**|
-|**2025-11-12**|**Statistically Consistent Approximate Model Predictive Control**|Unconfirmed|[2511.09661](http://arxiv.org/abs/2511.09661)|null|
-|**2025-11-12**|**IFG: Internet-Scale Guidance for Functional Grasping Generation**|Unconfirmed|[2511.09558](http://arxiv.org/abs/2511.09558)|**[link](https://ifgrasping.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 4512 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>

@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.20951 2612.07741 2611.36535 2611.16423 2610.33446 2610.11194 2609.25785 2608.18618 2606.30749 2606.06033 2604.09294 2603.00913 2512.21233 2510.27666 2508.07118 2505.11420 2502.00396 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.22294 2612.09076 2611.38170 2611.20196 2610.33852 2610.13119 2609.30023 2608.22403 2607.02796 2606.09615 2604.15013 2603.04363 2601.01651 2511.02504 2508.14441 2505.13350 2503.01543 1603.06348" hidden></section>
 
-<p class="page-summary">共 862 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 867 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-08**|**Dense Force Estimation with an Event-based Optical Tactile Sensor**|Unconfirmed|[2606.09451](http://arxiv.org/abs/2606.09451)|null|
+|**2026-06-11**|**RGB-S: Image-Aligned Tactile Saliency for Robust Dexterous Manipulation**|Unconfirmed|[2606.08765](http://arxiv.org/abs/2606.08765)|null|
+|**2026-06-06**|**EgoAERO: Learning Dexterous Manipulation from a Single Egocentric Video without Object Assets**|Unconfirmed|[2606.08057](http://arxiv.org/abs/2606.08057)|null|
+|**2026-06-05**|**Spline Policy: A Structured Representation for Robot Policies**|Unconfirmed|[2606.07386](http://arxiv.org/abs/2606.07386)|null|
+|**2026-06-06**|**RealDexUMI: A Wearable Universal Manipulation Interface for Dexterous Robot Learning**|Unconfirmed|[2606.06033](http://arxiv.org/abs/2606.06033)|null|
 |**2026-06-03**|**MoDex: A Diffusion Policy for Sequential Multi-Object Dexterous Grasping**|Unconfirmed|[2606.05407](http://arxiv.org/abs/2606.05407)|null|
 |**2026-06-02**|**Unified Video-Action Joint Denoising for Dexterous Action and Data Generation**|Unconfirmed|[2606.03868](http://arxiv.org/abs/2606.03868)|null|
 |**2026-06-02**|**EaDex: A Cross-Embodiment Dexterous Manipulation Framework from Low-Cost Demonstrations**|Unconfirmed|[2606.03268](http://arxiv.org/abs/2606.03268)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-20**|**SpaceDex: Generalizable Dexterous Grasping in Tiered Workspaces**|Unconfirmed|[2604.17888](http://arxiv.org/abs/2604.17888)|null|
 |**2026-04-19**|**MM-Hand: A 21-DOF Multi-modal Modular Dexterous Robotic Hand with Remote Actuation**|Unconfirmed|[2604.17245](http://arxiv.org/abs/2604.17245)|null|
 |**2026-04-16**|**DEX-Mouse: A Low-cost Portable and Universal Interface with Force Feedback for Data Collection of Dexterous Robotic Hands**|Unconfirmed|[2604.15013](http://arxiv.org/abs/2604.15013)|null|
-|**2026-04-16**|**HRDexDB: A Large-Scale Dataset of Dexterous Human and Robotic Hand Grasps**|Unconfirmed|[2604.14944](http://arxiv.org/abs/2604.14944)|null|
-|**2026-04-27**|**Learning Versatile Humanoid Manipulation with Touch Dreaming**|Unconfirmed|[2604.13015](http://arxiv.org/abs/2604.13015)|null|
-|**2026-04-13**|**Micro-Dexterity in Biological Micromanipulation: Embodiment, Perception, and Control**|Unconfirmed|[2604.11640](http://arxiv.org/abs/2604.11640)|null|
-|**2026-04-13**|**ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation**|Unconfirmed|[2604.11138](http://arxiv.org/abs/2604.11138)|null|
-|**2026-04-10**|**A Benchmark of Dexterity for Anthropomorphic Robotic Hands**|Unconfirmed|[2604.09294](http://arxiv.org/abs/2604.09294)|null|
 
 </div>
 
-<p class="page-summary">共 862 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 867 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

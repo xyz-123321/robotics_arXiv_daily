@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.20951 2612.07741 2611.36535 2611.16423 2610.33446 2610.11194 2609.25785 2608.18618 2606.30749 2606.06033 2604.09294 2603.00913 2512.21233 2510.27666 2508.07118 2505.11420 2502.00396 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.22294 2612.09076 2611.38170 2611.20196 2610.33852 2610.13119 2609.30023 2608.22403 2607.02796 2606.09615 2604.15013 2603.04363 2601.01651 2511.02504 2508.14441 2505.13350 2503.01543 1603.06348" hidden></section>
 
-<p class="page-summary">共 862 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 867 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -37,6 +37,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-27**|**CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation**|Microsoft Research Asia<br>Peking University <small>[Source](https://arxiv.org/html/2611.37948)</small>|[2611.37948](https://arxiv.org/abs/2611.37948)|**[link](https://microsoft.github.io/CogACT2)**|
+|**2026-11-27**|**COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields**|Shanghai Jiao Tong University<br>Xiaomi <small>[Source](https://arxiv.org/html/2611.37941)</small>|[2611.37941](https://arxiv.org/abs/2611.37941)|null|
+|**2026-11-27**|**Contact-Agnostic Action Strategy for Two-Fingered Reorientation with External Forces**|Unconfirmed|[2611.37300](https://arxiv.org/abs/2611.37300)|null|
+|**2026-11-27**|**Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation**|Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.37173)</small>|[2611.37173](https://arxiv.org/abs/2611.37173)|null|
+|**2026-11-26**|**Peeled Depth as a Unified Action Interface for Dexterous World Models**|Imperial College London <small>[Source](https://arxiv.org/html/2611.36535)</small>|[2611.36535](https://arxiv.org/abs/2611.36535)|**[link](https://alaradirik.github.io/hoiworld/)**|
 |**2026-11-26**|**DexGO: Dexterous Grasp Transition with Object Relocation**|ETH Zürich <small>[Source](https://arxiv.org/html/2611.36195)</small>|[2611.36195](https://arxiv.org/abs/2611.36195)|**[link](https://egoista0326.github.io/dexgo/)**|
 |**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|ShanghaiTech University<br>BIGAI <small>[Source](https://arxiv.org/html/2611.35954)</small>|[2611.35954](https://arxiv.org/abs/2611.35954)|null|
 |**2026-11-26**|**Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping**|Zhejiang University<br>Zhejiang Humanoid Robot Innovation Center <small>[Source](https://arxiv.org/html/2611.35840)</small>|[2611.35840](https://arxiv.org/abs/2611.35840)|null|
@@ -82,15 +87,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-15**|**DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping**|HKUST(GZ)<br>BrainCo <small>[Source](https://arxiv.org/html/2611.20273)</small>|[2611.20273](https://arxiv.org/abs/2611.20273)|null|
 |**2026-11-15**|**DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use**|Unconfirmed|[2611.20202](https://arxiv.org/abs/2611.20202)|null|
 |**2026-11-15**|**DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics**|Unconfirmed|[2611.20196](https://arxiv.org/abs/2611.20196)|null|
-|**2026-11-15**|**JEPA4R: Embodied JEPA World Models with 4D Point Planning**|Brown University<br>University of Oulu <small>[Source](https://arxiv.org/html/2611.19771)</small>|[2611.19771](https://arxiv.org/abs/2611.19771)|**[link](https://github.com/AIGeeksGroup/JEPA4R)**|
-|**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Amazon<br>Rice University <small>[Source](https://arxiv.org/html/2611.18976)</small>|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
-|**2026-11-13**|**VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image**|Zhejiang University<br>of Technology <small>[Source](https://arxiv.org/html/2611.17755)</small>|[2611.17755](http://arxiv.org/abs/2611.17755)|null|
-|**2026-11-13**|**TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real**|Unconfirmed|[2611.17619](https://arxiv.org/abs/2611.17619)|null|
-|**2026-11-12**|**VOKE: Visual Object Kinematics Estimator for Dexterous In-Hand Manipulation**|Shanghai Jiao Tong University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2611.16423)</small>|[2611.16423](https://arxiv.org/abs/2611.16423)|null|
 
 </div>
 
-<p class="page-summary">共 862 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 867 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

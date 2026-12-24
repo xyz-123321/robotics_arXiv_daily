@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.29497 2612.18229 2612.10561 2612.01743 2611.36812 2611.24279 2611.06908 2610.19393 2609.31840 2608.29769 2607.11638 2606.10340 2604.21351 2603.13228 2602.05855 2512.12437 2511.04131 2509.24530 2508.11129 2506.12314 2505.04769 1809.11051 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.30529 2612.19352 2612.11989 2612.03153 2611.38538 2611.26420 2611.09266 2610.25288 2609.36602 2609.07544 2607.15579 2606.15918 2605.01427 2603.16180 2602.10943 2512.23650 2511.09241 2510.02129 2508.12586 2506.16012 2505.08216 2211.13503 1411.3525" hidden></section>
 
-<p class="page-summary">共 1105 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -36,6 +36,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-18**|**TACT: Humanoid Whole-body Contact Manipulation through Deep Imitation Learning with Tactile Modality**|Unconfirmed|[2506.15146](http://arxiv.org/abs/2506.15146)|null|
+|**2025-06-18**|**Booster Gym: An End-to-End Reinforcement Learning Framework for Humanoid Robot Locomotion**|Unconfirmed|[2506.15132](http://arxiv.org/abs/2506.15132)|**[link](https://github.com/BoosterRobotics/booster_gym)**|
+|**2025-06-17**|**GMT: General Motion Tracking for Humanoid Whole-Body Control**|Unconfirmed|[2506.14770](http://arxiv.org/abs/2506.14770)|null|
+|**2025-06-17**|**Whole-Body Control Framework for Humanoid Robots with Heavy Limbs: A Model-Based Approach**|Unconfirmed|[2506.14278](http://arxiv.org/abs/2506.14278)|null|
+|**2025-06-15**|**KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills**|Unconfirmed|[2506.12851](http://arxiv.org/abs/2506.12851)|**[link](https://kungfubot.github.io/)**|
+|**2025-06-19**|**From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots**|Unconfirmed|[2506.12779](http://arxiv.org/abs/2506.12779)|null|
+|**2025-06-15**|**RL from Physical Feedback: Aligning Large Motion Models with Humanoid Control**|Unconfirmed|[2506.12769](http://arxiv.org/abs/2506.12769)|null|
+|**2025-06-14**|**Explosive Output to Enhance Jumping Ability: A Variable Reduction Ratio Design Paradigm for Humanoid Robots Knee Joint**|Unconfirmed|[2506.12314](http://arxiv.org/abs/2506.12314)|null|
 |**2025-06-13**|**mimic-one: a Scalable Model Recipe for General Purpose Robot Dexterity**|Unconfirmed|[2506.11916](http://arxiv.org/abs/2506.11916)|null|
 |**2025-06-11**|**Exploring EEG Responses during Observation of Actions Performed by Human Actor and Humanoid Robot**|Unconfirmed|[2506.10170](http://arxiv.org/abs/2506.10170)|null|
 |**2025-06-11**|**Locomotion on Constrained Footholds via Layered Architectures and Model Predictive Control**|Unconfirmed|[2506.09979](http://arxiv.org/abs/2506.09979)|null|
@@ -78,18 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-16**|**X2C: A Dataset Featuring Nuanced Facial Expressions for Realistic Humanoid Imitation**|Unconfirmed|[2505.11146](http://arxiv.org/abs/2505.11146)|**[link](https://github.com/lipzh5/x2cnet)**|
 |**2025-05-15**|**NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance**|Unconfirmed|[2505.08712](http://arxiv.org/abs/2505.08712)|**[link](https://wzcai99.github.io/navigation-diffusion-policy.github.io/)**|
 |**2025-05-13**|**Rethink Repeatable Measures of Robot Performance with Statistical Query**|Unconfirmed|[2505.08216](http://arxiv.org/abs/2505.08216)|null|
-|**2025-05-14**|**Neural Brain: A Neuroscience-inspired Framework for Embodied Agents**|Unconfirmed|[2505.07634](http://arxiv.org/abs/2505.07634)|**[link](https://github.com/CNJianLiu/Neural-Brain-for-Embodied-Agents)**|
-|**2025-05-12**|**HuB: Learning Extreme Humanoid Balance**|Unconfirmed|[2505.07294](http://arxiv.org/abs/2505.07294)|**[link](https://hub-robot.github.io)**|
-|**2025-05-11**|**Dynamic Safety in Complex Environments: Synthesizing Safety Filters with Poisson's Equation**|Unconfirmed|[2505.06794](http://arxiv.org/abs/2505.06794)|null|
-|**2025-05-10**|**JAEGER: Dual-Level Humanoid Whole-Body Controller**|Unconfirmed|[2505.06584](http://arxiv.org/abs/2505.06584)|null|
-|**2025-05-09**|**Let Humanoids Hike! Integrative Skill Development on Complex Trails**|Unconfirmed|[2505.06218](http://arxiv.org/abs/2505.06218)|**[link](https://lego-h-humanoidrobothiking.github.io/)**|
-|**2025-05-09**|**Safe-EF: Error Feedback for Nonsmooth Constrained Optimization**|Unconfirmed|[2505.06053](http://arxiv.org/abs/2505.06053)|null|
-|**2025-05-09**|**Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots with Torso-Arm Coordination**|Unconfirmed|[2505.05773](http://arxiv.org/abs/2505.05773)|null|
-|**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
 
 </div>
 
-<p class="page-summary">共 1105 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

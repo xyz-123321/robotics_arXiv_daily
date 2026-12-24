@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.32280 2612.26675 2612.20742 2612.14423 2612.09814 2612.05151 2612.01180 2611.38725 2611.34117 2611.30597 2611.26105 2611.19815 2611.12251 2611.05080 2610.40356 2610.33866 2610.28259 2610.17977 2610.12073 2610.06643 2609.39178 2609.33982 2609.26868 2609.21761 2609.17115 2609.10905 2609.03199 2608.24714 2608.17347 2608.09771 2608.02497 2607.24481 2607.15483 2607.08948 2607.02845 2606.29517 2606.24078 2606.19451 2606.14561 2606.10568 2606.05660 2605.11817 2605.03065 2604.22551 2604.13731 2604.05226 2603.28422 2603.22126 2603.14811 2603.10126 2603.05670 2603.01302 2602.19400 2602.12674 2602.07326 2601.22356 2601.13979 2601.03200 2512.19269 2512.09851 2512.04463 2512.01383 2511.20394 2511.16406 2511.13260 2511.09558 2511.00555 2510.20406 2510.13237 2510.06127 2509.25822 2509.19853 2509.16053 2509.10952 2509.01819 2508.17452 2508.08706 2507.21796 2507.09540 2507.01857 2506.18088 2506.10966 2506.04120 2505.20829 2505.14820 2505.09603 2505.03725 2504.17006 2504.06961 2211.09006 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.33465 2612.28200 2612.21728 2612.16040 2612.10473 2612.06124 2612.02229 2611.39803 2611.35306 2611.31535 2611.26969 2611.21309 2611.13685 2611.06196 2610.41702 2610.36624 2610.29677 2610.22337 2610.12914 2610.08110 2610.00575 2609.34674 2609.28818 2609.23486 2609.18497 2609.12245 2609.05401 2608.26009 2608.18948 2608.12122 2608.04404 2607.26424 2607.17257 2607.10706 2607.04265 2606.30923 2606.25754 2606.20562 2606.16370 2606.11901 2606.06660 2605.13230 2605.06481 2604.24681 2604.15938 2604.07105 2603.30042 2603.23227 2603.15757 2603.11400 2603.07165 2603.02881 2602.21450 2602.13865 2602.09638 2602.01662 2601.17251 2601.05491 2512.21235 2512.13080 2512.05240 2512.02013 2511.21083 2511.17366 2511.14427 2511.10087 2511.03078 2510.22113 2510.14851 2510.08558 2510.01519 2509.22023 2509.17450 2509.11880 2509.04063 2508.19152 2508.10259 2508.00697 2507.11211 2507.04661 2506.19408 2506.13428 2506.05985 2505.22404 2505.16167 2505.10359 2505.06092 2504.18471 2504.10647 2503.24361 1709.02833" hidden></section>
 
-<p class="page-summary">共 4512 篇 · 第 13 / 91 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 13 / 91 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -38,6 +38,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-16**|**ReuseMem: One Memory, Multiple Goals in Robot Manipulation**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.21115)</small>|[2611.21115](https://arxiv.org/abs/2611.21115)|null|
+|**2026-11-16**|**Multi-CONDOR: Learning Multistable Motion Primitives from Demonstration**|Unconfirmed|[2611.21059](https://arxiv.org/abs/2611.21059)|null|
+|**2026-11-16**|**FAVR: Flow-Aware Visual Residual Alignment for Vision-Language-Action Policies**|Beihang University<br>Communication University of China <small>[Source](https://arxiv.org/abs/2611.20971)</small>|[2611.20971](https://arxiv.org/abs/2611.20971)|null|
+|**2026-11-16**|**TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence**|University of Bristol<br>OpenDIM Lab <small>[Source](https://arxiv.org/html/2611.20939)</small>|[2611.20939](https://arxiv.org/abs/2611.20939)|null|
+|**2026-11-16**|**TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations**|ShanghaiTech University<br>Beijing Institute for General Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.20718)</small>|[2611.20718](https://arxiv.org/abs/2611.20718)|null|
+|**2026-11-16**|**Lift, See, Act: Hierarchical Robot Policy Pretraining with 3D Foundation Models**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2611.20481)</small>|[2611.20481](https://arxiv.org/abs/2611.20481)|null|
+|**2026-11-16**|**Stochastic Self-Distillation for Flow-Based Vision-Language-Action Models**|Imperial College London <small>[Source](https://arxiv.org/html/2611.20460)</small>|[2611.20460](https://arxiv.org/abs/2611.20460)|null|
+|**2026-11-15**|**DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics**|Unconfirmed|[2611.20196](https://arxiv.org/abs/2611.20196)|null|
+|**2026-11-15**|**RoboKit: Accelerating Parallel Differentiable Optimization for Robot Learning**|Unconfirmed|[2611.20185](https://arxiv.org/abs/2611.20185)|**[link](https://openrobokit.com/robokit)**|
+|**2026-11-15**|**Cleanly-DINO: Efficiently Learning Visual Task Spaces for Robotics**|University of Freiburg <small>[Source](https://arxiv.org/html/2611.20137)</small>|[2611.20137](https://arxiv.org/abs/2611.20137)|null|
+|**2026-11-15**|**EgoSwarm: Learning Decentralized Robot Swarm Intelligence from Human Swarm Demonstrations**|University of Science and Technology <small>[Source](https://arxiv.org/html/2611.20100)</small>|[2611.20100](https://arxiv.org/abs/2611.20100)|**[link](https://xitong-c.github.io/EgoSwarm_Page/)**|
+|**2026-11-15**|**DiffWAM: Learning World Action Model from Consecutive Visual Difference**|College of Information Science and Electronic Engineering<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.19904)</small>|[2611.19904](https://arxiv.org/abs/2611.19904)|null|
+|**2026-11-15**|**Conditional Optimal Transport and Triangular Maps for Imitation Learning**|Unconfirmed|[2611.19815](http://arxiv.org/abs/2611.19815)|null|
 |**2026-11-15**|**Behavioral Denoising: A New Perspective on Nonlinear Behavioral Control Inspired by Closed-Form Diffusion Policies**|Massachusetts Institute of Technology <small>[Source](https://arxiv.org/html/2611.19712)</small>|[2611.19712](http://arxiv.org/abs/2611.19712)|**[link](https://github.com/RoboticExplorationLab/behavioral-denoising)**|
 |**2026-11-15**|**Physics-Grounded STL Monitoring from Image Observations**|Unconfirmed|[2611.19688](https://arxiv.org/abs/2611.19688)|null|
 |**2026-11-14**|**PSK: A Matrix-Free Single-Loop Method for K-Level Physics-Based Control**|Meta Reality Labs <small>[Source](https://arxiv.org/html/2611.19660)</small>|[2611.19660](https://arxiv.org/abs/2611.19660)|null|
@@ -75,23 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**LaST0.5: A Generalist World Action Model with Interaction-Centric Latent Reasoning**|Unconfirmed|[2611.14048](http://arxiv.org/abs/2611.14048)|null|
 |**2026-11-10**|**Camera equalisation of an 11.5x drop in environmental illuminance: four imitation-learning policies on an SO-101 arm**|Unconfirmed|[2611.13810](http://arxiv.org/abs/2611.13810)|**[link](https://huggingface.co/datasets/fysical/so101-lighting-autoexposure)**|
 |**2026-11-10**|**Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos**|Unconfirmed|[2611.13685](http://arxiv.org/abs/2611.13685)|**[link](https://llong-cs.github.io/EgoGuidance)**|
-|**2026-11-10**|**From Egocentric Human Video to Robot Manipulation in the Era of Embodied Intelligence**|The Hong Kong Polytechnic University<br>NVIDIA <small>[Source](https://arxiv.org/html/2611.13610)</small>|[2611.13610](http://arxiv.org/abs/2611.13610)|**[link](https://mikewu597.github.io/Ego2Robot_Learning/)**|
-|**2026-11-10**|**DeRep: Learning Depth Representations for End-to-End Navigation in Cluttered Environments**|Carnegie Mellon University<br>PA <small>[Source](https://arxiv.org/html/2611.13499)</small>|[2611.13499](http://arxiv.org/abs/2611.13499)|null|
-|**2026-11-09**|**Network-Co-Designed Dynamic Sparsification for Dependable Distributed Robot Learning over 3GPP Networks**|Unconfirmed|[2611.13282](http://arxiv.org/abs/2611.13282)|null|
-|**2026-11-09**|**Making Strides in Symbolic Imitation Learning: Offline Demonstrations, Online Tuning**|Dalhousie University<br>NS <small>[Source](https://arxiv.org/html/2611.13182)</small>|[2611.13182](http://arxiv.org/abs/2611.13182)|null|
-|**2026-11-09**|**Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks**|Chongqing University<br>The University of Sheffield <small>[Source](https://arxiv.org/html/2611.13039)</small>|[2611.13039](http://arxiv.org/abs/2611.13039)|null|
-|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Unconfirmed|[2611.12885](http://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)**|
-|**2026-11-09**|**Benchmarking Real-World Robotic Manipulation through Stochastic Challenges**|University of Bonn<br>Lamarr Institute <small>[Source](https://arxiv.org/html/2611.12804)</small>|[2611.12804](http://arxiv.org/abs/2611.12804)|null|
-|**2026-11-09**|**$Σ$ -LeWM: Learning World Models via S-Information for Robot Control**|Unconfirmed|[2611.12732](http://arxiv.org/abs/2611.12732)|null|
-|**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|Charles University <small>[Source](https://arxiv.org/html/2611.12676)</small>|[2611.12676](http://arxiv.org/abs/2611.12676)|null|
-|**2026-11-09**|**PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation**|ShanghaiTech University<br>Beijing Institute for General Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.12383)</small>|[2611.12383](http://arxiv.org/abs/2611.12383)|null|
-|**2026-11-09**|**Safety-Constrained Intelligent Control of a 2-DOF Robotic Manipulator Using Control Barrier Functions**|Unconfirmed|[2611.12378](http://arxiv.org/abs/2611.12378)|null|
-|**2026-11-09**|**UniOMA: Unified Optimal-Transport Multi-Modal Structural Alignment for Robot Perception**|Vrije Universiteit Amsterdam <small>[Source](https://arxiv.org/html/2611.12351)</small>|[2611.12351](http://arxiv.org/abs/2611.12351)|null|
-|**2026-11-09**|**RAIL: Representation-Aligned Imitation Learning for Student-Compatible Teacher Policies**|Örebro University <small>[Source](https://arxiv.org/html/2611.12251)</small>|[2611.12251](http://arxiv.org/abs/2611.12251)|null|
 
 </div>
 
-<p class="page-summary">共 4512 篇 · 第 13 / 91 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 13 / 91 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

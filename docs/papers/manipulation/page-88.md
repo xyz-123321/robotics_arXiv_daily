@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.32280 2612.26675 2612.20742 2612.14423 2612.09814 2612.05151 2612.01180 2611.38725 2611.34117 2611.30597 2611.26105 2611.19815 2611.12251 2611.05080 2610.40356 2610.33866 2610.28259 2610.17977 2610.12073 2610.06643 2609.39178 2609.33982 2609.26868 2609.21761 2609.17115 2609.10905 2609.03199 2608.24714 2608.17347 2608.09771 2608.02497 2607.24481 2607.15483 2607.08948 2607.02845 2606.29517 2606.24078 2606.19451 2606.14561 2606.10568 2606.05660 2605.11817 2605.03065 2604.22551 2604.13731 2604.05226 2603.28422 2603.22126 2603.14811 2603.10126 2603.05670 2603.01302 2602.19400 2602.12674 2602.07326 2601.22356 2601.13979 2601.03200 2512.19269 2512.09851 2512.04463 2512.01383 2511.20394 2511.16406 2511.13260 2511.09558 2511.00555 2510.20406 2510.13237 2510.06127 2509.25822 2509.19853 2509.16053 2509.10952 2509.01819 2508.17452 2508.08706 2507.21796 2507.09540 2507.01857 2506.18088 2506.10966 2506.04120 2505.20829 2505.14820 2505.09603 2505.03725 2504.17006 2504.06961 2211.09006 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.33465 2612.28200 2612.21728 2612.16040 2612.10473 2612.06124 2612.02229 2611.39803 2611.35306 2611.31535 2611.26969 2611.21309 2611.13685 2611.06196 2610.41702 2610.36624 2610.29677 2610.22337 2610.12914 2610.08110 2610.00575 2609.34674 2609.28818 2609.23486 2609.18497 2609.12245 2609.05401 2608.26009 2608.18948 2608.12122 2608.04404 2607.26424 2607.17257 2607.10706 2607.04265 2606.30923 2606.25754 2606.20562 2606.16370 2606.11901 2606.06660 2605.13230 2605.06481 2604.24681 2604.15938 2604.07105 2603.30042 2603.23227 2603.15757 2603.11400 2603.07165 2603.02881 2602.21450 2602.13865 2602.09638 2602.01662 2601.17251 2601.05491 2512.21235 2512.13080 2512.05240 2512.02013 2511.21083 2511.17366 2511.14427 2511.10087 2511.03078 2510.22113 2510.14851 2510.08558 2510.01519 2509.22023 2509.17450 2509.11880 2509.04063 2508.19152 2508.10259 2508.00697 2507.11211 2507.04661 2506.19408 2506.13428 2506.05985 2505.22404 2505.16167 2505.10359 2505.06092 2504.18471 2504.10647 2503.24361 1709.02833" hidden></section>
 
-<p class="page-summary">共 4512 篇 · 第 88 / 91 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 88 / 91 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>
@@ -37,6 +37,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-09**|**TREND: Tri-teaching for Robust Preference-based Reinforcement Learning with Demonstrations**|Unconfirmed|[2505.06079](http://arxiv.org/abs/2505.06079)|null|
+|**2025-05-09**|**3D CAVLA: Leveraging Depth and 3D Context to Generalize Vision Language Action Models for Unseen Tasks**|Unconfirmed|[2505.05800](http://arxiv.org/abs/2505.05800)|null|
+|**2025-05-09**|**Demystifying Diffusion Policies: Action Memorization and Simple Lookup Table Alternatives**|Unconfirmed|[2505.05787](http://arxiv.org/abs/2505.05787)|null|
+|**2025-05-09**|**FlowHFT: Flow Policy Induced Optimal High-Frequency Trading under Diverse Market Conditions**|Unconfirmed|[2505.05784](http://arxiv.org/abs/2505.05784)|null|
+|**2025-05-08**|**CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations**|Unconfirmed|[2505.04999](http://arxiv.org/abs/2505.04999)|null|
+|**2025-05-08**|**CubeDAgger: Improved Robustness of Interactive Imitation Learning without Violation of Dynamic Stability**|Unconfirmed|[2505.04897](http://arxiv.org/abs/2505.04897)|null|
+|**2025-05-08**|**D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation**|Unconfirmed|[2505.04860](http://arxiv.org/abs/2505.04860)|null|
+|**2025-05-07**|**Steerable Scene Generation with Post Training and Inference-Time Search**|Unconfirmed|[2505.04831](http://arxiv.org/abs/2505.04831)|**[link](https://steerable-scene-generation.github.io/)**|
+|**2025-05-07**|**Primal-dual algorithm for contextual stochastic combinatorial optimization**|Unconfirmed|[2505.04757](http://arxiv.org/abs/2505.04757)|null|
+|**2025-05-07**|**Merging and Disentangling Views in Visual Reinforcement Learning for Robotic Manipulation**|Unconfirmed|[2505.04619](http://arxiv.org/abs/2505.04619)|**[link](https://aalmuzairee.github.io/mad)**|
+|**2025-05-06**|**OpenHelix: A Short Survey, Empirical Analysis, and Open-Source Dual-System VLA Model for Robotic Manipulation**|Unconfirmed|[2505.03912](http://arxiv.org/abs/2505.03912)|null|
+|**2025-05-06**|**AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control**|Unconfirmed|[2505.03738](http://arxiv.org/abs/2505.03738)|**[link](https://amo-humanoid.github.io)**|
+|**2025-05-06**|**Meta-Optimization and Program Search using Language Models for Task and Motion Planning**|Unconfirmed|[2505.03725](http://arxiv.org/abs/2505.03725)|null|
 |**2025-05-06**|**Ergodic Generative Flows**|Unconfirmed|[2505.03561](http://arxiv.org/abs/2505.03561)|null|
 |**2025-05-06**|**RIFT: Closed-Loop RL Fine-Tuning for Realistic and Controllable Traffic Simulation**|Unconfirmed|[2505.03344](http://arxiv.org/abs/2505.03344)|null|
 |**2025-05-06**|**The Unreasonable Effectiveness of Discrete-Time Gaussian Process Mixtures for Robot Policy Learning**|Unconfirmed|[2505.03296](http://arxiv.org/abs/2505.03296)|null|
@@ -74,23 +87,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-04-25**|**Generalization Capability for Imitation Learning**|Unconfirmed|[2504.18538](http://arxiv.org/abs/2504.18538)|null|
 |**2025-04-25**|**Instrumentation for Better Demonstrations: A Case Study**|Unconfirmed|[2504.18481](http://arxiv.org/abs/2504.18481)|null|
 |**2025-04-25**|**Action Flow Matching for Continual Robot Learning**|Unconfirmed|[2504.18471](http://arxiv.org/abs/2504.18471)|**[link](https://github.com/AlejandroMllo/action_flow_matching)**|
-|**2025-04-25**|**Design and Evaluation of a UGV-Based Robotic Platform for Precision Soil Moisture Remote Sensing**|Unconfirmed|[2504.18284](http://arxiv.org/abs/2504.18284)|null|
-|**2025-04-28**|**Implementation Analysis of Collaborative Robot Digital Twins in Physics Engines**|Unconfirmed|[2504.18200](http://arxiv.org/abs/2504.18200)|null|
-|**2025-04-25**|**Offline Learning of Controllable Diverse Behaviors**|Unconfirmed|[2504.18160](http://arxiv.org/abs/2504.18160)|null|
-|**2025-04-24**|**CIVIL: Causal and Intuitive Visual Imitation Learning**|Unconfirmed|[2504.17959](http://arxiv.org/abs/2504.17959)|null|
-|**2025-04-24**|**Collaborating Action by Action: A Multi-agent LLM Framework for Embodied Reasoning**|Unconfirmed|[2504.17950](http://arxiv.org/abs/2504.17950)|null|
-|**2025-04-24**|**Learning Attentive Neural Processes for Planning with Pushing Actions**|Unconfirmed|[2504.17924](http://arxiv.org/abs/2504.17924)|null|
-|**2025-04-24**|**CaRL: Learning Scalable Planning Policies with Simple Rewards**|Unconfirmed|[2504.17838](http://arxiv.org/abs/2504.17838)|null|
-|**2025-04-23**|**Learning Underwater Active Perception in Simulation**|Unconfirmed|[2504.17817](http://arxiv.org/abs/2504.17817)|null|
-|**2025-04-24**|**Gripper Keypose and Object Pointflow as Interfaces for Bimanual Robotic Manipulation**|Unconfirmed|[2504.17784](http://arxiv.org/abs/2504.17784)|null|
-|**2025-04-24**|**Integrating Learning-Based Manipulation and Physics-Based Locomotion for Whole-Body Badminton Robot Control**|Unconfirmed|[2504.17771](http://arxiv.org/abs/2504.17771)|**[link](https://dreamstarring.github.io/HAMLET/)**|
-|**2025-04-24**|**Robotic Grinding Skills Learning Based on Geodesic Length Dynamic Motion Primitives**|Unconfirmed|[2504.17216](http://arxiv.org/abs/2504.17216)|null|
-|**2025-04-23**|**Geometric Formulation of Unified Force-Impedance Control on SE(3) for Robotic Manipulators**|Unconfirmed|[2504.17080](http://arxiv.org/abs/2504.17080)|**[link](https://github.com/Joohwan-Seo/GUFIC_mujoco)**|
-|**2025-04-23**|**A Systematic Approach to Design Real-World Human-in-the-Loop Deep Reinforcement Learning: Salient Features, Challenges and Trade-offs**|Unconfirmed|[2504.17006](http://arxiv.org/abs/2504.17006)|null|
 
 </div>
 
-<p class="page-summary">共 4512 篇 · 第 88 / 91 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 88 / 91 页 · 显示 4351–4400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-87.html" rel="prev">上一页</a>

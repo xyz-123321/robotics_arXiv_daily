@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.29497 2612.18229 2612.10561 2612.01743 2611.36812 2611.24279 2611.06908 2610.19393 2609.31840 2608.29769 2607.11638 2606.10340 2604.21351 2603.13228 2602.05855 2512.12437 2511.04131 2509.24530 2508.11129 2506.12314 2505.04769 1809.11051 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.30529 2612.19352 2612.11989 2612.03153 2611.38538 2611.26420 2611.09266 2610.25288 2609.36602 2609.07544 2607.15579 2606.15918 2605.01427 2603.16180 2602.10943 2512.23650 2511.09241 2510.02129 2508.12586 2506.16012 2505.08216 2211.13503 1411.3525" hidden></section>
 
-<p class="page-summary">共 1105 篇 · 第 8 / 23 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 8 / 23 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>
@@ -38,6 +38,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Technical University of Darmstadt<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.08857)</small>|[2611.08857](http://arxiv.org/abs/2611.08857)|null|
+|**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](http://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
+|**2026-11-05**|**Social Humanoid: Socially Responsive Human-Humanoid Interaction**|UC Berkeley<br>Meta <small>[Source](https://arxiv.org/html/2611.08407)</small>|[2611.08407](http://arxiv.org/abs/2611.08407)|**[link](https://von31.github.io/social-humanoid/)**|
+|**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
+|**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2611.07712)</small>|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
+|**2026-11-05**|**Whole-Body Elasto-Geometrical Calibration of Wheeled Humanoid Robots Using a Shared-Waist Dual-Chain Model**|Unconfirmed|[2611.07560](http://arxiv.org/abs/2611.07560)|null|
+|**2026-11-05**|**CRISP: Constraint-Resolved Interactions between Subsystems for Predictive Whole-Body Cooperation**|University of Texas at El Paso <small>[Source](https://arxiv.org/html/2611.07268)</small>|[2611.07268](http://arxiv.org/abs/2611.07268)|null|
+|**2026-11-04**|**Perceptive Humanoid Motion from Simulation**|Apple <small>[Source](https://arxiv.org/html/2611.06908)</small>|[2611.06908](http://arxiv.org/abs/2611.06908)|**[link](https://apple-aiml-research.github.io/ml-halo/)**|
 |**2026-11-04**|**Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors**|University of Science and Technology of China<br>BIGAI <small>[Source](https://arxiv.org/html/2611.06564)</small>|[2611.06564](http://arxiv.org/abs/2611.06564)|null|
 |**2026-11-04**|**H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control**|Hubei University<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.06523)</small>|[2611.06523](http://arxiv.org/abs/2611.06523)|null|
 |**2026-11-04**|**Robots in the City: Persona-Based Perceptions of Urban Robots**|Unconfirmed|[2611.05954](http://arxiv.org/abs/2611.05954)|null|
@@ -80,18 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Robotics Engineering Department<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2610.25701)</small>|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
 |**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.25628)</small>|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
 |**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|ETH Zürich <small>[Source](https://arxiv.org/html/2610.25288)</small>|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
-|**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|College of Computing<br>United Arab Emirates University <small>[Source](https://arxiv.org/html/2610.24559)</small>|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
-|**2026-10-16**|**Beyond Human-Derived Motion: Exploring Robot-Specific Execution for Construction Humanoids**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.24312)</small>|[2610.24312](http://arxiv.org/abs/2610.24312)|null|
-|**2026-10-19**|**CoEvolve: Self-Evolving Code Policies from Skills to Strategies for Humanoid Robots**|Peking University<br>Renmin University of China <small>[Source](https://arxiv.org/html/2610.23288)</small>|[2610.23288](http://arxiv.org/abs/2610.23288)|null|
-|**2026-10-15**|**Inertially Significant Humanoid Teleoperation via Whole Body Model Predictive Control and Online Parameter Estimation**|Robotics Lab<br>Florida Institute for Human &amp; Machine Cognition <small>[Source](https://arxiv.org/html/2610.22176)</small>|[2610.22176](http://arxiv.org/abs/2610.22176)|null|
-|**2026-10-15**|**Compliant GMT: Making General Motion Tracking Compliant via Residual Reference Adaptation**|Unconfirmed|[2610.22119](http://arxiv.org/abs/2610.22119)|**[link](https://venki1899.github.io/c-gmt/)**|
-|**2026-10-15**|**TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion**|Zhejiang University<br>Westlake University <small>[Source](https://arxiv.org/html/2610.21515)</small>|[2610.21515](http://arxiv.org/abs/2610.21515)|**[link](https://github.com/Multimodal-Perception-Action/TRACE)**|
-|**2026-10-14**|**Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE**|Columbia University <small>[Source](https://arxiv.org/html/2610.19635)</small>|[2610.19635](http://arxiv.org/abs/2610.19635)|null|
-|**2026-10-14**|**Beyond Kinematic Tracking: Preserving Expressive Characteristics in Humanoid Whole-Body Control**|Unconfirmed|[2610.19393](http://arxiv.org/abs/2610.19393)|null|
 
 </div>
 
-<p class="page-summary">共 1105 篇 · 第 8 / 23 页 · 显示 351–400 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1113 篇 · 第 8 / 23 页 · 显示 351–400 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-7.html" rel="prev">上一页</a>

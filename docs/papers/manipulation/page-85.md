@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.32280 2612.26675 2612.20742 2612.14423 2612.09814 2612.05151 2612.01180 2611.38725 2611.34117 2611.30597 2611.26105 2611.19815 2611.12251 2611.05080 2610.40356 2610.33866 2610.28259 2610.17977 2610.12073 2610.06643 2609.39178 2609.33982 2609.26868 2609.21761 2609.17115 2609.10905 2609.03199 2608.24714 2608.17347 2608.09771 2608.02497 2607.24481 2607.15483 2607.08948 2607.02845 2606.29517 2606.24078 2606.19451 2606.14561 2606.10568 2606.05660 2605.11817 2605.03065 2604.22551 2604.13731 2604.05226 2603.28422 2603.22126 2603.14811 2603.10126 2603.05670 2603.01302 2602.19400 2602.12674 2602.07326 2601.22356 2601.13979 2601.03200 2512.19269 2512.09851 2512.04463 2512.01383 2511.20394 2511.16406 2511.13260 2511.09558 2511.00555 2510.20406 2510.13237 2510.06127 2509.25822 2509.19853 2509.16053 2509.10952 2509.01819 2508.17452 2508.08706 2507.21796 2507.09540 2507.01857 2506.18088 2506.10966 2506.04120 2505.20829 2505.14820 2505.09603 2505.03725 2504.17006 2504.06961 2211.09006 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.33465 2612.28200 2612.21728 2612.16040 2612.10473 2612.06124 2612.02229 2611.39803 2611.35306 2611.31535 2611.26969 2611.21309 2611.13685 2611.06196 2610.41702 2610.36624 2610.29677 2610.22337 2610.12914 2610.08110 2610.00575 2609.34674 2609.28818 2609.23486 2609.18497 2609.12245 2609.05401 2608.26009 2608.18948 2608.12122 2608.04404 2607.26424 2607.17257 2607.10706 2607.04265 2606.30923 2606.25754 2606.20562 2606.16370 2606.11901 2606.06660 2605.13230 2605.06481 2604.24681 2604.15938 2604.07105 2603.30042 2603.23227 2603.15757 2603.11400 2603.07165 2603.02881 2602.21450 2602.13865 2602.09638 2602.01662 2601.17251 2601.05491 2512.21235 2512.13080 2512.05240 2512.02013 2511.21083 2511.17366 2511.14427 2511.10087 2511.03078 2510.22113 2510.14851 2510.08558 2510.01519 2509.22023 2509.17450 2509.11880 2509.04063 2508.19152 2508.10259 2508.00697 2507.11211 2507.04661 2506.19408 2506.13428 2506.05985 2505.22404 2505.16167 2505.10359 2505.06092 2504.18471 2504.10647 2503.24361 1709.02833" hidden></section>
 
-<p class="page-summary">共 4512 篇 · 第 85 / 91 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 85 / 91 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -38,6 +38,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-28**|**State and Input Constrained Adaptive Tracking Control of Uncertain Euler-Lagrange Systems with Robustness and Feasibility Analysis**|Unconfirmed|[2505.22352](http://arxiv.org/abs/2505.22352)|null|
+|**2025-05-28**|**ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation**|Unconfirmed|[2505.22159](http://arxiv.org/abs/2505.22159)|null|
+|**2025-05-28**|**Learning Compositional Behaviors from Demonstration and Language**|Unconfirmed|[2505.21981](http://arxiv.org/abs/2505.21981)|**[link](https://blade-bot.github.io/)**|
+|**2025-05-29**|**ChatVLA-2: Vision-Language-Action Model with Open-World Embodied Reasoning from Pretrained Knowledge**|Unconfirmed|[2505.21906](http://arxiv.org/abs/2505.21906)|**[link](https://chatvla-2.github.io/)**|
+|**2025-05-28**|**Streaming Flow Policy: Simplifying diffusion $/$ flow-matching policies by treating action trajectories as flow trajectories**|Unconfirmed|[2505.21851](http://arxiv.org/abs/2505.21851)|null|
+|**2025-05-27**|**PartInstruct: Part-level Instruction Following for Fine-grained Robot Manipulation**|Unconfirmed|[2505.21652](http://arxiv.org/abs/2505.21652)|null|
+|**2025-05-30**|**Right Side Up? Disentangling Orientation Understanding in MLLMs with Fine-grained Multi-axis Perception Tasks**|Unconfirmed|[2505.21649](http://arxiv.org/abs/2505.21649)|null|
+|**2025-05-27**|**CLAMP: Crowdsourcing a LArge-scale in-the-wild haptic dataset with an open-source device for Multimodal robot Perception**|Unconfirmed|[2505.21495](http://arxiv.org/abs/2505.21495)|null|
+|**2025-05-27**|**EquAct: An SE(3)-Equivariant Multi-Task Transformer for Open-Loop Robotic Manipulation**|Unconfirmed|[2505.21351](http://arxiv.org/abs/2505.21351)|null|
+|**2025-05-27**|**EgoWalk: A Multimodal Dataset for Robot Navigation in the Wild**|Unconfirmed|[2505.21282](http://arxiv.org/abs/2505.21282)|null|
+|**2025-05-27**|**Learning What to Do and What Not To Do: Offline Imitation from Expert and Undesirable Demonstrations**|Unconfirmed|[2505.21182](http://arxiv.org/abs/2505.21182)|null|
+|**2025-05-27**|**Object-Centric Action-Enhanced Representations for Robot Visuo-Motor Policy Learning**|Unconfirmed|[2505.20962](http://arxiv.org/abs/2505.20962)|null|
+|**2025-05-27**|**Learning Unified Force and Position Control for Legged Loco-Manipulation**|Unconfirmed|[2505.20829](http://arxiv.org/abs/2505.20829)|**[link](https://unified-force.github.io/)**|
 |**2025-05-27**|**Spatial RoboGrasp: Generalized Robotic Grasping Control Policy**|Unconfirmed|[2505.20814](http://arxiv.org/abs/2505.20814)|null|
 |**2025-05-27**|**Learning Generalizable Robot Policy with Human Demonstration Video as a Prompt**|Unconfirmed|[2505.20795](http://arxiv.org/abs/2505.20795)|null|
 |**2025-05-28**|**ControlTac: Force- and Position-Controlled Tactile Data Augmentation with a Single Reference Image**|Unconfirmed|[2505.20498](http://arxiv.org/abs/2505.20498)|null|
@@ -75,23 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-22**|**TacCompress: A Benchmark for Multi-Point Tactile Data Compression in Dexterous Manipulation**|Unconfirmed|[2505.16289](http://arxiv.org/abs/2505.16289)|null|
 |**2025-05-22**|**SEM: Enhancing Spatial Understanding for Robust Robot Manipulation**|Unconfirmed|[2505.16196](http://arxiv.org/abs/2505.16196)|null|
 |**2025-05-22**|**Tactile-based Reinforcement Learning for Adaptive Grasping under Observation Uncertainties**|Unconfirmed|[2505.16167](http://arxiv.org/abs/2505.16167)|null|
-|**2025-05-21**|**WaveTouch: Active Tactile Sensing Using Vibro-Feedback for Classification of Variable Stiffness and Infill Density Objects**|Unconfirmed|[2505.16062](http://arxiv.org/abs/2505.16062)|null|
-|**2025-05-25**|**Proactive Hierarchical Control Barrier Function-Based Safety Prioritization in Close Human-Robot Interaction Scenarios**|Unconfirmed|[2505.16055](http://arxiv.org/abs/2505.16055)|null|
-|**2025-05-21**|**UAV-Flow Colosseo: A Real-World Benchmark for Flying-on-a-Word UAV Imitation Learning**|Unconfirmed|[2505.15725](http://arxiv.org/abs/2505.15725)|null|
-|**2025-05-21**|**Exploring the Limits of Vision-Language-Action Manipulations in Cross-task Generalization**|Unconfirmed|[2505.15660](http://arxiv.org/abs/2505.15660)|**[link](https://jiaming-zhou.github.io/AGNOSTOS)**|
-|**2025-05-21**|**FLARE: Robot Learning with Implicit World Modeling**|Unconfirmed|[2505.15659](http://arxiv.org/abs/2505.15659)|**[link](https://research.nvidia.com/labs/gear/flare)**|
-|**2025-05-21**|**Robo2VLM: Visual Question Answering from Large-Scale In-the-Wild Robot Manipulation Datasets**|Unconfirmed|[2505.15517](http://arxiv.org/abs/2505.15517)|null|
-|**2025-05-21**|**Guided Policy Optimization under Partial Observability**|Unconfirmed|[2505.15418](http://arxiv.org/abs/2505.15418)|**[link](https://github.com/liyheng/GPO)**|
-|**2025-05-21**|**Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control**|Unconfirmed|[2505.15304](http://arxiv.org/abs/2505.15304)|null|
-|**2025-05-21**|**Learning-based Autonomous Oversteer Control and Collision Avoidance**|Unconfirmed|[2505.15275](http://arxiv.org/abs/2505.15275)|null|
-|**2025-05-21**|**Filtering Learning Histories Enhances In-Context Reinforcement Learning**|Unconfirmed|[2505.15143](http://arxiv.org/abs/2505.15143)|null|
-|**2025-05-21**|**Object-Focus Actor for Data-efficient Robot Generalization Dexterous Manipulation**|Unconfirmed|[2505.15098](http://arxiv.org/abs/2505.15098)|null|
-|**2025-05-20**|**RoboCulture: A Robotics Platform for Automated Biological Experimentation**|Unconfirmed|[2505.14941](http://arxiv.org/abs/2505.14941)|null|
-|**2025-05-20**|**Imitation Learning via Focused Satisficing**|Unconfirmed|[2505.14820](http://arxiv.org/abs/2505.14820)|null|
 
 </div>
 
-<p class="page-summary">共 4512 篇 · 第 85 / 91 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4525 篇 · 第 85 / 91 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

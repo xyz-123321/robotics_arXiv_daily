@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-23 19:47（北京时间）。
+最近成功抓取：2026-12-24 13:57（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.30898 2507.12440 2503.01789" hidden></section>
+<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.32353 2602.10015 2503.01789" hidden></section>
 
-<p class="page-summary">共 105 篇 · 第 3 / 3 页 · 显示 101–105 篇 · 每页 50 篇</p>
+<p class="page-summary">共 108 篇 · 第 3 / 3 页 · 显示 101–108 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -31,6 +31,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-09**|**OSMO: Open-Source Tactile Glove for Human-to-Robot Skill Transfer**|Unconfirmed|[2512.08920](https://arxiv.org/abs/2512.08920)|**[link](https://jessicayin.github.io/osmo_tactile_glove/)**|
+|**2025-11-07**|**Let Me Show You: Learning by Retrieving from Egocentric Video for Robotic Manipulation**|Unconfirmed|[2511.05199](http://arxiv.org/abs/2511.05199)|null|
+|**2025-07-18**|**EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos**|Unconfirmed|[2507.12440](http://arxiv.org/abs/2507.12440)|**[link](https://rchalyang.github.io/EgoVLA)**|
 |**2025-06-11**|**Analyzing Key Objectives in Human-to-Robot Retargeting for Dexterous Manipulation**|Unconfirmed|[2506.09384](http://arxiv.org/abs/2506.09384)|null|
 |**2025-06-02**|**FreeTacMan: Robot-free Visuo-Tactile Data Collection System for Contact-rich Manipulation**|Unconfirmed|[2506.01941](http://arxiv.org/abs/2506.01941)|null|
 |**2025-05-16**|**EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video**|Unconfirmed|[2505.11709](http://arxiv.org/abs/2505.11709)|**[link](https://github.com/apple/ml-egodex)**|
@@ -39,7 +42,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 105 篇 · 第 3 / 3 页 · 显示 101–105 篇 · 每页 50 篇</p>
+<p class="page-summary">共 108 篇 · 第 3 / 3 页 · 显示 101–108 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
