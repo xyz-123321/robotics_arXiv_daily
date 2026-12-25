@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.22294 2612.09076 2611.38170 2611.20196 2610.33852 2610.13119 2609.30023 2608.22403 2607.02796 2606.09615 2604.15013 2603.04363 2601.01651 2511.02504 2508.14441 2505.13350 2503.01543 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.23888 2612.10228 2611.39594 2611.24138 2610.37799 2610.17572 2609.33973 2609.01938 2607.07287 2606.12604 2604.23609 2603.08988 2601.15039 2511.07418 2509.07445 2505.20795 2503.06669 1603.06348" hidden></section>
 
-<p class="page-summary">共 867 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -35,6 +35,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-15**|**CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement**|Southeast University<br>King&#x27;s College London <small>[Source](https://arxiv.org/html/2612.23841)</small>|[2612.23841](https://arxiv.org/abs/2612.23841)|null|
+|**2026-12-15**|**EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry**|Zhejiang University<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.23722)</small>|[2612.23722](https://arxiv.org/abs/2612.23722)|**[link](https://envdex.github.io)**|
+|**2026-12-14**|**SlicerCR: Open-Source Continuum Robot Visualization and Control Architecture in 3D Slicer**|Unconfirmed|[2612.23281](https://arxiv.org/abs/2612.23281)|**[link](https://github.com/BM2Lab/SlicerCR)**|
+|**2026-12-14**|**Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos**|Shanghai Jiao Tong University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23185)</small>|[2612.23185](https://arxiv.org/abs/2612.23185)|null|
+|**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Carnegie Mellon University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.22931)</small>|[2612.22931](https://arxiv.org/abs/2612.22931)|null|
+|**2026-12-14**|**SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning**|Institute of Automation, Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.22349)</small>|[2612.22349](https://arxiv.org/abs/2612.22349)|null|
+|**2026-12-14**|**More Tasks, Less Signal: Generalizing Interaction Feedback for Success Tracking in Adaptive Curricula**|Unconfirmed|[2612.22333](https://arxiv.org/abs/2612.22333)|**[link](https://github.com/chao142857/GIST)**|
+|**2026-12-14**|**CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation**|BrainCo <small>[Source](https://arxiv.org/html/2612.22294)</small>|[2612.22294](https://arxiv.org/abs/2612.22294)|null|
 |**2026-12-14**|**SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection**|Centre for Artificial Intelligence (CAI)<br>ZHAW <small>[Source](https://arxiv.org/html/2612.21978)</small>|[2612.21978](https://arxiv.org/abs/2612.21978)|null|
 |**2026-12-14**|**VTL-GraphNet: A Graph-based Visual-Tactile-Language Fusion Framework with Derived High-level Semantic Priors**|Unconfirmed|[2612.21599](https://arxiv.org/abs/2612.21599)|null|
 |**2026-12-14**|**DexMem: Powering Dexterity with Visual and Tactile Memory**|Unconfirmed|[2612.21537](https://arxiv.org/abs/2612.21537)|null|
@@ -77,18 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**DexRUA-Zero: Spanning Dexterous Manipulation via Agent-Explored Skill Bases for Zero-Shot Generalization**|National University of Singapore<br>RoboScience <small>[Source](https://arxiv.org/html/2612.10606)</small>|[2612.10606](https://arxiv.org/abs/2612.10606)|null|
 |**2026-12-07**|**Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove**|Unconfirmed|[2612.10550](https://arxiv.org/abs/2612.10550)|**[link](https://research.nvidia.com/labs/gear/dex-dagger/)**|
 |**2026-12-07**|**Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation**|Southeast University <small>[Source](https://arxiv.org/html/2612.10228)</small>|[2612.10228](https://arxiv.org/abs/2612.10228)|null|
-|**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.10186)</small>|[2612.10186](https://arxiv.org/abs/2612.10186)|null|
-|**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|FieldAI<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.10181)</small>|[2612.10181](https://arxiv.org/abs/2612.10181)|null|
-|**2026-12-07**|**DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove**|Unconfirmed|[2612.10136](https://arxiv.org/abs/2612.10136)|**[link](https://jaylee00.github.io/Dex-FIT/)**|
-|**2026-12-06**|**DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data**|\[0.2em\] Tsinghua University <small>[Source](https://arxiv.org/html/2612.09718)</small>|[2612.09718](https://arxiv.org/abs/2612.09718)|**[link](https://zhaorw02.github.io/DexWAM)**|
-|**2026-12-06**|**SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control**|Sichuan University <small>[Source](https://arxiv.org/html/2612.09664)</small>|[2612.09664](https://arxiv.org/abs/2612.09664)|**[link](https://chongyang-99.github.io/SparseToBody/)**|
-|**2026-12-06**|**TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models**|Unconfirmed|[2612.09653](https://arxiv.org/abs/2612.09653)|null|
-|**2026-12-06**|**Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model**|Unconfirmed|[2612.09437](https://arxiv.org/abs/2612.09437)|null|
-|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Unconfirmed|[2612.09076](https://arxiv.org/abs/2612.09076)|null|
 
 </div>
 
-<p class="page-summary">共 867 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

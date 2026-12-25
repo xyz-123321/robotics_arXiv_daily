@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.22294 2612.09076 2611.38170 2611.20196 2610.33852 2610.13119 2609.30023 2608.22403 2607.02796 2606.09615 2604.15013 2603.04363 2601.01651 2511.02504 2508.14441 2505.13350 2503.01543 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.23888 2612.10228 2611.39594 2611.24138 2610.37799 2610.17572 2609.33973 2609.01938 2607.07287 2606.12604 2604.23609 2603.08988 2601.15039 2511.07418 2509.07445 2505.20795 2503.06669 1603.06348" hidden></section>
 
-<p class="page-summary">共 867 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -38,6 +38,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.23961)</small>|[2611.23961](https://arxiv.org/abs/2611.23961)|null|
+|**2026-11-18**|**Finetuning VLAs for Dexterous Manipulation: The Right Checkpoint Is All You Need**|Mila — Quebec AI Institute<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.23676)</small>|[2611.23676](https://arxiv.org/abs/2611.23676)|null|
+|**2026-11-16**|**From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.21908)</small>|[2611.21908](https://arxiv.org/abs/2611.21908)|null|
+|**2026-11-16**|**WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning**|and Peng Yin City University of Hong Kong<br>CyberOrigin <small>[Source](https://arxiv.org/html/2611.21143)</small>|[2611.21143](https://arxiv.org/abs/2611.21143)|null|
+|**2026-11-16**|**MetricHand: Geometry-Aware Flow Matching for 4D Hand Reconstruction in Metric World Space**|National University of Defense Technology<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2611.21060)</small>|[2611.21060](http://arxiv.org/abs/2611.21060)|null|
+|**2026-11-15**|**DexFormer 2.0: Towards a Cross-Embodiment Foundation Policy for Dexterous Grasping**|HKUST(GZ)<br>BrainCo <small>[Source](https://arxiv.org/html/2611.20273)</small>|[2611.20273](https://arxiv.org/abs/2611.20273)|null|
+|**2026-11-15**|**DAPPT: Domain-Aware Policies from Procedural Trajectories for Sim-to-Real Dexterous Tool Use**|Unconfirmed|[2611.20202](https://arxiv.org/abs/2611.20202)|null|
+|**2026-11-15**|**DoF-Query Transformer for Adaptive Fusion of Egocentric Vision and Forearm HD-sEMG in Continuous Hand Kinematics**|Unconfirmed|[2611.20196](https://arxiv.org/abs/2611.20196)|null|
 |**2026-11-15**|**JEPA4R: Embodied JEPA World Models with 4D Point Planning**|Brown University<br>University of Oulu <small>[Source](https://arxiv.org/html/2611.19771)</small>|[2611.19771](https://arxiv.org/abs/2611.19771)|**[link](https://github.com/AIGeeksGroup/JEPA4R)**|
 |**2026-11-13**|**TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation**|Amazon<br>Rice University <small>[Source](https://arxiv.org/html/2611.18976)</small>|[2611.18976](https://arxiv.org/abs/2611.18976)|null|
 |**2026-11-13**|**VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image**|Zhejiang University<br>of Technology <small>[Source](https://arxiv.org/html/2611.17755)</small>|[2611.17755](http://arxiv.org/abs/2611.17755)|null|
@@ -62,7 +70,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-06**|**RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**|HKUST(GZ)<br>BrainCo <small>[Source](https://arxiv.org/html/2611.08939)</small>|[2611.08939](http://arxiv.org/abs/2611.08939)|null|
 |**2026-11-05**|**Latent RL Priors for Data-Efficient Dexterous Manipulation**|University of California, Berkeley<br>Amazon <small>[Source](https://arxiv.org/html/2611.08458)</small>|[2611.08458](http://arxiv.org/abs/2611.08458)|null|
 |**2026-11-05**|**AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction**|Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2611.07712)</small>|[2611.07712](http://arxiv.org/abs/2611.07712)|null|
-|**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|AIST <small>[Source](https://arxiv.org/html/2611.06359)</small>|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
+|**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|National Institute of Advanced Industrial Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2611.06359)</small>|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
 |**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](http://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
 |**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|Unconfirmed|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
 |**2026-11-06**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|PKU<br>BIGAI <small>[Source](https://arxiv.org/html/2611.05119)</small>|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
@@ -80,18 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-28**|**Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand**|UC San Diego<br>Harvey Mudd College <small>[Source](https://arxiv.org/html/2610.39044)</small>|[2610.39044](http://arxiv.org/abs/2610.39044)|null|
 |**2026-10-27**|**Echo: Scaling Visual Reinforcement Learning with Off-policy Experience**|Unconfirmed|[2610.37865](http://arxiv.org/abs/2610.37865)|null|
 |**2026-10-27**|**DexSuite: An All-in-One Framework for Dexterous Manipulation Across Arms, Hands, and Tasks**|McGill University <small>[Source](https://arxiv.org/html/2610.37799)</small>|[2610.37799](http://arxiv.org/abs/2610.37799)|**[link](https://dexsuiteorg.github.io)**|
-|**2026-11-03**|**Dexterous In-Hand Object Pose Reaching with Learned Safety Filters**|University of California, Berkeley<br>University of California, Davis <small>[Source](https://arxiv.org/html/2610.37652)</small>|[2610.37652](http://arxiv.org/abs/2610.37652)|**[link](https://ian-chuang.github.io/dexsafe/)**|
-|**2026-10-27**|**A fully articulated humanoid dexterous hand with human-level joint structure enabled by linkage-based actuation**|Unconfirmed|[2610.36789](http://arxiv.org/abs/2610.36789)|null|
-|**2026-10-27**|**CARD: Contact-Anchored Retargeting for Dexterous Manipulation**|Carnegie Mellon University<br>Amazon <small>[Source](https://arxiv.org/html/2610.36539)</small>|[2610.36539](http://arxiv.org/abs/2610.36539)|**[link](https://card-retargeting.github.io/)**|
-|**2026-10-26**|**DEX-PHD: A Dexterous Portable Handheld Device for Multimodal Data Collection**|Unconfirmed|[2610.35462](http://arxiv.org/abs/2610.35462)|null|
-|**2026-10-26**|**The Language of Deformation: Semantic Failure Analysis as a Prerequisite for Dexterous Manipulation of Deformable Objects**|Unconfirmed|[2610.35103](http://arxiv.org/abs/2610.35103)|null|
-|**2026-10-25**|**Scaling Dexterous Manipulation via Action Representation Pretraining**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.34453)</small>|[2610.34453](http://arxiv.org/abs/2610.34453)|**[link](https://arpg-project.github.io/)**|
-|**2026-10-25**|**RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions**|Hong Kong Embodied AI Lab<br>CUHK <small>[Source](https://arxiv.org/html/2610.34356)</small>|[2610.34356](http://arxiv.org/abs/2610.34356)|**[link](https://github.com/alibaba-damo-academy/RynnVLA-Latent)**|
-|**2026-10-24**|**AdaDexTrack: Dynamic Modulation for Adaptive and Generalizable Dexterous Manipulation Tracking**|Tsinghua University<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.33852)</small>|[2610.33852](http://arxiv.org/abs/2610.33852)|**[link](https://janebek.github.io/AdaDexTrack/)**|
 
 </div>
 
-<p class="page-summary">共 867 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

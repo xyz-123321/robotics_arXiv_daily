@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.30529 2612.19352 2612.11989 2612.03153 2611.38538 2611.26420 2611.09266 2610.25288 2609.36602 2609.07544 2607.15579 2606.15918 2605.01427 2603.16180 2602.10943 2512.23650 2511.09241 2510.02129 2508.12586 2506.16012 2505.08216 2211.13503 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.32725 2612.21807 2612.12774 2612.05318 2611.40244 2611.27939 2611.15101 2610.29030 2610.03388 2609.16405 2607.21648 2606.20748 2605.14417 2603.23995 2602.15827 2601.07454 2511.18509 2510.08475 2509.05581 2507.06905 2505.19463 2503.12725 1411.3525" hidden></section>
 
-<p class="page-summary">共 1113 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1124 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>
@@ -38,6 +38,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-22**|**Towards Miniature Humanoid Tele-Loco-Manipulation Using Virtual Reality and Reinforcement Learning**|Unconfirmed|[2607.20399](http://arxiv.org/abs/2607.20399)|null|
+|**2026-07-22**|**Closing the Lab-to-Store Gap: A Data-Efficient Post-Training and Experience-Driven Learning VLA Framework for Retail Humanoids**|Unconfirmed|[2607.20345](http://arxiv.org/abs/2607.20345)|null|
+|**2026-07-22**|**ReferTrack: Referring Then Tracking for Embodied Visual Tracking**|Unconfirmed|[2607.20061](http://arxiv.org/abs/2607.20061)|**[link](https://github.com/MedlarTea/referTrack)**|
+|**2026-07-21**|**Motion Primitive Discovery in a Humanoid Robot via Self-Organising Maps for Phase Recognition**|Unconfirmed|[2607.18737](http://arxiv.org/abs/2607.18737)|null|
+|**2026-07-20**|**Optimization of sim-to-real transfer in the humanoid robot NICO**|Unconfirmed|[2607.18210](http://arxiv.org/abs/2607.18210)|null|
+|**2026-07-20**|**Imitation of Arm Gestures by the Semi-Humanoid Robot NICO**|Unconfirmed|[2607.18197](http://arxiv.org/abs/2607.18197)|null|
+|**2026-07-20**|**From Sign Language Generation to Humanoid Execution: Vision-Language Guided Retargeting with Collision Mitigation**|Unconfirmed|[2607.17769](http://arxiv.org/abs/2607.17769)|null|
+|**2026-07-19**|**Articulated Humanoid Head for a Robot Receptionist Capable of Natural Human Interaction**|Unconfirmed|[2607.17042](http://arxiv.org/abs/2607.17042)|null|
+|**2026-07-13**|**Algorithmic Accuracy as a Motivational Driver in Robot-Mediated Learning: A Comparative Study of Cross-Correlation and CNN-Based Sound Detection in an Interactive Quiz Game**|Unconfirmed|[2607.16299](http://arxiv.org/abs/2607.16299)|null|
+|**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|Unconfirmed|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
+|**2026-07-21**|**PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction**|Unconfirmed|[2607.15579](http://arxiv.org/abs/2607.15579)|null|
 |**2026-07-16**|**Scaling Behavior Foundation Model for Humanoid Robots**|Unconfirmed|[2607.15163](http://arxiv.org/abs/2607.15163)|null|
 |**2026-07-16**|**An LLM-Based Automatic Sportscast Solution for Robot Soccer Matches**|Unconfirmed|[2607.14809](http://arxiv.org/abs/2607.14809)|null|
 |**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|Unconfirmed|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
@@ -77,21 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-23**|**TEXEDO : Test Time Scaling for Controller-aware Language-conditioned Humanoid Motion Generation**|Unconfirmed|[2606.22998](http://arxiv.org/abs/2606.22998)|null|
 |**2026-06-22**|**Humanoid-OmniOcc: Stereo-Based Full-View Occupancy Dataset for Embodied AI**|Unconfirmed|[2606.22971](http://arxiv.org/abs/2606.22971)|null|
 |**2026-06-18**|**Toward Machine Risk Perception: Integrating Trust Calibration and Precursor-Based Risk Estimation for Humanoid**|Unconfirmed|[2606.20748](http://arxiv.org/abs/2606.20748)|null|
-|**2026-06-18**|**PhysDrift: Bridging the Embodiment Gap in Humanoid Co-Speech Motion Generation**|Unconfirmed|[2606.19935](http://arxiv.org/abs/2606.19935)|null|
-|**2026-06-18**|**Data Standards for Humanoid Robotics: The Missing Infrastructure for Physical AI**|Unconfirmed|[2606.19769](http://arxiv.org/abs/2606.19769)|null|
-|**2026-06-18**|**Bidirectional Tutoring for Developmental Motor Learning in Robots: Co-Developed Interaction Dynamics Support Stable Learning**|Unconfirmed|[2606.19728](http://arxiv.org/abs/2606.19728)|null|
-|**2026-06-17**|**Proprioceptive Invariant State Estimation for Humanoid Robots on Non-Inertial Ground**|Unconfirmed|[2606.19512](http://arxiv.org/abs/2606.19512)|null|
-|**2026-06-17**|**HALOMI: Learning Humanoid Loco-Manipulation with Active Perception from Human Demonstrations**|Unconfirmed|[2606.18772](http://arxiv.org/abs/2606.18772)|null|
-|**2026-06-17**|**Generating Natural and Expressive Robot Gestures through Iterative Reinforcement Learning with Human Feedback using LLMs**|Unconfirmed|[2606.18747](http://arxiv.org/abs/2606.18747)|null|
-|**2026-06-16**|**HumanoidArena: Benchmarking Egocentric Hierarchical Whole-body Learning**|Unconfirmed|[2606.17833](http://arxiv.org/abs/2606.17833)|null|
-|**2026-06-15**|**VENOM: Versatile Embodied Network for Omni-bodied Motion tracking**|Unconfirmed|[2606.16696](http://arxiv.org/abs/2606.16696)|null|
-|**2026-06-15**|**WaveSync: Constrained Wavefront Optimization for Synchronized Co-Speech Gestures in Humanoid Robots**|Unconfirmed|[2606.16600](http://arxiv.org/abs/2606.16600)|**[link](https://github.com/pairs-lab/WaveSync}{WaveSync)**|
-|**2026-06-14**|**$λ$ -Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety**|Unconfirmed|[2606.16022](http://arxiv.org/abs/2606.16022)|null|
-|**2026-06-14**|**Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models**|Unconfirmed|[2606.15918](http://arxiv.org/abs/2606.15918)|null|
 
 </div>
 
-<p class="page-summary">共 1113 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1124 篇 · 第 12 / 23 页 · 显示 551–600 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-11.html" rel="prev">上一页</a>

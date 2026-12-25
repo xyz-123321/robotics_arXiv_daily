@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.33998 2612.25795 2612.19032 2612.11103 2612.05579 2611.41502 2611.33739 2611.25249 2611.11023 2610.38388 2610.34649" hidden></section>
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.34900 2612.27404 2612.20864 2612.13474 2612.06775 2612.00725 2611.36517 2611.27182 2611.12958 2610.41216 2610.34649" hidden></section>
 
-<p class="page-summary">共 512 篇 · 第 9 / 11 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 9 / 11 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -36,6 +36,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-20**|**Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation**|Nanjing University <small>[Source](https://arxiv.org/html/2611.27166)</small>|[2611.27166](https://arxiv.org/abs/2611.27166)|**[link](https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X)**|
+|**2026-11-19**|**Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs**|University of Pittsburgh<br>University of Hong Kong <small>[Source](https://arxiv.org/html/2611.26902)</small>|[2611.26902](https://arxiv.org/abs/2611.26902)|null|
+|**2026-11-19**|**ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents**|Unconfirmed|[2611.26519](https://arxiv.org/abs/2611.26519)|null|
+|**2026-11-19**|**Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience**|The University of Sydney<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.26376)</small>|[2611.26376](https://arxiv.org/abs/2611.26376)|null|
+|**2026-11-19**|**Reasoning on Call: Efficient Agentic Robot Control for Long-Horizon Robot Manipulation**|Wuhan University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.26341)</small>|[2611.26341](https://arxiv.org/abs/2611.26341)|null|
+|**2026-11-19**|**EmbodyAgent: Post-Training Embodied VLM Agents via Distillation, SFT, and RL**|Unconfirmed|[2611.26196](https://arxiv.org/abs/2611.26196)|null|
+|**2026-11-19**|**Agentic Scaling of Embodied Tasks in Simulation for Synthetic Data Collection and Policy Evaluation**|Unconfirmed|[2611.26046](https://arxiv.org/abs/2611.26046)|null|
+|**2026-11-19**|**A $^2$ -VLA: Adapting Vision-Language-Action Policies to New Tools through Agentic Affordance Discovery**|Unconfirmed|[2611.25656](https://arxiv.org/abs/2611.25656)|null|
+|**2026-11-19**|**FlashX: Scaling Robotic Experience Reuse for Embodied Agents with CBA-Based NAND Flash**|Gwangju Institute of Science and Technology (GIST) <small>[Source](https://arxiv.org/html/2611.25580)</small>|[2611.25580](https://arxiv.org/abs/2611.25580)|null|
+|**2026-11-19**|**Demonstration-Free Skill Composition for Navigation and Manipulation**|University of New South Wales <small>[Source](https://arxiv.org/html/2611.25462)</small>|[2611.25462](https://arxiv.org/abs/2611.25462)|**[link](https://madeleinenouri.github.io/acra-skill-composition)**|
+|**2026-11-18**|**A Synthetic Multi-Modal Testbed for Security Stress Testing of Agentic Counter-UAS Systems**|Mississippi State University<br>MS <small>[Source](https://arxiv.org/html/2611.25249)</small>|[2611.25249](https://arxiv.org/abs/2611.25249)|null|
 |**2026-11-18**|**RECLAIM: Robot-Vision-Informed Adversarial Patch Defense via Embodied Attention Feedback**|Beijing University of Posts and Telecommunications<br>Beihang University <small>[Source](https://arxiv.org/html/2611.24494)</small>|[2611.24494](https://arxiv.org/abs/2611.24494)|null|
 |**2026-11-18**|**Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents**|Unconfirmed|[2611.23917](https://arxiv.org/abs/2611.23917)|null|
 |**2026-11-18**|**RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop**|Massachusetts Institute of Technology <small>[Source](https://arxiv.org/html/2611.23855)</small>|[2611.23855](https://arxiv.org/abs/2611.23855)|null|
@@ -75,21 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**ASPIRE: An Agentic System-Identification Platform for Iterative Reasoning and Exploration**|Czech Institute of Informatics<br>Robotics and Cybernetics <small>[Source](https://arxiv.org/html/2611.13114)</small>|[2611.13114](https://arxiv.org/abs/2611.13114)|null|
 |**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|
 |**2026-11-07**|**Embodied Science Agents: Making Embodied Experimental Design Learnable**|University College London<br>AI Lab <small>[Source](https://arxiv.org/html/2611.12958)</small>|[2611.12958](https://arxiv.org/abs/2611.12958)|null|
-|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Unconfirmed|[2611.12885](https://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)**|
-|**2026-11-09**|**WanderBench: Can World Models Explore Dynamic Worlds from Video?**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.12557)</small>|[2611.12557](https://arxiv.org/abs/2611.12557)|null|
-|**2026-11-09**|**VLA-MOPD: On-Policy Distillation for Multi-Task VLA Policy Consolidation**|Unconfirmed|[2611.12286](https://arxiv.org/abs/2611.12286)|null|
-|**2026-11-09**|**Embodied First Exam**|Northwestern University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.12177)</small>|[2611.12177](https://arxiv.org/abs/2611.12177)|null|
-|**2026-11-09**|**GeoMind: A Benchmark for Spatial Understanding in Robotic Manipulation**|Tsinghua University<br>Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2611.12175)</small>|[2611.12175](https://arxiv.org/abs/2611.12175)|**[link](https://github.com/Notfound-JH/GEOMIND-benchmark.git)**|
-|**2026-11-09**|**Flip Anything with Agentic Robotics Self-Learning**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2611.11941)</small>|[2611.11941](https://arxiv.org/abs/2611.11941)|**[link](https://berkeleyautomation.github.io/flipanything/)**|
-|**2026-11-09**|**HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks**|Holiday Robotics <small>[Source](https://arxiv.org/html/2611.11789)</small>|[2611.11789](https://arxiv.org/abs/2611.11789)|null|
-|**2026-11-08**|**A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task**|The University of North Carolina at Chapel Hill<br>Lawrence Livermore National Laboratory <small>[Source](https://arxiv.org/html/2611.11690)</small>|[2611.11690](https://arxiv.org/abs/2611.11690)|null|
-|**2026-11-08**|**Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents**|Shanghai Artificial Intelligence Laboratory<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.11509)</small>|[2611.11509](https://arxiv.org/abs/2611.11509)|null|
-|**2026-11-08**|**ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping**|Pivotal Research<br>University of Bath <small>[Source](https://arxiv.org/html/2611.11306)</small>|[2611.11306](https://arxiv.org/abs/2611.11306)|null|
-|**2026-11-07**|**Where Should Models Run? A Collaborative Inference Framework for Embodied Intelligence in 6G**|Unconfirmed|[2611.11023](https://arxiv.org/abs/2611.11023)|null|
 
 </div>
 
-<p class="page-summary">共 512 篇 · 第 9 / 11 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 9 / 11 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.22294 2612.09076 2611.38170 2611.20196 2610.33852 2610.13119 2609.30023 2608.22403 2607.02796 2606.09615 2604.15013 2603.04363 2601.01651 2511.02504 2508.14441 2505.13350 2503.01543 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.23888 2612.10228 2611.39594 2611.24138 2610.37799 2610.17572 2609.33973 2609.01938 2607.07287 2606.12604 2604.23609 2603.08988 2601.15039 2511.07418 2509.07445 2505.20795 2503.06669 1603.06348" hidden></section>
 
-<p class="page-summary">共 867 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -38,6 +38,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-10**|**Bridging the Morphology Gap: Adapting VLA Models to Dexterous Manipulation via Intent-Conditioned Fine-Tuning**|Unconfirmed|[2606.12109](http://arxiv.org/abs/2606.12109)|null|
+|**2026-06-11**|**Blind Dexterous Grasping via Real2Sim2Real Tactile Policy Learning**|Unconfirmed|[2606.11767](http://arxiv.org/abs/2606.11767)|null|
+|**2026-06-10**|**LUCID: Learning Embodiment-Agnostic Intent Models from Unstructured Human Videos for Scalable Dexterous Robot Skill Acquisition**|Unconfirmed|[2606.11628](http://arxiv.org/abs/2606.11628)|null|
+|**2026-06-09**|**PLUME: Probabilistic Latent Unified World Modeling and Parameter Estimation for Multi-Finger Manipulation**|Unconfirmed|[2606.11396](http://arxiv.org/abs/2606.11396)|null|
+|**2026-06-11**|**UniDexTok: A Unified Dexterous Hand Tokenizer from Real Data**|Unconfirmed|[2606.10683](http://arxiv.org/abs/2606.10683)|null|
+|**2026-06-09**|**Dexterous Point Policy: Learning Point-based Dexterous Hand Policies from Human Demonstrations**|Unconfirmed|[2606.10614](http://arxiv.org/abs/2606.10614)|null|
+|**2026-06-08**|**YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale**|Unconfirmed|[2606.10244](http://arxiv.org/abs/2606.10244)|**[link](https://yubi.airoa.io/)**|
+|**2026-06-08**|**DexPIE: Stable Dexterous Policy Improvement from Real-World Experience**|Unconfirmed|[2606.09615](http://arxiv.org/abs/2606.09615)|**[link](https://siiuuuuuu.github.io/DexPIE)**|
 |**2026-06-08**|**Dense Force Estimation with an Event-based Optical Tactile Sensor**|Unconfirmed|[2606.09451](http://arxiv.org/abs/2606.09451)|null|
 |**2026-06-11**|**RGB-S: Image-Aligned Tactile Saliency for Robust Dexterous Manipulation**|Unconfirmed|[2606.08765](http://arxiv.org/abs/2606.08765)|null|
 |**2026-06-06**|**EgoAERO: Learning Dexterous Manipulation from a Single Egocentric Video without Object Assets**|Unconfirmed|[2606.08057](http://arxiv.org/abs/2606.08057)|null|
@@ -80,18 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-28**|**HANDFUL: Sequential Grasp-Conditioned Dexterous Manipulation with Resource Awareness**|Unconfirmed|[2604.25126](http://arxiv.org/abs/2604.25126)|null|
 |**2026-04-26**|**MUSIC: Learning Muscle-Driven Dexterous Hand Control**|Unconfirmed|[2604.23886](http://arxiv.org/abs/2604.23886)|**[link](https://pei-xu.github.io/music)**|
 |**2026-04-26**|**Tube Diffusion Policy: Reactive Visual-Tactile Policy Learning for Contact-rich Manipulation**|Unconfirmed|[2604.23609](http://arxiv.org/abs/2604.23609)|null|
-|**2026-04-23**|**X2-N: A Transformable Wheel-legged Humanoid Robot with Dual-mode Locomotion and Manipulation**|Unconfirmed|[2604.21541](http://arxiv.org/abs/2604.21541)|null|
-|**2026-05-05**|**FingerViP: Learning Real-World Dexterous Manipulation with Fingertip Visual Perception**|Unconfirmed|[2604.21331](http://arxiv.org/abs/2604.21331)|null|
-|**2026-04-22**|**DeVI: Physics-based Dexterous Human-Object Interaction via Synthetic Video Imitation**|Unconfirmed|[2604.20841](http://arxiv.org/abs/2604.20841)|**[link](https://snuvclab.github.io/devi/)**|
-|**2026-04-23**|**FingerEye: Continuous and Unified Vision-Tactile Sensing for Dexterous Manipulation**|Unconfirmed|[2604.20689](http://arxiv.org/abs/2604.20689)|**[link](https://nus-lins-lab.github.io/FingerEyeWeb/)**|
-|**2026-04-22**|**ETac: A Lightweight and Efficient Tactile Simulation Framework for Learning Dexterous Manipulation**|Unconfirmed|[2604.20295](http://arxiv.org/abs/2604.20295)|null|
-|**2026-04-20**|**SpaceDex: Generalizable Dexterous Grasping in Tiered Workspaces**|Unconfirmed|[2604.17888](http://arxiv.org/abs/2604.17888)|null|
-|**2026-04-19**|**MM-Hand: A 21-DOF Multi-modal Modular Dexterous Robotic Hand with Remote Actuation**|Unconfirmed|[2604.17245](http://arxiv.org/abs/2604.17245)|null|
-|**2026-04-16**|**DEX-Mouse: A Low-cost Portable and Universal Interface with Force Feedback for Data Collection of Dexterous Robotic Hands**|Unconfirmed|[2604.15013](http://arxiv.org/abs/2604.15013)|null|
 
 </div>
 
-<p class="page-summary">共 867 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 875 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

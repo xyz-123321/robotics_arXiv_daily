@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.35137 2612.29536 2612.23701 2612.18383 2612.14021 2612.10401 2612.07000 2612.03897 2612.00389 2611.38808 2611.35328 2611.31740 2611.28585 2611.24273 2611.17394 2611.08577 2610.41857 2610.32971 2610.23378 2610.14682 2610.08917 2610.01741 2609.36540 2609.26672 2609.21022 2609.11697 2608.30643 2608.19891 2608.09771 2608.01265 2607.15641 2607.06262 2606.29936 2606.22174 2606.15568 2606.09215 2605.13328 2605.05945 2604.19728 2604.03181 2603.19370 2603.10712 2603.02083 2602.13833 2602.05765 2601.16207 2512.20188 2512.04446 2511.20330 2511.12436 2510.25616 2510.08464 2509.21354 2508.19257 2507.06484 2506.01844 2505.02152 1704.07129" hidden></section>
 
-<p class="page-summary">共 2863 篇 · 第 49 / 58 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2881 篇 · 第 49 / 58 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>
@@ -38,6 +38,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-04**|**FALCON: Actively Decoupled Visuomotor Policies for Loco-Manipulation with Foundation-Model-Based Coordination**|Unconfirmed|[2512.04381](http://arxiv.org/abs/2512.04381)|null|
+|**2025-12-04**|**Mitigating Object and Action Hallucinations in Multimodal LLMs via Self-Augmented Contrastive Alignment**|Unconfirmed|[2512.04356](http://arxiv.org/abs/2512.04356)|**[link](https://kpc0810.github.io/santa/)**|
+|**2025-12-04**|**TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning**|Unconfirmed|[2512.03963](http://arxiv.org/abs/2512.03963)|null|
+|**2025-12-03**|**Hierarchical Vision Language Action Model Using Success and Failure Demonstrations**|Unconfirmed|[2512.03913](http://arxiv.org/abs/2512.03913)|**[link](https://vine-vla.github.io/)**|
+|**2025-12-08**|**PosA-VLA: Enhancing Action Generation via Pose-Conditioned Anchor Attention**|Unconfirmed|[2512.03724](http://arxiv.org/abs/2512.03724)|null|
+|**2025-12-03**|**Towards Object-centric Understanding for Instructional Videos**|Unconfirmed|[2512.03479](http://arxiv.org/abs/2512.03479)|null|
+|**2025-12-02**|**VLA Models Are More Generalizable Than You Think: Revisiting Physical and Spatial Modeling**|Unconfirmed|[2512.02902](http://arxiv.org/abs/2512.02902)|null|
+|**2025-12-02**|**Action Anticipation at a Glimpse: To What Extent Can Multimodal Cues Replace Video?**|Unconfirmed|[2512.02846](http://arxiv.org/abs/2512.02846)|null|
+|**2025-12-02**|**Steering Vision-Language-Action Models as Anti-Exploration: A Test-Time Scaling Approach**|Unconfirmed|[2512.02834](http://arxiv.org/abs/2512.02834)|null|
+|**2025-12-02**|**Radiologist Copilot: An Agentic Assistant with Orchestrated Tools for Radiology Reporting with Quality Control**|Unconfirmed|[2512.02814](http://arxiv.org/abs/2512.02814)|null|
+|**2025-12-03**|**Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols**|Unconfirmed|[2512.02787](http://arxiv.org/abs/2512.02787)|**[link](https://x1nyuzhou.github.io/vifailback.github.io/)**|
+|**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
+|**2025-12-01**|**ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation**|Unconfirmed|[2512.02013](http://arxiv.org/abs/2512.02013)|null|
+|**2025-12-02**|**Generative Action Tell-Tales: Assessing Human Motion in Synthesized Videos**|Unconfirmed|[2512.01803](http://arxiv.org/abs/2512.01803)|null|
+|**2025-12-02**|**GR-RL: Going Dexterous and Precise for Long-Horizon Robotic Manipulation**|Unconfirmed|[2512.01801](http://arxiv.org/abs/2512.01801)|null|
+|**2025-12-01**|**IGen: Scalable Data Generation for Robot Learning from Open-World Images**|Unconfirmed|[2512.01773](http://arxiv.org/abs/2512.01773)|null|
+|**2025-12-01**|**DiG-Flow: Discrepancy-Guided Flow Matching for Robust VLA Models**|Unconfirmed|[2512.01715](http://arxiv.org/abs/2512.01715)|null|
+|**2025-12-01**|**NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction**|Unconfirmed|[2512.01550](http://arxiv.org/abs/2512.01550)|null|
 |**2025-11-30**|**VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference**|Unconfirmed|[2512.01031](http://arxiv.org/abs/2512.01031)|**[link](https://github.com/mit-han-lab/vlash)**|
 |**2025-11-30**|**CycleManip: Enabling Cyclic Task Manipulation via Effective Historical Perception and Understanding**|Unconfirmed|[2512.01022](http://arxiv.org/abs/2512.01022)|**[link](https://isee-laboratory.github.io/OmniDexGrasp/)**|
 |**2025-11-30**|**MM-ACT: Learn from Multimodal Parallel Generation to Act**|Unconfirmed|[2512.00975](http://arxiv.org/abs/2512.00975)|**[link](https://github.com/HHYHRHY/MM-ACT)**|
@@ -70,28 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-25**|**OVAL-Grasp: Open-Vocabulary Affordance Localization for Task Oriented Grasping**|Unconfirmed|[2511.20841](http://arxiv.org/abs/2511.20841)|null|
 |**2025-11-25**|**Reinforcing Action Policies by Prophesying**|Unconfirmed|[2511.20633](http://arxiv.org/abs/2511.20633)|**[link](https://LogosRoboticsGroup.github.io/ProphRL)**|
 |**2025-11-25**|**ArtiBench and ArtiBrain: Benchmarking Generalizable Vision-Language Articulated Object Manipulation**|Unconfirmed|[2511.20330](http://arxiv.org/abs/2511.20330)|null|
-|**2025-11-25**|**ScenarioCLIP: Pretrained Transferable Visual Language Models and Action-Genome Dataset for Natural Scene Analysis**|Unconfirmed|[2511.20274](http://arxiv.org/abs/2511.20274)|**[link](https://github.com/scenario-clip/SCLARO-ScenarioCLIP)**|
-|**2025-11-25**|**MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization**|Unconfirmed|[2511.19878](http://arxiv.org/abs/2511.19878)|null|
-|**2025-11-25**|**GigaWorld-0: World Models as Data Engine to Empower Embodied AI**|Unconfirmed|[2511.19861](http://arxiv.org/abs/2511.19861)|**[link](https://gigaworld0.github.io/)**|
-|**2025-11-25**|**Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation**|Unconfirmed|[2511.19859](http://arxiv.org/abs/2511.19859)|null|
-|**2025-11-24**|**Prune-Then-Plan: Step-Level Calibration for Stable Frontier Exploration in Embodied Question Answering**|Unconfirmed|[2511.19768](http://arxiv.org/abs/2511.19768)|**[link](https://noahfrahm.github.io/Prune-Then-Plan-project-page/)**|
-|**2025-11-24**|**Learning Massively Multitask World Models for Continuous Control**|Unconfirmed|[2511.19584](http://arxiv.org/abs/2511.19584)|**[link](https://www.nicklashansen.com/NewtWM)**|
-|**2025-11-24**|**Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories**|Unconfirmed|[2511.19528](http://arxiv.org/abs/2511.19528)|null|
-|**2025-11-24**|**Mixture of Horizons in Action Chunking**|Unconfirmed|[2511.19433](http://arxiv.org/abs/2511.19433)|null|
-|**2025-11-24**|**Rethinking Intermediate Representation for VLM-based Robot Manipulation**|Unconfirmed|[2511.19315](http://arxiv.org/abs/2511.19315)|null|
-|**2025-11-24**|**AVA-VLA: Improving Vision-Language-Action models with Active Visual Attention**|Unconfirmed|[2511.18960](http://arxiv.org/abs/2511.18960)|null|
-|**2025-11-24**|**Compressor-VLA: Instruction-Guided Visual Token Compression for Efficient Robotic Manipulation**|Unconfirmed|[2511.18950](http://arxiv.org/abs/2511.18950)|null|
-|**2025-11-24**|**UNeMo: Collaborative Visual-Language Reasoning and Navigation via a Multimodal World Model**|Unconfirmed|[2511.18845](http://arxiv.org/abs/2511.18845)|null|
-|**2025-11-24**|**VideoPerceiver: Enhancing Fine-Grained Temporal Perception in Video Multimodal Large Language Models**|Unconfirmed|[2511.18823](http://arxiv.org/abs/2511.18823)|null|
-|**2025-11-24**|**MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent**|Unconfirmed|[2511.18810](http://arxiv.org/abs/2511.18810)|null|
-|**2025-11-24**|**Understanding Task Transfer in Vision-Language Models**|Unconfirmed|[2511.18787](http://arxiv.org/abs/2511.18787)|null|
-|**2025-11-24**|**Any4D: Open-Prompt 4D Generation from Natural Language and Images**|Unconfirmed|[2511.18746](http://arxiv.org/abs/2511.18746)|null|
-|**2025-11-24**|**Beyond Description: Cognitively Benchmarking Fine-Grained Action for Embodied Agents**|Unconfirmed|[2511.18685](http://arxiv.org/abs/2511.18685)|null|
-|**2025-11-23**|**TRANSPORTER: Transferring Visual Semantics from VLM Manifolds**|Unconfirmed|[2511.18359](http://arxiv.org/abs/2511.18359)|**[link](https://alexandrosstergiou.github.io/TRANSPORTER)**|
 
 </div>
 
-<p class="page-summary">共 2863 篇 · 第 49 / 58 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2881 篇 · 第 49 / 58 页 · 显示 2401–2450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-48.html" rel="prev">上一页</a>

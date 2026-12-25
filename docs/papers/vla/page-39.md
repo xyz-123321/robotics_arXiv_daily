@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.33811 2612.26742 2612.21781 2612.16438 2612.13170 2612.09814 2612.05836 2612.02981 2611.41246 2611.37129 2611.33993 2611.30516 2611.26744 2611.22713 2611.13039 2611.05080 2610.38661 2610.30735 2610.21434 2610.12696 2610.06235 2609.39822 2609.34599 2609.24350 2609.18487 2609.07006 2608.26673 2608.16697 2608.05999 2607.27138 2607.12992 2607.03387 2606.27163 2606.20118 2606.13279 2606.06904 2605.11459 2605.00321 2604.13654 2603.25481 2603.16044 2603.08260 2602.22579 2602.11598 2602.02142 2601.07060 2512.11908 2512.01550 2511.18359 2511.08892 2510.18337 2510.03142 2509.14117 2508.08189 2506.17639 2505.18793 2503.07511 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.35137 2612.29536 2612.23701 2612.18383 2612.14021 2612.10401 2612.07000 2612.03897 2612.00389 2611.38808 2611.35328 2611.31740 2611.28585 2611.24273 2611.17394 2611.08577 2610.41857 2610.32971 2610.23378 2610.14682 2610.08917 2610.01741 2609.36540 2609.26672 2609.21022 2609.11697 2608.30643 2608.19891 2608.09771 2608.01265 2607.15641 2607.06262 2606.29936 2606.22174 2606.15568 2606.09215 2605.13328 2605.05945 2604.19728 2604.03181 2603.19370 2603.10712 2603.02083 2602.13833 2602.05765 2601.16207 2512.20188 2512.04446 2511.20330 2511.12436 2510.25616 2510.08464 2509.21354 2508.19257 2507.06484 2506.01844 2505.02152 1704.07129" hidden></section>
 
-<p class="page-summary">共 2863 篇 · 第 39 / 58 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2881 篇 · 第 39 / 58 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -38,6 +38,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-07**|**TriRelVLA: Triadic Relational Structure for Generalizable Embodied Manipulation**|Unconfirmed|[2605.05714](http://arxiv.org/abs/2605.05714)|null|
+|**2026-05-06**|**ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation**|Unconfirmed|[2605.05126](http://arxiv.org/abs/2605.05126)|**[link](https://github.com/iLearn-Lab/CVPR26-ConsisVLA-4D)**|
+|**2026-05-06**|**From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models**|Unconfirmed|[2605.04678](http://arxiv.org/abs/2605.04678)|**[link](https://github.com/RUCKBReasoning/From_Pixels_to_Tokens)**|
+|**2026-05-05**|**Awaking Spatial Intelligence in Unified Multimodal Understanding and Generation**|Unconfirmed|[2605.04128](http://arxiv.org/abs/2605.04128)|**[link](https://github.com/jd-opensource/JoyAI-Image)**|
+|**2026-05-06**|**RLDX-1 Technical Report**|Unconfirmed|[2605.03269](http://arxiv.org/abs/2605.03269)|**[link](https://rlwrld.ai/rldx-1)**|
+|**2026-05-08**|**MolmoAct2: Action Reasoning Models for Real-world Deployment**|Unconfirmed|[2605.02881](http://arxiv.org/abs/2605.02881)|**[link](https://allenai.org/blog/molmoact2)**|
+|**2026-05-04**|**Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation**|Unconfirmed|[2605.02757](http://arxiv.org/abs/2605.02757)|**[link](https://github.com/nanfangxiansheng/Seeing-Realism-from-Simulation)**|
+|**2026-05-04**|**Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference**|Unconfirmed|[2605.02739](http://arxiv.org/abs/2605.02739)|null|
+|**2026-05-03**|**VILAS: A VLA-Integrated Low-cost Architecture with Soft Grasping for Robotic Manipulation**|Unconfirmed|[2605.02037](http://arxiv.org/abs/2605.02037)|null|
+|**2026-05-03**|**Phone2Act: A Low-Cost, Hardware-Agnostic Teleoperation System for Scalable VLA Data Collection**|Unconfirmed|[2605.01948](http://arxiv.org/abs/2605.01948)|null|
+|**2026-05-03**|**Anticipation-VLA: Solving Long-Horizon Embodied Tasks via Anticipation-based Subgoal Generation**|Unconfirmed|[2605.01772](http://arxiv.org/abs/2605.01772)|null|
+|**2026-05-02**|**VLA-ATTC: Adaptive Test-Time Compute for VLA Models with Relative Action Critic Model**|Unconfirmed|[2605.01194](http://arxiv.org/abs/2605.01194)|null|
+|**2026-05-02**|**Sentinel-VLA: A Metacognitive VLA Model with Active Status Monitoring for Dynamic Reasoning and Error Recovery**|Unconfirmed|[2605.01191](http://arxiv.org/abs/2605.01191)|null|
+|**2026-05-01**|**MSACT: Multistage Spatial Alignment for Stable Low-Latency Fine Manipulation**|Unconfirmed|[2605.00475](http://arxiv.org/abs/2605.00475)|null|
+|**2026-05-01**|**Stereo Multistage Spatial Attention for Real-Time Mobile Manipulation Under Visual Scale Variation and Disturbances**|Unconfirmed|[2605.00471](http://arxiv.org/abs/2605.00471)|null|
+|**2026-05-01**|**Thinking in Text and Images: Interleaved Vision--Language Reasoning Traces for Long-Horizon Robot Manipulation**|Unconfirmed|[2605.00438](http://arxiv.org/abs/2605.00438)|null|
+|**2026-05-01**|**Learning while Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies**|Unconfirmed|[2605.00416](http://arxiv.org/abs/2605.00416)|**[link](https://learning-while-deploying.github.io/)**|
+|**2026-05-01**|**Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models**|Unconfirmed|[2605.00321](http://arxiv.org/abs/2605.00321)|null|
 |**2026-05-06**|**LaST-R1: Reinforcing Robotic Manipulation via Adaptive Physical Latent Reasoning**|Unconfirmed|[2604.28192](http://arxiv.org/abs/2604.28192)|null|
 |**2026-04-30**|**A Pattern Language for Resilient Visual Agents**|Unconfirmed|[2604.28001](http://arxiv.org/abs/2604.28001)|null|
 |**2026-05-01**|**MotuBrain: An Advanced World Action Model for Robot Control**|Unconfirmed|[2604.27792](http://arxiv.org/abs/2604.27792)|null|
@@ -70,28 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-23**|**JoyAI-RA 0.1: A Foundation Model for Robotic Autonomy**|Unconfirmed|[2604.20100](http://arxiv.org/abs/2604.20100)|null|
 |**2026-04-21**|**EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training**|Unconfirmed|[2604.20012](http://arxiv.org/abs/2604.20012)|null|
 |**2026-04-21**|**VLA Foundry: A Unified Framework for Training Vision-Language-Action Models**|Unconfirmed|[2604.19728](http://arxiv.org/abs/2604.19728)|**[link](https://github.com/TRI-ML/vla_foundry)**|
-|**2026-04-21**|**SpanVLA: Efficient Action Bridging and Learning from Negative-Recovery Samples for Vision-Language-Action Model**|Unconfirmed|[2604.19710](http://arxiv.org/abs/2604.19710)|**[link](https://spanvla.github.io/)**|
-|**2026-04-20**|**HELM: Harness-Enhanced Long-horizon Memory for Vision-Language-Action Manipulation**|Unconfirmed|[2604.18791](http://arxiv.org/abs/2604.18791)|null|
-|**2026-04-20**|**XEmbodied: A Foundation Model with Enhanced Geometric and Physical Cues for Large-Scale Embodied Environments**|Unconfirmed|[2604.18484](http://arxiv.org/abs/2604.18484)|null|
-|**2026-04-20**|**Test-Time Perturbation Learning with Delayed Feedback for Vision-Language-Action Models**|Unconfirmed|[2604.18107](http://arxiv.org/abs/2604.18107)|**[link](https://github.com/zhoujiahuan1991/CVPR2026-PDF}{https://github.com/zhoujiahuan1991/CVPR2026-PDF)**|
-|**2026-04-20**|**Unmasking the Illusion of Embodied Reasoning in Vision-Language-Action Models**|Unconfirmed|[2604.18000](http://arxiv.org/abs/2604.18000)|null|
-|**2026-04-20**|**Can Explicit Physical Feasibility Benefit VLA Learning? An Empirical Study**|Unconfirmed|[2604.17896](http://arxiv.org/abs/2604.17896)|null|
-|**2026-04-20**|**ST- $π$ : Structured SpatioTemporal VLA for Robotic Manipulation**|Unconfirmed|[2604.17880](http://arxiv.org/abs/2604.17880)|**[link](https://github.com/chuanhaoma/ST-pi)**|
-|**2026-04-20**|**ReFineVLA: Multimodal Reasoning-Aware Generalist Robotic Policies via Teacher-Guided Fine-Tuning**|Unconfirmed|[2604.17800](http://arxiv.org/abs/2604.17800)|null|
-|**2026-04-20**|**AnchorRefine: Synergy-Manipulation Based on Trajectory Anchor and Residual Refinement for Vision-Language-Action Models**|Unconfirmed|[2604.17787](http://arxiv.org/abs/2604.17787)|null|
-|**2026-04-20**|**OmniVLA-RL: A Vision-Language-Action Model with Spatial Understanding and Online RL**|Unconfirmed|[2604.17706](http://arxiv.org/abs/2604.17706)|null|
-|**2026-04-17**|**ReconVLA: An Uncertainty-Guided and Failure-Aware Vision-Language-Action Framework for Robotic Control**|Unconfirmed|[2604.16677](http://arxiv.org/abs/2604.16677)|null|
-|**2026-04-17**|**AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning**|Unconfirmed|[2604.16067](http://arxiv.org/abs/2604.16067)|null|
-|**2026-04-17**|**Long-Term Memory for VLA-based Agents in Open-World Task Execution**|Unconfirmed|[2604.15671](http://arxiv.org/abs/2604.15671)|null|
-|**2026-04-19**|**World-Value-Action Model: Implicit Planning for Vision-Language-Action Systems**|Unconfirmed|[2604.14732](http://arxiv.org/abs/2604.14732)|**[link](https://github.com/Win-commit/WAV)**|
-|**2026-04-15**|**HiVLA: A Visual-Grounded-Centric Hierarchical Embodied Manipulation System**|Unconfirmed|[2604.14125](http://arxiv.org/abs/2604.14125)|**[link](https://tianshuoy.github.io/HiVLA-page/)**|
-|**2026-04-15**|**Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection**|Unconfirmed|[2604.13942](http://arxiv.org/abs/2604.13942)|null|
-|**2026-04-15**|**Jump-Start Reinforcement Learning with Vision-Language-Action Regularization**|Unconfirmed|[2604.13733](http://arxiv.org/abs/2604.13733)|null|
-|**2026-04-15**|**Vision-and-Language Navigation for UAVs: Progress, Challenges, and a Research Roadmap**|Unconfirmed|[2604.13654](http://arxiv.org/abs/2604.13654)|null|
 
 </div>
 
-<p class="page-summary">共 2863 篇 · 第 39 / 58 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2881 篇 · 第 39 / 58 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

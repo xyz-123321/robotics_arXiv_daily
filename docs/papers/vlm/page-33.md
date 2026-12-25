@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.31362 2612.23627 2612.15277 2612.08956 2612.03452 2611.40705 2611.34485 2611.29168 2611.25418 2611.20507 2611.13192 2611.06993 2611.02363 2610.36978 2610.31670 2610.27917 2610.15403 2610.11469 2610.06056 2609.38111 2609.31507 2609.27110 2609.21543 2609.17443 2609.11022 2609.06931 2609.01913 2608.29924 2608.25422 2608.21244 2608.17427 2608.12928 2608.09302 2608.04791 2608.02078 2607.28225 2607.24424 2607.19027 2607.14616 2607.10666 2607.06186 2607.01086 2606.29966 2606.25136 2606.21734 2606.17482 2606.12898 2606.09148 2605.14906 2605.11462 2605.05910 2605.01925 2604.25884 2604.21082 2604.17570 2604.14656 2604.11496 2604.09036 2604.05900 2604.03231 2604.00592 2603.27500 2603.24057 2603.21482 2603.18558 2603.16113 2603.12930 2603.09909 2603.07048 2603.03241 2602.23652 2602.20873 2602.16157 2602.12843 2602.09701 2602.05570 2602.03038 2601.21617 2601.18197 2601.14091 2601.09116 2601.05336 2601.01513 2512.21985 2512.19453 2512.15977 2512.11490 2512.08233 2512.04981 2512.02719 2511.21513 2511.18989 2511.15567 2511.11512 2511.06316 2510.27391 2510.23925 2510.19599 2510.15430 2510.11631 2510.07709 2510.02543 2509.24566 2509.20146 2509.17024 2509.13031 2509.08757 2509.03803 2508.19294 2508.14280 2508.10667 2508.07432 2508.00311 2507.12644 2507.07709 2507.04680 2506.23061 2506.19513 2506.15649 2506.11604 2506.08008 2506.04005 2505.23990 2505.21061 2505.16839 2505.14064 2505.09265 2505.04769 2504.21344 2504.16047 2504.11108 2504.05477 2411.19103 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.32974 2612.24607 2612.16100 2612.09691 2612.04646 2611.41246 2611.35161 2611.29558 2611.25529 2611.20841 2611.13596 2611.07532 2611.02896 2610.37349 2610.32348 2610.28266 2610.16146 2610.11826 2610.06413 2609.39195 2609.34765 2609.27511 2609.21879 2609.18345 2609.13986 2609.07174 2609.02207 2608.30209 2608.25580 2608.22869 2608.17722 2608.13343 2608.09691 2608.05478 2608.02252 2607.28466 2607.24651 2607.19515 2607.15255 2607.10985 2607.06356 2607.01784 2606.30296 2606.25306 2606.22339 2606.17710 2606.13108 2606.09486 2605.15167 2605.11808 2605.06173 2605.02378 2604.26352 2604.21363 2604.18075 2604.14902 2604.11741 2604.09349 2604.06165 2604.03701 2604.00886 2603.27967 2603.24275 2603.21887 2603.18850 2603.16581 2603.13054 2603.10470 2603.07135 2603.03989 2602.23862 2602.21054 2602.16872 2602.13559 2602.10109 2602.06033 2602.03253 2601.21826 2601.18442 2601.14587 2601.09661 2601.05787 2601.01910 2512.23073 2512.20174 2512.16302 2512.12690 2512.08627 2512.05172 2512.02835 2511.21631 2511.19145 2511.15661 2511.13378 2511.06678 2511.01472 2510.24133 2510.20229 2510.16907 2510.12014 2510.08132 2510.02787 2509.24917 2509.20792 2509.17328 2509.13399 2509.09014 2509.04162 2508.19679 2508.15256 2508.11093 2508.07648 2508.00399 2507.13348 2507.08410 2507.05020 2506.23465 2506.19816 2506.16218 2506.12683 2506.08391 2506.04562 2505.24342 2505.21465 2505.17619 2505.14340 2505.09698 2505.05180 2505.00275 2504.16181 2504.11675 2504.06389 2504.01735 2109.01134" hidden></section>
 
-<p class="page-summary">共 6661 篇 · 第 33 / 134 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6667 篇 · 第 33 / 134 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>
@@ -38,6 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-13**|**How Good are Foundation Models in Longitudinal MRI Disease Progression Reasoning?**|Unconfirmed|[2608.13309](http://arxiv.org/abs/2608.13309)|**[link](https://github.com/wafaAlghallabi/Time-Aware-MRI)**|
+|**2026-08-13**|**How Do VLMs Behave When Blind or Misled? Behavioral Evaluation of VLMs on Scientific Figures**|Unconfirmed|[2608.13267](http://arxiv.org/abs/2608.13267)|**[link](https://scifigbench.nlp4sci.com)**|
+|**2026-08-13**|**CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport**|Unconfirmed|[2608.13226](http://arxiv.org/abs/2608.13226)|**[link](https://github.com/Brucess/CoverPrune)**|
+|**2026-08-13**|**TRAPSBench: Vision-Language Models Encode but Fail to Express Epistemic Restraint**|Unconfirmed|[2608.13167](http://arxiv.org/abs/2608.13167)|null|
+|**2026-08-13**|**QuISE: Defense against Typographic Attacks on VLMs via Query-Irrelevant Semantic Editing**|Unconfirmed|[2608.13119](http://arxiv.org/abs/2608.13119)|null|
+|**2026-08-13**|**Polish Medical Visual Question Answering: Vision-Language Models Underutilize Visual Evidence**|Unconfirmed|[2608.12928](http://arxiv.org/abs/2608.12928)|null|
 |**2026-08-13**|**NaviDC-OCR: Navigating Document Parsing Across Digital and Camera-Captured Documents**|Unconfirmed|[2608.12898](http://arxiv.org/abs/2608.12898)|null|
 |**2026-08-13**|**The Role of Natural Language Understanding in Multimodal Video-Based Dengue Diagnosis**|Unconfirmed|[2608.12677](http://arxiv.org/abs/2608.12677)|null|
 |**2026-08-12**|**StrAD: A Streaming Method and Benchmark for Audio Description Generation for Long-form Videos**|Unconfirmed|[2608.12549](http://arxiv.org/abs/2608.12549)|null|
@@ -82,16 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-10**|**RoboSeg: Online Part-Level Semantic Reconstruction for Robotic Manipulation via a Single Eye-in-Hand Camera**|Unconfirmed|[2608.09778](http://arxiv.org/abs/2608.09778)|null|
 |**2026-08-10**|**PragMatch: Separating Pragmatic Incongruity from Cross-Modal Mismatch in Large Vision-Language Models**|Unconfirmed|[2608.09772](http://arxiv.org/abs/2608.09772)|null|
 |**2026-08-10**|**Diffuse the object, keep its label: curating detector training data from a few unlabeled photographs via VLM-built 3D vegetation scenes**|Unconfirmed|[2608.09691](http://arxiv.org/abs/2608.09691)|null|
-|**2026-08-10**|**Thinking With Tools, Not With Pixels: Tool Calls as Text Scaffolds for Visual Reasoning**|Unconfirmed|[2608.09682](http://arxiv.org/abs/2608.09682)|null|
-|**2026-08-10**|**HarnessWAM: Bridging Prediction and Deliberation in World Action Models**|Unconfirmed|[2608.09516](http://arxiv.org/abs/2608.09516)|null|
-|**2026-08-10**|**GeoRoute: Geometry-Aware Hybrid Inference for Traffic Future-Frame Prediction**|Unconfirmed|[2608.09493](http://arxiv.org/abs/2608.09493)|null|
-|**2026-08-10**|**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**|Unconfirmed|[2608.09435](http://arxiv.org/abs/2608.09435)|null|
-|**2026-08-10**|**Beyond Global Editing: Per-Instance Disentangled Subspaces for Training-Free Hallucination Mitigation in LVLMs**|Unconfirmed|[2608.09344](http://arxiv.org/abs/2608.09344)|null|
-|**2026-08-10**|**Bootstrapping Vision-Language Model for Hysteroscopic Surgical Scene Segmentation**|Unconfirmed|[2608.09302](http://arxiv.org/abs/2608.09302)|**[link](https://github.com/viscom-tongji/VLM-hyster)**|
 
 </div>
 
-<p class="page-summary">共 6661 篇 · 第 33 / 134 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6667 篇 · 第 33 / 134 页 · 显示 1601–1650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-32.html" rel="prev">上一页</a>

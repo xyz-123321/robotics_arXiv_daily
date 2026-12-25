@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.33465 2612.28200 2612.21728 2612.16040 2612.10473 2612.06124 2612.02229 2611.39803 2611.35306 2611.31535 2611.26969 2611.21309 2611.13685 2611.06196 2610.41702 2610.36624 2610.29677 2610.22337 2610.12914 2610.08110 2610.00575 2609.34674 2609.28818 2609.23486 2609.18497 2609.12245 2609.05401 2608.26009 2608.18948 2608.12122 2608.04404 2607.26424 2607.17257 2607.10706 2607.04265 2606.30923 2606.25754 2606.20562 2606.16370 2606.11901 2606.06660 2605.13230 2605.06481 2604.24681 2604.15938 2604.07105 2603.30042 2603.23227 2603.15757 2603.11400 2603.07165 2603.02881 2602.21450 2602.13865 2602.09638 2602.01662 2601.17251 2601.05491 2512.21235 2512.13080 2512.05240 2512.02013 2511.21083 2511.17366 2511.14427 2511.10087 2511.03078 2510.22113 2510.14851 2510.08558 2510.01519 2509.22023 2509.17450 2509.11880 2509.04063 2508.19152 2508.10259 2508.00697 2507.11211 2507.04661 2506.19408 2506.13428 2506.05985 2505.22404 2505.16167 2505.10359 2505.06092 2504.18471 2504.10647 2503.24361 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.35975 2612.30045 2612.23210 2612.17691 2612.12638 2612.07906 2612.03427 2611.40708 2611.36798 2611.32476 2611.28939 2611.23364 2611.15937 2611.08373 2611.02629 2610.37533 2610.31064 2610.23479 2610.14551 2610.09496 2610.01758 2609.37348 2609.30023 2609.24621 2609.19666 2609.14310 2609.07498 2608.27545 2608.21204 2608.15636 2608.06221 2607.28405 2607.20289 2607.13389 2607.06370 2606.32028 2606.27036 2606.22303 2606.17463 2606.12965 2606.08980 2606.03598 2605.08925 2605.00438 2604.18905 2604.10055 2604.02408 2603.25903 2603.17720 2603.12717 2603.08506 2603.04531 2602.22952 2602.16705 2602.10943 2602.04076 2601.19955 2601.09444 2512.23703 2512.16811 2512.06628 2512.03429 2511.22445 2511.18950 2511.15292 2511.11218 2511.05007 2510.24194 2510.17448 2510.10221 2510.02738 2509.24163 2509.18644 2509.13774 2509.06932 2508.20982 2508.12274 2508.05396 2507.15073 2507.06543 2506.22756 2506.15146 2506.08416 2506.00320 2505.18472 2505.12222 2505.07819 2504.21530 2504.13618 2504.04170 1709.02833" hidden></section>
 
-<p class="page-summary">共 4525 篇 · 第 67 / 91 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4541 篇 · 第 67 / 91 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>
@@ -38,6 +38,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-14**|**One-to-N Backdoor Attack in 3D Point Cloud via Spherical Trigger**|Unconfirmed|[2511.11210](http://arxiv.org/abs/2511.11210)|null|
+|**2025-11-14**|**Viper-F1: Fast and Fine-Grained Multimodal Understanding with Cross-Modal State-Space Modulation**|Unconfirmed|[2511.11177](http://arxiv.org/abs/2511.11177)|null|
+|**2025-11-14**|**Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids**|Unconfirmed|[2511.11077](http://arxiv.org/abs/2511.11077)|**[link](https://github.com/dualtransparency/Phys-Liquid-AAAI)**|
+|**2025-11-14**|**AdaptPNP: Integrating Prehensile and Non-Prehensile Skills for Adaptive Robotic Manipulation**|Unconfirmed|[2511.11052](http://arxiv.org/abs/2511.11052)|null|
+|**2025-11-14**|**Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment**|Unconfirmed|[2511.10987](http://arxiv.org/abs/2511.10987)|null|
+|**2025-11-14**|**Collaborative Multi-Robot Non-Prehensile Manipulation via Flow-Matching Co-Generation**|Unconfirmed|[2511.10874](http://arxiv.org/abs/2511.10874)|null|
+|**2025-11-14**|**WetExplorer: Automating Wetland Greenhouse-Gas Surveys with an Autonomous Mobile Robot**|Unconfirmed|[2511.10864](http://arxiv.org/abs/2511.10864)|null|
+|**2025-11-13**|**SURFACEBENCH: Can Self-Evolving LLMs Find the Equations of 3D Scientific Surfaces?**|Unconfirmed|[2511.10833](http://arxiv.org/abs/2511.10833)|null|
+|**2025-11-13**|**Expert Consensus-based Video-Based Assessment Tool for Workflow Analysis in Minimally Invasive Colorectal Surgery: Development and Validation of ColoWorkflow**|Unconfirmed|[2511.10766](http://arxiv.org/abs/2511.10766)|null|
+|**2025-11-13**|**Attentive Feature Aggregation or: How Policies Learn to Stop Worrying about Robustness and Attend to Task-Relevant Visual Cues**|Unconfirmed|[2511.10762](http://arxiv.org/abs/2511.10762)|null|
+|**2025-11-13**|**Robot Crash Course: Learning Soft and Stylized Falling**|Unconfirmed|[2511.10635](http://arxiv.org/abs/2511.10635)|null|
+|**2025-11-13**|**OmniVGGT: Omni-Modality Driven Visual Geometry Grounded**|Unconfirmed|[2511.10560](http://arxiv.org/abs/2511.10560)|**[link](https://livioni.github.io/OmniVGGT-offcial/)**|
+|**2025-11-13**|**SemanticVLA: Semantic-Aligned Sparsification and Enhancement for Efficient Robotic Manipulation**|Unconfirmed|[2511.10518](http://arxiv.org/abs/2511.10518)|**[link](https://github.com/JiuTian-VL/SemanticVLA)**|
+|**2025-11-13**|**RoboBenchMart: Benchmarking Robots in Retail Environment**|Unconfirmed|[2511.10276](http://arxiv.org/abs/2511.10276)|null|
+|**2025-11-13**|**Learning a Thousand Tasks in a Day**|Unconfirmed|[2511.10110](http://arxiv.org/abs/2511.10110)|**[link](https://www.science.org/doi/10.1126/scirobotics.adv7594.)**|
+|**2025-11-13**|**Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning**|Unconfirmed|[2511.10087](http://arxiv.org/abs/2511.10087)|null|
 |**2025-11-13**|**Physics-informed Machine Learning for Static Friction Modeling in Robotic Manipulators Based on Kolmogorov-Arnold Networks**|Unconfirmed|[2511.10079](http://arxiv.org/abs/2511.10079)|null|
 |**2025-11-13**|**Efficient Verification and Falsification of ReLU Neural Barrier Certificates**|Unconfirmed|[2511.10015](http://arxiv.org/abs/2511.10015)|null|
 |**2025-11-13**|**Audio-VLA: Adding Contact Audio Perception to Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2511.09958](http://arxiv.org/abs/2511.09958)|null|
@@ -72,26 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-07**|**Follow-Me in Micro-Mobility with End-to-End Imitation Learning**|Unconfirmed|[2511.05158](http://arxiv.org/abs/2511.05158)|null|
 |**2025-11-07**|**TAPOM: Task-Space Topology-Guided Motion Planning for Manipulating Elongated Object in Cluttered Environments**|Unconfirmed|[2511.05052](http://arxiv.org/abs/2511.05052)|null|
 |**2025-11-07**|**MoE-DP: An MoE-Enhanced Diffusion Policy for Robust Long-Horizon Robotic Manipulation with Skill Decomposition and Failure Recovery**|Unconfirmed|[2511.05007](http://arxiv.org/abs/2511.05007)|null|
-|**2025-11-06**|**Isaac Lab: A GPU-Accelerated Simulation Framework for Multi-Modal Robot Learning**|Unconfirmed|[2511.04831](http://arxiv.org/abs/2511.04831)|**[link](https://github.com/isaac-sim/IsaacLab)**|
-|**2025-11-06**|**Unified Multimodal Diffusion Forcing for Forceful Manipulation**|Unconfirmed|[2511.04812](http://arxiv.org/abs/2511.04812)|**[link](https://unified-df.github.io)**|
-|**2025-11-06**|**ReGen: Generative Robot Simulation via Inverse Design**|Unconfirmed|[2511.04769](http://arxiv.org/abs/2511.04769)|null|
-|**2025-11-06**|**X-Diffusion: Training Diffusion Policies on Cross-Embodiment Human Demonstrations**|Unconfirmed|[2511.04671](http://arxiv.org/abs/2511.04671)|null|
-|**2025-11-06**|**Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions**|Unconfirmed|[2511.04665](http://arxiv.org/abs/2511.04665)|**[link](https://real2sim-eval.github.io/)**|
-|**2025-11-06**|**ForeRobo: Unlocking Infinite Simulation Data for 3D Goal-driven Robotic Manipulation**|Unconfirmed|[2511.04381](http://arxiv.org/abs/2511.04381)|null|
-|**2025-11-06**|**GraSP-VLA: Graph-based Symbolic Action Representation for Long-Horizon Planning with VLA Policies**|Unconfirmed|[2511.04357](http://arxiv.org/abs/2511.04357)|null|
-|**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
-|**2025-11-05**|**Investigating Robot Control Policy Learning for Autonomous X-ray-guided Spine Procedures**|Unconfirmed|[2511.03882](http://arxiv.org/abs/2511.03882)|null|
-|**2025-11-05**|**Going Beyond Expert Performance via Deep Implicit Imitation Reinforcement Learning**|Unconfirmed|[2511.03616](http://arxiv.org/abs/2511.03616)|null|
-|**2025-11-05**|**Imitation Learning in the Deep Learning Era: A Novel Taxonomy and Recent Advances**|Unconfirmed|[2511.03565](http://arxiv.org/abs/2511.03565)|null|
-|**2025-11-05**|**Development of the Bioinspired Tendon-Driven DexHand 021 with Proprioceptive Compliance Control**|Unconfirmed|[2511.03481](http://arxiv.org/abs/2511.03481)|null|
-|**2025-11-05**|**Learning-based Cooperative Robotic Paper Wrapping: A Unified Control Policy with Residual Force Control**|Unconfirmed|[2511.03181](http://arxiv.org/abs/2511.03181)|null|
-|**2025-11-05**|**Learning Natural and Robust Hexapod Locomotion over Complex Terrains via Motion Priors based on Deep Reinforcement Learning**|Unconfirmed|[2511.03167](http://arxiv.org/abs/2511.03167)|null|
-|**2025-11-05**|**ISC-Perception: A Hybrid Computer Vision Dataset for Object Detection in Novel Steel Assembly**|Unconfirmed|[2511.03098](http://arxiv.org/abs/2511.03098)|null|
-|**2025-11-04**|**3D Cal: An Open-Source Software Library for Calibrating Tactile Sensors**|Unconfirmed|[2511.03078](http://arxiv.org/abs/2511.03078)|**[link](https://rohankotanu.github.io/3DCal/)**|
 
 </div>
 
-<p class="page-summary">共 4525 篇 · 第 67 / 91 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4541 篇 · 第 67 / 91 页 · 显示 3301–3350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-66.html" rel="prev">上一页</a>

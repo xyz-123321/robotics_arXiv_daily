@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.33998 2612.25795 2612.19032 2612.11103 2612.05579 2611.41502 2611.33739 2611.25249 2611.11023 2610.38388 2610.34649" hidden></section>
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.34900 2612.27404 2612.20864 2612.13474 2612.06775 2612.00725 2611.36517 2611.27182 2611.12958 2610.41216 2610.34649" hidden></section>
 
-<p class="page-summary">共 512 篇 · 第 6 / 11 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 6 / 11 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>
@@ -38,6 +38,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-03**|**Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution**|Unconfirmed|[2612.06597](https://arxiv.org/abs/2612.06597)|null|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Unconfirmed|[2612.06301](https://arxiv.org/abs/2612.06301)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|UC Berkeley<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.06252)</small>|[2612.06252](https://arxiv.org/abs/2612.06252)|null|
+|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Technical University of Munich <small>[Source](https://arxiv.org/html/2612.06237)</small>|[2612.06237](https://arxiv.org/abs/2612.06237)|null|
+|**2026-12-03**|**A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS**|Unconfirmed|[2612.06025](https://arxiv.org/abs/2612.06025)|null|
+|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Unconfirmed|[2612.06021](https://arxiv.org/abs/2612.06021)|null|
+|**2026-12-03**|**Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures**|Shanghai Artificial Intelligence Laboratory<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.05836)</small>|[2612.05836](https://arxiv.org/abs/2612.05836)|null|
+|**2026-12-03**|**ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2612.05833)</small>|[2612.05833](https://arxiv.org/abs/2612.05833)|**[link](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)**|
+|**2026-12-03**|**Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement**|Huawei Inc <small>[Source](https://arxiv.org/html/2612.05648)</small>|[2612.05648](https://arxiv.org/abs/2612.05648)|**[link](https://github.com/hesd10/trajectory-diagnosis)**|
+|**2026-12-03**|**EditableWorlds: Editing Infinite Diffusion Worlds Without Retraining**|Unconfirmed|[2612.05581](https://arxiv.org/abs/2612.05581)|null|
+|**2026-12-03**|**Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning**|NTU<br>SJTU <small>[Source](https://arxiv.org/html/2612.05579)</small>|[2612.05579](https://arxiv.org/abs/2612.05579)|null|
 |**2026-12-03**|**World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds**|Tsinghua University<br>Beijing Institute <small>[Source](https://arxiv.org/html/2612.05553)</small>|[2612.05553](https://arxiv.org/abs/2612.05553)|null|
 |**2026-12-03**|**From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training**|The Hong Kong Polytechnic University<br>XPENG <small>[Source](https://arxiv.org/html/2612.05163)</small>|[2612.05163](https://arxiv.org/abs/2612.05163)|null|
 |**2026-12-03**|**CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning**|EreJin<br>AI <small>[Source](https://arxiv.org/html/2612.05148)</small>|[2612.05148](https://arxiv.org/abs/2612.05148)|null|
@@ -77,21 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-01**|**RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory**|University of New South Wales<br>Thapar Institute of Engineering and Technology <small>[Source](https://arxiv.org/html/2612.00920)</small>|[2612.00920](https://arxiv.org/abs/2612.00920)|**[link](https://github.com/SparshRastogi/RETAIN)**|
 |**2026-12-01**|**PARSEC: An Agentic Harness for Air Traffic Control**|The George Washington University<br>DC <small>[Source](https://arxiv.org/html/2612.00879)</small>|[2612.00879](https://arxiv.org/abs/2612.00879)|null|
 |**2026-12-01**|**PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act**|Unconfirmed|[2612.00725](https://arxiv.org/abs/2612.00725)|null|
-|**2026-12-01**|**Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.00636)</small>|[2612.00636](https://arxiv.org/abs/2612.00636)|null|
-|**2026-11-30**|**Faster than the West: agentic engineering of a portable fast Fourier transform**|Unconfirmed|[2612.00427](https://arxiv.org/abs/2612.00427)|null|
-|**2026-11-30**|**Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot**|Unconfirmed|[2612.00384](https://arxiv.org/abs/2612.00384)|null|
-|**2026-11-30**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Unconfirmed|[2611.41846](https://arxiv.org/abs/2611.41846)|null|
-|**2026-11-30**|**RoMA: VLM as Universal Robot Policy via Environment Scaling**|Unconfirmed|[2611.41797](https://arxiv.org/abs/2611.41797)|**[link](https://vlm-as-policy.github.io/RoMA)**|
-|**2026-11-30**|**WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception**|Zhejiang University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.41697)</small>|[2611.41697](https://arxiv.org/abs/2611.41697)|null|
-|**2026-11-30**|**RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation**|The University of Hong Kong<br>LimX Dynamics Technology Co <small>[Source](https://arxiv.org/html/2611.41658)</small>|[2611.41658](https://arxiv.org/abs/2611.41658)|**[link](https://song-kun.github.io/RAPID/)**|
-|**2026-11-30**|**HoloMotion-2 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2611.41643)</small>|[2611.41643](https://arxiv.org/abs/2611.41643)|null|
-|**2026-11-30**|**ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation**|Unconfirmed|[2611.41535](https://arxiv.org/abs/2611.41535)|null|
-|**2026-11-30**|**RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation**|Unconfirmed|[2611.41507](https://arxiv.org/abs/2611.41507)|null|
-|**2026-11-30**|**SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning**|NVIDIA <small>[Source](https://arxiv.org/html/2611.41502)</small>|[2611.41502](https://arxiv.org/abs/2611.41502)|null|
 
 </div>
 
-<p class="page-summary">共 512 篇 · 第 6 / 11 页 · 显示 251–300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 6 / 11 页 · 显示 251–300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-5.html" rel="prev">上一页</a>

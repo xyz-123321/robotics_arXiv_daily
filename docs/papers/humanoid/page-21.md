@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.30529 2612.19352 2612.11989 2612.03153 2611.38538 2611.26420 2611.09266 2610.25288 2609.36602 2609.07544 2607.15579 2606.15918 2605.01427 2603.16180 2602.10943 2512.23650 2511.09241 2510.02129 2508.12586 2506.16012 2505.08216 2211.13503 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.32725 2612.21807 2612.12774 2612.05318 2611.40244 2611.27939 2611.15101 2610.29030 2610.03388 2609.16405 2607.21648 2606.20748 2605.14417 2603.23995 2602.15827 2601.07454 2511.18509 2510.08475 2509.05581 2507.06905 2505.19463 2503.12725 1411.3525" hidden></section>
 
-<p class="page-summary">共 1113 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1124 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>
@@ -36,6 +36,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-07-08**|**Learning to Evaluate Autonomous Behaviour in Human-Robot Interaction**|Unconfirmed|[2507.06404](http://arxiv.org/abs/2507.06404)|null|
+|**2025-07-05**|**Learning Humanoid Arm Motion via Centroidal Momentum Regularized Multi-Agent Reinforcement Learning**|Unconfirmed|[2507.04140](http://arxiv.org/abs/2507.04140)|null|
+|**2025-07-01**|**HumanoidGen: Data Generation for Bimanual Dexterous Manipulation via LLM Reasoning**|Unconfirmed|[2507.00833](http://arxiv.org/abs/2507.00833)|**[link](https://openhumanoidgen.github.io)**|
+|**2025-06-30**|**Mechanical Intelligence-Aware Curriculum Reinforcement Learning for Humanoids with Parallel Actuation**|Unconfirmed|[2507.00273](http://arxiv.org/abs/2507.00273)|**[link](https://github.com/alvister88/og_bruce)**|
+|**2025-07-02**|**DexH2R: A Benchmark for Dynamic Dexterous Grasping in Human-to-Robot Handover**|Unconfirmed|[2506.23152](http://arxiv.org/abs/2506.23152)|**[link](https://dexh2r.github.io/)**|
+|**2025-06-29**|**Learning Motion Skills with Adaptive Assistive Curriculum Force in Humanoid Robots**|Unconfirmed|[2506.23125](http://arxiv.org/abs/2506.23125)|null|
+|**2025-07-10**|**Hierarchical Vision-Language Planning for Multi-Step Humanoid Manipulation**|Unconfirmed|[2506.22827](http://arxiv.org/abs/2506.22827)|null|
+|**2025-06-20**|**Unsupervised Discovery of Behavioral Primitives from Sensorimotor Dynamic Functional Connectivity**|Unconfirmed|[2506.22473](http://arxiv.org/abs/2506.22473)|null|
+|**2025-07-14**|**Ark: An Open-source Python-based Framework for Robot Learning**|Unconfirmed|[2506.21628](http://arxiv.org/abs/2506.21628)|null|
+|**2025-07-18**|**A Survey of Behavior Foundation Model: Next-Generation Whole-Body Control System of Humanoid Robots**|Unconfirmed|[2506.20487](http://arxiv.org/abs/2506.20487)|**[link](https://github.com/yuanmingqi/awesome-bfm-papers)**|
+|**2025-06-19**|**DualTHOR: A Dual-Arm Humanoid Simulation Platform for Contingency-Aware Planning**|Unconfirmed|[2506.16012](http://arxiv.org/abs/2506.16012)|**[link](https://github.com/ds199895/dualthor)**|
 |**2025-06-18**|**TACT: Humanoid Whole-body Contact Manipulation through Deep Imitation Learning with Tactile Modality**|Unconfirmed|[2506.15146](http://arxiv.org/abs/2506.15146)|null|
 |**2025-06-18**|**Booster Gym: An End-to-End Reinforcement Learning Framework for Humanoid Robot Locomotion**|Unconfirmed|[2506.15132](http://arxiv.org/abs/2506.15132)|**[link](https://github.com/BoosterRobotics/booster_gym)**|
 |**2025-06-17**|**GMT: General Motion Tracking for Humanoid Whole-Body Control**|Unconfirmed|[2506.14770](http://arxiv.org/abs/2506.14770)|null|
@@ -75,21 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-26**|**Whole-body Multi-contact Motion Control for Humanoid Robots Based on Distributed Tactile Sensors**|Unconfirmed|[2505.19580](http://arxiv.org/abs/2505.19580)|**[link](https://github.com/isri-aist/MultiContactController)**|
 |**2025-05-26**|**Heavy lifting tasks via haptic teleoperation of a wheeled humanoid**|Unconfirmed|[2505.19530](http://arxiv.org/abs/2505.19530)|null|
 |**2025-05-26**|**SMAP: Self-supervised Motion Adaptation for Physically Plausible Humanoid Whole-body Control**|Unconfirmed|[2505.19463](http://arxiv.org/abs/2505.19463)|null|
-|**2025-05-25**|**Towards Humanoid Robot Autonomy: A Dynamic Architecture Integrating Continuous thought Machines (CTM) and Model Context Protocol (MCP)**|Unconfirmed|[2505.19339](http://arxiv.org/abs/2505.19339)|**[link](https://github.com/brucewang123456789/GeniusTrail)**|
-|**2025-05-25**|**Staircase Recognition and Location Based on Polarization Vision**|Unconfirmed|[2505.19026](http://arxiv.org/abs/2505.19026)|null|
-|**2025-05-23**|**DanceTogether! Identity-Preserving Multi-Person Interactive Video Generation**|Unconfirmed|[2505.18078](http://arxiv.org/abs/2505.18078)|**[link](https://DanceTog.github.io/)**|
-|**2025-08-11**|**Unified Multi-Rate Model Predictive Control for a Jet-Powered Humanoid Robot**|Unconfirmed|[2505.16478](http://arxiv.org/abs/2505.16478)|null|
-|**2025-05-19**|**TD-GRPC: Temporal Difference Learning with Group Relative Policy Constraint for Humanoid Locomotion**|Unconfirmed|[2505.13549](http://arxiv.org/abs/2505.13549)|null|
-|**2025-05-19**|**DreamGen: Unlocking Generalization in Robot Learning through Neural Trajectories**|Unconfirmed|[2505.12705](http://arxiv.org/abs/2505.12705)|**[link](https://github.com/NVIDIA/GR00T-Dreams)**|
-|**2025-05-19**|**Dribble Master: Learning Agile Humanoid Dribbling Through Legged Locomotion**|Unconfirmed|[2505.12679](http://arxiv.org/abs/2505.12679)|null|
-|**2025-05-16**|**Bracing for Impact: Robust Humanoid Push Recovery and Locomotion with Reduced Order Models**|Unconfirmed|[2505.11495](http://arxiv.org/abs/2505.11495)|null|
-|**2025-05-16**|**X2C: A Dataset Featuring Nuanced Facial Expressions for Realistic Humanoid Imitation**|Unconfirmed|[2505.11146](http://arxiv.org/abs/2505.11146)|**[link](https://github.com/lipzh5/x2cnet)**|
-|**2025-05-15**|**NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance**|Unconfirmed|[2505.08712](http://arxiv.org/abs/2505.08712)|**[link](https://wzcai99.github.io/navigation-diffusion-policy.github.io/)**|
-|**2025-05-13**|**Rethink Repeatable Measures of Robot Performance with Statistical Query**|Unconfirmed|[2505.08216](http://arxiv.org/abs/2505.08216)|null|
 
 </div>
 
-<p class="page-summary">共 1113 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1124 篇 · 第 21 / 23 页 · 显示 1001–1050 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-20.html" rel="prev">上一页</a>

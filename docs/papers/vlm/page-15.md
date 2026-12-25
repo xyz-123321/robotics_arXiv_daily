@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.31362 2612.23627 2612.15277 2612.08956 2612.03452 2611.40705 2611.34485 2611.29168 2611.25418 2611.20507 2611.13192 2611.06993 2611.02363 2610.36978 2610.31670 2610.27917 2610.15403 2610.11469 2610.06056 2609.38111 2609.31507 2609.27110 2609.21543 2609.17443 2609.11022 2609.06931 2609.01913 2608.29924 2608.25422 2608.21244 2608.17427 2608.12928 2608.09302 2608.04791 2608.02078 2607.28225 2607.24424 2607.19027 2607.14616 2607.10666 2607.06186 2607.01086 2606.29966 2606.25136 2606.21734 2606.17482 2606.12898 2606.09148 2605.14906 2605.11462 2605.05910 2605.01925 2604.25884 2604.21082 2604.17570 2604.14656 2604.11496 2604.09036 2604.05900 2604.03231 2604.00592 2603.27500 2603.24057 2603.21482 2603.18558 2603.16113 2603.12930 2603.09909 2603.07048 2603.03241 2602.23652 2602.20873 2602.16157 2602.12843 2602.09701 2602.05570 2602.03038 2601.21617 2601.18197 2601.14091 2601.09116 2601.05336 2601.01513 2512.21985 2512.19453 2512.15977 2512.11490 2512.08233 2512.04981 2512.02719 2511.21513 2511.18989 2511.15567 2511.11512 2511.06316 2510.27391 2510.23925 2510.19599 2510.15430 2510.11631 2510.07709 2510.02543 2509.24566 2509.20146 2509.17024 2509.13031 2509.08757 2509.03803 2508.19294 2508.14280 2508.10667 2508.07432 2508.00311 2507.12644 2507.07709 2507.04680 2506.23061 2506.19513 2506.15649 2506.11604 2506.08008 2506.04005 2505.23990 2505.21061 2505.16839 2505.14064 2505.09265 2505.04769 2504.21344 2504.16047 2504.11108 2504.05477 2411.19103 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.32974 2612.24607 2612.16100 2612.09691 2612.04646 2611.41246 2611.35161 2611.29558 2611.25529 2611.20841 2611.13596 2611.07532 2611.02896 2610.37349 2610.32348 2610.28266 2610.16146 2610.11826 2610.06413 2609.39195 2609.34765 2609.27511 2609.21879 2609.18345 2609.13986 2609.07174 2609.02207 2608.30209 2608.25580 2608.22869 2608.17722 2608.13343 2608.09691 2608.05478 2608.02252 2607.28466 2607.24651 2607.19515 2607.15255 2607.10985 2607.06356 2607.01784 2606.30296 2606.25306 2606.22339 2606.17710 2606.13108 2606.09486 2605.15167 2605.11808 2605.06173 2605.02378 2604.26352 2604.21363 2604.18075 2604.14902 2604.11741 2604.09349 2604.06165 2604.03701 2604.00886 2603.27967 2603.24275 2603.21887 2603.18850 2603.16581 2603.13054 2603.10470 2603.07135 2603.03989 2602.23862 2602.21054 2602.16872 2602.13559 2602.10109 2602.06033 2602.03253 2601.21826 2601.18442 2601.14587 2601.09661 2601.05787 2601.01910 2512.23073 2512.20174 2512.16302 2512.12690 2512.08627 2512.05172 2512.02835 2511.21631 2511.19145 2511.15661 2511.13378 2511.06678 2511.01472 2510.24133 2510.20229 2510.16907 2510.12014 2510.08132 2510.02787 2509.24917 2509.20792 2509.17328 2509.13399 2509.09014 2509.04162 2508.19679 2508.15256 2508.11093 2508.07648 2508.00399 2507.13348 2507.08410 2507.05020 2506.23465 2506.19816 2506.16218 2506.12683 2506.08391 2506.04562 2505.24342 2505.21465 2505.17619 2505.14340 2505.09698 2505.05180 2505.00275 2504.16181 2504.11675 2504.06389 2504.01735 2109.01134" hidden></section>
 
-<p class="page-summary">共 6661 篇 · 第 15 / 134 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6667 篇 · 第 15 / 134 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>
@@ -38,6 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-27**|**Vision-Language-Action or World-Action? Just Action Models**|Unconfirmed|[2610.37219](http://arxiv.org/abs/2610.37219)|null|
+|**2026-10-27**|**SplatScout: Query-Driven Part-Level Referring Segmentation in Gaussian Scenes**|King Abdullah University of Science and Technology <small>[Source](https://arxiv.org/html/2610.37098)</small>|[2610.37098](http://arxiv.org/abs/2610.37098)|**[link](https://github.com/kaust-violab/SplatScout)**|
+|**2026-10-27**|**Learning to Look Beyond Screens: Transferable Visual Observation from GUI Grounding**|Wuhan University<br>of Technology <small>[Source](https://arxiv.org/html/2610.37093)</small>|[2610.37093](http://arxiv.org/abs/2610.37093)|**[link](https://github.com/inclusionAI/UI-Venus/tree/LBS)**|
+|**2026-10-27**|**V-LUMEN: Visual Lookup Memory for Embedding Scaling in Vision-Language Models**|Korea University<br>Amazon <small>[Source](https://arxiv.org/html/2610.37019)</small>|[2610.37019](http://arxiv.org/abs/2610.37019)|**[link](https://github.com/miso-choi/V-Lumen)**|
+|**2026-10-27**|**LearnPrunerV2: Learnable Progressive Token Pruning for Vision-Language Models**|Li Auto Inc <small>[Source](https://arxiv.org/html/2610.36986)</small>|[2610.36986](http://arxiv.org/abs/2610.36986)|null|
+|**2026-10-27**|**Explicit Regional Representations For Video Quality Assessment**|University of California, Los Angeles<br>Transtreams Technologies <small>[Source](https://arxiv.org/html/2610.36978)</small>|[2610.36978](http://arxiv.org/abs/2610.36978)|null|
 |**2026-10-27**|**Vision-Language Agents Can Learn in Their Own Latent Worlds**|HKUST<br>National University of Singapore <small>[Source](https://arxiv.org/html/2610.36925)</small>|[2610.36925](http://arxiv.org/abs/2610.36925)|**[link](https://github.com/Tom111-lhx/Dwell)**|
 |**2026-10-27**|**GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents**|Shanghai Jiao Tong University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.36877)</small>|[2610.36877](http://arxiv.org/abs/2610.36877)|**[link](https://github.com/bcwang-sjtu/GUI-JEPA)**|
 |**2026-10-27**|**Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs**|KAIST<br>AITRICS <small>[Source](https://arxiv.org/html/2610.36671)</small>|[2610.36671](http://arxiv.org/abs/2610.36671)|null|
@@ -82,16 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-23**|**Cycle-of-Thought: Self-Evaluative Iterative Reasoning for Table Visual Question Answering in Document Images**|Unconfirmed|[2610.32423](http://arxiv.org/abs/2610.32423)|null|
 |**2026-10-23**|**Search-Based Testing of Modality Sensitivity in Vision Language Models**|Technical University of Munich <small>[Source](https://arxiv.org/html/2610.32360)</small>|[2610.32360](http://arxiv.org/abs/2610.32360)|null|
 |**2026-10-23**|**LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners**|Nanjing University (Suzhou Campus)<br>Information and Technology <small>[Source](https://arxiv.org/html/2610.32348)</small>|[2610.32348](http://arxiv.org/abs/2610.32348)|null|
-|**2026-10-23**|**RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature**|Unconfirmed|[2610.32221](http://arxiv.org/abs/2610.32221)|**[link](https://github.com/opendatalab/RxnExBench)**|
-|**2026-10-23**|**Angular Supervision for Visual Object Grounding in Autoregressive Vision-Language Models**|Temple University <small>[Source](https://arxiv.org/html/2610.32220)</small>|[2610.32220](http://arxiv.org/abs/2610.32220)|null|
-|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
-|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Virginia Tech <small>[Source](https://arxiv.org/html/2610.32182)</small>|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
-|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2610.32146)</small>|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
-|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Rice University<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.31670)</small>|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
 
 </div>
 
-<p class="page-summary">共 6661 篇 · 第 15 / 134 页 · 显示 701–750 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6667 篇 · 第 15 / 134 页 · 显示 701–750 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-14.html" rel="prev">上一页</a>

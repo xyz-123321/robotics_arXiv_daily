@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-24 13:57（北京时间）。
+最近成功抓取：2026-12-25 13:53（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.33998 2612.25795 2612.19032 2612.11103 2612.05579 2611.41502 2611.33739 2611.25249 2611.11023 2610.38388 2610.34649" hidden></section>
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.34900 2612.27404 2612.20864 2612.13474 2612.06775 2612.00725 2611.36517 2611.27182 2611.12958 2610.41216 2610.34649" hidden></section>
 
-<p class="page-summary">共 512 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -33,6 +33,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-24**|**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**|Unconfirmed|[2612.41457](https://arxiv.org/abs/2612.41457)|**[link](https://scene-graph.github.io/survey/)**|
+|**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Unconfirmed|[2612.41437](https://arxiv.org/abs/2612.41437)|**[link](https://github.com/RLinf/RLinf/tree/reproduce/rua-r1)**|
+|**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Unconfirmed|[2612.41434](https://arxiv.org/abs/2612.41434)|null|
+|**2026-12-24**|**GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents**|Westlake University <small>[Source](https://arxiv.org/html/2612.41331)</small>|[2612.41331](https://arxiv.org/abs/2612.41331)|null|
+|**2026-12-24**|**When Should Robot-Use Agents Forget?**|Harbin Institute of Technology, Shenzhen<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.41181)</small>|[2612.41181](https://arxiv.org/abs/2612.41181)|**[link](https://github.com/yikise/RUA-Forget)**|
+|**2026-12-24**|**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**|Unconfirmed|[2612.41074](https://arxiv.org/abs/2612.41074)|null|
+|**2026-12-24**|**$η_0$ : On the Emergence of Robot Use Capabilities in Agentic Models**|Unconfirmed|[2612.40976](https://arxiv.org/abs/2612.40976)|**[link](https://github.com/OpenMOSS/OpenETA)**|
+|**2026-12-24**|**Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback**|Fudan University <small>[Source](https://arxiv.org/html/2612.40783)</small>|[2612.40783](https://arxiv.org/abs/2612.40783)|null|
+|**2026-12-24**|**LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1**|Dexmate and National University of Singapore <small>[Source](https://arxiv.org/html/2612.40549)</small>|[2612.40549](https://arxiv.org/abs/2612.40549)|null|
+|**2026-12-24**|**From Model Performance to Clinical Value in Medical Artificial Intelligence**|Unconfirmed|[2612.40391](https://arxiv.org/abs/2612.40391)|null|
+|**2026-12-24**|**STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model**|Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.40330)</small>|[2612.40330](https://arxiv.org/abs/2612.40330)|null|
 |**2026-12-23**|**Glassmaker: Reconstructing Complex Transparent Objects From Images**|Australian National University <small>[Source](https://arxiv.org/html/2612.39476)</small>|[2612.39476](https://arxiv.org/abs/2612.39476)|**[link](https://yueyin27.github.io/glassmaker-page/)**|
 |**2026-12-23**|**Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos**|Southern University of Science and Technology<br>Shenzhen University of Advanced Technology <small>[Source](https://arxiv.org/html/2612.39166)</small>|[2612.39166](https://arxiv.org/abs/2612.39166)|null|
 |**2026-12-23**|**Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation**|Tsinghua University<br>AGIBOT <small>[Source](https://arxiv.org/html/2612.39037)</small>|[2612.39037](https://arxiv.org/abs/2612.39037)|null|
@@ -72,21 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-21**|**Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents**|Unconfirmed|[2612.35146](https://arxiv.org/abs/2612.35146)|null|
 |**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Unconfirmed|[2612.35038](https://arxiv.org/abs/2612.35038)|null|
 |**2026-12-21**|**TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms**|Unconfirmed|[2612.34900](https://arxiv.org/abs/2612.34900)|null|
-|**2026-12-21**|**FoCo-WAM: Force-Enhanced Counterfactual World Action Models for LLM-Based Robot Agents**|OriginFlow<br>Peking University <small>[Source](https://arxiv.org/html/2612.34891)</small>|[2612.34891](https://arxiv.org/abs/2612.34891)|null|
-|**2026-12-21**|**OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation**|Unconfirmed|[2612.34840](https://arxiv.org/abs/2612.34840)|null|
-|**2026-12-21**|**LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents**|The Hong Kong University of Science and Technology (Guangzhou)<br>OneRobotics <small>[Source](https://arxiv.org/html/2612.34811)</small>|[2612.34811](https://arxiv.org/abs/2612.34811)|**[link](https://github.com/boss-server-ops/LiveRUA)**|
-|**2026-12-21**|**FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation**|Aerospace Information Research Institute<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.34800)</small>|[2612.34800](https://arxiv.org/abs/2612.34800)|null|
-|**2026-12-21**|**RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects**|University of Oxford<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.34728)</small>|[2612.34728](https://arxiv.org/abs/2612.34728)|null|
-|**2026-12-21**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Unconfirmed|[2612.34336](https://arxiv.org/abs/2612.34336)|**[link](https://github.com/peacelwh/StateVLA)**|
-|**2026-12-21**|**ReSegMap: Online Zero-Shot 3D Instance Segmentation with Continual Correction in Evolving Scenes**|Southeast University <small>[Source](https://arxiv.org/html/2612.34265)</small>|[2612.34265](https://arxiv.org/abs/2612.34265)|null|
-|**2026-12-21**|**A Recursive Self-Improving Harness for Training-Free Generalist Navigation**|The Hong Kong University of Science and Technology (Guangzhou)<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.34244)</small>|[2612.34244](https://arxiv.org/abs/2612.34244)|null|
-|**2026-12-21**|**DRIBench: A Benchmark for Distributed Robot Interaction in Manipulation**|Zhejiang University<br>Polytechnic Institute <small>[Source](https://arxiv.org/html/2612.34176)</small>|[2612.34176](https://arxiv.org/abs/2612.34176)|null|
-|**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Brown University <small>[Source](https://arxiv.org/html/2612.34022)</small>|[2612.34022](https://arxiv.org/abs/2612.34022)|null|
-|**2026-12-21**|**Where Thought Meets the World: Anatomy of Embodied Agent Harnesses**|Unconfirmed|[2612.33998](https://arxiv.org/abs/2612.33998)|null|
 
 </div>
 
-<p class="page-summary">共 512 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 523 篇 · 第 1 / 11 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
