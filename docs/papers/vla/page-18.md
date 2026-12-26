@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -42,7 +42,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-30**|**SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models**|KAIST <small>[Source](https://arxiv.org/html/2610.41408)</small>|[2610.41408](http://arxiv.org/abs/2610.41408)|null|
 |**2026-10-30**|**TRACE: Target-State Risk-Aligned Conditional Execution for Embodied Tracking**|Institute of Automation, Chinese Academy of Sciences<br>University of the Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.41275)</small>|[2610.41275](http://arxiv.org/abs/2610.41275)|null|
 |**2026-10-29**|**STAR: Steering Action Representations during Inference**|Peking University<br>BIGAI <small>[Source](https://arxiv.org/html/2610.41009)</small>|[2610.41009](http://arxiv.org/abs/2610.41009)|**[link](https://github.com/PKU-VaLuE-Lab/STAR)**|
-|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|Robotics <small>[Source](https://arxiv.org/html/2610.40828)</small>|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
+|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|EdgeAI Robotics <small>[Source](https://arxiv.org/html/2610.40828)</small>|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
 |**2026-10-29**|**CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents**|The Chinese University of Hong Kong<br>NovaXBot <small>[Source](https://arxiv.org/html/2610.40799)</small>|[2610.40799](http://arxiv.org/abs/2610.40799)|null|
 |**2026-10-29**|**Gym-Anything for Robotics: Scaling physical simulations with digital agents**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.40565)</small>|[2610.40565](http://arxiv.org/abs/2610.40565)|null|
 |**2026-10-29**|**BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing**|Tsinghua University<br>Shanghai Qizhi Institute <small>[Source](https://arxiv.org/html/2610.40532)</small>|[2610.40532](http://arxiv.org/abs/2610.40532)|null|

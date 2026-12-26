@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -72,19 +72,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**Being-M0.7: A Latent World-Action Model for Humanoid Robots**|Unconfirmed|[2610.11283](http://arxiv.org/abs/2610.11283)|null|
 |**2026-10-07**|**TAPNAV: Humanoid Navigation through Tactile Active Perception**|Harvey Mudd College<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2610.10748)</small>|[2610.10748](http://arxiv.org/abs/2610.10748)|null|
 |**2026-10-07**|**HuMBLE: Human Motion-Driven Behavior Learning for Embodied Locomotion**|RAI Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.10489)</small>|[2610.10489](http://arxiv.org/abs/2610.10489)|null|
-|**2026-10-08**|**Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data**|Unconfirmed|[2610.09117](http://arxiv.org/abs/2610.09117)|**[link](https://hybridrobotics.github.io/workhorse/)**|
-|**2026-10-06**|**PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones**|Unconfirmed|[2610.08737](http://arxiv.org/abs/2610.08737)|null|
-|**2026-10-06**|**Humanoid Horizon: Extending Task Horizon in Whole-Body Loco-Manipulation via Parallel Training, Dynamic Starting, and Reward Gating**|Unconfirmed|[2610.08320](http://arxiv.org/abs/2610.08320)|**[link](https://haozhuo-zhang.github.io/Humanoid-Horizon-project-page/)**|
-|**2026-10-13**|**iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction**|Unconfirmed|[2610.08120](http://arxiv.org/abs/2610.08120)|null|
-|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
-|**2026-10-05**|**What the Elevation Map Cannot See: Semantic-Aware Locomotion and Execution-Aware Navigation for Humanoid Robot**|Unconfirmed|[2610.07396](http://arxiv.org/abs/2610.07396)|null|
-|**2026-10-05**|**R2RI: A Multi-View Event and RGB Dataset for Robot-to-Robot Interaction**|Unconfirmed|[2610.07117](http://arxiv.org/abs/2610.07117)|**[link](https://github.com/MagriniGabriele/R2RI)**|
+|**2026-10-08**|**Workhorse: Learning Robust Whole-Body Humanoid Loco-Manipulation from Human Data**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.09117)</small>|[2610.09117](http://arxiv.org/abs/2610.09117)|**[link](https://hybridrobotics.github.io/workhorse/)**|
+|**2026-10-06**|**PhoneBot: A Low-Cost Open Humanoid Robot Platform Reusing Smartphones**|University of California, Los Angeles <small>[Source](https://arxiv.org/html/2610.08737)</small>|[2610.08737](http://arxiv.org/abs/2610.08737)|null|
+|**2026-10-06**|**Humanoid Horizon: Extending Task Horizon in Whole-Body Loco-Manipulation via Parallel Training, Dynamic Starting, and Reward Gating**|The University of Manchester<br>University of Science <small>[Source](https://arxiv.org/html/2610.08320)</small>|[2610.08320](http://arxiv.org/abs/2610.08320)|**[link](https://haozhuo-zhang.github.io/Humanoid-Horizon-project-page/)**|
+|**2026-10-13**|**iGPC: Generative Motion Priors for Object-Aware Humanoid Interaction**|Mohamed bin Zayed University of Artificial Intelligence<br>MBZUAI <small>[Source](https://arxiv.org/html/2610.08120)</small>|[2610.08120](http://arxiv.org/abs/2610.08120)|null|
+|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Stanford University<br>Toyota <small>[Source](https://arxiv.org/html/2610.07511)</small>|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
+|**2026-10-05**|**What the Elevation Map Cannot See: Semantic-Aware Locomotion and Execution-Aware Navigation for Humanoid Robot**|University of Florida<br>FL <small>[Source](https://arxiv.org/html/2610.07396)</small>|[2610.07396](http://arxiv.org/abs/2610.07396)|null|
+|**2026-10-05**|**R2RI: A Multi-View Event and RGB Dataset for Robot-to-Robot Interaction**|University of Florence<br>University of Modena and Reggio Emilia <small>[Source](https://arxiv.org/html/2610.07117)</small>|[2610.07117](http://arxiv.org/abs/2610.07117)|**[link](https://github.com/MagriniGabriele/R2RI)**|
 |**2026-10-05**|**BRACE: Adapting Whole-Body References for Force and Terrain Aware Humanoid Motion Tracking**|Unconfirmed|[2610.07052](http://arxiv.org/abs/2610.07052)|null|
-|**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
-|**2026-10-09**|**Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot**|Unconfirmed|[2610.06153](http://arxiv.org/abs/2610.06153)|null|
-|**2026-10-05**|**From Social Reasoning to Embodied Interaction: An Agentic Framework for Social Robots**|Unconfirmed|[2610.05964](http://arxiv.org/abs/2610.05964)|null|
-|**2026-10-05**|**DASH: A da Vinci Adapter for Serial-link and Humanoid Robots as an Accessible Platform for Surgical Robotics Research**|Unconfirmed|[2610.05792](http://arxiv.org/abs/2610.05792)|**[link](https://github.com/sarawickenhiser/DASH_open_source)**|
-|**2026-10-05**|**Virtual model control for compliant reaching under uncertainties**|Unconfirmed|[2610.05695](http://arxiv.org/abs/2610.05695)|null|
+|**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|University of Illinois Urbana-Champaign<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.06850)</small>|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
+|**2026-10-09**|**Talk, Render, Act: Integrating Social Gesture and Digital Face with Synchronized Speech for Conversational Humanoid Robot**|United Arab Emirates University<br>UAE <small>[Source](https://arxiv.org/html/2610.06153)</small>|[2610.06153](http://arxiv.org/abs/2610.06153)|null|
+|**2026-10-05**|**From Social Reasoning to Embodied Interaction: An Agentic Framework for Social Robots**|ShanghaiTech University<br>InstAdapt <small>[Source](https://arxiv.org/html/2610.05964)</small>|[2610.05964](http://arxiv.org/abs/2610.05964)|null|
+|**2026-10-05**|**DASH: A da Vinci Adapter for Serial-link and Humanoid Robots as an Accessible Platform for Surgical Robotics Research**|University of California San Diego <small>[Source](https://arxiv.org/html/2610.05792)</small>|[2610.05792](http://arxiv.org/abs/2610.05792)|**[link](https://github.com/sarawickenhiser/DASH_open_source)**|
+|**2026-10-05**|**Virtual model control for compliant reaching under uncertainties**|University of Cambridge <small>[Source](https://arxiv.org/html/2610.05695)</small>|[2610.05695](http://arxiv.org/abs/2610.05695)|null|
 |**2026-10-03**|**Real-Time Conformal-Seeded Hybrid Inverse Kinematics for Offset Redundant Manipulators**|Unconfirmed|[2610.04266](http://arxiv.org/abs/2610.04266)|null|
 |**2026-10-07**|**Humanoid Rickshaw Pulling: Whole-Body Locomotion under Coupled Wheeled Loads**|Unconfirmed|[2610.04238](http://arxiv.org/abs/2610.04238)|null|
 |**2026-10-06**|**KungfuAthleteBot: learning high-dynamic humanoid motion from video with unified robust recovery**|Unconfirmed|[2610.03388](http://arxiv.org/abs/2610.03388)|null|

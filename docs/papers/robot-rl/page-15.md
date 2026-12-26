@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -58,7 +58,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**LLM-guided Planar Loco-Manipulation for Quadruped Robots**|Unconfirmed|[2610.40248](https://arxiv.org/abs/2610.40248)|null|
 |**2026-10-29**|**Reinforcement Learning Under Runtime Confounding: Policy Learning and Off-Policy Evaluation**|Cornell Tech<br>Cornell University <small>[Source](https://arxiv.org/html/2610.40056)</small>|[2610.40056](https://arxiv.org/abs/2610.40056)|null|
 |**2026-10-29**|**Cheap Retrieval and Observation Credit Assignment from One Quantity: The Value of Information**|Technical University of Munich<br>Nanjing University <small>[Source](https://arxiv.org/html/2610.40030)</small>|[2610.40030](https://arxiv.org/abs/2610.40030)|**[link](https://corl2026-memory.github.io/)**|
-|**2026-10-29**|**Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids**|National University of Singapore<br>Shenzhen EngineAI Robotics Technology Co <small>[Source](https://arxiv.org/html/2610.40003)</small>|[2610.40003](https://arxiv.org/abs/2610.40003)|null|
+|**2026-10-29**|**Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids**|National University of Singapore<br>EngineAI <small>[Source](https://arxiv.org/html/2610.40003)</small>|[2610.40003](https://arxiv.org/abs/2610.40003)|null|
 |**2026-10-29**|**Event2Reward: Learning Robotic Rewards from Progress Relations**|Peking University<br>JD Explore Academy <small>[Source](https://arxiv.org/html/2610.39212)</small>|[2610.39212](https://arxiv.org/abs/2610.39212)|null|
 |**2026-10-28**|**Robotic Data Inoculation**|Unconfirmed|[2610.39054](https://arxiv.org/abs/2610.39054)|null|
 |**2026-10-28**|**Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models**|Northeastern University<br>USC Institute for Creative Technologies <small>[Source](https://arxiv.org/html/2610.38661)</small>|[2610.38661](https://arxiv.org/abs/2610.38661)|**[link](https://github.com/jiuyixu25/QbD-VLA}{)**|

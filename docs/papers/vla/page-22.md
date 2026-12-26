@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,37 +38,37 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-10-06**|**WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses**|Unconfirmed|[2610.08526](http://arxiv.org/abs/2610.08526)|null|
-|**2026-10-06**|**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**|Unconfirmed|[2610.08444](http://arxiv.org/abs/2610.08444)|null|
+|**2026-10-06**|**WareFly-VLA: A Vision-Language-Action Framework for UAV Navigation and Human Tracking in Smart Warehouses**|VinRobotics <small>[Source](https://arxiv.org/html/2610.08526)</small>|[2610.08526](http://arxiv.org/abs/2610.08526)|null|
+|**2026-10-06**|**ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference**|National University of Singapore<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.08444)</small>|[2610.08444](http://arxiv.org/abs/2610.08444)|null|
 |**2026-10-06**|**MIM-VLA: Learning Physical Interaction Representations from Gripper Motor Feedback**|Unconfirmed|[2610.08425](http://arxiv.org/abs/2610.08425)|null|
-|**2026-10-06**|**VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation**|Unconfirmed|[2610.08220](http://arxiv.org/abs/2610.08220)|null|
-|**2026-10-06**|**ViDAL: A Visual Dynamics-Grounded Action Latent Space for Vision-Language-Action Models**|Unconfirmed|[2610.08150](http://arxiv.org/abs/2610.08150)|null|
-|**2026-10-06**|**VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models**|Unconfirmed|[2610.08133](http://arxiv.org/abs/2610.08133)|**[link](https://github.com/du-owen/VLA-ACL)**|
-|**2026-10-06**|**Adapting Vision-Language-Action Models to Unknown Visual Disruptions During Execution**|Unconfirmed|[2610.07946](http://arxiv.org/abs/2610.07946)|null|
-|**2026-10-06**|**StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models**|Unconfirmed|[2610.07756](http://arxiv.org/abs/2610.07756)|**[link](https://dicomsky.github.io/projects/stairvla)**|
+|**2026-10-06**|**VOMMI: Collecting and Leveraging Portable Demonstrations for Mobile Manipulation**|ZJU<br>Shanghai AI Lab <small>[Source](https://arxiv.org/html/2610.08220)</small>|[2610.08220](http://arxiv.org/abs/2610.08220)|null|
+|**2026-10-06**|**ViDAL: A Visual Dynamics-Grounded Action Latent Space for Vision-Language-Action Models**|CASIA<br>UCAS <small>[Source](https://arxiv.org/html/2610.08150)</small>|[2610.08150](http://arxiv.org/abs/2610.08150)|null|
+|**2026-10-06**|**VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models**|ETH Zurich<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.08133)</small>|[2610.08133](http://arxiv.org/abs/2610.08133)|**[link](https://github.com/du-owen/VLA-ACL)**|
+|**2026-10-06**|**Adapting Vision-Language-Action Models to Unknown Visual Disruptions During Execution**|UNIST <small>[Source](https://arxiv.org/html/2610.07946)</small>|[2610.07946](http://arxiv.org/abs/2610.07946)|null|
+|**2026-10-06**|**StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models**|Michigan State University<br>Ant Technology U.S <small>[Source](https://arxiv.org/html/2610.07756)</small>|[2610.07756](http://arxiv.org/abs/2610.07756)|**[link](https://dicomsky.github.io/projects/stairvla)**|
 |**2026-10-06**|**ESP: Energy-Score Policy for One-Step Multimodal Action Generation**|Unconfirmed|[2610.07696](http://arxiv.org/abs/2610.07696)|null|
-|**2026-10-06**|**SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining**|Unconfirmed|[2610.07652](http://arxiv.org/abs/2610.07652)|null|
-|**2026-10-06**|**BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation**|Unconfirmed|[2610.07594](http://arxiv.org/abs/2610.07594)|**[link](https://github.com/swirl-uk/BiGym2)**|
+|**2026-10-06**|**SMART: Zero-Shot Sim-to-Real Articulated Object Manipulation via Large-Scale Synthetic Pretraining**|Institute of Artificial Intelligence<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2610.07652)</small>|[2610.07652](http://arxiv.org/abs/2610.07652)|null|
+|**2026-10-06**|**BiGym 2.0: Benchmarking Learned and Agent-Developed Policies for Humanoid Household Manipulation**|Imperial College London <small>[Source](https://arxiv.org/html/2610.07594)</small>|[2610.07594](http://arxiv.org/abs/2610.07594)|**[link](https://github.com/swirl-uk/BiGym2)**|
 |**2026-10-06**|**Seeing the Invisible: Physics-Guided Visual Prompting for Temperature- and Radiation-Aware VLA Navigation**|Unconfirmed|[2610.07558](http://arxiv.org/abs/2610.07558)|null|
 |**2026-10-05**|**PlaySuite: A Large-Scale Benchmark for Interactive Visual Intelligence**|Unconfirmed|[2610.07127](http://arxiv.org/abs/2610.07127)|null|
-|**2026-10-05**|**Recursive Video In-Context Learning for Agentic Robot**|Unconfirmed|[2610.06843](http://arxiv.org/abs/2610.06843)|null|
-|**2026-10-05**|**SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models**|Unconfirmed|[2610.06598](http://arxiv.org/abs/2610.06598)|**[link](https://github.com/Wang-Xiaodong1899/SimForcing)**|
-|**2026-10-05**|**Wiring Matters: Injection Topology and Initialization of Affordance Heads in Vision-Language-Action Policies**|Unconfirmed|[2610.06318](http://arxiv.org/abs/2610.06318)|null|
-|**2026-10-05**|**VLA-ZO: Fast Zeroth-Order Adaptation for Vision-Language-Action Models**|Unconfirmed|[2610.06271](http://arxiv.org/abs/2610.06271)|null|
-|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|Unconfirmed|[2610.06235](http://arxiv.org/abs/2610.06235)|null|
+|**2026-10-05**|**Recursive Video In-Context Learning for Agentic Robot**|University of Central Florida<br>University of Southern California <small>[Source](https://arxiv.org/html/2610.06843)</small>|[2610.06843](http://arxiv.org/abs/2610.06843)|null|
+|**2026-10-05**|**SimForcing: Distilling Simulation Motion Priors into Real-Domain Robot World Models**|Peking University<br>Guangzhou Frontop Digital Creative Technology Co <small>[Source](https://arxiv.org/html/2610.06598)</small>|[2610.06598](http://arxiv.org/abs/2610.06598)|**[link](https://github.com/Wang-Xiaodong1899/SimForcing)**|
+|**2026-10-05**|**Wiring Matters: Injection Topology and Initialization of Affordance Heads in Vision-Language-Action Policies**|Drexel University<br>PA <small>[Source](https://arxiv.org/html/2610.06318)</small>|[2610.06318](http://arxiv.org/abs/2610.06318)|null|
+|**2026-10-05**|**VLA-ZO: Fast Zeroth-Order Adaptation for Vision-Language-Action Models**|UNIST <small>[Source](https://arxiv.org/html/2610.06271)</small>|[2610.06271](http://arxiv.org/abs/2610.06271)|null|
+|**2026-10-05**|**Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies**|HKU<br>CUHK(SZ) <small>[Source](https://arxiv.org/html/2610.06235)</small>|[2610.06235](http://arxiv.org/abs/2610.06235)|null|
 |**2026-10-05**|**Arm-wise Compositional Generalization in Dual-Arm Vision-Language-Action Models**|Unconfirmed|[2610.06184](http://arxiv.org/abs/2610.06184)|null|
-|**2026-10-05**|**How (and How Not) to Use Data Augmentation in VLA Post-Training**|Unconfirmed|[2610.05994](http://arxiv.org/abs/2610.05994)|**[link](https://bramgrooten.nl/vla-augm/)**|
-|**2026-10-05**|**OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies**|Unconfirmed|[2610.05878](http://arxiv.org/abs/2610.05878)|null|
-|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Unconfirmed|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
-|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|Unconfirmed|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-04**|**When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models**|Unconfirmed|[2610.05492](http://arxiv.org/abs/2610.05492)|null|
+|**2026-10-05**|**How (and How Not) to Use Data Augmentation in VLA Post-Training**|TU Eindhoven <small>[Source](https://arxiv.org/html/2610.05994)</small>|[2610.05994](http://arxiv.org/abs/2610.05994)|**[link](https://bramgrooten.nl/vla-augm/)**|
+|**2026-10-05**|**OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies**|Carl von Ossietzky University of Oldenburg<br>Huadian Electric Power Research Institute <small>[Source](https://arxiv.org/html/2610.05878)</small>|[2610.05878](http://arxiv.org/abs/2610.05878)|null|
+|**2026-10-05**|**What the Guard Misses, the Robot Executes: Implied Harm in VLA Instructions**|Columbia University <small>[Source](https://arxiv.org/html/2610.05818)</small>|[2610.05818](http://arxiv.org/abs/2610.05818)|null|
+|**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|KAIST<br>GIST <small>[Source](https://arxiv.org/html/2610.05719)</small>|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
+|**2026-10-04**|**When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models**|Tulane University<br>Aalto University <small>[Source](https://arxiv.org/html/2610.05492)</small>|[2610.05492](http://arxiv.org/abs/2610.05492)|null|
 |**2026-10-04**|**EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation**|Unconfirmed|[2610.05418](http://arxiv.org/abs/2610.05418)|null|
 |**2026-10-04**|**When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA**|Unconfirmed|[2610.05273](http://arxiv.org/abs/2610.05273)|null|
-|**2026-10-04**|**Vela: Scaling Vision-Language-Action Models with Adaptive Action Curve Parametrization**|Unconfirmed|[2610.05230](http://arxiv.org/abs/2610.05230)|null|
-|**2026-10-04**|**A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies**|Unconfirmed|[2610.05166](http://arxiv.org/abs/2610.05166)|null|
-|**2026-10-04**|**Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design**|Unconfirmed|[2610.05062](http://arxiv.org/abs/2610.05062)|null|
-|**2026-10-04**|**GeoBridge-VLA: Geometry-Aware Residual Adaptation for Vision-Language-Action Models**|Unconfirmed|[2610.05026](http://arxiv.org/abs/2610.05026)|null|
-|**2026-10-04**|**Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA**|Unconfirmed|[2610.05025](http://arxiv.org/abs/2610.05025)|null|
+|**2026-10-04**|**Vela: Scaling Vision-Language-Action Models with Adaptive Action Curve Parametrization**|Fudan University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2610.05230)</small>|[2610.05230](http://arxiv.org/abs/2610.05230)|null|
+|**2026-10-04**|**A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies**|Huawei<br>Huawei Noah&#x27;s Ark Lab TU Berlin <small>[Source](https://arxiv.org/html/2610.05166)</small>|[2610.05166](http://arxiv.org/abs/2610.05166)|null|
+|**2026-10-04**|**Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design**|KAIST <small>[Source](https://arxiv.org/html/2610.05062)</small>|[2610.05062](http://arxiv.org/abs/2610.05062)|null|
+|**2026-10-04**|**GeoBridge-VLA: Geometry-Aware Residual Adaptation for Vision-Language-Action Models**|Gachon University <small>[Source](https://arxiv.org/html/2610.05026)</small>|[2610.05026](http://arxiv.org/abs/2610.05026)|null|
+|**2026-10-04**|**Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA**|KAIST <small>[Source](https://arxiv.org/html/2610.05025)</small>|[2610.05025](http://arxiv.org/abs/2610.05025)|null|
 |**2026-10-04**|**DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling**|Unconfirmed|[2610.04933](http://arxiv.org/abs/2610.04933)|null|
 |**2026-10-02**|**Detect and Suppress: A Mechanistic Defense against Adversarial Patches in VLA Models**|Unconfirmed|[2610.03498](http://arxiv.org/abs/2610.03498)|null|
 |**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|Unconfirmed|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|

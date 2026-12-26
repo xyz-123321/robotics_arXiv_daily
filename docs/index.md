@@ -5,7 +5,7 @@ layout: default
 <link rel="stylesheet" href="./assets/pagination.css">
 <script defer src="./assets/reading.js"></script>
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./README.html#usage)
 
 研究方向与任务标签可交叉归类；以下是本站自定义专题，非 arXiv 官方学科分类。
@@ -16,7 +16,7 @@ Institutions are extracted from paper affiliations. Up to two distinct instituti
 
 各栏目每页 50 篇，首页展示各栏目的第 1 页；使用页码或“下一页”浏览历史论文。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 **Research topics**
 

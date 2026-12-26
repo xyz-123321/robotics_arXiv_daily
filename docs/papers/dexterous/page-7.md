@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -54,15 +54,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-07**|**OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.10855)</small>|[2610.10855](http://arxiv.org/abs/2610.10855)|**[link](https://hydrofoooil.github.io/OmniHOI/)**|
 |**2026-10-07**|**Cross-Embodiment Robot Foundation World Models with Latent Actions**|Stanford University <small>[Source](https://arxiv.org/html/2610.10846)</small>|[2610.10846](http://arxiv.org/abs/2610.10846)|null|
 |**2026-10-07**|**Temporal Visuo-Tactile Learning for Dexterous Grasp Stability**|TU Dresden <small>[Source](https://arxiv.org/html/2610.10283)</small>|[2610.10283](http://arxiv.org/abs/2610.10283)|**[link](https://lasr-lab.github.io/dexterous-grasp-stability/)**|
-|**2026-10-07**|**Co ${}^{2}$ Skill: Whole-Body Control via Skill Composition for Long-Horizon Human-Environment Interaction**|Unconfirmed|[2610.09291](http://arxiv.org/abs/2610.09291)|**[link](https://canoneod.github.io/projects/coskill/)**|
+|**2026-10-07**|**Co ${}^{2}$ Skill: Whole-Body Control via Skill Composition for Long-Horizon Human-Environment Interaction**|Hanbyul Joo Department of Computer Science Seoul National University <small>[Source](https://arxiv.org/html/2610.09291)</small>|[2610.09291](http://arxiv.org/abs/2610.09291)|**[link](https://canoneod.github.io/projects/coskill/)**|
 |**2026-10-06**|**EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation**|Unconfirmed|[2610.07969](http://arxiv.org/abs/2610.07969)|null|
-|**2026-10-06**|**EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors**|Unconfirmed|[2610.07681](http://arxiv.org/abs/2610.07681)|**[link](https://eigendexplore.github.io/)**|
-|**2026-10-05**|**ReDex: Repairing Sim-to-Real Dexterous Policies by Finger-Level Compliant Interaction**|Unconfirmed|[2610.07525](http://arxiv.org/abs/2610.07525)|null|
-|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Unconfirmed|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
-|**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|Unconfirmed|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
-|**2026-10-05**|**DexForge: High-Fidelity Physics-Informed Dexterous Retargeting**|Unconfirmed|[2610.06331](http://arxiv.org/abs/2610.06331)|null|
+|**2026-10-06**|**EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors**|Stanford University <small>[Source](https://arxiv.org/html/2610.07681)</small>|[2610.07681](http://arxiv.org/abs/2610.07681)|**[link](https://eigendexplore.github.io/)**|
+|**2026-10-05**|**ReDex: Repairing Sim-to-Real Dexterous Policies by Finger-Level Compliant Interaction**|Xianyi Cheng Amazon<br>Duke University <small>[Source](https://arxiv.org/html/2610.07525)</small>|[2610.07525](http://arxiv.org/abs/2610.07525)|null|
+|**2026-10-05**|**MobileVISTA: Generative Data Augmentation for Pose Generalization in Mobile Manipulation**|Stanford University<br>Toyota <small>[Source](https://arxiv.org/html/2610.07511)</small>|[2610.07511](http://arxiv.org/abs/2610.07511)|null|
+|**2026-10-05**|**InterMimicGen: Scaling Humanoid Loco-Manipulation through Self-Evolving Motion Imitation**|University of Illinois Urbana-Champaign<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.06850)</small>|[2610.06850](http://arxiv.org/abs/2610.06850)|**[link](https://sirui-xu.github.io/InterMimicGen)**|
+|**2026-10-05**|**DexForge: High-Fidelity Physics-Informed Dexterous Retargeting**|Tongji University<br>Shanghai Research Institute for Intelligent Autonomous Systems <small>[Source](https://arxiv.org/html/2610.06331)</small>|[2610.06331](http://arxiv.org/abs/2610.06331)|null|
 |**2026-10-04**|**VICON: Visual-Inertial-Contact based Hand-Object Tracking for Manipulation Datasets**|Unconfirmed|[2610.05180](http://arxiv.org/abs/2610.05180)|**[link](https://github.com/VICON-dataset/dataset)**|
-|**2026-10-04**|**Now You Feel It, Now You See Me: Digital-Twin-based Teleoperation Interface for Dexterous Manipulation**|Unconfirmed|[2610.05081](http://arxiv.org/abs/2610.05081)|null|
+|**2026-10-04**|**Now You Feel It, Now You See Me: Digital-Twin-based Teleoperation Interface for Dexterous Manipulation**|Robotics<br>DGIST <small>[Source](https://arxiv.org/html/2610.05081)</small>|[2610.05081](http://arxiv.org/abs/2610.05081)|null|
 |**2026-10-03**|**PatternDex: Learning Interaction Patterns to Guide Reinforcement Learning of Bimanual Dexterous Manipulation of Articulated Objects**|Unconfirmed|[2610.04765](http://arxiv.org/abs/2610.04765)|**[link](https://patterndex.github.io/PatternDex/)**|
 |**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Unconfirmed|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
 |**2026-10-03**|**TacOT: Learning Contact-Rich Dexterous Manipulation from Human Demonstrations via Tactile-Guided Optimal Transport**|Unconfirmed|[2610.04363](http://arxiv.org/abs/2610.04363)|null|

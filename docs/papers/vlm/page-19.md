@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -54,40 +54,40 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-07**|**Beyond Anonymous Captions: Grounding Character Identity in Video Captioning and Question Answering**|Institut Polytechnique de Paris<br>Moments Lab Research <small>[Source](https://arxiv.org/html/2610.10163)</small>|[2610.10163](http://arxiv.org/abs/2610.10163)|**[link](https://github.com/momentslab/beyond-anonymous-captions)**|
 |**2026-10-07**|**HeiCo-FOCUS: A Clinically Grounded Dataset for Long-Context Video Understanding**|Unconfirmed|[2610.10156](http://arxiv.org/abs/2610.10156)|**[link](https://github.com/IMSY-DKFZ/orena-focus)**|
 |**2026-10-07**|**Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions**|The University of Queensland<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.09941)</small>|[2610.09941](http://arxiv.org/abs/2610.09941)|**[link](https://github.com/womeimingzi/OrthoPurify)**|
-|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|Unconfirmed|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
-|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Unconfirmed|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
-|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|Unconfirmed|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
-|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|Unconfirmed|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
+|**2026-10-07**|**Inverting Multi-Vector Visual Document Indices**|Aalto University <small>[Source](https://arxiv.org/html/2610.09920)</small>|[2610.09920](http://arxiv.org/abs/2610.09920)|null|
+|**2026-10-07**|**FedSSMCoOp: SSM Encoders for light-weight Federated Prompt Learning for Few-shot Classification**|Indian Institute of Technology Hyderabad <small>[Source](https://arxiv.org/html/2610.09907)</small>|[2610.09907](http://arxiv.org/abs/2610.09907)|null|
+|**2026-10-07**|**UltraText Bench: A Comprehensive Bilingual Benchmark for Evaluating Visual Text Rendering in Image Generation**|Westlake University<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.09823)</small>|[2610.09823](http://arxiv.org/abs/2610.09823)|**[link](https://github.com/LINs-lab/UltraText_Bench)**|
+|**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|ETH Zurich <small>[Source](https://arxiv.org/html/2610.09781)</small>|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
 |**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
-|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|Unconfirmed|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
-|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|Unconfirmed|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
+|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|The Hong Kong University of Science and Technology<br>Beihang University <small>[Source](https://arxiv.org/html/2610.09708)</small>|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
+|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|University of Electronic Science and Technology of China<br>Southwestern University of Finance and Economics <small>[Source](https://arxiv.org/html/2610.09703)</small>|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
 |**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|Unconfirmed|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
-|**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Unconfirmed|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
-|**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|Unconfirmed|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
-|**2026-10-07**|**It Is Not Seeing the Hazard: A Frozen Vision-Language Safety Score Measures Its Caption Bank**|Unconfirmed|[2610.09517](http://arxiv.org/abs/2610.09517)|null|
-|**2026-10-06**|**World Models' Last Exam in Physics**|Unconfirmed|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
-|**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|Unconfirmed|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
-|**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|Unconfirmed|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
+|**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Technische Universität Berlin <small>[Source](https://arxiv.org/html/2610.09588)</small>|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
+|**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.09550)</small>|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
+|**2026-10-07**|**It Is Not Seeing the Hazard: A Frozen Vision-Language Safety Score Measures Its Caption Bank**|Iowa State University <small>[Source](https://arxiv.org/html/2610.09517)</small>|[2610.09517](http://arxiv.org/abs/2610.09517)|null|
+|**2026-10-06**|**World Models' Last Exam in Physics**|Navers Lab<br>AI <small>[Source](https://arxiv.org/html/2610.08791)</small>|[2610.08791](http://arxiv.org/abs/2610.08791)|null|
+|**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|The University of Hong Kong<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.08784)</small>|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
+|**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|University of Rochester<br>Adobe Research <small>[Source](https://arxiv.org/html/2610.08779)</small>|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
 |**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Unconfirmed|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
-|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|Unconfirmed|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
+|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|University of Electronic Science and Technology of China<br>Chongqing University <small>[Source](https://arxiv.org/html/2610.08659)</small>|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
 |**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|Unconfirmed|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
 |**2026-10-06**|**Image Bitstream Fine-grained Understanding for Privacy-Friendly AIoT**|Unconfirmed|[2610.08414](http://arxiv.org/abs/2610.08414)|null|
-|**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|Unconfirmed|[2610.08407](http://arxiv.org/abs/2610.08407)|null|
-|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|Unconfirmed|[2610.08401](http://arxiv.org/abs/2610.08401)|null|
-|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|Unconfirmed|[2610.08344](http://arxiv.org/abs/2610.08344)|null|
+|**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|Tel Aviv University <small>[Source](https://arxiv.org/html/2610.08407)</small>|[2610.08407](http://arxiv.org/abs/2610.08407)|null|
+|**2026-10-06**|**GeoPID: Decomposing and Steering Visual Information in Vision-Language Models**|Georgia Institute of Technology<br>Amazon <small>[Source](https://arxiv.org/html/2610.08401)</small>|[2610.08401](http://arxiv.org/abs/2610.08401)|null|
+|**2026-10-06**|**Event-Driven Proactive Robot Assistance through Vision-Language Reasoning**|The University of Osaka<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2610.08344)</small>|[2610.08344](http://arxiv.org/abs/2610.08344)|null|
 |**2026-10-06**|**Compact Robot Policies Need Fine-Grained Visual Representations**|Unconfirmed|[2610.08183](http://arxiv.org/abs/2610.08183)|null|
 |**2026-10-06**|**The Failure Is in the Readout: Fine-Grained Emotion Recognition Benchmarks Measure Elicitation, Not Perception**|Unconfirmed|[2610.08162](http://arxiv.org/abs/2610.08162)|null|
-|**2026-10-06**|**PhysTacGen: Physics-Aware Visual-Tactile Sensor Image Generation**|Unconfirmed|[2610.08068](http://arxiv.org/abs/2610.08068)|**[link](https://github.com/VDIGPKU/PhysTacGen)**|
+|**2026-10-06**|**PhysTacGen: Physics-Aware Visual-Tactile Sensor Image Generation**|Wangxuan Institute of Computer Technology<br>Peking University <small>[Source](https://arxiv.org/html/2610.08068)</small>|[2610.08068](http://arxiv.org/abs/2610.08068)|**[link](https://github.com/VDIGPKU/PhysTacGen)**|
 |**2026-10-06**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Unconfirmed|[2610.07982](http://arxiv.org/abs/2610.07982)|null|
-|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|Unconfirmed|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
-|**2026-10-06**|**Unsupervised Long-Tailed Adaptation of Vision-Language Models**|Unconfirmed|[2610.07903](http://arxiv.org/abs/2610.07903)|null|
-|**2026-10-06**|**Reading, Not Manipulating: Leveraging Router Logits for Multimodal Safety in MoE Vision-Language Models**|Unconfirmed|[2610.07774](http://arxiv.org/abs/2610.07774)|null|
-|**2026-10-06**|**Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs**|Unconfirmed|[2610.07729](http://arxiv.org/abs/2610.07729)|null|
-|**2026-10-06**|**Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling**|Unconfirmed|[2610.07689](http://arxiv.org/abs/2610.07689)|null|
-|**2026-10-05**|**Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding**|Unconfirmed|[2610.06611](http://arxiv.org/abs/2610.06611)|null|
-|**2026-10-05**|**BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning**|Unconfirmed|[2610.06571](http://arxiv.org/abs/2610.06571)|null|
-|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|Unconfirmed|[2610.06510](http://arxiv.org/abs/2610.06510)|null|
-|**2026-10-05**|**SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs**|Unconfirmed|[2610.06413](http://arxiv.org/abs/2610.06413)|**[link](https://github.com/spatialchain/SpatialChainBenchmark)**|
+|**2026-10-06**|**TF-PRVR: Training-Free Partially Relevant Video Retrieval**|Chanho EomChung-Ang University <small>[Source](https://arxiv.org/html/2610.07925)</small>|[2610.07925](http://arxiv.org/abs/2610.07925)|null|
+|**2026-10-06**|**Unsupervised Long-Tailed Adaptation of Vision-Language Models**|Southeast University<br>Saint Francis University <small>[Source](https://arxiv.org/html/2610.07903)</small>|[2610.07903](http://arxiv.org/abs/2610.07903)|null|
+|**2026-10-06**|**Reading, Not Manipulating: Leveraging Router Logits for Multimodal Safety in MoE Vision-Language Models**|University of Washington<br>New York University <small>[Source](https://arxiv.org/html/2610.07774)</small>|[2610.07774](http://arxiv.org/abs/2610.07774)|null|
+|**2026-10-06**|**Foveated Compression: Selective High-Resolution Preservation for Token-Efficient VLMs**|ETRI<br>Kyung Hee University <small>[Source](https://arxiv.org/html/2610.07729)</small>|[2610.07729](http://arxiv.org/abs/2610.07729)|null|
+|**2026-10-06**|**Unlocking Fine-Grained Perception in CLIP via Structurally-Aware Latent Masked Modeling**|South China University<br>of Technology <small>[Source](https://arxiv.org/html/2610.07689)</small>|[2610.07689](http://arxiv.org/abs/2610.07689)|null|
+|**2026-10-05**|**Lens3D: Target-Conditioned Visual Foveation for Fine-Grained 3D Understanding**|Zhejiang University<br>LIGHTSPEED <small>[Source](https://arxiv.org/html/2610.06611)</small>|[2610.06611](http://arxiv.org/abs/2610.06611)|null|
+|**2026-10-05**|**BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning**|University of Texas Health Science Center at Houston<br>University of Alabama at Birmingham <small>[Source](https://arxiv.org/html/2610.06571)</small>|[2610.06571](http://arxiv.org/abs/2610.06571)|null|
+|**2026-10-05**|**MarvisNav: Making Memory Visible on Route Choices for Zero-Shot Object Navigation**|University College London<br>University of London <small>[Source](https://arxiv.org/html/2610.06510)</small>|[2610.06510](http://arxiv.org/abs/2610.06510)|null|
+|**2026-10-05**|**SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs**|AKCIT <small>[Source](https://arxiv.org/html/2610.06413)</small>|[2610.06413](http://arxiv.org/abs/2610.06413)|**[link](https://github.com/spatialchain/SpatialChainBenchmark)**|
 
 </div>
 

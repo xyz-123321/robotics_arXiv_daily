@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-25 13:53（北京时间）。
+最近成功抓取：2026-12-26 13:46（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -75,19 +75,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-07**|**Q-Learning with Scalar Adjoint Matching**|KAIST<br>RLWRLD <small>[Source](https://arxiv.org/html/2610.10437)</small>|[2610.10437](http://arxiv.org/abs/2610.10437)|null|
 |**2026-10-07**|**Do Vision-Language-Action Models Understand Instructions? A Mechanistic Interpretability Study on Language Grounding**|The University of Manchester <small>[Source](https://arxiv.org/html/2610.10178)</small>|[2610.10178](http://arxiv.org/abs/2610.10178)|null|
 |**2026-10-07**|**Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization**|Nanjing University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2610.09943)</small>|[2610.09943](http://arxiv.org/abs/2610.09943)|null|
-|**2026-10-07**|**Juno: Taming Predictive Latents for Vision-Language-Action Models**|Unconfirmed|[2610.09940](http://arxiv.org/abs/2610.09940)|**[link](https://juno-policy.github.io/)**|
+|**2026-10-07**|**Juno: Taming Predictive Latents for Vision-Language-Action Models**|University of Science and Technology of China<br>Eastern Institute of Technology <small>[Source](https://arxiv.org/html/2610.09940)</small>|[2610.09940](http://arxiv.org/abs/2610.09940)|**[link](https://juno-policy.github.io/)**|
 |**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
-|**2026-10-07**|**SpikingVLA: Asynchronous Spiking Vision-Language-Action Models**|Unconfirmed|[2610.09710](http://arxiv.org/abs/2610.09710)|null|
-|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|Unconfirmed|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
+|**2026-10-07**|**SpikingVLA: Asynchronous Spiking Vision-Language-Action Models**|\[0.3em\] University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2610.09710)</small>|[2610.09710](http://arxiv.org/abs/2610.09710)|null|
+|**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|The Hong Kong University of Science and Technology<br>Beihang University <small>[Source](https://arxiv.org/html/2610.09708)</small>|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
 |**2026-10-07**|**RoboPace: Contact-Aware Time-Optimal Retiming for Action-Chunk Policies**|Unconfirmed|[2610.09696](http://arxiv.org/abs/2610.09696)|**[link](https://robopace.airoa.io/)**|
 |**2026-10-07**|**Sparse Feature Policy Unlearning Mitigates State Hallucination in Vision-Language-Action Models**|Unconfirmed|[2610.09496](http://arxiv.org/abs/2610.09496)|null|
-|**2026-10-07**|**TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks**|Unconfirmed|[2610.09462](http://arxiv.org/abs/2610.09462)|null|
-|**2026-10-07**|**TempoBridge: Language-Guided Tempo Control for Vision-Language-Action Policies**|Unconfirmed|[2610.09451](http://arxiv.org/abs/2610.09451)|**[link](https://lysees.github.io/tempobridge-page/)**|
+|**2026-10-07**|**TMT: Runtime Backdoor Detection for Vision-Language-Action Policies on Unseen Tasks**|University of Auckland<br>Fudan University <small>[Source](https://arxiv.org/html/2610.09462)</small>|[2610.09462](http://arxiv.org/abs/2610.09462)|null|
+|**2026-10-07**|**TempoBridge: Language-Guided Tempo Control for Vision-Language-Action Policies**|Korea Advanced Institute of Science and Technology<br>KAIST <small>[Source](https://arxiv.org/html/2610.09451)</small>|[2610.09451](http://arxiv.org/abs/2610.09451)|**[link](https://lysees.github.io/tempobridge-page/)**|
 |**2026-10-06**|**Co-Evolving Robot Orchestrators and Policies through Deployment**|Unconfirmed|[2610.09228](http://arxiv.org/abs/2610.09228)|null|
 |**2026-10-06**|**Beyond Reconstruction: What Matters in Action Tokenization for Robot Policies?**|Unconfirmed|[2610.09170](http://arxiv.org/abs/2610.09170)|null|
 |**2026-10-06**|**DIVA: Dual-Space Intent-Aware Visual Attenuation for Vision-Language-Action Policies**|Unconfirmed|[2610.09144](http://arxiv.org/abs/2610.09144)|null|
-|**2026-10-06**|**PAIR: Bridging Perception and Action in Vision-Language-Action Models**|Unconfirmed|[2610.09016](http://arxiv.org/abs/2610.09016)|null|
-|**2026-10-06**|**CARE: Certifying Acceleration for Vision-Language-Action Inference**|Unconfirmed|[2610.08917](http://arxiv.org/abs/2610.08917)|null|
+|**2026-10-06**|**PAIR: Bridging Perception and Action in Vision-Language-Action Models**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.09016)</small>|[2610.09016](http://arxiv.org/abs/2610.09016)|null|
+|**2026-10-06**|**CARE: Certifying Acceleration for Vision-Language-Action Inference**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.08917)</small>|[2610.08917](http://arxiv.org/abs/2610.08917)|null|
 
 </div>
 
