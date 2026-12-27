@@ -78,7 +78,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-27**|**Parvulus: A 10M-Scale World Action Model for Robot Manipulation**|Huawei Technologies Canada <small>[Source](https://arxiv.org/html/2611.37870)</small>|[2611.37870](https://arxiv.org/abs/2611.37870)|null|
 |**2026-11-27**|**ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision**|Unconfirmed|[2611.37854](https://arxiv.org/abs/2611.37854)|null|
 |**2026-11-27**|**Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models**|Unconfirmed|[2611.37740](https://arxiv.org/abs/2611.37740)|null|
-|**2026-11-27**|**PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching**|University of Hong Kong<br>EngineAI <small>[Source](https://arxiv.org/html/2611.37622)</small>|[2611.37622](https://arxiv.org/abs/2611.37622)|null|
+|**2026-11-27**|**PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching**|University of Hong Kong<br>EngineAI Robotics Inc <small>[Source](https://arxiv.org/html/2611.37622)</small>|[2611.37622](https://arxiv.org/abs/2611.37622)|null|
 |**2026-11-27**|**How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents**|National University of Singapore<br>SMART <small>[Source](https://arxiv.org/html/2611.37509)</small>|[2611.37509](https://arxiv.org/abs/2611.37509)|null|
 |**2026-11-27**|**Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence**|TU Wien<br>University of Luxembourg <small>[Source](https://arxiv.org/html/2611.37248)</small>|[2611.37248](https://arxiv.org/abs/2611.37248)|null|
 |**2026-11-27**|**Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models**|University of California San Diego <small>[Source](https://arxiv.org/html/2611.37247)</small>|[2611.37247](https://arxiv.org/abs/2611.37247)|null|
@@ -87,7 +87,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-27**|**Hand2Robot: An End-user Friendly Demonstration Collection Framework to Facilitate Home Deployment of Imitation Learning**|University of New Hampshire <small>[Source](https://arxiv.org/html/2611.36978)</small>|[2611.36978](https://arxiv.org/abs/2611.36978)|null|
 |**2026-11-27**|**GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation**|The University of Tokyo<br>RIKEN <small>[Source](https://arxiv.org/html/2611.36825)</small>|[2611.36825](https://arxiv.org/abs/2611.36825)|null|
 |**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Zhejiang University<br>Westlake University <small>[Source](https://arxiv.org/html/2611.36815)</small>|[2611.36815](https://arxiv.org/abs/2611.36815)|**[link](https://sage3d-vla.github.io/)**|
-|**2026-11-27**|**SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models**|Unconfirmed|[2611.36798](https://arxiv.org/abs/2611.36798)|null|
+|**2026-11-27**|**SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models**|Unconfirmed|[2611.36798](https://arxiv.org/abs/2611.36798)|**[link](https://github.com/HangyuDemo/SReWAM)**|
 
 </div>
 

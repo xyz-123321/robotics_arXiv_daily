@@ -71,7 +71,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-03**|**Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills**|Unconfirmed|[2608.01851](http://arxiv.org/abs/2608.01851)|null|
 |**2026-08-03**|**Multi-View Unified Camera Fields: Geometry-Shaped Action-Facing Representations for RGB-Only Multi-Camera VLA Policies**|Unconfirmed|[2608.01826](http://arxiv.org/abs/2608.01826)|null|
 |**2026-08-03**|**TWINS: A Tactile Wearable Isomorphic Arm Networked System for Contact-Rich Manipulation Learning**|Unconfirmed|[2608.01733](http://arxiv.org/abs/2608.01733)|null|
-|**2026-08-03**|**AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation**|Unconfirmed|[2608.01603](http://arxiv.org/abs/2608.01603)|null|
+|**2026-08-03**|**AffordTrajDP: Dynamic Affordance-Guided Visuomotor Policy Learning for Robotic Manipulation**|Unconfirmed|[2608.01603](http://arxiv.org/abs/2608.01603)|**[link](https://ethanwu962.github.io/AffordTrajDP-project/)**|
 |**2026-08-03**|**Uncovering and Mitigating Positional Blind Spots in Vision-Language-Action Models**|Unconfirmed|[2608.01573](http://arxiv.org/abs/2608.01573)|null|
 |**2026-08-02**|**Hermite Curves as Trajectory Priors for Vision-Language-Action Models**|Unconfirmed|[2608.01265](http://arxiv.org/abs/2608.01265)|**[link](https://aopolin-lv.github.io/Hermite/)**|
 |**2026-08-02**|**Sparse Meets Dense: Correspondence Guided Robotic Manipulation with Rigid-Deformable Interactions**|Unconfirmed|[2608.01083](http://arxiv.org/abs/2608.01083)|null|

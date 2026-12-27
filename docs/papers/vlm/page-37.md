@@ -49,7 +49,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-07-30**|**A Cross-Architecture Audit of Direction-Based Inference-Time Defences in Vision-Language Models**|Unconfirmed|[2607.27910](http://arxiv.org/abs/2607.27910)|null|
 |**2026-07-30**|**Unifying Adversarially Robust Model Experts in Vision-Language Models**|Unconfirmed|[2607.27897](http://arxiv.org/abs/2607.27897)|null|
 |**2026-07-30**|**Sign Language Question Answering: A New Task, Benchmark, and Baseline for Sign Language Understanding**|Unconfirmed|[2607.27826](http://arxiv.org/abs/2607.27826)|null|
-|**2026-07-30**|**Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction**|Unconfirmed|[2607.27823](http://arxiv.org/abs/2607.27823)|null|
+|**2026-07-30**|**Hallucinations Leave a Grounding Signature:Verifier-Guided Decoding for Selective Object Correction**|Unconfirmed|[2607.27823](http://arxiv.org/abs/2607.27823)|**[link](https://github.com/duyaya18/VGD)**|
 |**2026-07-30**|**MemeBench: What LVLMs Miss When Interpreting Culture-Dependent Memes**|Unconfirmed|[2607.27798](http://arxiv.org/abs/2607.27798)|null|
 |**2026-07-30**|**CXR-Retrieve: Compositional Text-to-Image Retrieval in Chest Radiography**|Unconfirmed|[2607.27779](http://arxiv.org/abs/2607.27779)|null|
 |**2026-07-30**|**Can LVLMs Uncover the Truth Behind Visual Illusions? An Analysis of Perceptual and Reasoning Capabilities**|Unconfirmed|[2607.27747](http://arxiv.org/abs/2607.27747)|**[link](https://github.com/zhaoliangjie55/EMNLP2026_Illusion)**|

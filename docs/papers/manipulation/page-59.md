@@ -76,7 +76,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-01-04**|**Online Estimation and Manipulation of Articulated Objects**|Unconfirmed|[2601.01438](http://arxiv.org/abs/2601.01438)|null|
 |**2026-01-02**|**Value Vision-Language-Action Planning & Search**|Unconfirmed|[2601.00969](http://arxiv.org/abs/2601.00969)|null|
 |**2026-01-08**|**RoboReward: General-Purpose Vision-Language Reward Models for Robotics**|Unconfirmed|[2601.00675](http://arxiv.org/abs/2601.00675)|null|
-|**2026-01-01**|**Imitation from Observations with Trajectory-Level Generative Embeddings**|Unconfirmed|[2601.00452](http://arxiv.org/abs/2601.00452)|null|
+|**2026-01-01**|**Imitation from Observations with Trajectory-Level Generative Embeddings**|Unconfirmed|[2601.00452](http://arxiv.org/abs/2601.00452)|**[link](https://github.com/YongtaoQu/TGE)**|
 |**2026-01-05**|**Compositional Diffusion with Guided Search for Long-Horizon Planning**|Unconfirmed|[2601.00126](http://arxiv.org/abs/2601.00126)|null|
 |**2025-12-31**|**Coordinated Humanoid Manipulation with Choice Policies**|Unconfirmed|[2512.25072](http://arxiv.org/abs/2512.25072)|**[link](https://choice-policy.github.io/)**|
 |**2025-12-31**|**Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow**|Unconfirmed|[2512.24766](http://arxiv.org/abs/2512.24766)|**[link](https://dream2flow.github.io/)**|

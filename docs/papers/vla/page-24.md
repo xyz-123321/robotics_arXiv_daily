@@ -39,7 +39,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
 |**2026-09-28**|**Humanoid Loco-Manipulation With Discrete VLA Model**|Unconfirmed|[2609.35709](http://arxiv.org/abs/2609.35709)|null|
-|**2026-09-28**|**F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement**|Unconfirmed|[2609.35575](http://arxiv.org/abs/2609.35575)|null|
+|**2026-09-28**|**F4R: Failure-Driven Recognition, Reconstruction, Refinement, and Redeployment for Continual Robot Self-Improvement**|Unconfirmed|[2609.35575](http://arxiv.org/abs/2609.35575)|**[link](https://yuj0e.github.io/F4R_Website)**|
 |**2026-09-28**|**Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching**|Unconfirmed|[2609.35469](http://arxiv.org/abs/2609.35469)|null|
 |**2026-09-28**|**Uni-VLaT: Whole-Body Tactile Adaptation of VLA Policies for Humanoid Loco-Manipulation**|Unconfirmed|[2609.35450](http://arxiv.org/abs/2609.35450)|null|
 |**2026-09-28**|**Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence**|Unconfirmed|[2609.35432](http://arxiv.org/abs/2609.35432)|null|
@@ -56,7 +56,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-28**|**Unified Trajectory Matching Policy Optimization: Diverse T2I Generation and VLA Generalization**|Unconfirmed|[2609.34688](http://arxiv.org/abs/2609.34688)|null|
 |**2026-09-28**|**Natural State-Prediction Accuracy can Hide Weak Controlled Responsiveness in VLA Readouts**|Unconfirmed|[2609.34684](http://arxiv.org/abs/2609.34684)|null|
 |**2026-09-28**|**The Low-Rank Structure of VLA Reinforcement Learning**|Unconfirmed|[2609.34599](http://arxiv.org/abs/2609.34599)|null|
-|**2026-09-28**|**Brain-Conditioned Action Policies for Neural Motor Decoding**|Unconfirmed|[2609.34561](http://arxiv.org/abs/2609.34561)|null|
+|**2026-09-28**|**Brain-Conditioned Action Policies for Neural Motor Decoding**|Unconfirmed|[2609.34561](http://arxiv.org/abs/2609.34561)|**[link](https://github.com/luyaoJin/BrainVLA)**|
 |**2026-09-28**|**Where Memory Belongs: Ledger, an Object Ledger for Memory-Augmented VLAs**|Unconfirmed|[2609.34554](http://arxiv.org/abs/2609.34554)|null|
 |**2026-09-28**|**Gaze Prompts: Temporally Dense Human Attention for Vision-Language-Action Fine-Tuning**|Unconfirmed|[2609.34550](http://arxiv.org/abs/2609.34550)|null|
 |**2026-09-28**|**Alignment-Guided Flow Transformer for Efficient Vision-Language-Action Policy Learning**|Unconfirmed|[2609.34467](http://arxiv.org/abs/2609.34467)|null|

@@ -76,7 +76,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-10-22**|**Using Temperature Sampling to Effectively Train Robot Learning Policies on Imbalanced Datasets**|Unconfirmed|[2510.19373](http://arxiv.org/abs/2510.19373)|null|
 |**2025-10-22**|**Imitation Learning Policy based on Multi-Step Consistent Integration Shortcut Model**|Unconfirmed|[2510.19356](http://arxiv.org/abs/2510.19356)|null|
 |**2025-10-22**|**Unified Reinforcement and Imitation Learning for Vision-Language Models**|Unconfirmed|[2510.19307](http://arxiv.org/abs/2510.19307)|**[link](https://byungkwanlee.github.io/RIL-page)**|
-|**2025-10-22**|**TARMAC: A Taxonomy for Robot Manipulation in Chemistry**|Unconfirmed|[2510.19289](http://arxiv.org/abs/2510.19289)|null|
+|**2025-10-22**|**TARMAC: A Taxonomy for Robot Manipulation in Chemistry**|Unconfirmed|[2510.19289](http://arxiv.org/abs/2510.19289)|**[link](https://tarmac-paper.github.io)**|
 |**2025-10-21**|**A Cross-Environment and Cross-Embodiment Path Planning Framework via a Conditional Diffusion Model**|Unconfirmed|[2510.19128](http://arxiv.org/abs/2510.19128)|null|
 |**2025-10-21**|**Efficient Model-Based Reinforcement Learning for Robot Control via Online Learning**|Unconfirmed|[2510.18518](http://arxiv.org/abs/2510.18518)|null|
 |**2025-10-23**|**MoTVLA: A Vision-Language-Action Model with Unified Fast-Slow Reasoning**|Unconfirmed|[2510.18337](http://arxiv.org/abs/2510.18337)|null|

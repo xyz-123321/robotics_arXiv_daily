@@ -53,7 +53,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-09**|**CrashSight: A Phase-Aware, Infrastructure-Centric Video Benchmark for Traffic Crash Scene Understanding and Reasoning**|Unconfirmed|[2604.08457](http://arxiv.org/abs/2604.08457)|null|
 |**2026-04-09**|**Entropy-Gradient Grounding: Training-Free Evidence Retrieval in Vision-Language Models**|Unconfirmed|[2604.08456](http://arxiv.org/abs/2604.08456)|**[link](https://entropy-gradient-grounding.github.io/)**|
 |**2026-04-09**|**Phantasia: Context-Adaptive Backdoors in Vision Language Models**|Unconfirmed|[2604.08395](http://arxiv.org/abs/2604.08395)|null|
-|**2026-04-09**|**PokeGym: A Visually-Driven Long-Horizon Benchmark for Vision-Language Models**|Unconfirmed|[2604.08340](http://arxiv.org/abs/2604.08340)|null|
+|**2026-04-09**|**PokeGym: A Visually-Driven Long-Horizon Benchmark for Vision-Language Models**|Unconfirmed|[2604.08340](http://arxiv.org/abs/2604.08340)|**[link](https://github.com/6lala6a/PokeGym)**|
 |**2026-04-09**|**Can Vision Language Models Judge Action Quality? An Empirical Evaluation**|Unconfirmed|[2604.08294](http://arxiv.org/abs/2604.08294)|null|
 |**2026-04-09**|**EditCaption: Human-Aligned Instruction Synthesis for Image Editing via Supervised Fine-Tuning and Direct Preference Optimization**|Unconfirmed|[2604.08213](http://arxiv.org/abs/2604.08213)|null|
 |**2026-04-09**|**Vision-Language Foundation Models for Comprehensive Automated Pavement Condition Assessment**|Unconfirmed|[2604.08212](http://arxiv.org/abs/2604.08212)|null|
