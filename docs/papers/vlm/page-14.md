@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -75,7 +75,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-29**|**M-PFT: Angular Margin for Calibrated Prompt-Tuning of Fine-Tuned Vision-Language Models**|Mohamed bin Zayed University of Artificial Intelligence<br>UAE <small>[Source](https://arxiv.org/html/2610.39861)</small>|[2610.39861](http://arxiv.org/abs/2610.39861)|null|
 |**2026-10-29**|**Aligning Medical Vision Language Models at the Capability Boundary with Entropy Adaptive Rubric Grounding**|Shanghai Jiao Tong University<br>Hunan University <small>[Source](https://arxiv.org/html/2610.39835)</small>|[2610.39835](http://arxiv.org/abs/2610.39835)|null|
 |**2026-10-29**|**Surrogate Uncertainty for Black-box Visual Grounding**|National University of Singapore<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2610.39798)</small>|[2610.39798](http://arxiv.org/abs/2610.39798)|null|
-|**2026-10-29**|**Look at Where You Think: Localization-Head Alignment for Fine-Grained Perception in Thinking VLMs**|Tsinghua University <small>[Source](https://arxiv.org/html/2610.39649)</small>|[2610.39649](http://arxiv.org/abs/2610.39649)|null|
+|**2026-10-29**|**Look at Where You Think: Localization-Head Alignment for Fine-Grained Perception in Thinking VLMs**|Computer Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.39649)</small>|[2610.39649](http://arxiv.org/abs/2610.39649)|null|
 |**2026-10-29**|**Where Do Vision Language Models Fail at 3D Reasoning?**|Unconfirmed|[2610.39639](http://arxiv.org/abs/2610.39639)|**[link](https://github.com/leduckhai/BedBench)**|
 |**2026-10-29**|**Evaluating Cultural Knowledge Editing in Vision-Language Models**|University of Edinburgh<br>Heriot-Watt University <small>[Source](https://arxiv.org/html/2610.39602)</small>|[2610.39602](http://arxiv.org/abs/2610.39602)|null|
 |**2026-10-29**|**From Reasoning to Action: Consequence-Grounded Alignment for Vision-Language-Action Models**|Peking University<br>Beijing Innovation Center of Humanoid Robotics <small>[Source](https://arxiv.org/html/2610.39543)</small>|[2610.39543](http://arxiv.org/abs/2610.39543)|**[link](https://onlyxingxingzyx.github.io/CoRAct/)**|

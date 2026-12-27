@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -68,8 +68,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**T4CT: Learning to Act from Test-Time Associative Memory**|Unconfirmed|[2611.40505](https://arxiv.org/abs/2611.40505)|**[link](https://youngju-na.github.io/T4CT/)**|
 |**2026-11-30**|**PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies**|Unconfirmed|[2611.40453](https://arxiv.org/abs/2611.40453)|null|
 |**2026-11-30**|**RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation**|Shanghai Jiao Tong University<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.40428)</small>|[2611.40428](https://arxiv.org/abs/2611.40428)|null|
-|**2026-11-30**|**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.40406)</small>|[2611.40406](https://arxiv.org/abs/2611.40406)|**[link](https://freeact.pages.dev)**|
-|**2026-11-30**|**Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation**|Capital Normal University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40348)</small>|[2611.40348](https://arxiv.org/abs/2611.40348)|null|
+|**2026-11-30**|**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**|Computer Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40406)</small>|[2611.40406](https://arxiv.org/abs/2611.40406)|**[link](https://freeact.pages.dev)**|
+|**2026-11-30**|**Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation**|Capital Normal University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2611.40348)</small>|[2611.40348](https://arxiv.org/abs/2611.40348)|null|
 |**2026-11-30**|**AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training**|Unconfirmed|[2611.40310](https://arxiv.org/abs/2611.40310)|**[link](https://research.airoa.io/publications/moma/)**|
 |**2026-11-30**|**WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations**|College of Information Sciences and Technology<br>Pennsylvania State University <small>[Source](https://arxiv.org/html/2611.40282)</small>|[2611.40282](https://arxiv.org/abs/2611.40282)|null|
 |**2026-11-30**|**QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation**|Unconfirmed|[2611.40244](https://arxiv.org/abs/2611.40244)|null|

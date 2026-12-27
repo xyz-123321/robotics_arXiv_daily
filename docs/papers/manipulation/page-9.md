@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -46,8 +46,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-30**|**Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models**|Unconfirmed|[2611.40497](https://arxiv.org/abs/2611.40497)|null|
 |**2026-11-30**|**PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies**|Unconfirmed|[2611.40453](https://arxiv.org/abs/2611.40453)|null|
 |**2026-11-30**|**RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation**|Shanghai Jiao Tong University<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.40428)</small>|[2611.40428](https://arxiv.org/abs/2611.40428)|null|
-|**2026-11-30**|**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.40406)</small>|[2611.40406](https://arxiv.org/abs/2611.40406)|**[link](https://freeact.pages.dev)**|
-|**2026-11-30**|**Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation**|Capital Normal University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40348)</small>|[2611.40348](https://arxiv.org/abs/2611.40348)|null|
+|**2026-11-30**|**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**|Computer Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.40406)</small>|[2611.40406](https://arxiv.org/abs/2611.40406)|**[link](https://freeact.pages.dev)**|
+|**2026-11-30**|**Eq.Bot: Model-Agnostic Canonicalization for Equivariant Robotic Manipulation**|Capital Normal University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2611.40348)</small>|[2611.40348](https://arxiv.org/abs/2611.40348)|null|
 |**2026-11-30**|**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**|Columbia University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2611.40331)</small>|[2611.40331](https://arxiv.org/abs/2611.40331)|null|
 |**2026-11-30**|**TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots**|Robotics<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.40277)</small>|[2611.40277](https://arxiv.org/abs/2611.40277)|null|
 |**2026-11-29**|**An Empirical Study of Data-Loading Bottlenecks (and Non-Bottlenecks) in Robotic Imitation Learning**|Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2611.40047)</small>|[2611.40047](https://arxiv.org/abs/2611.40047)|**[link](https://github.com/PAIR-data-platform/data-core-rs)**|

@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,20 +38,20 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|Unconfirmed|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
+|**2026-09-30**|**Aligning Thoughts with Answers: Probability Rewards to Tame Thinking Drift**|National University of Singapore<br>South China University <small>[Source](https://arxiv.org/html/2609.39183)</small>|[2609.39183](http://arxiv.org/abs/2609.39183)|null|
 |**2026-09-30**|**Concurrent Semantic Search and Mission Execution for LTL Missions in Unknown Environments**|Unconfirmed|[2609.39153](http://arxiv.org/abs/2609.39153)|null|
-|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Unconfirmed|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
-|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Unconfirmed|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
-|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|Unconfirmed|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
-|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|Unconfirmed|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
-|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|Unconfirmed|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
-|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|Unconfirmed|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
+|**2026-09-30**|**When Can Text Replace Vision? Structural Bottlenecks in Diagram Reasoning**|Tulane University<br>Virginia Tech Code: <small>[Source](https://arxiv.org/html/2609.39142)</small>|[2609.39142](http://arxiv.org/abs/2609.39142)|**[link](https://github.com/yunbeizhang/text-for-vision)**|
+|**2026-09-30**|**Feature-Aware Token Attack for Compression-Triggered Stealthy Failures in Large Vision-Language Models**|Beijing University of Posts and Telecommunications<br>Jiangnan University <small>[Source](https://arxiv.org/html/2609.39134)</small>|[2609.39134](http://arxiv.org/abs/2609.39134)|null|
+|**2026-09-30**|**SteerProbe: Learning to Bypass Safety Steering in Vision-Language Models**|The Hong Kong Polytechnic University<br>Anhui University <small>[Source](https://arxiv.org/html/2609.39117)</small>|[2609.39117](http://arxiv.org/abs/2609.39117)|null|
+|**2026-09-29**|**From Routing Signals to Selective Review: Visual regrounding in MoE VLMs**|University of California, Los Angeles <small>[Source](https://arxiv.org/html/2609.38111)</small>|[2609.38111](http://arxiv.org/abs/2609.38111)|null|
+|**2026-09-29**|**NeuronEye: Query-Guided Visual Concept Activation for Vision-Language Reasoning**|New York University<br>New Jersey Institute of Technology <small>[Source](https://arxiv.org/html/2609.38098)</small>|[2609.38098](http://arxiv.org/abs/2609.38098)|null|
+|**2026-09-29**|**MotorMind: Scaffolding General Vision Language Models for Zero-Shot Robot Manipulation**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2609.38078)</small>|[2609.38078](http://arxiv.org/abs/2609.38078)|null|
 |**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
 |**2026-09-29**|**It's Not What the Image Shows: Irrelevant Context Destabilises VLM Judges Without Informing Them**|Unconfirmed|[2609.37863](http://arxiv.org/abs/2609.37863)|null|
-|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|Unconfirmed|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
+|**2026-09-29**|**Can Vision-Language Models Stay Helpful When Facing Implicit Risks? Intent-Privilege OPSD for Efficient Safety-Helpfulness Alignment**|Southern University of Science and Technology<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2609.37837)</small>|[2609.37837](http://arxiv.org/abs/2609.37837)|null|
 |**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|Unconfirmed|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
-|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Unconfirmed|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
-|**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Unconfirmed|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
+|**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Southeast University<br>The University of Queensland <small>[Source](https://arxiv.org/html/2609.37759)</small>|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
+|**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Khalifa University <small>[Source](https://arxiv.org/html/2609.37681)</small>|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
 |**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Unconfirmed|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
 |**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|Unconfirmed|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
 |**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|

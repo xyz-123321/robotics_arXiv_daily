@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -70,24 +70,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-04**|**GeoBridge-VLA: Geometry-Aware Residual Adaptation for Vision-Language-Action Models**|Gachon University <small>[Source](https://arxiv.org/html/2610.05026)</small>|[2610.05026](http://arxiv.org/abs/2610.05026)|null|
 |**2026-10-04**|**Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA**|KAIST <small>[Source](https://arxiv.org/html/2610.05025)</small>|[2610.05025](http://arxiv.org/abs/2610.05025)|null|
 |**2026-10-04**|**DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling**|Unconfirmed|[2610.04933](http://arxiv.org/abs/2610.04933)|null|
-|**2026-10-02**|**Detect and Suppress: A Mechanistic Defense against Adversarial Patches in VLA Models**|Unconfirmed|[2610.03498](http://arxiv.org/abs/2610.03498)|null|
-|**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|Unconfirmed|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|
-|**2026-10-02**|**MixVLA: Adaptive Mixing of Non-Invariant Information for Generalizable Vision-Language-Action Models**|Unconfirmed|[2610.02898](http://arxiv.org/abs/2610.02898)|null|
-|**2026-10-02**|**FastOPD: On-Policy Distillation for Lightweight VLA Deployment**|Unconfirmed|[2610.02832](http://arxiv.org/abs/2610.02832)|**[link](https://fastopd.github.io/)**|
-|**2026-10-02**|**SARI: Phase-Split Sim-Real Co-Training for Contact-Rich Manipulation**|Unconfirmed|[2610.02804](http://arxiv.org/abs/2610.02804)|null|
-|**2026-10-02**|**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**|Unconfirmed|[2610.02802](http://arxiv.org/abs/2610.02802)|null|
-|**2026-10-02**|**SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?**|Unconfirmed|[2610.02784](http://arxiv.org/abs/2610.02784)|null|
-|**2026-10-02**|**RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer**|Unconfirmed|[2610.02717](http://arxiv.org/abs/2610.02717)|null|
-|**2026-10-02**|**CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation**|Unconfirmed|[2610.02666](http://arxiv.org/abs/2610.02666)|null|
-|**2026-10-02**|**Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination**|Unconfirmed|[2610.02626](http://arxiv.org/abs/2610.02626)|null|
-|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Unconfirmed|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
-|**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|Unconfirmed|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
-|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-02**|**Detect and Suppress: A Mechanistic Defense against Adversarial Patches in VLA Models**|Keio University<br>Waseda University <small>[Source](https://arxiv.org/html/2610.03498)</small>|[2610.03498](http://arxiv.org/abs/2610.03498)|null|
+|**2026-10-02**|**MobiAgent: Dual-Loop Recursive Policy Self-Improvement for Long-Horizon Mobile Manipulation**|The University of Hong Kong<br>Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2610.03476)</small>|[2610.03476](http://arxiv.org/abs/2610.03476)|**[link](https://kaiknower.github.io/mobiagent)**|
+|**2026-10-02**|**MixVLA: Adaptive Mixing of Non-Invariant Information for Generalizable Vision-Language-Action Models**|Fudan University<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2610.02898)</small>|[2610.02898](http://arxiv.org/abs/2610.02898)|null|
+|**2026-10-02**|**FastOPD: On-Policy Distillation for Lightweight VLA Deployment**|KAIST<br>Sungkyunkwan University <small>[Source](https://arxiv.org/html/2610.02832)</small>|[2610.02832](http://arxiv.org/abs/2610.02832)|**[link](https://fastopd.github.io/)**|
+|**2026-10-02**|**SARI: Phase-Split Sim-Real Co-Training for Contact-Rich Manipulation**|The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.02804)</small>|[2610.02804](http://arxiv.org/abs/2610.02804)|null|
+|**2026-10-02**|**ManiPhysicsBench: Physics-Based Assessment of Object Preservation in VLA Manipulation**|KAIST <small>[Source](https://arxiv.org/html/2610.02802)</small>|[2610.02802](http://arxiv.org/abs/2610.02802)|null|
+|**2026-10-02**|**SimpleTouch: Can Vision-Language-Action Models Master Contact-Rich Manipulation Without Tactile Policy Pretraining?**|Tsinghua University<br>Alibaba Group <small>[Source](https://arxiv.org/html/2610.02784)</small>|[2610.02784](http://arxiv.org/abs/2610.02784)|null|
+|**2026-10-02**|**RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer**|Shanghai Artificial Intelligence Laboratory<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.02717)</small>|[2610.02717](http://arxiv.org/abs/2610.02717)|null|
+|**2026-10-02**|**CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation**|KAIST<br>POSTECH <small>[Source](https://arxiv.org/html/2610.02666)</small>|[2610.02666](http://arxiv.org/abs/2610.02666)|null|
+|**2026-10-02**|**Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination**|Stevens Institute of Technology<br>Northeastern University <small>[Source](https://arxiv.org/html/2610.02626)</small>|[2610.02626](http://arxiv.org/abs/2610.02626)|null|
+|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Skolkovo Institute of Science and Technology<br>MWS <small>[Source](https://arxiv.org/html/2610.02360)</small>|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
+|**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|Harbin Institute of Technology, Shenzhen<br>ZTE <small>[Source](https://arxiv.org/html/2610.02323)</small>|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|University of California, Davis<br>Microsoft Research <small>[Source](https://arxiv.org/html/2610.02161)</small>|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
 |**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
 |**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
-|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|Unconfirmed|[2610.01856](http://arxiv.org/abs/2610.01856)|null|
+|**2026-10-01**|**ChunkVLA-AM: Parallel Action Chunking for Vision-Language-Action Robot Control in Additive Manufacturing**|The University of Texas Rio Grande Valley<br>University of South Florida <small>[Source](https://arxiv.org/html/2610.01856)</small>|[2610.01856](http://arxiv.org/abs/2610.01856)|null|
 |**2026-10-01**|**Continuous Conditioning of VLAs with Augmenting EMG and Visual Task Descriptors**|Unconfirmed|[2610.01794](http://arxiv.org/abs/2610.01794)|null|
-|**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|Unconfirmed|[2610.01741](http://arxiv.org/abs/2610.01741)|**[link](https://jiutian-vl.github.io/ATI-VLA-page/)**|
+|**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|Harbin Institute of Technology, Shenzhen<br>Great Bay University <small>[Source](https://arxiv.org/html/2610.01741)</small>|[2610.01741](http://arxiv.org/abs/2610.01741)|**[link](https://jiutian-vl.github.io/ATI-VLA-page/)**|
 
 </div>
 

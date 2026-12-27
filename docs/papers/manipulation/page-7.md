@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -82,7 +82,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-02**|**DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale**|NVIDIA <small>[Source](https://arxiv.org/html/2612.04162)</small>|[2612.04162](https://arxiv.org/abs/2612.04162)|null|
 |**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|\[6pt\] Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.04141)</small>|[2612.04141](https://arxiv.org/abs/2612.04141)|null|
 |**2026-12-02**|**Behavioral Hijacking of World Models**|Unconfirmed|[2612.04135](https://arxiv.org/abs/2612.04135)|null|
-|**2026-12-02**|**Relation-Mediated Attention for Cross-Modal Information Transfer**|Tsinghua University<br>Beijing Normal University <small>[Source](https://arxiv.org/html/2612.04108)</small>|[2612.04108](https://arxiv.org/abs/2612.04108)|null|
+|**2026-12-02**|**Relation-Mediated Attention for Cross-Modal Information Transfer**|Tsinghua University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2612.04108)</small>|[2612.04108](https://arxiv.org/abs/2612.04108)|null|
 |**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Imperial College London<br>King&#x27;s College London <small>[Source](https://arxiv.org/html/2612.04051)</small>|[2612.04051](https://arxiv.org/abs/2612.04051)|**[link](https://PACE-embodied-robotics.github.io)**|
 |**2026-12-02**|**Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT- $Ω$**|StackAV<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.03699)</small>|[2612.03699](https://arxiv.org/abs/2612.03699)|null|
 |**2026-12-02**|**WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning**|Unconfirmed|[2612.03667](https://arxiv.org/abs/2612.03667)|**[link](https://cam-cambridge.github.io/warm-t-website)**|

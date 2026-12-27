@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -41,7 +41,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-05**|**Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation**|The Chinese University of Hong Kong, Shenzhen<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.07532)</small>|[2611.07532](https://arxiv.org/abs/2611.07532)|null|
 |**2026-11-05**|**Dynamic Watermarking and Action-Conditioned Latent Dynamics for Secure Vision-Based Controllers**|Unconfirmed|[2611.07403](https://arxiv.org/abs/2611.07403)|null|
 |**2026-11-05**|**Efficient Diffusion Policy Fine Tuning with Latent Noise Representation Bridging**|The Australian National University <small>[Source](https://arxiv.org/html/2611.07275)</small>|[2611.07275](https://arxiv.org/abs/2611.07275)|null|
-|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Human-Robot Interfaces and Interaction (HRII) Laboratory<br>DRIM <small>[Source](https://arxiv.org/html/2611.07261)</small>|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
+|**2026-11-05**|**An Empirical Study of Reinforcement Learning for Keypoint Positioning of Deformable Linear Objects**|Human-Robot Interfaces and Interaction (HRII) Laboratory<br>Robotics <small>[Source](https://arxiv.org/html/2611.07261)</small>|[2611.07261](https://arxiv.org/abs/2611.07261)|null|
 |**2026-11-04**|**Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement**|ETH Zurich<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2611.06905)</small>|[2611.06905](https://arxiv.org/abs/2611.06905)|null|
 |**2026-11-04**|**Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models**|Unconfirmed|[2611.06817](https://arxiv.org/abs/2611.06817)|**[link](https://github.com/DAGroup-PKU/HumanNet/tree/Open-HumanWAM)**|
 |**2026-11-04**|**PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World**|Unconfirmed|[2611.06768](https://arxiv.org/abs/2611.06768)|null|

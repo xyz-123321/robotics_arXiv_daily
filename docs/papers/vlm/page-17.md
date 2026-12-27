@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-13**|**SP $^2$ ec: Adaptive Self-Speculative Decoding for Vision-Language Models**|National University of Singapore<br>Yale University <small>[Source](https://arxiv.org/html/2610.18735)</small>|[2610.18735](http://arxiv.org/abs/2610.18735)|null|
 |**2026-10-13**|**Segment Where You Look: Attention as the Interface Between Language Models and Segmenters**|King Abdullah University of Science and Technology<br>KAUST <small>[Source](https://arxiv.org/html/2610.18729)</small>|[2610.18729](http://arxiv.org/abs/2610.18729)|null|
 |**2026-10-13**|**GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2610.18694](http://arxiv.org/abs/2610.18694)|**[link](https://iris0329.github.io/georeader-homepage/)**|
-|**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Tongji University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2610.18609)</small>|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
+|**2026-10-13**|**DPOison-VL: Clean Preference Poisoning in Vision-Language Direct Preference Optimization**|Computer Science and Technology<br>Tongji University <small>[Source](https://arxiv.org/html/2610.18609)</small>|[2610.18609](http://arxiv.org/abs/2610.18609)|null|
 |**2026-10-13**|**CREATE: Creativity Evaluation of VLMs using the Visual Remote Associates Test**|Barnard College<br>Columbia University <small>[Source](https://arxiv.org/html/2610.18569)</small>|[2610.18569](http://arxiv.org/abs/2610.18569)|null|
 |**2026-10-13**|**Behavioural self-monitoring for autonomous earth observation agents: The attribute reliability monitor (ARM)**|Unconfirmed|[2610.18548](http://arxiv.org/abs/2610.18548)|**[link](https://agentic-eo.berlin/))**|
 |**2026-10-13**|**MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2610.18478)</small>|[2610.18478](http://arxiv.org/abs/2610.18478)|null|

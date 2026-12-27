@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,7 +60,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies**|Jilin University<br>Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2610.12285)</small>|[2610.12285](http://arxiv.org/abs/2610.12285)|null|
 |**2026-10-08**|**Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning**|University of Pennsylvania<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.12231)</small>|[2610.12231](http://arxiv.org/abs/2610.12231)|null|
 |**2026-10-08**|**ContourVLA: A Closed-Loop Perception-Action Contour Policy for Generalized Referring Expression Segmentation**|Sun Yat-sen University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.12107)</small>|[2610.12107](http://arxiv.org/abs/2610.12107)|null|
-|**2026-10-08**|**Recompose and Refine Latent Reasoning Flows for Vision-Language-Action Models**|Chongqing University of Posts and Telecommunications<br>Academy of Advanced Interdisciplinary Studies <small>[Source](https://arxiv.org/html/2610.12090)</small>|[2610.12090](http://arxiv.org/abs/2610.12090)|null|
+|**2026-10-08**|**Recompose and Refine Latent Reasoning Flows for Vision-Language-Action Models**|Computer Science and Technology<br>Chongqing University of Posts and Telecommunications <small>[Source](https://arxiv.org/html/2610.12090)</small>|[2610.12090](http://arxiv.org/abs/2610.12090)|null|
 |**2026-10-08**|**ManiUnit: A Manipulation Skill Dataset and Benchmark for Long-Horizon Tasks**|Nanjing University of Science and Technology<br>Northwestern Polytechnical University <small>[Source](https://arxiv.org/html/2610.12089)</small>|[2610.12089](http://arxiv.org/abs/2610.12089)|null|
 |**2026-10-08**|**Humanoid World Action Model With Joint State--Action Generation**|Southern University of Science and Technology (sustech.edu.cn) <small>[Source](https://arxiv.org/html/2610.12026)</small>|[2610.12026](http://arxiv.org/abs/2610.12026)|null|
 |**2026-10-08**|**REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models**|Shanghai Jiao Tong University<br>PrimeBot <small>[Source](https://arxiv.org/html/2610.12007)</small>|[2610.12007](http://arxiv.org/abs/2610.12007)|**[link](https://react-vla.github.io)**|

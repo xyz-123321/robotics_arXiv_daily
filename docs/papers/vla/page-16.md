@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -56,7 +56,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-10**|**DexSeed: Expanding Human Hand-Object Interactions into Robot Demonstrations for Dexterous Policy Learning**|The University of Hong Kong<br>Zhejiang University <small>[Source](https://arxiv.org/html/2611.14092)</small>|[2611.14092](http://arxiv.org/abs/2611.14092)|**[link](https://robbyant-research.github.io/DexSeed/)**|
 |**2026-11-09**|**How Much of Your VLA Is kNN**|Karlsruher Institut für Technologie <small>[Source](https://arxiv.org/html/2611.13160)</small>|[2611.13160](http://arxiv.org/abs/2611.13160)|**[link](https://github.com/sereact/lerobot_knn)**|
 |**2026-11-09**|**Robo-MLT: Dual-System Robotic Manipulation for Long-Horizon Medical Laboratory Tasks**|Chongqing University<br>The University of Sheffield <small>[Source](https://arxiv.org/html/2611.13039)</small>|[2611.13039](http://arxiv.org/abs/2611.13039)|null|
-|**2026-11-09**|**APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models**|Tongji University<br>University of Leeds <small>[Source](https://arxiv.org/html/2611.13030)</small>|[2611.13030](http://arxiv.org/abs/2611.13030)|null|
+|**2026-11-09**|**APS-VLA: Action-Guided and Future-Aware Token Pruning for Efficient Vision-Language-Action Models**|Computer Science and Technology<br>Tongji University <small>[Source](https://arxiv.org/html/2611.13030)</small>|[2611.13030](http://arxiv.org/abs/2611.13030)|null|
 |**2026-11-09**|**Learning Heterogeneous Tactile Representation for General Dexterous Manipulation**|Unconfirmed|[2611.12806](http://arxiv.org/abs/2611.12806)|null|
 |**2026-11-09**|**VLA Adaptation with Real and Simulated Data: A Case Study on Robotic Chess**|Charles University <small>[Source](https://arxiv.org/html/2611.12676)</small>|[2611.12676](http://arxiv.org/abs/2611.12676)|null|
 |**2026-11-09**|**Be My Eye: Learning to See Beyond a Robot's Own Perspective**|Unconfirmed|[2611.12295](http://arxiv.org/abs/2611.12295)|null|

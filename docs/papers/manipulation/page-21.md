@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -76,17 +76,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation**|Haruki Nishimura Georgia Institute of Technology<br>Toyota <small>[Source](https://arxiv.org/html/2610.05765)</small>|[2610.05765](http://arxiv.org/abs/2610.05765)|null|
 |**2026-10-05**|**FreeSpeed: Training-Free Speed Control for Generative Robot Policies**|Unconfirmed|[2610.05734](http://arxiv.org/abs/2610.05734)|**[link](https://yuxuanhu9.github.io/FreeSpeed/)**|
 |**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|KAIST<br>GIST <small>[Source](https://arxiv.org/html/2610.05719)</small>|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)**|
-|**2026-10-05**|**Learning Coordinated Visuomotor Box-Pushing from Solo Demonstrations**|National Institute of Advanced Industrial Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2610.05677)</small>|[2610.05677](http://arxiv.org/abs/2610.05677)|null|
+|**2026-10-05**|**Learning Coordinated Visuomotor Box-Pushing from Solo Demonstrations**|National Institute of Advanced Industrial Science and Technology<br>AIST <small>[Source](https://arxiv.org/html/2610.05677)</small>|[2610.05677](http://arxiv.org/abs/2610.05677)|null|
 |**2026-10-04**|**EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation**|Unconfirmed|[2610.05418](http://arxiv.org/abs/2610.05418)|null|
 |**2026-10-04**|**RMMBench: A Comprehensive Benchmark for Robotic Mobile Manipulation**|Shandong University <small>[Source](https://arxiv.org/html/2610.05414)</small>|[2610.05414](http://arxiv.org/abs/2610.05414)|null|
 |**2026-10-04**|**Optimal Control with Learned Critics under Unmodeled State Dependencies**|Autonomous Aerial Systems Lab<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2610.05359)</small>|[2610.05359](http://arxiv.org/abs/2610.05359)|null|
 |**2026-10-04**|**FreeLoc: Online Floorplan Localization via Diffusion-Aided Pose Refinement**|Zhejiang University <small>[Source](https://arxiv.org/html/2610.05011)</small>|[2610.05011](http://arxiv.org/abs/2610.05011)|**[link](https://zju3dv.github.io/freeloc/)**|
 |**2026-10-04**|**Reflection-Robust 6DoF Object Tracking with Light Fields**|University of Sydney<br>NSW <small>[Source](https://arxiv.org/html/2610.04883)</small>|[2610.04883](http://arxiv.org/abs/2610.04883)|null|
 |**2026-10-03**|**ExStereo: Lifting 2D Vision-Language-Action Models to 3D with Explicit Stereo Representations**|University of Southern California <small>[Source](https://arxiv.org/html/2610.04805)</small>|[2610.04805](http://arxiv.org/abs/2610.04805)|null|
-|**2026-10-03**|**Robot Learning with Visual Predicted Force**|Unconfirmed|[2610.04741](http://arxiv.org/abs/2610.04741)|**[link](https://visual-force.github.io/)**|
-|**2026-10-01**|**SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation**|Unconfirmed|[2610.02120](http://arxiv.org/abs/2610.02120)|null|
-|**2026-10-01**|**Robot Learning on Discrete Surfaces: Theory and Applications**|Unconfirmed|[2610.01910](http://arxiv.org/abs/2610.01910)|null|
-|**2026-10-01**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|Unconfirmed|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
+|**2026-10-03**|**Robot Learning with Visual Predicted Force**|Harvard University<br>Massachusetts Institute of Technology <small>[Source](https://arxiv.org/html/2610.04741)</small>|[2610.04741](http://arxiv.org/abs/2610.04741)|**[link](https://visual-force.github.io/)**|
+|**2026-10-01**|**SkeleWAM: Skeleton World-Action Modeling for Efficient Robotic Manipulation**|Peking University <small>[Source](https://arxiv.org/html/2610.02120)</small>|[2610.02120](http://arxiv.org/abs/2610.02120)|null|
+|**2026-10-01**|**Robot Learning on Discrete Surfaces: Theory and Applications**|Università di Trento<br>DRIM <small>[Source](https://arxiv.org/html/2610.01910)</small>|[2610.01910](http://arxiv.org/abs/2610.01910)|null|
+|**2026-10-01**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2610.01849)</small>|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
 |**2026-10-01**|**GenCOPE: Syn2Real Generalized Category-Level Object Pose Estimation for Robotic Picking**|Unconfirmed|[2610.01758](http://arxiv.org/abs/2610.01758)|null|
 
 </div>

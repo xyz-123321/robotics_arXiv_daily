@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -63,19 +63,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**DexForge: High-Fidelity Physics-Informed Dexterous Retargeting**|Tongji University<br>Shanghai Research Institute for Intelligent Autonomous Systems <small>[Source](https://arxiv.org/html/2610.06331)</small>|[2610.06331](http://arxiv.org/abs/2610.06331)|null|
 |**2026-10-04**|**VICON: Visual-Inertial-Contact based Hand-Object Tracking for Manipulation Datasets**|Unconfirmed|[2610.05180](http://arxiv.org/abs/2610.05180)|**[link](https://github.com/VICON-dataset/dataset)**|
 |**2026-10-04**|**Now You Feel It, Now You See Me: Digital-Twin-based Teleoperation Interface for Dexterous Manipulation**|Robotics<br>DGIST <small>[Source](https://arxiv.org/html/2610.05081)</small>|[2610.05081](http://arxiv.org/abs/2610.05081)|null|
-|**2026-10-03**|**PatternDex: Learning Interaction Patterns to Guide Reinforcement Learning of Bimanual Dexterous Manipulation of Articulated Objects**|Unconfirmed|[2610.04765](http://arxiv.org/abs/2610.04765)|**[link](https://patterndex.github.io/PatternDex/)**|
-|**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Unconfirmed|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
+|**2026-10-03**|**PatternDex: Learning Interaction Patterns to Guide Reinforcement Learning of Bimanual Dexterous Manipulation of Articulated Objects**|University of California, San Diego <small>[Source](https://arxiv.org/html/2610.04765)</small>|[2610.04765](http://arxiv.org/abs/2610.04765)|**[link](https://patterndex.github.io/PatternDex/)**|
+|**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Skolkovo Institute of Science and Technology<br>MWS <small>[Source](https://arxiv.org/html/2610.04391)</small>|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
 |**2026-10-03**|**TacOT: Learning Contact-Rich Dexterous Manipulation from Human Demonstrations via Tactile-Guided Optimal Transport**|Unconfirmed|[2610.04363](http://arxiv.org/abs/2610.04363)|null|
-|**2026-10-02**|**GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive**|Unconfirmed|[2610.03861](http://arxiv.org/abs/2610.03861)|**[link](https://dex-gott.github.io/)**|
-|**2026-10-02**|**DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation**|Unconfirmed|[2610.03278](http://arxiv.org/abs/2610.03278)|**[link](https://darenrenjian.github.io/DexJoCo-X-website/)**|
-|**2026-10-02**|**PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation**|Unconfirmed|[2610.02840](http://arxiv.org/abs/2610.02840)|**[link](https://chrockey.github.io/PointWAM)**|
-|**2026-10-01**|**SoTa: Soft Tactile Skins for Dexterous Manipulation**|Unconfirmed|[2610.02338](http://arxiv.org/abs/2610.02338)|**[link](https://sota-skin.github.io)**|
-|**2026-10-04**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|Unconfirmed|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
+|**2026-10-02**|**GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive**|Amazon FAR<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.03861)</small>|[2610.03861](http://arxiv.org/abs/2610.03861)|**[link](https://dex-gott.github.io/)**|
+|**2026-10-02**|**DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation**|University of Electronic Science and Technology of China<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.03278)</small>|[2610.03278](http://arxiv.org/abs/2610.03278)|**[link](https://darenrenjian.github.io/DexJoCo-X-website/)**|
+|**2026-10-02**|**PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation**|POSTECH<br>KAIST <small>[Source](https://arxiv.org/html/2610.02840)</small>|[2610.02840](http://arxiv.org/abs/2610.02840)|**[link](https://chrockey.github.io/PointWAM)**|
+|**2026-10-01**|**SoTa: Soft Tactile Skins for Dexterous Manipulation**|Tsinghua University<br>Stanford University <small>[Source](https://arxiv.org/html/2610.02338)</small>|[2610.02338](http://arxiv.org/abs/2610.02338)|**[link](https://sota-skin.github.io)**|
+|**2026-10-04**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2610.01849)</small>|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
 |**2026-10-05**|**DITTO-X: Forward and Reverse Teleoperation for Dexterous Manipulation and Human Intervention**|Unconfirmed|[2610.00781](http://arxiv.org/abs/2610.00781)|null|
-|**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|Unconfirmed|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
-|**2026-09-30**|**DexPolicy: Scheduled Exploration for Trajectory-Guided Dexterous Manipulation**|Unconfirmed|[2610.00360](http://arxiv.org/abs/2610.00360)|**[link](https://github.com/AIGeeksGroup/DexPolicy)**|
-|**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|Unconfirmed|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
-|**2026-09-30**|**OccluDex: Hierarchical 3D Visuo-Tactile Representation Learning for Egocentric Dexterous Manipulation under Self-Occlusion**|Unconfirmed|[2609.39017](http://arxiv.org/abs/2609.39017)|null|
+|**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|Alibaba Group<br>Sichuan University <small>[Source](https://arxiv.org/html/2610.00438)</small>|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
+|**2026-09-30**|**DexPolicy: Scheduled Exploration for Trajectory-Guided Dexterous Manipulation**|AI<br>Robotics <small>[Source](https://arxiv.org/html/2610.00360)</small>|[2610.00360](http://arxiv.org/abs/2610.00360)|**[link](https://github.com/AIGeeksGroup/DexPolicy)**|
+|**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2609.39403)</small>|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
+|**2026-09-30**|**OccluDex: Hierarchical 3D Visuo-Tactile Representation Learning for Egocentric Dexterous Manipulation under Self-Occlusion**|Shanghai Jiao Tong University<br>Tongji University <small>[Source](https://arxiv.org/html/2609.39017)</small>|[2609.39017](http://arxiv.org/abs/2609.39017)|null|
 |**2026-09-29**|**Systematically Exploring the Capabilities of GPT-6 Astra as Embodied Policies**|Unconfirmed|[2609.38537](http://arxiv.org/abs/2609.38537)|null|
 |**2026-09-29**|**Direct Experience World-Model Optimization: Learning the World Beyond Action Imitation**|Unconfirmed|[2609.37398](http://arxiv.org/abs/2609.37398)|null|
 |**2026-09-29**|**Kinematic Nonlinear Spatio-Temporal Trajectory Warping for Contact-Rich Dexterous Manipulation Demonstrations**|Unconfirmed|[2609.36676](http://arxiv.org/abs/2609.36676)|null|

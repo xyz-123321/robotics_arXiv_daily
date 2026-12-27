@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -44,7 +44,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-17**|**ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation**|Unconfirmed|[2612.28978](https://arxiv.org/abs/2612.28978)|**[link](https://github.com/Linqi-Han/ForceLab)**|
 |**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Unconfirmed|[2612.28879](https://arxiv.org/abs/2612.28879)|null|
 |**2026-12-17**|**SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation**|New York University Abu Dhabi<br>UAE <small>[Source](https://arxiv.org/html/2612.28667)</small>|[2612.28667](https://arxiv.org/abs/2612.28667)|null|
-|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|University of Science and Technology of China<br>Suzhou Institute for Advanced Research <small>[Source](https://arxiv.org/html/2612.28606)</small>|[2612.28606](https://arxiv.org/abs/2612.28606)|null|
+|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|University of Science and Technology of China<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2612.28606)</small>|[2612.28606](https://arxiv.org/abs/2612.28606)|null|
 |**2026-12-17**|**One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses**|Unconfirmed|[2612.28459](https://arxiv.org/abs/2612.28459)|null|
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Unconfirmed|[2612.28344](https://arxiv.org/abs/2612.28344)|null|
 |**2026-12-17**|**Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**|Korea Institue of Science and Technology <small>[Source](https://arxiv.org/html/2612.28082)</small>|[2612.28082](https://arxiv.org/abs/2612.28082)|null|

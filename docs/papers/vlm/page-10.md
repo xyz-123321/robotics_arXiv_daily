@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -45,7 +45,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2611.25436)</small>|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
 |**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
 |**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|George Mason University <small>[Source](https://arxiv.org/html/2611.25389)</small>|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
-|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Beijing Normal University<br>Beijing Jiaotong University <small>[Source](https://arxiv.org/html/2611.25369)</small>|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
+|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Beijing Normal University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2611.25369)</small>|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
 |**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|University of Technology Sydney<br>Adelaide University <small>[Source](https://arxiv.org/html/2611.25297)</small>|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
 |**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|Unconfirmed|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
 |**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|Oklahoma State University<br>OK <small>[Source](https://arxiv.org/html/2611.25243)</small>|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
@@ -84,7 +84,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-16**|**Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization**|LIGHTSPEED<br>HKUST(GZ) <small>[Source](https://arxiv.org/html/2611.21094)</small>|[2611.21094](http://arxiv.org/abs/2611.21094)|null|
 |**2026-11-16**|**MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding**|Pheng-Ann Heng The Chinese University of Hong Kong<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.20992)</small>|[2611.20992](http://arxiv.org/abs/2611.20992)|null|
 |**2026-11-16**|**VASR: Vector-Aware Assembly Planning with Equivalent Structures and Repair-Cost Feedback**|Unconfirmed|[2611.20984](http://arxiv.org/abs/2611.20984)|null|
-|**2026-11-16**|**From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.20956)</small>|[2611.20956](https://arxiv.org/abs/2611.20956)|null|
+|**2026-11-16**|**From Vision to Interaction: Evaluating Dynamic Social Intelligence of VLM Agents in ALIVE-World**|Computer Science and Technology<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.20956)</small>|[2611.20956](https://arxiv.org/abs/2611.20956)|null|
 |**2026-11-16**|**ReAccess: Look Once, Stay Focused with Efficient Test Time Memory**|KAIST<br>Tianjin University <small>[Source](https://arxiv.org/html/2611.20936)</small>|[2611.20936](http://arxiv.org/abs/2611.20936)|**[link](https://ryu1ion.github.io/reaccess/)**|
 |**2026-11-16**|**SciWorldBench: Do Video World Models Really Understand Scientific Experiments?**|Peking University <small>[Source](https://arxiv.org/html/2611.20899)</small>|[2611.20899](http://arxiv.org/abs/2611.20899)|null|
 |**2026-11-16**|**Vision-Language Model-Based Phase-OTDR Event Classification**|Isparta University of Applied Sciences<br>Izmir Institute of Technology <small>[Source](https://arxiv.org/html/2611.20841)</small>|[2611.20841](http://arxiv.org/abs/2611.20841)|**[link](https://github.com/miralab-ai/vlm-phase-otdr)**|

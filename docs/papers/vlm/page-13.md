@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -46,7 +46,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Batch-Conditioned Semantic Anchors for Robust Transductive Adaptation of Vision--Language Models**|Edge Hill University <small>[Source](https://arxiv.org/html/2611.06993)</small>|[2611.06993](http://arxiv.org/abs/2611.06993)|**[link](https://github.com/MR-Sherif/JPTA.git)**|
 |**2026-11-04**|**Visual Token Routing: Learning to keep tokens that matter**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.06854)</small>|[2611.06854](http://arxiv.org/abs/2611.06854)|null|
 |**2026-11-04**|**EvoWorld: Towards Out-of-Sight World Evolution in Generative Video Models**|The Hong Kong University of Science and Technology<br>Tencent <small>[Source](https://arxiv.org/html/2611.06748)</small>|[2611.06748](http://arxiv.org/abs/2611.06748)|null|
-|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|University of Science and Technology of China<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
+|**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|Computer Science and Technology<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.06447)</small>|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
 |**2026-11-04**|**DreamRealm: Exploring and Materializing Hallucination Worlds for Trustworthy Vision-Language Models**|Alibaba Group <small>[Source](https://arxiv.org/html/2611.06433)</small>|[2611.06433](http://arxiv.org/abs/2611.06433)|**[link](https://github.com/Alibaba-VELLDEPTH/DreamRealm)**|
 |**2026-11-04**|**Beyond Scene Shortcuts: Action-Centric Video-Text Alignment for Fine-Grained Action Understanding**|Unconfirmed|[2611.06302](http://arxiv.org/abs/2611.06302)|null|
 |**2026-11-04**|**MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection**|AITech Lab<br>of Technology <small>[Source](https://arxiv.org/html/2611.06282)</small>|[2611.06282](http://arxiv.org/abs/2611.06282)|null|
@@ -54,7 +54,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence**|Juhaokan Technology Co <small>[Source](https://arxiv.org/html/2611.06075)</small>|[2611.06075](http://arxiv.org/abs/2611.06075)|null|
 |**2026-11-04**|**RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models**|Chung-Ang University <small>[Source](https://arxiv.org/html/2611.06047)</small>|[2611.06047](http://arxiv.org/abs/2611.06047)|null|
 |**2026-11-04**|**USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling**|Unconfirmed|[2611.06040](http://arxiv.org/abs/2611.06040)|**[link](https://github.com/SKY-Zhu-91/USI-Brain)**|
-|**2026-11-04**|**FedIA: Instance-Aware Cross-Modal Representations for Federated Prompt Learning**|Xi&#x27;an Jiaotong University<br>Air Force Engineering University <small>[Source](https://arxiv.org/html/2611.05994)</small>|[2611.05994](http://arxiv.org/abs/2611.05994)|null|
+|**2026-11-04**|**FedIA: Instance-Aware Cross-Modal Representations for Federated Prompt Learning**|Computer Science and Technology<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.05994)</small>|[2611.05994](http://arxiv.org/abs/2611.05994)|null|
 |**2026-11-04**|**RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.05894)</small>|[2611.05894](http://arxiv.org/abs/2611.05894)|**[link](https://github.com/Senmo996/RECAP-official-code)**|
 |**2026-11-03**|**How Do Artificial Agents Make Decisions in Light of Visual Data?**|Lamar University<br>Oak Ridge National Laboratory <small>[Source](https://arxiv.org/html/2611.05671)</small>|[2611.05671](http://arxiv.org/abs/2611.05671)|null|
 |**2026-11-03**|**CAPTOR: text-encoder-free grounding by counting caption co-occurrence over the visual words of a frozen encoder**|Tel Aviv University <small>[Source](https://arxiv.org/html/2611.05599)</small>|[2611.05599](http://arxiv.org/abs/2611.05599)|null|

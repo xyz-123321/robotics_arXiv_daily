@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-26 13:46（北京时间）。
+最近成功抓取：2026-12-27 13:36（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -54,40 +54,40 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-05**|**Visual Grounding Safety in Vision-Language Models**|University of California, Riverside<br>Apple <small>[Source](https://arxiv.org/html/2610.05637)</small>|[2610.05637](http://arxiv.org/abs/2610.05637)|null|
 |**2026-10-04**|**Atomic Visual Entailment: Enhancing Zero-Shot Vision-Language Reasoning through Atomic Fact Decomposition and Learned Selection**|LIACS<br>Leiden University <small>[Source](https://arxiv.org/html/2610.05630)</small>|[2610.05630](http://arxiv.org/abs/2610.05630)|null|
 |**2026-10-04**|**Have I Scene This Before? Spatially Grounded Conversational Memory for Complex Queries in Egocentric Assistants**|Unconfirmed|[2610.05526](http://arxiv.org/abs/2610.05526)|null|
-|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|Unconfirmed|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
-|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Unconfirmed|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
+|**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|University of California, Davis<br>Microsoft Research <small>[Source](https://arxiv.org/html/2610.02161)</small>|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
+|**2026-10-01**|**GeoLatent: Geometry-Guided Latent Structuring with Routed Optimization for 3D Reasoning**|Tongji University<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2610.02091)</small>|[2610.02091](http://arxiv.org/abs/2610.02091)|null|
 |**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|
 |**2026-10-01**|**Task-Adaptive Grounded 3D-Programmers Using 2D VLMs**|Unconfirmed|[2610.02021](http://arxiv.org/abs/2610.02021)|null|
-|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|Unconfirmed|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
-|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|Unconfirmed|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
-|**2026-10-01**|**Token-Level Video Reinforcement Learning**|Unconfirmed|[2610.01973](http://arxiv.org/abs/2610.01973)|null|
-|**2026-10-01**|**SIEVE: Selective attention-value Suppression for Vision-Language Models Unlearning**|Unconfirmed|[2610.01962](http://arxiv.org/abs/2610.01962)|null|
+|**2026-10-01**|**Controllable Multi-label Video Safety Detection via Adaptive Tversky Policy Optimization**|University of Cambridge<br>Xiaohongshu Inc <small>[Source](https://arxiv.org/html/2610.02019)</small>|[2610.02019](http://arxiv.org/abs/2610.02019)|null|
+|**2026-10-01**|**From Reasoning Failures to Composable Video Spatial Intelligence**|National University of Singapore <small>[Source](https://arxiv.org/html/2610.01999)</small>|[2610.01999](http://arxiv.org/abs/2610.01999)|null|
+|**2026-10-01**|**Token-Level Video Reinforcement Learning**|Northeastern University <small>[Source](https://arxiv.org/html/2610.01973)</small>|[2610.01973](http://arxiv.org/abs/2610.01973)|null|
+|**2026-10-01**|**SIEVE: Selective attention-value Suppression for Vision-Language Models Unlearning**|Nanyang Technological University<br>College of Computing and Data Science <small>[Source](https://arxiv.org/html/2610.01962)</small>|[2610.01962](http://arxiv.org/abs/2610.01962)|null|
 |**2026-10-01**|**Anti-Persona: Disrupting Unauthorized Identity Binding and Recognition in Personalized Vision--Language Models**|Unconfirmed|[2610.01944](http://arxiv.org/abs/2610.01944)|**[link](https://github.com/iabh1shekbasu/anti-persona)**|
 |**2026-10-01**|**Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens**|Unconfirmed|[2610.01939](http://arxiv.org/abs/2610.01939)|null|
-|**2026-10-01**|**MoLE: Mixture of Latent Experts for Complementary Visual Reasoning**|Unconfirmed|[2610.01917](http://arxiv.org/abs/2610.01917)|null|
+|**2026-10-01**|**MoLE: Mixture of Latent Experts for Complementary Visual Reasoning**|Yi Bin Tongji University<br>China Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2610.01917)</small>|[2610.01917](http://arxiv.org/abs/2610.01917)|null|
 |**2026-10-01**|**LineupRL: Verifiable Reinforcement Learning for Time Series Captioning via Caption-to-Series Identification**|Unconfirmed|[2610.01800](http://arxiv.org/abs/2610.01800)|null|
-|**2026-10-01**|**VETO: Video Efficient Token Optimization for Vision Language Models**|Unconfirmed|[2610.01785](http://arxiv.org/abs/2610.01785)|null|
-|**2026-10-01**|**Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding**|Unconfirmed|[2610.01754](http://arxiv.org/abs/2610.01754)|null|
-|**2026-10-01**|**Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models**|Unconfirmed|[2610.01687](http://arxiv.org/abs/2610.01687)|null|
-|**2026-10-01**|**Not All Error Yields to Scale: Where Scaling Stops in Vision-Language Inference**|Unconfirmed|[2610.01640](http://arxiv.org/abs/2610.01640)|null|
+|**2026-10-01**|**VETO: Video Efficient Token Optimization for Vision Language Models**|National Taiwan University<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.01785)</small>|[2610.01785](http://arxiv.org/abs/2610.01785)|null|
+|**2026-10-01**|**Cog-VADU: A Training-Free Cognitive Reasoning Framework for Video Anomaly Detection and Understanding**|Centre for Vision<br>University of Surrey <small>[Source](https://arxiv.org/html/2610.01754)</small>|[2610.01754](http://arxiv.org/abs/2610.01754)|null|
+|**2026-10-01**|**Architectural Sampling: Test-Time Scaling via Computational Diversity in Frozen Vision-Language Models**|Dartmouth College <small>[Source](https://arxiv.org/html/2610.01687)</small>|[2610.01687](http://arxiv.org/abs/2610.01687)|null|
+|**2026-10-01**|**Not All Error Yields to Scale: Where Scaling Stops in Vision-Language Inference**|Nanjing University <small>[Source](https://arxiv.org/html/2610.01640)</small>|[2610.01640](http://arxiv.org/abs/2610.01640)|null|
 |**2026-10-01**|**Beyond Domain-Level Adaptation: Margin-Oriented Semantic-Appearance Interaction Correction for Personalized Federated Vision-Language Models**|Unconfirmed|[2610.01625](http://arxiv.org/abs/2610.01625)|null|
 |**2026-10-01**|**AiSearch: Interactive Multi-Modal Search with VLMs**|Unconfirmed|[2610.01389](http://arxiv.org/abs/2610.01389)|null|
-|**2026-10-01**|**Dyna3: VLM-Guided Training-Free 4D Reconstruction via Depth Foundation Models**|Unconfirmed|[2610.01286](http://arxiv.org/abs/2610.01286)|null|
+|**2026-10-01**|**Dyna3: VLM-Guided Training-Free 4D Reconstruction via Depth Foundation Models**|University of California, Davis<br>Genies Inc <small>[Source](https://arxiv.org/html/2610.01286)</small>|[2610.01286](http://arxiv.org/abs/2610.01286)|null|
 |**2026-09-30**|**WorldAuditBench: Interactive 3D World Auditing with Multimodal Agents**|Unconfirmed|[2609.40325](http://arxiv.org/abs/2609.40325)|null|
-|**2026-09-30**|**STARS: From Spatiotemporal Dynamics to Social Representations in Human-Robot Interaction**|Unconfirmed|[2609.40245](http://arxiv.org/abs/2609.40245)|**[link](https://larg.github.io/stars/)**|
-|**2026-09-30**|**Less Data, Better Timing: Student-Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding**|Unconfirmed|[2609.40055](http://arxiv.org/abs/2609.40055)|null|
-|**2026-09-30**|**CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding**|Unconfirmed|[2609.39924](http://arxiv.org/abs/2609.39924)|**[link](https://github.com/ernie-research/CoVisco.git)**|
-|**2026-09-30**|**MCD: Causal Distillation of Multimodal In-Context Learning in Large Vision-Language Models**|Unconfirmed|[2609.39920](http://arxiv.org/abs/2609.39920)|null|
-|**2026-09-30**|**Learning Where to Look: Anatomical Grounding and Guided Attention for Cardiac MRI Vision-Language Models**|Unconfirmed|[2609.39899](http://arxiv.org/abs/2609.39899)|null|
-|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|Unconfirmed|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
-|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|Unconfirmed|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
+|**2026-09-30**|**STARS: From Spatiotemporal Dynamics to Social Representations in Human-Robot Interaction**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2609.40245)</small>|[2609.40245](http://arxiv.org/abs/2609.40245)|**[link](https://larg.github.io/stars/)**|
+|**2026-09-30**|**Less Data, Better Timing: Student-Curriculum Coupling for VLM On-Policy Distillation in Temporal Video Grounding**|Sima Mofakham State University of New York at Stony Brook <small>[Source](https://arxiv.org/html/2609.40055)</small>|[2609.40055](http://arxiv.org/abs/2609.40055)|null|
+|**2026-09-30**|**CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding**|Baidu Inc<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2609.39924)</small>|[2609.39924](http://arxiv.org/abs/2609.39924)|**[link](https://github.com/ernie-research/CoVisco.git)**|
+|**2026-09-30**|**MCD: Causal Distillation of Multimodal In-Context Learning in Large Vision-Language Models**|Brown University<br>University of Alabama at Birmingham <small>[Source](https://arxiv.org/html/2609.39920)</small>|[2609.39920](http://arxiv.org/abs/2609.39920)|null|
+|**2026-09-30**|**Learning Where to Look: Anatomical Grounding and Guided Attention for Cardiac MRI Vision-Language Models**|Rutgers University<br>University of Texas Southwestern Medical Center <small>[Source](https://arxiv.org/html/2609.39899)</small>|[2609.39899](http://arxiv.org/abs/2609.39899)|null|
+|**2026-09-30**|**Spherical Interpolation for Backward-Compatible Multimodal Representations**|University of Florence<br>MICC (Media Integration and Communication Center) <small>[Source](https://arxiv.org/html/2609.39836)</small>|[2609.39836](http://arxiv.org/abs/2609.39836)|**[link](https://github.com/miccunifi/SLERP_backward_compatibility)**|
+|**2026-09-30**|**ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning**|ETH Zurich<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2609.39665)</small>|[2609.39665](http://arxiv.org/abs/2609.39665)|null|
 |**2026-09-30**|**Typographic Attack Against VLM-based AI-generated Image Detection**|Unconfirmed|[2609.39662](http://arxiv.org/abs/2609.39662)|null|
-|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|Unconfirmed|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
-|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|Unconfirmed|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
-|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|Unconfirmed|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
-|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|Unconfirmed|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
-|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|Unconfirmed|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
-|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|Unconfirmed|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
+|**2026-09-30**|**KilometerVision: A New Frontier for Large-Scale Spatial Intelligence in VLMs**|Google<br>DeepMind <small>[Source](https://arxiv.org/html/2609.39588)</small>|[2609.39588](http://arxiv.org/abs/2609.39588)|null|
+|**2026-09-30**|**Learning Reliable GUI Agents under Imperfect Priors**|Xi&#x27;an Jiaotong University<br>Xiaomi Inc <small>[Source](https://arxiv.org/html/2609.39547)</small>|[2609.39547](http://arxiv.org/abs/2609.39547)|null|
+|**2026-09-30**|**Referential Uncertainty in Human--AI Collaboration**|Microsoft Research<br>Harvard University <small>[Source](https://arxiv.org/html/2609.39518)</small>|[2609.39518](http://arxiv.org/abs/2609.39518)|null|
+|**2026-09-30**|**Front-to-Back: Benchmarking Vision-Language Models for Asymmetric Cross-View Vehicle Re-Identification**|AI<br>University of Hawai&#x27;i at Mānoa <small>[Source](https://arxiv.org/html/2609.39492)</small>|[2609.39492](http://arxiv.org/abs/2609.39492)|null|
+|**2026-09-30**|**Rethinking Generative Image Compression at Extremely Low Bitrates**|Dong Liu University of Science and Technology of China <small>[Source](https://arxiv.org/html/2609.39315)</small>|[2609.39315](http://arxiv.org/abs/2609.39315)|**[link](https://github.com/LuizScarlet/RAE-CoD)**|
+|**2026-09-30**|**Uruqi: Learning Spatial Cognition from Visual Experience**|Beijing University of Posts and Telecommunications<br>Tsinghua University <small>[Source](https://arxiv.org/html/2609.39195)</small>|[2609.39195](http://arxiv.org/abs/2609.39195)|null|
 
 </div>
 
