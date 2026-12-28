@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -43,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**RobotArena $\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring**|Unconfirmed|[2612.15479](https://arxiv.org/abs/2612.15479)|**[link](https://robotarena360.github.io/)**|
 |**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Unconfirmed|[2612.15470](https://arxiv.org/abs/2612.15470)|null|
 |**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Unconfirmed|[2612.15277](https://arxiv.org/abs/2612.15277)|null|
-|**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
+|**2026-12-09**|**RoboExam: A Shared-Task Benchmark for Robotic Components and Systems**|Peking University<br>University of Electronic Science <small>[Source](https://arxiv.org/html/2612.15228)</small>|[2612.15228](https://arxiv.org/abs/2612.15228)|null|
 |**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Technical University of Munich<br>University of Virginia <small>[Source](https://arxiv.org/html/2612.15179)</small>|[2612.15179](https://arxiv.org/abs/2612.15179)|**[link](https://agentreconarena.github.io/)**|
 |**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.15093)</small>|[2612.15093](https://arxiv.org/abs/2612.15093)|**[link](https://robolive-latent2target.github.io)**|
 |**2026-12-09**|**FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models**|FusionBrain Lab<br>NUS <small>[Source](https://arxiv.org/html/2612.14847)</small>|[2612.14847](https://arxiv.org/abs/2612.14847)|**[link](https://github.com/emb-ai/FairACT)**|
@@ -77,7 +77,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Harbin Institute of Technology<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.10836)</small>|[2612.10836](https://arxiv.org/abs/2612.10836)|null|
 |**2026-12-07**|**Aperture: A Zero-Streaming Edge-Cloud System for Open-World Video Queries**|Simon Fraser University<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.10795)</small>|[2612.10795](https://arxiv.org/abs/2612.10795)|null|
 |**2026-12-07**|**ToaSt: Touch as a State for Agentic Robot Manipulation**|KAIST<br>Physics Sim Lab <small>[Source](https://arxiv.org/html/2612.10533)</small>|[2612.10533](https://arxiv.org/abs/2612.10533)|**[link](https://jaewony-agilab.github.io/ToaSt/)**|
-|**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Peking University<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2612.10501)</small>|[2612.10501](https://arxiv.org/abs/2612.10501)|**[link](https://github.com/roboquiz/roboquiz)**|
+|**2026-12-07**|**e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents**|Peking University<br>University of Electronic Science <small>[Source](https://arxiv.org/html/2612.10501)</small>|[2612.10501](https://arxiv.org/abs/2612.10501)|**[link](https://github.com/roboquiz/roboquiz)**|
 |**2026-12-07**|**End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions**|Unconfirmed|[2612.10434](https://arxiv.org/abs/2612.10434)|null|
 |**2026-12-07**|**WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies**|College of Smart Agriculture (College of Artificial Intelligence)<br>Nanjing Agricultural University <small>[Source](https://arxiv.org/html/2612.10297)</small>|[2612.10297](https://arxiv.org/abs/2612.10297)|null|
 |**2026-12-07**|**NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop**|Unconfirmed|[2612.10197](https://arxiv.org/abs/2612.10197)|null|

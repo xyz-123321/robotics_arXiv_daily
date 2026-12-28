@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -62,7 +62,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-30**|**Inline Memory Meets Reusable Skills: Memory-centric Framework for Vision-Language-Action Model**|Unconfirmed|[2609.39794](http://arxiv.org/abs/2609.39794)|null|
 |**2026-09-30**|**RoboCoach: World Models as Active Coaches for Compositional Robot Skills**|Unconfirmed|[2609.39685](http://arxiv.org/abs/2609.39685)|**[link](https://robocoach-ai.github.io/)**|
 |**2026-09-30**|**GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives**|Unconfirmed|[2609.39601](http://arxiv.org/abs/2609.39601)|**[link](https://groundingpi.github.io/)**|
-|**2026-09-30**|**Spike-driven Vision-Language-Action Model**|University of Electronic Science and Technology of China<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2609.39514)</small>|[2609.39514](http://arxiv.org/abs/2609.39514)|null|
+|**2026-09-30**|**Spike-driven Vision-Language-Action Model**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2609.39514)</small>|[2609.39514](http://arxiv.org/abs/2609.39514)|null|
 |**2026-09-30**|**LIBERO-Agent: Evaluating General-Purpose Agents for Direct Embodied Manipulation**|Fudan University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2609.39507)</small>|[2609.39507](http://arxiv.org/abs/2609.39507)|null|
 |**2026-09-30**|**IronMind: Scaling Humanoid Dexterous Manipulation via Camera-Space Ego-Centric Pretraining**|XPENG<br>Robotics <small>[Source](https://arxiv.org/html/2609.39403)</small>|[2609.39403](http://arxiv.org/abs/2609.39403)|**[link](https://xpeng-robotics.github.io/ironmind/)**|
 |**2026-09-30**|**A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation**|CogLeap.AI Space Intelligence (Wuxi) Technology Co<br>Xiangtan University <small>[Source](https://arxiv.org/html/2609.39322)</small>|[2609.39322](http://arxiv.org/abs/2609.39322)|null|
@@ -81,13 +81,13 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**EVO-WAM: Evolving World Action Models through Video-Action Verification**|Unconfirmed|[2609.38057](http://arxiv.org/abs/2609.38057)|null|
 |**2026-09-29**|**MVG-WAM: Multiple View Geometry-Aware World-Action Modeling for Robotic Manipulation**|The Hong Kong University of Science and Technology (Guangzhou)<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2609.37793)</small>|[2609.37793](http://arxiv.org/abs/2609.37793)|**[link](https://bobc-123.github.io/MVG-WAM/)**|
 |**2026-09-29**|**BlenDAgger: Blended Shared Control for Interactive Imitation Learning**|Unconfirmed|[2609.37599](http://arxiv.org/abs/2609.37599)|null|
-|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
-|**2026-09-29**|**Wrench-ACT: Enhancing Robot Policies for Contact Rich Behavior Using Direct Wrench Control**|Unconfirmed|[2609.37552](http://arxiv.org/abs/2609.37552)|null|
-|**2026-09-29**|**RawVLA: Embodied Neural Image Signal Processor For Robotic Manipulation**|Unconfirmed|[2609.37530](http://arxiv.org/abs/2609.37530)|null|
-|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|Unconfirmed|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
-|**2026-09-29**|**Looped Actor: Depth-Recurrent Reasoning Models for Reinforcement Learning**|Unconfirmed|[2609.37432](http://arxiv.org/abs/2609.37432)|**[link](https://github.com/camail-official/LoopedActor)**|
+|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Renmin University of China<br>AI <small>[Source](https://arxiv.org/html/2609.37583)</small>|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
+|**2026-09-29**|**Wrench-ACT: Enhancing Robot Policies for Contact Rich Behavior Using Direct Wrench Control**|Siemens Research and Predevelopment<br>University of Technology Nuremberg <small>[Source](https://arxiv.org/html/2609.37552)</small>|[2609.37552](http://arxiv.org/abs/2609.37552)|null|
+|**2026-09-29**|**RawVLA: Embodied Neural Image Signal Processor For Robotic Manipulation**|D-Robotics<br>TohokuU <small>[Source](https://arxiv.org/html/2609.37530)</small>|[2609.37530](http://arxiv.org/abs/2609.37530)|null|
+|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|University of Southern CaliforniaLos Angeles<br>University of FloridaGainesville <small>[Source](https://arxiv.org/html/2609.37519)</small>|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
+|**2026-09-29**|**Looped Actor: Depth-Recurrent Reasoning Models for Reinforcement Learning**|ELLIS Institute Tübingen &amp;<br>Max Planck Institute for Intelligent Systems &amp; <small>[Source](https://arxiv.org/html/2609.37432)</small>|[2609.37432](http://arxiv.org/abs/2609.37432)|**[link](https://github.com/camail-official/LoopedActor)**|
 |**2026-09-29**|**Encore: Few-Shot Agentic Discovery of Manipulation Strategies**|Unconfirmed|[2609.37359](http://arxiv.org/abs/2609.37359)|null|
-|**2026-09-29**|**DROM: A Language-Guided Diffusion Framework for Multi-Skill Robotic Manipulation**|Unconfirmed|[2609.37348](http://arxiv.org/abs/2609.37348)|**[link](https://github.com/automation-robotics-machines/drom)**|
+|**2026-09-29**|**DROM: A Language-Guided Diffusion Framework for Multi-Skill Robotic Manipulation**|Università della Svizzera Italiana (USI) <small>[Source](https://arxiv.org/html/2609.37348)</small>|[2609.37348](http://arxiv.org/abs/2609.37348)|**[link](https://github.com/automation-robotics-machines/drom)**|
 
 </div>
 

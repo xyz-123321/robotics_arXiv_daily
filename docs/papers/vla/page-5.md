@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -82,7 +82,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**Dataset as Policy: Generalizing Dexterity through Agentic Composition**|Unconfirmed|[2612.14378](https://arxiv.org/abs/2612.14378)|**[link](https://jingliangli.com/DaP/)**|
 |**2026-12-09**|**MobileRUA: An Agent Framework for Household Mobile Manipulation**|Unconfirmed|[2612.14377](https://arxiv.org/abs/2612.14377)|**[link](https://github.com/kaname-madoka18/MobileRUA)**|
 |**2026-12-09**|**Bind-and-Reconstruct Post-Training for VLA In-Context Learning**|Seoul National University<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.14355)</small>|[2612.14355](https://arxiv.org/abs/2612.14355)|**[link](https://twkang43.github.io/projects/bridge)**|
-|**2026-12-09**|**RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models**|University of Science and Technology<br>POSTECH <small>[Source](https://arxiv.org/html/2612.14342)</small>|[2612.14342](https://arxiv.org/abs/2612.14342)|null|
+|**2026-12-09**|**RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models**|Pohang University of Science and Technology<br>POSTECH <small>[Source](https://arxiv.org/html/2612.14342)</small>|[2612.14342](https://arxiv.org/abs/2612.14342)|null|
 |**2026-12-09**|**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**|Unconfirmed|[2612.14276](https://arxiv.org/abs/2612.14276)|**[link](https://jingliangli.com/TACT/)**|
 |**2026-12-09**|**Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back**|University at Albany<br>SUNY <small>[Source](https://arxiv.org/html/2612.14234)</small>|[2612.14234](https://arxiv.org/abs/2612.14234)|**[link](https://vanlinlin.github.io/instruction-writeback/)**|
 |**2026-12-09**|**Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**|Unconfirmed|[2612.14139](https://arxiv.org/abs/2612.14139)|null|

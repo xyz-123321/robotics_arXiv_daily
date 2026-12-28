@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,11 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-27**|**DexTaG: Tactile-as-Guidance in Reinforcement Learning for Dexterous Manipulation**|Unconfirmed|[2609.33882](http://arxiv.org/abs/2609.33882)|null|
-|**2026-09-27**|**FoLD: Force-Informed Learning for Dexterous Articulated Object Manipulation**|Unconfirmed|[2609.33551](http://arxiv.org/abs/2609.33551)|**[link](https://gghgghgghgg.github.io/FoLD-project-page/)**|
-|**2026-09-27**|**Evolving Dexterous Robots from Scratch**|Unconfirmed|[2609.33101](http://arxiv.org/abs/2609.33101)|null|
-|**2026-09-25**|**Grasp2Twist: Learning Bimanual Dexterous Jar Opening by Reinforcement Learning**|Unconfirmed|[2609.32064](http://arxiv.org/abs/2609.32064)|null|
-|**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations**|Unconfirmed|[2609.30959](http://arxiv.org/abs/2609.30959)|null|
+|**2026-09-27**|**DexTaG: Tactile-as-Guidance in Reinforcement Learning for Dexterous Manipulation**|University of Massachusetts Amherst<br>AI <small>[Source](https://arxiv.org/html/2609.33882)</small>|[2609.33882](http://arxiv.org/abs/2609.33882)|null|
+|**2026-09-27**|**FoLD: Force-Informed Learning for Dexterous Articulated Object Manipulation**|University of Science and Technology of China<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2609.33551)</small>|[2609.33551](http://arxiv.org/abs/2609.33551)|**[link](https://gghgghgghgg.github.io/FoLD-project-page/)**|
+|**2026-09-27**|**Evolving Dexterous Robots from Scratch**|Northwestern University <small>[Source](https://arxiv.org/html/2609.33101)</small>|[2609.33101](http://arxiv.org/abs/2609.33101)|null|
+|**2026-09-25**|**Grasp2Twist: Learning Bimanual Dexterous Jar Opening by Reinforcement Learning**|University of Wisconsin–Madison<br>WI <small>[Source](https://arxiv.org/html/2609.32064)</small>|[2609.32064](http://arxiv.org/abs/2609.32064)|null|
+|**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations**|Toyota <small>[Source](https://arxiv.org/html/2609.30959)</small>|[2609.30959](http://arxiv.org/abs/2609.30959)|null|
 |**2026-09-25**|**Praxis: Distilling Physical Interaction Priors from Egocentric Videos for Generalizable Whole-Body Manipulation**|Unconfirmed|[2609.30735](http://arxiv.org/abs/2609.30735)|null|
 |**2026-09-24**|**Self-Adaptive VLA for Robust Robot Deployment**|Unconfirmed|[2609.30092](http://arxiv.org/abs/2609.30092)|null|
 |**2026-09-24**|**Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation**|Unconfirmed|[2609.30023](http://arxiv.org/abs/2609.30023)|null|

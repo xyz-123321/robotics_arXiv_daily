@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -42,7 +42,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning**|East China Normal University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.32304)</small>|[2611.32304](https://arxiv.org/abs/2611.32304)|**[link](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack)**|
 |**2026-11-24**|**RoboDemo: Reconciling Demonstration Intent and Execution Progress for Long-Horizon Manipulation**|Nanjing University<br>Joy Future Academy <small>[Source](https://arxiv.org/html/2611.32256)</small>|[2611.32256](https://arxiv.org/abs/2611.32256)|null|
 |**2026-11-24**|**Motion Chain of Thought: Disentangling Motion Semantics from Visual Appearance for Robotic Manipulation**|Nanjing University<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2611.32241)</small>|[2611.32241](https://arxiv.org/abs/2611.32241)|null|
-|**2026-11-24**|**Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation**|University of Electronic Science and Technology of China<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2611.32238)</small>|[2611.32238](https://arxiv.org/abs/2611.32238)|null|
+|**2026-11-24**|**Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2611.32238)</small>|[2611.32238](https://arxiv.org/abs/2611.32238)|null|
 |**2026-11-24**|**Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence**|University of California, San Diego <small>[Source](https://arxiv.org/html/2611.32233)</small>|[2611.32233](https://arxiv.org/abs/2611.32233)|null|
 |**2026-11-24**|**Reading Geometric Anchors: Viewpoint Generalization in Imitation Learning for Robotic Manipulation with RGB-Only Deployment**|College of Mechanical and Vehicle Engineering<br>Hunan University <small>[Source](https://arxiv.org/html/2611.32162)</small>|[2611.32162](https://arxiv.org/abs/2611.32162)|null|
 |**2026-11-24**|**KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation**|Beihang University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2611.32081)</small>|[2611.32081](https://arxiv.org/abs/2611.32081)|null|
@@ -76,14 +76,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-23**|**Innata-0: A Native Embodied World System with Model-Agent Co-Design**|Unconfirmed|[2611.30254](https://arxiv.org/abs/2611.30254)|**[link](https://baai-eai.github.io/innata-0/)**|
 |**2026-11-23**|**RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models**|Unconfirmed|[2611.30145](https://arxiv.org/abs/2611.30145)|**[link](https://github.com/Ideny42/RMR-VLA)**|
 |**2026-11-23**|**Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation**|Unconfirmed|[2611.30101](https://arxiv.org/abs/2611.30101)|null|
-|**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|University of Electronic Science and Technology of China<br>LuxiTech <small>[Source](https://arxiv.org/html/2611.30041)</small>|[2611.30041](https://arxiv.org/abs/2611.30041)|null|
+|**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2611.30041)</small>|[2611.30041](https://arxiv.org/abs/2611.30041)|null|
 |**2026-11-23**|**ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO**|Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.29873)</small>|[2611.29873](https://arxiv.org/abs/2611.29873)|null|
 |**2026-11-23**|**Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video**|Yale University<br>Google <small>[Source](https://arxiv.org/html/2611.29850)</small>|[2611.29850](https://arxiv.org/abs/2611.29850)|**[link](https://adonis-galaxy.github.io/Ego2Wrist/)**|
 |**2026-11-22**|**Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning**|Tsinghua University - IEI Lab <small>[Source](https://arxiv.org/html/2611.29610)</small>|[2611.29610](https://arxiv.org/abs/2611.29610)|null|
 |**2026-11-22**|**Action Windows Are Inherently Temporal: A Benchmark for Time-Sensitive Robotic Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2611.29558)</small>|[2611.29558](https://arxiv.org/abs/2611.29558)|null|
 |**2026-11-22**|**MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model**|University of Science and Technology of China<br>Nanjing University <small>[Source](https://arxiv.org/html/2611.29501)</small>|[2611.29501](https://arxiv.org/abs/2611.29501)|**[link](https://embodiedcity.github.io/MAWAM/)**|
 |**2026-11-22**|**ClothCast: Generative Cloth World Modeling under Partial Observability**|University of Minnesota <small>[Source](https://arxiv.org/html/2611.29369)</small>|[2611.29369](https://arxiv.org/abs/2611.29369)|null|
-|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Huazhong University of Science and Technology<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2611.29339)</small>|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
+|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Huazhong University of Science and Technology<br>University of Electronic Science <small>[Source](https://arxiv.org/html/2611.29339)</small>|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
 |**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Tsinghua University<br>Tencent Hunyuan <small>[Source](https://arxiv.org/html/2611.29338)</small>|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
 |**2026-11-22**|**Tacinf: A Unified Tactile Infrastructure for Robot Manipulation**|Nvidia<br>HKUST(GZ) <small>[Source](https://arxiv.org/html/2611.29240)</small>|[2611.29240](https://arxiv.org/abs/2611.29240)|null|
 |**2026-11-22**|**Force2Act: A Force-Aware Visuomotor Policy for Generalizable Compliant Robot Manipulation**|Unconfirmed|[2611.29208](https://arxiv.org/abs/2611.29208)|null|

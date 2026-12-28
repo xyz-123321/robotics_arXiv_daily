@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -70,8 +70,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-14**|**EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos**|Mohamed bin Zayed University of Artificial Intelligence<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.20904)</small>|[2610.20904](http://arxiv.org/abs/2610.20904)|null|
 |**2026-09-30**|**Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?**|Fudan University<br>Horizon Robotics <small>[Source](https://arxiv.org/html/2609.40341)</small>|[2609.40341](http://arxiv.org/abs/2609.40341)|null|
 |**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Unconfirmed|[2609.35761](http://arxiv.org/abs/2609.35761)|**[link](https://dexroam.github.io/)**|
-|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Unconfirmed|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
-|**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment**|Unconfirmed|[2609.30959](https://arxiv.org/abs/2609.30959)|null|
+|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>Hong Kong Embodied AI Lab <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
+|**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment**|Toyota <small>[Source](https://arxiv.org/html/2609.30959)</small>|[2609.30959](https://arxiv.org/abs/2609.30959)|null|
 |**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Unconfirmed|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
 |**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|Unconfirmed|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
 |**2026-06-30**|**Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments**|Unconfirmed|[2606.32009](http://arxiv.org/abs/2606.32009)|null|

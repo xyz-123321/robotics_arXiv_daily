@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -78,7 +78,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Unconfirmed|[2612.13492](https://arxiv.org/abs/2612.13492)|**[link](https://github.com/ssj9596/MobileMambaV2)**|
 |**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2612.13474)</small>|[2612.13474](https://arxiv.org/abs/2612.13474)|null|
 |**2026-12-08**|**Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation**|Unconfirmed|[2612.13380](https://arxiv.org/abs/2612.13380)|null|
-|**2026-12-08**|**Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience**|University of Electronic Science and Technology of China<br>Peking University <small>[Source](https://arxiv.org/html/2612.13357)</small>|[2612.13357](https://arxiv.org/abs/2612.13357)|null|
+|**2026-12-08**|**Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2612.13357)</small>|[2612.13357](https://arxiv.org/abs/2612.13357)|null|
 |**2026-12-08**|**Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training**|Texas A&amp;M University<br>College Station <small>[Source](https://arxiv.org/html/2612.13296)</small>|[2612.13296](https://arxiv.org/abs/2612.13296)|null|
 |**2026-12-08**|**GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling**|Tsinghua University<br>China Fudan University <small>[Source](https://arxiv.org/html/2612.13192)</small>|[2612.13192](https://arxiv.org/abs/2612.13192)|null|
 |**2026-12-08**|**RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model**|The Hong Kong University of Science and Technology (Guangzhou)<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2612.12818)</small>|[2612.12818](https://arxiv.org/abs/2612.12818)|null|

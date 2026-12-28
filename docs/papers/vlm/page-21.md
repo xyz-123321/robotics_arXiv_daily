@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -52,42 +52,42 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**CHOQOLATE: Organizing Concept Bottleneck Latent Spaces with Choquet Integrals**|Unconfirmed|[2609.37786](http://arxiv.org/abs/2609.37786)|null|
 |**2026-09-29**|**Selective Channel Restoration for Backdoored Vision-Language Models**|Southeast University<br>The University of Queensland <small>[Source](https://arxiv.org/html/2609.37759)</small>|[2609.37759](http://arxiv.org/abs/2609.37759)|null|
 |**2026-09-29**|**ProAct-VLM: Pre-Failure Vision-Language Task Replanning with Continuous Perception Feedback**|Khalifa University <small>[Source](https://arxiv.org/html/2609.37681)</small>|[2609.37681](http://arxiv.org/abs/2609.37681)|**[link](https://github.com/moured/ProAct-VLM)**|
-|**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Unconfirmed|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
-|**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|Unconfirmed|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
-|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|Unconfirmed|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
-|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Unconfirmed|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
+|**2026-09-29**|**Are In-Context Images Worth 10 Dimensions?**|Université Paris-Saclay<br>CNRS <small>[Source](https://arxiv.org/html/2609.37659)</small>|[2609.37659](http://arxiv.org/abs/2609.37659)|null|
+|**2026-09-29**|**Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning**|The University of Queensland <small>[Source](https://arxiv.org/html/2609.37656)</small>|[2609.37656](http://arxiv.org/abs/2609.37656)|null|
+|**2026-09-29**|**Targeted Visual Counterfactual Explanations for Contrastive Vision-Language Model**|University of Marburg <small>[Source](https://arxiv.org/html/2609.37638)</small>|[2609.37638](http://arxiv.org/abs/2609.37638)|null|
+|**2026-09-29**|**RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation**|Renmin University of China<br>AI <small>[Source](https://arxiv.org/html/2609.37583)</small>|[2609.37583](http://arxiv.org/abs/2609.37583)|null|
 |**2026-09-29**|**TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning**|Unconfirmed|[2609.37581](http://arxiv.org/abs/2609.37581)|null|
-|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|Unconfirmed|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
-|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|Unconfirmed|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
+|**2026-09-29**|**Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning**|University of Southern CaliforniaLos Angeles<br>University of FloridaGainesville <small>[Source](https://arxiv.org/html/2609.37519)</small>|[2609.37519](http://arxiv.org/abs/2609.37519)|null|
+|**2026-09-29**|**Hierarchical Compression of Vision-Language Model Benchmarks**|Pohang University of Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2609.37515)</small>|[2609.37515](http://arxiv.org/abs/2609.37515)|null|
 |**2026-09-29**|**LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension**|Unconfirmed|[2609.37426](http://arxiv.org/abs/2609.37426)|null|
-|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|Unconfirmed|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
-|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|Unconfirmed|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
-|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|Unconfirmed|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
-|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|Unconfirmed|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
-|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|Unconfirmed|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
-|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|Unconfirmed|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
-|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|Unconfirmed|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
-|**2026-09-28**|**From internal representations to model improvement through prediction errors**|Unconfirmed|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
-|**2026-09-28**|**Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models**|Unconfirmed|[2609.35294](http://arxiv.org/abs/2609.35294)|null|
-|**2026-09-28**|**Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment**|Unconfirmed|[2609.35291](http://arxiv.org/abs/2609.35291)|null|
-|**2026-09-28**|**When Words Speak Louder than Images: Towards Understanding Language Bias in Vision-Language Models**|Unconfirmed|[2609.35272](http://arxiv.org/abs/2609.35272)|null|
-|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|Unconfirmed|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
-|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|Unconfirmed|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
-|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|Unconfirmed|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
-|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|Unconfirmed|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
-|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|Unconfirmed|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
-|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|Unconfirmed|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
-|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|Unconfirmed|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
-|**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|Unconfirmed|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
-|**2026-09-28**|**SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization**|Unconfirmed|[2609.34884](http://arxiv.org/abs/2609.34884)|null|
-|**2026-09-28**|**P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration**|Unconfirmed|[2609.34867](http://arxiv.org/abs/2609.34867)|null|
-|**2026-09-28**|**When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model**|Unconfirmed|[2609.34861](http://arxiv.org/abs/2609.34861)|**[link](https://github.com/kmc3661/DeFT)**|
-|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|Unconfirmed|[2609.34826](http://arxiv.org/abs/2609.34826)|**[link](https://github.com/yuh-zha/WM-VLM)**|
-|**2026-09-28**|**From Perception to Integration: Revisiting the Internal Dynamics of Reasoning in Vision-Language Models**|Unconfirmed|[2609.34809](http://arxiv.org/abs/2609.34809)|**[link](https://github.com/allenxu09/from-perception-to-integration)**|
-|**2026-09-28**|**ControlTrace: Recovering Control Fields for Hidden-Content Recognition**|Unconfirmed|[2609.34807](http://arxiv.org/abs/2609.34807)|null|
-|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|Unconfirmed|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
-|**2026-09-28**|**When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**|Unconfirmed|[2609.34781](http://arxiv.org/abs/2609.34781)|null|
-|**2026-09-28**|**Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models**|Unconfirmed|[2609.34765](http://arxiv.org/abs/2609.34765)|**[link](https://github.com/kmc3661/BFQ)**|
+|**2026-09-29**|**TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG**|National University of Singapore<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2609.37349)</small>|[2609.37349](http://arxiv.org/abs/2609.37349)|null|
+|**2026-09-29**|**FLASH: A "Generate Once, Synthesize Many" Framework for Synthetic Anomaly Generation in Industrial Anomaly Detection**|Silicon University <small>[Source](https://arxiv.org/html/2609.37314)</small>|[2609.37314](http://arxiv.org/abs/2609.37314)|null|
+|**2026-09-29**|**Scaling Full Conformal Image Classifiers**|ETH Zürich <small>[Source](https://arxiv.org/html/2609.37298)</small>|[2609.37298](http://arxiv.org/abs/2609.37298)|**[link](https://github.com/jusiro/T-FCP)**|
+|**2026-09-28**|**ScAn-Bench: Evaluating Scaling Analysis Methodology**|University of Freiburg<br>Juelich Supercomputing Center (JSC) <small>[Source](https://arxiv.org/html/2609.35707)</small>|[2609.35707](http://arxiv.org/abs/2609.35707)|null|
+|**2026-09-28**|**FlowTool: Controlling Tool Parameter in Image Retouching via Flow Matching**|Adobe Research<br>KAIST <small>[Source](https://arxiv.org/html/2609.35673)</small>|[2609.35673](http://arxiv.org/abs/2609.35673)|null|
+|**2026-09-28**|**PhoneCLI: From App Interfaces to Callable Commands for Mobile Agents**|Yangqin Jiang Lingrui Xu Chao HuangThe University of Hong Kong <small>[Source](https://arxiv.org/html/2609.35671)</small>|[2609.35671](http://arxiv.org/abs/2609.35671)|null|
+|**2026-09-28**|**Verifiable Visual Rewards Transfer from Synthetic Scenes to Natural Prompts**|University of Washington <small>[Source](https://arxiv.org/html/2609.35641)</small>|[2609.35641](http://arxiv.org/abs/2609.35641)|null|
+|**2026-09-28**|**From internal representations to model improvement through prediction errors**|Tohoku University <small>[Source](https://arxiv.org/html/2609.35449)</small>|[2609.35449](http://arxiv.org/abs/2609.35449)|null|
+|**2026-09-28**|**Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models**|AI<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2609.35294)</small>|[2609.35294](http://arxiv.org/abs/2609.35294)|null|
+|**2026-09-28**|**Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment**|ETH Zürich<br>EPFL <small>[Source](https://arxiv.org/html/2609.35291)</small>|[2609.35291](http://arxiv.org/abs/2609.35291)|null|
+|**2026-09-28**|**When Words Speak Louder than Images: Towards Understanding Language Bias in Vision-Language Models**|University of Waterloo<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2609.35272)</small>|[2609.35272](http://arxiv.org/abs/2609.35272)|null|
+|**2026-09-28**|**Beyond Selection: Token Parameterization for Extreme Visual Token Compression**|Zheyu YanCheng ZhuoZhejiang University <small>[Source](https://arxiv.org/html/2609.35232)</small>|[2609.35232](http://arxiv.org/abs/2609.35232)|**[link](https://github.com/zrrraa/Braco)**|
+|**2026-09-28**|**RenderRank: Learning to Rerank Text with Compressed Visual Tokens**|Korea University<br>Sookmyung Women&#x27;s University <small>[Source](https://arxiv.org/html/2609.35069)</small>|[2609.35069](http://arxiv.org/abs/2609.35069)|null|
+|**2026-09-28**|**THEIA: A Multimodal Dataset and Benchmark for Vision-Language Analysis of Layout**|DEIB <small>[Source](https://arxiv.org/html/2609.35035)</small>|[2609.35035](http://arxiv.org/abs/2609.35035)|null|
+|**2026-09-28**|**Still There, No Longer Seen: Exposing Compression-Induced Risk in Large Vision-Language Models**|Nanyang Technological University<br>Beijing University of Posts and Telecommunications <small>[Source](https://arxiv.org/html/2609.35002)</small>|[2609.35002](http://arxiv.org/abs/2609.35002)|null|
+|**2026-09-28**|**Semantic Uncertainty Quantification Needs Factual Equivalence**|AMIAD <small>[Source](https://arxiv.org/html/2609.34967)</small>|[2609.34967](http://arxiv.org/abs/2609.34967)|null|
+|**2026-09-28**|**VD-DeepStack: Bridging Visual Comparison and Language Reasoning for Few-Shot Anomaly Detection**|Xiangyang Xue Fudan University<br>Tongji University <small>[Source](https://arxiv.org/html/2609.34949)</small>|[2609.34949](http://arxiv.org/abs/2609.34949)|null|
+|**2026-09-28**|**ReSight-SMC: Two-Stage Power Sampling via Island SMC with Visual Scouts**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2609.34905)</small>|[2609.34905](http://arxiv.org/abs/2609.34905)|null|
+|**2026-09-28**|**ColNanoVDR: Document-Free Query Distillation for Multi-Vector Visual Document Retrieval via Optimal Transport**|Aalto University <small>[Source](https://arxiv.org/html/2609.34899)</small>|[2609.34899](http://arxiv.org/abs/2609.34899)|**[link](https://github.com/Ryenhails/NanoVDR)**|
+|**2026-09-28**|**SubRot: Signed Gradient Subspace Calibration for VLM Rotation Quantization**|Northwest Polytechnical University<br>Nanjing University of Science and Technology <small>[Source](https://arxiv.org/html/2609.34884)</small>|[2609.34884](http://arxiv.org/abs/2609.34884)|null|
+|**2026-09-28**|**P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration**|Northwest Polytechnical University <small>[Source](https://arxiv.org/html/2609.34867)</small>|[2609.34867](http://arxiv.org/abs/2609.34867)|null|
+|**2026-09-28**|**When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model**|Korea Advanced Institute of Science and Technology<br>KAIST <small>[Source](https://arxiv.org/html/2609.34861)</small>|[2609.34861](http://arxiv.org/abs/2609.34861)|**[link](https://github.com/kmc3661/DeFT)**|
+|**2026-09-28**|**WM-VLM: Probing Internal World Models for Interleaved Visual-Textual Reasoning**|UC San Diego<br>Institute of Foundation Models <small>[Source](https://arxiv.org/html/2609.34826)</small>|[2609.34826](http://arxiv.org/abs/2609.34826)|**[link](https://github.com/yuh-zha/WM-VLM)**|
+|**2026-09-28**|**From Perception to Integration: Revisiting the Internal Dynamics of Reasoning in Vision-Language Models**|Shenzhen College of International Education<br>Halmstad University <small>[Source](https://arxiv.org/html/2609.34809)</small>|[2609.34809](http://arxiv.org/abs/2609.34809)|**[link](https://github.com/allenxu09/from-perception-to-integration)**|
+|**2026-09-28**|**ControlTrace: Recovering Control Fields for Hidden-Content Recognition**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2609.34807)</small>|[2609.34807](http://arxiv.org/abs/2609.34807)|null|
+|**2026-09-28**|**D $^2$ -VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation**|The University of Hong Kong<br>Southern University of Science and Technology <small>[Source](https://arxiv.org/html/2609.34792)</small>|[2609.34792](http://arxiv.org/abs/2609.34792)|null|
+|**2026-09-28**|**When VLMs Trust Context: Evaluating Scene Text Recognition under Misleading Context**|Jilin University<br>Engineering Research Center of Knowledge-Driven Human-Machine Intelligence <small>[Source](https://arxiv.org/html/2609.34781)</small>|[2609.34781](http://arxiv.org/abs/2609.34781)|null|
+|**2026-09-28**|**Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models**|Korea Advanced Institute of Science and Technology<br>KAIST <small>[Source](https://arxiv.org/html/2609.34765)</small>|[2609.34765](http://arxiv.org/abs/2609.34765)|**[link](https://github.com/kmc3661/BFQ)**|
 
 </div>
 

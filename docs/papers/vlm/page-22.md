@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,24 +38,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-28**|**PanoVLN: Towards Effective Panoramic Vision-and-Language Navigation**|Unconfirmed|[2609.34759](http://arxiv.org/abs/2609.34759)|**[link](https://wangzhen-w.github.io/PanoVLN/)**|
-|**2026-09-28**|**Do Emotion Concepts Generalize Across Sources, Modalities, and Architectures in Vision-Language Models?**|Unconfirmed|[2609.34742](http://arxiv.org/abs/2609.34742)|null|
-|**2026-09-28**|**Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective**|Unconfirmed|[2609.34652](http://arxiv.org/abs/2609.34652)|**[link](https://github.com/Levi-Ackman/ViRe)**|
+|**2026-09-28**|**PanoVLN: Towards Effective Panoramic Vision-and-Language Navigation**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2609.34759)</small>|[2609.34759](http://arxiv.org/abs/2609.34759)|**[link](https://wangzhen-w.github.io/PanoVLN/)**|
+|**2026-09-28**|**Do Emotion Concepts Generalize Across Sources, Modalities, and Architectures in Vision-Language Models?**|Lappeenranta-Lahti University of Technology LUT<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2609.34742)</small>|[2609.34742](http://arxiv.org/abs/2609.34742)|null|
+|**2026-09-28**|**Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective**|Shujun WangDepartment of Biomedical Engineering and Sports TechnologyThe Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2609.34652)</small>|[2609.34652](http://arxiv.org/abs/2609.34652)|**[link](https://github.com/Levi-Ackman/ViRe)**|
 |**2026-09-28**|**Backdoor as Probe: Test-Time Adversarial Defense for CLIP**|Unconfirmed|[2609.34641](http://arxiv.org/abs/2609.34641)|null|
-|**2026-09-25**|**Structured Reasoning Agentic Framework for Interpretable Critical View of Safety Assessment**|Unconfirmed|[2609.31524](http://arxiv.org/abs/2609.31524)|null|
-|**2026-09-25**|**SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery**|Unconfirmed|[2609.31507](http://arxiv.org/abs/2609.31507)|**[link](https://eku127.github.io/SatNav/)**|
-|**2026-09-25**|**Diagnosing the Sources of Compositional Failure in Vision-Language Models: A Controlled Analysis**|Unconfirmed|[2609.31456](http://arxiv.org/abs/2609.31456)|null|
-|**2026-09-25**|**From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training**|Unconfirmed|[2609.31450](http://arxiv.org/abs/2609.31450)|null|
-|**2026-09-25**|**ViSTA: A Simple Bridge Extends Visual Alignment to Clinical Time-Series Understanding in Multimodal LLMs**|Unconfirmed|[2609.31448](http://arxiv.org/abs/2609.31448)|null|
-|**2026-09-25**|**Sorry Robot, Happy Human: Vision-Language Models Read Only One of Two Legible Typographic Layers**|Unconfirmed|[2609.31403](http://arxiv.org/abs/2609.31403)|null|
-|**2026-09-25**|**Open Vocabulary Domain Unlearning**|Unconfirmed|[2609.31356](http://arxiv.org/abs/2609.31356)|null|
-|**2026-09-25**|**The Right Information Extraction Pipeline Depends on the Document: Accuracy-Energy Trade-offs for Small, Local Models**|Unconfirmed|[2609.31341](http://arxiv.org/abs/2609.31341)|null|
-|**2026-09-25**|**Can Linguistic Reasoning Vectors Enhance Multimodal Reasoning Ability?**|Unconfirmed|[2609.31140](http://arxiv.org/abs/2609.31140)|null|
-|**2026-09-25**|**DualManip: Agentic Dynamic Manipulation via Dual-Path Semantic Reasoning and Geometric Adaptation**|Unconfirmed|[2609.31112](http://arxiv.org/abs/2609.31112)|null|
+|**2026-09-25**|**Structured Reasoning Agentic Framework for Interpretable Critical View of Safety Assessment**|University of Nottingham<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2609.31524)</small>|[2609.31524](http://arxiv.org/abs/2609.31524)|null|
+|**2026-09-25**|**SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery**|The Hong Kong University of Science and Technology (Guangzhou)<br>IDEA <small>[Source](https://arxiv.org/html/2609.31507)</small>|[2609.31507](http://arxiv.org/abs/2609.31507)|**[link](https://eku127.github.io/SatNav/)**|
+|**2026-09-25**|**Diagnosing the Sources of Compositional Failure in Vision-Language Models: A Controlled Analysis**|The Ohio State University<br>Netflix Research <small>[Source](https://arxiv.org/html/2609.31456)</small>|[2609.31456](http://arxiv.org/abs/2609.31456)|null|
+|**2026-09-25**|**From Reward Signal to Visual Utility: A Controlled Audit of Medical VLM Post-Training**|CAS <small>[Source](https://arxiv.org/html/2609.31450)</small>|[2609.31450](http://arxiv.org/abs/2609.31450)|null|
+|**2026-09-25**|**ViSTA: A Simple Bridge Extends Visual Alignment to Clinical Time-Series Understanding in Multimodal LLMs**|University of Edinburgh<br>Health Data Research UK <small>[Source](https://arxiv.org/html/2609.31448)</small>|[2609.31448](http://arxiv.org/abs/2609.31448)|null|
+|**2026-09-25**|**Sorry Robot, Happy Human: Vision-Language Models Read Only One of Two Legible Typographic Layers**|Fırat University <small>[Source](https://arxiv.org/html/2609.31403)</small>|[2609.31403](http://arxiv.org/abs/2609.31403)|null|
+|**2026-09-25**|**Open Vocabulary Domain Unlearning**|The University of Queensland<br>Monash University <small>[Source](https://arxiv.org/html/2609.31356)</small>|[2609.31356](http://arxiv.org/abs/2609.31356)|null|
+|**2026-09-25**|**The Right Information Extraction Pipeline Depends on the Document: Accuracy-Energy Trade-offs for Small, Local Models**|Zurich University of <small>[Source](https://arxiv.org/html/2609.31341)</small>|[2609.31341](http://arxiv.org/abs/2609.31341)|null|
+|**2026-09-25**|**Can Linguistic Reasoning Vectors Enhance Multimodal Reasoning Ability?**|Southeast University<br>University of California, Los Angeles <small>[Source](https://arxiv.org/html/2609.31140)</small>|[2609.31140](http://arxiv.org/abs/2609.31140)|null|
+|**2026-09-25**|**DualManip: Agentic Dynamic Manipulation via Dual-Path Semantic Reasoning and Geometric Adaptation**|Tsinghua University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2609.31112)</small>|[2609.31112](http://arxiv.org/abs/2609.31112)|null|
 |**2026-09-25**|**Exploiting Spatial Structure for Transductive Few-Shot Classification of Whole-Slide Images**|Unconfirmed|[2609.31040](http://arxiv.org/abs/2609.31040)|null|
 |**2026-09-25**|**Refining Cytology Predictions with Conditional Random Fields**|Unconfirmed|[2609.31028](http://arxiv.org/abs/2609.31028)|null|
 |**2026-09-25**|**FLIP: Final Layer Inference-Time Probing for Vision-Language Models**|Unconfirmed|[2609.30993](http://arxiv.org/abs/2609.30993)|**[link](https://github.com/earl-juanico/flip-qwen3vl/)**|
-|**2026-09-25**|**CCRV-Bench: Constraint-Based Evaluation of Causal Reasoning in Vision-Language Models**|Unconfirmed|[2609.30979](http://arxiv.org/abs/2609.30979)|**[link](https://github.com/0815linyuan/CCRVBench)**|
+|**2026-09-25**|**CCRV-Bench: Constraint-Based Evaluation of Causal Reasoning in Vision-Language Models**|Jilin University <small>[Source](https://arxiv.org/html/2609.30979)</small>|[2609.30979](http://arxiv.org/abs/2609.30979)|**[link](https://github.com/0815linyuan/CCRVBench)**|
 |**2026-09-25**|**MVVBench: Benchmarking 4D Reasoning in Vision-Language Models**|Unconfirmed|[2609.30952](http://arxiv.org/abs/2609.30952)|null|
 |**2026-09-25**|**UltraG-Bench: A Multi-task Benchmark for assessing Large Vision-Language Models on Pixel-level Evidence Grounding in Ultrasound**|Unconfirmed|[2609.30928](http://arxiv.org/abs/2609.30928)|**[link](https://github.com/zhuqh19/UltraG-Bench)**|
 |**2026-09-25**|**Fast Plans, Faithful Actions: Closing the Planning-Execution Gap in Hierarchical Vision-Language-Action Models**|Unconfirmed|[2609.30833](http://arxiv.org/abs/2609.30833)|null|

@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -66,7 +66,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-07**|**Learning When to Think: Adaptive Internal Computation for Reinforcement Learning**|Polytechnic Institute <small>[Source](https://arxiv.org/html/2611.10822)</small>|[2611.10822](https://arxiv.org/abs/2611.10822)|null|
 |**2026-11-07**|**ReSkill: Selective Self-Improvement for Robot Manipulation**|The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2611.10510)</small>|[2611.10510](https://arxiv.org/abs/2611.10510)|**[link](https://zainzh.github.io/ReSkill/)**|
 |**2026-11-07**|**Grip, Trace, Write: Force-Aware Imitation and Reinforcement Learning for High-DoF Robotic Handwriting**|Daxo Robotics <small>[Source](https://arxiv.org/html/2611.10451)</small>|[2611.10451](https://arxiv.org/abs/2611.10451)|null|
-|**2026-11-07**|**Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners**|MIT <small>[Source](https://arxiv.org/html/2611.10430)</small>|[2611.10430](https://arxiv.org/abs/2611.10430)|null|
+|**2026-11-07**|**Deploying Physically and Epistemically Compliant Agents by Distilling Belief-Space Task and Motion Planners**|MIT<br>CSAIL <small>[Source](https://arxiv.org/html/2611.10430)</small>|[2611.10430](https://arxiv.org/abs/2611.10430)|null|
 |**2026-11-07**|**SimDuoReal: Object-Centric Bimanual Policy for Emergent Dexterity**|Amazon FAR<br>UCSD <small>[Source](https://arxiv.org/html/2611.10410)</small>|[2611.10410](https://arxiv.org/abs/2611.10410)|**[link](https://simduoreal.github.io)**|
 |**2026-11-06**|**Grasp-TAGS: Task-Aware Grasp Selection via Critic Distillation for Prehensile Loco-Manipulation**|Unconfirmed|[2611.09864](https://arxiv.org/abs/2611.09864)|null|
 |**2026-11-06**|**Autonomous Particle Image Velocimetry Using Zero-Shot Sim-to-Real Reinforcement Learning**|Computational Engineering Lab<br>Swiss Federal Laboratories for Materials Science and Technology <small>[Source](https://arxiv.org/html/2611.09679)</small>|[2611.09679](https://arxiv.org/abs/2611.09679)|null|

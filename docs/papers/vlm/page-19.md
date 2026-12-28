@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,7 +60,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-07**|**End-to-End Autonomous Generation of Human Assembly Plans**|ETH Zurich <small>[Source](https://arxiv.org/html/2610.09781)</small>|[2610.09781](http://arxiv.org/abs/2610.09781)|null|
 |**2026-10-07**|**YUBI-STAG: Contact and Semantic-Rich Alignment for VLAs via Automated Video-Language Grounding**|Unconfirmed|[2610.09718](http://arxiv.org/abs/2610.09718)|**[link](https://yubi-stag.airoa.io/)**|
 |**2026-10-07**|**Black-Box Adversarial Patch Attacks on VLAs via Ancestor VLM Exploitation**|The Hong Kong University of Science and Technology<br>Beihang University <small>[Source](https://arxiv.org/html/2610.09708)</small>|[2610.09708](http://arxiv.org/abs/2610.09708)|null|
-|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|University of Electronic Science and Technology of China<br>Southwestern University of Finance and Economics <small>[Source](https://arxiv.org/html/2610.09703)</small>|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
+|**2026-10-07**|**Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2610.09703)</small>|[2610.09703](http://arxiv.org/abs/2610.09703)|null|
 |**2026-10-07**|**System Switch: When Should a Fast Decision Model Stop and Think?**|Unconfirmed|[2610.09683](http://arxiv.org/abs/2610.09683)|**[link](https://github.com/dexmac221/doomgemma)**|
 |**2026-10-07**|**Adaptive Code Generation for Controlling Robots**|Technische Universität Berlin <small>[Source](https://arxiv.org/html/2610.09588)</small>|[2610.09588](http://arxiv.org/abs/2610.09588)|null|
 |**2026-10-07**|**Visual Evidence Under Cross-Examination: Evaluating and Controlling Decision-Level Evidence Use in Vision-Language Models**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.09550)</small>|[2610.09550](http://arxiv.org/abs/2610.09550)|null|
@@ -69,7 +69,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|The University of Hong Kong<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.08784)</small>|[2610.08784](http://arxiv.org/abs/2610.08784)|**[link](https://song-kun.github.io/pears)**|
 |**2026-10-06**|**ALIVE: Interaction-Aligned Object Insertion for First-Frame-Guided Video Editing**|University of Rochester<br>Adobe Research <small>[Source](https://arxiv.org/html/2610.08779)</small>|[2610.08779](http://arxiv.org/abs/2610.08779)|**[link](https://real-time-video-research.github.io/alive/)**|
 |**2026-10-06**|**SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning**|Unconfirmed|[2610.08713](http://arxiv.org/abs/2610.08713)|null|
-|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|University of Electronic Science and Technology of China<br>Chongqing University <small>[Source](https://arxiv.org/html/2610.08659)</small>|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
+|**2026-10-06**|**Selective Transfer of RL Updates for Visual Reasoning**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2610.08659)</small>|[2610.08659](http://arxiv.org/abs/2610.08659)|null|
 |**2026-10-06**|**Knee3DVLM: Dual-Sequence Full-Volume Vision-Language Modeling for Comprehensive Knee MRI Assessment**|Unconfirmed|[2610.08482](http://arxiv.org/abs/2610.08482)|null|
 |**2026-10-06**|**Image Bitstream Fine-grained Understanding for Privacy-Friendly AIoT**|Unconfirmed|[2610.08414](http://arxiv.org/abs/2610.08414)|null|
 |**2026-10-06**|**Seeing the Context: Enhancing Recommender Systems with Image-Derived Contextual Signals**|Tel Aviv University <small>[Source](https://arxiv.org/html/2610.08407)</small>|[2610.08407](http://arxiv.org/abs/2610.08407)|null|

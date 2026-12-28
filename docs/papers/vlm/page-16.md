@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-27 13:36（北京时间）。
+最近成功抓取：2026-12-28 14:15（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -71,7 +71,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-21**|**Asking What a Director Sees Can Change What Vision-Language Models Choose**|Stanford University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2610.29318)</small>|[2610.29318](http://arxiv.org/abs/2610.29318)|null|
 |**2026-10-21**|**Failure Modes of Vision-Language Models for Human Activity Understanding in Thermal HRI**|Unconfirmed|[2610.29244](http://arxiv.org/abs/2610.29244)|null|
 |**2026-10-21**|**Encoded but Unused: Bounding the Sources of VLM Errors**|Unconfirmed|[2610.29241](http://arxiv.org/abs/2610.29241)|null|
-|**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|CUHK<br>University of Electronic Science and Technology of China <small>[Source](https://arxiv.org/html/2610.29232)</small>|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
+|**2026-10-21**|**Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models**|CUHK<br>University of Electronic Science <small>[Source](https://arxiv.org/html/2610.29232)</small>|[2610.29232](http://arxiv.org/abs/2610.29232)|**[link](https://github.com/819346675/Think-Capture)**|
 |**2026-10-21**|**DisasterRoute: Evidence-Guided Dual-System Routing for Visual Disaster Question Answering**|UESTC<br>Hainan University <small>[Source](https://arxiv.org/html/2610.29231)</small>|[2610.29231](http://arxiv.org/abs/2610.29231)|null|
 |**2026-10-21**|**A Unified Evaluation Framework of Physical Adversarial Robustness in the Edge VLM Era**|Google<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2610.29196)</small>|[2610.29196](http://arxiv.org/abs/2610.29196)|**[link](https://github.com/ericliang1/physical-adversarial-robustness)**|
 |**2026-10-21**|**Resuming Vision-Language Inference across Onboard Interruptions**|Peking University<br>Beijing University of Posts and Telecommunications <small>[Source](https://arxiv.org/html/2610.29183)</small>|[2610.29183](http://arxiv.org/abs/2610.29183)|null|
