@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.32974 2612.24607 2612.16100 2612.09691 2612.04646 2611.41246 2611.35161 2611.29558 2611.25529 2611.20841 2611.13596 2611.07532 2611.02896 2610.37349 2610.32348 2610.28266 2610.16146 2610.11826 2610.06413 2609.39195 2609.34765 2609.27511 2609.21879 2609.18345 2609.13986 2609.07174 2609.02207 2608.30209 2608.25580 2608.22869 2608.17722 2608.13343 2608.09691 2608.05478 2608.02252 2607.28466 2607.24651 2607.19515 2607.15255 2607.10985 2607.06356 2607.01784 2606.30296 2606.25306 2606.22339 2606.17710 2606.13108 2606.09486 2605.15167 2605.11808 2605.06173 2605.02378 2604.26352 2604.21363 2604.18075 2604.14902 2604.11741 2604.09349 2604.06165 2604.03701 2604.00886 2603.27967 2603.24275 2603.21887 2603.18850 2603.16581 2603.13054 2603.10470 2603.07135 2603.03989 2602.23862 2602.21054 2602.16872 2602.13559 2602.10109 2602.06033 2602.03253 2601.21826 2601.18442 2601.14587 2601.09661 2601.05787 2601.01910 2512.23073 2512.20174 2512.16302 2512.12690 2512.08627 2512.05172 2512.02835 2511.21631 2511.19145 2511.15661 2511.13378 2511.06678 2511.01472 2510.24133 2510.20229 2510.16907 2510.12014 2510.08132 2510.02787 2509.24917 2509.20792 2509.17328 2509.13399 2509.09014 2509.04162 2508.19679 2508.15256 2508.11093 2508.07648 2508.00399 2507.13348 2507.08410 2507.05020 2506.23465 2506.19816 2506.16218 2506.12683 2506.08391 2506.04562 2505.24342 2505.21465 2505.17619 2505.14340 2505.09698 2505.05180 2505.00275 2504.16181 2504.11675 2504.06389 2504.01735 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.35449 2612.28172 2612.19799 2612.12606 2612.06597 2612.01730 2611.38120 2611.31129 2611.26318 2611.22625 2611.16000 2611.09380 2611.04972 2610.40309 2610.34901 2610.29716 2610.22929 2610.13278 2610.08784 2610.01785 2609.35641 2609.29933 2609.24485 2609.19613 2609.15640 2609.08402 2609.03788 2609.00476 2608.27004 2608.23880 2608.19613 2608.15539 2608.10981 2608.06532 2608.03791 2608.00473 2607.26579 2607.21417 2607.17653 2607.12756 2607.08029 2607.04559 2606.31599 2606.27527 2606.23494 2606.19259 2606.16122 2606.11074 2606.06696 2605.13202 2605.07919 2605.04261 2604.28169 2604.24300 2604.19541 2604.16099 2604.13236 2604.10188 2604.07957 2604.04863 2604.02071 2603.29271 2603.25145 2603.22768 2603.19790 2603.17510 2603.14880 2603.11601 2603.08668 2603.06024 2603.01813 2602.22120 2602.19442 2602.15183 2602.11733 2602.07815 2602.04356 2601.23149 2601.20075 2601.15541 2601.10949 2601.07812 2601.03713 2512.24470 2512.21194 2512.17326 2512.14102 2512.10336 2512.06883 2512.03750 2511.23478 2511.20478 2511.16660 2511.14368 2511.10394 2511.03400 2510.26006 2510.21606 2510.18269 2510.13315 2510.09285 2510.04479 2509.26594 2509.22225 2509.18763 2509.14985 2509.11065 2509.06266 2508.21732 2508.17638 2508.12711 2508.08930 2508.05244 2507.15824 2507.10087 2507.06210 2507.01006 2506.21356 2506.17629 2506.14009 2506.09691 2506.06076 2506.02671 2505.22654 2505.19610 2505.15510 2505.12632 2505.07219 2505.02370 2504.18738 2504.13460 2504.09439 2504.03254 2109.01134" hidden></section>
 
-<p class="page-summary">共 6667 篇 · 第 85 / 134 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 85 / 134 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>
@@ -38,6 +38,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-30**|**DermaVQA-DAS: Dermatology Assessment Schema (DAS) & Datasets for Closed-Ended Question Answering & Segmentation in Patient-Generated Dermatology Images**|Unconfirmed|[2512.24340](http://arxiv.org/abs/2512.24340)|null|
+|**2025-12-30**|**SenseNova-MARS: Empowering Multimodal Agentic Reasoning and Search via Reinforcement Learning**|Unconfirmed|[2512.24330](http://arxiv.org/abs/2512.24330)|null|
+|**2025-12-30**|**RANGER: A Monocular Zero-Shot Semantic Navigation Framework through Contextual Adaptation**|Unconfirmed|[2512.24212](http://arxiv.org/abs/2512.24212)|null|
+|**2025-12-30**|**Unified Embodied VLM Reasoning with Robotic Action via Autoregressive Discretized Pre-training**|Unconfirmed|[2512.24125](http://arxiv.org/abs/2512.24125)|null|
+|**2025-12-30**|**GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation**|Unconfirmed|[2512.24119](http://arxiv.org/abs/2512.24119)|null|
+|**2025-12-30**|**FUSE-RSVLM: Feature Fusion Vision-Language Model for Remote Sensing**|Unconfirmed|[2512.24022](http://arxiv.org/abs/2512.24022)|**[link](https://github.com/Yunkaidang/RSVLM)**|
+|**2025-12-29**|**Same or Not? Enhancing Visual Perception in Vision-Language Models**|Unconfirmed|[2512.23592](http://arxiv.org/abs/2512.23592)|**[link](https://glab-caltech.github.io/twin/)**|
+|**2025-12-29**|**Instruction-Following Evaluation of Large Vision-Language Models**|Unconfirmed|[2512.23572](http://arxiv.org/abs/2512.23572)|null|
+|**2025-12-29**|**VL-RouterBench: A Benchmark for Vision-Language Model Routing**|Unconfirmed|[2512.23562](http://arxiv.org/abs/2512.23562)|null|
+|**2025-12-29**|**Toward Trustworthy Agentic AI: A Multimodal Framework for Preventing Prompt Injection Attacks**|Unconfirmed|[2512.23557](http://arxiv.org/abs/2512.23557)|null|
+|**2025-12-29**|**PathFound: An Agentic Multimodal Model Activating Evidence-seeking Pathological Diagnosis**|Unconfirmed|[2512.23545](http://arxiv.org/abs/2512.23545)|null|
+|**2025-12-30**|**UniHetero: Could Generation Enhance Understanding for Vision-Language-Model at Large Data Scale?**|Unconfirmed|[2512.23512](http://arxiv.org/abs/2512.23512)|null|
+|**2025-12-29**|**CoFi-Dec: Hallucination-Resistant Decoding via Coarse-to-Fine Generative Feedback in Large Vision-Language Models**|Unconfirmed|[2512.23453](http://arxiv.org/abs/2512.23453)|**[link](https://github.com/AI-Researcher-Team/CoFi-Dec)**|
+|**2025-12-29**|**SpatialMosaic: A Multiview VLM Dataset for Partial Visibility**|Unconfirmed|[2512.23365](http://arxiv.org/abs/2512.23365)|null|
+|**2025-12-29**|**Agentic Physical AI toward a Domain-Specific Foundation Model for Nuclear Reactor Control**|Unconfirmed|[2512.23292](http://arxiv.org/abs/2512.23292)|null|
+|**2025-12-29**|**ViLaCD-R1: A Vision-Language Framework for Semantic Change Detection in Remote Sensing**|Unconfirmed|[2512.23244](http://arxiv.org/abs/2512.23244)|null|
+|**2025-12-29**|**Multimodal Interpretation of Remote Sensing Images: Dynamic Resolution Input Strategy and Multi-scale Vision-Language Alignment Mechanism**|Unconfirmed|[2512.23243](http://arxiv.org/abs/2512.23243)|null|
+|**2025-12-28**|**How Much Data Is Enough? Uniform Convergence Bounds for Generative & Vision-Language Models under Low-Dimensional Structure**|Unconfirmed|[2512.23109](http://arxiv.org/abs/2512.23109)|null|
+|**2025-12-28**|**Benchmark Success, Clinical Failure: When Reinforcement Learning Optimizes for Benchmarks, Not Patients**|Unconfirmed|[2512.23090](http://arxiv.org/abs/2512.23090)|null|
+|**2025-12-28**|**Embodied Learning of Reward for Musculoskeletal Control with Vision Language Models**|Unconfirmed|[2512.23077](http://arxiv.org/abs/2512.23077)|null|
+|**2025-12-28**|**Rethinking Fine-Tuning: Unlocking Hidden Capabilities in Vision-Language Models**|Unconfirmed|[2512.23073](http://arxiv.org/abs/2512.23073)|null|
 |**2025-12-28**|**Toward Stable Semi-Supervised Remote Sensing Segmentation via Co-Guidance and Co-Fusion**|Unconfirmed|[2512.23035](http://arxiv.org/abs/2512.23035)|null|
 |**2025-12-28**|**An Architecture-Led Hybrid Report on Body Language Detection Project**|Unconfirmed|[2512.23028](http://arxiv.org/abs/2512.23028)|null|
 |**2025-12-28**|**Multimodal Fact-Checking: An Agent-based Approach**|Unconfirmed|[2512.22933](http://arxiv.org/abs/2512.22933)|**[link](https://github.com/xudanni0927/AgentFact)**|
@@ -67,31 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-24**|**Leveraging Lightweight Entity Extraction for Scalable Event-Based Image Retrieval**|Unconfirmed|[2512.21221](http://arxiv.org/abs/2512.21221)|**[link](https://github.com/PhamPhuHoa-23/Event-Based-Image-Retrieval)**|
 |**2025-12-24**|**RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic**|Unconfirmed|[2512.21220](http://arxiv.org/abs/2512.21220)|null|
 |**2025-12-24**|**VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs**|Unconfirmed|[2512.21194](http://arxiv.org/abs/2512.21194)|null|
-|**2025-12-24**|**MarineEval: Assessing the Marine Intelligence of Vision-Language Models**|Unconfirmed|[2512.21126](http://arxiv.org/abs/2512.21126)|null|
-|**2025-12-24**|**UniRec-0.1B: Unified Text and Formula Recognition with 0.1B Parameters**|Unconfirmed|[2512.21095](http://arxiv.org/abs/2512.21095)|**[link](https://github.com/Topdu/OpenOCR)**|
-|**2025-12-24**|**GateBreaker: Gate-Guided Attacks on Mixture-of-Expert LLMs**|Unconfirmed|[2512.21008](http://arxiv.org/abs/2512.21008)|null|
-|**2025-12-24**|**ETP-R1: Evolving Topological Planning with Reinforcement Fine-tuning for Vision-Language Navigation in Continuous Environments**|Unconfirmed|[2512.20940](http://arxiv.org/abs/2512.20940)|**[link](https://github.com/Cepillar/ETP-R1)**|
-|**2025-12-24**|**Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning**|Unconfirmed|[2512.20934](http://arxiv.org/abs/2512.20934)|**[link](https://transductive-visualprogram.github.io/)**|
-|**2025-12-24**|**PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding**|Unconfirmed|[2512.20907](http://arxiv.org/abs/2512.20907)|null|
-|**2025-12-24**|**Benchmarking and Enhancing VLM for Compressed Image Understanding**|Unconfirmed|[2512.20901](http://arxiv.org/abs/2512.20901)|**[link](https://github.com/bblgbr/CompressVLMBench)**|
-|**2025-12-24**|**Proprioception Enhances Vision Language Model in Generating Captions and Subtask Segmentations for Robot Task**|Unconfirmed|[2512.20876](http://arxiv.org/abs/2512.20876)|null|
-|**2025-12-23**|**Input-Adaptive Visual Preprocessing for Efficient Fast Vision-Language Model Inference**|Unconfirmed|[2512.20839](http://arxiv.org/abs/2512.20839)|**[link](https://github.com/kmdavidds/mlfastlm)**|
-|**2025-12-23**|**Soft Filtering: Guiding Zero-shot Composed Image Retrieval with Prescriptive and Proscriptive Constraints**|Unconfirmed|[2512.20781](http://arxiv.org/abs/2512.20781)|null|
-|**2025-12-23**|**VL4Gaze: Unleashing Vision-Language Models for Gaze Following**|Unconfirmed|[2512.20735](http://arxiv.org/abs/2512.20735)|null|
-|**2025-12-23**|**LightTact: A Visual-Tactile Fingertip Sensor for Deformation-Independent Contact Sensing**|Unconfirmed|[2512.20591](http://arxiv.org/abs/2512.20591)|**[link](https://linchangyi1.github.io/LightTact)**|
-|**2025-12-23**|**FlashVLM: Text-Guided Visual Token Selection for Large Multimodal Models**|Unconfirmed|[2512.20561](http://arxiv.org/abs/2512.20561)|null|
-|**2025-12-23**|**Learning to Reason in 4D: Dynamic Spatial Understanding for Vision Language Models**|Unconfirmed|[2512.20557](http://arxiv.org/abs/2512.20557)|null|
-|**2025-12-23**|**Multi-Grained Text-Guided Image Fusion for Multi-Exposure and Multi-Focus Scenarios**|Unconfirmed|[2512.20556](http://arxiv.org/abs/2512.20556)|null|
-|**2025-12-23**|**Chain-of-Anomaly Thoughts with Large Vision-Language Models**|Unconfirmed|[2512.20417](http://arxiv.org/abs/2512.20417)|null|
-|**2025-12-23**|**CRAFT: Continuous Reasoning and Agentic Feedback Tuning for Multimodal Text-to-Image Generation**|Unconfirmed|[2512.20362](http://arxiv.org/abs/2512.20362)|null|
-|**2025-12-23**|**ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge**|Unconfirmed|[2512.20276](http://arxiv.org/abs/2512.20276)|**[link](https://github.com/Frankd35/Action-Flow)**|
-|**2025-12-23**|**LADLE-MM: Limited Annotation based Detector with Learned Ensembles for Multimodal Misinformation**|Unconfirmed|[2512.20257](http://arxiv.org/abs/2512.20257)|**[link](https://github.com/ALCOR-Lab-DIAG/LADLE-MM)**|
-|**2025-12-23**|**Asynchronous Fast-Slow Vision-Language-Action Policies for Whole-Body Robotic Manipulation**|Unconfirmed|[2512.20188](http://arxiv.org/abs/2512.20188)|null|
-|**2025-12-23**|**Towards Natural Language-Based Document Image Retrieval: New Dataset and Benchmark**|Unconfirmed|[2512.20174](http://arxiv.org/abs/2512.20174)|null|
 
 </div>
 
-<p class="page-summary">共 6667 篇 · 第 85 / 134 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 85 / 134 页 · 显示 4201–4250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-84.html" rel="prev">上一页</a>

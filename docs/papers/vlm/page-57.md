@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.32974 2612.24607 2612.16100 2612.09691 2612.04646 2611.41246 2611.35161 2611.29558 2611.25529 2611.20841 2611.13596 2611.07532 2611.02896 2610.37349 2610.32348 2610.28266 2610.16146 2610.11826 2610.06413 2609.39195 2609.34765 2609.27511 2609.21879 2609.18345 2609.13986 2609.07174 2609.02207 2608.30209 2608.25580 2608.22869 2608.17722 2608.13343 2608.09691 2608.05478 2608.02252 2607.28466 2607.24651 2607.19515 2607.15255 2607.10985 2607.06356 2607.01784 2606.30296 2606.25306 2606.22339 2606.17710 2606.13108 2606.09486 2605.15167 2605.11808 2605.06173 2605.02378 2604.26352 2604.21363 2604.18075 2604.14902 2604.11741 2604.09349 2604.06165 2604.03701 2604.00886 2603.27967 2603.24275 2603.21887 2603.18850 2603.16581 2603.13054 2603.10470 2603.07135 2603.03989 2602.23862 2602.21054 2602.16872 2602.13559 2602.10109 2602.06033 2602.03253 2601.21826 2601.18442 2601.14587 2601.09661 2601.05787 2601.01910 2512.23073 2512.20174 2512.16302 2512.12690 2512.08627 2512.05172 2512.02835 2511.21631 2511.19145 2511.15661 2511.13378 2511.06678 2511.01472 2510.24133 2510.20229 2510.16907 2510.12014 2510.08132 2510.02787 2509.24917 2509.20792 2509.17328 2509.13399 2509.09014 2509.04162 2508.19679 2508.15256 2508.11093 2508.07648 2508.00399 2507.13348 2507.08410 2507.05020 2506.23465 2506.19816 2506.16218 2506.12683 2506.08391 2506.04562 2505.24342 2505.21465 2505.17619 2505.14340 2505.09698 2505.05180 2505.00275 2504.16181 2504.11675 2504.06389 2504.01735 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.35449 2612.28172 2612.19799 2612.12606 2612.06597 2612.01730 2611.38120 2611.31129 2611.26318 2611.22625 2611.16000 2611.09380 2611.04972 2610.40309 2610.34901 2610.29716 2610.22929 2610.13278 2610.08784 2610.01785 2609.35641 2609.29933 2609.24485 2609.19613 2609.15640 2609.08402 2609.03788 2609.00476 2608.27004 2608.23880 2608.19613 2608.15539 2608.10981 2608.06532 2608.03791 2608.00473 2607.26579 2607.21417 2607.17653 2607.12756 2607.08029 2607.04559 2606.31599 2606.27527 2606.23494 2606.19259 2606.16122 2606.11074 2606.06696 2605.13202 2605.07919 2605.04261 2604.28169 2604.24300 2604.19541 2604.16099 2604.13236 2604.10188 2604.07957 2604.04863 2604.02071 2603.29271 2603.25145 2603.22768 2603.19790 2603.17510 2603.14880 2603.11601 2603.08668 2603.06024 2603.01813 2602.22120 2602.19442 2602.15183 2602.11733 2602.07815 2602.04356 2601.23149 2601.20075 2601.15541 2601.10949 2601.07812 2601.03713 2512.24470 2512.21194 2512.17326 2512.14102 2512.10336 2512.06883 2512.03750 2511.23478 2511.20478 2511.16660 2511.14368 2511.10394 2511.03400 2510.26006 2510.21606 2510.18269 2510.13315 2510.09285 2510.04479 2509.26594 2509.22225 2509.18763 2509.14985 2509.11065 2509.06266 2508.21732 2508.17638 2508.12711 2508.08930 2508.05244 2507.15824 2507.10087 2507.06210 2507.01006 2506.21356 2506.17629 2506.14009 2506.09691 2506.06076 2506.02671 2505.22654 2505.19610 2505.15510 2505.12632 2505.07219 2505.02370 2504.18738 2504.13460 2504.09439 2504.03254 2109.01134" hidden></section>
 
-<p class="page-summary">共 6667 篇 · 第 57 / 134 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 57 / 134 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>
@@ -38,6 +38,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-17**|**AEGIS: Anchor-Enforced Gradient Isolation for Knowledge-Preserving Vision-Language-Action Fine-Tuning**|Unconfirmed|[2604.16067](http://arxiv.org/abs/2604.16067)|null|
+|**2026-04-17**|**AstroVLM: Expert Multi-agent Collaborative Reasoning for Astronomical Imaging Quality Diagnosis**|Unconfirmed|[2604.16024](http://arxiv.org/abs/2604.16024)|null|
+|**2026-04-17**|**SENSE: Stereo OpEN Vocabulary SEmantic Segmentation**|Unconfirmed|[2604.15946](http://arxiv.org/abs/2604.15946)|null|
+|**2026-04-17**|**Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow**|Unconfirmed|[2604.15809](http://arxiv.org/abs/2604.15809)|**[link](https://cxliu0.github.io/AIF/)**|
+|**2026-04-17**|**Beyond a Single Frame: Multi-Frame Spatially Grounded Reasoning Across Volumetric MRI**|Unconfirmed|[2604.15808](http://arxiv.org/abs/2604.15808)|null|
+|**2026-04-17**|**TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models**|Unconfirmed|[2604.15756](http://arxiv.org/abs/2604.15756)|**[link](https://github.com/figec/TTL)**|
+|**2026-04-17**|**Concept-wise Attention for Fine-grained Concept Bottleneck Models**|Unconfirmed|[2604.15748](http://arxiv.org/abs/2604.15748)|null|
+|**2026-04-17**|**P3T: Prototypical Point-level Prompt Tuning with Enhanced Generalization for 3D Vision-Language Models**|Unconfirmed|[2604.15703](http://arxiv.org/abs/2604.15703)|**[link](https://github.com/gyjung975/P3T)**|
+|**2026-04-17**|**HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning**|Unconfirmed|[2604.15678](http://arxiv.org/abs/2604.15678)|**[link](https://github.com/EJLEE5826/HyCal-CIL)**|
+|**2026-04-17**|**HyperGVL: Benchmarking and Improving Large Vision-Language Models in Hypergraph Understanding and Reasoning**|Unconfirmed|[2604.15648](http://arxiv.org/abs/2604.15648)|null|
+|**2026-04-16**|**GIST: Multimodal Knowledge Extraction and Spatial Grounding via Intelligent Semantic Topology**|Unconfirmed|[2604.15495](http://arxiv.org/abs/2604.15495)|null|
+|**2026-04-16**|**ProtoTTA: Prototype-Guided Test-Time Adaptation**|Unconfirmed|[2604.15494](http://arxiv.org/abs/2604.15494)|**[link](https://github.com/DeepRCL/ProtoTTA)**|
+|**2026-04-16**|**Why Do Vision Language Models Struggle To Recognize Human Emotions?**|Unconfirmed|[2604.15280](http://arxiv.org/abs/2604.15280)|null|
+|**2026-04-16**|**RadAgent: A tool-using AI agent for stepwise interpretation of chest computed tomography**|Unconfirmed|[2604.15231](http://arxiv.org/abs/2604.15231)|null|
+|**2026-04-16**|**UrbanClipAtlas: A Visual Analytics Framework for Event and Scene Retrieval in Urban Videos**|Unconfirmed|[2604.15225](http://arxiv.org/abs/2604.15225)|null|
+|**2026-04-16**|**VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models**|Unconfirmed|[2604.15188](http://arxiv.org/abs/2604.15188)|null|
+|**2026-04-16**|**OpenMobile: Building Open Mobile Agents with Task and Trajectory Synthesis**|Unconfirmed|[2604.15093](http://arxiv.org/abs/2604.15093)|null|
+|**2026-04-16**|**Beyond Visual Cues: Semantic-Driven Token Filtering and Expert Routing for Anytime Person ReID**|Unconfirmed|[2604.15090](http://arxiv.org/abs/2604.15090)|null|
+|**2026-04-16**|**UniDoc-RL: Coarse-to-Fine Visual RAG with Hierarchical Actions and Dense Rewards**|Unconfirmed|[2604.14967](http://arxiv.org/abs/2604.14967)|null|
+|**2026-04-16**|**Dual-Axis Generative Reward Model Toward Semantic and Turn-taking Robustness in Interactive Spoken Dialogue Models**|Unconfirmed|[2604.14920](http://arxiv.org/abs/2604.14920)|null|
+|**2026-04-16**|**ADAPT: Benchmarking Commonsense Planning under Unspecified Affordance Constraints**|Unconfirmed|[2604.14902](http://arxiv.org/abs/2604.14902)|null|
 |**2026-04-16**|**Reasoning Dynamics and the Limits of Monitoring Modality Reliance in Vision-Language Models**|Unconfirmed|[2604.14888](http://arxiv.org/abs/2604.14888)|null|
 |**2026-04-16**|**MetaDent: Labeling Clinical Images for Vision-Language Models in Dentistry**|Unconfirmed|[2604.14866](http://arxiv.org/abs/2604.14866)|**[link](https://menxli.github.io/metadent)**|
 |**2026-04-16**|**Zero-Shot Retail Theft Detection via Orchestrated Vision Models: A Model-Agnostic, Cost-Effective Alternative to Trained Single-Model Systems**|Unconfirmed|[2604.14846](http://arxiv.org/abs/2604.14846)|**[link](https://github.com/xHaileab/Paza-AI)**|
@@ -67,31 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-14**|**Concrete Jungle: Towards Concreteness Paved Contrastive Negative Mining for Compositional Understanding**|Unconfirmed|[2604.13313](http://arxiv.org/abs/2604.13313)|null|
 |**2026-04-14**|**See&Say: Vision Language Guided Safe Zone Detection for Autonomous Package Delivery Drones**|Unconfirmed|[2604.13292](http://arxiv.org/abs/2604.13292)|null|
 |**2026-04-14**|**SemiFA: An Agentic Multi-Modal Framework for Autonomous Semiconductor Failure Analysis Report Generation**|Unconfirmed|[2604.13236](http://arxiv.org/abs/2604.13236)|**[link](https://huggingface.co/datasets/ShivamChand/SemiFA-930.)**|
-|**2026-04-14**|**SceneCritic: A Symbolic Evaluator for 3D Indoor Scene Synthesis**|Unconfirmed|[2604.13035](http://arxiv.org/abs/2604.13035)|**[link](https://lab-spell.github.io/SceneCritic/)**|
-|**2026-04-14**|**Representation geometry shapes task performance in vision-language modeling for CT enterography**|Unconfirmed|[2604.13021](http://arxiv.org/abs/2604.13021)|null|
-|**2026-04-14**|**GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts**|Unconfirmed|[2604.12978](http://arxiv.org/abs/2604.12978)|**[link](https://github.com/cisnlp/glotocr-bench)**|
-|**2026-04-14**|**Challenging Vision-Language Models with Physically Deployable Multimodal Semantic Lighting Attacks**|Unconfirmed|[2604.12833](http://arxiv.org/abs/2604.12833)|null|
-|**2026-04-14**|**VULCAN: Vision-Language-Model Enhanced Multi-Agent Cooperative Navigation for Indoor Fire-Disaster Response**|Unconfirmed|[2604.12831](http://arxiv.org/abs/2604.12831)|null|
-|**2026-04-14**|**Do VLMs Truly "Read" Candlesticks? A Multi-Scale Benchmark for Visual Stock Price Forecasting**|Unconfirmed|[2604.12659](http://arxiv.org/abs/2604.12659)|null|
-|**2026-04-14**|**PromptEcho: Annotation-Free Reward from Vision-Language Models for Text-to-Image Reinforcement Learning**|Unconfirmed|[2604.12652](http://arxiv.org/abs/2604.12652)|null|
-|**2026-04-14**|**Every Picture Tells a Dangerous Story: Memory-Augmented Multi-Agent Jailbreak Attacks on VLMs**|Unconfirmed|[2604.12616](http://arxiv.org/abs/2604.12616)|null|
-|**2026-04-14**|**Cross-Attentive Multiview Fusion of Vision-Language Embeddings**|Unconfirmed|[2604.12551](http://arxiv.org/abs/2604.12551)|null|
-|**2026-04-14**|**MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models**|Unconfirmed|[2604.12537](http://arxiv.org/abs/2604.12537)|null|
-|**2026-04-14**|**Dual-Modality Anchor-Guided Filtering for Test-time Prompt Tuning**|Unconfirmed|[2604.12403](http://arxiv.org/abs/2604.12403)|null|
-|**2026-04-14**|**Reading Between the Pixels: Linking Text-Image Embedding Alignment to Typographic Attack Success on Vision-Language Models**|Unconfirmed|[2604.12371](http://arxiv.org/abs/2604.12371)|null|
-|**2026-04-14**|**ReflectCAP: Detailed Image Captioning with Reflective Memory**|Unconfirmed|[2604.12357](http://arxiv.org/abs/2604.12357)|null|
-|**2026-04-14**|**WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents**|Unconfirmed|[2604.12284](http://arxiv.org/abs/2604.12284)|null|
-|**2026-04-13**|**Beyond Perception Errors: Semantic Fixation in Large Vision-Language Models**|Unconfirmed|[2604.12119](http://arxiv.org/abs/2604.12119)|null|
-|**2026-04-13**|**HTDC: Hesitation-Triggered Differential Calibration for Mitigating Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.12115](http://arxiv.org/abs/2604.12115)|null|
-|**2026-04-13**|**Benchmarking Deflection and Hallucination in Large Vision-Language Models**|Unconfirmed|[2604.12033](http://arxiv.org/abs/2604.12033)|null|
-|**2026-04-13**|**TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment**|Unconfirmed|[2604.12012](http://arxiv.org/abs/2604.12012)|null|
-|**2026-04-13**|**INDOTABVQA: A Benchmark for Cross-Lingual Table Understanding in Bahasa Indonesia Documents**|Unconfirmed|[2604.11970](http://arxiv.org/abs/2604.11970)|null|
-|**2026-04-13**|**MedConcept: Unsupervised Concept Discovery for Interpretability in Medical VLMs**|Unconfirmed|[2604.11868](http://arxiv.org/abs/2604.11868)|null|
-|**2026-04-13**|**Collaborative Multi-Agent Scripts Generation for Enhancing Imperfect-Information Reasoning in Murder Mystery Games**|Unconfirmed|[2604.11741](http://arxiv.org/abs/2604.11741)|null|
 
 </div>
 
-<p class="page-summary">共 6667 篇 · 第 57 / 134 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 57 / 134 页 · 显示 2801–2850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-56.html" rel="prev">上一页</a>

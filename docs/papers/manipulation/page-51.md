@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.35975 2612.30045 2612.23210 2612.17691 2612.12638 2612.07906 2612.03427 2611.40708 2611.36798 2611.32476 2611.28939 2611.23364 2611.15937 2611.08373 2611.02629 2610.37533 2610.31064 2610.23479 2610.14551 2610.09496 2610.01758 2609.37348 2609.30023 2609.24621 2609.19666 2609.14310 2609.07498 2608.27545 2608.21204 2608.15636 2608.06221 2607.28405 2607.20289 2607.13389 2607.06370 2606.32028 2606.27036 2606.22303 2606.17463 2606.12965 2606.08980 2606.03598 2605.08925 2605.00438 2604.18905 2604.10055 2604.02408 2603.25903 2603.17720 2603.12717 2603.08506 2603.04531 2602.22952 2602.16705 2602.10943 2602.04076 2601.19955 2601.09444 2512.23703 2512.16811 2512.06628 2512.03429 2511.22445 2511.18950 2511.15292 2511.11218 2511.05007 2510.24194 2510.17448 2510.10221 2510.02738 2509.24163 2509.18644 2509.13774 2509.06932 2508.20982 2508.12274 2508.05396 2507.15073 2507.06543 2506.22756 2506.15146 2506.08416 2506.00320 2505.18472 2505.12222 2505.07819 2504.21530 2504.13618 2504.04170 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.38187 2612.32502 2612.26742 2612.20749 2612.14443 2612.09895 2612.05221 2612.01225 2611.38930 2611.34124 2611.30600 2611.26293 2611.19904 2611.12351 2611.05113 2610.40373 2610.33941 2610.28470 2610.17983 2610.12123 2610.06658 2609.39322 2609.34006 2609.27070 2609.21767 2609.17263 2609.10918 2609.03276 2608.24741 2608.17386 2608.09778 2608.02580 2607.24538 2607.15641 2607.09191 2607.03163 2606.29834 2606.24160 2606.19586 2606.14665 2606.10818 2606.05848 2605.11832 2605.03288 2604.22615 2604.13733 2604.05544 2603.28475 2603.22435 2603.15046 2603.10340 2603.05757 2603.01452 2602.19930 2602.12734 2602.07341 2601.22965 2601.14617 2601.03590 2512.19347 2512.09928 2512.04535 2512.01446 2511.20496 2511.16407 2511.13312 2511.09661 2511.00998 2510.20483 2510.13324 2510.06179 2509.25852 2509.19958 2509.16072 2509.11044 2509.02055 2508.17482 2508.08707 2507.21981 2507.10158 2507.02171 2506.18264 2506.10968 2506.04227 2505.20962 2505.14941 2505.09698 2505.03738 2504.17080 2504.07091 2304.03833 1709.02833" hidden></section>
 
-<p class="page-summary">共 4541 篇 · 第 51 / 91 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4563 篇 · 第 51 / 92 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-52.html">52</a>
 <a href="./page-53.html">53</a>
 <span class="page-gap">…</span>
-<a href="./page-91.html">91</a>
+<a href="./page-92.html">92</a>
 <a href="./page-52.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-16**|**Ego to World: Collaborative Spatial Reasoning in Embodied Systems via Reinforcement Learning**|Unconfirmed|[2603.14811](http://arxiv.org/abs/2603.14811)|null|
+|**2026-03-15**|**One-Policy-Fits-All: Geometry-Aware Action Latents for Cross-Embodiment Manipulation**|Unconfirmed|[2603.14522](http://arxiv.org/abs/2603.14522)|null|
+|**2026-03-15**|**eNavi: Event-based Imitation Policies for Low-Light Indoor Mobile Robot Navigation**|Unconfirmed|[2603.14397](http://arxiv.org/abs/2603.14397)|null|
+|**2026-03-15**|**Context-Aware Adaptive Shared Control for Magnetically-Driven Bimanual Dexterous Micromanipulation**|Unconfirmed|[2603.14388](http://arxiv.org/abs/2603.14388)|null|
+|**2026-03-15**|**A Real-Time Neuro-Symbolic Ethical Governor for Safe Decision Control in Autonomous Robotic Manipulation**|Unconfirmed|[2603.14221](http://arxiv.org/abs/2603.14221)|null|
+|**2026-03-15**|**On Globally Optimal Stochastic Policy Gradient Methods for Domain Randomized LQR Synthesis**|Unconfirmed|[2603.14197](http://arxiv.org/abs/2603.14197)|null|
+|**2026-03-14**|**ToMPC: Task-oriented Model Predictive Control via ADMM for Safe Robotic Manipulation**|Unconfirmed|[2603.13944](http://arxiv.org/abs/2603.13944)|null|
+|**2026-03-14**|**SmoothVLA: Aligning Vision-Language-Action Models with Physical Constraints via Intrinsic Smoothness Optimization**|Unconfirmed|[2603.13925](http://arxiv.org/abs/2603.13925)|null|
+|**2026-03-14**|**GraspADMM: Improving Dexterous Grasp Synthesis via ADMM Optimization**|Unconfirmed|[2603.13832](http://arxiv.org/abs/2603.13832)|null|
+|**2026-03-14**|**ST-VLA: Enabling 4D-Aware Spatiotemporal Understanding for General Robot Manipulation**|Unconfirmed|[2603.13788](http://arxiv.org/abs/2603.13788)|null|
+|**2026-03-14**|**KoopmanFlow: Spectrally Decoupled Generative Control Policy via Koopman Structural Bias**|Unconfirmed|[2603.13781](http://arxiv.org/abs/2603.13781)|null|
+|**2026-03-14**|**Exploration-assisted Bottleneck Transition Toward Robust and Data-efficient Deformable Object Manipulation**|Unconfirmed|[2603.13756](http://arxiv.org/abs/2603.13756)|null|
+|**2026-03-13**|**Beyond Binary Success: Sample-Efficient and Statistically Rigorous Robot Policy Comparison**|Unconfirmed|[2603.13616](http://arxiv.org/abs/2603.13616)|null|
+|**2026-03-13**|**Learning Actionable Manipulation Recovery via Counterfactual Failure Synthesis**|Unconfirmed|[2603.13528](http://arxiv.org/abs/2603.13528)|null|
+|**2026-03-13**|**Spatially Grounded Long-Horizon Task Planning in the Wild**|Unconfirmed|[2603.13433](http://arxiv.org/abs/2603.13433)|null|
+|**2026-03-13**|**Language-Grounded Decoupled Action Representation for Robotic Manipulation**|Unconfirmed|[2603.12967](http://arxiv.org/abs/2603.12967)|null|
+|**2026-03-13**|**Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments**|Unconfirmed|[2603.12940](http://arxiv.org/abs/2603.12940)|null|
+|**2026-03-13**|**RoboStream: Weaving Spatio-Temporal Reasoning with Memory in Vision-Language Models for Robotics**|Unconfirmed|[2603.12939](http://arxiv.org/abs/2603.12939)|null|
+|**2026-03-13**|**Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies**|Unconfirmed|[2603.12868](http://arxiv.org/abs/2603.12868)|null|
+|**2026-03-13**|**Easy-IIL: Reducing Human Operational Burden in Interactive Imitation Learning via Assistant Experts**|Unconfirmed|[2603.12769](http://arxiv.org/abs/2603.12769)|null|
+|**2026-03-13**|**AnchorVLA4D: an Anchor-Based Spatial-Temporal Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2603.12730](http://arxiv.org/abs/2603.12730)|null|
+|**2026-03-13**|**Altered Thoughts, Altered Actions: Probing Chain-of-Thought Vulnerabilities in VLA Robotic Manipulation**|Unconfirmed|[2603.12717](http://arxiv.org/abs/2603.12717)|null|
 |**2026-03-13**|**TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation**|Unconfirmed|[2603.12665](http://arxiv.org/abs/2603.12665)|null|
 |**2026-03-13**|**Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation**|Unconfirmed|[2603.12553](http://arxiv.org/abs/2603.12553)|null|
 |**2026-03-12**|**COAD: Constant-Time Planning for Continuous Goal Manipulation with Compressed Library and Online Adaptation**|Unconfirmed|[2603.12488](http://arxiv.org/abs/2603.12488)|**[link](https://github.com/elpis-lab/CoAd)**|
@@ -66,32 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-03-11**|**DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control**|Unconfirmed|[2603.10448](http://arxiv.org/abs/2603.10448)|**[link](https://dit4dit.github.io/)**|
 |**2026-03-11**|**ScanDP: Generalizable 3D Scanning with Diffusion Policy**|Unconfirmed|[2603.10390](http://arxiv.org/abs/2603.10390)|**[link](https://treeitsuki.github.io/ScanDP/)**|
 |**2026-03-11**|**Overcoming Visual Clutter in Vision Language Action Models via Concept-Gated Visual Distillation**|Unconfirmed|[2603.10340](http://arxiv.org/abs/2603.10340)|null|
-|**2026-03-10**|**AR-VLA: True Autoregressive Action Expert for Vision-Language-Action Models**|Unconfirmed|[2603.10126](http://arxiv.org/abs/2603.10126)|null|
-|**2026-03-10**|**TiPToP: A Modular Open-Vocabulary Planning System for Robotic Manipulation**|Unconfirmed|[2603.09971](http://arxiv.org/abs/2603.09971)|**[link](https://tiptop-robot.github.io)**|
-|**2026-03-10**|**Kinodynamic Motion Retargeting for Humanoid Locomotion via Multi-Contact Whole-Body Trajectory Optimization**|Unconfirmed|[2603.09956](http://arxiv.org/abs/2603.09956)|null|
-|**2026-03-10**|**MuxGel: Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction**|Unconfirmed|[2603.09761](http://arxiv.org/abs/2603.09761)|null|
-|**2026-03-10**|**ReTac-ACT: A State-Gated Vision-Tactile Fusion Transformer for Precision Assembly**|Unconfirmed|[2603.09565](http://arxiv.org/abs/2603.09565)|null|
-|**2026-03-10**|**NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models**|Unconfirmed|[2603.09542](http://arxiv.org/abs/2603.09542)|**[link](https://zuzuzzy.github.io/NS-VLA/)**|
-|**2026-03-10**|**From Flow to One Step: Real-Time Multi-Modal Trajectory Policies via Implicit Maximum Likelihood Estimation-based Distribution Distillation**|Unconfirmed|[2603.09415](http://arxiv.org/abs/2603.09415)|**[link](https://sites.google.com/view/flow2one)**|
-|**2026-03-10**|**CORAL: Scalable Multi-Task Robot Learning via LoRA Experts**|Unconfirmed|[2603.09298](http://arxiv.org/abs/2603.09298)|null|
-|**2026-03-10**|**See, Plan, Rewind: Progress-Aware Vision-Language-Action Models for Robust Robotic Manipulation**|Unconfirmed|[2603.09292](http://arxiv.org/abs/2603.09292)|**[link](https://tingjundai.github.io/SPRVLA/)**|
-|**2026-03-10**|**TRIP-Bag: A Portable Teleoperation System for Plug-and-Play Robotic Arms and Leaders**|Unconfirmed|[2603.09226](http://arxiv.org/abs/2603.09226)|null|
-|**2026-03-10**|**DexHiL: A Human-in-the-Loop Framework for Vision-Language-Action Model Post-Training in Dexterous Manipulation**|Unconfirmed|[2603.09121](http://arxiv.org/abs/2603.09121)|null|
-|**2026-03-10**|**Provably Safe Trajectory Generation for Manipulators Under Motion and Environmental Uncertainties**|Unconfirmed|[2603.09083](http://arxiv.org/abs/2603.09083)|null|
-|**2026-03-10**|**Quality over Quantity: Demonstration Curation via Influence Functions for Data-Centric Robot Learning**|Unconfirmed|[2603.09056](http://arxiv.org/abs/2603.09056)|null|
-|**2026-03-10**|**Cutting the Cord: System Architecture for Low-Cost, GPU-Accelerated Bimanual Mobile Manipulation**|Unconfirmed|[2603.09051](http://arxiv.org/abs/2603.09051)|null|
-|**2026-03-09**|**PlayWorld: Learning Robot World Models from Autonomous Play**|Unconfirmed|[2603.09030](http://arxiv.org/abs/2603.09030)|**[link](https://robot-playworld.github.io/)**|
-|**2026-03-09**|**APPLV: Adaptive Planner Parameter Learning from Vision-Language-Action Model**|Unconfirmed|[2603.08862](http://arxiv.org/abs/2603.08862)|null|
-|**2026-03-09**|**Agentic Critical Training**|Unconfirmed|[2603.08706](http://arxiv.org/abs/2603.08706)|**[link](https://attention-is-all-i-need.github.io/ACT/)**|
-|**2026-03-09**|**Exp-Force: Experience-Conditioned Pre-Grasp Force Selection with Vision-Language Models**|Unconfirmed|[2603.08668](http://arxiv.org/abs/2603.08668)|null|
-|**2026-03-09**|**FOMO-3D: Using Vision Foundation Models for Long-Tailed 3D Object Detection**|Unconfirmed|[2603.08611](http://arxiv.org/abs/2603.08611)|null|
-|**2026-03-09**|**EquiBim: Learning Symmetry-Equivariant Policy for Bimanual Manipulation**|Unconfirmed|[2603.08541](http://arxiv.org/abs/2603.08541)|**[link](https://zhangzhiyuanzhang.github.io/equibim-website/)**|
-|**2026-03-09**|**AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models**|Unconfirmed|[2603.08519](http://arxiv.org/abs/2603.08519)|null|
-|**2026-03-09**|**Oracle-Guided Soft Shielding for Safe Move Prediction in Chess**|Unconfirmed|[2603.08506](http://arxiv.org/abs/2603.08506)|null|
 
 </div>
 
-<p class="page-summary">共 4541 篇 · 第 51 / 91 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4563 篇 · 第 51 / 92 页 · 显示 2501–2550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-50.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-52.html">52</a>
 <a href="./page-53.html">53</a>
 <span class="page-gap">…</span>
-<a href="./page-91.html">91</a>
+<a href="./page-92.html">92</a>
 <a href="./page-52.html" rel="next">下一页</a>
 </nav>
 

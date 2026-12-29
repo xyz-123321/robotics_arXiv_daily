@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.23888 2612.10228 2611.39594 2611.24138 2610.37799 2610.17572 2609.33973 2609.01938 2607.07287 2606.12604 2604.23609 2603.08988 2601.15039 2511.07418 2509.07445 2505.20795 2503.06669 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.26945 2612.12425 2612.00432 2611.27338 2610.40828 2610.20904 2609.36676 2609.10137 2607.11874 2606.16272 2605.05925 2603.13844 2602.05233 2511.13710 2509.14939 2506.08291 2504.04259 1603.06348" hidden></section>
 
-<p class="page-summary">共 875 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 884 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -38,6 +38,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-03-13**|**HumDex: Humanoid Dexterous Manipulation Made Easy**|Unconfirmed|[2603.12260](http://arxiv.org/abs/2603.12260)|**[link](https://github.com/physical-superintelligence-lab/humdex)**|
+|**2026-03-15**|**HandelBot: Real-World Piano Playing via Fast Adaptation of Dexterous Robot Policies**|Unconfirmed|[2603.12243](http://arxiv.org/abs/2603.12243)|**[link](https://amberxie88.github.io/handelbot)**|
+|**2026-03-14**|**ComFree-Sim: A GPU-Parallelized Analytical Contact Physics Engine for Scalable Contact-Rich Robotics Simulation and Control**|Unconfirmed|[2603.12185](http://arxiv.org/abs/2603.12185)|null|
+|**2026-03-13**|**Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks**|Unconfirmed|[2603.11655](http://arxiv.org/abs/2603.11655)|null|
+|**2026-03-11**|**Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation**|Unconfirmed|[2603.10971](http://arxiv.org/abs/2603.10971)|null|
+|**2026-03-11**|**FAR-Dex: Few-shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation**|Unconfirmed|[2603.10451](http://arxiv.org/abs/2603.10451)|null|
+|**2026-03-10**|**Cross-Hand Latent Representation for Vision-Language-Action Models**|Unconfirmed|[2603.10158](http://arxiv.org/abs/2603.10158)|**[link](https://xl-vla.github.io)**|
+|**2026-03-10**|**DexHiL: A Human-in-the-Loop Framework for Vision-Language-Action Model Post-Training in Dexterous Manipulation**|Unconfirmed|[2603.09121](http://arxiv.org/abs/2603.09121)|null|
+|**2026-03-09**|**Characterization, Analytical Planning, and Hybrid Force Control for the Inspire RH56DFX Hand**|Unconfirmed|[2603.08988](http://arxiv.org/abs/2603.08988)|null|
 |**2026-03-09**|**Towards Human-Like Manipulation through RL-Augmented Teleoperation and Mixture-of-Dexterous-Experts VLA**|Unconfirmed|[2603.08122](http://arxiv.org/abs/2603.08122)|**[link](https://sites.google.com/view/mode-vla)**|
 |**2026-03-09**|**See and Switch: Vision-Based Branching for Interactive Robot-Skill Programming**|Unconfirmed|[2603.08057](http://arxiv.org/abs/2603.08057)|null|
 |**2026-03-06**|**DexEMG: Towards Dexterous Teleoperation System via EMG2Pose Generalization**|Unconfirmed|[2603.05861](http://arxiv.org/abs/2603.05861)|null|
@@ -79,19 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-02-05**|**TaSA: Two-Phased Deep Predictive Learning of Tactile Sensory Attenuation for Improving In-Grasp Manipulation**|Unconfirmed|[2602.05468](http://arxiv.org/abs/2602.05468)|null|
 |**2026-02-07**|**RoboPaint: From Human Demonstration to Any Robot and Any View**|Unconfirmed|[2602.05325](http://arxiv.org/abs/2602.05325)|null|
 |**2026-02-05**|**MobileManiBench: Simplifying Model Verification for Mobile Manipulation**|Unconfirmed|[2602.05233](http://arxiv.org/abs/2602.05233)|null|
-|**2026-02-04**|**AGILE: Hand-Object Interaction Reconstruction from Video via Agentic Generation**|Unconfirmed|[2602.04672](http://arxiv.org/abs/2602.04672)|null|
-|**2026-02-03**|**CRL-VLA: Continual Vision-Language-Action Learning**|Unconfirmed|[2602.03445](http://arxiv.org/abs/2602.03445)|null|
-|**2026-02-02**|**FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation**|Unconfirmed|[2602.02142](http://arxiv.org/abs/2602.02142)|null|
-|**2026-02-05**|**RFS: Reinforcement Learning with Residual Flow Steering for Dexterous Manipulation**|Unconfirmed|[2602.01789](http://arxiv.org/abs/2602.01789)|null|
-|**2026-02-01**|**A Systematic Study of Data Modalities and Strategies for Co-training Large Behavior Models for Robot Manipulation**|Unconfirmed|[2602.01067](http://arxiv.org/abs/2602.01067)|null|
-|**2026-01-29**|**DexTac: Learning Contact-aware Visuotactile Policies via Hand-by-hand Teaching**|Unconfirmed|[2601.21474](http://arxiv.org/abs/2601.21474)|null|
-|**2026-01-26**|**Grasp-and-Lift: Executable 3D Hand-Object Interaction Reconstruction via Physics-in-the-Loop Optimization**|Unconfirmed|[2601.18121](http://arxiv.org/abs/2601.18121)|**[link](https://bigmacchoi.github.io/PhDHOI-page/)**|
-|**2026-01-24**|**PILOT: A Perceptive Integrated Low-level Controller for Loco-manipulation over Unstructured Scenes**|Unconfirmed|[2601.17440](http://arxiv.org/abs/2601.17440)|null|
-|**2026-01-31**|**CADGrasp: Learning Contact and Collision Aware General Dexterous Grasping in Cluttered Scenes**|Unconfirmed|[2601.15039](http://arxiv.org/abs/2601.15039)|null|
 
 </div>
 
-<p class="page-summary">共 875 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 884 篇 · 第 13 / 18 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

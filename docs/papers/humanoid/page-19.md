@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.32725 2612.21807 2612.12774 2612.05318 2611.40244 2611.27939 2611.15101 2610.29030 2610.03388 2609.16405 2607.21648 2606.20748 2605.14417 2603.23995 2602.15827 2601.07454 2511.18509 2510.08475 2509.05581 2507.06905 2505.19463 2503.12725 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.35238 2612.25410 2612.15247 2612.08389 2612.00389 2611.33828 2611.19153 2610.40754 2610.10748 2609.24552 2608.16195 2606.28476 2606.05254 2604.07993 2603.06775 2602.00401 2512.04537 2510.18002 2509.16032 2508.00355 2506.01756 2504.09532 1411.3525" hidden></section>
 
-<p class="page-summary">共 1124 篇 · 第 19 / 23 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1141 篇 · 第 19 / 23 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>
@@ -38,6 +38,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-10-20**|**SoftMimic: Learning Compliant Whole-body Control from Examples**|Unconfirmed|[2510.17792](http://arxiv.org/abs/2510.17792)|**[link](https://gmargo11.github.io/softmimic/)**|
+|**2025-10-19**|**CBF-RL: Safety Filtering Reinforcement Learning in Training with Control Barrier Functions**|Unconfirmed|[2510.14959](http://arxiv.org/abs/2510.14959)|**[link](https://github.com/lzyang2000/cbf-rl-navigation-demo)**|
+|**2025-10-17**|**From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance**|Unconfirmed|[2510.14952](http://arxiv.org/abs/2510.14952)|null|
+|**2025-10-16**|**Towards Adaptable Humanoid Control via Adaptive Motion Tracking**|Unconfirmed|[2510.14454](http://arxiv.org/abs/2510.14454)|null|
+|**2025-10-15**|**A Modular Object Detection System for Humanoid Robots Using YOLO**|Unconfirmed|[2510.13625](http://arxiv.org/abs/2510.13625)|null|
+|**2025-10-15**|**Development of an Intuitive GUI for Non-Expert Teleoperation of Humanoid Robots**|Unconfirmed|[2510.13594](http://arxiv.org/abs/2510.13594)|null|
+|**2025-10-14**|**PolygMap: A Perceptive Locomotion Framework for Humanoid Robot Stair Climbing**|Unconfirmed|[2510.12346](http://arxiv.org/abs/2510.12346)|null|
+|**2025-10-13**|**Ego-Vision World Model for Humanoid Contact Planning**|Unconfirmed|[2510.11682](http://arxiv.org/abs/2510.11682)|null|
+|**2025-10-13**|**Simultaneous Calibration of Noise Covariance and Kinematics for State Estimation of Legged Robots via Bi-level Optimization**|Unconfirmed|[2510.11539](http://arxiv.org/abs/2510.11539)|null|
+|**2025-10-13**|**Path and Motion Optimization for Efficient Multi-Location Inspection with Humanoid Robots**|Unconfirmed|[2510.11401](http://arxiv.org/abs/2510.11401)|null|
+|**2025-10-13**|**DemoHLM: From One Demonstration to Generalizable Humanoid Loco-Manipulation**|Unconfirmed|[2510.11258](http://arxiv.org/abs/2510.11258)|null|
+|**2025-10-13**|**PhysHSI: Towards a Real-World Generalizable and Natural Humanoid-Scene Interaction System**|Unconfirmed|[2510.11072](http://arxiv.org/abs/2510.11072)|**[link](https://why618188.github.io/physhsi/)**|
+|**2025-10-12**|**Preference-Conditioned Multi-Objective RL for Integrated Command Tracking and Force Compliance in Humanoid Locomotion**|Unconfirmed|[2510.10851](http://arxiv.org/abs/2510.10851)|null|
+|**2025-10-11**|**It Takes Two: Learning Interactive Whole-Body Control Between Humanoid Robots**|Unconfirmed|[2510.10206](http://arxiv.org/abs/2510.10206)|null|
+|**2025-10-10**|**Enhancing Diffusion Policy with Classifier-Free Guidance for Temporal Robotic Tasks**|Unconfirmed|[2510.09786](http://arxiv.org/abs/2510.09786)|null|
+|**2025-10-09**|**Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation**|Unconfirmed|[2510.08807](http://arxiv.org/abs/2510.08807)|null|
+|**2025-10-09**|**DexMan: Learning Bimanual Dexterous Manipulation from Human and Generated Videos**|Unconfirmed|[2510.08475](http://arxiv.org/abs/2510.08475)|**[link](https://embodiedai-ntu.github.io/dexman/index.html)**|
 |**2025-10-09**|**Reliability of Single-Level Equality-Constrained Inverse Optimal Control**|Unconfirmed|[2510.08406](http://arxiv.org/abs/2510.08406)|null|
 |**2025-10-15**|**Towards Proprioception-Aware Embodied Planning for Dual-Arm Humanoid Robots**|Unconfirmed|[2510.07882](http://arxiv.org/abs/2510.07882)|null|
 |**2025-10-10**|**DPL: Depth-only Perceptive Humanoid Locomotion via Realistic Depth Synthesis and Cross-Attention Terrain Reconstruction**|Unconfirmed|[2510.07152](http://arxiv.org/abs/2510.07152)|null|
@@ -71,27 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-09-20**|**KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control**|Unconfirmed|[2509.16638](http://arxiv.org/abs/2509.16638)|null|
 |**2025-09-19**|**A Framework for Optimal Ankle Design of Humanoid Robots**|Unconfirmed|[2509.16469](http://arxiv.org/abs/2509.16469)|null|
 |**2025-09-19**|**A Matter of Height: The Impact of a Robotic Object on Human Compliance**|Unconfirmed|[2509.16032](http://arxiv.org/abs/2509.16032)|null|
-|**2025-09-18**|**Implicit Kinodynamic Motion Retargeting for Human-to-humanoid Imitation Learning**|Unconfirmed|[2509.15443](http://arxiv.org/abs/2509.15443)|**[link](https://cybercal.github.io/webpage.ikmr)**|
-|**2025-09-18**|**CAD-Driven Co-Design for Flight-Ready Jet-Powered Humanoids**|Unconfirmed|[2509.14935](http://arxiv.org/abs/2509.14935)|null|
-|**2025-09-18**|**RealMirror: A Comprehensive, Open-Source Vision-Language-Action Platform for Embodied AI**|Unconfirmed|[2509.14687](http://arxiv.org/abs/2509.14687)|null|
-|**2025-09-23**|**Cybersecurity AI: Humanoid Robots as Attack Vectors**|Unconfirmed|[2509.14139](http://arxiv.org/abs/2509.14139)|null|
-|**2025-09-17**|**The Cybersecurity of a Humanoid Robot**|Unconfirmed|[2509.14096](http://arxiv.org/abs/2509.14096)|null|
-|**2025-09-17**|**Behavior Foundation Model for Humanoid Robots**|Unconfirmed|[2509.13780](http://arxiv.org/abs/2509.13780)|null|
-|**2025-09-17**|**FSR-VLN: Fast and Slow Reasoning for Vision-Language Navigation with Hierarchical Multi-modal Scene Graph**|Unconfirmed|[2509.13733](http://arxiv.org/abs/2509.13733)|**[link](https://horizonrobotics.github.io/robot_lab/fsr-vln/)**|
-|**2025-09-16**|**Embracing Bulky Objects with Humanoid Robots: Whole-Body Manipulation with Reinforcement Learning**|Unconfirmed|[2509.13534](http://arxiv.org/abs/2509.13534)|null|
-|**2025-09-18**|**StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening**|Unconfirmed|[2509.13200](http://arxiv.org/abs/2509.13200)|null|
-|**2025-09-14**|**Quantum deep reinforcement learning for humanoid robot navigation task**|Unconfirmed|[2509.11388](http://arxiv.org/abs/2509.11388)|null|
-|**2025-09-16**|**FEWT: Improving Humanoid Robot Perception with Frequency-Enhanced Wavelet-based Transformers**|Unconfirmed|[2509.11109](http://arxiv.org/abs/2509.11109)|null|
-|**2025-09-16**|**Data-fused Model Predictive Control with Guarantees: Application to Flying Humanoid Robots**|Unconfirmed|[2509.10353](http://arxiv.org/abs/2509.10353)|null|
-|**2025-09-11**|**MimicDroid: In-Context Learning for Humanoid Robot Manipulation from Human Play Videos**|Unconfirmed|[2509.09769](http://arxiv.org/abs/2509.09769)|null|
-|**2025-09-11**|**AGILOped: Agile Open-Source Humanoid Robot for Research**|Unconfirmed|[2509.09364](http://arxiv.org/abs/2509.09364)|null|
-|**2025-09-09**|**Attribute-based Object Grounding and Robot Grasp Detection with Spatial Reasoning**|Unconfirmed|[2509.08126](http://arxiv.org/abs/2509.08126)|null|
-|**2025-09-09**|**Interactive Shaping of Granular Media Using Reinforcement Learning**|Unconfirmed|[2509.06469](http://arxiv.org/abs/2509.06469)|null|
-|**2025-09-06**|**Learning to Walk in Costume: Adversarial Motion Priors for Aesthetically Constrained Humanoids**|Unconfirmed|[2509.05581](http://arxiv.org/abs/2509.05581)|null|
 
 </div>
 
-<p class="page-summary">共 1124 篇 · 第 19 / 23 页 · 显示 901–950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1141 篇 · 第 19 / 23 页 · 显示 901–950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-18.html" rel="prev">上一页</a>

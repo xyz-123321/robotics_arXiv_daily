@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.32725 2612.21807 2612.12774 2612.05318 2611.40244 2611.27939 2611.15101 2610.29030 2610.03388 2609.16405 2607.21648 2606.20748 2605.14417 2603.23995 2602.15827 2601.07454 2511.18509 2510.08475 2509.05581 2507.06905 2505.19463 2503.12725 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.35238 2612.25410 2612.15247 2612.08389 2612.00389 2611.33828 2611.19153 2610.40754 2610.10748 2609.24552 2608.16195 2606.28476 2606.05254 2604.07993 2603.06775 2602.00401 2512.04537 2510.18002 2509.16032 2508.00355 2506.01756 2504.09532 1411.3525" hidden></section>
 
-<p class="page-summary">共 1124 篇 · 第 23 / 23 页 · 显示 1101–1124 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1141 篇 · 第 23 / 23 页 · 显示 1101–1141 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -33,6 +33,23 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-04-11**|**Spectral Normalization for Lipschitz-Constrained Policies on Learning Humanoid Locomotion**|Unconfirmed|[2504.08246](http://arxiv.org/abs/2504.08246)|null|
+|**2025-04-07**|**MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond**|Unconfirmed|[2504.05046](http://arxiv.org/abs/2504.05046)|null|
+|**2025-04-07**|**A High-Force Gripper with Embedded Multimodal Sensing for Powerful and Perception Driven Grasping**|Unconfirmed|[2504.04970](http://arxiv.org/abs/2504.04970)|null|
+|**2025-04-06**|**Public speech recognition transcripts as a configuring parameter**|Unconfirmed|[2504.04488](http://arxiv.org/abs/2504.04488)|null|
+|**2025-04-02**|**The Social Life of Industrial Arms: How Arousal and Attention Shape Human-Robot Interaction**|Unconfirmed|[2504.01260](http://arxiv.org/abs/2504.01260)|null|
+|**2025-04-01**|**Extended Hybrid Zero Dynamics for Bipedal Walking of the Knee-less Robot SLIDER**|Unconfirmed|[2504.01165](http://arxiv.org/abs/2504.01165)|null|
+|**2025-04-11**|**Learning Bipedal Locomotion on Gear-Driven Humanoid Robot Using Foot-Mounted IMUs**|Unconfirmed|[2504.00614](http://arxiv.org/abs/2504.00614)|**[link](https://sony.github.io/learning-feet-imu-locomotion/)**|
+|**2025-03-30**|**Exploring GPT-4 for Robotic Agent Strategy with Real-Time State Feedback and a Reactive Behaviour Framework**|Unconfirmed|[2503.23601](http://arxiv.org/abs/2503.23601)|null|
+|**2025-03-28**|**Control of Humanoid Robots with Parallel Mechanisms using Kinematic Actuation Models**|Unconfirmed|[2503.22459](http://arxiv.org/abs/2503.22459)|null|
+|**2025-03-28**|**FLAM: Foundation Model-Based Body Stabilization for Humanoid Locomotion and Manipulation**|Unconfirmed|[2503.22249](http://arxiv.org/abs/2503.22249)|null|
+|**2025-03-27**|**OminiAdapt: Learning Cross-Task Invariance for Robust and Environment-Aware Robotic Manipulation**|Unconfirmed|[2503.21257](http://arxiv.org/abs/2503.21257)|null|
+|**2025-03-26**|**Anti Robot Speciesism**|Unconfirmed|[2503.20842](http://arxiv.org/abs/2503.20842)|null|
+|**2025-03-25**|**Can Vision-Language Models Answer Face to Face Questions in the Real-World?**|Unconfirmed|[2503.19356](http://arxiv.org/abs/2503.19356)|null|
+|**2025-03-19**|**StyleLoco: Generative Adversarial Distillation for Natural Humanoid Robot Locomotion**|Unconfirmed|[2503.15082](http://arxiv.org/abs/2503.15082)|null|
+|**2025-03-27**|**GR00T N1: An Open Foundation Model for Generalist Humanoid Robots**|Unconfirmed|[2503.14734](http://arxiv.org/abs/2503.14734)|**[link](https://developer.nvidia.com/isaac/gr00t)**|
+|**2025-03-24**|**Humanoid Policy ~ Human Policy**|Unconfirmed|[2503.13441](http://arxiv.org/abs/2503.13441)|**[link](https://human-as-robot.github.io/)**|
+|**2025-03-17**|**Humanoids in Hospitals: A Technical Study of Humanoid Surrogates for Dexterous Medical Interventions**|Unconfirmed|[2503.12725](http://arxiv.org/abs/2503.12725)|null|
 |**2025-03-16**|**Being-0: A Humanoid Robotic Agent with Vision-Language Models and Modular Skills**|Unconfirmed|[2503.12533](http://arxiv.org/abs/2503.12533)|null|
 |**2025-03-14**|**Fast and Robust Localization for Humanoid Soccer Robot via Iterative Landmark Matching**|Unconfirmed|[2503.11020](http://arxiv.org/abs/2503.11020)|null|
 |**2025-03-13**|**NIL: No-data Imitation Learning by Leveraging Pre-trained Video Diffusion Models**|Unconfirmed|[2503.10626](http://arxiv.org/abs/2503.10626)|null|
@@ -60,7 +77,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 1124 篇 · 第 23 / 23 页 · 显示 1101–1124 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1141 篇 · 第 23 / 23 页 · 显示 1101–1141 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

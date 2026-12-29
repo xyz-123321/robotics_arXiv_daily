@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.32353 2602.10015 2503.01789" hidden></section>
+<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.35328 2603.09170 2503.01789" hidden></section>
 
-<p class="page-summary">共 108 篇 · 第 2 / 3 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 110 篇 · 第 2 / 3 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -32,6 +32,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-25**|**CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion**|Harbin Institute of Technology<br>ACE Robotics <small>[Source](https://arxiv.org/html/2611.34257)</small>|[2611.34257](https://arxiv.org/abs/2611.34257)|null|
+|**2026-11-24**|**Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations**|The University of Hong Kong<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.32353)</small>|[2611.32353](https://arxiv.org/abs/2611.32353)|**[link](https://any2act.github.io/)**|
 |**2026-11-24**|**Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.32101)</small>|[2611.32101](https://arxiv.org/abs/2611.32101)|null|
 |**2026-11-24**|**ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling**|Shanghai Jiao Tong University<br>ActiMind <small>[Source](https://arxiv.org/html/2611.32098)</small>|[2611.32098](https://arxiv.org/abs/2611.32098)|null|
 |**2026-11-23**|**World Models as Native Latent Action Models**|Unconfirmed|[2611.30898](https://arxiv.org/abs/2611.30898)|**[link](https://pawteam-eai.github.io/native-lam/)**|
@@ -65,12 +67,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-30**|**Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space**|Unconfirmed|[2610.42021](https://arxiv.org/abs/2610.42021)|null|
 |**2026-10-30**|**HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos**|Tsinghua University<br>TsingTec <small>[Source](https://arxiv.org/html/2610.41336)</small>|[2610.41336](http://arxiv.org/abs/2610.41336)|null|
 |**2026-10-29**|**UMI-Live for In-The-Wild Bimanual Robotics Data Collection**|Yale University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.39385)</small>|[2610.39385](http://arxiv.org/abs/2610.39385)|null|
-|**2026-11-04**|**Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection**|Meta Reality Labs <small>[Source](https://arxiv.org/html/2610.39076)</small>|[2610.39076](http://arxiv.org/abs/2610.39076)|null|
+|**2026-11-04**|**Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection**|Meta <small>[Source](https://arxiv.org/html/2610.39076)</small>|[2610.39076](http://arxiv.org/abs/2610.39076)|null|
 |**2026-10-27**|**Ego-CEVR: Learning Cross-Embodiment Visual Representations from Human Egocentric Videos**|Unconfirmed|[2610.37509](http://arxiv.org/abs/2610.37509)|null|
 |**2026-10-14**|**EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos**|Mohamed bin Zayed University of Artificial Intelligence<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2610.20904)</small>|[2610.20904](http://arxiv.org/abs/2610.20904)|null|
 |**2026-09-30**|**Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?**|Fudan University<br>Horizon Robotics <small>[Source](https://arxiv.org/html/2609.40341)</small>|[2609.40341](http://arxiv.org/abs/2609.40341)|null|
 |**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Unconfirmed|[2609.35761](http://arxiv.org/abs/2609.35761)|**[link](https://dexroam.github.io/)**|
-|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>Hong Kong Embodied AI Lab <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
+|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
 |**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment**|Toyota <small>[Source](https://arxiv.org/html/2609.30959)</small>|[2609.30959](https://arxiv.org/abs/2609.30959)|null|
 |**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Unconfirmed|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
 |**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|Unconfirmed|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
@@ -80,12 +82,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-04-08**|**EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World**|Unconfirmed|[2604.07607](http://arxiv.org/abs/2604.07607)|null|
 |**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Unconfirmed|[2603.12686](http://arxiv.org/abs/2603.12686)|null|
 |**2026-03-10**|**ZeroWBC: Learning Natural Visuomotor Humanoid Control Directly from Human Egocentric Video**|Unconfirmed|[2603.09170](http://arxiv.org/abs/2603.09170)|null|
-|**2026-02-11**|**Human Preference Modeling Using Visual Motion Prediction Improves Robot Skill Learning from Egocentric Human Video**|Unconfirmed|[2602.11393](http://arxiv.org/abs/2602.11393)|null|
-|**2026-02-11**|**RoboSubtaskNet: Temporal Sub-task Segmentation for Human-to-Robot Skill Transfer in Real-World Environments**|Unconfirmed|[2602.10015](http://arxiv.org/abs/2602.10015)|null|
 
 </div>
 
-<p class="page-summary">共 108 篇 · 第 2 / 3 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 110 篇 · 第 2 / 3 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

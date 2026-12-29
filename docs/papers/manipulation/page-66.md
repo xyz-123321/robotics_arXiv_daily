@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.35975 2612.30045 2612.23210 2612.17691 2612.12638 2612.07906 2612.03427 2611.40708 2611.36798 2611.32476 2611.28939 2611.23364 2611.15937 2611.08373 2611.02629 2610.37533 2610.31064 2610.23479 2610.14551 2610.09496 2610.01758 2609.37348 2609.30023 2609.24621 2609.19666 2609.14310 2609.07498 2608.27545 2608.21204 2608.15636 2608.06221 2607.28405 2607.20289 2607.13389 2607.06370 2606.32028 2606.27036 2606.22303 2606.17463 2606.12965 2606.08980 2606.03598 2605.08925 2605.00438 2604.18905 2604.10055 2604.02408 2603.25903 2603.17720 2603.12717 2603.08506 2603.04531 2602.22952 2602.16705 2602.10943 2602.04076 2601.19955 2601.09444 2512.23703 2512.16811 2512.06628 2512.03429 2511.22445 2511.18950 2511.15292 2511.11218 2511.05007 2510.24194 2510.17448 2510.10221 2510.02738 2509.24163 2509.18644 2509.13774 2509.06932 2508.20982 2508.12274 2508.05396 2507.15073 2507.06543 2506.22756 2506.15146 2506.08416 2506.00320 2505.18472 2505.12222 2505.07819 2504.21530 2504.13618 2504.04170 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.38187 2612.32502 2612.26742 2612.20749 2612.14443 2612.09895 2612.05221 2612.01225 2611.38930 2611.34124 2611.30600 2611.26293 2611.19904 2611.12351 2611.05113 2610.40373 2610.33941 2610.28470 2610.17983 2610.12123 2610.06658 2609.39322 2609.34006 2609.27070 2609.21767 2609.17263 2609.10918 2609.03276 2608.24741 2608.17386 2608.09778 2608.02580 2607.24538 2607.15641 2607.09191 2607.03163 2606.29834 2606.24160 2606.19586 2606.14665 2606.10818 2606.05848 2605.11832 2605.03288 2604.22615 2604.13733 2604.05544 2603.28475 2603.22435 2603.15046 2603.10340 2603.05757 2603.01452 2602.19930 2602.12734 2602.07341 2601.22965 2601.14617 2601.03590 2512.19347 2512.09928 2512.04535 2512.01446 2511.20496 2511.16407 2511.13312 2511.09661 2511.00998 2510.20483 2510.13324 2510.06179 2509.25852 2509.19958 2509.16072 2509.11044 2509.02055 2508.17482 2508.08707 2507.21981 2507.10158 2507.02171 2506.18264 2506.10968 2506.04227 2505.20962 2505.14941 2505.09698 2505.03738 2504.17080 2504.07091 2304.03833 1709.02833" hidden></section>
 
-<p class="page-summary">共 4541 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4563 篇 · 第 66 / 92 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-67.html">67</a>
 <a href="./page-68.html">68</a>
 <span class="page-gap">…</span>
-<a href="./page-91.html">91</a>
+<a href="./page-92.html">92</a>
 <a href="./page-67.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,28 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-11-20**|**Homogeneous Proportional-Integral-Derivative Controller in Mobile Robotic Manipulators**|Unconfirmed|[2511.16406](http://arxiv.org/abs/2511.16406)|null|
+|**2025-11-20**|**Robot Metacognition: Decision Making with Confidence for Tool Invention**|Unconfirmed|[2511.16390](http://arxiv.org/abs/2511.16390)|null|
+|**2025-11-20**|**Beyond Generative AI: World Models for Clinical Prediction, Counterfactuals, and Planning**|Unconfirmed|[2511.16333](http://arxiv.org/abs/2511.16333)|null|
+|**2025-11-20**|**Safe and Optimal Variable Impedance Control via Certified Reinforcement Learning**|Unconfirmed|[2511.16330](http://arxiv.org/abs/2511.16330)|null|
+|**2025-11-20**|**InEKFormer: A Hybrid State Estimator for Humanoid Robots**|Unconfirmed|[2511.16306](http://arxiv.org/abs/2511.16306)|null|
+|**2025-11-20**|**DynaMimicGen: A Data Generation Framework for Robot Learning of Dynamic Tasks**|Unconfirmed|[2511.16223](http://arxiv.org/abs/2511.16223)|null|
+|**2025-11-20**|**When Alignment Fails: Multimodal Adversarial Attacks on Vision-Language-Action Models**|Unconfirmed|[2511.16203](http://arxiv.org/abs/2511.16203)|null|
+|**2025-11-20**|**Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight**|Unconfirmed|[2511.16175](http://arxiv.org/abs/2511.16175)|null|
+|**2025-11-20**|**EvoVLA: Self-Evolving Vision-Language-Action Model**|Unconfirmed|[2511.16166](http://arxiv.org/abs/2511.16166)|**[link](https://github.com/AIGeeksGroup/EvoVLA)**|
+|**2025-11-20**|**MagBotSim: Physics-Based Simulation and Reinforcement Learning Environments for Magnetic Robotics**|Unconfirmed|[2511.16158](http://arxiv.org/abs/2511.16158)|null|
+|**2025-11-20**|**Real-Time 3D Object Detection with Inference-Aligned Learning**|Unconfirmed|[2511.16140](http://arxiv.org/abs/2511.16140)|null|
+|**2025-11-20**|**Bi-AQUA: Bilateral Control-Based Imitation Learning for Underwater Robot Arms via Lighting-Aware Action Chunking with Transformers**|Unconfirmed|[2511.16050](http://arxiv.org/abs/2511.16050)|null|
+|**2025-11-20**|**PushingBots: Collaborative Pushing via Neural Accelerated Combinatorial Hybrid Optimization**|Unconfirmed|[2511.15995](http://arxiv.org/abs/2511.15995)|null|
+|**2025-11-19**|**Optimus-Q: Utilizing Federated Learning in Adaptive Robots for Intelligent Nuclear Power Plant Operations through Quantum Cryptography**|Unconfirmed|[2511.15614](http://arxiv.org/abs/2511.15614)|null|
+|**2025-11-19**|**SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models**|Unconfirmed|[2511.15605](http://arxiv.org/abs/2511.15605)|null|
+|**2025-11-19**|**Learning from Mistakes: Loss-Aware Memory Enhanced Continual Learning for LiDAR Place Recognition**|Unconfirmed|[2511.15597](http://arxiv.org/abs/2511.15597)|**[link](https://github.com/repo/KDF-plus)**|
+|**2025-11-19**|**NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**|Unconfirmed|[2511.15532](http://arxiv.org/abs/2511.15532)|null|
+|**2025-11-19**|**Decentralized Gaussian Process Classification and an Application in Subsea Robotics**|Unconfirmed|[2511.15529](http://arxiv.org/abs/2511.15529)|null|
+|**2025-11-19**|**Theoretical Closed-loop Stability Bounds for Dynamical System Coupled with Diffusion Policies**|Unconfirmed|[2511.15520](http://arxiv.org/abs/2511.15520)|null|
+|**2025-11-19**|**IPR-1: Interactive Physical Reasoner**|Unconfirmed|[2511.15407](http://arxiv.org/abs/2511.15407)|**[link](https://mybearyzhang.github.io/ipr-1)**|
+|**2025-11-19**|**Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention**|Unconfirmed|[2511.15358](http://arxiv.org/abs/2511.15358)|null|
+|**2025-11-19**|**Adversarial Attack on Black-Box Multi-Agent by Adaptive Perturbation**|Unconfirmed|[2511.15292](http://arxiv.org/abs/2511.15292)|null|
 |**2025-11-19**|**Path Planning through Multi-Agent Reinforcement Learning in Dynamic Environments**|Unconfirmed|[2511.15284](http://arxiv.org/abs/2511.15284)|null|
 |**2025-11-19**|**Look, Zoom, Understand: The Robotic Eyeball for Embodied Perception**|Unconfirmed|[2511.15279](http://arxiv.org/abs/2511.15279)|null|
 |**2025-11-19**|**Behavior Trees vs Executable Ontologies: a Comparative Analysis of Robot Control Paradigms**|Unconfirmed|[2511.15274](http://arxiv.org/abs/2511.15274)|null|
@@ -66,32 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-17**|**Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness**|Unconfirmed|[2511.13459](http://arxiv.org/abs/2511.13459)|null|
 |**2025-11-17**|**ZeroDexGrasp: Zero-Shot Task-Oriented Dexterous Grasp Synthesis with Prompt-Based Multi-Stage Semantic Reasoning**|Unconfirmed|[2511.13327](http://arxiv.org/abs/2511.13327)|null|
 |**2025-11-17**|**EL3DD: Extended Latent 3D Diffusion for Language Conditioned Multitask Manipulation**|Unconfirmed|[2511.13312](http://arxiv.org/abs/2511.13312)|null|
-|**2025-11-17**|**Robust Control Design Using a Hybrid-Gain Finite-Time Sliding-Mode Controller**|Unconfirmed|[2511.13260](http://arxiv.org/abs/2511.13260)|null|
-|**2025-11-17**|**Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection**|Unconfirmed|[2511.13195](http://arxiv.org/abs/2511.13195)|null|
-|**2025-11-17**|**Orientation-Free Neural Network-Based Bias Estimation for Low-Cost Stationary Accelerometers**|Unconfirmed|[2511.13071](http://arxiv.org/abs/2511.13071)|null|
-|**2025-11-17**|**Learning Branching Policies for MILPs with Proximal Policy Optimization**|Unconfirmed|[2511.12986](http://arxiv.org/abs/2511.12986)|null|
-|**2025-11-17**|**ArtiWorld: LLM-Driven Articulation of 3D Objects in Scenes**|Unconfirmed|[2511.12977](http://arxiv.org/abs/2511.12977)|null|
-|**2025-11-17**|**DiffuDepGrasp: Diffusion-based Depth Noise Modeling Empowers Sim2Real Robotic Grasping**|Unconfirmed|[2511.12912](http://arxiv.org/abs/2511.12912)|null|
-|**2025-11-17**|**Uni-Hand: Universal Hand Motion Forecasting in Egocentric Views**|Unconfirmed|[2511.12878](http://arxiv.org/abs/2511.12878)|**[link](https://github.com/IRMVLab/UniHand)**|
-|**2025-11-17**|**Structured Imitation Learning of Interactive Policies through Inverse Games**|Unconfirmed|[2511.12848](http://arxiv.org/abs/2511.12848)|**[link](https://sites.google.com/view/gai-hri/)**|
-|**2025-11-17**|**Mapping fNIRS Signals to Agent Performance: Toward Reinforcement Learning from Neural Feedback**|Unconfirmed|[2511.12844](http://arxiv.org/abs/2511.12844)|null|
-|**2025-11-16**|**Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation**|Unconfirmed|[2511.12779](http://arxiv.org/abs/2511.12779)|null|
-|**2025-11-16**|**Task-Aware Morphology Optimization of Planar Manipulators via Reinforcement Learning**|Unconfirmed|[2511.12650](http://arxiv.org/abs/2511.12650)|null|
-|**2025-11-16**|**Botany Meets Robotics in Alpine Scree Monitoring**|Unconfirmed|[2511.12526](http://arxiv.org/abs/2511.12526)|null|
-|**2025-11-16**|**RoboAfford++: A Generative AI-Enhanced Dataset for Multimodal Affordance Learning in Robotic Manipulation and Navigation**|Unconfirmed|[2511.12436](http://arxiv.org/abs/2511.12436)|null|
-|**2025-11-14**|**Volumetric Ergodic Control**|Unconfirmed|[2511.11533](http://arxiv.org/abs/2511.11533)|**[link](https://murpheylab.github.io/vec/)**|
-|**2025-11-14**|**Terrain Costmap Generation via Scaled Preference Conditioning**|Unconfirmed|[2511.11529](http://arxiv.org/abs/2511.11529)|null|
-|**2025-11-14**|**Scalable Policy Evaluation with Video World Models**|Unconfirmed|[2511.11520](http://arxiv.org/abs/2511.11520)|null|
-|**2025-11-14**|**Collaborative Representation Learning for Alignment of Tactile, Language, and Vision Modalities**|Unconfirmed|[2511.11512](http://arxiv.org/abs/2511.11512)|null|
-|**2025-11-14**|**Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective**|Unconfirmed|[2511.11478](http://arxiv.org/abs/2511.11478)|null|
-|**2025-11-14**|**Simulating an Autonomous System in CARLA using ROS 2**|Unconfirmed|[2511.11310](http://arxiv.org/abs/2511.11310)|null|
-|**2025-11-14**|**Experiences from Benchmarking Vision-Language-Action Models for Robotic Manipulation**|Unconfirmed|[2511.11298](http://arxiv.org/abs/2511.11298)|null|
-|**2025-11-14**|**Sashimi-Bot: Autonomous Tri-manual Advanced Manipulation and Cutting of Deformable Objects**|Unconfirmed|[2511.11223](http://arxiv.org/abs/2511.11223)|null|
-|**2025-11-14**|**Humanoid Whole-Body Badminton via Multi-Stage Reinforcement Learning**|Unconfirmed|[2511.11218](http://arxiv.org/abs/2511.11218)|**[link](https://humanoid-badminton.github.io/Humanoid-Whole-Body-Badminton-via-Multi-Stage-Reinforcement-Learning)**|
 
 </div>
 
-<p class="page-summary">共 4541 篇 · 第 66 / 91 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4563 篇 · 第 66 / 92 页 · 显示 3251–3300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-65.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-67.html">67</a>
 <a href="./page-68.html">68</a>
 <span class="page-gap">…</span>
-<a href="./page-91.html">91</a>
+<a href="./page-92.html">92</a>
 <a href="./page-67.html" rel="next">下一页</a>
 </nav>
 

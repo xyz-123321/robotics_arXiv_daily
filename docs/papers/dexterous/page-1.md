@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.23888 2612.10228 2611.39594 2611.24138 2610.37799 2610.17572 2609.33973 2609.01938 2607.07287 2606.12604 2604.23609 2603.08988 2601.15039 2511.07418 2509.07445 2505.20795 2503.06669 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.26945 2612.12425 2612.00432 2611.27338 2610.40828 2610.20904 2609.36676 2609.10137 2607.11874 2606.16272 2605.05925 2603.13844 2602.05233 2511.13710 2509.14939 2506.08291 2504.04259 1603.06348" hidden></section>
 
-<p class="page-summary">共 875 篇 · 第 1 / 18 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 884 篇 · 第 1 / 18 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -33,6 +33,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-28**|**DM1-Flash: Towards Dexterous Intelligence**|Unconfirmed|[2612.44337](https://arxiv.org/abs/2612.44337)|**[link](https://github.com/dexmal/opendm)**|
+|**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Unconfirmed|[2612.44305](https://arxiv.org/abs/2612.44305)|null|
+|**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Unconfirmed|[2612.44304](https://arxiv.org/abs/2612.44304)|**[link](https://primotion-ai.github.io/Paidex/)**|
+|**2026-12-28**|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Unconfirmed|[2612.44148](https://arxiv.org/abs/2612.44148)|null|
+|**2026-12-27**|**DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling**|Xidian University<br>National University of Singapore <small>[Source](https://arxiv.org/html/2612.43260)</small>|[2612.43260](https://arxiv.org/abs/2612.43260)|null|
+|**2026-12-26**|**HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction**|MBZUAI<br>University of Oxford <small>[Source](https://arxiv.org/html/2612.42892)</small>|[2612.42892](https://arxiv.org/abs/2612.42892)|null|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|WUJI Technology <small>[Source](https://arxiv.org/abs/2612.42549)</small>|[2612.42549](https://arxiv.org/abs/2612.42549)|null|
+|**2026-12-25**|**DexHarness: Harness Learning for Dexterous Manipulation**|KRAFTON<br>AI <small>[Source](https://arxiv.org/html/2612.42300)</small>|[2612.42300](https://arxiv.org/abs/2612.42300)|**[link](https://krafton.ai/blog/dexharness/)**|
+|**2026-12-25**|**DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement**|Unconfirmed|[2612.41909](https://arxiv.org/abs/2612.41909)|null|
 |**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Unconfirmed|[2612.41434](https://arxiv.org/abs/2612.41434)|null|
 |**2026-12-24**|**YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations**|University of Chinese Academy of Sciences<br>Karlsruhe Institute of Technology <small>[Source](https://arxiv.org/html/2612.41243)</small>|[2612.41243](https://arxiv.org/abs/2612.41243)|**[link](https://github.com/ForgeAI-Robotics/YanLing)**|
 |**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Huazhong University of Science and Technology<br>AI <small>[Source](https://arxiv.org/html/2612.41132)</small>|[2612.41132](https://arxiv.org/abs/2612.41132)|null|
@@ -48,7 +57,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-23**|**DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success**|Unconfirmed|[2612.38303](https://arxiv.org/abs/2612.38303)|null|
 |**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Stanford University<br>Rovo Labs <small>[Source](https://arxiv.org/html/2612.37691)</small>|[2612.37691](https://arxiv.org/abs/2612.37691)|null|
 |**2026-12-22**|**AgenDexGrasp: Universal Cross-Embodiment Dexterous Grasping with Agent-Learned Skills**|National University of Singapore School of Electrical and Electronic Engineering<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.37328)</small>|[2612.37328](https://arxiv.org/abs/2612.37328)|null|
-|**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Unconfirmed|[2612.37123](https://arxiv.org/abs/2612.37123)|null|
+|**2026-12-22**|**Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping**|Unconfirmed|[2612.37123](https://arxiv.org/abs/2612.37123)|null|
 |**2026-12-22**|**Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**|Unconfirmed|[2612.37032](https://arxiv.org/abs/2612.37032)|null|
 |**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Shenzhen Yimu Technology Co <small>[Source](https://arxiv.org/html/2612.36388)</small>|[2612.36388](https://arxiv.org/abs/2612.36388)|null|
 |**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Georgia Institute of Technology<br>Korea Advanced Institute of Science &amp; Technology <small>[Source](https://arxiv.org/html/2612.36166)</small>|[2612.36166](https://arxiv.org/abs/2612.36166)|null|
@@ -74,19 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Unconfirmed|[2612.28344](https://arxiv.org/abs/2612.28344)|null|
 |**2026-12-17**|**PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2612.28310)</small>|[2612.28310](https://arxiv.org/abs/2612.28310)|**[link](https://pianodream.github.io)**|
 |**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|The Hong Kong University of Science and Technology (Guangzhou)<br>BrainCo <small>[Source](https://arxiv.org/html/2612.26945)</small>|[2612.26945](https://arxiv.org/abs/2612.26945)|**[link](https://richadoxy.github.io/monocatch/)**|
-|**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Unconfirmed|[2612.25986](https://arxiv.org/abs/2612.25986)|null|
-|**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
-|**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Peking University<br>ByteDance <small>[Source](https://arxiv.org/html/2612.25745)</small>|[2612.25745](https://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
-|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|Unconfirmed|[2612.25287](https://arxiv.org/abs/2612.25287)|null|
-|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Shanghai Artificial Intelligence Laboratory<br>Fudan University <small>[Source](https://arxiv.org/html/2612.24999)</small>|[2612.24999](https://arxiv.org/abs/2612.24999)|**[link](https://sage-physicalai.github.io/dexmanip_survey.github.io/)**|
-|**2026-12-15**|**Grounding Dexterous World Action Models in Physical Representations**|Unconfirmed|[2612.24998](https://arxiv.org/abs/2612.24998)|null|
-|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Horizon Robotics <small>[Source](https://arxiv.org/html/2612.24933)</small>|[2612.24933](https://arxiv.org/abs/2612.24933)|null|
-|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Shanghai Jiao Tong University<br>DexGEM Lab <small>[Source](https://arxiv.org/html/2612.24835)</small>|[2612.24835](https://arxiv.org/abs/2612.24835)|**[link](https://anneal.dex-gem.com)**|
-|**2026-12-15**|**INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real**|Amazon FAR<br>Stanford University <small>[Source](https://arxiv.org/html/2612.23888)</small>|[2612.23888](https://arxiv.org/abs/2612.23888)|null|
 
 </div>
 
-<p class="page-summary">共 875 篇 · 第 1 / 18 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 884 篇 · 第 1 / 18 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

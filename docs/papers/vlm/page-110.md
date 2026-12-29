@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-28 14:15（北京时间）。
+最近成功抓取：2026-12-29 14:59（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.32974 2612.24607 2612.16100 2612.09691 2612.04646 2611.41246 2611.35161 2611.29558 2611.25529 2611.20841 2611.13596 2611.07532 2611.02896 2610.37349 2610.32348 2610.28266 2610.16146 2610.11826 2610.06413 2609.39195 2609.34765 2609.27511 2609.21879 2609.18345 2609.13986 2609.07174 2609.02207 2608.30209 2608.25580 2608.22869 2608.17722 2608.13343 2608.09691 2608.05478 2608.02252 2607.28466 2607.24651 2607.19515 2607.15255 2607.10985 2607.06356 2607.01784 2606.30296 2606.25306 2606.22339 2606.17710 2606.13108 2606.09486 2605.15167 2605.11808 2605.06173 2605.02378 2604.26352 2604.21363 2604.18075 2604.14902 2604.11741 2604.09349 2604.06165 2604.03701 2604.00886 2603.27967 2603.24275 2603.21887 2603.18850 2603.16581 2603.13054 2603.10470 2603.07135 2603.03989 2602.23862 2602.21054 2602.16872 2602.13559 2602.10109 2602.06033 2602.03253 2601.21826 2601.18442 2601.14587 2601.09661 2601.05787 2601.01910 2512.23073 2512.20174 2512.16302 2512.12690 2512.08627 2512.05172 2512.02835 2511.21631 2511.19145 2511.15661 2511.13378 2511.06678 2511.01472 2510.24133 2510.20229 2510.16907 2510.12014 2510.08132 2510.02787 2509.24917 2509.20792 2509.17328 2509.13399 2509.09014 2509.04162 2508.19679 2508.15256 2508.11093 2508.07648 2508.00399 2507.13348 2507.08410 2507.05020 2506.23465 2506.19816 2506.16218 2506.12683 2506.08391 2506.04562 2505.24342 2505.21465 2505.17619 2505.14340 2505.09698 2505.05180 2505.00275 2504.16181 2504.11675 2504.06389 2504.01735 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.35449 2612.28172 2612.19799 2612.12606 2612.06597 2612.01730 2611.38120 2611.31129 2611.26318 2611.22625 2611.16000 2611.09380 2611.04972 2610.40309 2610.34901 2610.29716 2610.22929 2610.13278 2610.08784 2610.01785 2609.35641 2609.29933 2609.24485 2609.19613 2609.15640 2609.08402 2609.03788 2609.00476 2608.27004 2608.23880 2608.19613 2608.15539 2608.10981 2608.06532 2608.03791 2608.00473 2607.26579 2607.21417 2607.17653 2607.12756 2607.08029 2607.04559 2606.31599 2606.27527 2606.23494 2606.19259 2606.16122 2606.11074 2606.06696 2605.13202 2605.07919 2605.04261 2604.28169 2604.24300 2604.19541 2604.16099 2604.13236 2604.10188 2604.07957 2604.04863 2604.02071 2603.29271 2603.25145 2603.22768 2603.19790 2603.17510 2603.14880 2603.11601 2603.08668 2603.06024 2603.01813 2602.22120 2602.19442 2602.15183 2602.11733 2602.07815 2602.04356 2601.23149 2601.20075 2601.15541 2601.10949 2601.07812 2601.03713 2512.24470 2512.21194 2512.17326 2512.14102 2512.10336 2512.06883 2512.03750 2511.23478 2511.20478 2511.16660 2511.14368 2511.10394 2511.03400 2510.26006 2510.21606 2510.18269 2510.13315 2510.09285 2510.04479 2509.26594 2509.22225 2509.18763 2509.14985 2509.11065 2509.06266 2508.21732 2508.17638 2508.12711 2508.08930 2508.05244 2507.15824 2507.10087 2507.06210 2507.01006 2506.21356 2506.17629 2506.14009 2506.09691 2506.06076 2506.02671 2505.22654 2505.19610 2505.15510 2505.12632 2505.07219 2505.02370 2504.18738 2504.13460 2504.09439 2504.03254 2109.01134" hidden></section>
 
-<p class="page-summary">共 6667 篇 · 第 110 / 134 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 110 / 134 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
@@ -38,6 +38,27 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-08-29**|**How Well Do Vision--Language Models Understand Cities? A Comparative Study on Spatial Reasoning from Street-View Images**|Unconfirmed|[2508.21565](http://arxiv.org/abs/2508.21565)|null|
+|**2025-08-29**|**HCCM: Hierarchical Cross-Granularity Contrastive and Matching Learning for Natural Language-Guided Drones**|Unconfirmed|[2508.21539](http://arxiv.org/abs/2508.21539)|null|
+|**2025-08-28**|**OneReward: Unified Mask-Guided Image Generation via Multi-Task Human Preference Learning**|Unconfirmed|[2508.21066](http://arxiv.org/abs/2508.21066)|**[link](https://one-reward.github.io)**|
+|**2025-08-28**|**CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification**|Unconfirmed|[2508.21046](http://arxiv.org/abs/2508.21046)|**[link](https://jiutian-vl.github.io/CogVLA-page)**|
+|**2025-08-28**|**Learning Primitive Embodied World Models: Towards Scalable Robotic Learning**|Unconfirmed|[2508.20840](http://arxiv.org/abs/2508.20840)|null|
+|**2025-08-28**|**Estimating 2D Keypoints of Surgical Tools Using Vision-Language Models with Low-Rank Adaptation**|Unconfirmed|[2508.20830](http://arxiv.org/abs/2508.20830)|null|
+|**2025-08-28**|**Evaluating Compositional Generalisation in VLMs and Diffusion Models**|Unconfirmed|[2508.20783](http://arxiv.org/abs/2508.20783)|**[link](https://github.com/otmive/diffusion_classifier_clip)**|
+|**2025-09-02**|**Occlusion Robustness of CLIP for Military Vehicle Classification**|Unconfirmed|[2508.20760](http://arxiv.org/abs/2508.20760)|null|
+|**2025-08-28**|**"Humor, Art, or Misinformation?": A Multimodal Dataset for Intent-Aware Synthetic Image Detection**|Unconfirmed|[2508.20670](http://arxiv.org/abs/2508.20670)|null|
+|**2025-08-28**|**Towards Mechanistic Defenses Against Typographic Attacks in CLIP**|Unconfirmed|[2508.20570](http://arxiv.org/abs/2508.20570)|null|
+|**2025-08-28**|**MedGR $^2$ : Breaking the Data Barrier for Medical Reasoning via Generative Reward Learning**|Unconfirmed|[2508.20549](http://arxiv.org/abs/2508.20549)|null|
+|**2025-08-28**|**MedFoundationHub: A Lightweight and Secure Toolkit for Deploying Medical Vision Language Foundation Models**|Unconfirmed|[2508.20345](http://arxiv.org/abs/2508.20345)|null|
+|**2025-08-28**|**GUARD: Guideline Upholding Test through Adaptive Role-play and Jailbreak Diagnostics for LLMs**|Unconfirmed|[2508.20325](http://arxiv.org/abs/2508.20325)|null|
+|**2025-08-27**|**A Novel Framework for Automated Explain Vision Model Using Vision-Language Models**|Unconfirmed|[2508.20227](http://arxiv.org/abs/2508.20227)|null|
+|**2025-08-27**|**Segmentation Assisted Incremental Test Time Adaptation in an Open World**|Unconfirmed|[2508.20029](http://arxiv.org/abs/2508.20029)|null|
+|**2025-08-27**|**SWIRL: A Staged Workflow for Interleaved Reinforcement Learning in Mobile GUI Control**|Unconfirmed|[2508.20018](http://arxiv.org/abs/2508.20018)|null|
+|**2025-08-27**|**GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity**|Unconfirmed|[2508.19972](http://arxiv.org/abs/2508.19972)|null|
+|**2025-08-27**|**Assessing the Geolocation Capabilities, Limitations and Societal Risks of Generative Vision-Language Models**|Unconfirmed|[2508.19967](http://arxiv.org/abs/2508.19967)|null|
+|**2025-08-27**|**KRETA: A Benchmark for Korean Reading and Reasoning in Text-Rich VQA Attuned to Diverse Visual Contexts**|Unconfirmed|[2508.19944](http://arxiv.org/abs/2508.19944)|**[link](https://github.com/tabtoyou/KRETA)**|
+|**2025-08-28**|**NLKI: A lightweight Natural Language Knowledge Integration Framework for Improving Small VLMs in Commonsense VQA Tasks**|Unconfirmed|[2508.19724](http://arxiv.org/abs/2508.19724)|null|
+|**2025-08-27**|**InquireMobile: Teaching VLM-based Mobile Agent to Request Human Assistance via Reinforcement Fine-Tuning**|Unconfirmed|[2508.19679](http://arxiv.org/abs/2508.19679)|null|
 |**2025-08-27**|**Self-Rewarding Vision-Language Model via Reasoning Decomposition**|Unconfirmed|[2508.19652](http://arxiv.org/abs/2508.19652)|null|
 |**2025-08-27**|**FakeSV-VLM: Taming VLM for Detecting Fake Short-Video News via Progressive Mixture-Of-Experts Adapter**|Unconfirmed|[2508.19639](http://arxiv.org/abs/2508.19639)|null|
 |**2025-08-26**|**LaVA-Man: Learning Visual Action Representations for Robot Manipulation**|Unconfirmed|[2508.19391](http://arxiv.org/abs/2508.19391)|null|
@@ -67,31 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-08-25**|**Language-Guided Temporal Token Pruning for Efficient VideoLLM Processing**|Unconfirmed|[2508.17686](http://arxiv.org/abs/2508.17686)|null|
 |**2025-08-25**|**Hierarchical Vision-Language Learning for Medical Out-of-Distribution Detection**|Unconfirmed|[2508.17667](http://arxiv.org/abs/2508.17667)|null|
 |**2025-08-25**|**Dynamic Embedding of Hierarchical Visual Features for Efficient Vision-Language Fine-Tuning**|Unconfirmed|[2508.17638](http://arxiv.org/abs/2508.17638)|null|
-|**2025-08-25**|**TinyGiantVLM: A Lightweight Vision-Language Architecture for Spatial Reasoning under Resource Constraints**|Unconfirmed|[2508.17595](http://arxiv.org/abs/2508.17595)|null|
-|**2025-08-25**|**MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation**|Unconfirmed|[2508.17568](http://arxiv.org/abs/2508.17568)|null|
-|**2025-08-24**|**MoE-Inference-Bench: Performance Evaluation of Mixture of Expert Large Language and Vision Models**|Unconfirmed|[2508.17467](http://arxiv.org/abs/2508.17467)|null|
-|**2025-08-24**|**Multi-Level LVLM Guidance for Untrimmed Video Action Recognition**|Unconfirmed|[2508.17442](http://arxiv.org/abs/2508.17442)|null|
-|**2025-08-24**|**Constrained Prompt Enhancement for Improving Zero-Shot Generalization of Vision-Language Models**|Unconfirmed|[2508.17417](http://arxiv.org/abs/2508.17417)|null|
-|**2025-08-24**|**Lightweight Joint Optimization of General-Purpose Vision-Language Models and Retrievers for Medical Diagnosis**|Unconfirmed|[2508.17394](http://arxiv.org/abs/2508.17394)|**[link](https://github.com/Nirmaz/CLARE)**|
-|**2025-08-26**|**Mind the (Language) Gap: Towards Probing Numerical and Cross-Lingual Limits of LVLMs**|Unconfirmed|[2508.17334](http://arxiv.org/abs/2508.17334)|null|
-|**2025-08-24**|**Explain Before You Answer: A Survey on Compositional Visual Reasoning**|Unconfirmed|[2508.17298](http://arxiv.org/abs/2508.17298)|**[link](https://github.com/pokerme7777/Compositional-Visual-Reasoning-Survey)**|
-|**2025-08-22**|**Modular Embedding Recomposition for Incremental Learning**|Unconfirmed|[2508.16463](http://arxiv.org/abs/2508.16463)|**[link](https://github.com/aimagelab/mammoth)**|
-|**2025-08-22**|**Structuring GUI Elements through Vision Language Models: Towards Action Space Generation**|Unconfirmed|[2508.16271](http://arxiv.org/abs/2508.16271)|null|
-|**2025-08-22**|**RAGSR: Regional Attention Guided Diffusion for Image Super-Resolution**|Unconfirmed|[2508.16158](http://arxiv.org/abs/2508.16158)|null|
-|**2025-08-22**|**Beyond Human-prompting: Adaptive Prompt Tuning with Semantic Alignment for Anomaly Detection**|Unconfirmed|[2508.16157](http://arxiv.org/abs/2508.16157)|null|
-|**2025-08-22**|**Prompting with Sign Parameters for Low-resource Sign Language Instruction Generation**|Unconfirmed|[2508.16076](http://arxiv.org/abs/2508.16076)|**[link](https://openreview.net/pdf?id=KkVMBkjbra)**|
-|**2025-08-22**|**Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants**|Unconfirmed|[2508.16070](http://arxiv.org/abs/2508.16070)|null|
-|**2025-08-21**|**Glo-VLMs: Leveraging Vision-Language Models for Fine-Grained Diseased Glomerulus Classification**|Unconfirmed|[2508.15960](http://arxiv.org/abs/2508.15960)|null|
-|**2025-08-21**|**Semantic-Aware Ship Detection with Vision-Language Integration**|Unconfirmed|[2508.15930](http://arxiv.org/abs/2508.15930)|null|
-|**2025-08-21**|**VT-LVLM-AR: A Video-Temporal Large Vision-Language Model Adapter for Fine-Grained Action Recognition in Long-Term Videos**|Unconfirmed|[2508.15903](http://arxiv.org/abs/2508.15903)|null|
-|**2025-08-21**|**LLM-empowered Dynamic Prompt Routing for Vision-Language Models Tuning under Long-Tailed Distributions**|Unconfirmed|[2508.15688](http://arxiv.org/abs/2508.15688)|null|
-|**2025-08-21**|**Mind and Motion Aligned: A Joint Evaluation IsaacSim Benchmark for Task Planning and Low-Level Policies in Mobile Manipulation**|Unconfirmed|[2508.15663](http://arxiv.org/abs/2508.15663)|null|
-|**2025-08-21**|**DesignCLIP: Multimodal Learning with CLIP for Design Patent Understanding**|Unconfirmed|[2508.15297](http://arxiv.org/abs/2508.15297)|null|
-|**2025-08-21**|**Normal and Abnormal Pathology Knowledge-Augmented Vision-Language Model for Anomaly Detection in Pathology Images**|Unconfirmed|[2508.15256](http://arxiv.org/abs/2508.15256)|**[link](https://github.com/QuIIL/ICCV2025_Ano-NAViLa)**|
 
 </div>
 
-<p class="page-summary">共 6667 篇 · 第 110 / 134 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6688 篇 · 第 110 / 134 页 · 显示 5451–5500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-109.html" rel="prev">上一页</a>
