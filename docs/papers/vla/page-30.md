@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.39048 2612.33472 2612.26675 2612.21757 2612.16278 2612.13120 2612.09684 2612.05789 2612.02941 2611.41235 2611.37109 2611.33934 2611.30490 2611.26596 2611.22666 2611.13030 2611.04972 2610.38508 2610.30732 2610.18874 2610.12451 2610.06184 2609.39820 2609.34561 2609.24187 2609.18435 2609.06578 2608.26645 2608.16503 2608.05970 2607.26991 2607.12931 2607.03372 2606.27146 2606.20092 2606.12978 2606.06836 2605.11223 2604.28192 2604.12447 2603.25406 2603.15620 2603.08124 2602.22514 2602.11291 2602.01834 2601.06748 2512.11891 2512.01031 2511.18112 2511.08865 2510.17640 2510.01711 2509.13774 2508.07917 2506.17561 2505.18719 2503.06637 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.41454 2612.35065 2612.29375 2612.23524 2612.18169 2612.14004 2612.10381 2612.06941 2612.03855 2611.41846 2611.38804 2611.35161 2611.31715 2611.28551 2611.24247 2611.17159 2611.08462 2610.41609 2610.32941 2610.23372 2610.14588 2610.08526 2610.01351 2609.35709 2609.26520 2609.20980 2609.11310 2608.30536 2608.19589 2608.09730 2608.01028 2607.15330 2607.06256 2606.29892 2606.21501 2606.15285 2606.09009 2605.13276 2605.05714 2604.19710 2604.02965 2603.19233 2603.10469 2603.01766 2602.13764 2602.05441 2601.16163 2512.20166 2512.04381 2511.20274 2511.12149 2510.25122 2510.07869 2509.21243 2508.19236 2507.05116 2506.01616 2504.19854 1704.07129" hidden></section>
 
-<p class="page-summary">共 2912 篇 · 第 30 / 59 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2930 篇 · 第 30 / 59 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>
@@ -38,6 +38,24 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-08-19**|**Fine-Tuning VLAs with Self-Demonstrated Generative Control for Multi-Task Manipulation**|Unconfirmed|[2608.19490](http://arxiv.org/abs/2608.19490)|**[link](https://self-supervised-control.pages.dev/)**|
+|**2026-08-19**|**GS-VLA: Plug-and-Play Viewpoint Canonicalization for Frozen VLA Policies via Gaussian Splatting**|Unconfirmed|[2608.19066](http://arxiv.org/abs/2608.19066)|null|
+|**2026-08-19**|**The Embodiment Gap in Robot Foundation Models**|Unconfirmed|[2608.18433](http://arxiv.org/abs/2608.18433)|null|
+|**2026-08-19**|**Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies**|Unconfirmed|[2608.18410](http://arxiv.org/abs/2608.18410)|null|
+|**2026-08-18**|**CompCPZ: Preserving Multi-Modal Intent in Language-Guided Robot Manipulation**|Unconfirmed|[2608.17717](http://arxiv.org/abs/2608.17717)|null|
+|**2026-08-18**|**LIBERO-VIFO: Benchmarking the Capability and Safety of Visual Cue Following in Vision-Language-Action Models**|Unconfirmed|[2608.17600](http://arxiv.org/abs/2608.17600)|null|
+|**2026-08-18**|**Calibrated Predictive Safety for Heterogeneous Robots: An Action-Conditioned JEPA Framework with Model-Based Safety Shields**|Unconfirmed|[2608.17496](http://arxiv.org/abs/2608.17496)|null|
+|**2026-08-18**|**Reuse Before You Retrieve: Diagnosing Headroom and Complementarity for Test-Time Augmentation of Embodied Multimodal Policies**|Unconfirmed|[2608.17484](http://arxiv.org/abs/2608.17484)|null|
+|**2026-08-20**|**EATR-Stereo: Embodiment-Aware Token Routing of Paired Stereo Evidence for Humanoid Vision-Language-Action Control**|Unconfirmed|[2608.17453](http://arxiv.org/abs/2608.17453)|null|
+|**2026-08-18**|**Prism-GRPO: Faster VLA Policy Optimization via Splitting Same-outcome Groups**|Unconfirmed|[2608.17423](http://arxiv.org/abs/2608.17423)|null|
+|**2026-08-17**|**Teach and Grow: An Agent-Centered Architecture for General Robot Learning**|Unconfirmed|[2608.17209](http://arxiv.org/abs/2608.17209)|**[link](https://tgl.changnie.top)**|
+|**2026-08-17**|**Q-Learning With World Models**|Unconfirmed|[2608.17163](http://arxiv.org/abs/2608.17163)|null|
+|**2026-08-17**|**Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory**|Unconfirmed|[2608.16889](http://arxiv.org/abs/2608.16889)|null|
+|**2026-08-17**|**$τ_0$ -VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation**|Unconfirmed|[2608.16885](http://arxiv.org/abs/2608.16885)|**[link](https://tau0-vla.github.io/)**|
+|**2026-08-17**|**HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL**|Unconfirmed|[2608.16837](http://arxiv.org/abs/2608.16837)|**[link](https://grange007.github.io/HAF)**|
+|**2026-08-17**|**When State Becomes an Attack Surface: State-Semantic Injection in LLM-Driven Embodied Agents**|Unconfirmed|[2608.16806](http://arxiv.org/abs/2608.16806)|null|
+|**2026-08-17**|**FabriMAE I Trust Myself? Self-Evaluating VLA Action Generation with Markov Attention Entropy**|Unconfirmed|[2608.16697](http://arxiv.org/abs/2608.16697)|null|
+|**2026-08-17**|**NebulaVLA: A Dual-Frequency Vision-Language-Action Model With Guide Action for Robotic Manipulation**|Unconfirmed|[2608.16503](http://arxiv.org/abs/2608.16503)|null|
 |**2026-08-17**|**Exposing the Long-tail in Embodied Urban Navigation via Scalable Learning from In-the-Wild Videos**|Unconfirmed|[2608.16476](http://arxiv.org/abs/2608.16476)|null|
 |**2026-08-17**|**SparkVLA: Stop-Aware Hierarchical VLA with Adaptive Action Chunking for Long-Horizon Manipulation**|Unconfirmed|[2608.16172](http://arxiv.org/abs/2608.16172)|null|
 |**2026-08-17**|**US-VLA: An Ultrasound Vision-Language-Action Model for Embodied Abdomina**|Unconfirmed|[2608.16074](http://arxiv.org/abs/2608.16074)|**[link](https://github.com/VMVLab/US-VLA)**|
@@ -70,28 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-11**|**Hidden in Plain Sight: Diffusion-Based Unrestricted Robotic Attacks on Vision-Language-Action Models**|Unconfirmed|[2608.10393](http://arxiv.org/abs/2608.10393)|null|
 |**2026-08-10**|**SLIM-0.5B: Learning Action-Grounded Predictive Latents for Robot Manipulation**|Unconfirmed|[2608.09771](http://arxiv.org/abs/2608.09771)|**[link](https://kzz1031.github.io/slim-project-page/)**|
 |**2026-08-10**|**World Tokens: Enhancing Embodied Policies with Training-Time World Modeling**|Unconfirmed|[2608.09730](http://arxiv.org/abs/2608.09730)|null|
-|**2026-08-10**|**RecoverFly: A Failure-Aware Reinforcement Learning Post-Training Framework for Aerial Vision-Language Navigation**|Unconfirmed|[2608.09467](http://arxiv.org/abs/2608.09467)|null|
-|**2026-08-12**|**VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction**|Unconfirmed|[2608.09448](http://arxiv.org/abs/2608.09448)|null|
-|**2026-08-10**|**Skills in Weights, Memory in Code: Hybrid Learning for Memory-Dependent Robot Manipulation**|Unconfirmed|[2608.09410](http://arxiv.org/abs/2608.09410)|null|
-|**2026-08-10**|**JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling**|Unconfirmed|[2608.09381](http://arxiv.org/abs/2608.09381)|**[link](https://spritewithoutice.github.io/JEPA_WAM/)**|
-|**2026-08-10**|**Trajectory Divergence Horizon Decision for Reliable Dual-Arm Surgical Subtask Manipulation**|Unconfirmed|[2608.09125](http://arxiv.org/abs/2608.09125)|null|
-|**2026-08-09**|**From Recovery to Drop-off: How Action Post-training Reduces a VLM's Late-Layer Depth Decodability**|Unconfirmed|[2608.08904](http://arxiv.org/abs/2608.08904)|null|
-|**2026-08-09**|**WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models**|Unconfirmed|[2608.08725](http://arxiv.org/abs/2608.08725)|null|
-|**2026-08-08**|**Auditing Instruction-Trajectory Mismatches in Multimodal Robot Demonstrations**|Unconfirmed|[2608.07895](http://arxiv.org/abs/2608.07895)|null|
-|**2026-08-07**|**GWM-VLA: Geometry-Aware Latent World Modeling for Vision-Language-Action Learning**|Unconfirmed|[2608.07619](http://arxiv.org/abs/2608.07619)|null|
-|**2026-08-07**|**TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models**|Unconfirmed|[2608.07314](http://arxiv.org/abs/2608.07314)|null|
-|**2026-08-07**|**WNM-3D: A World Navigation Model with 3D Scene Conditioning for Closed-Loop VLN**|Unconfirmed|[2608.07267](http://arxiv.org/abs/2608.07267)|null|
-|**2026-08-07**|**Cross-View Action Consistency for Camera-Robust Vision-Language-Action Policies**|Unconfirmed|[2608.06965](http://arxiv.org/abs/2608.06965)|null|
-|**2026-08-07**|**AtlasVLA: Persistent World-Ego State Modeling for Vision-Language-Action Models**|Unconfirmed|[2608.06729](http://arxiv.org/abs/2608.06729)|null|
-|**2026-08-07**|**CrossTracer: Cross-Embodiment Navigation via VLA Model Reasoning and Trace Residuals Adapting**|Unconfirmed|[2608.06688](http://arxiv.org/abs/2608.06688)|null|
-|**2026-08-06**|**Fast and Accurate: An Adaptive VLA Inference Framework through Environment-aware Model Selection**|Unconfirmed|[2608.06434](http://arxiv.org/abs/2608.06434)|null|
-|**2026-08-06**|**DyPES-VLA: Learning Shared Dynamics Priors and Embodiment-Specific Control for Cross-Embodiment Manipulation**|Unconfirmed|[2608.06374](http://arxiv.org/abs/2608.06374)|null|
-|**2026-08-06**|**Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation**|Unconfirmed|[2608.05999](http://arxiv.org/abs/2608.05999)|null|
-|**2026-08-06**|**SkillMemo: Expert-guided Skill Memory Framework for Compositional Embodied Manipulation**|Unconfirmed|[2608.05970](http://arxiv.org/abs/2608.05970)|null|
 
 </div>
 
-<p class="page-summary">共 2912 篇 · 第 30 / 59 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2930 篇 · 第 30 / 59 页 · 显示 1451–1500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-29.html" rel="prev">上一页</a>

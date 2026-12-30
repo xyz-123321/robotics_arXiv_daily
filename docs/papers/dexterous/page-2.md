@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.26945 2612.12425 2612.00432 2611.27338 2610.40828 2610.20904 2609.36676 2609.10137 2607.11874 2606.16272 2605.05925 2603.13844 2602.05233 2511.13710 2509.14939 2506.08291 2504.04259 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
 
-<p class="page-summary">共 884 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -35,6 +35,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Unconfirmed|[2612.29351](https://arxiv.org/abs/2612.29351)|null|
+|**2026-12-17**|**WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming**|University of Michigan<br>MI <small>[Source](https://arxiv.org/html/2612.29333)</small>|[2612.29333](https://arxiv.org/abs/2612.29333)|null|
+|**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Unconfirmed|[2612.28344](https://arxiv.org/abs/2612.28344)|null|
+|**2026-12-17**|**PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2612.28310)</small>|[2612.28310](https://arxiv.org/abs/2612.28310)|**[link](https://pianodream.github.io)**|
+|**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|The Hong Kong University of Science and Technology (Guangzhou)<br>BrainCo <small>[Source](https://arxiv.org/html/2612.26945)</small>|[2612.26945](https://arxiv.org/abs/2612.26945)|**[link](https://richadoxy.github.io/monocatch/)**|
 |**2026-12-16**|**EffectVLA: Grounding Action Representations through Effect Prediction**|Unconfirmed|[2612.25986](https://arxiv.org/abs/2612.25986)|null|
 |**2026-12-16**|**DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation**|Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.25982)</small>|[2612.25982](https://arxiv.org/abs/2612.25982)|null|
 |**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Peking University<br>ByteDance <small>[Source](https://arxiv.org/html/2612.25745)</small>|[2612.25745](https://arxiv.org/abs/2612.25745)|**[link](https://fffstrong.github.io/Web-VLA/)**|
@@ -80,15 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**Principal Policy Refinement**|Unconfirmed|[2612.14365](https://arxiv.org/abs/2612.14365)|null|
 |**2026-12-09**|**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**|Unconfirmed|[2612.14276](https://arxiv.org/abs/2612.14276)|**[link](https://jingliangli.com/TACT/)**|
 |**2026-12-04**|**Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation**|Eindhoven University of Technology<br>BMW Group <small>[Source](https://arxiv.org/html/2612.13773)</small>|[2612.13773](https://arxiv.org/abs/2612.13773)|null|
-|**2026-12-08**|**WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos**|Unconfirmed|[2612.13359](https://arxiv.org/abs/2612.13359)|null|
-|**2026-12-08**|**ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation**|Unconfirmed|[2612.12760](https://arxiv.org/abs/2612.12760)|null|
-|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12606)</small>|[2612.12606](https://arxiv.org/abs/2612.12606)|null|
-|**2026-12-08**|**HanToken: Compact Visuomotor Policies for Bimanual Dexterous Imitation**|Unconfirmed|[2612.12561](https://arxiv.org/abs/2612.12561)|null|
-|**2026-12-08**|**Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools**|Unconfirmed|[2612.12425](https://arxiv.org/abs/2612.12425)|null|
 
 </div>
 
-<p class="page-summary">共 884 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 2 / 18 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>

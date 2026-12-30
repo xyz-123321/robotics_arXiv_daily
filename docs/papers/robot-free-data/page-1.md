@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.35328 2603.09170 2503.01789" hidden></section>
+<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.35954 2604.10677 2503.01789" hidden></section>
 
-<p class="page-summary">共 110 篇 · 第 1 / 3 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 113 篇 · 第 1 / 3 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -31,6 +31,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-29**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Unconfirmed|[2612.46540](https://arxiv.org/abs/2612.46540)|null|
+|**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Unconfirmed|[2612.45830](https://arxiv.org/abs/2612.45830)|null|
+|**2026-12-28**|**Motion Retargeting for Physical AI: The Data Translation Layer from Biological Motion to Robot Skill**|Unconfirmed|[2612.44714](https://arxiv.org/abs/2612.44714)|null|
 |**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Unconfirmed|[2612.44304](https://arxiv.org/abs/2612.44304)|**[link](https://primotion-ai.github.io/Paidex/)**|
 |**2026-12-28**|**Real-Time Action Chunking for Relative-Action Robot Policies**|Peking University<br>JD <small>[Source](https://arxiv.org/html/2612.44153)</small>|[2612.44153](https://arxiv.org/abs/2612.44153)|null|
 |**2026-12-23**|**PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning**|Westlake University <small>[Source](https://arxiv.org/html/2612.39576)</small>|[2612.39576](https://arxiv.org/abs/2612.39576)|**[link](https://peppasaur.github.io/PrintTac/)**|
@@ -78,13 +81,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-28**|**FMP: Flow-Matching Motion Prior for Humanoid Control**|Unconfirmed|[2611.38630](https://arxiv.org/abs/2611.38630)|null|
 |**2026-11-27**|**MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation**|Central South University <small>[Source](https://arxiv.org/html/2611.37034)</small>|[2611.37034](https://arxiv.org/abs/2611.37034)|null|
 |**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|ShanghaiTech University<br>BIGAI <small>[Source](https://arxiv.org/html/2611.35954)</small>|[2611.35954](https://arxiv.org/abs/2611.35954)|null|
-|**2026-11-26**|**EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.35934)</small>|[2611.35934](https://arxiv.org/abs/2611.35934)|null|
-|**2026-11-26**|**SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices**|Unconfirmed|[2611.35507](https://arxiv.org/abs/2611.35507)|null|
-|**2026-11-25**|**VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction**|Carnegie Mellon University<br>University of Glasgow <small>[Source](https://arxiv.org/html/2611.35328)</small>|[2611.35328](https://arxiv.org/abs/2611.35328)|null|
 
 </div>
 
-<p class="page-summary">共 110 篇 · 第 1 / 3 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 113 篇 · 第 1 / 3 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

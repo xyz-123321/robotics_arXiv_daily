@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.26945 2612.12425 2612.00432 2611.27338 2610.40828 2610.20904 2609.36676 2609.10137 2607.11874 2606.16272 2605.05925 2603.13844 2602.05233 2511.13710 2509.14939 2506.08291 2504.04259 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
 
-<p class="page-summary">共 884 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|Unconfirmed|[2609.13761](http://arxiv.org/abs/2609.13761)|**[link](https://junxiaolin.github.io/poise-website/)**|
+|**2026-09-18**|**STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation**|Unconfirmed|[2609.12549](http://arxiv.org/abs/2609.12549)|null|
+|**2026-09-10**|**Rapid Learning of Dexterous In-Hand Pen Writing through Real-Time Jacobian Estimation**|Unconfirmed|[2609.11775](http://arxiv.org/abs/2609.11775)|**[link](https://srl-ethz.github.io/rapid-dexterous-writing/)**|
+|**2026-09-10**|**SEED-UMI: Sharing the Exoskeleton between human and robot for onE-to-one Dexterous demonstration**|Unconfirmed|[2609.11753](http://arxiv.org/abs/2609.11753)|null|
+|**2026-09-09**|**Assembling Two Parts in One Hand**|Unconfirmed|[2609.10137](http://arxiv.org/abs/2609.10137)|**[link](https://ltbgbird.github.io/in-hand-assembly-page/)**|
 |**2026-09-08**|**DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination**|Unconfirmed|[2609.09119](http://arxiv.org/abs/2609.09119)|null|
 |**2026-09-09**|**Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction**|Unconfirmed|[2609.07747](http://arxiv.org/abs/2609.07747)|**[link](https://dexx-code.github.io/dexx-code/)**|
 |**2026-09-07**|**OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining**|Unconfirmed|[2609.07398](http://arxiv.org/abs/2609.07398)|**[link](https://openwam-official.github.io/)**|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-08**|**Data Pyramid for Embodied Manipulation: A Survey**|Unconfirmed|[2607.24744](http://arxiv.org/abs/2607.24744)|**[link](https://jasper-aaa.github.io/embodied-data-pyramid/)**|
 |**2026-07-25**|**Pose-Aware Modeling to Mitigate Pose-Related Artifacts in Tactile Gloves**|Unconfirmed|[2607.22964](http://arxiv.org/abs/2607.22964)|null|
 |**2026-07-24**|**Robot Learning to Communicate through Projected Visual Abstractions**|Unconfirmed|[2607.22434](http://arxiv.org/abs/2607.22434)|**[link](https://generalroboticslab.com/shadow)**|
-|**2026-07-17**|**Handroid: Bridging Dexterous Hand and Humanoid**|Unconfirmed|[2607.16187](http://arxiv.org/abs/2607.16187)|**[link](https://handroid.org)**|
-|**2026-07-17**|**Towards Artificial Nerves: Biomimetic Optical-Fiber Tactile Sensing for Robots**|Unconfirmed|[2607.15746](http://arxiv.org/abs/2607.15746)|null|
-|**2026-07-16**|**MIDAS Hand: Modular low-Impedance Direct-drive Anthropomorphic Sensing Hand**|Unconfirmed|[2607.14487](http://arxiv.org/abs/2607.14487)|null|
-|**2026-07-24**|**Industrial Dexterity Benchmark: A Hardware-Software Benchmarking Platform for Industrial Dexterous Manipulation**|Unconfirmed|[2607.14021](http://arxiv.org/abs/2607.14021)|null|
-|**2026-07-13**|**A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation**|Unconfirmed|[2607.11874](http://arxiv.org/abs/2607.11874)|**[link](https://yunhaifeng.com/REGRIND)**|
 
 </div>
 
-<p class="page-summary">共 884 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

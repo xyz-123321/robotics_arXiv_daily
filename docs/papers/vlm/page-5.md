@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.35449 2612.28172 2612.19799 2612.12606 2612.06597 2612.01730 2611.38120 2611.31129 2611.26318 2611.22625 2611.16000 2611.09380 2611.04972 2610.40309 2610.34901 2610.29716 2610.22929 2610.13278 2610.08784 2610.01785 2609.35641 2609.29933 2609.24485 2609.19613 2609.15640 2609.08402 2609.03788 2609.00476 2608.27004 2608.23880 2608.19613 2608.15539 2608.10981 2608.06532 2608.03791 2608.00473 2607.26579 2607.21417 2607.17653 2607.12756 2607.08029 2607.04559 2606.31599 2606.27527 2606.23494 2606.19259 2606.16122 2606.11074 2606.06696 2605.13202 2605.07919 2605.04261 2604.28169 2604.24300 2604.19541 2604.16099 2604.13236 2604.10188 2604.07957 2604.04863 2604.02071 2603.29271 2603.25145 2603.22768 2603.19790 2603.17510 2603.14880 2603.11601 2603.08668 2603.06024 2603.01813 2602.22120 2602.19442 2602.15183 2602.11733 2602.07815 2602.04356 2601.23149 2601.20075 2601.15541 2601.10949 2601.07812 2601.03713 2512.24470 2512.21194 2512.17326 2512.14102 2512.10336 2512.06883 2512.03750 2511.23478 2511.20478 2511.16660 2511.14368 2511.10394 2511.03400 2510.26006 2510.21606 2510.18269 2510.13315 2510.09285 2510.04479 2509.26594 2509.22225 2509.18763 2509.14985 2509.11065 2509.06266 2508.21732 2508.17638 2508.12711 2508.08930 2508.05244 2507.15824 2507.10087 2507.06210 2507.01006 2506.21356 2506.17629 2506.14009 2506.09691 2506.06076 2506.02671 2505.22654 2505.19610 2505.15510 2505.12632 2505.07219 2505.02370 2504.18738 2504.13460 2504.09439 2504.03254 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.38041 2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
 
-<p class="page-summary">共 6688 篇 · 第 5 / 134 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6703 篇 · 第 5 / 135 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-6.html">6</a>
 <a href="./page-7.html">7</a>
 <span class="page-gap">…</span>
-<a href="./page-134.html">134</a>
+<a href="./page-135.html">135</a>
 <a href="./page-6.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-09**|**When and What to Query in Robot Task Planning under Partial Observability**|Sogang University<br>Vertical Labs <small>[Source](https://arxiv.org/html/2612.14322)</small>|[2612.14322](https://arxiv.org/abs/2612.14322)|null|
+|**2026-12-09**|**FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models**|Carnegie Mellon University<br>Amazon <small>[Source](https://arxiv.org/html/2612.14271)</small>|[2612.14271](https://arxiv.org/abs/2612.14271)|**[link](https://freeground.github.io)**|
+|**2026-12-09**|**Follow the BEEP: Belief over Entities for Embodied Spatial Perception**|Yale University<br>Google <small>[Source](https://arxiv.org/html/2612.14252)</small>|[2612.14252](https://arxiv.org/abs/2612.14252)|null|
+|**2026-12-09**|**Towards Safe Robotic Perception: A Black-Box Defense Against Typographic and Visual Jailbreak Attacks in LVLMs**|Washington State University <small>[Source](https://arxiv.org/html/2612.14241)</small>|[2612.14241](https://arxiv.org/abs/2612.14241)|null|
+|**2026-12-09**|**Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**|Unconfirmed|[2612.14139](https://arxiv.org/abs/2612.14139)|null|
+|**2026-12-08**|**Agentic Progress Estimation for Robotic Tasks**|KAIST<br>Ajou University <small>[Source](https://arxiv.org/html/2612.13848)</small>|[2612.13848](https://arxiv.org/abs/2612.13848)|null|
+|**2026-12-08**|**Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models**|Unconfirmed|[2612.13645](https://arxiv.org/abs/2612.13645)|**[link](https://github.com/sweta-98/RSAI_VLA_interp)**|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|AI<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.13611)</small>|[2612.13611](https://arxiv.org/abs/2612.13611)|null|
+|**2026-12-08**|**FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.13580)</small>|[2612.13580](https://arxiv.org/abs/2612.13580)|null|
+|**2026-12-08**|**PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding**|Unconfirmed|[2612.13404](https://arxiv.org/abs/2612.13404)|**[link](https://pbench-team.github.io/PrototypeBench/)**|
+|**2026-12-08**|**ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models**|Beihang University<br>Peking University <small>[Source](https://arxiv.org/html/2612.13170)</small>|[2612.13170](https://arxiv.org/abs/2612.13170)|**[link](https://actrefiner.github.io/)**|
+|**2026-12-08**|**Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning**|LAAS-RIS<br>LAAS <small>[Source](https://arxiv.org/abs/2612.13060)</small>|[2612.13060](https://arxiv.org/abs/2612.13060)|null|
+|**2026-12-08**|**Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation**|Fudan University<br>University of Surrey <small>[Source](https://arxiv.org/html/2612.13021)</small>|[2612.13021](https://arxiv.org/abs/2612.13021)|null|
+|**2026-12-08**|**PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12919)</small>|[2612.12919](https://arxiv.org/abs/2612.12919)|null|
+|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.12606)</small>|[2612.12606](https://arxiv.org/abs/2612.12606)|null|
 |**2026-12-08**|**Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools**|Unconfirmed|[2612.12425](https://arxiv.org/abs/2612.12425)|null|
 |**2026-12-08**|**SuperDynamics: Learning Implicit Policies as Continuous-Time Action Functions**|Unconfirmed|[2612.12251](https://arxiv.org/abs/2612.12251)|null|
 |**2026-12-07**|**SPECTRE: Skeleton Priority Estimation Conditioned on TAMP Refinement Evidence**|Princeton University <small>[Source](https://arxiv.org/html/2612.12126)</small>|[2612.12126](https://arxiv.org/abs/2612.12126)|**[link](https://spectre-tamp.github.io/)**|
@@ -73,25 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-05**|**Mixed-Initiative Hierarchical Robot Control with Procedural Memory**|University of Michigan<br>Toyota <small>[Source](https://arxiv.org/html/2612.08595)</small>|[2612.08595](https://arxiv.org/abs/2612.08595)|null|
 |**2026-12-05**|**RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models**|Beihang University<br>SenseTime <small>[Source](https://arxiv.org/html/2612.08560)</small>|[2612.08560](https://arxiv.org/abs/2612.08560)|null|
 |**2026-12-05**|**World-P $^3$ : Plan, Place, and Prompt for Entity-Consistent World Video Generation**|IAIC<br>Shandong University <small>[Source](https://arxiv.org/html/2612.08479)</small>|[2612.08479](https://arxiv.org/abs/2612.08479)|null|
-|**2026-12-04**|**Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks**|Unconfirmed|[2612.08233](https://arxiv.org/abs/2612.08233)|null|
-|**2026-12-04**|**EgoHome: Benchmarking Fine-Grained Egocentric Annotations across Temporal Granularities**|Unconfirmed|[2612.08218](https://arxiv.org/abs/2612.08218)|**[link](https://github.com/perceptron-ai-inc/egohome_public_release)**|
-|**2026-12-04**|**Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning**|Unconfirmed|[2612.07823](https://arxiv.org/abs/2612.07823)|null|
-|**2026-12-04**|**STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning**|Unconfirmed|[2612.07222](https://arxiv.org/abs/2612.07222)|null|
-|**2026-12-04**|**BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies**|Unconfirmed|[2612.07080](https://arxiv.org/abs/2612.07080)|null|
-|**2026-12-04**|**Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety**|Unconfirmed|[2612.06981](https://arxiv.org/abs/2612.06981)|null|
-|**2026-12-04**|**AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments**|Unconfirmed|[2612.06980](https://arxiv.org/abs/2612.06980)|null|
-|**2026-12-04**|**Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work**|AGIBOT Innovation (Shanghai) Technology Co<br>Peking University <small>[Source](https://arxiv.org/html/2612.06958)</small>|[2612.06958](https://arxiv.org/abs/2612.06958)|null|
-|**2026-12-04**|**TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection**|Unconfirmed|[2612.06941](https://arxiv.org/abs/2612.06941)|null|
-|**2026-12-04**|**SpecMotion: Toward Open-Ended Robot Motion Control**|Unconfirmed|[2612.06860](https://arxiv.org/abs/2612.06860)|null|
-|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Ocean University of China<br>University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.06836)</small>|[2612.06836](https://arxiv.org/abs/2612.06836)|null|
-|**2026-12-04**|**GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models**|Xiamen University <small>[Source](https://arxiv.org/html/2612.06802)</small>|[2612.06802](https://arxiv.org/abs/2612.06802)|null|
-|**2026-12-04**|**DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation**|The Hong Kong University of Science and Technology<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2612.06747)</small>|[2612.06747](https://arxiv.org/abs/2612.06747)|null|
-|**2026-12-03**|**FAR-1: a robotics-native omni-model**|Unconfirmed|[2612.06623](https://arxiv.org/abs/2612.06623)|null|
-|**2026-12-03**|**Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution**|Unconfirmed|[2612.06597](https://arxiv.org/abs/2612.06597)|null|
 
 </div>
 
-<p class="page-summary">共 6688 篇 · 第 5 / 134 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6703 篇 · 第 5 / 135 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-6.html">6</a>
 <a href="./page-7.html">7</a>
 <span class="page-gap">…</span>
-<a href="./page-134.html">134</a>
+<a href="./page-135.html">135</a>
 <a href="./page-6.html" rel="next">下一页</a>
 </nav>
 

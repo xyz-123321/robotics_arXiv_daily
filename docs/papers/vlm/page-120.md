@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.35449 2612.28172 2612.19799 2612.12606 2612.06597 2612.01730 2611.38120 2611.31129 2611.26318 2611.22625 2611.16000 2611.09380 2611.04972 2610.40309 2610.34901 2610.29716 2610.22929 2610.13278 2610.08784 2610.01785 2609.35641 2609.29933 2609.24485 2609.19613 2609.15640 2609.08402 2609.03788 2609.00476 2608.27004 2608.23880 2608.19613 2608.15539 2608.10981 2608.06532 2608.03791 2608.00473 2607.26579 2607.21417 2607.17653 2607.12756 2607.08029 2607.04559 2606.31599 2606.27527 2606.23494 2606.19259 2606.16122 2606.11074 2606.06696 2605.13202 2605.07919 2605.04261 2604.28169 2604.24300 2604.19541 2604.16099 2604.13236 2604.10188 2604.07957 2604.04863 2604.02071 2603.29271 2603.25145 2603.22768 2603.19790 2603.17510 2603.14880 2603.11601 2603.08668 2603.06024 2603.01813 2602.22120 2602.19442 2602.15183 2602.11733 2602.07815 2602.04356 2601.23149 2601.20075 2601.15541 2601.10949 2601.07812 2601.03713 2512.24470 2512.21194 2512.17326 2512.14102 2512.10336 2512.06883 2512.03750 2511.23478 2511.20478 2511.16660 2511.14368 2511.10394 2511.03400 2510.26006 2510.21606 2510.18269 2510.13315 2510.09285 2510.04479 2509.26594 2509.22225 2509.18763 2509.14985 2509.11065 2509.06266 2508.21732 2508.17638 2508.12711 2508.08930 2508.05244 2507.15824 2507.10087 2507.06210 2507.01006 2506.21356 2506.17629 2506.14009 2506.09691 2506.06076 2506.02671 2505.22654 2505.19610 2505.15510 2505.12632 2505.07219 2505.02370 2504.18738 2504.13460 2504.09439 2504.03254 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.38041 2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
 
-<p class="page-summary">共 6688 篇 · 第 120 / 134 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6703 篇 · 第 120 / 135 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-121.html">121</a>
 <a href="./page-122.html">122</a>
 <span class="page-gap">…</span>
-<a href="./page-134.html">134</a>
+<a href="./page-135.html">135</a>
 <a href="./page-121.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-23**|**HAWAII: Hierarchical Visual Knowledge Transfer for Efficient Vision-Language Models**|Unconfirmed|[2506.19072](http://arxiv.org/abs/2506.19072)|**[link](https://github.com/yimuwangcs/wise-hawaii)**|
+|**2025-06-23**|**GLIMPSE: Gradient-Layer Importance Mapping for Prompted Visual Saliency Explanation for Generative LVLMs**|Unconfirmed|[2506.18985](http://arxiv.org/abs/2506.18985)|**[link](https://github.com/guanxi-shen/GLIMPSE)**|
+|**2025-06-23**|**VQ-Insight: Teaching VLMs for AI-Generated Video Quality Understanding via Progressive Visual Reinforcement Learning**|Unconfirmed|[2506.18564](http://arxiv.org/abs/2506.18564)|null|
+|**2025-06-23**|**Generalizing Vision-Language Models to Novel Domains: A Comprehensive Survey**|Unconfirmed|[2506.18504](http://arxiv.org/abs/2506.18504)|null|
+|**2025-06-23**|**InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models**|Unconfirmed|[2506.18385](http://arxiv.org/abs/2506.18385)|null|
+|**2025-06-23**|**Taming Vision-Language Models for Medical Image Analysis: A Comprehensive Review**|Unconfirmed|[2506.18378](http://arxiv.org/abs/2506.18378)|**[link](https://github.com/haonenglin/Awesome-VLM-for-MIA)**|
+|**2025-06-23**|**Escaping the SpuriVerse: Can Large Vision-Language Models Generalize Beyond Seen Spurious Correlations?**|Unconfirmed|[2506.18322](http://arxiv.org/abs/2506.18322)|null|
+|**2025-06-24**|**Referring Expression Instance Retrieval and A Strong End-to-End Baseline**|Unconfirmed|[2506.18246](http://arxiv.org/abs/2506.18246)|null|
+|**2025-06-22**|**See-in-Pairs: Reference Image-Guided Comparative Vision-Language Models for Medical Diagnosis**|Unconfirmed|[2506.18140](http://arxiv.org/abs/2506.18140)|null|
+|**2025-06-22**|**CLGRPO: Reasoning Ability Enhancement for Small VLMs**|Unconfirmed|[2506.18048](http://arxiv.org/abs/2506.18048)|null|
+|**2025-06-22**|**Adapting Vision-Language Models for Evaluating World Models**|Unconfirmed|[2506.17967](http://arxiv.org/abs/2506.17967)|null|
+|**2025-06-21**|**RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models**|Unconfirmed|[2506.17811](http://arxiv.org/abs/2506.17811)|null|
+|**2025-06-21**|**MDSAM:Memory-Driven Sparse Attention Matrix for LVLMs Hallucination Mitigation**|Unconfirmed|[2506.17664](http://arxiv.org/abs/2506.17664)|null|
+|**2025-06-21**|**Histopathology Image Report Generation by Vision Language Model with Multimodal In-Context Learning**|Unconfirmed|[2506.17645](http://arxiv.org/abs/2506.17645)|null|
+|**2025-06-21**|**CLiViS: Unleashing Cognitive Map through Linguistic-Visual Synergy for Embodied Visual Reasoning**|Unconfirmed|[2506.17629](http://arxiv.org/abs/2506.17629)|**[link](https://github.com/Teacher-Tom/CLiViS)**|
 |**2025-06-21**|**HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models**|Unconfirmed|[2506.17587](http://arxiv.org/abs/2506.17587)|null|
 |**2025-06-20**|**Trustworthy Few-Shot Transfer of Medical VLMs through Split Conformal Prediction**|Unconfirmed|[2506.17503](http://arxiv.org/abs/2506.17503)|**[link](https://github.com/jusiro/SCA-T)**|
 |**2025-06-20**|**Few-Shot, Now for Real: Medical VLMs Adaptation without Balanced Sets or Validation**|Unconfirmed|[2506.17500](http://arxiv.org/abs/2506.17500)|**[link](https://github.com/jusiro/SS-Text)**|
@@ -73,25 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-06-18**|**MEGC2025: Micro-Expression Grand Challenge on Spot Then Recognize and Visual Question Answering**|Unconfirmed|[2506.15298](http://arxiv.org/abs/2506.15298)|null|
 |**2025-06-18**|**ReSeDis: A Dataset for Referring-based Object Search across Large-Scale Image Collections**|Unconfirmed|[2506.15180](http://arxiv.org/abs/2506.15180)|null|
 |**2025-06-18**|**DyNaVLM: Zero-Shot Vision-Language Navigation System with Dynamic Viewpoints and Self-Refining Graph Memory**|Unconfirmed|[2506.15096](http://arxiv.org/abs/2506.15096)|null|
-|**2025-06-18**|**An Empirical Study of Bugs in Data Visualization Libraries**|Unconfirmed|[2506.15084](http://arxiv.org/abs/2506.15084)|**[link](https://github.com/williamlus/dataviz-lib-bugs)**|
-|**2025-06-17**|**PeRL: Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning**|Unconfirmed|[2506.14907](http://arxiv.org/abs/2506.14907)|**[link](https://github.com/alchemistyzz/perl)**|
-|**2025-06-17**|**RobotSmith: Generative Robotic Tool Design for Acquisition of Complex Manipulation Skills**|Unconfirmed|[2506.14763](http://arxiv.org/abs/2506.14763)|null|
-|**2025-06-17**|**Casper: Inferring Diverse Intents for Assistive Teleoperation with Vision Language Models**|Unconfirmed|[2506.14727](http://arxiv.org/abs/2506.14727)|null|
-|**2025-06-17**|**AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions**|Unconfirmed|[2506.14697](http://arxiv.org/abs/2506.14697)|null|
-|**2025-06-17**|**Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models**|Unconfirmed|[2506.14674](http://arxiv.org/abs/2506.14674)|**[link](https://github.com/lingli1996/GLOBE)**|
-|**2025-06-17**|**StreetLens: Enabling Human-Centered AI Agents for Neighborhood Assessment from Street View Imagery**|Unconfirmed|[2506.14670](http://arxiv.org/abs/2506.14670)|null|
-|**2025-06-17**|**SIRI-Bench: Challenging VLMs' Spatial Intelligence through Complex Reasoning Tasks**|Unconfirmed|[2506.14512](http://arxiv.org/abs/2506.14512)|null|
-|**2025-06-17**|**Can Pretrained Vision-Language Embeddings Alone Guide Robot Navigation?**|Unconfirmed|[2506.14507](http://arxiv.org/abs/2506.14507)|**[link](https://github.com/oadamharoon/text2nav)**|
-|**2025-06-17**|**Adapting Lightweight Vision Language Models for Radiological Visual Question Answering**|Unconfirmed|[2506.14451](http://arxiv.org/abs/2506.14451)|null|
-|**2025-06-17**|**Causally Steered Diffusion for Automated Video Counterfactual Generation**|Unconfirmed|[2506.14404](http://arxiv.org/abs/2506.14404)|null|
-|**2025-06-17**|**Narrate2Nav: Real-Time Visual Navigation with Implicit Language Reasoning in Human-Centric Environments**|Unconfirmed|[2506.14233](http://arxiv.org/abs/2506.14233)|null|
-|**2025-06-17**|**Interpreting Biomedical VLMs on High-Imbalance Out-of-Distributions: An Insight into BiomedCLIP on Radiology**|Unconfirmed|[2506.14136](http://arxiv.org/abs/2506.14136)|**[link](https://github.com/Nafiz95/BioVLM_Eval_CXR)**|
-|**2025-06-16**|**Disentangling 3D from Large Vision-Language Models for Controlled Portrait Generation**|Unconfirmed|[2506.14015](http://arxiv.org/abs/2506.14015)|null|
-|**2025-06-16**|**GRaD-Nav++: Vision-Language Model Enabled Visual Drone Navigation with Gaussian Radiance Fields and Differentiable Dynamics**|Unconfirmed|[2506.14009](http://arxiv.org/abs/2506.14009)|null|
 
 </div>
 
-<p class="page-summary">共 6688 篇 · 第 120 / 134 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6703 篇 · 第 120 / 135 页 · 显示 5951–6000 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-119.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-121.html">121</a>
 <a href="./page-122.html">122</a>
 <span class="page-gap">…</span>
-<a href="./page-134.html">134</a>
+<a href="./page-135.html">135</a>
 <a href="./page-121.html" rel="next">下一页</a>
 </nav>
 

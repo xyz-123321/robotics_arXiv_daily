@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.35238 2612.25410 2612.15247 2612.08389 2612.00389 2611.33828 2611.19153 2610.40754 2610.10748 2609.24552 2608.16195 2606.28476 2606.05254 2604.07993 2603.06775 2602.00401 2512.04537 2510.18002 2509.16032 2508.00355 2506.01756 2504.09532 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.37604 2612.29055 2612.17873 2612.10029 2612.01678 2611.36413 2611.23916 2611.06523 2610.16604 2609.29176 2608.28693 2607.11603 2606.09286 2604.19102 2603.12263 2602.05596 2512.12208 2511.03571 2509.23852 2508.09960 2506.10170 2505.03729 1607.08525 1411.3525" hidden></section>
 
-<p class="page-summary">共 1141 篇 · 第 18 / 23 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1153 篇 · 第 18 / 24 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -30,7 +30,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-23.html">23</a>
+<a href="./page-24.html">24</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 
@@ -38,6 +38,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-15**|**WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control**|Unconfirmed|[2512.11047](http://arxiv.org/abs/2512.11047)|null|
+|**2026-01-01**|**Symphony: A Heuristic Normalized Calibrated Advantage Actor and Critic Algorithm in application for Humanoid Robots**|Unconfirmed|[2512.10477](http://arxiv.org/abs/2512.10477)|**[link](https://github.com/SuspensionRailway/symphony)**|
+|**2025-12-10**|**A Hierarchical, Model-Based System for High-Performance Humanoid Soccer**|Unconfirmed|[2512.09431](http://arxiv.org/abs/2512.09431)|null|
+|**2025-11-28**|**Learning When to Ask: Simulation-Trained Humanoids for Mental-Health Diagnosis**|Unconfirmed|[2512.08952](http://arxiv.org/abs/2512.08952)|null|
+|**2025-12-10**|**SensHRPS: Sensing Comfortable Human-Robot Proxemics and Personal Space With Eye-Tracking**|Unconfirmed|[2512.08518](http://arxiv.org/abs/2512.08518)|null|
+|**2025-12-08**|**Efficient and Compliant Control Framework for Versatile Human-Humanoid Collaborative Transportation**|Unconfirmed|[2512.07819](http://arxiv.org/abs/2512.07819)|null|
+|**2025-12-08**|**Gait-Adaptive Perceptive Humanoid Locomotion with Real-Time Under-Base Terrain Reconstruction**|Unconfirmed|[2512.07464](http://arxiv.org/abs/2512.07464)|null|
+|**2025-12-07**|**CERNet: Class-Embedding Predictive-Coding RNN for Unified Robot Motion, Recognition, and Confidence Estimation**|Unconfirmed|[2512.07041](http://arxiv.org/abs/2512.07041)|null|
+|**2025-12-10**|**Learning Agile Striker Skills for Humanoid Soccer Robots from Noisy Sensory Input**|Unconfirmed|[2512.06571](http://arxiv.org/abs/2512.06571)|null|
+|**2025-12-11**|**From Generated Human Videos to Physically Plausible Robot Trajectories**|Unconfirmed|[2512.05094](http://arxiv.org/abs/2512.05094)|**[link](https://genmimic.github.io)**|
+|**2025-12-04**|**Preliminary Analysis and Simulation of a Compact Variable Stiffness Wrist**|Unconfirmed|[2512.04973](http://arxiv.org/abs/2512.04973)|**[link](https://doi.org/10.1007/978-3-031-64057-5_9)**|
+|**2025-12-04**|**X-Humanoid: Robotize Human Videos to Generate Humanoid Videos at Scale**|Unconfirmed|[2512.04537](http://arxiv.org/abs/2512.04537)|null|
 |**2025-12-02**|**RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning**|Unconfirmed|[2512.02729](http://arxiv.org/abs/2512.02729)|null|
 |**2025-12-01**|**Learning Sim-to-Real Humanoid Locomotion in 15 Minutes**|Unconfirmed|[2512.01996](http://arxiv.org/abs/2512.01996)|**[link](https://younggyo.me/fastsac-humanoid)**|
 |**2025-12-01**|**Modality-Augmented Fine-Tuning of Foundation Robot Policies for Cross-Embodiment Manipulation on GR1 and G1**|Unconfirmed|[2512.01358](http://arxiv.org/abs/2512.01358)|null|
@@ -76,22 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-11-06**|**BFM-Zero: A Promptable Behavioral Foundation Model for Humanoid Control Using Unsupervised Reinforcement Learning**|Unconfirmed|[2511.04131](http://arxiv.org/abs/2511.04131)|null|
 |**2025-11-06**|**Learning Vision-Driven Reactive Soccer Skills for Humanoid Robots**|Unconfirmed|[2511.03996](http://arxiv.org/abs/2511.03996)|**[link](https://humanoid-kick.github.io)**|
 |**2025-11-05**|**OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera**|Unconfirmed|[2511.03571](http://arxiv.org/abs/2511.03571)|**[link](https://github.com/MasterHow/OneOcc)**|
-|**2025-11-04**|**TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System**|Unconfirmed|[2511.02832](http://arxiv.org/abs/2511.02832)|**[link](https://yanjieze.com/TWIST2)**|
-|**2025-11-02**|**Heuristic Step Planning for Learning Dynamic Bipedal Locomotion: A Comparative Study of Model-Based and Model-Free Approaches**|Unconfirmed|[2511.00840](http://arxiv.org/abs/2511.00840)|null|
-|**2025-10-31**|**EgoMI: Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations**|Unconfirmed|[2511.00153](http://arxiv.org/abs/2511.00153)|null|
-|**2025-10-31**|**Towards a Multi-Embodied Grasping Agent**|Unconfirmed|[2510.27420](http://arxiv.org/abs/2510.27420)|null|
-|**2025-10-30**|**Cooperative Task Spaces for Multi-Arm Manipulation Control based on Similarity Transformations**|Unconfirmed|[2510.26362](http://arxiv.org/abs/2510.26362)|null|
-|**2025-11-05**|**Thor: Towards Human-Level Whole-Body Reactions for Intense Contact-Rich Environments**|Unconfirmed|[2510.26280](http://arxiv.org/abs/2510.26280)|null|
-|**2025-11-01**|**Beyond the Uncanny Valley: A Mixed-Method Investigation of Anthropomorphism in Protective Responses to Robot Abuse**|Unconfirmed|[2510.26082](http://arxiv.org/abs/2510.26082)|null|
-|**2025-10-28**|**A Humanoid Visual-Tactile-Action Dataset for Contact-Rich Manipulation**|Unconfirmed|[2510.25725](http://arxiv.org/abs/2510.25725)|null|
-|**2025-10-27**|**Awakening Facial Emotional Expressions in Human-Robot**|Unconfirmed|[2510.23059](http://arxiv.org/abs/2510.23059)|null|
-|**2025-11-05**|**Toward Humanoid Brain-Body Co-design: Joint Optimization of Control and Morphology for Fall Recovery**|Unconfirmed|[2510.22336](http://arxiv.org/abs/2510.22336)|null|
-|**2025-10-21**|**SLICE: SLO-Driven Scheduling for LLM Inference on Edge Computing Devices**|Unconfirmed|[2510.18544](http://arxiv.org/abs/2510.18544)|null|
-|**2025-10-20**|**Humanoid Goalkeeper: Learning from Position Conditioned Task-Motion Constraints**|Unconfirmed|[2510.18002](http://arxiv.org/abs/2510.18002)|null|
 
 </div>
 
-<p class="page-summary">共 1141 篇 · 第 18 / 23 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1153 篇 · 第 18 / 24 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -103,7 +103,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-19.html">19</a>
 <a href="./page-20.html">20</a>
 <span class="page-gap">…</span>
-<a href="./page-23.html">23</a>
+<a href="./page-24.html">24</a>
 <a href="./page-19.html" rel="next">下一页</a>
 </nav>
 

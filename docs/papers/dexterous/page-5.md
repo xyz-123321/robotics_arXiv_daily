@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.26945 2612.12425 2612.00432 2611.27338 2610.40828 2610.20904 2609.36676 2609.10137 2607.11874 2606.16272 2605.05925 2603.13844 2602.05233 2511.13710 2509.14939 2506.08291 2504.04259 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
 
-<p class="page-summary">共 884 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -38,6 +38,11 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning**|Tsinghua University <small>[Source](https://arxiv.org/html/2611.29610)</small>|[2611.29610](https://arxiv.org/abs/2611.29610)|null|
+|**2026-11-22**|**FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2611.29195)</small>|[2611.29195](https://arxiv.org/abs/2611.29195)|null|
+|**2026-11-20**|**Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design**|Unconfirmed|[2611.27967](https://arxiv.org/abs/2611.27967)|null|
+|**2026-11-20**|**ROSWORLD: When Digital Task Competence Meets Physical Execution**|Unconfirmed|[2611.27467](https://arxiv.org/abs/2611.27467)|null|
+|**2026-11-20**|**Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers**|National University of Singapore <small>[Source](https://arxiv.org/html/2611.27338)</small>|[2611.27338](https://arxiv.org/abs/2611.27338)|**[link](https://latent-jacobian-steer.github.io/)**|
 |**2026-11-20**|**RoboColiseum: Co-evolution of Simulation, Evaluation, and Models**|Unconfirmed|[2611.27042](https://arxiv.org/abs/2611.27042)|null|
 |**2026-11-19**|**Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies**|NVIDIA<br>Université de Montréal <small>[Source](https://arxiv.org/html/2611.26855)</small>|[2611.26855](https://arxiv.org/abs/2611.26855)|**[link](https://comp-uq.github.io/comp-uq/)**|
 |**2026-11-19**|**PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity**|AI<br>University of Arkansas <small>[Source](https://arxiv.org/html/2611.26565)</small>|[2611.26565](https://arxiv.org/abs/2611.26565)|null|
@@ -83,15 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-04**|**Learning Object-Centric Motion Priors from Human for Robotic Dexterous Manipulation**|Unconfirmed|[2611.05979](http://arxiv.org/abs/2611.05979)|**[link](https://ojs.aaai.org/index.php/AAAI/article/view/38892)**|
 |**2026-11-03**|**GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting**|Unconfirmed|[2611.05754](http://arxiv.org/abs/2611.05754)|**[link](https://computationalrobotics.seas.harvard.edu/GRASP/)**|
 |**2026-11-06**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|PKU<br>BIGAI <small>[Source](https://arxiv.org/html/2611.05119)</small>|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
-|**2026-11-03**|**DexArena: A Unified Benchmark for Long-Horizon Dexterous Manipulation**|Shanghai Jiao Tong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2611.02629)</small>|[2611.02629](http://arxiv.org/abs/2611.02629)|**[link](https://sipair-elastic.github.io/DexArena-website/)**|
-|**2026-11-01**|**$TF^2$ -Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering**|Zhejiang University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2611.01483)</small>|[2611.01483](http://arxiv.org/abs/2611.01483)|**[link](https://yiming-cc.github.io/tf2-steering/)**|
-|**2026-10-30**|**HandMimicX: Learning Human-Like Dexterous Manipulation via an Object-Centric Policy from Egocentric Videos**|Tsinghua University<br>TsingTec <small>[Source](https://arxiv.org/html/2610.41336)</small>|[2610.41336](http://arxiv.org/abs/2610.41336)|null|
-|**2026-10-29**|**Contact Imitation Interface: Transferring Dexterous Skills by Showing How Contact Unfolds**|National University of Singapore<br>RoboScience <small>[Source](https://arxiv.org/html/2610.41028)</small>|[2610.41028](http://arxiv.org/abs/2610.41028)|**[link](https://nus-lins-lab.github.io/CIMIWeb/)**|
-|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|EdgeAI Robotics <small>[Source](https://arxiv.org/html/2610.40828)</small>|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
 
 </div>
 
-<p class="page-summary">共 884 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 889 篇 · 第 5 / 18 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

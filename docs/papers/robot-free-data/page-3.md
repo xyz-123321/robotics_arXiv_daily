@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.35328 2603.09170 2503.01789" hidden></section>
+<section class="reading-box" data-topic="robot-free-data" aria-label="Robot-Free Data for Robot Learning 阅读记录" data-page-ends="2611.35954 2604.10677 2503.01789" hidden></section>
 
-<p class="page-summary">共 110 篇 · 第 3 / 3 页 · 显示 101–110 篇 · 每页 50 篇</p>
+<p class="page-summary">共 113 篇 · 第 3 / 3 页 · 显示 101–113 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -31,6 +31,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-04-08**|**EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World**|Unconfirmed|[2604.07607](http://arxiv.org/abs/2604.07607)|null|
+|**2026-03-13**|**Learning Athletic Humanoid Tennis Skills from Imperfect Human Motion Data**|Unconfirmed|[2603.12686](http://arxiv.org/abs/2603.12686)|null|
+|**2026-03-10**|**ZeroWBC: Learning Natural Visuomotor Humanoid Control Directly from Human Egocentric Video**|Unconfirmed|[2603.09170](http://arxiv.org/abs/2603.09170)|null|
 |**2026-02-11**|**Human Preference Modeling Using Visual Motion Prediction Improves Robot Skill Learning from Egocentric Human Video**|Unconfirmed|[2602.11393](http://arxiv.org/abs/2602.11393)|null|
 |**2026-02-11**|**RoboSubtaskNet: Temporal Sub-task Segmentation for Human-to-Robot Skill Transfer in Real-World Environments**|Unconfirmed|[2602.10015](http://arxiv.org/abs/2602.10015)|null|
 |**2025-12-09**|**OSMO: Open-Source Tactile Glove for Human-to-Robot Skill Transfer**|Unconfirmed|[2512.08920](https://arxiv.org/abs/2512.08920)|**[link](https://jessicayin.github.io/osmo_tactile_glove/)**|
@@ -44,7 +47,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 </div>
 
-<p class="page-summary">共 110 篇 · 第 3 / 3 页 · 显示 101–110 篇 · 每页 50 篇</p>
+<p class="page-summary">共 113 篇 · 第 3 / 3 页 · 显示 101–113 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

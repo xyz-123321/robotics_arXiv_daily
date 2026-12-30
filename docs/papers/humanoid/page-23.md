@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-29 14:59（北京时间）。
+最近成功抓取：2026-12-30 14:11（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.35238 2612.25410 2612.15247 2612.08389 2612.00389 2611.33828 2611.19153 2610.40754 2610.10748 2609.24552 2608.16195 2606.28476 2606.05254 2604.07993 2603.06775 2602.00401 2512.04537 2510.18002 2509.16032 2508.00355 2506.01756 2504.09532 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.37604 2612.29055 2612.17873 2612.10029 2612.01678 2611.36413 2611.23916 2611.06523 2610.16604 2609.29176 2608.28693 2607.11603 2606.09286 2604.19102 2603.12263 2602.05596 2512.12208 2511.03571 2509.23852 2508.09960 2506.10170 2505.03729 1607.08525 1411.3525" hidden></section>
 
-<p class="page-summary">共 1141 篇 · 第 23 / 23 页 · 显示 1101–1141 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1153 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -27,12 +27,26 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span aria-current="page">23</span>
+<a href="./page-24.html">24</a>
+<a href="./page-24.html" rel="next">下一页</a>
 </nav>
 
 <div class="paper-table" data-topic="humanoid" role="region" aria-label="论文列表" tabindex="0" markdown="1">
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-05**|**TWIST: Teleoperated Whole-Body Imitation System**|Unconfirmed|[2505.02833](http://arxiv.org/abs/2505.02833)|**[link](https://humanoid-teleop.github.io)**|
+|**2025-04-30**|**LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning**|Unconfirmed|[2504.21738](http://arxiv.org/abs/2504.21738)|null|
+|**2025-04-29**|**SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings**|Unconfirmed|[2504.20808](http://arxiv.org/abs/2504.20808)|null|
+|**2025-04-27**|**Personalized Artificial General Intelligence (AGI) via Neuroscience-Inspired Continuous Learning Systems**|Unconfirmed|[2504.20109](http://arxiv.org/abs/2504.20109)|null|
+|**2025-04-24**|**Demonstrating Berkeley Humanoid Lite: An Open-source, Accessible, and Customizable 3D-printed Humanoid Robot**|Unconfirmed|[2504.17249](http://arxiv.org/abs/2504.17249)|null|
+|**2025-04-20**|**ExFace: Expressive Facial Control for Humanoid Robots with Diffusion Transformers and Bootstrap Training**|Unconfirmed|[2504.14477](http://arxiv.org/abs/2504.14477)|null|
+|**2025-04-19**|**Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning**|Unconfirmed|[2504.14305](http://arxiv.org/abs/2504.14305)|**[link](https://github.com/TeleHuman/ALMI-Open)**|
+|**2025-04-18**|**Robust Humanoid Walking on Compliant and Uneven Terrain with Deep Reinforcement Learning**|Unconfirmed|[2504.13619](http://arxiv.org/abs/2504.13619)|**[link](https://github.com/rohanpsingh/learninghumanoidwalking)**|
+|**2025-04-16**|**EmoACT: a Framework to Embed Emotions into Artificial Agents Based on Affect Control Theory**|Unconfirmed|[2504.12125](http://arxiv.org/abs/2504.12125)|null|
+|**2025-04-14**|**Teacher Motion Priors: Enhancing Robot Locomotion over Challenging Terrain**|Unconfirmed|[2504.10390](http://arxiv.org/abs/2504.10390)|null|
+|**2025-04-14**|**PreCi: Pretraining and Continual Improvement of Humanoid Locomotion via Model-Assumption-Based Regularization**|Unconfirmed|[2504.09833](http://arxiv.org/abs/2504.09833)|null|
+|**2025-04-13**|**Embodied Chain of Action Reasoning with Multi-Modal Foundation Model for Humanoid Loco-manipulation**|Unconfirmed|[2504.09532](http://arxiv.org/abs/2504.09532)|**[link](https://humanoid-coa.github.io/)**|
 |**2025-04-11**|**Spectral Normalization for Lipschitz-Constrained Policies on Learning Humanoid Locomotion**|Unconfirmed|[2504.08246](http://arxiv.org/abs/2504.08246)|null|
 |**2025-04-07**|**MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond**|Unconfirmed|[2504.05046](http://arxiv.org/abs/2504.05046)|null|
 |**2025-04-07**|**A High-Force Gripper with Embedded Multimodal Sensing for Powerful and Perception Driven Grasping**|Unconfirmed|[2504.04970](http://arxiv.org/abs/2504.04970)|null|
@@ -71,13 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2018-10-01**|**A ROS-based Software Framework for the NimbRo-OP Humanoid Open Platform**|Unconfirmed|[1809.11051](http://arxiv.org/abs/1809.11051)|null|
 |**2017-01-11**|**Automatic Gain Tuning of a Momentum Based Balancing Controller for Humanoid Robots**|Unconfirmed|[1610.02849](http://arxiv.org/abs/1610.02849)|null|
 |**2017-07-18**|**Walking of the iCub humanoid robot in different scenarios: implementation and performance analysis**|Unconfirmed|[1607.08525](http://arxiv.org/abs/1607.08525)|null|
-|**2017-01-16**|**Walking on Partial Footholds Including Line Contacts with the Humanoid Robot Atlas**|Unconfirmed|[1607.08089](http://arxiv.org/abs/1607.08089)|null|
-|**2016-07-19**|**Design and implementation of computational platform for social-humanoid robot Lumen as an exhibition guide in Electrical Engineering Days 2015**|Unconfirmed|[1607.04763](http://arxiv.org/abs/1607.04763)|null|
-|**2016-11-18**|**Gaze Stabilization for Humanoid Robots: a Comprehensive Framework**|Unconfirmed|[1411.3525](http://arxiv.org/abs/1411.3525)|null|
 
 </div>
 
-<p class="page-summary">共 1141 篇 · 第 23 / 23 页 · 显示 1101–1141 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1153 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -86,5 +97,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-21.html">21</a>
 <a href="./page-22.html">22</a>
 <span aria-current="page">23</span>
+<a href="./page-24.html">24</a>
+<a href="./page-24.html" rel="next">下一页</a>
 </nav>
 
