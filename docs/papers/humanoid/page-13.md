@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.37604 2612.29055 2612.17873 2612.10029 2612.01678 2611.36413 2611.23916 2611.06523 2610.16604 2609.29176 2608.28693 2607.11603 2606.09286 2604.19102 2603.12263 2602.05596 2512.12208 2511.03571 2509.23852 2508.09960 2506.10170 2505.03729 1607.08525 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.39744 2612.30343 2612.19342 2612.11498 2612.03087 2611.38331 2611.26293 2611.08857 2610.24559 2609.36558 2609.05361 2607.15163 2606.15915 2604.27583 2603.15612 2602.10069 2512.21573 2511.09141 2510.01843 2508.12252 2506.15146 2505.07634 2210.10151 1411.3525" hidden></section>
 
-<p class="page-summary">共 1153 篇 · 第 13 / 24 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 13 / 24 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>
@@ -38,6 +38,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-07-16**|**An LLM-Based Automatic Sportscast Solution for Robot Soccer Matches**|Unconfirmed|[2607.14809](http://arxiv.org/abs/2607.14809)|null|
+|**2026-07-15**|**Semantic Audio-driven Understanding for Dynamic Humanoid Whole Body Control**|Unconfirmed|[2607.14182](http://arxiv.org/abs/2607.14182)|null|
+|**2026-07-15**|**EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal**|Unconfirmed|[2607.13472](http://arxiv.org/abs/2607.13472)|**[link](https://egohtr.github.io)**|
+|**2026-07-07**|**A Bayesian framework for the uncanny valley in humanoid robot design**|Unconfirmed|[2607.13060](http://arxiv.org/abs/2607.13060)|null|
+|**2026-07-14**|**Vision-Based Dribbling for Humanoid Soccer via Privileged Representation Learning**|Unconfirmed|[2607.12702](http://arxiv.org/abs/2607.12702)|null|
+|**2026-07-13**|**Requirement-Driven Design of Whole-Body Social Tactile Sensing via Virtual Human-Robot Interaction**|Unconfirmed|[2607.11690](http://arxiv.org/abs/2607.11690)|null|
+|**2026-07-14**|**DA-Nav: Direction-Aware City-Scale Vision-Language Navigation**|Unconfirmed|[2607.11638](http://arxiv.org/abs/2607.11638)|null|
+|**2026-07-13**|**Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues**|Unconfirmed|[2607.11633](http://arxiv.org/abs/2607.11633)|null|
+|**2026-07-13**|**WarpMPC: Large-Batch MPC on GPU via ADMM with Unrolled $LDL^\top$ Factorization**|Unconfirmed|[2607.11603](http://arxiv.org/abs/2607.11603)|null|
 |**2026-07-12**|**Learning Roller-Skating Motions of Humanoid Robots Based on Adversarial Motion Priors**|Unconfirmed|[2607.10815](http://arxiv.org/abs/2607.10815)|null|
 |**2026-07-10**|**Effects of Robotic Touch on Older Users During Walking Guidance by a Humanoid Robot**|Unconfirmed|[2607.09323](http://arxiv.org/abs/2607.09323)|null|
 |**2026-07-09**|**ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation**|Unconfirmed|[2607.08741](http://arxiv.org/abs/2607.08741)|null|
@@ -79,19 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-06-14**|**$λ$ -Reachability: Geometric-Horizon Safety Bellman Equations for Humanoid Safety**|Unconfirmed|[2606.16022](http://arxiv.org/abs/2606.16022)|null|
 |**2026-06-14**|**Energy-Efficient Arm Reaching for a Humanoid Robot via Deep Reinforcement Learning with Identified Power Models**|Unconfirmed|[2606.15918](http://arxiv.org/abs/2606.15918)|null|
 |**2026-06-14**|**Identification of a Physics-Based Electrical Power Consumption Model for the Unitree G1 Humanoid Arm**|Unconfirmed|[2606.15915](http://arxiv.org/abs/2606.15915)|null|
-|**2026-06-11**|**Proprioceptive-visual correspondence enables self-other distinction in humanoid robots**|Unconfirmed|[2606.13222](http://arxiv.org/abs/2606.13222)|null|
-|**2026-06-11**|**GenHOI: Contact-Aware Humanoid-Object Interaction by Imitating Generated Videos without Task-Specific Training**|Unconfirmed|[2606.12995](http://arxiv.org/abs/2606.12995)|null|
-|**2026-06-10**|**Critic Architecture Matters: Dual vs. Unified Critics for Humanoid Loco-Manipulation**|Unconfirmed|[2606.11891](http://arxiv.org/abs/2606.11891)|**[link](https://mturan33.github.io/critic-architecture-matters/)**|
-|**2026-06-09**|**EM-Fall: Embodied mmWave Sensing for Day-and-Night Fall Detection on Humanoid Robots**|Unconfirmed|[2606.11109](http://arxiv.org/abs/2606.11109)|null|
-|**2026-06-09**|**A Spiking Neural Architecture for Coordinating Arm and Locomotor Control**|Unconfirmed|[2606.11034](http://arxiv.org/abs/2606.11034)|null|
-|**2026-06-13**|**GuideWalk: Learning Unified Autonomous Navigation and Locomotion for Humanoid Robots across Versatile Terrains**|Unconfirmed|[2606.10449](http://arxiv.org/abs/2606.10449)|null|
-|**2026-06-09**|**OMG: Omni-Modal Motion Generation for Generalist Humanoid Control**|Unconfirmed|[2606.10340](http://arxiv.org/abs/2606.10340)|**[link](https://tsinghua-mars-lab.github.io/OMG/)**|
-|**2026-06-09**|**MARCH: Model-Assisted Reinforcement Learning for the Perceptive Control of Humanoids over Sparse Footholds**|Unconfirmed|[2606.10288](http://arxiv.org/abs/2606.10288)|null|
-|**2026-06-08**|**VAIC: Vision-Guided Humanoid Agile Object Interaction Control via Decoupled Commands**|Unconfirmed|[2606.09286](http://arxiv.org/abs/2606.09286)|**[link](https://vaic-humanoid.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 1153 篇 · 第 13 / 24 页 · 显示 601–650 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 13 / 24 页 · 显示 601–650 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-12.html" rel="prev">上一页</a>

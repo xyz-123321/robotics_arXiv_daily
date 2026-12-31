@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.40531 2612.35065 2612.29441 2612.22443 2612.16444 2612.11498 2612.06747 2612.03212 2611.40428 2611.36064 2611.32081 2611.27459 2611.22367 2611.15317 2611.07881 2611.01250 2610.36852 2610.30136 2610.22932 2610.13643 2610.08780 2610.01162 2609.35375 2609.29252 2609.24118 2609.19137 2609.13679 2609.06279 2608.26673 2608.19977 2608.14049 2608.05674 2607.27549 2607.17977 2607.11884 2607.04816 2606.31682 2606.26265 2606.21672 2606.17030 2606.12365 2606.07386 2605.14700 2605.07637 2604.26848 2604.17513 2604.08544 2604.01142 2603.24941 2603.16860 2603.11984 2603.07892 2603.03965 2602.22056 2602.14874 2602.10093 2602.02454 2601.18692 2601.07060 2512.22854 2512.15020 2512.05599 2512.02810 2511.21366 2511.18322 2511.15167 2511.10833 2511.03996 2510.23227 2510.16231 2510.09325 2510.01711 2509.22601 2509.18084 2509.12618 2509.05368 2508.19790 2508.11275 2508.03645 2507.13088 2507.05674 2506.21178 2506.14180 2506.06677 2505.23692 2505.17295 2505.11680 2505.06771 2504.19341 2504.12636 2504.01708 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.42928 2612.36513 2612.30861 2612.24575 2612.18403 2612.13296 2612.08651 2612.04162 2612.00125 2611.37509 2611.32797 2611.29610 2611.24182 2611.17060 2611.09892 2611.03168 2610.38234 2610.32093 2610.26780 2610.14941 2610.10472 2610.05359 2609.37793 2609.30691 2609.25625 2609.20649 2609.15716 2609.08673 2608.29828 2608.22701 2608.16280 2608.07619 2607.29613 2607.21725 2607.14182 2607.06978 2607.01067 2606.27755 2606.23079 2606.18097 2606.13877 2606.09740 2606.04149 2605.10166 2605.01448 2604.20295 2604.11251 2604.03540 2603.27058 2603.18494 2603.13528 2603.09051 2603.04910 2602.23870 2602.17978 2602.11643 2602.04877 2601.20540 2601.11269 2512.24766 2512.17560 2512.07582 2512.03729 2511.22810 2511.19396 2511.15614 2511.11533 2511.05680 2510.25255 2510.18337 2510.11321 2510.03706 2509.24784 2509.19047 2509.14688 2509.07962 2508.21592 2508.13998 2508.06266 2507.16842 2507.07969 2506.23919 2506.16211 2506.09365 2506.01600 2505.19017 2505.12744 2505.08548 2505.01945 2504.15129 2504.04991 1709.02833" hidden></section>
 
-<p class="page-summary">共 4583 篇 · 第 18 / 92 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4599 篇 · 第 18 / 92 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>
@@ -38,6 +38,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-28**|**CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data**|University of Southern California<br>Northeastern University <small>[Source](https://arxiv.org/html/2610.38221)</small>|[2610.38221](http://arxiv.org/abs/2610.38221)|**[link](https://github.com/jiuyixu25/CuraEval)**|
+|**2026-10-28**|**Embodied at Sea: Imitation Learning for Multi-Task Underwater Manipulation**|New York University<br>L-Università ta&#x27; Malta <small>[Source](https://arxiv.org/html/2610.38199)</small>|[2610.38199](http://arxiv.org/abs/2610.38199)|**[link](https://lair-research-nyu.github.io/Embodied-at-Sea/)**|
+|**2026-10-28**|**Same Label, Different Interface: Beyond Action-Space Labels in Robot Learning**|New York University<br>University of California San Diego <small>[Source](https://arxiv.org/html/2610.38104)</small>|[2610.38104](http://arxiv.org/abs/2610.38104)|null|
+|**2026-10-27**|**Self-Labeled Preference Transfer for Steerable Robot Manipulation**|University of Illinois Urbana-Champaign<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.38000)</small>|[2610.38000](http://arxiv.org/abs/2610.38000)|null|
+|**2026-10-27**|**ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning**|NVIDIA<br>KAIST <small>[Source](https://arxiv.org/html/2610.37666)</small>|[2610.37666](http://arxiv.org/abs/2610.37666)|**[link](https://thinkworld-project.github.io/)**|
+|**2026-10-27**|**EgoThumb: A Vision-Driven Supernumerary Robotic Thumb for Autonomous Grasp and Holding Assistance**|University of California San Diego<br>AI <small>[Source](https://arxiv.org/html/2610.37582)</small>|[2610.37582](http://arxiv.org/abs/2610.37582)|null|
+|**2026-10-27**|**Learning Visuomotor Quadrotor Flight Through Dynamic Narrow Gaps via Differentiable Simulation**|University of Zurich <small>[Source](https://arxiv.org/html/2610.37557)</small>|[2610.37557](http://arxiv.org/abs/2610.37557)|null|
+|**2026-10-27**|**Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use**|Université Laval<br>Mila – Quebec AI Institute <small>[Source](https://arxiv.org/html/2610.37533)</small>|[2610.37533](http://arxiv.org/abs/2610.37533)|null|
+|**2026-10-27**|**Ego-CEVR: Learning Cross-Embodiment Visual Representations from Human Egocentric Videos**|Unconfirmed|[2610.37509](http://arxiv.org/abs/2610.37509)|null|
+|**2026-10-27**|**Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer**|Purdue University<br>IN <small>[Source](https://arxiv.org/html/2610.37330)</small>|[2610.37330](http://arxiv.org/abs/2610.37330)|null|
+|**2026-10-27**|**From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and $π_{0.5}$ Scale on a Low-Cost Arm**|Unconfirmed|[2610.37170](http://arxiv.org/abs/2610.37170)|null|
+|**2026-10-27**|**GAWM: A Compact Latent World-Action Model for Multi-Task Robot Manipulation**|Unconfirmed|[2610.37091](http://arxiv.org/abs/2610.37091)|**[link](https://github.com/gaoxiang12/ga-wm)**|
+|**2026-10-27**|**State estimation for a hybrid rigid-continuum space manipulator system**|Unconfirmed|[2610.37043](http://arxiv.org/abs/2610.37043)|null|
+|**2026-10-27**|**Structure-Actuation Co-Design of All-Electric Heavy-Duty Robotic Manipulators**|Unconfirmed|[2610.36996](http://arxiv.org/abs/2610.36996)|null|
+|**2026-10-27**|**ActiveAlign: Aligning Egocentric Manipulation via Active Perception**|NVIDIA<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.36859)</small>|[2610.36859](http://arxiv.org/abs/2610.36859)|null|
+|**2026-10-27**|**When Black-Box Robot Policies Fail: Online Sensor Diagnosis and Repair with a Transparent Surrogate**|Technical University of Munich<br>Siemens Mobility <small>[Source](https://arxiv.org/html/2610.36852)</small>|[2610.36852](http://arxiv.org/abs/2610.36852)|null|
 |**2026-10-27**|**Evolving Agent Teams**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.36848)</small>|[2610.36848](http://arxiv.org/abs/2610.36848)|**[link](https://github.com/caoshiyi/EAT)**|
 |**2026-10-27**|**TAPESTRY: A Single Backbone for Video Generation and Robot Control**|Unconfirmed|[2610.36823](http://arxiv.org/abs/2610.36823)|null|
 |**2026-10-27**|**On Shaky Ground: Characterising Non-Rigid Base Effects in Mobile Manipulation**|Australian Cobotics Centre<br>QUT Centre for Robotics <small>[Source](https://arxiv.org/html/2610.36725)</small>|[2610.36725](http://arxiv.org/abs/2610.36725)|null|
@@ -72,26 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-23**|**RoboCode: Learning Reusable Action Primitives for Robot Manipulation**|Unconfirmed|[2610.32225](http://arxiv.org/abs/2610.32225)|null|
 |**2026-10-23**|**Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies**|University of Chinese Academy of Sciences<br>NLPR <small>[Source](https://arxiv.org/html/2610.32102)</small>|[2610.32102](http://arxiv.org/abs/2610.32102)|null|
 |**2026-10-23**|**DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning**|KAIST<br>Holiday Robotics <small>[Source](https://arxiv.org/html/2610.32093)</small>|[2610.32093](http://arxiv.org/abs/2610.32093)|null|
-|**2026-10-22**|**FORCA: A Force-Aware Coding Agent for Contact-Rich Robot Manipulation**|Unconfirmed|[2610.31841](http://arxiv.org/abs/2610.31841)|**[link](https://tanoom.github.io/forca/)**|
-|**2026-10-22**|**WorldMirror: Agentic Real-to-Sim Generation of Interactive Worlds from In-the-Wild Robot Demonstrations**|Tsinghua University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.31834)</small>|[2610.31834](http://arxiv.org/abs/2610.31834)|null|
-|**2026-10-22**|**PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer**|George Mason University<br>VA <small>[Source](https://arxiv.org/html/2610.31812)</small>|[2610.31812](http://arxiv.org/abs/2610.31812)|null|
-|**2026-10-22**|**FocusVLA: Future-Intent Guided Dynamic View Routing for Vision-Language-Action Models**|Nanjing Institute of Software Technology<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.31423)</small>|[2610.31423](http://arxiv.org/abs/2610.31423)|null|
-|**2026-10-22**|**Learning Robot Behavior Priors from Non-Robotic Synthetic Data**|Unconfirmed|[2610.31275](http://arxiv.org/abs/2610.31275)|null|
-|**2026-10-22**|**HiSTEVE 1.0: Harnessing Human-Interface VLA Agents for Open-World Games**|Unconfirmed|[2610.31162](http://arxiv.org/abs/2610.31162)|null|
-|**2026-10-22**|**To Route or to Adapt? Multi-Expert Diffusion Planners in Unseen Regions**|The University of Tokyo<br>Huawei <small>[Source](https://arxiv.org/html/2610.31095)</small>|[2610.31095](http://arxiv.org/abs/2610.31095)|**[link](https://github.com/tlab-wide/RouteOrAdapt)**|
-|**2026-10-22**|**AstroBench: Benchmarking Free-Floating Capture and Space Robotic Manipulation**|China Harbin Institute of Technology<br>Beijing Research Institute <small>[Source](https://arxiv.org/html/2610.31064)</small>|[2610.31064](http://arxiv.org/abs/2610.31064)|**[link](https://github.com/AstroUpLab/AstroBench)**|
-|**2026-10-22**|**Revisiting Distribution Matching for State-to-Vision Policy Distillation in Laparoscopic Robotic Manipulation**|the University of Sydney<br>NSW <small>[Source](https://arxiv.org/html/2610.31010)</small>|[2610.31010](http://arxiv.org/abs/2610.31010)|null|
-|**2026-10-22**|**IORA: Irregular Object Immobilization under Restricted Actuation**|Unconfirmed|[2610.30969](http://arxiv.org/abs/2610.30969)|**[link](https://sanghunhan92.github.io/conference/IORA/)**|
-|**2026-10-22**|**TEAR: Task-Evidence Authority Routing for Robotic Manipulation**|Unconfirmed|[2610.30819](http://arxiv.org/abs/2610.30819)|null|
-|**2026-10-22**|**When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies**|Araya Inc <small>[Source](https://arxiv.org/html/2610.30735)</small>|[2610.30735](http://arxiv.org/abs/2610.30735)|null|
-|**2026-10-22**|**SmolVLA-MoE: Sparse Mixture-of-Experts for Efficient Multi-Task Robotic Manipulation**|College of Informatics<br>Huazhong Agricultural University <small>[Source](https://arxiv.org/html/2610.30732)</small>|[2610.30732](http://arxiv.org/abs/2610.30732)|**[link](https://github.com/dudu435/smolvla-moe)**|
-|**2026-10-21**|**Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives**|University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2610.30438)</small>|[2610.30438](http://arxiv.org/abs/2610.30438)|**[link](https://www.annualreviews.org)**|
-|**2026-10-21**|**TerraTransfer++: Demonstration-Free End-to-End Planner**|University of California, Los Angeles<br>University of California, Berkeley <small>[Source](https://arxiv.org/html/2610.30319)</small>|[2610.30319](http://arxiv.org/abs/2610.30319)|null|
-|**2026-10-21**|**Agentic World Action Models**|UC Berkeley<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.30136)</small>|[2610.30136](http://arxiv.org/abs/2610.30136)|**[link](https://agentic-wam.github.io/)**|
 
 </div>
 
-<p class="page-summary">共 4583 篇 · 第 18 / 92 页 · 显示 851–900 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4599 篇 · 第 18 / 92 页 · 显示 851–900 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-17.html" rel="prev">上一页</a>

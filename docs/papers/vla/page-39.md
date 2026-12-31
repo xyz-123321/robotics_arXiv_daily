@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.41454 2612.35065 2612.29375 2612.23524 2612.18169 2612.14004 2612.10381 2612.06941 2612.03855 2611.41846 2611.38804 2611.35161 2611.31715 2611.28551 2611.24247 2611.17159 2611.08462 2610.41609 2610.32941 2610.23372 2610.14588 2610.08526 2610.01351 2609.35709 2609.26520 2609.20980 2609.11310 2608.30536 2608.19589 2608.09730 2608.01028 2607.15330 2607.06256 2606.29892 2606.21501 2606.15285 2606.09009 2605.13276 2605.05714 2604.19710 2604.02965 2603.19233 2603.10469 2603.01766 2602.13764 2602.05441 2601.16163 2512.20166 2512.04381 2511.20274 2511.12149 2510.25122 2510.07869 2509.21243 2508.19236 2507.05116 2506.01616 2504.19854 1704.07129" hidden></section>
+<section class="reading-box" data-topic="vla" aria-label="VLA and Robot Policies 阅读记录" data-page-ends="2612.42555 2612.36163 2612.30380 2612.24283 2612.19715 2612.14407 2612.11564 2612.08445 2612.04896 2612.00997 2611.39508 2611.35860 2611.32304 2611.29279 2611.25199 2611.19198 2611.09684 2611.01663 2610.34519 2610.26765 2610.15766 2610.09710 2610.02717 2609.37307 2609.28838 2609.21753 2609.15940 2609.03591 2608.22869 2608.13026 2608.02497 2607.19633 2607.08182 2606.31382 2606.23574 2606.17046 2606.10267 2606.03240 2605.07474 2604.21241 2604.05320 2603.22078 2603.12665 2603.04639 2602.18224 2602.07845 2601.20321 2512.24125 2512.05809 2511.21663 2511.14396 2511.01224 2510.11027 2509.23655 2509.04018 2507.17294 2506.07961 2505.07817 1704.07129" hidden></section>
 
-<p class="page-summary">共 2930 篇 · 第 39 / 59 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2941 篇 · 第 39 / 59 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>
@@ -38,6 +38,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-05-14**|**VGGT- $Ω$**|Unconfirmed|[2605.15195](http://arxiv.org/abs/2605.15195)|null|
+|**2026-05-14**|**Hand-in-the-Loop: Improving Dexterous VLA via Seamless Interventional Correction**|Unconfirmed|[2605.15157](http://arxiv.org/abs/2605.15157)|null|
+|**2026-05-14**|**Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model**|Unconfirmed|[2605.14950](http://arxiv.org/abs/2605.14950)|null|
+|**2026-05-13**|**Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs**|Unconfirmed|[2605.13778](http://arxiv.org/abs/2605.13778)|null|
+|**2026-05-13**|**FrameSkip: Learning from Fewer but More Informative Frames in VLA Training**|Unconfirmed|[2605.13757](http://arxiv.org/abs/2605.13757)|**[link](https://github.com/ZGC-EmbodyAI/FrameSkip)**|
+|**2026-05-13**|**Guide, Think, Act: Interactive Embodied Reasoning in Vision-Language-Action Models**|Unconfirmed|[2605.13632](http://arxiv.org/abs/2605.13632)|**[link](https://github.com/FutianLabs/GTA-VLA)**|
+|**2026-05-13**|**AttenA+: Rectifying Action Inequality in Robotic Foundation Models**|Unconfirmed|[2605.13548](http://arxiv.org/abs/2605.13548)|null|
+|**2026-05-13**|**RotVLA: Rotational Latent Action for Vision-Language-Action Model**|Unconfirmed|[2605.13403](http://arxiv.org/abs/2605.13403)|null|
+|**2026-05-13**|**BlockVLA: Accelerating Autoregressive VLA via Block Diffusion Finetuning**|Unconfirmed|[2605.13382](http://arxiv.org/abs/2605.13382)|null|
+|**2026-05-13**|**What Limits Vision-and-Language Navigation ?**|Unconfirmed|[2605.13328](http://arxiv.org/abs/2605.13328)|null|
+|**2026-05-14**|**D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models**|Unconfirmed|[2605.13276](http://arxiv.org/abs/2605.13276)|null|
 |**2026-05-13**|**Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models**|Unconfirmed|[2605.13119](http://arxiv.org/abs/2605.13119)|null|
 |**2026-05-13**|**What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models**|Unconfirmed|[2605.13105](http://arxiv.org/abs/2605.13105)|null|
 |**2026-05-12**|**SenseNova-U1: Unifying Multimodal Understanding and Generation with NEO-unify Architecture**|Unconfirmed|[2605.12500](http://arxiv.org/abs/2605.12500)|**[link](https://github.com/OpenSenseNova/SenseNova-U1)**|
@@ -77,21 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-11**|**One Token Per Frame: Reconsidering Visual Bandwidth in World Models for VLA Policy**|Unconfirmed|[2605.07931](http://arxiv.org/abs/2605.07931)|null|
 |**2026-05-08**|**EggHand: A Multimodal Foundation Model for Egocentric Hand Pose Forecasting**|Unconfirmed|[2605.07642](http://arxiv.org/abs/2605.07642)|null|
 |**2026-05-08**|**ForgeVLA: Federated Vision-Language-Action Learning without Language Annotations**|Unconfirmed|[2605.07474](http://arxiv.org/abs/2605.07474)|null|
-|**2026-05-08**|**Escaping the Diversity Trap in Robotic Manipulation via Anchor-Centric Adaptation**|Unconfirmed|[2605.07381](http://arxiv.org/abs/2605.07381)|null|
-|**2026-05-08**|**AT-VLA: Adaptive Tactile Injection for Enhanced Feedback Reaction in Vision-Language-Action Models**|Unconfirmed|[2605.07308](http://arxiv.org/abs/2605.07308)|null|
-|**2026-05-08**|**BioProVLA-Agent: An Affordable, Protocol-Driven, Vision-Enhanced VLA-Enabled Embodied Multi-Agent System with Closed-Loop-Capable Reasoning for Biological Laboratory Manipulation**|Unconfirmed|[2605.07306](http://arxiv.org/abs/2605.07306)|null|
-|**2026-05-08**|**Sword: Style-Robust World Models as Simulators via Dynamic Latent Bootstrapping for VLA Policy Post-Training**|Unconfirmed|[2605.07288](http://arxiv.org/abs/2605.07288)|null|
-|**2026-05-08**|**Membership Inference Attacks on Vision-Language-Action Models**|Unconfirmed|[2605.07088](http://arxiv.org/abs/2605.07088)|null|
-|**2026-05-07**|**HumanNet: Scaling Human-centric Video Learning to One Million Hours**|Unconfirmed|[2605.06747](http://arxiv.org/abs/2605.06747)|**[link](https://github.com/DAGroup-PKU/HumanNet)**|
-|**2026-05-07**|**OA-WAM: Object-Addressable World Action Model for Robust Robot Manipulation**|Unconfirmed|[2605.06481](http://arxiv.org/abs/2605.06481)|null|
-|**2026-05-07**|**Toward Visually Realistic Simulation: A Benchmark for Evaluating Robot Manipulation in Simulation**|Unconfirmed|[2605.06311](http://arxiv.org/abs/2605.06311)|null|
-|**2026-05-08**|**VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts**|Unconfirmed|[2605.06175](http://arxiv.org/abs/2605.06175)|**[link](https://github.com/YuhuaJiang2002/VLA-GSE)**|
-|**2026-05-07**|**MobileEgo Anywhere: Open Infrastructure for long horizon egocentric data on commodity hardware**|Unconfirmed|[2605.05945](http://arxiv.org/abs/2605.05945)|null|
-|**2026-05-07**|**TriRelVLA: Triadic Relational Structure for Generalizable Embodied Manipulation**|Unconfirmed|[2605.05714](http://arxiv.org/abs/2605.05714)|null|
 
 </div>
 
-<p class="page-summary">共 2930 篇 · 第 39 / 59 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
+<p class="page-summary">共 2941 篇 · 第 39 / 59 页 · 显示 1901–1950 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-38.html" rel="prev">上一页</a>

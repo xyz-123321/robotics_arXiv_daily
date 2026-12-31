@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.40531 2612.35065 2612.29441 2612.22443 2612.16444 2612.11498 2612.06747 2612.03212 2611.40428 2611.36064 2611.32081 2611.27459 2611.22367 2611.15317 2611.07881 2611.01250 2610.36852 2610.30136 2610.22932 2610.13643 2610.08780 2610.01162 2609.35375 2609.29252 2609.24118 2609.19137 2609.13679 2609.06279 2608.26673 2608.19977 2608.14049 2608.05674 2607.27549 2607.17977 2607.11884 2607.04816 2606.31682 2606.26265 2606.21672 2606.17030 2606.12365 2606.07386 2605.14700 2605.07637 2604.26848 2604.17513 2604.08544 2604.01142 2603.24941 2603.16860 2603.11984 2603.07892 2603.03965 2602.22056 2602.14874 2602.10093 2602.02454 2601.18692 2601.07060 2512.22854 2512.15020 2512.05599 2512.02810 2511.21366 2511.18322 2511.15167 2511.10833 2511.03996 2510.23227 2510.16231 2510.09325 2510.01711 2509.22601 2509.18084 2509.12618 2509.05368 2508.19790 2508.11275 2508.03645 2507.13088 2507.05674 2506.21178 2506.14180 2506.06677 2505.23692 2505.17295 2505.11680 2505.06771 2504.19341 2504.12636 2504.01708 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.42928 2612.36513 2612.30861 2612.24575 2612.18403 2612.13296 2612.08651 2612.04162 2612.00125 2611.37509 2611.32797 2611.29610 2611.24182 2611.17060 2611.09892 2611.03168 2610.38234 2610.32093 2610.26780 2610.14941 2610.10472 2610.05359 2609.37793 2609.30691 2609.25625 2609.20649 2609.15716 2609.08673 2608.29828 2608.22701 2608.16280 2608.07619 2607.29613 2607.21725 2607.14182 2607.06978 2607.01067 2606.27755 2606.23079 2606.18097 2606.13877 2606.09740 2606.04149 2605.10166 2605.01448 2604.20295 2604.11251 2604.03540 2603.27058 2603.18494 2603.13528 2603.09051 2603.04910 2602.23870 2602.17978 2602.11643 2602.04877 2601.20540 2601.11269 2512.24766 2512.17560 2512.07582 2512.03729 2511.22810 2511.19396 2511.15614 2511.11533 2511.05680 2510.25255 2510.18337 2510.11321 2510.03706 2509.24784 2509.19047 2509.14688 2509.07962 2508.21592 2508.13998 2508.06266 2507.16842 2507.07969 2506.23919 2506.16211 2506.09365 2506.01600 2505.19017 2505.12744 2505.08548 2505.01945 2504.15129 2504.04991 1709.02833" hidden></section>
 
-<p class="page-summary">共 4583 篇 · 第 86 / 92 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4599 篇 · 第 86 / 92 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>
@@ -38,6 +38,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-06-02**|**FreqPolicy: Frequency Autoregressive Visuomotor Policy with Continuous Tokens**|Unconfirmed|[2506.01583](http://arxiv.org/abs/2506.01583)|**[link](https://github.com/4DVLab/Freqpolicy)**|
+|**2025-06-02**|**Trajectory First: A Curriculum for Discovering Diverse Policies**|Unconfirmed|[2506.01568](http://arxiv.org/abs/2506.01568)|null|
+|**2025-06-02**|**Variational Adaptive Noise and Dropout towards Stable Recurrent Neural Networks**|Unconfirmed|[2506.01350](http://arxiv.org/abs/2506.01350)|null|
+|**2025-06-01**|**OG-VLA: 3D-Aware Vision Language Action Model via Orthographic Image Generation**|Unconfirmed|[2506.01196](http://arxiv.org/abs/2506.01196)|null|
+|**2025-06-01**|**HoMeR: Learning In-the-Wild Mobile Manipulation via Hybrid Imitation and Whole-Body Control**|Unconfirmed|[2506.01185](http://arxiv.org/abs/2506.01185)|null|
+|**2025-06-01**|**Jailbreak-R1: Exploring the Jailbreak Capabilities of LLMs via Reinforcement Learning**|Unconfirmed|[2506.00782](http://arxiv.org/abs/2506.00782)|null|
+|**2025-05-31**|**XYZ-IBD: High-precision Bin-picking Dataset for Object 6D Pose Estimation Capturing Real-world Industrial Complexity**|Unconfirmed|[2506.00599](http://arxiv.org/abs/2506.00599)|null|
+|**2025-05-31**|**Dyna-Think: Synergizing Reasoning, Acting, and World Model Simulation in AI Agents**|Unconfirmed|[2506.00320](http://arxiv.org/abs/2506.00320)|null|
+|**2025-05-30**|**3D Gaussian Splat Vulnerabilities**|Unconfirmed|[2506.00280](http://arxiv.org/abs/2506.00280)|null|
+|**2025-05-30**|**Bi-Manual Joint Camera Calibration and Scene Representation**|Unconfirmed|[2505.24819](http://arxiv.org/abs/2505.24819)|null|
+|**2025-05-30**|**MagicGripper: A Multimodal Sensor-Integrated Gripper for Contact-Rich Robotic Manipulation**|Unconfirmed|[2505.24382](http://arxiv.org/abs/2505.24382)|null|
+|**2025-05-30**|**Imitation Learning-Based Path Generation for the Complex Assembly of Deformable Objects**|Unconfirmed|[2505.24339](http://arxiv.org/abs/2505.24339)|null|
+|**2025-05-30**|**SR3D: Unleashing Single-view 3D Reconstruction for Transparent and Specular Object Grasping**|Unconfirmed|[2505.24305](http://arxiv.org/abs/2505.24305)|null|
+|**2025-05-30**|**Safety-Aware Robust Model Predictive Control for Robotic Arms in Dynamic Environments**|Unconfirmed|[2505.24209](http://arxiv.org/abs/2505.24209)|null|
+|**2025-05-30**|**Learning Gentle Humanoid Locomotion and End-Effector Stabilization Control**|Unconfirmed|[2505.24198](http://arxiv.org/abs/2505.24198)|null|
+|**2025-05-29**|**Mobi- $π$ : Mobilizing Your Robot Learning Policy**|Unconfirmed|[2505.23692](http://arxiv.org/abs/2505.23692)|**[link](https://mobipi.github.io/)**|
 |**2025-05-30**|**Normalizing Flows are Capable Models for RL**|Unconfirmed|[2505.23527](http://arxiv.org/abs/2505.23527)|**[link](https://rajghugare19.github.io/nf4rl/)**|
 |**2025-05-29**|**Optimization-based Posture Generation for Whole-body Contact Motion by Contact Point Search on the Body Surface**|Unconfirmed|[2505.23501](http://arxiv.org/abs/2505.23501)|null|
 |**2025-05-29**|**Agentic Robot: A Brain-Inspired Framework for Vision-Language-Action Models in Embodied Agents**|Unconfirmed|[2505.23450](http://arxiv.org/abs/2505.23450)|null|
@@ -72,26 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-05-26**|**Extremum Flow Matching for Offline Goal Conditioned Reinforcement Learning**|Unconfirmed|[2505.19717](http://arxiv.org/abs/2505.19717)|null|
 |**2025-05-25**|**Structured Reinforcement Learning for Combinatorial Decision-Making**|Unconfirmed|[2505.19053](http://arxiv.org/abs/2505.19053)|**[link](https://github.com/tumbais/structured-rl)**|
 |**2025-05-25**|**WorldEval: World Model as Real-World Robot Policies Evaluator**|Unconfirmed|[2505.19017](http://arxiv.org/abs/2505.19017)|**[link](https://worldeval.github.io)**|
-|**2025-05-25**|**Online Knowledge Distillation with Reward Guidance**|Unconfirmed|[2505.18952](http://arxiv.org/abs/2505.18952)|null|
-|**2025-05-24**|**Guided by Guardrails: Control Barrier Functions as Safety Instructors for Robotic Learning**|Unconfirmed|[2505.18858](http://arxiv.org/abs/2505.18858)|null|
-|**2025-05-24**|**On the Dual-Use Dilemma in Physical Reasoning and Force**|Unconfirmed|[2505.18792](http://arxiv.org/abs/2505.18792)|null|
-|**2025-05-24**|**VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning**|Unconfirmed|[2505.18719](http://arxiv.org/abs/2505.18719)|null|
-|**2025-05-24**|**MisoDICE: Multi-Agent Imitation from Unlabeled Mixed-Quality Demonstrations**|Unconfirmed|[2505.18595](http://arxiv.org/abs/2505.18595)|null|
-|**2025-05-24**|**Grounding Bodily Awareness in Visual Representations for Efficient Policy Learning**|Unconfirmed|[2505.18487](http://arxiv.org/abs/2505.18487)|null|
-|**2025-05-24**|**Canonical Policy: Learning Canonical 3D Representation for Equivariant Policy**|Unconfirmed|[2505.18474](http://arxiv.org/abs/2505.18474)|null|
-|**2025-05-24**|**ManiFeel: Benchmarking and Understanding Visuotactile Manipulation Policy Learning**|Unconfirmed|[2505.18472](http://arxiv.org/abs/2505.18472)|null|
-|**2025-05-23**|**ProgRM: Build Better GUI Agents with Progress Rewards**|Unconfirmed|[2505.18121](http://arxiv.org/abs/2505.18121)|null|
-|**2025-05-23**|**Classification of assembly tasks combining multiple primitive actions using Transformers and xLSTMs**|Unconfirmed|[2505.18012](http://arxiv.org/abs/2505.18012)|null|
-|**2025-05-23**|**Is Single-View Mesh Reconstruction Ready for Robotics?**|Unconfirmed|[2505.17966](http://arxiv.org/abs/2505.17966)|null|
-|**2025-05-23**|**SynRES: Towards Referring Expression Segmentation in the Wild via Synthetic Data**|Unconfirmed|[2505.17695](http://arxiv.org/abs/2505.17695)|**[link](https://github.com/UTLLab/SynRES)**|
-|**2025-05-23**|**Learning Equilibria from Data: Provably Efficient Multi-Agent Imitation Learning**|Unconfirmed|[2505.17610](http://arxiv.org/abs/2505.17610)|null|
-|**2025-05-23**|**Dynamic Manipulation of Deformable Objects in 3D: Simulation, Benchmark and Learning Strategy**|Unconfirmed|[2505.17434](http://arxiv.org/abs/2505.17434)|null|
-|**2025-05-23**|**Bootstrapping Imitation Learning for Long-horizon Manipulation via Hierarchical Data Collection Space**|Unconfirmed|[2505.17389](http://arxiv.org/abs/2505.17389)|null|
-|**2025-05-22**|**ScanBot: Towards Intelligent Surface Scanning in Embodied Robotic Systems**|Unconfirmed|[2505.17295](http://arxiv.org/abs/2505.17295)|null|
 
 </div>
 
-<p class="page-summary">共 4583 篇 · 第 86 / 92 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4599 篇 · 第 86 / 92 页 · 显示 4251–4300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-85.html" rel="prev">上一页</a>

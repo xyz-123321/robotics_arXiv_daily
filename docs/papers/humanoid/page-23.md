@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.37604 2612.29055 2612.17873 2612.10029 2612.01678 2611.36413 2611.23916 2611.06523 2610.16604 2609.29176 2608.28693 2607.11603 2606.09286 2604.19102 2603.12263 2602.05596 2512.12208 2511.03571 2509.23852 2508.09960 2506.10170 2505.03729 1607.08525 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.39744 2612.30343 2612.19342 2612.11498 2612.03087 2611.38331 2611.26293 2611.08857 2610.24559 2609.36558 2609.05361 2607.15163 2606.15915 2604.27583 2603.15612 2602.10069 2512.21573 2511.09141 2510.01843 2508.12252 2506.15146 2505.07634 2210.10151 1411.3525" hidden></section>
 
-<p class="page-summary">共 1153 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>
@@ -35,6 +35,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-05-12**|**HuB: Learning Extreme Humanoid Balance**|Unconfirmed|[2505.07294](http://arxiv.org/abs/2505.07294)|**[link](https://hub-robot.github.io)**|
+|**2025-05-11**|**Dynamic Safety in Complex Environments: Synthesizing Safety Filters with Poisson's Equation**|Unconfirmed|[2505.06794](http://arxiv.org/abs/2505.06794)|null|
+|**2025-05-10**|**JAEGER: Dual-Level Humanoid Whole-Body Controller**|Unconfirmed|[2505.06584](http://arxiv.org/abs/2505.06584)|null|
+|**2025-05-09**|**Let Humanoids Hike! Integrative Skill Development on Complex Trails**|Unconfirmed|[2505.06218](http://arxiv.org/abs/2505.06218)|**[link](https://lego-h-humanoidrobothiking.github.io/)**|
+|**2025-05-09**|**Safe-EF: Error Feedback for Nonsmooth Constrained Optimization**|Unconfirmed|[2505.06053](http://arxiv.org/abs/2505.06053)|null|
+|**2025-05-09**|**Human-Robot Collaboration for the Remote Control of Mobile Humanoid Robots with Torso-Arm Coordination**|Unconfirmed|[2505.05773](http://arxiv.org/abs/2505.05773)|null|
+|**2025-05-07**|**Vision-Language-Action Models: Concepts, Progress, Applications and Challenges**|Unconfirmed|[2505.04769](http://arxiv.org/abs/2505.04769)|**[link](https://github.com/Applied-AI-Research-Lab/Vision-Language-Action-Models-Concepts-Progress-Applications-and-Challenges)**|
+|**2025-05-06**|**AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control**|Unconfirmed|[2505.03738](http://arxiv.org/abs/2505.03738)|**[link](https://amo-humanoid.github.io)**|
+|**2025-05-13**|**Visual Imitation Enables Contextual Humanoid Control**|Unconfirmed|[2505.03729](http://arxiv.org/abs/2505.03729)|**[link](https://www.videomimic.net/)**|
 |**2025-05-05**|**TWIST: Teleoperated Whole-Body Imitation System**|Unconfirmed|[2505.02833](http://arxiv.org/abs/2505.02833)|**[link](https://humanoid-teleop.github.io)**|
 |**2025-04-30**|**LangWBC: Language-directed Humanoid Whole-Body Control via End-to-end Learning**|Unconfirmed|[2504.21738](http://arxiv.org/abs/2504.21738)|null|
 |**2025-04-29**|**SoccerDiffusion: Toward Learning End-to-End Humanoid Robot Soccer from Gameplay Recordings**|Unconfirmed|[2504.20808](http://arxiv.org/abs/2504.20808)|null|
@@ -76,19 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2023-12-29**|**How to Raise a Robot -- A Case for Neuro-Symbolic AI in Constrained Task Planning for Humanoid Assistive Robots**|Unconfirmed|[2312.08820](http://arxiv.org/abs/2312.08820)|**[link](https://dl.acm.org/doi/abs/10.1145/3589608.3595078)**|
 |**2022-11-28**|**Optimization of Humanoid Robot Designs for Human-Robot Ergonomic Payload Lifting**|Unconfirmed|[2211.13503](http://arxiv.org/abs/2211.13503)|null|
 |**2022-10-20**|**Dialogue system with humanoid robot**|Unconfirmed|[2210.10151](http://arxiv.org/abs/2210.10151)|null|
-|**2021-04-20**|**The MIT Humanoid Robot: Design, Motion Planning, and Control For Acrobatic Behaviors**|Unconfirmed|[2104.09025](http://arxiv.org/abs/2104.09025)|null|
-|**2019-09-24**|**Whole-Body Geometric Retargeting for Humanoid Robots**|Unconfirmed|[1909.10080](http://arxiv.org/abs/1909.10080)|null|
-|**2019-09-06**|**NimbRo Robots Winning RoboCup 2018 Humanoid AdultSize Soccer Competitions**|Unconfirmed|[1909.02385](http://arxiv.org/abs/1909.02385)|null|
-|**2018-10-22**|**NimbRo-OP2X: Adult-sized Open-source 3D Printed Humanoid Robot**|Unconfirmed|[1810.08395](http://arxiv.org/abs/1810.08395)|null|
-|**2018-10-22**|**Online Balanced Motion Generation for Humanoid Robots**|Unconfirmed|[1810.08388](http://arxiv.org/abs/1810.08388)|null|
-|**2018-10-01**|**NimbRo-OP2: Grown-up 3D Printed Open Humanoid Platform for Research**|Unconfirmed|[1809.11144](http://arxiv.org/abs/1809.11144)|null|
-|**2018-10-01**|**A ROS-based Software Framework for the NimbRo-OP Humanoid Open Platform**|Unconfirmed|[1809.11051](http://arxiv.org/abs/1809.11051)|null|
-|**2017-01-11**|**Automatic Gain Tuning of a Momentum Based Balancing Controller for Humanoid Robots**|Unconfirmed|[1610.02849](http://arxiv.org/abs/1610.02849)|null|
-|**2017-07-18**|**Walking of the iCub humanoid robot in different scenarios: implementation and performance analysis**|Unconfirmed|[1607.08525](http://arxiv.org/abs/1607.08525)|null|
 
 </div>
 
-<p class="page-summary">共 1153 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 23 / 24 页 · 显示 1101–1150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-22.html" rel="prev">上一页</a>

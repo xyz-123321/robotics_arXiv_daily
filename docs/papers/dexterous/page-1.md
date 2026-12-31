@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -37,7 +37,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-29**|**Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand**|Mohamed bin Zayed University of Artificial Intelligence<br>UAE <small>[Source](https://arxiv.org/html/2612.46347)</small>|[2612.46347](https://arxiv.org/abs/2612.46347)|null|
 |**2026-12-29**|**V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.46069)</small>|[2612.46069](https://arxiv.org/abs/2612.46069)|null|
 |**2026-12-29**|**A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation**|Unconfirmed|[2612.45861](https://arxiv.org/abs/2612.45861)|null|
-|**2026-12-28**|**MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents**|Unconfirmed|[2612.44851](https://arxiv.org/abs/2612.44851)|null|
+|**2026-12-28**|**MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents**|Unconfirmed|[2612.44851](https://arxiv.org/abs/2612.44851)|**[link](https://mxiteam.github.io/MXI-Heft/)**|
 |**2026-12-28**|**DM1-Flash: Towards Dexterous Intelligence**|Unconfirmed|[2612.44337](https://arxiv.org/abs/2612.44337)|**[link](https://github.com/dexmal/opendm)**|
 |**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Unconfirmed|[2612.44305](https://arxiv.org/abs/2612.44305)|null|
 |**2026-12-28**|**Paidex: Dense Interaction Caption is All You Need**|Unconfirmed|[2612.44304](https://arxiv.org/abs/2612.44304)|**[link](https://primotion-ai.github.io/Paidex/)**|

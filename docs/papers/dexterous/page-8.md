@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -62,16 +62,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-24**|**Res-HIL: Human-Guided Residual Reinforcement Learning for Sample-Efficient Dexterous Manipulation**|Siemens AG<br>Research and Predevelopment <small>[Source](https://arxiv.org/html/2609.30023)</small>|[2609.30023](http://arxiv.org/abs/2609.30023)|null|
 |**2026-09-25**|**Morphometric Imitation: From Morphology and Contact Aware Hand Retargeting to Sim-to-Real Visuomotor Policy**|Unconfirmed|[2609.28660](http://arxiv.org/abs/2609.28660)|null|
 |**2026-09-23**|**LiMA: Bridging Long-term Imagination to Real-time Dexterous Manipulation via Asynchronous Diffusion**|Peking University<br>Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2609.28431)</small>|[2609.28431](http://arxiv.org/abs/2609.28431)|null|
-|**2026-09-23**|**InternW0: A Foundational Physical World Model for Efficient Real-World Interactions**|Physical Intelligence<br>Shanghai AI Laboratory <small>[Source](https://arxiv.org/html/2609.27656)</small>|[2609.27656](http://arxiv.org/abs/2609.27656)|null|
+|**2026-09-23**|**InternW0: A Foundational Physical World Model for Efficient Real-World Interactions**|Physical Intelligence<br>AI <small>[Source](https://arxiv.org/html/2609.27656)</small>|[2609.27656](http://arxiv.org/abs/2609.27656)|null|
 |**2026-09-22**|**MSK-Bench: Benchmarking Full-Body Musculoskeletal Motor Control Across Tasks, Control Paradigms, and Physiological Metrics**|AIR<br>Tsinghua University <small>[Source](https://arxiv.org/html/2609.26872)</small>|[2609.26872](http://arxiv.org/abs/2609.26872)|**[link](https://zzongzheng0918.github.io/MSK-Bench/)**|
 |**2026-09-22**|**VisForce: Visual Grounding of Current and Desired Forces for Goal-Conditioned Dexterous Manipulation**|Unconfirmed|[2609.25785](http://arxiv.org/abs/2609.25785)|null|
 |**2026-09-22**|**The Cartesian Hand: In-Hand Manipulation with All-Linear Fingers**|Unconfirmed|[2609.25696](http://arxiv.org/abs/2609.25696)|null|
 |**2026-09-21**|**DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation**|Unconfirmed|[2609.24976](http://arxiv.org/abs/2609.24976)|**[link](https://dextacwam.github.io/)**|
 |**2026-09-21**|**TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation**|Unconfirmed|[2609.24507](http://arxiv.org/abs/2609.24507)|**[link](https://laiyanhou.github.io/TACIT-website/)**|
-|**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|Unconfirmed|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
-|**2026-09-21**|**Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning**|Unconfirmed|[2609.24093](http://arxiv.org/abs/2609.24093)|**[link](https://github.com/DexGEM-Lab/real2sim2real)**|
-|**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|Unconfirmed|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
-|**2026-09-19**|**A Direct Rigid Transmission 2-DoF Wrist Extension for Tendon-Driven Hand**|Unconfirmed|[2609.22681](http://arxiv.org/abs/2609.22681)|null|
+|**2026-09-21**|**Tactile-JEPA: Topology-Aware Self-Supervised Representation Learning for Distributed Tactile Sensors**|AI<br>Skolkovo Institute of Science and Technology (Skoltech) <small>[Source](https://arxiv.org/html/2609.24385)</small>|[2609.24385](http://arxiv.org/abs/2609.24385)|**[link](https://github.com/E-Kovtun/tactile)**|
+|**2026-09-21**|**Dexterous Robot Manipulation from Human Demonstrations via Contact-Anchored Retargeting and Residual Policy Learning**|DexGEM Lab<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2609.24093)</small>|[2609.24093](http://arxiv.org/abs/2609.24093)|**[link](https://github.com/DexGEM-Lab/real2sim2real)**|
+|**2026-09-20**|**EgoWild2Dex: Learning Dexterous Robotic Manipulation from In-the-Wild Human Experience**|The University of Hong Kong<br>AI <small>[Source](https://arxiv.org/html/2609.23755)</small>|[2609.23755](http://arxiv.org/abs/2609.23755)|null|
+|**2026-09-19**|**A Direct Rigid Transmission 2-DoF Wrist Extension for Tendon-Driven Hand**|University of California-Irvine <small>[Source](https://arxiv.org/html/2609.22681)</small>|[2609.22681](http://arxiv.org/abs/2609.22681)|null|
 |**2026-09-21**|**ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling**|Unconfirmed|[2609.21449](http://arxiv.org/abs/2609.21449)|null|
 |**2026-09-17**|**DEXTERA: From a Single Image to Deployable Dexterous Manipulation via Real-to-Sim-to-Real**|Unconfirmed|[2609.21045](http://arxiv.org/abs/2609.21045)|null|
 |**2026-09-18**|**DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation**|Unconfirmed|[2609.20649](http://arxiv.org/abs/2609.20649)|null|

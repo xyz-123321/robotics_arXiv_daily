@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.38041 2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.41192 2612.32655 2612.24470 2612.15996 2612.09399 2612.04466 2611.41120 2611.34915 2611.29421 2611.25461 2611.20787 2611.13334 2611.07417 2611.02698 2610.37098 2610.32220 2610.28018 2610.16009 2610.11810 2610.06280 2609.39153 2609.34742 2609.27408 2609.21767 2609.18210 2609.11495 2609.07135 2609.02101 2608.30142 2608.25485 2608.21357 2608.17535 2608.13267 2608.09516 2608.05049 2608.02216 2607.28463 2607.24582 2607.19288 2607.14966 2607.10797 2607.06305 2607.01748 2606.30220 2606.25246 2606.22043 2606.17639 2606.12994 2606.09428 2605.15054 2605.11727 2605.06058 2605.02206 2604.26288 2604.21346 2604.17941 2604.14866 2604.11632 2604.09167 2604.06124 2604.03556 2604.00829 2603.27942 2603.24224 2603.21701 2603.18656 2603.16445 2603.12998 2603.10300 2603.07109 2603.03857 2602.23806 2602.21035 2602.16590 2602.13041 2602.09973 2602.05809 2602.03134 2601.21815 2601.18356 2601.14251 2601.09575 2601.05547 2601.01875 2512.23028 2512.19943 2512.16201 2512.12571 2512.08524 2512.05111 2512.02814 2511.21557 2511.19111 2511.15622 2511.13283 2511.06651 2511.01458 2510.24109 2510.19818 2510.16772 2510.11852 2510.07975 2510.02778 2509.24768 2509.20751 2509.17177 2509.13289 2509.08913 2509.03895 2508.19639 2508.15222 2508.10972 2508.07630 2508.00390 2507.13089 2507.07985 2507.04741 2506.23329 2506.19651 2506.16058 2506.12009 2506.08194 2506.04158 2505.24208 2505.21382 2505.17602 2505.14246 2505.09591 2505.05130 2505.00134 2504.16082 2504.11509 2504.06010 2504.01666 2109.01134" hidden></section>
 
-<p class="page-summary">共 6703 篇 · 第 10 / 135 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 10 / 135 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>
@@ -38,6 +38,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-22**|**Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation**|Unconfirmed|[2611.29377](https://arxiv.org/abs/2611.29377)|null|
+|**2026-11-22**|**More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation**|Huazhong University of Science and Technology<br>University of Electronic Science <small>[Source](https://arxiv.org/html/2611.29339)</small>|[2611.29339](https://arxiv.org/abs/2611.29339)|null|
+|**2026-11-22**|**A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation**|Tsinghua University<br>Tencent Hunyuan <small>[Source](https://arxiv.org/html/2611.29338)</small>|[2611.29338](https://arxiv.org/abs/2611.29338)|null|
+|**2026-11-22**|**SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence**|Unconfirmed|[2611.29168](https://arxiv.org/abs/2611.29168)|null|
+|**2026-11-22**|**Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2611.29112)</small>|[2611.29112](https://arxiv.org/abs/2611.29112)|null|
+|**2026-11-21**|**Div3DAfford: Diverse 3D affordance grounding**|Purdue University <small>[Source](https://arxiv.org/html/2611.28917)</small>|[2611.28917](https://arxiv.org/abs/2611.28917)|null|
+|**2026-11-21**|**AdapToC: A Unified Framework for Multi-Task Visual Token Communication**|Zhejiang University <small>[Source](https://arxiv.org/html/2611.28775)</small>|[2611.28775](https://arxiv.org/abs/2611.28775)|null|
+|**2026-11-21**|**PhysPPF: Learning Robotic Manipulation with Past, Present, and Future Physical Representations**|Northwestern Polytechnical University<br>Alibaba Cloud Computing <small>[Source](https://arxiv.org/html/2611.28551)</small>|[2611.28551](https://arxiv.org/abs/2611.28551)|null|
+|**2026-11-20**|**ScaleEvals: Scaling Generalist Policy Evaluation through Reset-Free Autonomous Play**|Unconfirmed|[2611.28411](https://arxiv.org/abs/2611.28411)|null|
+|**2026-11-20**|**StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning**|The Hong Kong University of Science and Technology<br>HKUST <small>[Source](https://arxiv.org/html/2611.27915)</small>|[2611.27915](https://arxiv.org/abs/2611.27915)|**[link](https://xpeng-robotics.github.io/stereovlm/)**|
+|**2026-11-20**|**An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory**|Unconfirmed|[2611.27782](https://arxiv.org/abs/2611.27782)|null|
+|**2026-11-20**|**Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation**|Zhejiang University<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.27689)</small>|[2611.27689](https://arxiv.org/abs/2611.27689)|null|
 |**2026-11-20**|**SOAR: Training-Free Rank-Consistent Rollout Compression for Latent World Model Planning**|Zhiyuan College<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2611.27639)</small>|[2611.27639](https://arxiv.org/abs/2611.27639)|**[link](https://github.com/starrywiki/SOAR)**|
 |**2026-11-20**|**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**|Unconfirmed|[2611.27418](https://arxiv.org/abs/2611.27418)|null|
 |**2026-11-20**|**SCAP: Stochastic Context for Action Expert Pretraining**|Tongji University<br>Peking University <small>[Source](https://arxiv.org/html/2611.27187)</small>|[2611.27187](https://arxiv.org/abs/2611.27187)|null|
@@ -76,22 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-19**|**CoachSI: Self-Improvement of Robot Policies with a Language Coach**|Unconfirmed|[2611.25529](https://arxiv.org/abs/2611.25529)|**[link](https://tlxhlll.github.io/CoachSI/)**|
 |**2026-11-19**|**A Wolf in Sheep's Pixels: Visual Camouflage Attacks via HDR Gain Maps**|University of the Chinese Academy of Sciences<br>Institute of Information Engineering <small>[Source](https://arxiv.org/html/2611.25469)</small>|[2611.25469](http://arxiv.org/abs/2611.25469)|null|
 |**2026-11-19**|**ActMem: From Latent Memory Reasoning to Grounded Robotic Action**|Beihang University <small>[Source](https://arxiv.org/html/2611.25461)</small>|[2611.25461](https://arxiv.org/abs/2611.25461)|**[link](https://github.com/LigphiDonk/ActMem)**|
-|**2026-11-19**|**RemoteVLPG: How to Obtain a Specific VLM for Language-Guided Path Generation on Remote Sensing Images?**|Unconfirmed|[2611.25458](http://arxiv.org/abs/2611.25458)|**[link](https://github.com/jzdang/RemoteVLPG)**|
-|**2026-11-19**|**Wearable Logo, Silent Hijack: Stealthy Cross-Modal Semantic Attacks on Visible--Infrared Vision-Language Models**|Unconfirmed|[2611.25437](http://arxiv.org/abs/2611.25437)|null|
-|**2026-11-19**|**Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2611.25436)</small>|[2611.25436](http://arxiv.org/abs/2611.25436)|null|
-|**2026-11-19**|**Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models**|Unconfirmed|[2611.25418](http://arxiv.org/abs/2611.25418)|null|
-|**2026-11-19**|**Zero to Four Views: Unified Panorama Generation and Preference RL for Unobserved Regions**|George Mason University <small>[Source](https://arxiv.org/html/2611.25389)</small>|[2611.25389](http://arxiv.org/abs/2611.25389)|null|
-|**2026-11-19**|**Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models**|Beijing Normal University<br>Computer Science and Technology <small>[Source](https://arxiv.org/html/2611.25369)</small>|[2611.25369](http://arxiv.org/abs/2611.25369)|null|
-|**2026-11-18**|**ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding**|University of Technology Sydney<br>Adelaide University <small>[Source](https://arxiv.org/html/2611.25297)</small>|[2611.25297](http://arxiv.org/abs/2611.25297)|**[link](https://github.com/YenanLiu/ScaleDiag)**|
-|**2026-11-18**|**Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights**|Unconfirmed|[2611.25257](http://arxiv.org/abs/2611.25257)|null|
-|**2026-11-18**|**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**|Oklahoma State University<br>OK <small>[Source](https://arxiv.org/html/2611.25243)</small>|[2611.25243](https://arxiv.org/abs/2611.25243)|null|
-|**2026-11-18**|**Bridging vision-language reasoning and learned control for legged navigation in the wild**|ETH Zurich<br>Apple <small>[Source](https://arxiv.org/html/2611.25215)</small>|[2611.25215](https://arxiv.org/abs/2611.25215)|**[link](https://roam-hiking.github.io)**|
-|**2026-11-18**|**Recurrent Vision Language Models Solve the Shell Game**|Johns Hopkins University <small>[Source](https://arxiv.org/html/2611.25210)</small>|[2611.25210](http://arxiv.org/abs/2611.25210)|null|
-|**2026-11-18**|**VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2611.25199)</small>|[2611.25199](https://arxiv.org/abs/2611.25199)|null|
 
 </div>
 
-<p class="page-summary">共 6703 篇 · 第 10 / 135 页 · 显示 451–500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 10 / 135 页 · 显示 451–500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-9.html" rel="prev">上一页</a>

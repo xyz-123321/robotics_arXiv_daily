@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.38041 2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.41192 2612.32655 2612.24470 2612.15996 2612.09399 2612.04466 2611.41120 2611.34915 2611.29421 2611.25461 2611.20787 2611.13334 2611.07417 2611.02698 2610.37098 2610.32220 2610.28018 2610.16009 2610.11810 2610.06280 2609.39153 2609.34742 2609.27408 2609.21767 2609.18210 2609.11495 2609.07135 2609.02101 2608.30142 2608.25485 2608.21357 2608.17535 2608.13267 2608.09516 2608.05049 2608.02216 2607.28463 2607.24582 2607.19288 2607.14966 2607.10797 2607.06305 2607.01748 2606.30220 2606.25246 2606.22043 2606.17639 2606.12994 2606.09428 2605.15054 2605.11727 2605.06058 2605.02206 2604.26288 2604.21346 2604.17941 2604.14866 2604.11632 2604.09167 2604.06124 2604.03556 2604.00829 2603.27942 2603.24224 2603.21701 2603.18656 2603.16445 2603.12998 2603.10300 2603.07109 2603.03857 2602.23806 2602.21035 2602.16590 2602.13041 2602.09973 2602.05809 2602.03134 2601.21815 2601.18356 2601.14251 2601.09575 2601.05547 2601.01875 2512.23028 2512.19943 2512.16201 2512.12571 2512.08524 2512.05111 2512.02814 2511.21557 2511.19111 2511.15622 2511.13283 2511.06651 2511.01458 2510.24109 2510.19818 2510.16772 2510.11852 2510.07975 2510.02778 2509.24768 2509.20751 2509.17177 2509.13289 2509.08913 2509.03895 2508.19639 2508.15222 2508.10972 2508.07630 2508.00390 2507.13089 2507.07985 2507.04741 2506.23329 2506.19651 2506.16058 2506.12009 2506.08194 2506.04158 2505.24208 2505.21382 2505.17602 2505.14246 2505.09591 2505.05130 2505.00134 2504.16082 2504.11509 2504.06010 2504.01666 2109.01134" hidden></section>
 
-<p class="page-summary">共 6703 篇 · 第 26 / 135 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 26 / 135 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>
@@ -38,6 +38,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-16**|**Fetch My Beer: Synthetic-to-real Hierarchical Policy for Smooth Pick-and-place**|Unconfirmed|[2609.18119](http://arxiv.org/abs/2609.18119)|null|
+|**2026-09-16**|**Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning**|Unconfirmed|[2609.18057](http://arxiv.org/abs/2609.18057)|null|
+|**2026-09-15**|**Tables Decoded: DELTA for Structure, TARQA for Understanding**|Unconfirmed|[2609.17458](http://arxiv.org/abs/2609.17458)|**[link](https://github.com/Tihiitborg/Tables-Decoded)**|
+|**2026-09-15**|**BrainFocus: EEG-Guided ROI Selection for Efficient Vision-Language Models**|Unconfirmed|[2609.17443](http://arxiv.org/abs/2609.17443)|null|
+|**2026-09-15**|**Vroom-Vroom at SHROOM-Visions: A Multi-Judge Committee for Detecting Hallucinated Spans in Vision-Language Outputs**|Unconfirmed|[2609.17327](http://arxiv.org/abs/2609.17327)|null|
+|**2026-09-15**|**Probe-VAD: Ordinal Likelihood Probing for Training-Free Video Anomaly Detection**|Unconfirmed|[2609.17211](http://arxiv.org/abs/2609.17211)|**[link](https://github.com/yvestine/COVAS-VAD)**|
+|**2026-09-15**|**ResLRP: The Role of Residual Cancellation in Attribution Instability in Vision Transformers**|Unconfirmed|[2609.17152](http://arxiv.org/abs/2609.17152)|null|
+|**2026-09-15**|**sensVLA: Spatially-Grounded Vision-Language-Action Model for Autonomous Wheel Loader**|Unconfirmed|[2609.17021](http://arxiv.org/abs/2609.17021)|null|
+|**2026-09-15**|**Search-Based Metamorphic Testing of Vision-Language Models in Autonomous Underwater Robotic Software**|Unconfirmed|[2609.17007](http://arxiv.org/abs/2609.17007)|null|
+|**2026-09-15**|**Symmetry-Aware Likelihood-Orbit Aggregation for Selective Left-Right Claim Verification**|Unconfirmed|[2609.17004](http://arxiv.org/abs/2609.17004)|null|
+|**2026-09-15**|**Bridging Learned Visual Perception and Symbolic Belief-Space Planning**|Unconfirmed|[2609.16884](http://arxiv.org/abs/2609.16884)|null|
+|**2026-09-15**|**TecoPrompt: Temporal-Conservative Prompt Learning for Vision-Language Models**|Unconfirmed|[2609.16858](http://arxiv.org/abs/2609.16858)|**[link](https://github.com/haji-mimi/TecoPrompt)**|
 |**2026-09-15**|**StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection**|Unconfirmed|[2609.16841](http://arxiv.org/abs/2609.16841)|null|
 |**2026-09-15**|**Efficient Quantization-Aware Distillation with Cross-Modal Alignment for Edge Vision-Language Models**|Unconfirmed|[2609.16689](http://arxiv.org/abs/2609.16689)|null|
 |**2026-09-15**|**Bridging the Perceptual Gap: Residual-Enhanced Downscaling and Manifold-Aware Perception Alignment Adaptation for NR-IQA**|Unconfirmed|[2609.16664](http://arxiv.org/abs/2609.16664)|null|
@@ -76,22 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Unconfirmed|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
 |**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|Unconfirmed|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
 |**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|Unconfirmed|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
-|**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|Unconfirmed|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
-|**2026-09-10**|**Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2609.11310](http://arxiv.org/abs/2609.11310)|null|
-|**2026-09-10**|**Beyond Benchmarks: Using VLMs to Reveal Systematic Classification Failures Under Real World Conditions**|Unconfirmed|[2609.11126](http://arxiv.org/abs/2609.11126)|null|
-|**2026-09-10**|**New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models**|Unconfirmed|[2609.11022](http://arxiv.org/abs/2609.11022)|null|
-|**2026-09-09**|**Evaluation of Vision-Language Models Across Diverse Coastal Environments**|Unconfirmed|[2609.10855](http://arxiv.org/abs/2609.10855)|null|
-|**2026-09-09**|**BodyCam-VQA: Enhanced Body-Worn Camera Video Captioning via Multimodal Reasoning and Probe Question Generation**|Unconfirmed|[2609.10815](http://arxiv.org/abs/2609.10815)|null|
-|**2026-09-09**|**Think Before You Link: Rarity, Reasoning, and Retrieval in Multilingual Entity Linking**|Unconfirmed|[2609.10745](http://arxiv.org/abs/2609.10745)|null|
-|**2026-09-09**|**Show-Harness: Just a VLM Agent Can Play Robots**|Unconfirmed|[2609.10522](http://arxiv.org/abs/2609.10522)|**[link](https://showlab.github.io/Show-Harness)**|
-|**2026-09-09**|**Can Foundation Models Moderate Online Content? Evaluating Instruction- vs. Example-Driven Policy Operationalization**|Unconfirmed|[2609.10410](http://arxiv.org/abs/2609.10410)|null|
-|**2026-09-09**|**Learning to Adapt and Calibrate: Score Distribution Alignment for Few-Shot Uncertainty Prediction in Medical VLMs**|Unconfirmed|[2609.10333](http://arxiv.org/abs/2609.10333)|null|
-|**2026-09-09**|**On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data**|Unconfirmed|[2609.10321](http://arxiv.org/abs/2609.10321)|null|
-|**2026-09-09**|**UOT-Gap: A Variational Principle for the Modality Gap in Vision-Language Models via Unbalanced Optimal Transport**|Unconfirmed|[2609.10224](http://arxiv.org/abs/2609.10224)|null|
 
 </div>
 
-<p class="page-summary">共 6703 篇 · 第 26 / 135 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 26 / 135 页 · 显示 1251–1300 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-25.html" rel="prev">上一页</a>

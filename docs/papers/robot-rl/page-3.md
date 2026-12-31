@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42096 2612.35966 2612.30343 2612.24106 2612.18140 2612.12448 2612.06923 2612.02020 2611.39775 2611.34449 2611.29610 2611.23774 2611.15389 2611.08373 2611.02391 2610.36791 2610.34649" hidden></section>
+<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42910 2612.36710 2612.31641 2612.25700 2612.19352 2612.13474 2612.08445 2612.03165 2611.40563 2611.35684 2611.30133 2611.24836 2611.18003 2611.09005 2611.03091 2610.37865 2610.34649" hidden></section>
 
-<p class="page-summary">共 814 篇 · 第 3 / 17 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 3 / 17 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -36,6 +36,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-22**|**Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments**|Unconfirmed|[2612.36621](https://arxiv.org/abs/2612.36621)|null|
+|**2026-12-22**|**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**|Unconfirmed|[2612.36461](https://arxiv.org/abs/2612.36461)|**[link](https://github.com/xiyuanyang45/FlashRobo)**|
+|**2026-12-22**|**EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents**|Tongji University <small>[Source](https://arxiv.org/html/2612.36417)</small>|[2612.36417](https://arxiv.org/abs/2612.36417)|null|
+|**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Shenzhen Yimu Technology Co <small>[Source](https://arxiv.org/html/2612.36388)</small>|[2612.36388](https://arxiv.org/abs/2612.36388)|null|
+|**2026-12-22**|**Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning**|Peking University <small>[Source](https://arxiv.org/html/2612.36350)</small>|[2612.36350](https://arxiv.org/abs/2612.36350)|null|
+|**2026-12-22**|**FLEX: Online Polygon Exploration on Grids via Flow Matching**|Unconfirmed|[2612.36295](https://arxiv.org/abs/2612.36295)|null|
+|**2026-12-22**|**PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models**|University of Technology Sydney <small>[Source](https://arxiv.org/html/2612.36206)</small>|[2612.36206](https://arxiv.org/abs/2612.36206)|**[link](https://alek5k.github.io/plan_span/)**|
+|**2026-12-22**|**Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents**|Peking University<br>Tencent IEG <small>[Source](https://arxiv.org/html/2612.36183)</small>|[2612.36183](https://arxiv.org/abs/2612.36183)|null|
+|**2026-12-22**|**EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics**|New York University<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2612.36140)</small>|[2612.36140](https://arxiv.org/abs/2612.36140)|**[link](https://github.com/HaizhouZ/enjade)**|
+|**2026-12-21**|**Noise-conditioned Q-Adjoint Anchoring**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2612.35966)</small>|[2612.35966](https://arxiv.org/abs/2612.35966)|**[link](https://github.com/brianlsy98/NQA)**|
 |**2026-12-21**|**Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2612.35965](https://arxiv.org/abs/2612.35965)|null|
 |**2026-12-21**|**Design and Control of an Open-Source Biped under Intrinsic Structural Compliance**|Openmind Research Institute<br>Jet Propulsion Laboratory <small>[Source](https://arxiv.org/html/2612.35944)</small>|[2612.35944](https://arxiv.org/abs/2612.35944)|null|
 |**2026-12-21**|**MARVEL: Safe and Resilient Multi-Agent Reinforcement Learning under Actuator-Side Attacks**|University of Connecticut<br>CT <small>[Source](https://arxiv.org/html/2612.35837)</small>|[2612.35837](https://arxiv.org/abs/2612.35837)|null|
@@ -76,20 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-19**|**DANCER: Learning Agile Visual Flight through Clutter**|College of Control Science and Engineering<br>Zhejiang University <small>[Source](https://arxiv.org/html/2612.32090)</small>|[2612.32090](https://arxiv.org/abs/2612.32090)|null|
 |**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
 |**2026-12-18**|**Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning**|Harvard University<br>EPFL <small>[Source](https://arxiv.org/html/2612.31641)</small>|[2612.31641](https://arxiv.org/abs/2612.31641)|null|
-|**2026-12-18**|**What goals are ahead? Kerl: Kernel Mean Embedding to scale RL**|Unconfirmed|[2612.31531](https://arxiv.org/abs/2612.31531)|**[link](https://github.com/Simple-Robotics/kerl)**|
-|**2026-12-18**|**Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.31359)</small>|[2612.31359](https://arxiv.org/abs/2612.31359)|null|
-|**2026-12-18**|**Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning**|The George Washington University<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.30970)</small>|[2612.30970](https://arxiv.org/abs/2612.30970)|null|
-|**2026-12-18**|**ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.30834)</small>|[2612.30834](https://arxiv.org/abs/2612.30834)|null|
-|**2026-12-18**|**REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials**|Siemens<br>Research and Predevelopment <small>[Source](https://arxiv.org/html/2612.30665)</small>|[2612.30665](https://arxiv.org/abs/2612.30665)|null|
-|**2026-12-18**|**Solis: Streaming Unified World Models for Robotic Interaction**|Unconfirmed|[2612.30630](https://arxiv.org/abs/2612.30630)|**[link](https://solis-robotics.github.io/)**|
-|**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|BXI Robotics <small>[Source](https://arxiv.org/html/2612.30626)</small>|[2612.30626](https://arxiv.org/abs/2612.30626)|**[link](https://jkyovo.github.io/PhyRes)**|
-|**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Unconfirmed|[2612.30622](https://arxiv.org/abs/2612.30622)|null|
-|**2026-12-18**|**Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing**|LAAS<br>CNRS <small>[Source](https://arxiv.org/html/2612.30428)</small>|[2612.30428](https://arxiv.org/abs/2612.30428)|**[link](https://macstepien.github.io/PAO/)**|
-|**2026-12-18**|**Factored Q-Chunking**|Imperial College London <small>[Source](https://arxiv.org/html/2612.30343)</small>|[2612.30343](https://arxiv.org/abs/2612.30343)|null|
 
 </div>
 
-<p class="page-summary">共 814 篇 · 第 3 / 17 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 3 / 17 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

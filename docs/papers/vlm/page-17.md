@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.38041 2612.30215 2612.22655 2612.14455 2612.08479 2612.02921 2611.39249 2611.32986 2611.27689 2611.25199 2611.17566 2611.12187 2611.06075 2610.41844 2610.36195 2610.31304 2610.23588 2610.14704 2610.10163 2610.05637 2609.37681 2609.31112 2609.25770 2609.21263 2609.16858 2609.10224 2609.04859 2609.00948 2608.28138 2608.24430 2608.20720 2608.17129 2608.11907 2608.07435 2608.04504 2608.01821 2607.27779 2607.23794 2607.18673 2607.14187 2607.09438 2607.05573 2607.00672 2606.29548 2606.24515 2606.20419 2606.16898 2606.12402 2606.07512 2605.14530 2605.10850 2605.05499 2605.01520 2604.24972 2604.20544 2604.17217 2604.14125 2604.11177 2604.08456 2604.05546 2604.02893 2604.00161 2603.27259 2603.23501 2603.20731 2603.18448 2603.15557 2603.12659 2603.09538 2603.06828 2603.02658 2602.23088 2602.20119 2602.15650 2602.12395 2602.09431 2602.05202 2602.01984 2601.21078 2601.17697 2601.13719 2601.08464 2601.04752 2601.00675 2512.21684 2512.18897 2512.15372 2512.11109 2512.07344 2512.04643 2512.01952 2511.21270 2511.17384 2511.15316 2511.11421 2511.05017 2510.26909 2510.23190 2510.19268 2510.14737 2510.11178 2510.07035 2510.01711 2509.24219 2509.19659 2509.15704 2509.12132 2509.08142 2509.02324 2508.18687 2508.13587 2508.10287 2508.06084 2507.17436 2507.12060 2507.07299 2507.04036 2506.22146 2506.19079 2506.15096 2506.10639 2506.07739 2506.03517 2505.23558 2505.20726 2505.16647 2505.13317 2505.08468 2505.03611 2504.20520 2504.14848 2504.10320 2504.04893 2306.09265 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.41192 2612.32655 2612.24470 2612.15996 2612.09399 2612.04466 2611.41120 2611.34915 2611.29421 2611.25461 2611.20787 2611.13334 2611.07417 2611.02698 2610.37098 2610.32220 2610.28018 2610.16009 2610.11810 2610.06280 2609.39153 2609.34742 2609.27408 2609.21767 2609.18210 2609.11495 2609.07135 2609.02101 2608.30142 2608.25485 2608.21357 2608.17535 2608.13267 2608.09516 2608.05049 2608.02216 2607.28463 2607.24582 2607.19288 2607.14966 2607.10797 2607.06305 2607.01748 2606.30220 2606.25246 2606.22043 2606.17639 2606.12994 2606.09428 2605.15054 2605.11727 2605.06058 2605.02206 2604.26288 2604.21346 2604.17941 2604.14866 2604.11632 2604.09167 2604.06124 2604.03556 2604.00829 2603.27942 2603.24224 2603.21701 2603.18656 2603.16445 2603.12998 2603.10300 2603.07109 2603.03857 2602.23806 2602.21035 2602.16590 2602.13041 2602.09973 2602.05809 2602.03134 2601.21815 2601.18356 2601.14251 2601.09575 2601.05547 2601.01875 2512.23028 2512.19943 2512.16201 2512.12571 2512.08524 2512.05111 2512.02814 2511.21557 2511.19111 2511.15622 2511.13283 2511.06651 2511.01458 2510.24109 2510.19818 2510.16772 2510.11852 2510.07975 2510.02778 2509.24768 2509.20751 2509.17177 2509.13289 2509.08913 2509.03895 2508.19639 2508.15222 2508.10972 2508.07630 2508.00390 2507.13089 2507.07985 2507.04741 2506.23329 2506.19651 2506.16058 2506.12009 2506.08194 2506.04158 2505.24208 2505.21382 2505.17602 2505.14246 2505.09591 2505.05130 2505.00134 2504.16082 2504.11509 2504.06010 2504.01666 2109.01134" hidden></section>
 
-<p class="page-summary">共 6703 篇 · 第 17 / 135 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 17 / 135 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>
@@ -38,6 +38,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-23**|**PEAR: Adaptive Advantage Reshaping for Perception and Exploration in Large Vision-Language Models**|Unconfirmed|[2610.32216](http://arxiv.org/abs/2610.32216)|null|
+|**2026-10-23**|**Depth-Dependent Safety Geometry in Vision-Language Models: Layer-Wise Localization and Bidirectional Refusal Control**|Virginia Tech <small>[Source](https://arxiv.org/html/2610.32182)</small>|[2610.32182](http://arxiv.org/abs/2610.32182)|null|
+|**2026-10-23**|**Separating Angular Alignment from Radial Ordering in Hyperbolic Vision-Language Models**|Beijing Institute<br>of Technology <small>[Source](https://arxiv.org/html/2610.32146)</small>|[2610.32146](http://arxiv.org/abs/2610.32146)|null|
+|**2026-10-22**|**Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success**|Rice University<br>NVIDIA <small>[Source](https://arxiv.org/html/2610.31670)</small>|[2610.31670](http://arxiv.org/abs/2610.31670)|**[link](https://yunfeixie233.github.io/s2/)**|
+|**2026-10-22**|**Progress Probes $P^2$ : Lightweight Runtime Monitoring for Vision-Language-Action Models**|Carnegie Mellon University<br>Cornell University <small>[Source](https://arxiv.org/html/2610.31613)</small>|[2610.31613](http://arxiv.org/abs/2610.31613)|null|
+|**2026-10-22**|**CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models**|Unconfirmed|[2610.31566](http://arxiv.org/abs/2610.31566)|**[link](https://github.com/royerlab/celltrack-bench)**|
+|**2026-10-22**|**DuoCook: An Overcooked-Inspired Benchmark for Visual Planning and Coordination**|Unconfirmed|[2610.31511](http://arxiv.org/abs/2610.31511)|null|
+|**2026-10-22**|**AgentVQA: A Unified Benchmark for Agentic Visual Understanding**|University of Maryland<br>College Park <small>[Source](https://arxiv.org/html/2610.31494)</small>|[2610.31494](http://arxiv.org/abs/2610.31494)|**[link](https://zlab-princeton.github.io/AgentVQA)**|
+|**2026-10-22**|**MoG-VLM: Efficient Video Anomaly Detection through Motion-Guided Vision-Language Models**|Unconfirmed|[2610.31478](http://arxiv.org/abs/2610.31478)|**[link](https://github.com/kdawoud91/MoG-VLM)**|
+|**2026-10-22**|**Ask About the Right Moment: Training-Free Object Identity Reasoning for Video-Language Models**|College of William &amp; Mary<br>SparcAI Inc <small>[Source](https://arxiv.org/html/2610.31471)</small>|[2610.31471](http://arxiv.org/abs/2610.31471)|null|
+|**2026-10-22**|**WeVisOne-VL: Unified Visual Perception from Objects to Pixels**|Tencent Inc <small>[Source](https://arxiv.org/html/2610.31329)</small>|[2610.31329](http://arxiv.org/abs/2610.31329)|null|
+|**2026-10-22**|**Data-Driven Vision-Language Models for Remote Sensing: A Survey**|Unconfirmed|[2610.31304](http://arxiv.org/abs/2610.31304)|null|
 |**2026-10-22**|**ReCoG: Relational Concept Graph for Training-Free Personalization**|GSAIM<br>Chung-Ang University <small>[Source](https://arxiv.org/html/2610.31282)</small>|[2610.31282](http://arxiv.org/abs/2610.31282)|null|
 |**2026-10-22**|**Diagnostic Loss: Asymmetric Supervision for Radiology Report Generation**|Jagiellonian University<br>Johns Hopkins University <small>[Source](https://arxiv.org/html/2610.30980)</small>|[2610.30980](http://arxiv.org/abs/2610.30980)|**[link](https://github.com/gmum/DLoss)**|
 |**2026-10-22**|**Watch and Learn: Teaching Visual In-Context Learning by Removing Textual Shortcuts**|IBM Research<br>Tel-Aviv University <small>[Source](https://arxiv.org/html/2610.30913)</small>|[2610.30913](http://arxiv.org/abs/2610.30913)|null|
@@ -76,22 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-20**|**VGL-stGen: Learning a shared multimodal model for lung histology and spatial transcriptomics**|Unconfirmed|[2610.28266](http://arxiv.org/abs/2610.28266)|null|
 |**2026-10-20**|**Region-Guided Food-Package Evidence Extraction and Abstention-Aware Draft R3337 Screening with Selective VLM Review**|University of the Western Cape <small>[Source](https://arxiv.org/html/2610.28211)</small>|[2610.28211](http://arxiv.org/abs/2610.28211)|null|
 |**2026-10-20**|**P $^3$ -VLM: A Point-based Alternative for Grounded 3D Vision-Language Models**|IN<br>Sofia University “St. Kliment Ohridski” <small>[Source](https://arxiv.org/html/2610.28018)</small>|[2610.28018](http://arxiv.org/abs/2610.28018)|null|
-|**2026-10-20**|**Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay**|KAIST<br>ETRI <small>[Source](https://arxiv.org/html/2610.27954)</small>|[2610.27954](http://arxiv.org/abs/2610.27954)|**[link](https://github.com/BangProx/ReTRACE)**|
-|**2026-10-20**|**In PRAISE of Attributes: Grounding Retrieval Geometry with Query-Conditioned Subspaces for Person Re-Identification**|LIVIA<br>École de technologie supérieure <small>[Source](https://arxiv.org/html/2610.27944)</small>|[2610.27944](http://arxiv.org/abs/2610.27944)|null|
-|**2026-10-20**|**Near-Duplicate Image Selection Transfers Preferences in Vision-Language Models**|MADI <small>[Source](https://arxiv.org/html/2610.27943)</small>|[2610.27943](http://arxiv.org/abs/2610.27943)|null|
-|**2026-10-20**|**EventSync: Event-Driven Memory Updates for History-Dependent Manipulation**|Renmin University of China<br>Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2610.27917)</small>|[2610.27917](http://arxiv.org/abs/2610.27917)|null|
-|**2026-10-20**|**Gaze2HOI: Gaze-Aware Intention Disambiguation for Egocentric Hand-Object Interaction Forecasting**|Beijing University of Posts and Telecommunications<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.27877)</small>|[2610.27877](http://arxiv.org/abs/2610.27877)|**[link](https://gaze2hoi.github.io/)**|
-|**2026-10-20**|**GARRET: Generative Feedback for Region Retrieval in Visual Documents**|AI Research<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2610.27829)</small>|[2610.27829](http://arxiv.org/abs/2610.27829)|null|
-|**2026-10-20**|**Give the Model a Finger: Developmentally Aligned Evaluation of Counting in Vision-Language Models**|Unconfirmed|[2610.27756](http://arxiv.org/abs/2610.27756)|null|
-|**2026-10-16**|**FedRAPP: Federated Test-Time Prompt Tuning for Vision-Language Models with Reliability-Aware Prompt Personalization**|Independent University<br>Rochester Institute of Technology <small>[Source](https://arxiv.org/html/2610.23705)</small>|[2610.23705](http://arxiv.org/abs/2610.23705)|null|
-|**2026-10-16**|**FlexPart: Text-Controlled Semantics-Aware 3D Part Segmentation at Flexible Granularity**|The University of Hong Kong<br>Tencent Hunyuan <small>[Source](https://arxiv.org/html/2610.23659)</small>|[2610.23659](http://arxiv.org/abs/2610.23659)|null|
-|**2026-10-16**|**A Language-Informed Loss for Visual Generation**|Stanford University <small>[Source](https://arxiv.org/html/2610.23653)</small>|[2610.23653](http://arxiv.org/abs/2610.23653)|**[link](https://suchiragarwal.com/lilie)**|
-|**2026-10-16**|**Not Every Mention Is a Claim: Rethinking Object Hallucination Detection in Vision-Language Models**|National Chengchi University<br>Texas A&amp;M University <small>[Source](https://arxiv.org/html/2610.23610)</small>|[2610.23610](http://arxiv.org/abs/2610.23610)|null|
-|**2026-10-16**|**Enhancing RAG-based Medical VQA with Gated Multimodal Representations**|Lab<br>IN <small>[Source](https://arxiv.org/html/2610.23588)</small>|[2610.23588](http://arxiv.org/abs/2610.23588)|null|
 
 </div>
 
-<p class="page-summary">共 6703 篇 · 第 17 / 135 页 · 显示 801–850 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6715 篇 · 第 17 / 135 页 · 显示 801–850 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-16.html" rel="prev">上一页</a>

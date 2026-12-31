@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.37604 2612.29055 2612.17873 2612.10029 2612.01678 2611.36413 2611.23916 2611.06523 2610.16604 2609.29176 2608.28693 2607.11603 2606.09286 2604.19102 2603.12263 2602.05596 2512.12208 2511.03571 2509.23852 2508.09960 2506.10170 2505.03729 1607.08525 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.39744 2612.30343 2612.19342 2612.11498 2612.03087 2611.38331 2611.26293 2611.08857 2610.24559 2609.36558 2609.05361 2607.15163 2606.15915 2604.27583 2603.15612 2602.10069 2512.21573 2511.09141 2510.01843 2508.12252 2506.15146 2505.07634 2210.10151 1411.3525" hidden></section>
 
-<p class="page-summary">共 1153 篇 · 第 1 / 24 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 1 / 24 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -33,6 +33,14 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-30**|**AnthroVLA: Towards Human-Like Whole-Body Intelligence**|Unconfirmed|[2612.49157](https://arxiv.org/abs/2612.49157)|**[link](https://galaxygeneralrobotics.github.io/anthrovla/)**|
+|**2026-12-30**|**Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation**|Robotics<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2612.49133)</small>|[2612.49133](https://arxiv.org/abs/2612.49133)|**[link](https://Liwei-Zhu.github.io/A2G/)**|
+|**2026-12-30**|**QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning**|ETH Zurich<br>Amazon FAR <small>[Source](https://arxiv.org/html/2612.49114)</small>|[2612.49114](https://arxiv.org/abs/2612.49114)|**[link](https://thomasbi.me/qmimic)**|
+|**2026-12-30**|**Test-Time Morphology Adaptation for Shared Model-Based Control**|College of Intelligent Robotics and Advanced Manufacturing<br>Fudan University <small>[Source](https://arxiv.org/html/2612.48252)</small>|[2612.48252](https://arxiv.org/abs/2612.48252)|null|
+|**2026-12-30**|**Dobot Robotics: Lean Vision-Language Flow Matching for Whole-Body Humanoid Loco-Manipulation**|Unconfirmed|[2612.47654](https://arxiv.org/abs/2612.47654)|null|
+|**2026-12-30**|**Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients**|New York University<br>NYU <small>[Source](https://arxiv.org/html/2612.47591)</small>|[2612.47591](https://arxiv.org/abs/2612.47591)|**[link](https://ai4ce.github.io/signal_mpc/)**|
+|**2026-12-29**|**One Trajectory, Whole-Body Control**|Unconfirmed|[2612.47406](https://arxiv.org/abs/2612.47406)|null|
+|**2026-12-29**|**Pain as a Common Interface Between Failure Models and Robot Policies**|University of Stuttgart <small>[Source](https://arxiv.org/html/2612.47391)</small>|[2612.47391](https://arxiv.org/abs/2612.47391)|**[link](https://github.com/SafeAutonomousIntelligence/pain-policy)**|
 |**2026-12-29**|**OmniTree: Overcoming Cross-Motion Optimization Conflicts in Humanoid Motion Tracking via Conflict-Driven Expert Tree**|Unconfirmed|[2612.46645](https://arxiv.org/abs/2612.46645)|null|
 |**2026-12-29**|**ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization**|Global College<br>Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2612.46631)</small>|[2612.46631](https://arxiv.org/abs/2612.46631)|null|
 |**2026-12-29**|**Do Humanoid Motion Trackers Execute the Flights They Are Asked For? A Flight-Event Audit**|Dalian University of Technology <small>[Source](https://arxiv.org/html/2612.46197)</small>|[2612.46197](https://arxiv.org/abs/2612.46197)|null|
@@ -75,18 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-23**|**SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller**|Mohamed bin Zayed University of Artificial Intelligence<br>Zhejiang Chenjing Intelligent Technology Co <small>[Source](https://arxiv.org/html/2612.39819)</small>|[2612.39819](https://arxiv.org/abs/2612.39819)|**[link](https://rcl-robotics.github.io/ssparc-project/)**|
 |**2026-12-23**|**MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2612.39768)</small>|[2612.39768](https://arxiv.org/abs/2612.39768)|null|
 |**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Unconfirmed|[2612.39744](https://arxiv.org/abs/2612.39744)|null|
-|**2026-12-23**|**LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control**|Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.39159)</small>|[2612.39159](https://arxiv.org/abs/2612.39159)|null|
-|**2026-12-23**|**Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives**|Unconfirmed|[2612.39146](https://arxiv.org/abs/2612.39146)|**[link](https://tohoku-neurobotics.github.io/aimp)**|
-|**2026-12-23**|**Fine-Tuning World Models Without Losing Their Sense of External Forces**|University of Notre Dame <small>[Source](https://arxiv.org/html/2612.38820)</small>|[2612.38820](https://arxiv.org/abs/2612.38820)|null|
-|**2026-12-23**|**Analytical Differentiation of Rigid-Body Dynamics: A Tutorial with Articulus**|Unconfirmed|[2612.38728](https://arxiv.org/abs/2612.38728)|**[link](https://lar.upatras.gr/articulus)**|
-|**2026-12-23**|**ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker**|The Hong Kong University of Science and Technology (Guangzhou)<br>New York University <small>[Source](https://arxiv.org/html/2612.38709)</small>|[2612.38709](https://arxiv.org/abs/2612.38709)|null|
-|**2026-12-23**|**AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds**|University at Buffalo<br>SUNY <small>[Source](https://arxiv.org/html/2612.38400)</small>|[2612.38400](https://arxiv.org/abs/2612.38400)|null|
-|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Stanford University<br>Rovo Labs <small>[Source](https://arxiv.org/html/2612.37691)</small>|[2612.37691](https://arxiv.org/abs/2612.37691)|null|
-|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.37604)</small>|[2612.37604](https://arxiv.org/abs/2612.37604)|null|
 
 </div>
 
-<p class="page-summary">共 1153 篇 · 第 1 / 24 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1162 篇 · 第 1 / 24 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

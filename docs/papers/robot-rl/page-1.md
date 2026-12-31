@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42096 2612.35966 2612.30343 2612.24106 2612.18140 2612.12448 2612.06923 2612.02020 2611.39775 2611.34449 2611.29610 2611.23774 2611.15389 2611.08373 2611.02391 2610.36791 2610.34649" hidden></section>
+<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42910 2612.36710 2612.31641 2612.25700 2612.19352 2612.13474 2612.08445 2612.03165 2611.40563 2611.35684 2611.30133 2611.24836 2611.18003 2611.09005 2611.03091 2610.37865 2610.34649" hidden></section>
 
-<p class="page-summary">共 814 篇 · 第 1 / 17 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 1 / 17 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
@@ -33,6 +33,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-30**|**QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning**|ETH Zurich<br>Amazon FAR <small>[Source](https://arxiv.org/html/2612.49114)</small>|[2612.49114](https://arxiv.org/abs/2612.49114)|**[link](https://thomasbi.me/qmimic)**|
+|**2026-12-30**|**HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning**|Unconfirmed|[2612.48879](https://arxiv.org/abs/2612.48879)|null|
+|**2026-12-30**|**More is different: Asymmetric kinematics unlocks scaling law of agile multi-legged locomotion**|Pennsylvania State University<br>University Park <small>[Source](https://arxiv.org/html/2612.48841)</small>|[2612.48841](https://arxiv.org/abs/2612.48841)|null|
+|**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Unconfirmed|[2612.48731](https://arxiv.org/abs/2612.48731)|null|
+|**2026-12-30**|**Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers**|Unconfirmed|[2612.48138](https://arxiv.org/abs/2612.48138)|null|
+|**2026-12-30**|**OpenMotion: Open Infrastructure for Building and Benchmarking Legged Controllers**|Unconfirmed|[2612.47947](https://arxiv.org/abs/2612.47947)|**[link](https://github.com/Philip-Niu/OpenMotion)**|
+|**2026-12-30**|**RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks**|AI<br>Institute of AI <small>[Source](https://arxiv.org/html/2612.47917)</small>|[2612.47917](https://arxiv.org/abs/2612.47917)|null|
+|**2026-12-30**|**Entity-Centric Exploration through Latent Dynamics for Visual Reinforcement Learning**|The University of Texas at Austin<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.47771)</small>|[2612.47771](https://arxiv.org/abs/2612.47771)|null|
+|**2026-12-30**|**IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner**|Columbia University<br>Université de Montréal &amp; Mila <small>[Source](https://arxiv.org/html/2612.47745)</small>|[2612.47745](https://arxiv.org/abs/2612.47745)|null|
+|**2026-12-29**|**Pain as a Common Interface Between Failure Models and Robot Policies**|University of Stuttgart <small>[Source](https://arxiv.org/html/2612.47391)</small>|[2612.47391](https://arxiv.org/abs/2612.47391)|**[link](https://github.com/SafeAutonomousIntelligence/pain-policy)**|
 |**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.47051)</small>|[2612.47051](https://arxiv.org/abs/2612.47051)|null|
 |**2026-12-29**|**Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles**|Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2612.47032)</small>|[2612.47032](https://arxiv.org/abs/2612.47032)|null|
 |**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Shanghai Jiao Tong University<br>Worldline Lab <small>[Source](https://arxiv.org/html/2612.46910)</small>|[2612.46910](https://arxiv.org/abs/2612.46910)|null|
@@ -73,20 +83,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-26**|**RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves**|Unconfirmed|[2612.43061](https://arxiv.org/abs/2612.43061)|**[link](https://RUA-RSI.github.io)**|
 |**2026-12-26**|**MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents**|SenseTime Research<br>Tsinghua University <small>[Source](https://arxiv.org/html/2612.43021)</small>|[2612.43021](https://arxiv.org/abs/2612.43021)|**[link](https://github.com/HumyuShi/MidRobo)**|
 |**2026-12-26**|**Coordinated Multi-Arm Action Chunks with Factorized Actors and Joint Critics**|King Fahd University of Petroleum &amp; Minerals<br>Kobe University <small>[Source](https://arxiv.org/html/2612.42910)</small>|[2612.42910](https://arxiv.org/abs/2612.42910)|null|
-|**2026-12-26**|**Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies**|Unconfirmed|[2612.42851](https://arxiv.org/abs/2612.42851)|null|
-|**2026-12-26**|**MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place**|Tongji University<br>WorldMind <small>[Source](https://arxiv.org/html/2612.42819)</small>|[2612.42819](https://arxiv.org/abs/2612.42819)|**[link](https://orcabotics.github.io/melt/)**|
-|**2026-12-26**|**ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks**|University of Science and Technology of China<br>Xi&#x27;an Jiaotong-Liverpool University <small>[Source](https://arxiv.org/html/2612.42731)</small>|[2612.42731](https://arxiv.org/abs/2612.42731)|null|
-|**2026-12-26**|**Narua-0: An Agentic-Native Model for Embodied Navigation**|EvoVerse Lab at Shenzhen Research Institute of Big Data<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2612.42510)</small>|[2612.42510](https://arxiv.org/abs/2612.42510)|**[link](https://github.com/Evoverse-Lab/Narua-0)**|
-|**2026-12-26**|**RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation**|Northwestern University <small>[Source](https://arxiv.org/html/2612.42508)</small>|[2612.42508](https://arxiv.org/abs/2612.42508)|**[link](https://jasonshiii.github.io/RoboTisan/)**|
-|**2026-12-26**|**Learning Task-Relevant Gaze for Robust Visual Navigation**|University of Michigan<br>AI <small>[Source](https://arxiv.org/html/2612.42457)</small>|[2612.42457](https://arxiv.org/abs/2612.42457)|**[link](https://foveanav.github.io/)**|
-|**2026-12-25**|**DexHarness: Harness Learning for Dexterous Manipulation**|KRAFTON<br>AI <small>[Source](https://arxiv.org/html/2612.42300)</small>|[2612.42300](https://arxiv.org/abs/2612.42300)|**[link](https://krafton.ai/blog/dexharness/)**|
-|**2026-12-25**|**EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs**|Unconfirmed|[2612.42242](https://arxiv.org/abs/2612.42242)|null|
-|**2026-12-25**|**AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms**|Shanghai Innovation Institute<br>College of Future Information Technology <small>[Source](https://arxiv.org/html/2612.42238)</small>|[2612.42238](https://arxiv.org/abs/2612.42238)|null|
-|**2026-12-25**|**Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.42096)</small>|[2612.42096](https://arxiv.org/abs/2612.42096)|null|
 
 </div>
 
-<p class="page-summary">共 814 篇 · 第 1 / 17 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 1 / 17 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>

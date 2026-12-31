@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2026-12-30 14:11（北京时间）。
+最近成功抓取：2026-12-31 14:10（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42096 2612.35966 2612.30343 2612.24106 2612.18140 2612.12448 2612.06923 2612.02020 2611.39775 2611.34449 2611.29610 2611.23774 2611.15389 2611.08373 2611.02391 2610.36791 2610.34649" hidden></section>
+<section class="reading-box" data-topic="robot-rl" aria-label="Robot RL and Adaptation 阅读记录" data-page-ends="2612.42910 2612.36710 2612.31641 2612.25700 2612.19352 2612.13474 2612.08445 2612.03165 2611.40563 2611.35684 2611.30133 2611.24836 2611.18003 2611.09005 2611.03091 2610.37865 2610.34649" hidden></section>
 
-<p class="page-summary">共 814 篇 · 第 2 / 17 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 2 / 17 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
@@ -35,6 +35,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-26**|**Feel2Improve: Understanding RL Refinement of Visuotactile Diffusion Policies**|Unconfirmed|[2612.42851](https://arxiv.org/abs/2612.42851)|null|
+|**2026-12-26**|**MELT: Multiscale Point Tokens for Zero-Shot Sim-to-Real Pick-and-Place**|Tongji University<br>WorldMind <small>[Source](https://arxiv.org/html/2612.42819)</small>|[2612.42819](https://arxiv.org/abs/2612.42819)|**[link](https://orcabotics.github.io/melt/)**|
+|**2026-12-26**|**ReFlex: Real-Time Failure Monitoring and Pose-Adaptive Recovery Across Tasks**|University of Science and Technology of China<br>Xi&#x27;an Jiaotong-Liverpool University <small>[Source](https://arxiv.org/html/2612.42731)</small>|[2612.42731](https://arxiv.org/abs/2612.42731)|null|
+|**2026-12-26**|**Narua-0: An Agentic-Native Model for Embodied Navigation**|EvoVerse Lab at Shenzhen Research Institute of Big Data<br>The Chinese University of Hong Kong, Shenzhen <small>[Source](https://arxiv.org/html/2612.42510)</small>|[2612.42510](https://arxiv.org/abs/2612.42510)|**[link](https://github.com/Evoverse-Lab/Narua-0)**|
+|**2026-12-26**|**RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation**|Northwestern University <small>[Source](https://arxiv.org/html/2612.42508)</small>|[2612.42508](https://arxiv.org/abs/2612.42508)|**[link](https://jasonshiii.github.io/RoboTisan/)**|
+|**2026-12-26**|**Learning Task-Relevant Gaze for Robust Visual Navigation**|University of Michigan<br>AI <small>[Source](https://arxiv.org/html/2612.42457)</small>|[2612.42457](https://arxiv.org/abs/2612.42457)|**[link](https://foveanav.github.io/)**|
+|**2026-12-25**|**DexHarness: Harness Learning for Dexterous Manipulation**|KRAFTON<br>AI <small>[Source](https://arxiv.org/html/2612.42300)</small>|[2612.42300](https://arxiv.org/abs/2612.42300)|**[link](https://krafton.ai/blog/dexharness/)**|
+|**2026-12-25**|**EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs**|Unconfirmed|[2612.42242](https://arxiv.org/abs/2612.42242)|null|
+|**2026-12-25**|**AtomBFM: A Humanoid Behavior Foundation Model with Composable and Extensible Control Atoms**|Shanghai Innovation Institute<br>College of Future Information Technology <small>[Source](https://arxiv.org/html/2612.42238)</small>|[2612.42238](https://arxiv.org/abs/2612.42238)|null|
+|**2026-12-25**|**Residual Reinforcement Learning for Policy Optimization in Dual-Arm Cooperative Manipulation**|University of Science and Technology of China <small>[Source](https://arxiv.org/html/2612.42096)</small>|[2612.42096](https://arxiv.org/abs/2612.42096)|null|
 |**2026-12-25**|**Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning**|Beihang University<br>Beijing Institute for General Artificial IntelligenceEqual contributors <small>[Source](https://arxiv.org/html/2612.42070)</small>|[2612.42070](https://arxiv.org/abs/2612.42070)|null|
 |**2026-12-25**|**Uni-MemRSI: Recursive Self-Improvement through Generalizable Memory for Robot-Use Agents**|AI<br>Harbin Institute of Technology <small>[Source](https://arxiv.org/html/2612.41662)</small>|[2612.41662](https://arxiv.org/abs/2612.41662)|null|
 |**2026-12-24**|**LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis**|Unconfirmed|[2612.41600](https://arxiv.org/abs/2612.41600)|null|
@@ -75,20 +85,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-22**|**RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents**|The Hong Kong Polytechnic University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.37516)</small>|[2612.37516](https://arxiv.org/abs/2612.37516)|**[link](https://github.com/xwzhang221/RUA-Arena)**|
 |**2026-12-22**|**ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning**|Unconfirmed|[2612.37085](https://arxiv.org/abs/2612.37085)|null|
 |**2026-12-22**|**Generalizable Hip Exoskeleton Control for Community Ambulation via Sim-to-real Reinforcement Learning and Online Optimization**|Unconfirmed|[2612.36710](https://arxiv.org/abs/2612.36710)|null|
-|**2026-12-22**|**Learning Symbolic Control Barrier Functions for Efficient and Safe Navigation in Geometrically Irregular Environments**|Unconfirmed|[2612.36621](https://arxiv.org/abs/2612.36621)|null|
-|**2026-12-22**|**FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning**|Unconfirmed|[2612.36461](https://arxiv.org/abs/2612.36461)|**[link](https://github.com/xiyuanyang45/FlashRobo)**|
-|**2026-12-22**|**EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents**|Tongji University <small>[Source](https://arxiv.org/html/2612.36417)</small>|[2612.36417](https://arxiv.org/abs/2612.36417)|null|
-|**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Shenzhen Yimu Technology Co <small>[Source](https://arxiv.org/html/2612.36388)</small>|[2612.36388](https://arxiv.org/abs/2612.36388)|null|
-|**2026-12-22**|**Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning**|Peking University <small>[Source](https://arxiv.org/html/2612.36350)</small>|[2612.36350](https://arxiv.org/abs/2612.36350)|null|
-|**2026-12-22**|**FLEX: Online Polygon Exploration on Grids via Flow Matching**|Unconfirmed|[2612.36295](https://arxiv.org/abs/2612.36295)|null|
-|**2026-12-22**|**PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models**|University of Technology Sydney <small>[Source](https://arxiv.org/html/2612.36206)</small>|[2612.36206](https://arxiv.org/abs/2612.36206)|**[link](https://alek5k.github.io/plan_span/)**|
-|**2026-12-22**|**Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents**|Peking University<br>Tencent IEG <small>[Source](https://arxiv.org/html/2612.36183)</small>|[2612.36183](https://arxiv.org/abs/2612.36183)|null|
-|**2026-12-22**|**EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics**|New York University<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2612.36140)</small>|[2612.36140](https://arxiv.org/abs/2612.36140)|**[link](https://github.com/HaizhouZ/enjade)**|
-|**2026-12-21**|**Noise-conditioned Q-Adjoint Anchoring**|The University of Texas at Austin <small>[Source](https://arxiv.org/html/2612.35966)</small>|[2612.35966](https://arxiv.org/abs/2612.35966)|**[link](https://github.com/brianlsy98/NQA)**|
 
 </div>
 
-<p class="page-summary">共 814 篇 · 第 2 / 17 页 · 显示 51–100 篇 · 每页 50 篇</p>
+<p class="page-summary">共 824 篇 · 第 2 / 17 页 · 显示 51–100 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-1.html" rel="prev">上一页</a>
