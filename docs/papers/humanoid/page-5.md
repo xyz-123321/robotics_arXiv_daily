@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.39744 2612.30343 2612.19342 2612.11498 2612.03087 2611.38331 2611.26293 2611.08857 2610.24559 2609.36558 2609.05361 2607.15163 2606.15915 2604.27583 2603.15612 2602.10069 2512.21573 2511.09141 2510.01843 2508.12252 2506.15146 2505.07634 2210.10151 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.41209 2612.32134 2612.21739 2612.12622 2612.05191 2611.39503 2611.27648 2611.14981 2610.28431 2610.00718 2609.15195 2607.20345 2606.19769 2605.11972 2603.22759 2602.14551 2601.07052 2511.17603 2510.07882 2509.03222 2507.04140 2505.19026 2503.11020 1411.3525" hidden></section>
 
-<p class="page-summary">共 1162 篇 · 第 5 / 24 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1172 篇 · 第 5 / 24 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>
@@ -38,6 +38,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-08**|**HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning**|Unconfirmed|[2612.12609](https://arxiv.org/abs/2612.12609)|null|
+|**2026-12-08**|**RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real**|Unconfirmed|[2612.12589](https://arxiv.org/abs/2612.12589)|null|
+|**2026-12-08**|**Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction**|Singapore Management University<br>Harbin Institute of Technology, Shenzhen <small>[Source](https://arxiv.org/html/2612.12429)</small>|[2612.12429](https://arxiv.org/abs/2612.12429)|null|
+|**2026-12-08**|**ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies**|University of Georgia<br>Northeastern University <small>[Source](https://arxiv.org/html/2612.12375)</small>|[2612.12375](https://arxiv.org/abs/2612.12375)|null|
+|**2026-12-08**|**AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing**|University of Southern California <small>[Source](https://arxiv.org/html/2612.12289)</small>|[2612.12289](https://arxiv.org/abs/2612.12289)|null|
+|**2026-12-07**|**Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids**|Unconfirmed|[2612.12202](https://arxiv.org/abs/2612.12202)|**[link](https://listen-speak-move.github.io)**|
+|**2026-12-07**|**Scalable Simulation of Humanoid Walking on Sand with Learned Contact**|NVIDIA<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2612.12146)</small>|[2612.12146](https://arxiv.org/abs/2612.12146)|null|
+|**2026-12-07**|**Kinodynamic Motion Diffusion via Temporal-Difference Learning**|Meta<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.12040)</small>|[2612.12040](https://arxiv.org/abs/2612.12040)|null|
+|**2026-12-07**|**HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks**|Unconfirmed|[2612.11989](https://arxiv.org/abs/2612.11989)|null|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Nanyang Technological University<br>University of Trento <small>[Source](https://arxiv.org/html/2612.11498)</small>|[2612.11498](https://arxiv.org/abs/2612.11498)|**[link](https://humanoidworld.github.io/)**|
 |**2026-12-07**|**Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal**|Institute for Systems and Robotics (ISR-Lisboa)<br>Instituto Superior Técnico <small>[Source](https://arxiv.org/html/2612.11355)</small>|[2612.11355](https://arxiv.org/abs/2612.11355)|null|
 |**2026-12-07**|**A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots**|Unconfirmed|[2612.11214](https://arxiv.org/abs/2612.11214)|null|
 |**2026-12-07**|**The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception**|DFKI<br>TU Darmstadt <small>[Source](https://arxiv.org/html/2612.11084)</small>|[2612.11084](https://arxiv.org/abs/2612.11084)|**[link](https://aditya.bhatts.org/TheBlindSkateboarder)**|
@@ -67,7 +77,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-04**|**AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments**|Unconfirmed|[2612.06980](https://arxiv.org/abs/2612.06980)|null|
 |**2026-12-04**|**CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation**|Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.06923)</small>|[2612.06923](https://arxiv.org/abs/2612.06923)|null|
 |**2026-12-04**|**Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics**|Unconfirmed|[2612.06920](https://arxiv.org/abs/2612.06920)|**[link](https://github.com/By-Crux/thinking-faster)**|
-|**2026-12-03**|**$Ψ_{0.1}$ : A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation**|USC Physical Superintelligence Lab<br>Texas A&amp;M University <small>[Source](https://arxiv.org/html/2612.06431)</small>|[2612.06431](https://arxiv.org/abs/2612.06431)|null|
+|**2026-12-03**|**$Ψ_{0.1}$ : A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation**|USC<br>Lab <small>[Source](https://arxiv.org/html/2612.06431)</small>|[2612.06431](https://arxiv.org/abs/2612.06431)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|University of Washington <small>[Source](https://arxiv.org/html/2612.06297)</small>|[2612.06297](https://arxiv.org/abs/2612.06297)|**[link](https://research.nvidia.com/labs/amri/projects/RoboLINE)**|
 |**2026-12-03**|**Language to Co-Design (L2D): Towards Self Evolving Robots**|University of California, San Diego <small>[Source](https://arxiv.org/html/2612.06259)</small>|[2612.06259](https://arxiv.org/abs/2612.06259)|**[link](https://an-axolotl.github.io/Language-Co-Design/)**|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Unconfirmed|[2612.06159](https://arxiv.org/abs/2612.06159)|null|
@@ -78,20 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-03**|**Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control**|Humanoid Robotics (Shanghai) Co<br>Beijing Institute <small>[Source](https://arxiv.org/html/2612.05318)</small>|[2612.05318](https://arxiv.org/abs/2612.05318)|null|
 |**2026-12-03**|**Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers**|Unconfirmed|[2612.05294](https://arxiv.org/abs/2612.05294)|null|
 |**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|University of Chinese Academy of Sciences<br>Noetix Robotics <small>[Source](https://arxiv.org/html/2612.05191)</small>|[2612.05191](https://arxiv.org/abs/2612.05191)|null|
-|**2026-12-03**|**HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions**|UST (University of Science and Technology)<br>ETRI <small>[Source](https://arxiv.org/html/2612.05026)</small>|[2612.05026](https://arxiv.org/abs/2612.05026)|**[link](https://scholarchoi-yjchoi.github.io/HuGEM/)**|
-|**2026-12-02**|**EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying**|University of Michigan <small>[Source](https://arxiv.org/html/2612.04361)</small>|[2612.04361](https://arxiv.org/abs/2612.04361)|**[link](https://chloeqxq.github.io/egoco/)**|
-|**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Shanghang ZhangPeking University <small>[Source](https://arxiv.org/html/2612.04358)</small>|[2612.04358](https://arxiv.org/abs/2612.04358)|**[link](https://wang-yinxi.github.io/SomaWAM/)**|
-|**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Southeast University<br>Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2612.03948)</small>|[2612.03948](https://arxiv.org/abs/2612.03948)|null|
-|**2026-12-02**|**Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control**|Unconfirmed|[2612.03794](https://arxiv.org/abs/2612.03794)|null|
-|**2026-12-02**|**What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid**|Menlo Research <small>[Source](https://arxiv.org/html/2612.03747)</small>|[2612.03747](https://arxiv.org/abs/2612.03747)|**[link](https://github.com/menloresearch/cyclotron)**|
-|**2026-12-02**|**Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation**|Unconfirmed|[2612.03218](https://arxiv.org/abs/2612.03218)|null|
-|**2026-12-02**|**State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots**|Tokyo University of Science<br>CNRS <small>[Source](https://arxiv.org/html/2612.03166)</small>|[2612.03166](https://arxiv.org/abs/2612.03166)|null|
-|**2026-12-02**|**BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments**|Unconfirmed|[2612.03153](https://arxiv.org/abs/2612.03153)|null|
-|**2026-12-02**|**Safety-Conditioned Motion Tracking for Humanoid Robots**|Amazon FAR<br>Stanford University <small>[Source](https://arxiv.org/html/2612.03087)</small>|[2612.03087](https://arxiv.org/abs/2612.03087)|null|
 
 </div>
 
-<p class="page-summary">共 1162 篇 · 第 5 / 24 页 · 显示 201–250 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1172 篇 · 第 5 / 24 页 · 显示 201–250 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-4.html" rel="prev">上一页</a>

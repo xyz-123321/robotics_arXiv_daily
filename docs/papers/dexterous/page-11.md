@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.30343 2612.14623 2612.01678 2611.31535 2611.08939 2610.25961 2610.03278 2609.16586 2607.28625 2606.19340 2605.19104 2603.22263 2602.10105 2512.01022 2510.08475 2506.19212 2504.14712 1603.06348" hidden></section>
 
-<p class="page-summary">共 889 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>
@@ -38,6 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-06-17**|**Do as I Do: Dexterous Manipulation Data from Everyday Human Videos**|Unconfirmed|[2606.19333](http://arxiv.org/abs/2606.19333)|**[link](https://do-as-i-do.com/)**|
+|**2026-06-17**|**HT-Bench: Benchmarking and Learning Dexterous Full-Hand Tactile Representations with Egocentric Vision**|Unconfirmed|[2606.19161](http://arxiv.org/abs/2606.19161)|null|
+|**2026-06-16**|**WireCraft: A Simulation Benchmark for Industrial DLO Manipulation**|Unconfirmed|[2606.18097](http://arxiv.org/abs/2606.18097)|null|
+|**2026-06-16**|**MuseVLA: An Adaptive Multimodal Sensing Vision-Language-Action Model for Robotic Manipulation**|Unconfirmed|[2606.17598](http://arxiv.org/abs/2606.17598)|**[link](https://github.com/microsoft/MuseVLA)**|
+|**2026-06-16**|**DexLink Hand: A Compact, Affordable, 16-DOF Linkage-Driven Hand with Human-Like Dexterity**|Unconfirmed|[2606.17418](http://arxiv.org/abs/2606.17418)|null|
+|**2026-06-15**|**Contrastive Action-Image Pre-training for Visuomotor Control**|Unconfirmed|[2606.17256](http://arxiv.org/abs/2606.17256)|null|
 |**2026-06-18**|**T-Rex: Tactile-Reactive Dexterous Manipulation**|Unconfirmed|[2606.17055](http://arxiv.org/abs/2606.17055)|**[link](https://tactile-rex.github.io/)**|
 |**2026-06-15**|**ROVE: Unlocking Human Interventions for Humanoid Manipulation via Reinforcement Learning**|Unconfirmed|[2606.17011](http://arxiv.org/abs/2606.17011)|null|
 |**2026-06-15**|**V2P-Manip: Learning Dexterous Manipulation from Monocular Human Videos**|Unconfirmed|[2606.16436](http://arxiv.org/abs/2606.16436)|null|
@@ -82,16 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-05-20**|**Safe and Steerable Geometric Motion Policies for Robotic Dexterous Manipulation**|Unconfirmed|[2605.21811](http://arxiv.org/abs/2605.21811)|**[link](https://tml.stanford.edu/safe-pbds)**|
 |**2026-05-20**|**Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer**|Unconfirmed|[2605.21330](http://arxiv.org/abs/2605.21330)|null|
 |**2026-05-18**|**Neural Operators for Design-Space Surrogate Modeling of Tendon-Actuated Continuum Robots**|Unconfirmed|[2605.19104](http://arxiv.org/abs/2605.19104)|null|
-|**2026-05-18**|**DexHoldem: Playing Texas Hold'em with Dexterous Embodied System**|Unconfirmed|[2605.18727](http://arxiv.org/abs/2605.18727)|null|
-|**2026-05-18**|**Dexora: Open-source VLA for High-DoF Bimanual Dexterity**|Unconfirmed|[2605.18722](http://arxiv.org/abs/2605.18722)|null|
-|**2026-05-18**|**A Dexterous and Compliant Gripper With Soft Hydraulic Actuation for Microgravity Manipulation**|Unconfirmed|[2605.17851](http://arxiv.org/abs/2605.17851)|null|
-|**2026-05-17**|**Visual Sculpting: Visually-Aligned Planning Representations for Long-Horizon Robot Clay Sculpting**|Unconfirmed|[2605.17556](http://arxiv.org/abs/2605.17556)|null|
-|**2026-05-14**|**Hand-in-the-Loop: Improving Dexterous VLA via Seamless Interventional Correction**|Unconfirmed|[2605.15157](http://arxiv.org/abs/2605.15157)|null|
-|**2026-05-13**|**Towards Robotic Dexterous Hand Intelligence: A Survey**|Unconfirmed|[2605.13925](http://arxiv.org/abs/2605.13925)|null|
 
 </div>
 
-<p class="page-summary">共 889 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 11 / 18 页 · 显示 501–550 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-10.html" rel="prev">上一页</a>

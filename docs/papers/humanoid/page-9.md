@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.39744 2612.30343 2612.19342 2612.11498 2612.03087 2611.38331 2611.26293 2611.08857 2610.24559 2609.36558 2609.05361 2607.15163 2606.15915 2604.27583 2603.15612 2602.10069 2512.21573 2511.09141 2510.01843 2508.12252 2506.15146 2505.07634 2210.10151 1411.3525" hidden></section>
+<section class="reading-box" data-topic="humanoid" aria-label="Humanoid 阅读记录" data-page-ends="2612.41209 2612.32134 2612.21739 2612.12622 2612.05191 2611.39503 2611.27648 2611.14981 2610.28431 2610.00718 2609.15195 2607.20345 2606.19769 2605.11972 2603.22759 2602.14551 2601.07052 2511.17603 2510.07882 2509.03222 2507.04140 2505.19026 2503.11020 1411.3525" hidden></section>
 
-<p class="page-summary">共 1162 篇 · 第 9 / 24 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1172 篇 · 第 9 / 24 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -38,6 +38,16 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-11-11**|**Can I join you? Extended Social Force Based Model with Predictive Control and Barrier Functions for Humanoid Group Repositioning Amidst Obstacles**|Simon Fraser University<br>BC <small>[Source](https://arxiv.org/html/2611.14853)</small>|[2611.14853](https://arxiv.org/abs/2611.14853)|null|
+|**2026-11-10**|**Personalized Affective Perception via Continual Learning in Human-Agent Negotiation**|Unconfirmed|[2611.14247](http://arxiv.org/abs/2611.14247)|null|
+|**2026-11-10**|**ReACT: Reflection-Consistent Modulation and Cross-Load Consistency for Humanoid Velocity Tracking Under Asymmetric Loads**|The Hong Kong Polytechnic University<br>College of Information Science and Technology <small>[Source](https://arxiv.org/html/2611.13929)</small>|[2611.13929](http://arxiv.org/abs/2611.13929)|null|
+|**2026-11-16**|**AHEADance: Anticipatory Humanoid Dance from Streaming Audio**|Unconfirmed|[2611.13370](http://arxiv.org/abs/2611.13370)|null|
+|**2026-11-09**|**Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation**|University of Genoa<br>DIBRIS <small>[Source](https://arxiv.org/html/2611.12409)</small>|[2611.12409](http://arxiv.org/abs/2611.12409)|null|
+|**2026-11-08**|**HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2611.11665)</small>|[2611.11665](http://arxiv.org/abs/2611.11665)|null|
+|**2026-11-07**|**RoboMoCap: A Large-Scale Whole-Body Motion Capture Dataset with Egocentric Vision for Robot Learning**|National University of Singapore<br>BitRobot <small>[Source](https://arxiv.org/html/2611.10994)</small>|[2611.10994](http://arxiv.org/abs/2611.10994)|**[link](https://bitrobot-foundation.github.io/robomocap/)**|
+|**2026-11-06**|**Capturability-Aware Footstep Planning in Cluttered Environments: A Recursively Feasible Sequential MPC on Axis-Aligned Safe Corridors**|University of Delaware<br>National Technical University of Athens <small>[Source](https://arxiv.org/html/2611.10169)</small>|[2611.10169](http://arxiv.org/abs/2611.10169)|null|
+|**2026-11-06**|**SUGARv2: Learning Diverse Visual Humanoid Loco-Manipulation Skills from Synthesized Interaction References**|CFCS<br>Peking University <small>[Source](https://arxiv.org/html/2611.09266)</small>|[2611.09266](http://arxiv.org/abs/2611.09266)|**[link](https://tianshuwu.github.io/sugarv2-humanoid/)**|
+|**2026-11-06**|**STRIDE: Learning Humanoid Locomotion in Minutes with Acceleration-Based Rewards**|Technical University of Darmstadt<br>Robotics Institute Germany (RIG) <small>[Source](https://arxiv.org/html/2611.08857)</small>|[2611.08857](http://arxiv.org/abs/2611.08857)|null|
 |**2026-11-05**|**ForPC: Force-Aware Whole-Body Control for Precise Humanoid Cart Pushing**|Unconfirmed|[2611.08664](http://arxiv.org/abs/2611.08664)|**[link](https://roboforpc.github.io/)**|
 |**2026-11-05**|**Social Humanoid: Socially Responsive Human-Humanoid Interaction**|UC Berkeley<br>Meta <small>[Source](https://arxiv.org/html/2611.08407)</small>|[2611.08407](http://arxiv.org/abs/2611.08407)|**[link](https://von31.github.io/social-humanoid/)**|
 |**2026-11-05**|**HITCH: Teaching a Vision-Language Model to Operate a Humanoid through a Whole-Body Harness**|Unconfirmed|[2611.08039](http://arxiv.org/abs/2611.08039)|**[link](https://hitch.axell.top/)**|
@@ -78,20 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-21**|**PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits**|Unconfirmed|[2610.29030](http://arxiv.org/abs/2610.29030)|**[link](https://lnkd.in/p/er-NRfMn)**|
 |**2026-10-20**|**Fast Motion Retargeting Pipeline for Scalable Humanoid Robot Learning**|College of Information and Computer Sciences<br>University of Massachusetts Amherst <small>[Source](https://arxiv.org/html/2610.28470)</small>|[2610.28470](http://arxiv.org/abs/2610.28470)|null|
 |**2026-10-20**|**Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future**|Sun Yat-sen University<br>Shenzhen Loop Area Institute <small>[Source](https://arxiv.org/html/2610.28431)</small>|[2610.28431](http://arxiv.org/abs/2610.28431)|null|
-|**2026-10-20**|**EchoNav: Evidential BEV Completion from Historical Observations for Visual Navigation**|Unconfirmed|[2610.27616](http://arxiv.org/abs/2610.27616)|null|
-|**2026-10-19**|**Visual Task Modeling and Automated Planning for Humanoid Robots in Education of Individuals with Autism Spectrum Disorder**|Unconfirmed|[2610.27162](http://arxiv.org/abs/2610.27162)|null|
-|**2026-10-19**|**HAF-VLA: Hierarchical Action Flow Framework for Humanoid Vision-Language-Action Control**|Xi&#x27;an Jiaotong University<br>Tsinghua University <small>[Source](https://arxiv.org/html/2610.26584)</small>|[2610.26584](http://arxiv.org/abs/2610.26584)|null|
-|**2026-10-19**|**RoboMMT: Learning Stable Tracking of Modulated Expressive and Interactive Robot Motion**|Unconfirmed|[2610.26414](http://arxiv.org/abs/2610.26414)|null|
-|**2026-10-19**|**Data-Efficient Learning from Demonstration for Humanoid Robots via Feature-Level Perception and Prompt-Based Object Detection**|Unconfirmed|[2610.26170](http://arxiv.org/abs/2610.26170)|null|
-|**2026-10-19**|**SWAP: Test-Time Steerable Humanoid Whole-Body Collision Avoidance**|Carnegie Mellon University<br>Amazon FAR <small>[Source](https://arxiv.org/html/2610.25711)</small>|[2610.25711](http://arxiv.org/abs/2610.25711)|**[link](https://iscoyizj.github.io/SWAP-steerable-humanoid-oa-website/)**|
-|**2026-10-19**|**Validation of Human Motor Development Scales with Humanoid Robots**|Robotics Engineering Department<br>Worcester Polytechnic Institute <small>[Source](https://arxiv.org/html/2610.25701)</small>|[2610.25701](http://arxiv.org/abs/2610.25701)|**[link](https://youtu.be/SR3LUVhohV4)**|
-|**2026-10-19**|**Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.25628)</small>|[2610.25628](http://arxiv.org/abs/2610.25628)|null|
-|**2026-10-18**|**Vision as Proprioception: Estimating Humanoid Robot Pose from Video**|ETH Zürich <small>[Source](https://arxiv.org/html/2610.25288)</small>|[2610.25288](http://arxiv.org/abs/2610.25288)|**[link](https://github.com/eth-siplab/HumanoidPose)**|
-|**2026-10-17**|**SocialCoAct: Enabling and Benchmarking Egocentric Social Co-Action for VLM-Based Humanoid Robots**|College of Computing<br>United Arab Emirates University <small>[Source](https://arxiv.org/html/2610.24559)</small>|[2610.24559](http://arxiv.org/abs/2610.24559)|null|
 
 </div>
 
-<p class="page-summary">共 1162 篇 · 第 9 / 24 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 1172 篇 · 第 9 / 24 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.42928 2612.36513 2612.30861 2612.24575 2612.18403 2612.13296 2612.08651 2612.04162 2612.00125 2611.37509 2611.32797 2611.29610 2611.24182 2611.17060 2611.09892 2611.03168 2610.38234 2610.32093 2610.26780 2610.14941 2610.10472 2610.05359 2609.37793 2609.30691 2609.25625 2609.20649 2609.15716 2609.08673 2608.29828 2608.22701 2608.16280 2608.07619 2607.29613 2607.21725 2607.14182 2607.06978 2607.01067 2606.27755 2606.23079 2606.18097 2606.13877 2606.09740 2606.04149 2605.10166 2605.01448 2604.20295 2604.11251 2604.03540 2603.27058 2603.18494 2603.13528 2603.09051 2603.04910 2602.23870 2602.17978 2602.11643 2602.04877 2601.20540 2601.11269 2512.24766 2512.17560 2512.07582 2512.03729 2511.22810 2511.19396 2511.15614 2511.11533 2511.05680 2510.25255 2510.18337 2510.11321 2510.03706 2509.24784 2509.19047 2509.14688 2509.07962 2508.21592 2508.13998 2508.06266 2507.16842 2507.07969 2506.23919 2506.16211 2506.09365 2506.01600 2505.19017 2505.12744 2505.08548 2505.01945 2504.15129 2504.04991 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.44292 2612.37657 2612.32225 2612.26252 2612.20656 2612.14378 2612.09718 2612.05117 2612.01109 2611.38702 2611.34043 2611.30555 2611.26103 2611.19712 2611.12175 2611.05023 2610.40349 2610.33807 2610.28109 2610.17927 2610.11956 2610.06290 2609.39038 2609.33872 2609.26672 2609.21751 2609.17099 2609.10506 2609.02653 2608.24242 2608.17323 2608.09762 2608.02197 2607.24296 2607.15395 2607.08514 2607.02431 2606.29501 2606.24049 2606.19419 2606.14535 2606.10517 2606.05588 2605.11809 2605.02739 2604.22238 2604.13645 2604.04974 2603.28301 2603.21195 2603.14522 2603.09971 2603.05576 2603.01229 2602.19372 2602.12656 2602.07082 2601.22206 2601.13639 2601.03044 2512.18988 2512.09510 2512.04446 2512.01358 2511.20299 2511.16390 2511.13195 2511.09555 2511.00153 2510.20390 2510.13229 2510.05957 2509.25794 2509.19712 2509.16037 2509.09893 2509.01765 2508.17449 2508.08170 2507.21545 2507.09459 2507.01779 2506.17639 2506.10790 2506.03863 2505.20814 2505.14819 2505.09601 2505.03561 2504.16925 2504.06819 2210.11435 1709.02833" hidden></section>
 
-<p class="page-summary">共 4599 篇 · 第 3 / 92 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4611 篇 · 第 3 / 93 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -28,7 +28,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-92.html">92</a>
+<a href="./page-93.html">93</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 
@@ -36,6 +36,18 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Carnegie Mellon University<br>University of Toronto <small>[Source](https://arxiv.org/html/2612.37604)</small>|[2612.37604](https://arxiv.org/abs/2612.37604)|null|
+|**2026-12-22**|**Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model**|Ghent University – imec <small>[Source](https://arxiv.org/html/2612.37544)</small>|[2612.37544](https://arxiv.org/abs/2612.37544)|null|
+|**2026-12-22**|**Roll-JEPA: Compressing the World Without Losing Control**|Tianjin University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.37438)</small>|[2612.37438](https://arxiv.org/abs/2612.37438)|**[link](https://github.com/teee000/Roll-JEPA/}{https://github.com/teee000/Roll-JEPA)**|
+|**2026-12-22**|**Ego4Wrist: What the Wrist Sees from Egocentric Videos**|Keio University<br>KDDI Corporation <small>[Source](https://arxiv.org/html/2612.37306)</small>|[2612.37306](https://arxiv.org/abs/2612.37306)|**[link](https://ego4wrist.github.io/)**|
+|**2026-12-22**|**Agentic Robotic Ultrasound with an LLM Coding Agent**|Unconfirmed|[2612.37225](https://arxiv.org/abs/2612.37225)|null|
+|**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|The University of Hong Kong<br>University of London <small>[Source](https://arxiv.org/html/2612.37219)</small>|[2612.37219](https://arxiv.org/abs/2612.37219)|null|
+|**2026-12-22**|**TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation**|Unconfirmed|[2612.37035](https://arxiv.org/abs/2612.37035)|**[link](https://jeffry-wen.github.io/TouchICL-Project-Page/)**|
+|**2026-12-22**|**ReCASE: Cross-Embodiment Evaluation of Robot Execution Quality**|Unconfirmed|[2612.36861](https://arxiv.org/abs/2612.36861)|null|
+|**2026-12-22**|**World Representation Policy: Predictive World Modeling for Scalable Robot Learning Beyond Visual Reconstruction**|Unconfirmed|[2612.36783](https://arxiv.org/abs/2612.36783)|null|
+|**2026-12-22**|**CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time**|Linkerbot (Beijing) Technology Co <small>[Source](https://arxiv.org/html/2612.36765)</small>|[2612.36765](https://arxiv.org/abs/2612.36765)|null|
+|**2026-12-22**|**HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation**|Zhejiang University<br>The Hong Kong University of Science and TechnologyThese authors <small>[Source](https://arxiv.org/html/2612.36514)</small>|[2612.36514](https://arxiv.org/abs/2612.36514)|null|
+|**2026-12-22**|**TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics**|Unconfirmed|[2612.36513](https://arxiv.org/abs/2612.36513)|**[link](https://github.com/hbhuiyou/TempoPlan)**|
 |**2026-12-22**|**Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations**|Changchun Institute of Optics<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.36489)</small>|[2612.36489](https://arxiv.org/abs/2612.36489)|null|
 |**2026-12-22**|**PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations**|Unconfirmed|[2612.36440](https://arxiv.org/abs/2612.36440)|**[link](https://anda-he.github.io/PIVOT-Web/)**|
 |**2026-12-22**|**SLOVA: Multi-Task Policy Learning via Visual-Action Alignment for Separating Look-Alike Observations Whose Actions Differ**|Unconfirmed|[2612.36421](https://arxiv.org/abs/2612.36421)|null|
@@ -74,22 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-19**|**Caladan: Multimodal 3D World Generation**|Princeton University<br>Torc Robotics <small>[Source](https://arxiv.org/html/2612.32502)</small>|[2612.32502](https://arxiv.org/abs/2612.32502)|null|
 |**2026-12-19**|**MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning**|The University of Hong Kong <small>[Source](https://arxiv.org/html/2612.32280)</small>|[2612.32280](https://arxiv.org/abs/2612.32280)|null|
 |**2026-12-19**|**ShiftBack: Coordinated Spatial and Visual Correction for Imitation-Learned Robot Manipulation**|National University of Singapore<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.32225)</small>|[2612.32225](https://arxiv.org/abs/2612.32225)|**[link](https://github.com/ThoughtToTorque/ShiftBack)**|
-|**2026-12-19**|**Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation**|Unconfirmed|[2612.32128](https://arxiv.org/abs/2612.32128)|null|
-|**2026-12-19**|**Form closure beyond rigid objects**|Unconfirmed|[2612.32067](https://arxiv.org/abs/2612.32067)|null|
-|**2026-12-19**|**Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection**|UCLA <small>[Source](https://arxiv.org/html/2612.32036)</small>|[2612.32036](https://arxiv.org/abs/2612.32036)|null|
-|**2026-12-19**|**I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation**|Amazon<br>Robotics <small>[Source](https://arxiv.org/html/2612.31969)</small>|[2612.31969](https://arxiv.org/abs/2612.31969)|null|
-|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|University of California, Santa Barbara <small>[Source](https://arxiv.org/html/2612.31800)</small>|[2612.31800](https://arxiv.org/abs/2612.31800)|null|
-|**2026-12-18**|**Learning Action-Conditioned World Model through Point Trajectory Forecasting**|University of Texas at Arlington <small>[Source](https://arxiv.org/html/2612.31674)</small>|[2612.31674](https://arxiv.org/abs/2612.31674)|null|
-|**2026-12-18**|**Understanding Learnable Structure in Robot Learning with Epiplexity**|Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.31631)</small>|[2612.31631](https://arxiv.org/abs/2612.31631)|null|
-|**2026-12-18**|**Scaling Embodiments for Robot Manipulation**|Stanford University<br>Princeton University <small>[Source](https://arxiv.org/html/2612.31577)</small>|[2612.31577](https://arxiv.org/abs/2612.31577)|null|
-|**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Nanyang Technological University<br>ACE Robotics <small>[Source](https://arxiv.org/html/2612.31345)</small>|[2612.31345](https://arxiv.org/abs/2612.31345)|**[link](https://auro-rua.github.io/)**|
-|**2026-12-18**|**GFC: Geometry-First Corruption for Generative Imitation Learning**|Eastern Institute of Technology<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2612.31145)</small>|[2612.31145](https://arxiv.org/abs/2612.31145)|null|
-|**2026-12-18**|**Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use**|Unconfirmed|[2612.30865](https://arxiv.org/abs/2612.30865)|null|
-|**2026-12-18**|**Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation**|The University of Tokyo<br>Research Institute on Human and Societal Augmentation <small>[Source](https://arxiv.org/html/2612.30861)</small>|[2612.30861](https://arxiv.org/abs/2612.30861)|null|
 
 </div>
 
-<p class="page-summary">共 4599 篇 · 第 3 / 92 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4611 篇 · 第 3 / 93 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -99,7 +99,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 <a href="./page-4.html">4</a>
 <a href="./page-5.html">5</a>
 <span class="page-gap">…</span>
-<a href="./page-92.html">92</a>
+<a href="./page-93.html">93</a>
 <a href="./page-4.html" rel="next">下一页</a>
 </nav>
 

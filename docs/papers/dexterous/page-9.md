@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.30343 2612.14623 2612.01678 2611.31535 2611.08939 2610.25961 2610.03278 2609.16586 2607.28625 2606.19340 2605.19104 2603.22263 2602.10105 2512.01022 2510.08475 2506.19212 2504.14712 1603.06348" hidden></section>
 
-<p class="page-summary">共 889 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>
@@ -38,6 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-09-15**|**UniDex-ViTac: Learning Unified Visuo-Tactile Dexterous Manipulation Policy from Human Video Data**|Unconfirmed|[2609.16504](http://arxiv.org/abs/2609.16504)|**[link](https://unidex-vitac.github.io/)**|
+|**2026-09-14**|**Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing**|Unconfirmed|[2609.15921](http://arxiv.org/abs/2609.15921)|null|
+|**2026-09-14**|**SlipSense: Multimodal Tactile Learning for Low-Latency and Generalized Slip Detection**|Unconfirmed|[2609.15910](http://arxiv.org/abs/2609.15910)|null|
+|**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Unconfirmed|[2609.15726](http://arxiv.org/abs/2609.15726)|**[link](https://bench2dex.github.io/)**|
+|**2026-09-16**|**Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation**|Unconfirmed|[2609.14878](http://arxiv.org/abs/2609.14878)|null|
+|**2026-09-16**|**Primitive-Informed Sampling-Based MPC for Multi-Fingered Dexterous Manipulation**|Unconfirmed|[2609.14868](http://arxiv.org/abs/2609.14868)|null|
 |**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|Unconfirmed|[2609.13761](http://arxiv.org/abs/2609.13761)|**[link](https://junxiaolin.github.io/poise-website/)**|
 |**2026-09-18**|**STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation**|Unconfirmed|[2609.12549](http://arxiv.org/abs/2609.12549)|null|
 |**2026-09-10**|**Rapid Learning of Dexterous In-Hand Pen Writing through Real-Time Jacobian Estimation**|Unconfirmed|[2609.11775](http://arxiv.org/abs/2609.11775)|**[link](https://srl-ethz.github.io/rapid-dexterous-writing/)**|
@@ -82,16 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-08-03**|**Teleopit: A Full-Embodiment Humanoid Teleoperation System**|Unconfirmed|[2608.01834](http://arxiv.org/abs/2608.01834)|**[link](https://botrunner64.github.io/teleopit-page)**|
 |**2026-08-18**|**ReTouch: Empowering Contact-Rich Dexterous Manipulation with Online-Refined Tactile Prediction**|Unconfirmed|[2608.01824](http://arxiv.org/abs/2608.01824)|null|
 |**2026-07-30**|**ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine**|Unconfirmed|[2607.28625](http://arxiv.org/abs/2607.28625)|**[link](https://ace-data-engine.github.io/ACE-Data-0/)**|
-|**2026-07-30**|**FasTac: A Curved Multispectral Vision-Based Tactile Sensor for High-Speed High-Precision 3D Shape and Force Perception**|Unconfirmed|[2607.28416](http://arxiv.org/abs/2607.28416)|null|
-|**2026-07-30**|**UniCross: Unified Cross-Skill Dexterous Manipulation Synthesis**|Unconfirmed|[2607.28198](http://arxiv.org/abs/2607.28198)|**[link](https://zdchan.github.io/UniCross/)**|
-|**2026-07-30**|**DexDirect: Direct Kinesthetic Arm Guidance for Efficient Dexterous Demonstration Collection**|Unconfirmed|[2607.27784](http://arxiv.org/abs/2607.27784)|null|
-|**2026-08-08**|**Data Pyramid for Embodied Manipulation: A Survey**|Unconfirmed|[2607.24744](http://arxiv.org/abs/2607.24744)|**[link](https://jasper-aaa.github.io/embodied-data-pyramid/)**|
-|**2026-07-25**|**Pose-Aware Modeling to Mitigate Pose-Related Artifacts in Tactile Gloves**|Unconfirmed|[2607.22964](http://arxiv.org/abs/2607.22964)|null|
-|**2026-07-24**|**Robot Learning to Communicate through Projected Visual Abstractions**|Unconfirmed|[2607.22434](http://arxiv.org/abs/2607.22434)|**[link](https://generalroboticslab.com/shadow)**|
 
 </div>
 
-<p class="page-summary">共 889 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 9 / 18 页 · 显示 401–450 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-8.html" rel="prev">上一页</a>

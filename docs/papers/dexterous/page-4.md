@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.30343 2612.14623 2612.01678 2611.31535 2611.08939 2610.25961 2610.03278 2609.16586 2607.28625 2606.19340 2605.19104 2603.22263 2602.10105 2512.01022 2510.08475 2506.19212 2504.14712 1603.06348" hidden></section>
 
-<p class="page-summary">共 889 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>
@@ -37,6 +37,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-01**|**Re-enact, Don&#x27;t Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data**|Unconfirmed|[2612.01632](https://arxiv.org/abs/2612.01632)|null|
+|**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Chinese Academy of Sciences<br>University of Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.01411)</small>|[2612.01411](https://arxiv.org/abs/2612.01411)|null|
+|**2026-12-01**|**DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification**|University of Florida <small>[Source](https://arxiv.org/html/2612.01407)</small>|[2612.01407](https://arxiv.org/abs/2612.01407)|null|
+|**2026-12-01**|**DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models**|Tsinghua University<br>Peking University <small>[Source](https://arxiv.org/html/2612.01123)</small>|[2612.01123](https://arxiv.org/abs/2612.01123)|**[link](https://ldt29.github.io/DexIC/)**|
+|**2026-12-01**|**3D Manipulation Sketches Make Robot Data Generation Controllable**|Unconfirmed|[2612.01057](https://arxiv.org/abs/2612.01057)|**[link](https://research.beingbeyond.com/sketch)**|
+|**2026-12-01**|**Bounded Reflexes Below the Policy: Robust Grasping with Less Motor Heat**|Unconfirmed|[2612.00981](https://arxiv.org/abs/2612.00981)|null|
 |**2026-12-01**|**MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies**|Unconfirmed|[2612.00968](https://arxiv.org/abs/2612.00968)|null|
 |**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Unconfirmed|[2612.00916](https://arxiv.org/abs/2612.00916)|null|
 |**2026-12-01**|**M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation**|Unconfirmed|[2612.00827](https://arxiv.org/abs/2612.00827)|null|
@@ -81,16 +87,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-24**|**Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations**|Zhejiang University<br>The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2611.32101)</small>|[2611.32101](https://arxiv.org/abs/2611.32101)|null|
 |**2026-11-24**|**Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation**|Robotics<br>Xi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2611.31782)</small>|[2611.31782](https://arxiv.org/abs/2611.31782)|null|
 |**2026-11-23**|**Hi3R-VLA: Grounding Semantics and Actions in 3D**|CNRS<br>PSL Research University <small>[Source](https://arxiv.org/html/2611.31535)</small>|[2611.31535](https://arxiv.org/abs/2611.31535)|null|
-|**2026-11-23**|**DexLatentWorld: 3D Cross-Embodiment Latent Action World Models for Zero-Shot Robotic Manipulation**|Embodied Dexterity Lab (DexLab)<br>Imperial College London <small>[Source](https://arxiv.org/html/2611.30907)</small>|[2611.30907](https://arxiv.org/abs/2611.30907)|null|
-|**2026-11-23**|**DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations**|Mohamed bin Zayed University of Artificial Intelligence <small>[Source](https://arxiv.org/html/2611.30495)</small>|[2611.30495](https://arxiv.org/abs/2611.30495)|null|
-|**2026-11-23**|**EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?**|Tsinghua University<br>Shanghai Qi Zhi Institute <small>[Source](https://arxiv.org/html/2611.30490)</small>|[2611.30490](https://arxiv.org/abs/2611.30490)|**[link](https://puzhenyuan.github.io/EgoStudy-website)**|
-|**2026-11-23**|**OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models**|Lab<br>Institute of Computing Technology <small>[Source](https://arxiv.org/html/2611.30477)</small>|[2611.30477](https://arxiv.org/abs/2611.30477)|null|
-|**2026-11-23**|**CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors**|D-Robotics<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2611.30449)</small>|[2611.30449](https://arxiv.org/abs/2611.30449)|null|
-|**2026-11-23**|**Skill-Adaptive Noise Scheduling for Diffusion Policies**|Sungkyunkwan University <small>[Source](https://arxiv.org/html/2611.30264)</small>|[2611.30264](https://arxiv.org/abs/2611.30264)|null|
 
 </div>
 
-<p class="page-summary">共 889 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 4 / 18 页 · 显示 151–200 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-3.html" rel="prev">上一页</a>

@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.29869 2612.13773 2612.00981 2611.30264 2611.05119 2610.22363 2610.00360 2609.14868 2607.22434 2606.17256 2605.13925 2603.16478 2602.08278 2511.17366 2509.22149 2506.13725 2504.10280 1603.06348" hidden></section>
+<section class="reading-box" data-topic="dexterous" aria-label="Dexterous 阅读记录" data-page-ends="2612.30343 2612.14623 2612.01678 2611.31535 2611.08939 2610.25961 2610.03278 2609.16586 2607.28625 2606.19340 2605.19104 2603.22263 2602.10105 2512.01022 2510.08475 2506.19212 2504.14712 1603.06348" hidden></section>
 
-<p class="page-summary">共 889 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>
@@ -38,6 +38,12 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-10-18**|**BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks**|Zhejiang University <small>[Source](https://arxiv.org/html/2610.25459)</small>|[2610.25459](http://arxiv.org/abs/2610.25459)|null|
+|**2026-10-18**|**T(R,O) Grasp++: Cross-Embodiment Dexterous Grasping in Cluttered Environments at Scale**|National University of Singapore<br>RoboScience <small>[Source](https://arxiv.org/html/2610.25410)</small>|[2610.25410](http://arxiv.org/abs/2610.25410)|null|
+|**2026-10-17**|**Gen2Dex: Learning Dexterous Manipulation from Simulation-Initialized Generated Video Demonstrations**|University of Massachusetts Amherst<br>Yale University <small>[Source](https://arxiv.org/html/2610.24392)</small>|[2610.24392](http://arxiv.org/abs/2610.24392)|null|
+|**2026-10-23**|**No Eyes, No Problem: What Does Touch Contribute to Blind Baoding Ball Manipulation?**|University of Edinburgh <small>[Source](https://arxiv.org/html/2610.23438)</small>|[2610.23438](http://arxiv.org/abs/2610.23438)|null|
+|**2026-10-19**|**Has GPT-6-Astra Achieved Embodied Intelligence?**|Joint Research <small>[Source](https://arxiv.org/html/2610.22471)</small>|[2610.22471](http://arxiv.org/abs/2610.22471)|**[link](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)**|
+|**2026-10-22**|**Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation**|HKUST (GZ)<br>ETH Zurich <small>[Source](https://arxiv.org/html/2610.22363)</small>|[2610.22363](http://arxiv.org/abs/2610.22363)|null|
 |**2026-10-15**|**Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation**|Unconfirmed|[2610.22342](http://arxiv.org/abs/2610.22342)|**[link](https://xsparkai.com/Spark-0)**|
 |**2026-10-15**|**Dexterity from Supervised Play**|Amazon<br>AI <small>[Source](https://arxiv.org/html/2610.22340)</small>|[2610.22340](http://arxiv.org/abs/2610.22340)|**[link](https://play-policy.github.io/)**|
 |**2026-10-15**|**Whole-Body Dexterity**|Amazon<br>University of California, San Diego <small>[Source](https://arxiv.org/html/2610.22184)</small>|[2610.22184](http://arxiv.org/abs/2610.22184)|null|
@@ -57,7 +63,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-11**|**Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics**|ShanghaiTech University<br>InstAdapt <small>[Source](https://arxiv.org/html/2610.15769)</small>|[2610.15769](http://arxiv.org/abs/2610.15769)|**[link](https://hand2robot.github.io/)**|
 |**2026-10-10**|**DexCast: Learning Real-World Dexterous Control from Human Videos**|Haoqian Wang Tsinghua University<br>TsingTec <small>[Source](https://arxiv.org/html/2610.14691)</small>|[2610.14691](http://arxiv.org/abs/2610.14691)|null|
 |**2026-10-09**|**OATH: Object-Agnostic Tracking for Dexterous Hands, Enabling Rapid Physics-based Retargeting**|Unconfirmed|[2610.14379](http://arxiv.org/abs/2610.14379)|**[link](https://multiplylabs.github.io/oath/)**|
-|**2026-10-12**|**AutoBio+: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories**|AI<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.13643)</small>|[2610.13643](http://arxiv.org/abs/2610.13643)|null|
+|**2026-10-12**|**AutoBio+: Benchmarking Dexterous Manipulation with Dynamic Experimental Phenomena in Realistic Laboratories**|Shanghai AI Laboratory<br>Huazhong University of Science and Technology <small>[Source](https://arxiv.org/html/2610.13643)</small>|[2610.13643](http://arxiv.org/abs/2610.13643)|null|
 |**2026-10-12**|**Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models**|Unconfirmed|[2610.13212](http://arxiv.org/abs/2610.13212)|null|
 |**2026-10-09**|**Human2Dex: Dexterous Robot Learning from Wrist-Centric Human Demonstrations**|Beijing Academy of Artificial Intelligence <small>[Source](https://arxiv.org/html/2610.13119)</small>|[2610.13119](http://arxiv.org/abs/2610.13119)|**[link](https://human2dex.pages.dev/)**|
 |**2026-10-08**|**Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration**|Seoul National University<br>University of Maryland <small>[Source](https://arxiv.org/html/2610.12470)</small>|[2610.12470](http://arxiv.org/abs/2610.12470)|**[link](https://dex-one2many.github.io/)**|
@@ -82,16 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-03**|**TacOT: Learning Contact-Rich Dexterous Manipulation from Human Demonstrations via Tactile-Guided Optimal Transport**|Unconfirmed|[2610.04363](http://arxiv.org/abs/2610.04363)|null|
 |**2026-10-02**|**GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive**|Amazon FAR<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.03861)</small>|[2610.03861](http://arxiv.org/abs/2610.03861)|**[link](https://dex-gott.github.io/)**|
 |**2026-10-02**|**DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2610.03278)</small>|[2610.03278](http://arxiv.org/abs/2610.03278)|**[link](https://darenrenjian.github.io/DexJoCo-X-website/)**|
-|**2026-10-02**|**PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation**|POSTECH<br>KAIST <small>[Source](https://arxiv.org/html/2610.02840)</small>|[2610.02840](http://arxiv.org/abs/2610.02840)|**[link](https://chrockey.github.io/PointWAM)**|
-|**2026-10-01**|**SoTa: Soft Tactile Skins for Dexterous Manipulation**|Tsinghua University<br>Stanford University <small>[Source](https://arxiv.org/html/2610.02338)</small>|[2610.02338](http://arxiv.org/abs/2610.02338)|**[link](https://sota-skin.github.io)**|
-|**2026-10-04**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2610.01849)</small>|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
-|**2026-10-05**|**DITTO-X: Forward and Reverse Teleoperation for Dexterous Manipulation and Human Intervention**|Unconfirmed|[2610.00781](http://arxiv.org/abs/2610.00781)|null|
-|**2026-09-30**|**Towards a General Humanoid Loco-Manipulation Model via Egocentric Whole-Body Human Data Pretraining**|Alibaba Group<br>Sichuan University <small>[Source](https://arxiv.org/html/2610.00438)</small>|[2610.00438](http://arxiv.org/abs/2610.00438)|null|
-|**2026-09-30**|**DexPolicy: Scheduled Exploration for Trajectory-Guided Dexterous Manipulation**|AI<br>Robotics <small>[Source](https://arxiv.org/html/2610.00360)</small>|[2610.00360](http://arxiv.org/abs/2610.00360)|**[link](https://github.com/AIGeeksGroup/DexPolicy)**|
 
 </div>
 
-<p class="page-summary">共 889 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
+<p class="page-summary">共 895 篇 · 第 7 / 18 页 · 显示 301–350 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-6.html" rel="prev">上一页</a>

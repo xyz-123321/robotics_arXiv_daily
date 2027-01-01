@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 利用不依赖机器人本体采集的人类数据学习机器人策略：第一视角演示、手部动作、手套触觉、力与可穿戴多模态数据；包括预训练、共训练和跨本体迁移，不泛收互联网视频。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -77,8 +77,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-28**|**DexRoam: Learning Mobile Bimanual Dexterous Manipulation from Egocentric Whole-Body Human Demonstrations**|Unconfirmed|[2609.35761](http://arxiv.org/abs/2609.35761)|**[link](https://dexroam.github.io/)**|
 |**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
 |**2026-09-25**|**VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment**|Toyota <small>[Source](https://arxiv.org/html/2609.30959)</small>|[2609.30959](https://arxiv.org/abs/2609.30959)|null|
-|**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Unconfirmed|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
-|**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|Unconfirmed|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
+|**2026-09-17**|**HIL-UMI: Bringing Human-in-the-Loop Post-Training of Vision-Language-Action Models to Universal Manipulation Interface**|Xi&#x27;an Jiaotong University<br>Peking University <small>[Source](https://arxiv.org/html/2609.20659)</small>|[2609.20659](http://arxiv.org/abs/2609.20659)|null|
+|**2026-09-16**|**From Gameplay to Policy: Towards Scalable Robot Data Collection via Gamified Robot-Free Interaction**|The Hong Kong University of Science and Technology (Guangzhou)<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2609.18650)</small>|[2609.18650](http://arxiv.org/abs/2609.18650)|null|
 |**2026-06-30**|**Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments**|Unconfirmed|[2606.32009](http://arxiv.org/abs/2606.32009)|null|
 |**2026-06-15**|**ACE-Ego-0: Unifying Egocentric Human and Robotic Data for VLA Pretraining**|Unconfirmed|[2606.17200](http://arxiv.org/abs/2606.17200)|null|
 |**2026-04-12**|**LIDEA: Human-to-Robot Imitation Learning via Implicit Feature Distillation and Explicit Geometry Alignment**|Unconfirmed|[2604.10677](http://arxiv.org/abs/2604.10677)|null|

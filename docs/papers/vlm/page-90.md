@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.41192 2612.32655 2612.24470 2612.15996 2612.09399 2612.04466 2611.41120 2611.34915 2611.29421 2611.25461 2611.20787 2611.13334 2611.07417 2611.02698 2610.37098 2610.32220 2610.28018 2610.16009 2610.11810 2610.06280 2609.39153 2609.34742 2609.27408 2609.21767 2609.18210 2609.11495 2609.07135 2609.02101 2608.30142 2608.25485 2608.21357 2608.17535 2608.13267 2608.09516 2608.05049 2608.02216 2607.28463 2607.24582 2607.19288 2607.14966 2607.10797 2607.06305 2607.01748 2606.30220 2606.25246 2606.22043 2606.17639 2606.12994 2606.09428 2605.15054 2605.11727 2605.06058 2605.02206 2604.26288 2604.21346 2604.17941 2604.14866 2604.11632 2604.09167 2604.06124 2604.03556 2604.00829 2603.27942 2603.24224 2603.21701 2603.18656 2603.16445 2603.12998 2603.10300 2603.07109 2603.03857 2602.23806 2602.21035 2602.16590 2602.13041 2602.09973 2602.05809 2602.03134 2601.21815 2601.18356 2601.14251 2601.09575 2601.05547 2601.01875 2512.23028 2512.19943 2512.16201 2512.12571 2512.08524 2512.05111 2512.02814 2511.21557 2511.19111 2511.15622 2511.13283 2511.06651 2511.01458 2510.24109 2510.19818 2510.16772 2510.11852 2510.07975 2510.02778 2509.24768 2509.20751 2509.17177 2509.13289 2509.08913 2509.03895 2508.19639 2508.15222 2508.10972 2508.07630 2508.00390 2507.13089 2507.07985 2507.04741 2506.23329 2506.19651 2506.16058 2506.12009 2506.08194 2506.04158 2505.24208 2505.21382 2505.17602 2505.14246 2505.09591 2505.05130 2505.00134 2504.16082 2504.11509 2504.06010 2504.01666 2109.01134" hidden></section>
+<section class="reading-box" data-topic="vlm" aria-label="Embodied Perception and Reasoning 阅读记录" data-page-ends="2612.43354 2612.34004 2612.26544 2612.17877 2612.10795 2612.05650 2612.00514 2611.37297 2611.30603 2611.25925 2611.21303 2611.14100 2611.08649 2611.04286 2610.39639 2610.32776 2610.28964 2610.18478 2610.12461 2610.08162 2609.39924 2609.34949 2609.29048 2609.24058 2609.18869 2609.14657 2609.07815 2609.03276 2608.30550 2608.26632 2608.23253 2608.18734 2608.14260 2608.10525 2608.05945 2608.03204 2607.29374 2607.25794 2607.20780 2607.16094 2607.11598 2607.07288 2607.02269 2606.31363 2606.26095 2606.22862 2606.18661 2606.14277 2606.10348 2606.06002 2605.12500 2605.07447 2605.03269 2604.27476 2604.22281 2604.18942 2604.15648 2604.12537 2604.09781 2604.07128 2604.04473 2604.01634 2603.28555 2603.24653 2603.22278 2603.19209 2603.17079 2603.13833 2603.10978 2603.08316 2603.05184 2603.01260 2602.21704 2602.18020 2602.14276 2602.10840 2602.06652 2602.03742 2601.22714 2601.19258 2601.14874 2601.10477 2601.06931 2601.02918 2512.23557 2512.20781 2512.17160 2512.13285 2512.09555 2512.05693 2512.03553 2511.23262 2511.19430 2511.16423 2511.13644 2511.10094 2511.02162 2510.25094 2510.21083 2510.17651 2510.12789 2510.08818 2510.03903 2509.26004 2509.21257 2509.17666 2509.14172 2509.09790 2509.05080 2508.20570 2508.16271 2508.12399 2508.08240 2508.04895 2507.14823 2507.09155 2507.05668 2506.24016 2506.20944 2506.16806 2506.13282 2506.09040 2506.05198 2505.24872 2505.21979 2505.18053 2505.15265 2505.10714 2505.06152 2505.01694 2504.17395 2504.13055 2504.07615 2504.02587 2109.01134" hidden></section>
 
-<p class="page-summary">共 6715 篇 · 第 90 / 135 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6728 篇 · 第 90 / 135 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>
@@ -38,6 +38,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2025-12-10**|**Defect-aware Hybrid Prompt Optimization via Progressive Tuning for Zero-Shot Multi-type Anomaly Detection and Segmentation**|Unconfirmed|[2512.09446](http://arxiv.org/abs/2512.09446)|null|
+|**2025-12-10**|**Representation Calibration and Uncertainty Guidance for Class-Incremental Learning based on Vision Language Model**|Unconfirmed|[2512.09441](http://arxiv.org/abs/2512.09441)|null|
+|**2025-12-10**|**View-on-Graph: Zero-shot 3D Visual Grounding via Vision-Language Reasoning on Scene Graphs**|Unconfirmed|[2512.09215](http://arxiv.org/abs/2512.09215)|null|
+|**2025-12-09**|**Prompt-Based Continual Compositional Zero-Shot Learning**|Unconfirmed|[2512.09172](http://arxiv.org/abs/2512.09172)|null|
+|**2025-12-09**|**ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors**|Unconfirmed|[2512.09056](http://arxiv.org/abs/2512.09056)|null|
+|**2025-12-09**|**Unified Diffusion Transformer for High-fidelity Text-Aware Image Restoration**|Unconfirmed|[2512.08922](http://arxiv.org/abs/2512.08922)|null|
+|**2025-12-09**|**SATGround: A Spatially-Aware Approach for Visual Grounding in Remote Sensing**|Unconfirmed|[2512.08881](http://arxiv.org/abs/2512.08881)|null|
+|**2025-12-09**|**Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference**|Unconfirmed|[2512.08860](http://arxiv.org/abs/2512.08860)|**[link](https://github.com/Amiton7/Tri-Bench.)**|
+|**2025-12-09**|**InfiniteVL: Synergizing Linear and Sparse Attention for Highly-Efficient, Unlimited-Input Vision-Language Models**|Unconfirmed|[2512.08829](http://arxiv.org/abs/2512.08829)|**[link](https://github.com/hustvl/InfiniteVL)**|
+|**2025-12-09**|**Training-Free Dual Hyperbolic Adapters for Better Cross-Modal Reasoning**|Unconfirmed|[2512.08820](http://arxiv.org/abs/2512.08820)|null|
+|**2025-12-09**|**Trajectory Densification and Depth from Perspective-based Blur**|Unconfirmed|[2512.08627](http://arxiv.org/abs/2512.08627)|null|
+|**2025-12-10**|**Mind to Hand: Purposeful Robotic Control via Embodied Reasoning**|Unconfirmed|[2512.08580](http://arxiv.org/abs/2512.08580)|null|
+|**2025-12-09**|**Beyond Real Weights: Hypercomplex Representations for Stable Quantization**|Unconfirmed|[2512.08524](http://arxiv.org/abs/2512.08524)|null|
 |**2025-12-10**|**OpenSubject: Leveraging Video-Derived Identity and Diversity Priors for Subject-driven Image Generation and Manipulation**|Unconfirmed|[2512.08294](http://arxiv.org/abs/2512.08294)|null|
 |**2025-12-09**|**PAVAS: Physics-Aware Video-to-Audio Synthesis**|Unconfirmed|[2512.08282](http://arxiv.org/abs/2512.08282)|null|
 |**2025-12-09**|**HybridToken-VLM: Hybrid Token Compression for Vision-Language Models**|Unconfirmed|[2512.08240](http://arxiv.org/abs/2512.08240)|**[link](https://github.com/jushengzhang/HybridToken-VLM)**|
@@ -75,23 +88,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2025-12-05**|**Probing the effectiveness of World Models for Spatial Reasoning through Test-time Scaling**|Unconfirmed|[2512.05809](http://arxiv.org/abs/2512.05809)|**[link](https://github.com/chandar-lab/visa-for-mindjourney)**|
 |**2025-12-05**|**Distilling Expert Surgical Knowledge: How to train local surgical VLMs for anatomy explanation in Complete Mesocolic Excision**|Unconfirmed|[2512.05740](http://arxiv.org/abs/2512.05740)|null|
 |**2025-12-05**|**HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies**|Unconfirmed|[2512.05693](http://arxiv.org/abs/2512.05693)|**[link](https://github.com/ZhiyingDu/HiMoE-VLA)**|
-|**2025-12-05**|**Interleaved Latent Visual Reasoning with Selective Perceptual Modeling**|Unconfirmed|[2512.05665](http://arxiv.org/abs/2512.05665)|**[link](https://github.com/XD111ds/ILVR)**|
-|**2025-12-05**|**Fast SceneScript: Accurate and Efficient Structured Language Model via Multi-Token Prediction**|Unconfirmed|[2512.05597](http://arxiv.org/abs/2512.05597)|null|
-|**2025-12-05**|**ProPhy: Progressive Physical Alignment for Dynamic World Simulation**|Unconfirmed|[2512.05564](http://arxiv.org/abs/2512.05564)|null|
-|**2025-12-05**|**Conscious Gaze: Adaptive Attention Mechanisms for Hallucination Mitigation in Vision-Language Models**|Unconfirmed|[2512.05546](http://arxiv.org/abs/2512.05546)|null|
-|**2025-12-05**|**Poodle: Seamlessly Scaling Down Large Language Models with Just-in-Time Model Replacement**|Unconfirmed|[2512.05525](http://arxiv.org/abs/2512.05525)|null|
-|**2025-12-05**|**VOST-SGG: VLM-Aided One-Stage Spatio-Temporal Scene Graph Generation**|Unconfirmed|[2512.05524](http://arxiv.org/abs/2512.05524)|**[link](https://github.com/LUNAProject22/VOST)**|
-|**2025-12-05**|**Concept-based Explainable Data Mining with VLM for 3D Detection**|Unconfirmed|[2512.05482](http://arxiv.org/abs/2512.05482)|**[link](https://github.com/mm1129/concept_based_rare_detector_2025)**|
-|**2025-12-05**|**ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction**|Unconfirmed|[2512.05422](http://arxiv.org/abs/2512.05422)|**[link](https://github.com/JosephTiTan/ParaUni)**|
-|**2025-12-05**|**The Dynamic Prior: Understanding 3D Structures for Casual Dynamic Videos**|Unconfirmed|[2512.05398](http://arxiv.org/abs/2512.05398)|**[link](https://github.com/wuzy2115/DYNAPO)**|
-|**2025-12-05**|**LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models**|Unconfirmed|[2512.05391](http://arxiv.org/abs/2512.05391)|**[link](https://github.com/WinstonHuTiger/loc_path)**|
-|**2025-12-04**|**Semore: VLM-guided Enhanced Semantic Motion Representations for Visual Reinforcement Learning**|Unconfirmed|[2512.05172](http://arxiv.org/abs/2512.05172)|null|
-|**2025-12-04**|**DraCo: Draft as CoT for Text-to-Image Preview and Rare Concept Generation**|Unconfirmed|[2512.05112](http://arxiv.org/abs/2512.05112)|**[link](https://github.com/CaraJ7/DraCo)**|
-|**2025-12-04**|**ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use and Visual Reasoning**|Unconfirmed|[2512.05111](http://arxiv.org/abs/2512.05111)|null|
 
 </div>
 
-<p class="page-summary">共 6715 篇 · 第 90 / 135 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
+<p class="page-summary">共 6728 篇 · 第 90 / 135 页 · 显示 4451–4500 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-89.html" rel="prev">上一页</a>

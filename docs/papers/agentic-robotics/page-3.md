@@ -12,13 +12,13 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.41434 2612.34811 2612.26902 2612.20742 2612.12633 2612.06252 2612.00384 2611.36394 2611.26519 2611.12286 2610.40370 2610.34649" hidden></section>
+<section class="reading-box" data-topic="agentic-robotics" aria-label="Agentic Robotics 阅读记录" data-page-ends="2612.43410 2612.35960 2612.30012 2612.22178 2612.15179 2612.08379 2612.02012 2611.38523 2611.30179 2611.16590 2611.01934 2610.34649" hidden></section>
 
-<p class="page-summary">共 570 篇 · 第 3 / 12 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 586 篇 · 第 3 / 12 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>
@@ -36,6 +36,22 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-21**|**Scaling Reinforcement Learning in World Models for Generalist Embodied Agents**|Unconfirmed|[2612.35592](https://arxiv.org/abs/2612.35592)|null|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Unconfirmed|[2612.35514](https://arxiv.org/abs/2612.35514)|**[link](https://simon-agentic-humanoid.github.io/)**|
+|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Sharpa Robotics<br>SJTU <small>[Source](https://arxiv.org/html/2612.35449)</small>|[2612.35449](https://arxiv.org/abs/2612.35449)|**[link](https://dexwla.github.io)**|
+|**2026-12-21**|**Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents**|Unconfirmed|[2612.35350](https://arxiv.org/abs/2612.35350)|null|
+|**2026-12-21**|**From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins**|Frankfurt University of Applied Sciences <small>[Source](https://arxiv.org/html/2612.35342)</small>|[2612.35342](https://arxiv.org/abs/2612.35342)|null|
+|**2026-12-21**|**Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration**|Mitsubishi Electric Research Laboratories (MERL) <small>[Source](https://arxiv.org/html/2612.35284)</small>|[2612.35284](https://arxiv.org/abs/2612.35284)|null|
+|**2026-12-21**|**RoboNemesis: Active Testing of Agentic Robotics**|NVIDIA Research<br>Stanford University <small>[Source](https://arxiv.org/html/2612.35259)</small>|[2612.35259](https://arxiv.org/abs/2612.35259)|null|
+|**2026-12-21**|**Keep Moving, Robot**|Unconfirmed|[2612.35234](https://arxiv.org/abs/2612.35234)|null|
+|**2026-12-21**|**Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming**|Linköping University<br>University of Wisconsin–Madison <small>[Source](https://arxiv.org/html/2612.35217)</small>|[2612.35217](https://arxiv.org/abs/2612.35217)|null|
+|**2026-12-21**|**HoloAgent-1 Technical Report**|Horizon Robotics <small>[Source](https://arxiv.org/html/2612.35204)</small>|[2612.35204](https://arxiv.org/abs/2612.35204)|null|
+|**2026-12-21**|**Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents**|Unconfirmed|[2612.35146](https://arxiv.org/abs/2612.35146)|null|
+|**2026-12-21**|**Measuring progress in embodied AI for autonomous scientific experimentation**|Unconfirmed|[2612.35038](https://arxiv.org/abs/2612.35038)|null|
+|**2026-12-21**|**TerraPlan: An Agentic Terrain Adaptation Framework for Robot Navigation Across Platforms**|Unconfirmed|[2612.34900](https://arxiv.org/abs/2612.34900)|null|
+|**2026-12-21**|**PreAct: Augmenting Robot-Use Agents with a Counterfactual Physical Reasoning Tool**|OriginFlow<br>Peking University <small>[Source](https://arxiv.org/html/2612.34891)</small>|[2612.34891](https://arxiv.org/abs/2612.34891)|null|
+|**2026-12-21**|**OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation**|Unconfirmed|[2612.34840](https://arxiv.org/abs/2612.34840)|null|
+|**2026-12-21**|**LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents**|The Hong Kong University of Science and Technology (Guangzhou)<br>OneRobotics <small>[Source](https://arxiv.org/html/2612.34811)</small>|[2612.34811](https://arxiv.org/abs/2612.34811)|**[link](https://github.com/boss-server-ops/LiveRUA)**|
 |**2026-12-21**|**FS-Nav: A Parallel Fast-Slow Dual-System Framework for Large-Model-Based Zero-Shot Object Navigation**|Aerospace Information Research Institute<br>Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2612.34800)</small>|[2612.34800](https://arxiv.org/abs/2612.34800)|null|
 |**2026-12-21**|**RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects**|University of Oxford<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.34728)</small>|[2612.34728](https://arxiv.org/abs/2612.34728)|null|
 |**2026-12-21**|**StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models**|Unconfirmed|[2612.34336](https://arxiv.org/abs/2612.34336)|**[link](https://github.com/peacelwh/StateVLA)**|
@@ -70,26 +86,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-18**|**AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.30173)</small>|[2612.30173](https://arxiv.org/abs/2612.30173)|null|
 |**2026-12-18**|**D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes**|Unconfirmed|[2612.30171](https://arxiv.org/abs/2612.30171)|null|
 |**2026-12-18**|**Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning**|Di WangXi&#x27;an Jiaotong University <small>[Source](https://arxiv.org/html/2612.30012)</small>|[2612.30012](https://arxiv.org/abs/2612.30012)|**[link](https://github.com/liuli350/AgentRel3D)**|
-|**2026-12-18**|**InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation**|Unconfirmed|[2612.29980](https://arxiv.org/abs/2612.29980)|null|
-|**2026-12-18**|**Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection**|Tsinghua University <small>[Source](https://arxiv.org/html/2612.29963)</small>|[2612.29963](https://arxiv.org/abs/2612.29963)|**[link](https://github.com/Daisy-Zhang/CoEnv)**|
-|**2026-12-17**|**Targeted Reinforcement Learning via Agentic Programmatic Exploration**|Carnegie Mellon University<br>University of Cambridge <small>[Source](https://arxiv.org/html/2612.29497)</small>|[2612.29497](https://arxiv.org/abs/2612.29497)|null|
-|**2026-12-17**|**SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation**|Unconfirmed|[2612.29342](https://arxiv.org/abs/2612.29342)|**[link](https://github.com/DAGroup-PKU/SwiftWAM)**|
-|**2026-12-17**|**HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks**|ScalaBot <small>[Source](https://arxiv.org/html/2612.29099)</small>|[2612.29099](https://arxiv.org/abs/2612.29099)|null|
-|**2026-12-17**|**PEAR-Go: Learning to Use Robots Efficiently**|National University of Singapore <small>[Source](https://arxiv.org/html/2612.29072)</small>|[2612.29072](https://arxiv.org/abs/2612.29072)|**[link](https://github.com/czg1225/PEAR-Go)**|
-|**2026-12-17**|**Native-RUA: Learning to Use Robots Beyond Action Policies**|Unconfirmed|[2612.28879](https://arxiv.org/abs/2612.28879)|null|
-|**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Unconfirmed|[2612.28344](https://arxiv.org/abs/2612.28344)|null|
-|**2026-12-17**|**Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation**|Unconfirmed|[2612.28129](https://arxiv.org/abs/2612.28129)|null|
-|**2026-12-17**|**ATHENA: A Task-agnostic Harness for Embodied Navigation Agents**|Amazon FAR <small>[Source](https://arxiv.org/html/2612.27944)</small>|[2612.27944](https://arxiv.org/abs/2612.27944)|null|
-|**2026-12-17**|**Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents**|The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2612.27860)</small>|[2612.27860](https://arxiv.org/abs/2612.27860)|null|
-|**2026-12-16**|**Scaling Unattended Evolution of Robot-Use Agents in the Real World**|Zhejiang University<br>AI <small>[Source](https://arxiv.org/html/2612.27471)</small>|[2612.27471](https://arxiv.org/abs/2612.27471)|**[link](https://hydrofoooil.github.io/COHERE/)**|
-|**2026-12-16**|**COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks**|Unconfirmed|[2612.27404](https://arxiv.org/abs/2612.27404)|**[link](https://worv-ai.github.io/COOK-E/)**|
-|**2026-12-16**|**Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems**|Stanford University<br>AI <small>[Source](https://arxiv.org/html/2612.27056)</small>|[2612.27056](https://arxiv.org/abs/2612.27056)|null|
-|**2026-12-16**|**TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**|Central South University<br>Nanyang Technological University <small>[Source](https://arxiv.org/html/2612.26920)</small>|[2612.26920](https://arxiv.org/abs/2612.26920)|null|
-|**2026-12-16**|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Shanghai Jiao Tong University<br>Zhongguancun Academy <small>[Source](https://arxiv.org/html/2612.26902)</small>|[2612.26902](https://arxiv.org/abs/2612.26902)|null|
 
 </div>
 
-<p class="page-summary">共 570 篇 · 第 3 / 12 页 · 显示 101–150 篇 · 每页 50 篇</p>
+<p class="page-summary">共 586 篇 · 第 3 / 12 页 · 显示 101–150 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <a href="./page-2.html" rel="prev">上一页</a>

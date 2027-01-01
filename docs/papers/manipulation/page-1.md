@@ -12,20 +12,20 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2026-12-31 14:10（北京时间）。
+最近成功抓取：2027-01-01 14:44（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
-<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.42928 2612.36513 2612.30861 2612.24575 2612.18403 2612.13296 2612.08651 2612.04162 2612.00125 2611.37509 2611.32797 2611.29610 2611.24182 2611.17060 2611.09892 2611.03168 2610.38234 2610.32093 2610.26780 2610.14941 2610.10472 2610.05359 2609.37793 2609.30691 2609.25625 2609.20649 2609.15716 2609.08673 2608.29828 2608.22701 2608.16280 2608.07619 2607.29613 2607.21725 2607.14182 2607.06978 2607.01067 2606.27755 2606.23079 2606.18097 2606.13877 2606.09740 2606.04149 2605.10166 2605.01448 2604.20295 2604.11251 2604.03540 2603.27058 2603.18494 2603.13528 2603.09051 2603.04910 2602.23870 2602.17978 2602.11643 2602.04877 2601.20540 2601.11269 2512.24766 2512.17560 2512.07582 2512.03729 2511.22810 2511.19396 2511.15614 2511.11533 2511.05680 2510.25255 2510.18337 2510.11321 2510.03706 2509.24784 2509.19047 2509.14688 2509.07962 2508.21592 2508.13998 2508.06266 2507.16842 2507.07969 2506.23919 2506.16211 2506.09365 2506.01600 2505.19017 2505.12744 2505.08548 2505.01945 2504.15129 2504.04991 1709.02833" hidden></section>
+<section class="reading-box" data-topic="manipulation" aria-label="Manipulation 阅读记录" data-page-ends="2612.44292 2612.37657 2612.32225 2612.26252 2612.20656 2612.14378 2612.09718 2612.05117 2612.01109 2611.38702 2611.34043 2611.30555 2611.26103 2611.19712 2611.12175 2611.05023 2610.40349 2610.33807 2610.28109 2610.17927 2610.11956 2610.06290 2609.39038 2609.33872 2609.26672 2609.21751 2609.17099 2609.10506 2609.02653 2608.24242 2608.17323 2608.09762 2608.02197 2607.24296 2607.15395 2607.08514 2607.02431 2606.29501 2606.24049 2606.19419 2606.14535 2606.10517 2606.05588 2605.11809 2605.02739 2604.22238 2604.13645 2604.04974 2603.28301 2603.21195 2603.14522 2603.09971 2603.05576 2603.01229 2602.19372 2602.12656 2602.07082 2601.22206 2601.13639 2601.03044 2512.18988 2512.09510 2512.04446 2512.01358 2511.20299 2511.16390 2511.13195 2511.09555 2511.00153 2510.20390 2510.13229 2510.05957 2509.25794 2509.19712 2509.16037 2509.09893 2509.01765 2508.17449 2508.08170 2507.21545 2507.09459 2507.01779 2506.17639 2506.10790 2506.03863 2505.20814 2505.14819 2505.09601 2505.03561 2504.16925 2504.06819 2210.11435 1709.02833" hidden></section>
 
-<p class="page-summary">共 4599 篇 · 第 1 / 92 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4611 篇 · 第 1 / 93 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-92.html">92</a>
+<a href="./page-93.html">93</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 
@@ -33,6 +33,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
+|**2026-12-31**|**PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation**|Unconfirmed|[2612.50682](https://arxiv.org/abs/2612.50682)|null|
+|**2026-12-31**|**TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents**|Unconfirmed|[2612.50648](https://arxiv.org/abs/2612.50648)|null|
+|**2026-12-31**|**KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation**|Unconfirmed|[2612.50234](https://arxiv.org/abs/2612.50234)|null|
+|**2026-12-31**|**ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation**|Unconfirmed|[2612.50045](https://arxiv.org/abs/2612.50045)|null|
+|**2026-12-31**|**MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera**|NVIDIA<br>NUS <small>[Source](https://arxiv.org/html/2612.49995)</small>|[2612.49995](https://arxiv.org/abs/2612.49995)|null|
+|**2026-12-31**|**Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation**|Unconfirmed|[2612.49986](https://arxiv.org/abs/2612.49986)|null|
+|**2026-12-31**|**DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation**|Unconfirmed|[2612.49599](https://arxiv.org/abs/2612.49599)|**[link](https://aus.bot/research/dexfacet/)**|
+|**2026-12-30**|**Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control**|Unconfirmed|[2612.49425](https://arxiv.org/abs/2612.49425)|null|
+|**2026-12-30**|**OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control**|Unconfirmed|[2612.49308](https://arxiv.org/abs/2612.49308)|**[link](https://github.com/primotion-ai/OpenLAM)**|
+|**2026-12-30**|**SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild**|Peking University<br>DepthCore <small>[Source](https://arxiv.org/html/2612.49221)</small>|[2612.49221](https://arxiv.org/abs/2612.49221)|null|
+|**2026-12-30**|**Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent**|Unconfirmed|[2612.49170](https://arxiv.org/abs/2612.49170)|null|
 |**2026-12-30**|**GraphSim: A Library for GNN-based Rigid-Body Physics Prediction**|DFKI<br>Osnabrück University <small>[Source](https://arxiv.org/html/2612.49119)</small>|[2612.49119](https://arxiv.org/abs/2612.49119)|null|
 |**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|National University of Singapore<br>Romoya Inc <small>[Source](https://arxiv.org/html/2612.48815)</small>|[2612.48815](https://arxiv.org/abs/2612.48815)|**[link](https://dual-sim-project.github.io/)**|
 |**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Unconfirmed|[2612.48731](https://arxiv.org/abs/2612.48731)|null|
@@ -72,28 +83,17 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**|Unconfirmed|[2612.44398](https://arxiv.org/abs/2612.44398)|**[link](https://www.genmo.ai/blog/mochi2)**|
 |**2026-12-28**|**Collaborative Human-Robot Manipulation for Composite Layup Applications**|Unconfirmed|[2612.44311](https://arxiv.org/abs/2612.44311)|null|
 |**2026-12-28**|**AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search**|Washington University in St. Louis<br>Purdue University <small>[Source](https://arxiv.org/html/2612.44292)</small>|[2612.44292](https://arxiv.org/abs/2612.44292)|**[link](https://humblegamer.github.io/aeroeva/)**|
-|**2026-12-28**|**Human-Guided Local Robotic Polishing via Joint Motion-Force Representation and Force-Conditioned Imitation Learning**|Unconfirmed|[2612.44221](https://arxiv.org/abs/2612.44221)|null|
-|**2026-12-28**|**Real-Time Action Chunking for Relative-Action Robot Policies**|Peking University<br>JD <small>[Source](https://arxiv.org/html/2612.44153)</small>|[2612.44153](https://arxiv.org/abs/2612.44153)|null|
-|**2026-12-28**|**SimFoundry: Closed-Loop Simulation Generation with Embodied Program Validation**|Unconfirmed|[2612.44077](https://arxiv.org/abs/2612.44077)|null|
-|**2026-12-28**|**Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning**|Unconfirmed|[2612.44065](https://arxiv.org/abs/2612.44065)|null|
-|**2026-12-24**|**The Laboratory as a World Model: An Agentic Physical AI Platform for Science**|Unconfirmed|[2612.43759](https://arxiv.org/abs/2612.43759)|null|
-|**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2612.43639)</small>|[2612.43639](https://arxiv.org/abs/2612.43639)|**[link](https://godnpeter.github.io/PointmapVLA-projectpage/)**|
-|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|HDC LABS <small>[Source](https://arxiv.org/html/2612.43522)</small>|[2612.43522](https://arxiv.org/abs/2612.43522)|null|
-|**2026-12-27**|**Value Sim-to-Real: Simulation Values for Efficient Real-World RL**|University of California, San Diego<br>University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.43279)</small>|[2612.43279](https://arxiv.org/abs/2612.43279)|null|
-|**2026-12-26**|**What Physics Do Embodied In-Context Learners Infer from Demonstrations?**|New York University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.42983)</small>|[2612.42983](https://arxiv.org/abs/2612.42983)|null|
-|**2026-12-26**|**CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**|Oakland University<br>University of Florida <small>[Source](https://arxiv.org/html/2612.42946)</small>|[2612.42946](https://arxiv.org/abs/2612.42946)|**[link](https://github.com/sunnyraj10411/CRANE)**|
-|**2026-12-26**|**TACER: Verified 3D Tabletop Scene Generation for Simulation and Interaction**|East China Normal University<br>Shanghai Artificial Intelligence Laboratory <small>[Source](https://arxiv.org/html/2612.42928)</small>|[2612.42928](https://arxiv.org/abs/2612.42928)|null|
 
 </div>
 
-<p class="page-summary">共 4599 篇 · 第 1 / 92 页 · 显示 1–50 篇 · 每页 50 篇</p>
+<p class="page-summary">共 4611 篇 · 第 1 / 93 页 · 显示 1–50 篇 · 每页 50 篇</p>
 
 <nav class="paper-pagination" aria-label="论文分页">
 <span aria-current="page">1</span>
 <a href="./page-2.html">2</a>
 <a href="./page-3.html">3</a>
 <span class="page-gap">…</span>
-<a href="./page-92.html">92</a>
+<a href="./page-93.html">93</a>
 <a href="./page-2.html" rel="next">下一页</a>
 </nav>
 
