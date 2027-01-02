@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -79,9 +79,9 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-30**|**MolmoSpaces-CommonSense: Evaluating Commonsense in Robotic Manipulation Policies**|University of Washington<br>Allen Institute for AI (Ai2) <small>[Source](https://arxiv.org/html/2610.41377)</small>|[2610.41377](http://arxiv.org/abs/2610.41377)|**[link](https://github.com/allenai/molmospaces)**|
 |**2026-10-30**|**Cross-Embodiment Motion Planning by Coupling Body-Agnostic World Model with Differentiable Ego-Dynamics**|Unconfirmed|[2610.41330](http://arxiv.org/abs/2610.41330)|null|
 |**2026-10-30**|**Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation**|Unconfirmed|[2610.41320](http://arxiv.org/abs/2610.41320)|null|
-|**2026-10-29**|**CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control**|EPFL<br>Robotics <small>[Source](https://arxiv.org/html/2610.41021)</small>|[2610.41021](http://arxiv.org/abs/2610.41021)|null|
+|**2026-10-29**|**CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control**|EPFL<br>Accessible and Accelerated Robotics Lab <small>[Source](https://arxiv.org/html/2610.41021)</small>|[2610.41021](http://arxiv.org/abs/2610.41021)|null|
 |**2026-10-29**|**STAR: Steering Action Representations during Inference**|Peking University<br>BIGAI <small>[Source](https://arxiv.org/html/2610.41009)</small>|[2610.41009](http://arxiv.org/abs/2610.41009)|**[link](https://github.com/PKU-VaLuE-Lab/STAR)**|
-|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|Robotics <small>[Source](https://arxiv.org/html/2610.40828)</small>|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
+|**2026-10-29**|**From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation**|EdgeAI Robotics <small>[Source](https://arxiv.org/html/2610.40828)</small>|[2610.40828](http://arxiv.org/abs/2610.40828)|null|
 |**2026-10-29**|**CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents**|The Chinese University of Hong Kong<br>NovaXBot <small>[Source](https://arxiv.org/html/2610.40799)</small>|[2610.40799](http://arxiv.org/abs/2610.40799)|null|
 |**2026-10-29**|**WorldBridge: Bridging Video and Action for Task Generalization in World Action Models**|Joy Future Academy <small>[Source](https://arxiv.org/html/2610.40748)</small>|[2610.40748](http://arxiv.org/abs/2610.40748)|**[link](https://worldbridge-jd.github.io/)**|
 |**2026-10-29**|**SwapBot: Tool-Centric Robot Manipulation via Interchangeable End-Effectors and Tactile Sensing**|University of Washington <small>[Source](https://arxiv.org/html/2610.40646)</small>|[2610.40646](http://arxiv.org/abs/2610.40646)|null|

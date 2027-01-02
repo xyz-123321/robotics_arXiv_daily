@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -60,7 +60,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-02**|**RoboBridge: A Self-Evolving Embodied Agent Framework for Sim-to-Real Transfer**|Shanghai Artificial Intelligence Laboratory<br>Zhejiang University <small>[Source](https://arxiv.org/html/2610.02717)</small>|[2610.02717](http://arxiv.org/abs/2610.02717)|null|
 |**2026-10-02**|**CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation**|KAIST<br>POSTECH <small>[Source](https://arxiv.org/html/2610.02666)</small>|[2610.02666](http://arxiv.org/abs/2610.02666)|null|
 |**2026-10-02**|**Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination**|Stevens Institute of Technology<br>Northeastern University <small>[Source](https://arxiv.org/html/2610.02626)</small>|[2610.02626](http://arxiv.org/abs/2610.02626)|null|
-|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Robotics<br>Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2610.02360)</small>|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
+|**2026-10-01**|**SocialVLA: A Social Perception Gateway for Human-Reaction-Based Failure Detection and Recovery in VLA Manipulation**|Skolkovo Institute of Science and Technology<br>MWS <small>[Source](https://arxiv.org/html/2610.02360)</small>|[2610.02360](http://arxiv.org/abs/2610.02360)|null|
 |**2026-10-01**|**World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models**|Harbin Institute of Technology, Shenzhen<br>ZTE <small>[Source](https://arxiv.org/html/2610.02323)</small>|[2610.02323](http://arxiv.org/abs/2610.02323)|**[link](https://github.com/JiuTian-VL/ProAct-page)**|
 |**2026-10-01**|**DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication**|University of California, Davis<br>Microsoft Research <small>[Source](https://arxiv.org/html/2610.02161)</small>|[2610.02161](http://arxiv.org/abs/2610.02161)|null|
 |**2026-10-01**|**UniWAM: Unified World-Action Model**|Unconfirmed|[2610.02054](http://arxiv.org/abs/2610.02054)|null|

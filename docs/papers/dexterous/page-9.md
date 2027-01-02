@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -39,15 +39,15 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
 |**2026-09-15**|**UniDex-ViTac: Learning Unified Visuo-Tactile Dexterous Manipulation Policy from Human Video Data**|Unconfirmed|[2609.16504](http://arxiv.org/abs/2609.16504)|**[link](https://unidex-vitac.github.io/)**|
-|**2026-09-14**|**Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing**|Unconfirmed|[2609.15921](http://arxiv.org/abs/2609.15921)|null|
-|**2026-09-14**|**SlipSense: Multimodal Tactile Learning for Low-Latency and Generalized Slip Detection**|Unconfirmed|[2609.15910](http://arxiv.org/abs/2609.15910)|null|
+|**2026-09-14**|**Touch2Trace: Tactile-Driven Imitation Learning for Dexterous Cable Tracing**|Dexterous AI Group <small>[Source](https://arxiv.org/html/2609.15921)</small>|[2609.15921](http://arxiv.org/abs/2609.15921)|null|
+|**2026-09-14**|**SlipSense: Multimodal Tactile Learning for Low-Latency and Generalized Slip Detection**|Dexterous AI Group <small>[Source](https://arxiv.org/html/2609.15910)</small>|[2609.15910](http://arxiv.org/abs/2609.15910)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Unconfirmed|[2609.15726](http://arxiv.org/abs/2609.15726)|**[link](https://bench2dex.github.io/)**|
-|**2026-09-16**|**Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation**|Unconfirmed|[2609.14878](http://arxiv.org/abs/2609.14878)|null|
-|**2026-09-16**|**Primitive-Informed Sampling-Based MPC for Multi-Fingered Dexterous Manipulation**|Unconfirmed|[2609.14868](http://arxiv.org/abs/2609.14868)|null|
-|**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|Unconfirmed|[2609.13761](http://arxiv.org/abs/2609.13761)|**[link](https://junxiaolin.github.io/poise-website/)**|
-|**2026-09-18**|**STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation**|Unconfirmed|[2609.12549](http://arxiv.org/abs/2609.12549)|null|
-|**2026-09-10**|**Rapid Learning of Dexterous In-Hand Pen Writing through Real-Time Jacobian Estimation**|Unconfirmed|[2609.11775](http://arxiv.org/abs/2609.11775)|**[link](https://srl-ethz.github.io/rapid-dexterous-writing/)**|
-|**2026-09-10**|**SEED-UMI: Sharing the Exoskeleton between human and robot for onE-to-one Dexterous demonstration**|Unconfirmed|[2609.11753](http://arxiv.org/abs/2609.11753)|null|
+|**2026-09-16**|**Real-World Reinforcement Learning with MPC Scaffolding for Dexterous Manipulation**|Honda Research Institute USA <small>[Source](https://arxiv.org/html/2609.14878)</small>|[2609.14878](http://arxiv.org/abs/2609.14878)|null|
+|**2026-09-16**|**Primitive-Informed Sampling-Based MPC for Multi-Fingered Dexterous Manipulation**|Honda Research Institute USA <small>[Source](https://arxiv.org/html/2609.14868)</small>|[2609.14868](http://arxiv.org/abs/2609.14868)|null|
+|**2026-09-12**|**Learning In-Hand Object Reaching to General 6D Poses**|The University of Sydney<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2609.13761)</small>|[2609.13761](http://arxiv.org/abs/2609.13761)|**[link](https://junxiaolin.github.io/poise-website/)**|
+|**2026-09-18**|**STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation**|Shanghai Innovation Institute<br>Agibot <small>[Source](https://arxiv.org/html/2609.12549)</small>|[2609.12549](http://arxiv.org/abs/2609.12549)|null|
+|**2026-09-10**|**Rapid Learning of Dexterous In-Hand Pen Writing through Real-Time Jacobian Estimation**|D-MAVT<br>ETH Zurich <small>[Source](https://arxiv.org/html/2609.11775)</small>|[2609.11775](http://arxiv.org/abs/2609.11775)|**[link](https://srl-ethz.github.io/rapid-dexterous-writing/)**|
+|**2026-09-10**|**SEED-UMI: Sharing the Exoskeleton between human and robot for onE-to-one Dexterous demonstration**|Peking University <small>[Source](https://arxiv.org/html/2609.11753)</small>|[2609.11753](http://arxiv.org/abs/2609.11753)|null|
 |**2026-09-09**|**Assembling Two Parts in One Hand**|Unconfirmed|[2609.10137](http://arxiv.org/abs/2609.10137)|**[link](https://ltbgbird.github.io/in-hand-assembly-page/)**|
 |**2026-09-08**|**DeCAL: Towards Physically-Grounded Dexterous Vision-Language-Action Models via Contact-Aware Latent Co-Imagination**|Unconfirmed|[2609.09119](http://arxiv.org/abs/2609.09119)|null|
 |**2026-09-09**|**Dex-X: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction**|Unconfirmed|[2609.07747](http://arxiv.org/abs/2609.07747)|**[link](https://dexx-code.github.io/dexx-code/)**|

@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -85,7 +85,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-09**|**Graph-Based RL for Sequential Rendezvous Planning with Multiple Patrolling USVs**|Unconfirmed|[2611.12205](https://arxiv.org/abs/2611.12205)|null|
 |**2026-11-09**|**SPARK: Simple Post-training for Adapting pRetrained Knowledge to Robot Control**|NAVER AI Lab<br>Georgia Institute of Technology <small>[Source](https://arxiv.org/html/2611.12102)</small>|[2611.12102](https://arxiv.org/abs/2611.12102)|null|
 |**2026-11-09**|**OASIS: Optimization-Aware Subgoal Inference with Safety Constraints for Autonomous Mobile Robot Navigation**|Iran University of Science and Technology<br>University of Bologna <small>[Source](https://arxiv.org/html/2611.11996)</small>|[2611.11996](https://arxiv.org/abs/2611.11996)|null|
-|**2026-11-09**|**An Evaluation of Tabular Foundation Models as Training-Free World Models**|AI<br>Lab <small>[Source](https://arxiv.org/html/2611.11921)</small>|[2611.11921](https://arxiv.org/abs/2611.11921)|null|
+|**2026-11-09**|**An Evaluation of Tabular Foundation Models as Training-Free World Models**|Industrial AI Lab <small>[Source](https://arxiv.org/html/2611.11921)</small>|[2611.11921](https://arxiv.org/abs/2611.11921)|null|
 |**2026-11-09**|**Fade to... Red? Scheduling Coloured Noise Exploration Supports Efficient Robot Learning with Reduced Movement Jerk**|Frankfurt Institute for Advanced Studies <small>[Source](https://arxiv.org/html/2611.11868)</small>|[2611.11868](https://arxiv.org/abs/2611.11868)|null|
 
 </div>

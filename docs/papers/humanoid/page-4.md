@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -51,7 +51,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-11**|**DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids**|ETH Zürich<br>NVIDIA <small>[Source](https://arxiv.org/html/2612.18819)</small>|[2612.18819](https://arxiv.org/abs/2612.18819)|**[link](https://leggedrobotics.github.io/dexanchor/)**|
 |**2026-12-11**|**Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting**|University of Notre Dame<br>IN <small>[Source](https://arxiv.org/html/2612.18778)</small>|[2612.18778](https://arxiv.org/abs/2612.18778)|null|
 |**2026-12-11**|**Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot**|Unconfirmed|[2612.18668](https://arxiv.org/abs/2612.18668)|**[link](https://thinkercosmos.ubtrobot.com/thinker-rsi/)**|
-|**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|AI<br>Lab <small>[Source](https://arxiv.org/html/2612.18505)</small>|[2612.18505](https://arxiv.org/abs/2612.18505)|null|
+|**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|Hong Kong Embodied AI Lab<br>Wuhan University <small>[Source](https://arxiv.org/html/2612.18505)</small>|[2612.18505](https://arxiv.org/abs/2612.18505)|null|
 |**2026-12-11**|**$Σ$ -0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**|Shanghai Jiao Tong University<br>Beihang University <small>[Source](https://arxiv.org/html/2612.18396)</small>|[2612.18396](https://arxiv.org/abs/2612.18396)|**[link](https://shengyin1224.github.io/sigma0-humanoid/)**|
 |**2026-12-11**|**RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation**|Unconfirmed|[2612.18229](https://arxiv.org/abs/2612.18229)|null|
 |**2026-12-11**|**Kin- $π$ : Physics-Normalized Policies for Zero-Shot Humanoid Control**|Unconfirmed|[2612.18220](https://arxiv.org/abs/2612.18220)|null|
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-09**|**Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation**|Unconfirmed|[2612.14487](https://arxiv.org/abs/2612.14487)|null|
 |**2026-12-09**|**NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics**|University of California, Davis<br>University of Illinois Urbana-Champaign <small>[Source](https://arxiv.org/html/2612.14423)</small>|[2612.14423](https://arxiv.org/abs/2612.14423)|null|
 |**2026-12-09**|**Principal Policy Refinement**|Unconfirmed|[2612.14365](https://arxiv.org/abs/2612.14365)|null|
-|**2026-12-09**|**Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer**|AI<br>Lab <small>[Source](https://arxiv.org/html/2612.14348)</small>|[2612.14348](https://arxiv.org/abs/2612.14348)|null|
+|**2026-12-09**|**Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer**|Hong Kong Embodied AI Lab<br>QYRO <small>[Source](https://arxiv.org/html/2612.14348)</small>|[2612.14348](https://arxiv.org/abs/2612.14348)|null|
 |**2026-12-09**|**The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real**|Affordance Inc <small>[Source](https://arxiv.org/html/2612.14294)</small>|[2612.14294](https://arxiv.org/abs/2612.14294)|null|
 |**2026-12-09**|**Social touch from a humanoid robot can modulate medial frontal negativity**|Unconfirmed|[2612.14267](https://arxiv.org/abs/2612.14267)|null|
 |**2026-12-09**|**RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis**|Unconfirmed|[2612.14158](https://arxiv.org/abs/2612.14158)|null|

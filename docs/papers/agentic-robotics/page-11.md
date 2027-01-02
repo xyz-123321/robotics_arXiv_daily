@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -43,7 +43,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-11-11**|**IncR-3DSGG: Incremental Posed RGB Image Based 3D Scene Graph Generation via Privileged Depth Supervision**|Machine Learning and Computer Vision Lab <small>[Source](https://arxiv.org/html/2611.15429)</small>|[2611.15429](https://arxiv.org/abs/2611.15429)|null|
 |**2026-11-10**|**LEASH: Stay Safe in Agentic Robotics**|Xi&#x27;an Jiaotong-Liverpool University<br>Duke Kunshan University <small>[Source](https://arxiv.org/html/2611.14115)</small>|[2611.14115](https://arxiv.org/abs/2611.14115)|null|
 |**2026-11-10**|**WAM is capable in BEHAVIOR-1K: the 2nd-place solution to the 2026 BEHAVIOR Challenge**|Unconfirmed|[2611.13818](https://arxiv.org/abs/2611.13818)|**[link](https://behavior.stanford.edu/challenge/index.html)**|
-|**2026-11-10**|**Softness is something you also need! Why compliance helps control: information metrics of a passive walker with compliant ankle**|University of Zagreb Faculty of Electrical Engineering and Computing<br>Institute of Marine Engineering of the National Research Council <small>[Source](https://arxiv.org/html/2611.13779)</small>|[2611.13779](https://arxiv.org/abs/2611.13779)|null|
+|**2026-11-10**|**Softness is something you also need! Why compliance helps control: information metrics of a passive walker with compliant ankle**|University of Zagreb Faculty of Electrical Engineering and Computing<br>AI <small>[Source](https://arxiv.org/html/2611.13779)</small>|[2611.13779](https://arxiv.org/abs/2611.13779)|null|
 |**2026-11-09**|**PneuGen: Task-Driven Agentic Co-Design of Soft Pneumatic Robots**|Oxford Robotics Institute<br>University of Oxford <small>[Source](https://arxiv.org/html/2611.13344)</small>|[2611.13344](https://arxiv.org/abs/2611.13344)|null|
 |**2026-11-09**|**ASPIRE: An Agentic System-Identification Platform for Iterative Reasoning and Exploration**|Czech Institute of Informatics<br>Robotics and Cybernetics <small>[Source](https://arxiv.org/html/2611.13114)</small>|[2611.13114](https://arxiv.org/abs/2611.13114)|null|
 |**2026-11-09**|**RoboACE: Adversarial Co-Evolution for Robot Self-Improvement**|Unconfirmed|[2611.13034](https://arxiv.org/abs/2611.13034)|null|

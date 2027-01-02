@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -62,7 +62,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-15**|**Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings**|Lab for Brain-Inspired Embodied Intelligence<br>EBKernel Technologies Co <small>[Source](https://arxiv.org/html/2612.24257)</small>|[2612.24257](https://arxiv.org/abs/2612.24257)|null|
 |**2026-12-15**|**Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies**|China Mobile (Hangzhou) Information Technology Co <small>[Source](https://arxiv.org/html/2612.24176)</small>|[2612.24176](https://arxiv.org/abs/2612.24176)|null|
 |**2026-12-15**|**Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining**|Unconfirmed|[2612.24127](https://arxiv.org/abs/2612.24127)|null|
-|**2026-12-15**|**From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation**|Sun Yat-sen University<br>AI <small>[Source](https://arxiv.org/html/2612.24082)</small>|[2612.24082](https://arxiv.org/abs/2612.24082)|null|
+|**2026-12-15**|**From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation**|Sun Yat-sen University<br>X-Era AI Lab <small>[Source](https://arxiv.org/html/2612.24082)</small>|[2612.24082](https://arxiv.org/abs/2612.24082)|null|
 |**2026-12-15**|**STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs**|Hunan University<br>Nanjing University of Posts and Telecommunications <small>[Source](https://arxiv.org/html/2612.23995)</small>|[2612.23995](https://arxiv.org/abs/2612.23995)|**[link](https://hnu-zlab.github.io/STAR/)**|
 |**2026-12-15**|**UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation**|Tsinghua University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2612.23979)</small>|[2612.23979](https://arxiv.org/abs/2612.23979)|**[link](https://ggkiller-air.github.io/UViP-Page/)**|
 |**2026-12-15**|**SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference**|Korea University <small>[Source](https://arxiv.org/html/2612.23894)</small>|[2612.23894](https://arxiv.org/abs/2612.23894)|**[link](https://github.com/KU-AIVS/SIFT-VLA)**|

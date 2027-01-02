@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 具身 Agent：规划、代码控制、工具与技能调用、记忆和闭环纠错。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -44,7 +44,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-04**|**Cléo: From Robot-Use To Robot-Dev Agents**|Unconfirmed|[2612.07934](https://arxiv.org/abs/2612.07934)|null|
 |**2026-12-04**|**Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning**|Unconfirmed|[2612.07823](https://arxiv.org/abs/2612.07823)|null|
 |**2026-12-04**|**AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction**|College of Intelligence Science and Technology<br>and the School of Future Technology <small>[Source](https://arxiv.org/html/2612.07435)</small>|[2612.07435](https://arxiv.org/abs/2612.07435)|null|
-|**2026-12-04**|**Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation**|AI<br>Lab <small>[Source](https://arxiv.org/html/2612.07122)</small>|[2612.07122](https://arxiv.org/abs/2612.07122)|null|
+|**2026-12-04**|**Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation**|X-Era AI Lab<br>Sun Yat-sen University <small>[Source](https://arxiv.org/html/2612.07122)</small>|[2612.07122](https://arxiv.org/abs/2612.07122)|null|
 |**2026-12-04**|**BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies**|Unconfirmed|[2612.07080](https://arxiv.org/abs/2612.07080)|null|
 |**2026-12-04**|**EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model**|Shanghai Jiao Tong University<br>NeoWa Robotics <small>[Source](https://arxiv.org/html/2612.07016)</small>|[2612.07016](https://arxiv.org/abs/2612.07016)|**[link](https://li-yitong.github.io/EleNav/)**|
 |**2026-12-04**|**Code-As-Policy Towards Agentic Generative Intelligence**|University of Cambridge<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2612.06940)</small>|[2612.06940](https://arxiv.org/abs/2612.06940)|null|

@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -84,10 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference**|Shanghai Jiao Tong University <small>[Source](https://arxiv.org/html/2609.19104)</small>|[2609.19104](http://arxiv.org/abs/2609.19104)|null|
 |**2026-09-16**|**VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge**|The University of Tokyo<br>Institute of Science Tokyo <small>[Source](https://arxiv.org/html/2609.18663)</small>|[2609.18663](http://arxiv.org/abs/2609.18663)|null|
 |**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2609.18514)</small>|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
-|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|Unconfirmed|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
+|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|China Mobile (Hangzhou) Information Technology Co <small>[Source](https://arxiv.org/html/2609.18497)</small>|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
 |**2026-09-16**|**ActionPiece: Rethinking Action Tokenization for Autoregressive Vision-Language-Action Models**|Unconfirmed|[2609.18487](http://arxiv.org/abs/2609.18487)|**[link](https://deepcybo-physai.github.io/ActionPiece/)**|
-|**2026-09-16**|**WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories**|Unconfirmed|[2609.18435](http://arxiv.org/abs/2609.18435)|**[link](https://github.com/tsudalab/WetRobo)**|
-|**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Unconfirmed|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
+|**2026-09-16**|**WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories**|The University of Tokyo<br>Japan RIKEN Pioneering Research Institute <small>[Source](https://arxiv.org/html/2609.18435)</small>|[2609.18435](http://arxiv.org/abs/2609.18435)|**[link](https://github.com/tsudalab/WetRobo)**|
+|**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Oxford Robotics Institute<br>University of Oxford <small>[Source](https://arxiv.org/html/2609.18392)</small>|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
 
 </div>
 

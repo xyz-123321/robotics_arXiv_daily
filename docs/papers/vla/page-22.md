@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-09**|**Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies**|Amazon FAR<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2610.14406)</small>|[2610.14406](http://arxiv.org/abs/2610.14406)|null|
 |**2026-10-09**|**Splat2Act: From Captured Scenes to Personalized VLA Manipulation**|Georgia Institute of Technology<br>GA <small>[Source](https://arxiv.org/html/2610.13945)</small>|[2610.13945](http://arxiv.org/abs/2610.13945)|**[link](https://splat2act.github.io)**|
 |**2026-10-09**|**Noise Space Learning for VLA Adaptation**|Unconfirmed|[2610.13943](http://arxiv.org/abs/2610.13943)|null|
-|**2026-10-09**|**JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation**|Robotics<br>Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2610.13628)</small>|[2610.13628](http://arxiv.org/abs/2610.13628)|**[link](https://faithogunwoye.github.io/JitterVLA/)**|
+|**2026-10-09**|**JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation**|Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2610.13628)</small>|[2610.13628](http://arxiv.org/abs/2610.13628)|**[link](https://faithogunwoye.github.io/JitterVLA/)**|
 |**2026-10-09**|**RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation**|University of Virginia <small>[Source](https://arxiv.org/html/2610.13578)</small>|[2610.13578](http://arxiv.org/abs/2610.13578)|null|
 |**2026-10-09**|**Dual-Stream Memory for Vision-Language-Action Policies**|Magiclab Robotics Inc<br>University of California, Los Angeles <small>[Source](https://arxiv.org/html/2610.13262)</small>|[2610.13262](http://arxiv.org/abs/2610.13262)|null|
 |**2026-10-09**|**Beyond Actions: Learning Future Operation Targets for Vision-Language-Action Models**|Unconfirmed|[2610.13212](http://arxiv.org/abs/2610.13212)|null|

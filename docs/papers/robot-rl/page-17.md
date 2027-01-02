@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机器人强化学习、后训练、在线适应、自我改进与策略蒸馏。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -59,7 +59,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-27**|**VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning**|University of Science and Technology of China<br>USTC <small>[Source](https://arxiv.org/html/2610.37378)</small>|[2610.37378](https://arxiv.org/abs/2610.37378)|null|
 |**2026-10-27**|**Remember Where You Walk: Learning Spatial Memory for End-to-End Legged Robot Exploration**|Unconfirmed|[2610.37203](https://arxiv.org/abs/2610.37203)|null|
 |**2026-10-27**|**Omni-IGN: Onboard Image-Goal Navigation for Drones with Omnidirectional Vision**|Unconfirmed|[2610.36968](https://arxiv.org/abs/2610.36968)|null|
-|**2026-10-27**|**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**|AI<br>Lab <small>[Source](https://arxiv.org/html/2610.36791)</small>|[2610.36791](https://arxiv.org/abs/2610.36791)|**[link](https://github.com/alibaba-damo-academy/RynnWorld-Latent)**|
+|**2026-10-27**|**RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions**|Hong Kong Embodied AI Lab<br>CUHK <small>[Source](https://arxiv.org/html/2610.36791)</small>|[2610.36791](https://arxiv.org/abs/2610.36791)|**[link](https://github.com/alibaba-damo-academy/RynnWorld-Latent)**|
 |**2026-10-27**|**Learning Side-by-Side Navigation for Personal Mobility Vehicles from Human Drivers**|Unconfirmed|[2610.36726](https://arxiv.org/abs/2610.36726)|null|
 |**2026-10-27**|**MyoAcross: A Framework for Scalable Individualized Musculoskeletal Simulation with a Generalist Morphology-Conditioned Policy**|Tsinghua University <small>[Source](https://arxiv.org/html/2610.36535)</small>|[2610.36535](https://arxiv.org/abs/2610.36535)|**[link](https://woodater-thu.github.io/MyoAcross/)**|
 |**2026-10-26**|**Bridging Exploration and Loss of Plasticity in On-Policy Reinforcement Learning**|DAUIN<br>SAIL Research Unit <small>[Source](https://arxiv.org/html/2610.36309)</small>|[2610.36309](https://arxiv.org/abs/2610.36309)|null|

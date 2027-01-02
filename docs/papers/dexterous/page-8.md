@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -86,8 +86,8 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**Grasping by interconnection: robust closing motions from coarse object templates**|Unconfirmed|[2609.19228](http://arxiv.org/abs/2609.19228)|null|
 |**2026-09-16**|**Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation**|Informatics 6 – Chair of Robotics<br>Technical University of Munich <small>[Source](https://arxiv.org/html/2609.18763)</small>|[2609.18763](http://arxiv.org/abs/2609.18763)|null|
 |**2026-09-15**|**Residual Fault Adaptation for Dexterous In-Hand Manipulation Under Runtime Joint Faults**|Unconfirmed|[2609.17404](http://arxiv.org/abs/2609.17404)|null|
-|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|Unconfirmed|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
-|**2026-09-15**|**ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation**|Unconfirmed|[2609.16586](http://arxiv.org/abs/2609.16586)|**[link](https://proxidex.github.io/)**|
+|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|IIIS<br>Tsinghua College <small>[Source](https://arxiv.org/html/2609.16683)</small>|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
+|**2026-09-15**|**ProxiDex: Learning Dynamics-Guided Proximity Policy for Dexterous Manipulation**|CAS<br>Institute of Automation, Chinese Academy of Sciences <small>[Source](https://arxiv.org/html/2609.16586)</small>|[2609.16586](http://arxiv.org/abs/2609.16586)|**[link](https://proxidex.github.io/)**|
 
 </div>
 

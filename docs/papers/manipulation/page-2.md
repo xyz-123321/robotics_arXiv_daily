@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -41,7 +41,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-28**|**Progressive Motion Fluency in Imitation Learning through MPC-Accelerated Execution and Continual Learning**|Unconfirmed|[2612.44065](https://arxiv.org/abs/2612.44065)|null|
 |**2026-12-24**|**The Laboratory as a World Model: An Agentic Physical AI Platform for Science**|Unconfirmed|[2612.43759](https://arxiv.org/abs/2612.43759)|null|
 |**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2612.43639)</small>|[2612.43639](https://arxiv.org/abs/2612.43639)|**[link](https://godnpeter.github.io/PointmapVLA-projectpage/)**|
-|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|HDC LABS <small>[Source](https://arxiv.org/html/2612.43522)</small>|[2612.43522](https://arxiv.org/abs/2612.43522)|null|
+|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|LA <small>[Source](https://arxiv.org/html/2612.43522)</small>|[2612.43522](https://arxiv.org/abs/2612.43522)|null|
 |**2026-12-27**|**Value Sim-to-Real: Simulation Values for Efficient Real-World RL**|University of California, San Diego<br>University of Pennsylvania <small>[Source](https://arxiv.org/html/2612.43279)</small>|[2612.43279](https://arxiv.org/abs/2612.43279)|null|
 |**2026-12-26**|**What Physics Do Embodied In-Context Learners Infer from Demonstrations?**|New York University<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2612.42983)</small>|[2612.42983](https://arxiv.org/abs/2612.42983)|null|
 |**2026-12-26**|**CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object**|Oakland University<br>University of Florida <small>[Source](https://arxiv.org/html/2612.42946)</small>|[2612.42946](https://arxiv.org/abs/2612.42946)|**[link](https://github.com/sunnyraj10411/CRANE)**|

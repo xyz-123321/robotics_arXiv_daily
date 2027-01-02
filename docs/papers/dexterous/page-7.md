@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 灵巧手、接触密集操作与触觉辅助控制。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,7 +73,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**OmniDex: Scaling Dexterous Hand Grasping to Diverse Cluttered Scenes**|ACE Robotics<br>CUHK <small>[Source](https://arxiv.org/html/2610.11194)</small>|[2610.11194](http://arxiv.org/abs/2610.11194)|null|
 |**2026-10-07**|**OmniHOI: Dexterous Hand-Object Interaction from Monocular Human Video**|Zhejiang University<br>The University of Hong Kong <small>[Source](https://arxiv.org/html/2610.10855)</small>|[2610.10855](http://arxiv.org/abs/2610.10855)|**[link](https://hydrofoooil.github.io/OmniHOI/)**|
 |**2026-10-07**|**Cross-Embodiment Robot Foundation World Models with Latent Actions**|Stanford University <small>[Source](https://arxiv.org/html/2610.10846)</small>|[2610.10846](http://arxiv.org/abs/2610.10846)|null|
-|**2026-10-07**|**Temporal Visuo-Tactile Learning for Dexterous Grasp Stability**|TU Dresden <small>[Source](https://arxiv.org/html/2610.10283)</small>|[2610.10283](http://arxiv.org/abs/2610.10283)|**[link](https://lasr-lab.github.io/dexterous-grasp-stability/)**|
+|**2026-10-07**|**Temporal Visuo-Tactile Learning for Dexterous Grasp Stability**|LA<br>TU Dresden <small>[Source](https://arxiv.org/html/2610.10283)</small>|[2610.10283](http://arxiv.org/abs/2610.10283)|**[link](https://lasr-lab.github.io/dexterous-grasp-stability/)**|
 |**2026-10-07**|**Co ${}^{2}$ Skill: Whole-Body Control via Skill Composition for Long-Horizon Human-Environment Interaction**|Hanbyul Joo Department of Computer Science Seoul National University <small>[Source](https://arxiv.org/html/2610.09291)</small>|[2610.09291](http://arxiv.org/abs/2610.09291)|**[link](https://canoneod.github.io/projects/coskill/)**|
 |**2026-10-06**|**EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation**|Unconfirmed|[2610.07969](http://arxiv.org/abs/2610.07969)|null|
 |**2026-10-06**|**EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors**|Stanford University <small>[Source](https://arxiv.org/html/2610.07681)</small>|[2610.07681](http://arxiv.org/abs/2610.07681)|**[link](https://eigendexplore.github.io/)**|
@@ -84,7 +84,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-04**|**VICON: Visual-Inertial-Contact based Hand-Object Tracking for Manipulation Datasets**|Unconfirmed|[2610.05180](http://arxiv.org/abs/2610.05180)|**[link](https://github.com/VICON-dataset/dataset)**|
 |**2026-10-04**|**Now You Feel It, Now You See Me: Digital-Twin-based Teleoperation Interface for Dexterous Manipulation**|Robotics<br>DGIST <small>[Source](https://arxiv.org/html/2610.05081)</small>|[2610.05081](http://arxiv.org/abs/2610.05081)|null|
 |**2026-10-03**|**PatternDex: Learning Interaction Patterns to Guide Reinforcement Learning of Bimanual Dexterous Manipulation of Articulated Objects**|University of California, San Diego <small>[Source](https://arxiv.org/html/2610.04765)</small>|[2610.04765](http://arxiv.org/abs/2610.04765)|**[link](https://patterndex.github.io/PatternDex/)**|
-|**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Robotics<br>Skolkovo Institute of Science and Technology <small>[Source](https://arxiv.org/html/2610.04391)</small>|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
+|**2026-10-03**|**AgenticTactileVLA: Contact-Guided Execution-Time Supervision for Generalizable Dexterous Manipulation without VLA Retraining**|Skolkovo Institute of Science and Technology<br>MWS <small>[Source](https://arxiv.org/html/2610.04391)</small>|[2610.04391](http://arxiv.org/abs/2610.04391)|null|
 |**2026-10-03**|**TacOT: Learning Contact-Rich Dexterous Manipulation from Human Demonstrations via Tactile-Guided Optimal Transport**|Unconfirmed|[2610.04363](http://arxiv.org/abs/2610.04363)|null|
 |**2026-10-02**|**GOTT: Object-centric Dexterous Manipulation with a Reusable Cross-Embodiment Primitive**|Amazon FAR<br>UC San Diego <small>[Source](https://arxiv.org/html/2610.03861)</small>|[2610.03861](http://arxiv.org/abs/2610.03861)|**[link](https://dex-gott.github.io/)**|
 |**2026-10-02**|**DexJoCo-X: Benchmarking Action Representations for Multi-Hand Dexterous Manipulation**|University of Electronic Science<br>Technology of China <small>[Source](https://arxiv.org/html/2610.03278)</small>|[2610.03278](http://arxiv.org/abs/2610.03278)|**[link](https://darenrenjian.github.io/DexJoCo-X-website/)**|

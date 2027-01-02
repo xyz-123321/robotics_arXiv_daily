@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -63,10 +63,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-26**|**Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging**|Southern Illinois University<br>IL <small>[Source](https://arxiv.org/html/2610.36379)</small>|[2610.36379](http://arxiv.org/abs/2610.36379)|null|
 |**2026-10-26**|**The Great Chat in the Sky: Aligning Exotic Astronomical Data to Language with AstroBridge**|UniverseTBD<br>University of Toronto <small>[Source](https://arxiv.org/html/2610.36375)</small>|[2610.36375](http://arxiv.org/abs/2610.36375)|null|
 |**2026-10-26**|**Learning to Read Braille: Benchmarking and Improving Braille Recognition Capabilities of VLMs**|Nilekani Centre at AI4Bharat<br>Indian Institute of Technology <small>[Source](https://arxiv.org/html/2610.36195)</small>|[2610.36195](http://arxiv.org/abs/2610.36195)|**[link](https://github.com/kartik0806/BrailleBench)**|
-|**2026-10-26**|**E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling**|AI<br>Lab <small>[Source](https://arxiv.org/html/2610.36011)</small>|[2610.36011](http://arxiv.org/abs/2610.36011)|null|
+|**2026-10-26**|**E0.5: From Reconstructive to Future-Predictive 3D Foundations for Robotic World-Action Modeling**|X-Era AI Lab<br>AI <small>[Source](https://arxiv.org/html/2610.36011)</small>|[2610.36011](http://arxiv.org/abs/2610.36011)|null|
 |**2026-10-27**|**Pretraining Knows What, Simulation Teaches How: Compositional Generalization in a Sim-Trained Robot Agent**|AI <small>[Source](https://arxiv.org/html/2610.35817)</small>|[2610.35817](http://arxiv.org/abs/2610.35817)|null|
 |**2026-10-26**|**Explainable Multimodal AI Approach to Reduce Unnecessary Breast Biopsies**|Unconfirmed|[2610.35704](http://arxiv.org/abs/2610.35704)|null|
-|**2026-10-26**|**TrySee: Modular Perception-Enhanced VLM Grounding for Closed-Loop Robot Task Planning in Specialized Domains**|FZI Research Center for Information Technology<br>Robotics <small>[Source](https://arxiv.org/html/2610.35687)</small>|[2610.35687](http://arxiv.org/abs/2610.35687)|null|
+|**2026-10-26**|**TrySee: Modular Perception-Enhanced VLM Grounding for Closed-Loop Robot Task Planning in Specialized Domains**|FZI Research Center for Information Technology<br>Machine Intelligence and Robotics Lab (MaiRo) <small>[Source](https://arxiv.org/html/2610.35687)</small>|[2610.35687](http://arxiv.org/abs/2610.35687)|null|
 |**2026-10-26**|**ArchiveLens: A Generative Spatial Knowledge Framework for Semantic Reconstruction of Historical Maps**|Unconfirmed|[2610.35606](http://arxiv.org/abs/2610.35606)|null|
 |**2026-10-26**|**Hypergraph-Enhanced Evidence Selection for Long-Context Multimodal Document QA**|The Hong Kong University of Science and Technology (Guangzhou)<br>University of Tsukuba <small>[Source](https://arxiv.org/html/2610.35542)</small>|[2610.35542](http://arxiv.org/abs/2610.35542)|null|
 |**2026-10-26**|**TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration**|Unconfirmed|[2610.35489](http://arxiv.org/abs/2610.35489)|**[link](https://github.com/yuanhui0325/TP-JSCC)**|

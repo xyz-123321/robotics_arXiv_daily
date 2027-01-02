@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 人形机器人、全身控制与移动操作。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -54,7 +54,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-27**|**Humanoids for Robot-Assisted Surgery: Bimanual Base Placement and Tool-Mount Optimization via Capability Maps**|UC San Diego <small>[Source](https://arxiv.org/html/2609.33096)</small>|[2609.33096](http://arxiv.org/abs/2609.33096)|null|
 |**2026-09-27**|**REALM: A Coarse-to-Fine Generative Framework for Embodied Reactive Listening**|Macquarie University<br>University of North Texas <small>[Source](https://arxiv.org/html/2609.33095)</small>|[2609.33095](http://arxiv.org/abs/2609.33095)|**[link](https://github.com/lipzh5/REALM)**|
 |**2026-09-26**|**RoboSTAR: Next-Scale Autoregressive Sign Language Translation for Humanoid Robots**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2609.32250)</small>|[2609.32250](http://arxiv.org/abs/2609.32250)|null|
-|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
+|**2026-09-25**|**Humanoid Badminton: Learning Dynamic Racket Skills from Limited Human Motion Data**|Tsinghua University<br>Hong Kong Embodied AI Lab <small>[Source](https://arxiv.org/html/2609.31840)</small>|[2609.31840](http://arxiv.org/abs/2609.31840)|null|
 |**2026-09-24**|**BeyondRetarget: Learning Executable Humanoid Motions Directly from Monocular Video**|Nanjing University<br>China Mobile Zijin (Jiangsu) Innovation Research Institute Co <small>[Source](https://arxiv.org/html/2609.29850)</small>|[2609.29850](http://arxiv.org/abs/2609.29850)|null|
 |**2026-09-28**|**Anthropomimetic Soft Robotic Forearm with Independently Articulated Carpal Bones Enabling Human-Like Adaptive Stiffness Modulability**|University of Electro-Communications<br>Center for Neuroscience and Biomedical EngineeringThe University of Electro-Communications <small>[Source](https://arxiv.org/html/2609.29176)</small>|[2609.29176](http://arxiv.org/abs/2609.29176)|**[link](https://github.com/TogoLab/anthropomimetic-forearm-carpal-stiffness)**|
 |**2026-09-24**|**Echo in the Steps: Learning Perceptive Humanoid Parkour with Gated Memory**|Tsinghua University <small>[Source](https://arxiv.org/html/2609.28960)</small>|[2609.28960](http://arxiv.org/abs/2609.28960)|null|
@@ -70,7 +70,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-21**|**LLM-based Conversational AI Knowledge Assistant for MyBuddy Humanoid Robot**|The University of Tokyo <small>[Source](https://arxiv.org/html/2609.24742)</small>|[2609.24742](http://arxiv.org/abs/2609.24742)|null|
 |**2026-09-21**|**Smoothness as a Constraint for Stable Humanoid Locomotion**|Unconfirmed|[2609.24552](http://arxiv.org/abs/2609.24552)|null|
 |**2026-09-22**|**MIRA: Real-Time Full-Duplex Human-Robot Interaction for Embodied Companions**|Unconfirmed|[2609.24547](http://arxiv.org/abs/2609.24547)|null|
-|**2026-09-21**|**Phrase-Level Robotic Guqin Performance: Bimanual Motion Planning and Audio-Tactile Interaction Monitoring**|Institute of Artificial Intelligence<br>Robotics <small>[Source](https://arxiv.org/html/2609.24133)</small>|[2609.24133](http://arxiv.org/abs/2609.24133)|null|
+|**2026-09-21**|**Phrase-Level Robotic Guqin Performance: Bimanual Motion Planning and Audio-Tactile Interaction Monitoring**|The Shenzhen Institute of Artificial Intelligence and Robotics for Society <small>[Source](https://arxiv.org/html/2609.24133)</small>|[2609.24133](http://arxiv.org/abs/2609.24133)|null|
 |**2026-09-21**|**Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation**|Unconfirmed|[2609.23968](http://arxiv.org/abs/2609.23968)|null|
 |**2026-09-20**|**UniPoint: Unified Point-Level Sensor Fusion for Humanoid Locomotion Across Challenging Terrains**|Unconfirmed|[2609.23666](http://arxiv.org/abs/2609.23666)|**[link](https://youtu.be/Rd9YyfOxvmY)**|
 |**2026-09-20**|**PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots**|Wuhan University<br>Agibot <small>[Source](https://arxiv.org/html/2609.23610)</small>|[2609.23610](http://arxiv.org/abs/2609.23610)|**[link](https://github.com/Agibot-Spatial-Intelligence/PRIMO)**|
@@ -84,10 +84,10 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**Learning Safe Humanoid Navigation from Reduced Order Models**|California Institute of Technology<br>Amazon <small>[Source](https://arxiv.org/html/2609.19272)</small>|[2609.19272](http://arxiv.org/abs/2609.19272)|null|
 |**2026-09-16**|**PASSAGE: Scaling Scene-Aligned Motion Learning for Perceptive Humanoid Traversal in Cluttered Environments**|Shanghai Qi Zhi Institute<br>ShanghaiTech University <small>[Source](https://arxiv.org/html/2609.18732)</small>|[2609.18732](http://arxiv.org/abs/2609.18732)|null|
 |**2026-09-15**|**XPACE: Joint World and Action Modeling from Heterogeneous Experience**|Unconfirmed|[2609.17372](http://arxiv.org/abs/2609.17372)|null|
-|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|Unconfirmed|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
-|**2026-09-14**|**Collision-Aware Humanoid Whole-Body Control under Imperfect Tracking Targets**|Unconfirmed|[2609.16405](http://arxiv.org/abs/2609.16405)|null|
-|**2026-09-14**|**ResSafe: Learning Safety Filtering with Residual Reinforcement Learning for Humanoids**|Unconfirmed|[2609.15988](http://arxiv.org/abs/2609.15988)|null|
-|**2026-09-16**|**HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness**|Unconfirmed|[2609.15195](http://arxiv.org/abs/2609.15195)|null|
+|**2026-09-15**|**Weave: Learning Whole-Body Dexterous Loco-Manipulation from Human-Object Interactions**|IIIS<br>Tsinghua College <small>[Source](https://arxiv.org/html/2609.16683)</small>|[2609.16683](http://arxiv.org/abs/2609.16683)|**[link](https://xiaohu-art.github.io/Weave/)**|
+|**2026-09-14**|**Collision-Aware Humanoid Whole-Body Control under Imperfect Tracking Targets**|All authors are associated with the Collaborative Robotics and Intelligent Systems Institute (CoRIS)<br>Oregon State University <small>[Source](https://arxiv.org/html/2609.16405)</small>|[2609.16405](http://arxiv.org/abs/2609.16405)|null|
+|**2026-09-14**|**ResSafe: Learning Safety Filtering with Residual Reinforcement Learning for Humanoids**|University of California, Berkeley<br>University of California, Los Angeles <small>[Source](https://arxiv.org/html/2609.15988)</small>|[2609.15988](http://arxiv.org/abs/2609.15988)|null|
+|**2026-09-16**|**HarnessVLN: Unifying Training-Free Embodied Navigation through an Agent Harness**|Nanjing University<br>AGIBOT <small>[Source](https://arxiv.org/html/2609.15195)</small>|[2609.15195](http://arxiv.org/abs/2609.15195)|null|
 
 </div>
 

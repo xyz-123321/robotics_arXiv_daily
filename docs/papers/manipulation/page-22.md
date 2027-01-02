@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -49,7 +49,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-10-08**|**FOCUS: From Privileged States to RGB-D with Controlled Modality Switching and Representation Alignment**|University of Toronto <small>[Source](https://arxiv.org/html/2610.11119)</small>|[2610.11119](http://arxiv.org/abs/2610.11119)|null|
 |**2026-10-07**|**RoboPrompt: Intuitive Robot Policy Steering with Sparse Human Input**|Shanghai Jiao Tong University<br>Shanghai Innovation Institute <small>[Source](https://arxiv.org/html/2610.10534)</small>|[2610.10534](http://arxiv.org/abs/2610.10534)|null|
 |**2026-10-07**|**EmbodiedRSI: Active Continual Robot Learning Through Hypothesis-Guided Co-Evolution**|Columbia University<br>Princeton University <small>[Source](https://arxiv.org/html/2610.10498)</small>|[2610.10498](http://arxiv.org/abs/2610.10498)|null|
-|**2026-10-07**|**Robotic Boomerang Throwing via Model-Based Release Design**|EPFL <small>[Source](https://arxiv.org/html/2610.10472)</small>|[2610.10472](http://arxiv.org/abs/2610.10472)|**[link](https://robot-boomerang.github.io)**|
+|**2026-10-07**|**Robotic Boomerang Throwing via Model-Based Release Design**|LA<br>EPFL <small>[Source](https://arxiv.org/html/2610.10472)</small>|[2610.10472](http://arxiv.org/abs/2610.10472)|**[link](https://robot-boomerang.github.io)**|
 |**2026-10-07**|**Self-correction Optimization for Interleaved Multimodal Generation**|Shanghai Jiao Tong University<br>SenseTime Research <small>[Source](https://arxiv.org/html/2610.10400)</small>|[2610.10400](http://arxiv.org/abs/2610.10400)|null|
 |**2026-10-07**|**OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework**|Unconfirmed|[2610.10384](http://arxiv.org/abs/2610.10384)|**[link](https://fvl-repo.github.io/OpenViTac/)**|
 |**2026-10-07**|**TouchScale: 500 Hours of Human Vision and Touch for Visual-Tactile Learning**|Unconfirmed|[2610.10288](http://arxiv.org/abs/2610.10288)|**[link](https://touch-scale.github.io/)**|

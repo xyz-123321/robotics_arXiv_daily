@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -38,19 +38,19 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 
 | Publish Date | Title | Institutions | PDF | Code |
 |:---|:---|:---|:---|:---|
-|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Unconfirmed|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
+|**2026-09-13**|**NavPatch: Evidence-Guided Object-Level Costmap Correction with Vision-Language Models**|Southeast University<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2609.14543)</small>|[2609.14543](http://arxiv.org/abs/2609.14543)|null|
 |**2026-09-13**|**Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing**|Unconfirmed|[2609.14523](http://arxiv.org/abs/2609.14523)|**[link](https://github.com/yakoubbazi/ToolChangeVQA)**|
 |**2026-09-13**|**Vision Language Models for Radiation Patterns to Antenna Parameters**|Unconfirmed|[2609.14447](http://arxiv.org/abs/2609.14447)|null|
-|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|Unconfirmed|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
-|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|Unconfirmed|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
-|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|Unconfirmed|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
+|**2026-09-13**|**A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification**|University of Moratuwa<br>Zone24x7 (Pvt) Ltd <small>[Source](https://arxiv.org/html/2609.14419)</small>|[2609.14419](http://arxiv.org/abs/2609.14419)|null|
+|**2026-09-13**|**Two-Stage Mixture-of-LoRA for Multi-Task Medical Vision-Language Learning**|Southeast University <small>[Source](https://arxiv.org/html/2609.14350)</small>|[2609.14350](http://arxiv.org/abs/2609.14350)|**[link](https://github.com/YuanYL03/MICCAI-FLARE-2026-Challenge-Task3-2D)**|
+|**2026-09-13**|**E2A-Bench: Benchmarking Evidence-to-Action Reliability in Financial Chart Reasoning**|Tsinghua University<br>Jinan University <small>[Source](https://arxiv.org/html/2609.14302)</small>|[2609.14302](http://arxiv.org/abs/2609.14302)|**[link](https://github.com/wanng-ide/E2A-Bench)**|
 |**2026-09-13**|**Vision-Language Models for Criterion-Level Grading of Handwritten Examinations in Outcome-Based Education**|Unconfirmed|[2609.14284](http://arxiv.org/abs/2609.14284)|null|
 |**2026-09-13**|**SPARK: Representation-Level KV Memory Alignment for Safer Vision-Language Models**|Unconfirmed|[2609.14258](http://arxiv.org/abs/2609.14258)|null|
-|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|Unconfirmed|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
-|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|Unconfirmed|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
+|**2026-09-13**|**Learning to Refer from Estimated Listener Gaze**|University of California, Berkeley <small>[Source](https://arxiv.org/html/2609.14207)</small>|[2609.14207](http://arxiv.org/abs/2609.14207)|null|
+|**2026-09-12**|**RA-CoA: Training-free Fashion Image Captioning via Retrieval-Augmented Chain-of-Attributes**|Mohamed Bin Zayed University of Artificial Intelligence<br>Indian Institute of Technology Jodhpur <small>[Source](https://arxiv.org/html/2609.14100)</small>|[2609.14100](http://arxiv.org/abs/2609.14100)|null|
 |**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Unconfirmed|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
-|**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|Unconfirmed|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
-|**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|Unconfirmed|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
+|**2026-09-10**|**Can Edge-Deployable Vision-Language Models Identify Species?**|The University of Texas at Dallas <small>[Source](https://arxiv.org/html/2609.11916)</small>|[2609.11916](http://arxiv.org/abs/2609.11916)|null|
+|**2026-09-10**|**Combining Synthetic and Real Data for Low-Resource Historical OCR: A Manchu Case Study**|The Hong Kong University of Science and Technology <small>[Source](https://arxiv.org/html/2609.11495)</small>|[2609.11495](http://arxiv.org/abs/2609.11495)|null|
 |**2026-09-10**|**Routing by Reasoning Need: Trajectory-Aware Decoding Control for Diffusion Vision-Language Models**|Unconfirmed|[2609.11315](http://arxiv.org/abs/2609.11315)|null|
 |**2026-09-10**|**Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models**|Unconfirmed|[2609.11310](http://arxiv.org/abs/2609.11310)|null|
 |**2026-09-10**|**Beyond Benchmarks: Using VLMs to Reveal Systematic Classification Failures Under Real World Conditions**|Unconfirmed|[2609.11126](http://arxiv.org/abs/2609.11126)|null|

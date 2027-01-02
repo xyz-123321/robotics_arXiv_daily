@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 机械臂操作、抓取和长时序操作任务；可与上方研究方向交叉归类。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -73,21 +73,21 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-16**|**Nonlinear parameter-varying embeddings for nonlinear state estimation with application to a two-link robot manipulator**|Unconfirmed|[2609.18603](http://arxiv.org/abs/2609.18603)|null|
 |**2026-09-16**|**ActiveScale: Scaling Active Perception for Robots across Model, Data, and Hardware**|Robotics Institute<br>Carnegie Mellon University <small>[Source](https://arxiv.org/html/2609.18514)</small>|[2609.18514](http://arxiv.org/abs/2609.18514)|null|
 |**2026-09-16**|**InterMASH: A Unified Geometric Representation for Grasp Synthesis**|University of Science and Technology of China<br>AI <small>[Source](https://arxiv.org/html/2609.18504)</small>|[2609.18504](http://arxiv.org/abs/2609.18504)|**[link](https://inter-mash.github.io/)**|
-|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|Unconfirmed|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
-|**2026-09-16**|**ForwardDLO: Model-Based Bimanual Shape Matching of Unconstrained Deformable Linear Objects**|Unconfirmed|[2609.18455](http://arxiv.org/abs/2609.18455)|null|
+|**2026-09-16**|**TAO-Force: Unifying Force-Aware Perception and Fast-Slow Control for Contact-Rich Manipulation**|China Mobile (Hangzhou) Information Technology Co <small>[Source](https://arxiv.org/html/2609.18497)</small>|[2609.18497](http://arxiv.org/abs/2609.18497)|null|
+|**2026-09-16**|**ForwardDLO: Model-Based Bimanual Shape Matching of Unconstrained Deformable Linear Objects**|Technical University of Darmstadt<br>Honda Research Institute Europe GmbH <small>[Source](https://arxiv.org/html/2609.18455)</small>|[2609.18455](http://arxiv.org/abs/2609.18455)|null|
 |**2026-09-16**|**DetAug: Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance**|Unconfirmed|[2609.18395](http://arxiv.org/abs/2609.18395)|null|
-|**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Unconfirmed|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
+|**2026-09-16**|**DistAL: Distance-based Advantage Learning for VLA Fine-Tuning**|Oxford Robotics Institute<br>University of Oxford <small>[Source](https://arxiv.org/html/2609.18392)</small>|[2609.18392](http://arxiv.org/abs/2609.18392)|null|
 |**2026-09-16**|**GraphPoint: Semantic Entity Graphs and Point Trajectories for Compositional Robot Manipulation**|Unconfirmed|[2609.18358](http://arxiv.org/abs/2609.18358)|null|
 |**2026-09-16**|**RAFAIL: Relationship-Aware Failure Detection for Robotic Manipulation**|Unconfirmed|[2609.18324](http://arxiv.org/abs/2609.18324)|null|
 |**2026-09-16**|**Function-Preserving Data Generation for Zero-Shot Real-to-Sim-to-Real Manipulation**|Unconfirmed|[2609.18293](http://arxiv.org/abs/2609.18293)|**[link](https://fpsa-r2s2r.github.io/)**|
 |**2026-09-16**|**Acting in Meters: Learning Metric Interactions for Precise Robotic Manipulation**|Unconfirmed|[2609.18243](http://arxiv.org/abs/2609.18243)|null|
-|**2026-09-16**|**UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data**|Unconfirmed|[2609.18232](http://arxiv.org/abs/2609.18232)|**[link](https://umi-bridge.github.io/)**|
+|**2026-09-16**|**UMI-Bridge: Action-Anchored Latent Alignment across Human and Robot Manipulation Data**|Tsinghua University<br>AI <small>[Source](https://arxiv.org/html/2609.18232)</small>|[2609.18232](http://arxiv.org/abs/2609.18232)|**[link](https://umi-bridge.github.io/)**|
 |**2026-09-16**|**Reinforcement Learning for Real-Time Vision-Language-Action Policies**|Unconfirmed|[2609.18207](http://arxiv.org/abs/2609.18207)|null|
-|**2026-09-16**|**Energy-Regularized Imitation Learning for Force- and Work-Aware Robotic Manipulation**|Unconfirmed|[2609.18164](http://arxiv.org/abs/2609.18164)|null|
+|**2026-09-16**|**Energy-Regularized Imitation Learning for Force- and Work-Aware Robotic Manipulation**|Toyota <small>[Source](https://arxiv.org/html/2609.18164)</small>|[2609.18164](http://arxiv.org/abs/2609.18164)|null|
 |**2026-09-15**|**Dissecting Motion-Prior Regularization for Data-Scarce Robotic Insertion**|Unconfirmed|[2609.17484](http://arxiv.org/abs/2609.17484)|null|
-|**2026-09-15**|**CAD-Based Relation Learning and Geometric-Symbolic Planning for Robotic Assembly**|Unconfirmed|[2609.17263](http://arxiv.org/abs/2609.17263)|null|
+|**2026-09-15**|**CAD-Based Relation Learning and Geometric-Symbolic Planning for Robotic Assembly**|Karlsruhe University of Applied Sciences (HKA) <small>[Source](https://arxiv.org/html/2609.17263)</small>|[2609.17263](http://arxiv.org/abs/2609.17263)|null|
 |**2026-09-15**|**Intrinsic Robot Rewarding: Reusing VLA Representations for Autonomous Evaluation and Policy Improvement**|Unconfirmed|[2609.17115](http://arxiv.org/abs/2609.17115)|null|
-|**2026-09-15**|**GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos**|Unconfirmed|[2609.17099](http://arxiv.org/abs/2609.17099)|null|
+|**2026-09-15**|**GeoLAM: Learning Geometry-Grounded Latent Actions from Unlabeled Human Videos**|Tsinghua University<br>Beijing Institute <small>[Source](https://arxiv.org/html/2609.17099)</small>|[2609.17099](http://arxiv.org/abs/2609.17099)|null|
 
 </div>
 

@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 视觉语言动作模型与通用机器人策略，包括 Diffusion / Flow Policy。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -63,7 +63,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-09-29**|**Disentangling Spurious Correlations in Vision-Language-Action Models via Predicting Domain-Invariant Latent Lookahead**|OpenMind<br>Seoul National University <small>[Source](https://arxiv.org/html/2609.37165)</small>|[2609.37165](http://arxiv.org/abs/2609.37165)|**[link](https://dill-vla.github.io/)**|
 |**2026-09-29**|**Beyond Token Importance: Preserving Spatial Scaffolds for Efficient Vision-Language-Action Inference**|Fudan University<br>The Hong Kong Polytechnic University <small>[Source](https://arxiv.org/html/2609.36967)</small>|[2609.36967](http://arxiv.org/abs/2609.36967)|null|
 |**2026-09-29**|**AeroManip-VLA: Scalable Vision-Language-Action Learning for Aerial Manipulation with RL-Generated Demonstrations**|National University of Singapore<br>Beijing Institute <small>[Source](https://arxiv.org/html/2609.36915)</small>|[2609.36915](http://arxiv.org/abs/2609.36915)|**[link](https://ruihuangnus.github.io/AeroManip-VLA-page/)**|
-|**2026-09-29**|**LexiconVLA: Learning Reusable Atomic Action Codebooks for Unseen Tasks**|Sun Yat-sen University<br>AI <small>[Source](https://arxiv.org/html/2609.36774)</small>|[2609.36774](http://arxiv.org/abs/2609.36774)|null|
+|**2026-09-29**|**LexiconVLA: Learning Reusable Atomic Action Codebooks for Unseen Tasks**|Sun Yat-sen University<br>X-Era AI Lab <small>[Source](https://arxiv.org/html/2609.36774)</small>|[2609.36774](http://arxiv.org/abs/2609.36774)|null|
 |**2026-09-29**|**T $^2$ Mem: Learning Test-Time Memory for Robotics**|Stanford University<br>NVIDIA <small>[Source](https://arxiv.org/html/2609.36720)</small>|[2609.36720](http://arxiv.org/abs/2609.36720)|null|
 |**2026-09-29**|**Where Predictive Supervision Goes Shapes What VLA Policies Learn**|Seoul National University <small>[Source](https://arxiv.org/html/2609.36645)</small>|[2609.36645](http://arxiv.org/abs/2609.36645)|null|
 |**2026-09-29**|**Cooperative Multi-Agent Vision-Language-Action Models via Reinforced Fine Tuning**|Beihang University<br>The Chinese University of Hong Kong <small>[Source](https://arxiv.org/html/2609.36588)</small>|[2609.36588](http://arxiv.org/abs/2609.36588)|null|

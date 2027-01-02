@@ -12,7 +12,7 @@ generated_by: robotics-arxiv-pagination
 
 面向机器人的 VLM、空间推理、可供性与视觉指令落地。
 
-最近成功抓取：2027-01-01 14:44（北京时间）。
+最近成功抓取：2027-01-02 19:43（北京时间）。
 
 Up to two distinct institutions are shown in affiliation order. See "Source" for full affiliations. Unavailable affiliations are marked "Unconfirmed".
 
@@ -79,7 +79,7 @@ Up to two distinct institutions are shown in affiliation order. See "Source" for
 |**2026-12-28**|**Where to Stand for Manipulation: Affordance Prediction and Feasibility-Guided Standing Refinement for Last-Meter Mobile Manipulation**|SZ<br>Shenzhen University <small>[Source](https://arxiv.org/html/2612.44096)</small>|[2612.44096](https://arxiv.org/abs/2612.44096)|null|
 |**2026-12-24**|**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services**|Unconfirmed|[2612.43893](https://arxiv.org/abs/2612.43893)|null|
 |**2026-12-27**|**PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps**|KAIST<br>AI <small>[Source](https://arxiv.org/html/2612.43639)</small>|[2612.43639](https://arxiv.org/abs/2612.43639)|**[link](https://godnpeter.github.io/PointmapVLA-projectpage/)**|
-|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|HDC LABS <small>[Source](https://arxiv.org/html/2612.43522)</small>|[2612.43522](https://arxiv.org/abs/2612.43522)|null|
+|**2026-12-27**|**Does Synthesized Audio Help Action Recognition Beyond Its Predicted Label?**|LA <small>[Source](https://arxiv.org/html/2612.43522)</small>|[2612.43522](https://arxiv.org/abs/2612.43522)|null|
 |**2026-12-27**|**Which Object Comes First? How Vision-Language Models Follow Action Order in Robot Instructions**|Jeju National University <small>[Source](https://arxiv.org/html/2612.43446)</small>|[2612.43446](https://arxiv.org/abs/2612.43446)|null|
 |**2026-12-27**|**Human-Scene Graph: Agentic Body-Aware Spatial Reasoning**|Czech Technical University in Prague <small>[Source](https://arxiv.org/html/2612.43410)</small>|[2612.43410](https://arxiv.org/abs/2612.43410)|**[link](https://mirapurkrabek.github.io/human-scene-graph/)**|
 |**2026-12-27**|**Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance**|Unconfirmed|[2612.43354](https://arxiv.org/abs/2612.43354)|null|
